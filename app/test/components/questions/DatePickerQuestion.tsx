@@ -1,0 +1,141 @@
+'use client';
+import { useEffect, useState } from 'react';
+import type { Question, Answer } from '../../lib/types';
+
+const MONTHS = [
+  'Janvier', 'Février', 'Mars', 'Avril', 'Mai', 'Juin',
+  'Juillet', 'Août', 'Septembre', 'Octobre', 'Novembre', 'Décembre',
+];
+
+type PickerStyle = 'dropdown_day_month_year' | 'dropdown_month_year';
+
+function parseIso(v: unknown): { day: string; month: string; year: string } {
+  if (typeof v !== 'string') return { day: '', month: '', year: '' };
+  // Accept yyyy-mm-dd OR yyyy-mm
+  const m3 = v.match(/^(\d{4})-(\d{2})-(\d{2})$/);
+  if (m3) return { year: m3[1], month: m3[2], day: m3[3] };
+  const m2 = v.match(/^(\d{4})-(\d{2})$/);
+  if (m2) return { year: m2[1], month: m2[2], day: '' };
+  return { day: '', month: '', year: '' };
+}
+
+export function DatePickerQuestion({
+  question,
+  current,
+  onAnswer,
+}: {
+  question: Question;
+  current?: Answer;
+  onAnswer: (a: Omit<Answer, 'answeredAt' | 'questionId'>) => void;
+}) {
+  const pickerStyle: PickerStyle =
+    ((question as unknown as { picker_style?: PickerStyle }).picker_style) ??
+    'dropdown_day_month_year';
+  const showDay = pickerStyle !== 'dropdown_month_year';
+
+  const initial = parseIso(current?.value);
+  const [day, setDay] = useState<string>(initial.day);
+  const [month, setMonth] = useState<string>(initial.month);
+  const [year, setYear] = useState<string>(initial.year);
+
+  const now = new Date();
+  const currentYear = now.getFullYear();
+  const years: string[] = [];
+  for (let y = currentYear; y >= currentYear - 100; y--) years.push(String(y));
+  const days: string[] = [];
+  for (let d = 1; d <= 31; d++) days.push(String(d).padStart(2, '0'));
+
+  useEffect(() => {
+    if (showDay) {
+      if (day && month && year) {
+        onAnswer({ value: `${year}-${month}-${day}` });
+      }
+    } else {
+      if (month && year) {
+        onAnswer({ value: `${year}-${month}` });
+      }
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [day, month, year]);
+
+  const selectClass =
+    'w-full appearance-none px-4 py-3.5 rounded-2xl border border-[#E8E2DA] bg-white text-[15px] text-[#2A2A2A] focus:border-[#E63E5C] focus:outline-none cursor-pointer';
+
+  return (
+    <div className="space-y-3">
+      <div className={`grid ${showDay ? 'grid-cols-3' : 'grid-cols-2'} gap-2`}>
+        {showDay && (
+          <div className="relative">
+            <select
+              value={day}
+              onChange={(e) => setDay(e.target.value)}
+              className={selectClass}
+              aria-label="Jour"
+            >
+              <option value="">Jour</option>
+              {days.map((d) => (
+                <option key={d} value={d}>
+                  {parseInt(d, 10)}
+                </option>
+              ))}
+            </select>
+            <Chevron />
+          </div>
+        )}
+        <div className="relative">
+          <select
+            value={month}
+            onChange={(e) => setMonth(e.target.value)}
+            className={selectClass}
+            aria-label="Mois"
+          >
+            <option value="">Mois</option>
+            {MONTHS.map((m, i) => (
+              <option key={i} value={String(i + 1).padStart(2, '0')}>
+                {m}
+              </option>
+            ))}
+          </select>
+          <Chevron />
+        </div>
+        <div className="relative">
+          <select
+            value={year}
+            onChange={(e) => setYear(e.target.value)}
+            className={selectClass}
+            aria-label="Année"
+          >
+            <option value="">Année</option>
+            {years.map((y) => (
+              <option key={y} value={y}>
+                {y}
+              </option>
+            ))}
+          </select>
+          <Chevron />
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Chevron() {
+  return (
+    <svg
+      width="14"
+      height="14"
+      viewBox="0 0 24 24"
+      fill="none"
+      aria-hidden="true"
+      className="absolute right-3 top-1/2 -translate-y-1/2 text-[#5A5A5A] pointer-events-none"
+    >
+      <path
+        d="m6 9 6 6 6-6"
+        stroke="currentColor"
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}

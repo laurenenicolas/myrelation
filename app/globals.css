@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-accent: #E63E5C;
+  --brand-accent-light: #F08399;
+  --bg-warm: #FFF8F0;
+  --bg-quiz: #FFF8F0;
+  --bg-warm-darker: #F3ECE4;
+  --text-primary: #2A2A2A;
+  --text-secondary: #5A5A5A;
+  --green-validation: #1D9E75;
+  --violet-soft: #7F77DD;
+  --coral-soft: #E68D6B;
+  --warning-soft: #C9A86A;
+}
+
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Roboto', ui-sans-serif, system-ui, sans-serif;
+  color: var(--text-primary);
+  background: var(--bg-warm);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* "display" = titres premium en Roboto bold (mêmes codes que la landing) */
+.font-display {
+  font-family: 'Roboto', ui-sans-serif, system-ui, sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+@keyframes mr-fade-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+.animate-mr-fade-in { animation: mr-fade-in .3s cubic-bezier(0.4,0,0.2,1); }

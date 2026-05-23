@@ -1,0 +1,178 @@
+'use client';
+import { useEffect, useState } from 'react';
+import { WindowChrome } from '../components/WindowChrome';
+import { QuizGateScreen } from '../components/QuizGateScreen';
+import { useProgrammeStore } from '../lib/store';
+import { program } from '../lib/program';
+import { genderize } from '../lib/accord';
+import styles from '../programme.module.css';
+
+export default function ApprentissagesPage() {
+  const [hydrated, setHydrated] = useState(false);
+  useEffect(() => setHydrated(true), []);
+  const profile = useProgrammeStore((s) => s.profile);
+  const favs = useProgrammeStore((s) => s.memoFavorites);
+  const toggleFavorite = useProgrammeStore((s) => s.toggleFavorite);
+  const hasCompletedQuiz = useProgrammeStore((s) => s.hasCompletedQuiz);
+
+  if (!hydrated) return <div style={{ minHeight: '100vh', background: '#FFF8F0' }} />;
+  if (!hasCompletedQuiz) return <QuizGateScreen />;
+
+  // Récolter tous les mémos disponibles
+  const memos: { dimColor: string; memo: NonNullable<typeof program.communication.niveaux[number]['sessions']>[number]['memo'] }[] = [];
+  for (const dim of Object.values(program)) {
+    for (const lvl of dim.niveaux) {
+      if (!lvl.sessions) continue;
+      for (const s of lvl.sessions) {
+        if (s.memo) memos.push({ dimColor: dim.color, memo: s.memo });
+      }
+    }
+  }
+
+  return (
+    <WindowChrome>
+      <div className={styles.view}>
+        <h1
+          style={{
+            fontFamily: 'Instrument Serif, ui-serif, serif',
+            fontSize: 28,
+            margin: '0 0 4px',
+            fontWeight: 400,
+          }}
+        >
+          Mes apprentissages
+        </h1>
+        <p className={styles.pageSub}>
+          Tes mémos s&apos;accumulent ici, niveau après niveau. Tape sur l&apos;épingle
+          pour mettre en favori, relis-les quand tu veux.
+        </p>
+
+        {memos.length === 0 ? (
+          <p style={{ color: 'var(--ink-soft)', fontSize: 13.5 }}>
+            Tu n&apos;as encore aucun mémo. Termine ta première session pour en gagner un.
+          </p>
+        ) : (
+          <div
+            style={{
+              display: 'grid',
+              gridTemplateColumns: 'repeat(auto-fill, minmax(280px, 1fr))',
+              gap: 16,
+              maxWidth: 900,
+            }}
+          >
+            {memos.map((m, i) => {
+              const memo = m.memo!;
+              const isFav = favs.includes(memo.tag);
+              return (
+                <div
+                  key={i}
+                  style={{
+                    background: 'var(--paper)',
+                    border: '1px solid rgba(194,104,63,0.22)',
+                    borderRadius: 14,
+                    padding: 18,
+                    position: 'relative',
+                  }}
+                >
+                  <button
+                    type="button"
+                    onClick={() => toggleFavorite(memo.tag)}
+                    aria-label={isFav ? 'Retirer des favoris' : 'Mettre en favori'}
+                    style={{
+                      position: 'absolute',
+                      top: 13,
+                      right: 13,
+                      width: 24,
+                      height: 24,
+                      borderRadius: '50%',
+                      border: '1px solid var(--line)',
+                      background: isFav ? 'var(--rose)' : '#fff',
+                      color: isFav ? '#fff' : 'var(--ink-faint)',
+                      cursor: 'pointer',
+                      display: 'flex',
+                      alignItems: 'center',
+                      justifyContent: 'center',
+                      fontSize: 13,
+                    }}
+                  >
+                    {isFav ? '★' : '☆'}
+                  </button>
+                  <div
+                    style={{
+                      fontSize: 10,
+                      color: m.dimColor,
+                      fontWeight: 600,
+                      letterSpacing: '0.04em',
+                      textTransform: 'uppercase',
+                    }}
+                  >
+                    {memo.tag}
+                  </div>
+                  <div
+                    style={{
+                      fontFamily: 'Instrument Serif, ui-serif, serif',
+                      fontSize: 19,
+                      margin: '8px 0 14px',
+                      lineHeight: 1.1,
+                      paddingRight: 26,
+                    }}
+                  >
+                    {genderize(memo.title, profile)}
+                  </div>
+                  <div style={{ marginBottom: 10 }}>
+                    <b
+                      style={{
+                        fontSize: 11,
+                        color: m.dimColor,
+                        display: 'block',
+                        marginBottom: 2,
+                        fontWeight: 600,
+                      }}
+                    >
+                      L&apos;essentiel
+                    </b>
+                    <span style={{ fontSize: 12, color: 'var(--ink-soft)', lineHeight: 1.5 }}>
+                      {genderize(memo.e, profile)}
+                    </span>
+                  </div>
+                  <div style={{ marginBottom: 10 }}>
+                    <b
+                      style={{
+                        fontSize: 11,
+                        color: m.dimColor,
+                        display: 'block',
+                        marginBottom: 2,
+                        fontWeight: 600,
+                      }}
+                    >
+                      L&apos;astuce
+                    </b>
+                    <span style={{ fontSize: 12, color: 'var(--ink-soft)', lineHeight: 1.5 }}>
+                      {genderize(memo.a, profile)}
+                    </span>
+                  </div>
+                  <div>
+                    <b
+                      style={{
+                        fontSize: 11,
+                        color: m.dimColor,
+                        display: 'block',
+                        marginBottom: 2,
+                        fontWeight: 600,
+                      }}
+                    >
+                      Le piège
+                    </b>
+                    <span style={{ fontSize: 12, color: 'var(--ink-soft)', lineHeight: 1.5 }}>
+                      {genderize(memo.p, profile)}
+                    </span>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        )}
+      </div>
+    </WindowChrome>
+  );
+}

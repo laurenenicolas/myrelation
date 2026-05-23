@@ -1,0 +1,863 @@
+{
+  "meta": {
+    "version": "v2.0",
+    "name": "MyRelation 24 Profils Relationnels",
+    "matrix": "4 styles d'attachement x 6 patterns relationnels = 24 profils",
+    "scientific_basis": [
+      "Brennan, Clark & Shaver 1998, ECR-R attachment styles (sécure, anxieux, évitant, désorganisé)",
+      "Synthèse propriétaire des 6 patterns relationnels basée sur Jung archetypes + relational psychology + Gottman friendship system"
+    ],
+    "design_principle": "Chaque profil est nuancé, bienveillant, jamais réducteur. Toujours présenter forces avant points de vigilance.",
+    "population_distribution": "Source : Mikulincer & Shaver 2007 pour l'attachement (~50% sécure, ~20% anxieux, ~25% évitant, ~5% désorganisé). Pattern distribué approximativement uniformément.",
+    "inclusivity_note": "Tous les textes sont rédigés au plus neutre possible. L'application doit adapter les accords masculin/féminin/neutre selon l'identité de genre déclarée par l'utilisateur (Q3 du quiz). Les formulations utilisent 'ton partenaire' de façon neutre et ne présupposent jamais le genre du partenaire.",
+    "gender_adaptation": {
+      "instruction": "Au rendu, adapter les accords selon user_gender_identity (Q3). Exemple : 'tu te sens porté(e)' devient 'porté' si homme, 'portée' si femme, formulation neutre ou reformulation si non binaire/autre.",
+      "default": "Si non binaire ou 'autre', privilégier des reformulations sans accord genré plutôt qu'un point médian systématique."
+    }
+  },
+  "attachment_styles": {
+    "secure": {
+      "name": "Sécure",
+      "description": "Tu es à l'aise avec la proximité et l'autonomie. Tu fais confiance, tu peux compter sur l'autre et l'autre peut compter sur toi.",
+      "population_pct": 50,
+      "core_strength": "La capacité à créer un lien stable sans perdre toi-même"
+    },
+    "anxious": {
+      "name": "Anxieux",
+      "description": "Tu cherches beaucoup la proximité, parfois jusqu'à l'inquiétude. Tu ressens fort, et l'absence de réponse de l'autre te fait mal.",
+      "population_pct": 20,
+      "core_strength": "Une capacité intense à aimer et à investir dans la relation"
+    },
+    "avoidant": {
+      "name": "Évitant",
+      "description": "Tu valorises ton autonomie au plus haut point. La proximité émotionnelle trop forte t'inconforte. Tu te sens plus en sécurité quand tu peux respirer.",
+      "population_pct": 25,
+      "core_strength": "Une autonomie réelle et une capacité à ne pas se diluer dans l'autre"
+    },
+    "disorganized": {
+      "name": "Désorganisé",
+      "description": "Tu vis une tension : tu veux à la fois la proximité et la distance, et c'est confusion. Souvent lié à des blessures passées profondes.",
+      "population_pct": 5,
+      "core_strength": "Une intensité émotionnelle riche et une capacité à se réinventer"
+    }
+  },
+  "relational_patterns": {
+    "giver": {
+      "name": "Donneur",
+      "description": "Tu te réalises en prenant soin de l'autre. Ta langue d'amour passe souvent par les actes de service.",
+      "core_strength": "Générosité, attention, capacité à anticiper les besoins de l'autre"
+    },
+    "protector": {
+      "name": "Protecteur",
+      "description": "Tu veilles sur l'autre. Tu te sens responsable de son bien-être, de sa sécurité, de son épanouissement.",
+      "core_strength": "Loyauté, sens du devoir, capacité à porter l'autre dans les moments durs"
+    },
+    "adventurer": {
+      "name": "Aventurier",
+      "description": "Tu cherches l'intensité, le jeu, la nouveauté. Tu apportes du souffle, de la curiosité, de la passion.",
+      "core_strength": "Vitalité, créativité, capacité à transformer la routine en aventure"
+    },
+    "fusional": {
+      "name": "Fusionnel",
+      "description": "Tu aimes la proximité totale. Tu veux tout partager, tout savoir. Le 'nous' est central pour toi.",
+      "core_strength": "Capacité à créer une intimité profonde et un sentiment d'appartenance"
+    },
+    "independent": {
+      "name": "Indépendant",
+      "description": "Tu valorises l'autonomie de chacun. Tu vois le couple comme deux individus libres qui choisissent de marcher ensemble.",
+      "core_strength": "Respect des espaces individuels, maturité, capacité à ne pas étouffer l'autre"
+    },
+    "builder": {
+      "name": "Bâtisseur",
+      "description": "Tu construis sur la durée. Stabilité, fiabilité, sens du projet commun. Tu vois loin.",
+      "core_strength": "Engagement, sens du long terme, capacité à créer une base solide"
+    }
+  },
+  "profiles_24": [
+    {
+      "id": "secure_giver",
+      "name": "Le Donneur Sécure",
+      "tagline": "Aimer en donnant, sans s'oublier",
+      "signature_quote": "Je prends soin de toi sans me perdre.",
+      "population_pct": 10,
+      "compatibility_top_3": [
+        "secure_builder",
+        "secure_protector",
+        "anxious_giver"
+      ],
+      "compatibility_difficult": [
+        "avoidant_independent",
+        "disorganized_adventurer"
+      ],
+      "icon": "hands_heart",
+      "color_primary": "#5B9D7C",
+      "strengths": [
+        "Tu sais donner sans attendre en retour, c'est ta nature",
+        "Tu anticipes les besoins de l'autre avec finesse",
+        "Tu crées un climat de chaleur et de soin dans le couple",
+        "Tu fais confiance à ton partenaire pour te rendre la pareille"
+      ],
+      "watchpoints": [
+        "Attention à ne pas devenir le 'parent' de ton partenaire à force de donner",
+        "Apprends à recevoir aussi, pas seulement à donner",
+        "Vérifie que ton don est vraiment libre, pas une recherche de reconnaissance",
+        "N'oublie pas tes propres besoins dans l'équation"
+      ],
+      "typical_couple_dynamic": "Tu donnes beaucoup, ton partenaire bénéficie. Si lui aussi est sécure, l'échange est équilibré. Si lui est avoidant, ta générosité peut sembler envahissante. Si lui est anxieux, il peut s'appuyer trop sur toi.",
+      "growth_path": "Le rééquilibrage. Apprendre à recevoir avec autant de grâce que tu donnes. Identifier où ton don sert ton ego plutôt que la relation."
+    },
+    {
+      "id": "secure_protector",
+      "name": "Le Protecteur Sécure",
+      "tagline": "Veiller sur l'autre sans le porter",
+      "signature_quote": "Je suis là, tu n'es jamais seul.",
+      "population_pct": 9,
+      "compatibility_top_3": [
+        "secure_giver",
+        "secure_builder",
+        "anxious_fusional"
+      ],
+      "compatibility_difficult": [
+        "avoidant_independent",
+        "disorganized_independent"
+      ],
+      "icon": "shield_heart",
+      "color_primary": "#4A8C7B",
+      "strengths": [
+        "Tu es fiable, ton partenaire sait qu'il peut compter sur toi",
+        "Tu portes ta moitié du couple sans drame ni plainte",
+        "Tu sens les vulnérabilités de l'autre avec justesse",
+        "Tu sais te tenir debout sans étouffer"
+      ],
+      "watchpoints": [
+        "Attention à ne pas devenir surinvesti dans la protection",
+        "Vérifie que ton partenaire ne se sent pas infantilisé",
+        "N'oublie pas qu'il a aussi le droit de te protéger toi",
+        "Si tu portes trop, tu vas t'épuiser sans le voir"
+      ],
+      "typical_couple_dynamic": "Tu es le pilier émotionnel du couple. Avec un partenaire sécure, c'est équilibré. Avec un anxieux, tu peux beaucoup donner et il peut se reposer trop. Avec un avoidant, ta protection peut être interprétée comme du contrôle.",
+      "growth_path": "Le partage de la charge. Laisser ton partenaire être aussi ton refuge. Accepter ta propre vulnérabilité comme un cadeau qu'il peut accueillir."
+    },
+    {
+      "id": "secure_adventurer",
+      "name": "L'Aventurier Sécure",
+      "tagline": "Vivre intensément sans fuir",
+      "signature_quote": "On embarque ? Mais on garde le cap.",
+      "population_pct": 7,
+      "compatibility_top_3": [
+        "secure_builder",
+        "secure_independent",
+        "anxious_adventurer"
+      ],
+      "compatibility_difficult": [
+        "disorganized_fusional",
+        "anxious_fusional"
+      ],
+      "icon": "compass",
+      "color_primary": "#E8945F",
+      "strengths": [
+        "Tu apportes du jeu, de la fraîcheur, de la curiosité au couple",
+        "Tu sais transformer le quotidien en aventure sans en faire trop",
+        "Tu es vivant émotionnellement, ton partenaire le sent",
+        "Tu allies intensité et stabilité, ce qui est rare"
+      ],
+      "watchpoints": [
+        "Quand tu manques de stimulation, tu peux pousser ton partenaire à te suivre dans tes excès",
+        "Attention à ne pas confondre routine et stagnation, la routine peut être nourrissante",
+        "Vérifie que ton partenaire suit vraiment, pas qu'il subit",
+        "Apprends à apprécier les moments calmes sans les fuir"
+      ],
+      "typical_couple_dynamic": "Avec un partenaire builder, vous formez un bel équilibre stabilité/mouvement. Avec un independent, vous vous respectez bien. Avec un fusional, tu peux le rendre anxieux par ton besoin de souffle. Avec un autre adventurer, attention à l'instabilité.",
+      "growth_path": "L'ancrage. Découvrir qu'on peut vivre intensément sans constamment chercher la nouveauté. La profondeur d'une même expérience répétée."
+    },
+    {
+      "id": "secure_fusional",
+      "name": "Le Fusionnel Sécure",
+      "tagline": "Aimer en fusion sans se dissoudre",
+      "signature_quote": "Nous deux, c'est ma maison.",
+      "population_pct": 8,
+      "compatibility_top_3": [
+        "secure_giver",
+        "anxious_fusional",
+        "secure_protector"
+      ],
+      "compatibility_difficult": [
+        "avoidant_independent",
+        "avoidant_adventurer"
+      ],
+      "icon": "two_hearts",
+      "color_primary": "#C58FA8",
+      "strengths": [
+        "Tu sais créer une intimité profonde, rare et précieuse",
+        "Tu investis pleinement dans le couple, sans demi-mesure",
+        "Tu fais sentir à ton partenaire qu'il est ta priorité",
+        "Tu sais nourrir le 'nous' au quotidien"
+      ],
+      "watchpoints": [
+        "Attention à ne pas perdre tes amitiés et tes loisirs propres",
+        "Si ton partenaire est plus indépendant, ton besoin de proximité peut l'étouffer",
+        "Garde une partie de toi qui t'appartient à toi seule",
+        "Le 'nous' est précieux, le 'je' reste essentiel"
+      ],
+      "typical_couple_dynamic": "Avec un partenaire fusional aussi, vous formez un cocon parfois trop étanche au monde. Avec un protecteur, vous êtes en harmonie. Avec un indépendant, tu peux te sentir rejeté par son besoin d'espace.",
+      "growth_path": "L'équilibre identitaire. Garder une vie qui t'appartient en dehors du couple. Apprécier la solitude comme un cadeau, pas une menace."
+    },
+    {
+      "id": "secure_independent",
+      "name": "L'Indépendant Sécure",
+      "tagline": "Deux libertés qui se choisissent",
+      "signature_quote": "Je t'aime et je suis libre, les deux ensemble.",
+      "population_pct": 8,
+      "compatibility_top_3": [
+        "secure_independent",
+        "secure_adventurer",
+        "secure_builder"
+      ],
+      "compatibility_difficult": [
+        "anxious_fusional",
+        "anxious_giver"
+      ],
+      "icon": "two_arrows_parallel",
+      "color_primary": "#7B9BC4",
+      "strengths": [
+        "Tu sais aimer sans étouffer, qualité rare",
+        "Tu respectes profondément l'espace de l'autre",
+        "Tu apportes une maturité émotionnelle qui rassure",
+        "Tu ne crées pas de dépendance, tu offres une vraie liberté"
+      ],
+      "watchpoints": [
+        "Avec un partenaire anxieux, ta distance peut faire mal sans que tu t'en rendes compte",
+        "Vérifie que ton besoin d'indépendance n'est pas une protection contre l'intimité",
+        "Apprends à signaler explicitement ton amour, même quand tu prends de la distance",
+        "L'autonomie est belle, l'isolement est différent"
+      ],
+      "typical_couple_dynamic": "Avec un autre indépendant, vous formez un couple solide qui respecte les espaces. Avec un anxieux, tu vas devoir apprendre à le rassurer plus que tu ne le fais naturellement. Avec un fusional, vos rythmes vont demander des ajustements.",
+      "growth_path": "L'expression de l'amour. Apprendre à dire et à montrer l'attachement explicitement, surtout pour un partenaire qui en a besoin."
+    },
+    {
+      "id": "secure_builder",
+      "name": "Le Bâtisseur Sécure",
+      "tagline": "Construire à deux, pour durer",
+      "signature_quote": "On construit ensemble, et on tient bon.",
+      "population_pct": 8,
+      "compatibility_top_3": [
+        "secure_giver",
+        "secure_protector",
+        "secure_builder"
+      ],
+      "compatibility_difficult": [
+        "disorganized_adventurer",
+        "avoidant_adventurer"
+      ],
+      "icon": "tree_roots",
+      "color_primary": "#A89065",
+      "strengths": [
+        "Tu vois loin, tu construis avec patience et discernement",
+        "Tu apportes une stabilité rare et précieuse au couple",
+        "Tu sais traverser les tempêtes sans tout remettre en question",
+        "Tu fais sentir à ton partenaire que vous formez quelque chose de solide"
+      ],
+      "watchpoints": [
+        "Attention à ce que la construction ne devienne pas une fin en soi qui étouffe la vitalité",
+        "Vérifie que tu ne sacrifies pas le présent pour un futur idéalisé",
+        "La sécurité que tu apportes peut être perçue comme conservatisme par un aventurier",
+        "Garde de l'espace pour le jeu et l'imprévu"
+      ],
+      "typical_couple_dynamic": "Le profil le plus stable et durable du panel. Avec un autre builder, vous construisez méthodiquement. Avec un aventurier, vous vous équilibrez (à condition d'être ouvert au mouvement). Avec un fusional, vous formez une vraie maison.",
+      "growth_path": "La spontanéité. Découvrir que la solidité ne s'oppose pas au lâcher-prise. Faire confiance à l'imprévu sans le percevoir comme une menace."
+    },
+    {
+      "id": "anxious_giver",
+      "name": "Le Donneur Anxieux",
+      "tagline": "Aimer en donnant pour exister",
+      "signature_quote": "Je te donne tout, dis-moi que je compte.",
+      "population_pct": 5,
+      "compatibility_top_3": [
+        "secure_protector",
+        "secure_builder",
+        "secure_giver"
+      ],
+      "compatibility_difficult": [
+        "avoidant_independent",
+        "avoidant_adventurer"
+      ],
+      "icon": "open_hand_heart",
+      "color_primary": "#E68584",
+      "strengths": [
+        "Tu aimes intensément, ton partenaire le sent dans chaque geste",
+        "Tu es très attentive aux besoins de l'autre, parfois avant les tiens",
+        "Tu ne lâches jamais, tu portes le couple dans les moments durs",
+        "Ta sensibilité est une force pour repérer les non-dits"
+      ],
+      "watchpoints": [
+        "Tu donnes parfois pour être rassurée d'être aimée, vérifie cette motivation",
+        "Quand tu sens de la distance, tu peux donner plus, ce qui aggrave parfois la dynamique",
+        "Apprends à recevoir l'amour autrement que par la confirmation explicite",
+        "Ton besoin de proximité peut peser sur un partenaire plus indépendant"
+      ],
+      "typical_couple_dynamic": "Avec un partenaire sécure, tu peux progressivement apaiser tes peurs. Avec un avoidant, vous risquez le cycle classique poursuite-fuite. Avec un autre anxieux, vous pouvez vous épuiser dans la recherche mutuelle de rassurance.",
+      "growth_path": "La régulation interne. Apprendre à se rassurer toi-même sans tout faire dépendre de la réponse de l'autre. Donner par choix, pas par peur."
+    },
+    {
+      "id": "anxious_protector",
+      "name": "Le Protecteur Anxieux",
+      "tagline": "Veiller pour ne pas perdre",
+      "signature_quote": "Tant que je te protège, tu restes.",
+      "population_pct": 4,
+      "compatibility_top_3": [
+        "secure_giver",
+        "secure_builder",
+        "secure_fusional"
+      ],
+      "compatibility_difficult": [
+        "avoidant_adventurer",
+        "disorganized_independent"
+      ],
+      "icon": "shield_hands",
+      "color_primary": "#D17878",
+      "strengths": [
+        "Ta loyauté est sans faille, ton partenaire le sait",
+        "Tu portes le couple dans les moments durs avec un dévouement rare",
+        "Tu sens vite les vulnérabilités de l'autre, tu interviens à temps",
+        "Tu es un partenaire fiable et présent"
+      ],
+      "watchpoints": [
+        "Ta protection peut cacher une peur profonde d'être abandonnée",
+        "Tu peux infantiliser ton partenaire sans le vouloir",
+        "Vérifie que tu protèges l'autre pour lui, pas pour toi-même",
+        "Apprends à accepter qu'il vive sans ton intervention"
+      ],
+      "typical_couple_dynamic": "Avec un partenaire sécure qui apprécie ton soutien, c'est un beau pacte. Avec un avoidant, ta protection peut être étouffante. Avec un fusional, vous formez un cocon. Avec un independent, attention au cycle contrôle/fuite.",
+      "growth_path": "La confiance dans l'autonomie de l'autre. Découvrir qu'on peut aimer sans porter. Apprendre à dire 'je te fais confiance pour te débrouiller'."
+    },
+    {
+      "id": "anxious_adventurer",
+      "name": "L'Aventurier Anxieux",
+      "tagline": "Intensité et instabilité",
+      "signature_quote": "Tout, fort, maintenant.",
+      "population_pct": 3,
+      "compatibility_top_3": [
+        "secure_builder",
+        "secure_protector",
+        "secure_adventurer"
+      ],
+      "compatibility_difficult": [
+        "avoidant_independent",
+        "disorganized_adventurer"
+      ],
+      "icon": "lightning_heart",
+      "color_primary": "#E66A52",
+      "strengths": [
+        "Tu es vivante émotionnellement, ton partenaire ne s'ennuie jamais",
+        "Tu apportes une intensité passionnée à la relation",
+        "Tu sens les choses très fort, ça crée des moments rares",
+        "Tu n'es jamais dans la tiédeur, et ton partenaire le sait"
+      ],
+      "watchpoints": [
+        "Tes émotions fortes peuvent submerger ton partenaire",
+        "Tu peux chercher l'intensité comme une façon de tester l'attachement",
+        "Les hauts et les bas peuvent épuiser l'autre",
+        "Apprends à apprécier le calme sans l'interpréter comme un désamour"
+      ],
+      "typical_couple_dynamic": "Avec un partenaire builder, tu trouves une ancre. Avec un protector, tu te sens porté. Avec un avoidant, tu peux vivre un cycle épuisant de poursuite et fuite. Avec un autre adventurer anxieux, attention à l'intensité destructrice.",
+      "growth_path": "La régulation de l'intensité. Apprendre à distinguer émotion vraie et besoin de stimulation. Vivre la passion comme une couleur parmi d'autres, pas l'unique mode."
+    },
+    {
+      "id": "anxious_fusional",
+      "name": "Le Fusionnel Anxieux",
+      "tagline": "Tout, ensemble, pour ne pas être seul",
+      "signature_quote": "Sans toi, je flotte.",
+      "population_pct": 4,
+      "compatibility_top_3": [
+        "secure_fusional",
+        "secure_giver",
+        "secure_protector"
+      ],
+      "compatibility_difficult": [
+        "avoidant_independent",
+        "avoidant_adventurer"
+      ],
+      "icon": "two_hands_clasped",
+      "color_primary": "#D17AA5",
+      "strengths": [
+        "Tu investis le couple à 100%, c'est précieux",
+        "Tu sais créer une intimité profonde, sans demi-mesure",
+        "Tu rends ton partenaire essentiel à ta vie, il le sent",
+        "Tu n'as pas peur de la proximité, c'est ton terrain"
+      ],
+      "watchpoints": [
+        "Tu peux faire dépendre ton équilibre émotionnel de ton partenaire",
+        "Ton besoin de proximité peut étouffer un partenaire plus indépendant",
+        "L'isolement social du couple est un risque",
+        "Construis aussi des choses qui t'appartiennent à toi seule"
+      ],
+      "typical_couple_dynamic": "Avec un partenaire fusional sécure, vous formez un duo très intense. Avec un giver ou protector sécure, tu te sens en sécurité. Avec un independent ou avoidant, le cycle poursuite-fuite est presque inévitable.",
+      "growth_path": "L'autonomie émotionnelle. Construire un 'je' fort en parallèle du 'nous'. Apprendre à exister joyeusement quand ton partenaire prend de la distance."
+    },
+    {
+      "id": "anxious_independent",
+      "name": "L'Indépendant Anxieux",
+      "tagline": "Garder ses distances pour rester",
+      "signature_quote": "Aime-moi, mais ne me touche pas trop.",
+      "population_pct": 2,
+      "compatibility_top_3": [
+        "secure_giver",
+        "secure_protector",
+        "secure_builder"
+      ],
+      "compatibility_difficult": [
+        "anxious_fusional",
+        "avoidant_independent"
+      ],
+      "icon": "fence_open",
+      "color_primary": "#9B7BA8",
+      "strengths": [
+        "Tu apportes un équilibre rare entre besoin de l'autre et autonomie",
+        "Tu sais te protéger, ce qui te rend résilient",
+        "Tu n'envahis pas ton partenaire, qualité précieuse",
+        "Tu cultives une vie à toi en plus du couple"
+      ],
+      "watchpoints": [
+        "Profil paradoxal : tu as besoin de l'autre mais tu te protèges de lui",
+        "Tu peux envoyer des signaux contradictoires sans le vouloir",
+        "Ta distance peut être interprétée comme du désintérêt",
+        "Apprends à dire 'j'ai besoin de toi' explicitement"
+      ],
+      "typical_couple_dynamic": "Avec un partenaire sécure, il va apprendre à décoder tes besoins contradictoires. Avec un fusional, tes signaux contradictoires risquent de le faire souffrir. Avec un avoidant, vous risquez de ne jamais vraiment vous rencontrer.",
+      "growth_path": "La cohérence interne. Reconnaître que ton besoin d'indépendance protège souvent une peur du lien. Oser être plus claire dans tes demandes."
+    },
+    {
+      "id": "anxious_builder",
+      "name": "Le Bâtisseur Anxieux",
+      "tagline": "Construire pour ne pas perdre",
+      "signature_quote": "Tant que nous construisons, tu restes.",
+      "population_pct": 2,
+      "compatibility_top_3": [
+        "secure_builder",
+        "secure_giver",
+        "secure_protector"
+      ],
+      "compatibility_difficult": [
+        "avoidant_adventurer",
+        "disorganized_adventurer"
+      ],
+      "icon": "tree_grown",
+      "color_primary": "#B58655",
+      "strengths": [
+        "Tu sais construire patiemment, sans céder aux orages émotionnels",
+        "Ton engagement long terme rassure ton partenaire",
+        "Tu allies intensité émotionnelle et solidité, mélange rare",
+        "Tu rends la relation durable, malgré les peurs internes"
+      ],
+      "watchpoints": [
+        "Tu peux confondre construction et garantie contre l'abandon",
+        "Ta peur de perdre peut te pousser à idéaliser l'avenir",
+        "Apprends à profiter du présent sans toujours penser à demain",
+        "Le projet commun ne remplace pas l'intimité du moment"
+      ],
+      "typical_couple_dynamic": "Avec un partenaire sécure builder, vous formez une équipe solide qui te rassure. Avec un giver ou protector sécure, tu trouves un terrain stable. Avec un avoidant, ton besoin de construction peut être perçu comme une pression.",
+      "growth_path": "Vivre le présent. Apprendre que la sécurité ne se trouve pas dans les projets futurs mais dans la qualité de la connexion actuelle."
+    },
+    {
+      "id": "avoidant_giver",
+      "name": "Le Donneur Évitant",
+      "tagline": "Donner pour ne pas avoir à recevoir",
+      "signature_quote": "Je m'occupe de toi, n'attends pas plus.",
+      "population_pct": 3,
+      "compatibility_top_3": [
+        "secure_builder",
+        "secure_independent",
+        "anxious_protector"
+      ],
+      "compatibility_difficult": [
+        "anxious_fusional",
+        "anxious_giver"
+      ],
+      "icon": "hand_extended_close",
+      "color_primary": "#7B9080",
+      "strengths": [
+        "Tu donnes des actes concrets, qui parlent plus que les mots",
+        "Tu offres une fiabilité réelle, pas une intimité bruyante",
+        "Tu ne demandes pas grand-chose en retour, ton partenaire est libre",
+        "Tu sais montrer ton amour par les gestes"
+      ],
+      "watchpoints": [
+        "Tu peux donner pour éviter l'intimité émotionnelle profonde",
+        "Ton partenaire peut se sentir aimé matériellement mais pas vu émotionnellement",
+        "Apprends à dire 'je t'aime' avec des mots, pas seulement des actes",
+        "Le don peut être un mur déguisé"
+      ],
+      "typical_couple_dynamic": "Avec un partenaire sécure builder, il accueille ton don et compense l'absence émotionnelle. Avec un anxieux fusionnel, il va te demander de l'émotion verbale que tu n'arrives pas à donner. Avec un indépendant, vous formez un duo respectueux mais peut-être un peu froid.",
+      "growth_path": "L'expression verbale. Apprendre à dire l'amour, pas seulement à le faire. Découvrir que l'intimité émotionnelle ne vide pas, elle nourrit."
+    },
+    {
+      "id": "avoidant_protector",
+      "name": "Le Protecteur Évitant",
+      "tagline": "Protéger de loin, sans se mouiller",
+      "signature_quote": "Je veille, mais ne me demande pas trop.",
+      "population_pct": 4,
+      "compatibility_top_3": [
+        "secure_independent",
+        "secure_builder",
+        "anxious_protector"
+      ],
+      "compatibility_difficult": [
+        "anxious_fusional",
+        "anxious_giver"
+      ],
+      "icon": "shield_distance",
+      "color_primary": "#6B7E70",
+      "strengths": [
+        "Tu portes le couple solidement, sans drama",
+        "Ta présence est rassurante, même si discrète",
+        "Tu protèges sans étouffer, ce qui est une qualité rare",
+        "Tu apportes une stabilité émotionnelle dans la durée"
+      ],
+      "watchpoints": [
+        "Ta protection peut être un évitement de l'intimité profonde",
+        "Ton partenaire peut se sentir aimé mais pas connu intimement",
+        "Apprends à te montrer vulnérable, à demander aussi",
+        "Une protection sans intimité crée un mur élégant mais réel"
+      ],
+      "typical_couple_dynamic": "Avec un partenaire sécure indépendant, vous formez un couple solide qui se respecte. Avec un anxieux, ta distance émotionnelle va lui faire mal alors même que tu la sens comme un don de liberté. Avec un fusional, vous allez vous heurter.",
+      "growth_path": "La vulnérabilité partagée. Découvrir que se montrer fragile renforce le lien, pas l'inverse. Demander aussi, pas seulement donner."
+    },
+    {
+      "id": "avoidant_adventurer",
+      "name": "L'Aventurier Évitant",
+      "tagline": "Fuir dans le mouvement",
+      "signature_quote": "Ne me prends pas en otage du quotidien.",
+      "population_pct": 5,
+      "compatibility_top_3": [
+        "secure_independent",
+        "secure_adventurer",
+        "secure_builder"
+      ],
+      "compatibility_difficult": [
+        "anxious_fusional",
+        "anxious_giver"
+      ],
+      "icon": "running_figure",
+      "color_primary": "#9B826A",
+      "strengths": [
+        "Tu apportes du souffle, de la nouveauté, du jeu",
+        "Tu ne pèses pas sur ton partenaire, tu le laisses libre",
+        "Tu sais rendre la vie excitante et imprévisible",
+        "Tu fuis l'ennui mieux que personne"
+      ],
+      "watchpoints": [
+        "Tu peux confondre besoin de mouvement et fuite de l'intimité",
+        "L'aventure peut être une stratégie pour ne jamais se poser",
+        "Ton partenaire peut se sentir comme un compagnon de voyage, pas un foyer",
+        "Apprends à apprécier la profondeur d'un même lieu, d'une même conversation"
+      ],
+      "typical_couple_dynamic": "Avec un partenaire sécure adventurer ou independent, vous formez un duo libre et stimulant. Avec un anxieux fusionnel, c'est un cycle de poursuite-fuite épuisant. Avec un builder, vous pouvez vous équilibrer si tu acceptes son ancrage.",
+      "growth_path": "L'ancrage choisi. Découvrir qu'on peut être libre tout en s'engageant profondément. La routine n'est pas l'ennemi, l'absence de présence l'est."
+    },
+    {
+      "id": "avoidant_fusional",
+      "name": "Le Fusionnel Évitant",
+      "tagline": "Fusion contrôlée, à mes conditions",
+      "signature_quote": "Proche, mais pas trop, pas tout le temps.",
+      "population_pct": 2,
+      "compatibility_top_3": [
+        "secure_independent",
+        "secure_builder",
+        "secure_fusional"
+      ],
+      "compatibility_difficult": [
+        "anxious_fusional",
+        "anxious_giver"
+      ],
+      "icon": "two_hearts_partial",
+      "color_primary": "#A88795",
+      "strengths": [
+        "Tu sais créer des moments d'intimité intense, choisis",
+        "Tu apportes une profondeur quand tu es vraiment là",
+        "Tu n'es pas dans la fusion permanente, ce qui peut être sain",
+        "Tu donnes du prix aux moments partagés"
+      ],
+      "watchpoints": [
+        "Profil paradoxal : tu veux la proximité mais tu la rationnes",
+        "Ton partenaire peut ne pas comprendre tes alternances proximité/distance",
+        "Tu peux être chaude puis froide sans signal clair",
+        "Travaille sur la cohérence de tes signaux"
+      ],
+      "typical_couple_dynamic": "Avec un partenaire sécure indépendant, il décode tes alternances avec patience. Avec un fusionnel anxieux, tes signaux contradictoires vont l'angoisser. Avec un builder, il va construire malgré tes oscillations.",
+      "growth_path": "La clarté des signaux. Apprendre à dire 'là je veux qu'on soit proches' et 'là j'ai besoin d'air' explicitement, pas seulement comportementalement."
+    },
+    {
+      "id": "avoidant_independent",
+      "name": "L'Indépendant Évitant",
+      "tagline": "Liberté avant tout",
+      "signature_quote": "Je t'aime, et je tiens à ne pas avoir à le dire trop souvent.",
+      "population_pct": 5,
+      "compatibility_top_3": [
+        "secure_independent",
+        "secure_builder",
+        "avoidant_independent"
+      ],
+      "compatibility_difficult": [
+        "anxious_fusional",
+        "anxious_giver"
+      ],
+      "icon": "lone_tree",
+      "color_primary": "#5C7081",
+      "strengths": [
+        "Tu n'étouffes jamais ton partenaire, c'est précieux",
+        "Tu apportes une autonomie réelle qui peut être inspirante",
+        "Tu ne fais pas de chantage affectif, tu es droite",
+        "Tu n'as pas besoin de constants signes d'amour"
+      ],
+      "watchpoints": [
+        "Tu peux confondre indépendance et incapacité à l'attachement profond",
+        "Ton partenaire peut se sentir comme un colocataire d'amour",
+        "Apprends à dire et à montrer l'amour, même si ça te coûte",
+        "L'autonomie sans intimité, c'est de la solitude à deux"
+      ],
+      "typical_couple_dynamic": "Avec un autre indépendant sécure, vous formez un couple respectueux mais qui peut manquer de chaleur. Avec un anxieux fusionnel, vous vivez le cycle classique poursuite-fuite. Avec un builder sécure, il accepte ton mode de fonctionnement.",
+      "growth_path": "L'engagement émotionnel. Découvrir que se rendre vulnérable n'efface pas ton autonomie. L'intimité est un choix, pas une perte."
+    },
+    {
+      "id": "avoidant_builder",
+      "name": "Le Bâtisseur Évitant",
+      "tagline": "Construire sans s'engager émotionnellement",
+      "signature_quote": "Le projet est notre lien.",
+      "population_pct": 3,
+      "compatibility_top_3": [
+        "secure_builder",
+        "secure_independent",
+        "secure_giver"
+      ],
+      "compatibility_difficult": [
+        "anxious_fusional",
+        "anxious_giver"
+      ],
+      "icon": "blueprint",
+      "color_primary": "#7E7466",
+      "strengths": [
+        "Tu sais construire dans la durée, sans drama",
+        "Ton engagement est dans les actes concrets, pas dans les mots",
+        "Tu apportes une stabilité à toute épreuve",
+        "Tu fais sentir à ton partenaire que vous formez quelque chose"
+      ],
+      "watchpoints": [
+        "Tu peux remplacer l'intimité émotionnelle par les projets communs",
+        "Ton partenaire peut se sentir aimé fonctionnellement mais pas profondément",
+        "Construire devient un mur élégant contre la vulnérabilité",
+        "Le projet ne remplace pas la présence émotionnelle"
+      ],
+      "typical_couple_dynamic": "Avec un partenaire sécure builder, vous formez un projet de vie solide. Avec un anxieux, il va te demander une intimité émotionnelle que tu peines à donner. Avec un autre avoidant, vous formez une équipe efficace mais peut-être tiède.",
+      "growth_path": "L'intimité du présent. Découvrir que la qualité d'une conversation vaut plus qu'un nouveau projet. Investir dans l'émotion autant que dans la construction."
+    },
+    {
+      "id": "disorganized_giver",
+      "name": "Le Donneur Désorganisé",
+      "tagline": "Donner et se reprendre",
+      "signature_quote": "Je te donne tout, et soudain je disparais.",
+      "population_pct": 1.5,
+      "compatibility_top_3": [
+        "secure_protector",
+        "secure_builder",
+        "secure_giver"
+      ],
+      "compatibility_difficult": [
+        "disorganized_adventurer",
+        "anxious_fusional"
+      ],
+      "icon": "hand_pulling_back",
+      "color_primary": "#A57580",
+      "strengths": [
+        "Tu sais donner intensément, avec une vraie générosité",
+        "Tu portes des blessures profondes mais tu n'abandonnes pas",
+        "Tu ressens fort, ton partenaire ne s'ennuie pas",
+        "Tu as une intensité émotionnelle qui peut être très belle"
+      ],
+      "watchpoints": [
+        "Tes alternances don/retrait peuvent désorienter ton partenaire",
+        "Tu peux donner puis devenir distante sans signal clair",
+        "Tu portes probablement des blessures d'enfance qui méritent attention",
+        "Travailler avec un thérapeute peut t'aider énormément"
+      ],
+      "typical_couple_dynamic": "Avec un partenaire sécure très stable, tu peux te réparer progressivement. Avec un autre désorganisé, vous risquez le chaos émotionnel mutuel. Avec un anxieux, vos peurs s'amplifient.",
+      "growth_path": "L'intégration. Comprendre que tes alternances viennent souvent de blessures anciennes. La cohérence se construit, avec un soutien thérapeutique idéalement."
+    },
+    {
+      "id": "disorganized_protector",
+      "name": "Le Protecteur Désorganisé",
+      "tagline": "Protéger l'autre, se perdre soi",
+      "signature_quote": "Je veille sur toi, sauve-moi parfois.",
+      "population_pct": 1,
+      "compatibility_top_3": [
+        "secure_giver",
+        "secure_builder",
+        "secure_protector"
+      ],
+      "compatibility_difficult": [
+        "disorganized_adventurer",
+        "avoidant_independent"
+      ],
+      "icon": "broken_shield",
+      "color_primary": "#A06A6A",
+      "strengths": [
+        "Tu portes ton partenaire avec une intensité touchante",
+        "Tu sais te montrer là, malgré tes propres tempêtes",
+        "Tu protèges l'autre alors même que tu aurais besoin d'être protégée",
+        "Ta capacité d'amour est réelle, même si confuse"
+      ],
+      "watchpoints": [
+        "Tu peux te sur-investir dans la protection au point de t'épuiser",
+        "Tes propres besoins sont souvent cachés derrière ce don aux autres",
+        "Apprends à demander de l'aide, à accepter d'être protégée à ton tour",
+        "Un travail thérapeutique peut être très libérateur"
+      ],
+      "typical_couple_dynamic": "Avec un partenaire sécure, il peut t'aider à te réparer en t'offrant ce que tu donnes aux autres. Avec un autre désorganisé, l'intensité émotionnelle peut être destructrice. Avec un fusional, vous pouvez créer une bulle parfois pesante.",
+      "growth_path": "S'autoriser à être aidée. Reconnaître que tu mérites aussi d'être protégée. Le don sans réciprocité épuise."
+    },
+    {
+      "id": "disorganized_adventurer",
+      "name": "L'Aventurier Désorganisé",
+      "tagline": "Intensité et fuite",
+      "signature_quote": "Tout, fort, maintenant, et puis je m'en vais.",
+      "population_pct": 1,
+      "compatibility_top_3": [
+        "secure_builder",
+        "secure_protector",
+        "secure_independent"
+      ],
+      "compatibility_difficult": [
+        "avoidant_independent",
+        "anxious_fusional"
+      ],
+      "icon": "storm_lightning",
+      "color_primary": "#C2664E",
+      "strengths": [
+        "Tu vis intensément, tu offres des moments rares",
+        "Ta passion peut être très belle, très vraie",
+        "Tu ne te contentes pas de la tiédeur, c'est une qualité",
+        "Tu sens fort et tu fais ressentir fort"
+      ],
+      "watchpoints": [
+        "Le profil le plus volatil et exigeant pour le partenaire",
+        "Les pics d'intensité peuvent être suivis de chutes brutales",
+        "L'auto-sabotage de la relation est un risque réel",
+        "Un travail thérapeutique est presque indispensable"
+      ],
+      "typical_couple_dynamic": "Avec un partenaire très sécure et patient, tu peux progressivement te stabiliser. Avec un autre désorganisé, l'orage est garanti. Avec un anxieux, vous nourrissez vos peurs mutuelles. Avec un avoidant, vous vous fuyez et vous rattrapez.",
+      "growth_path": "La stabilité émotionnelle. Identifier les déclencheurs de tes alternances. Un accompagnement professionnel facilite énormément le chemin."
+    },
+    {
+      "id": "disorganized_fusional",
+      "name": "Le Fusionnel Désorganisé",
+      "tagline": "Tout, et puis plus rien",
+      "signature_quote": "Reste avec moi, va-t'en, reviens.",
+      "population_pct": 1,
+      "compatibility_top_3": [
+        "secure_protector",
+        "secure_builder",
+        "secure_giver"
+      ],
+      "compatibility_difficult": [
+        "disorganized_adventurer",
+        "avoidant_independent"
+      ],
+      "icon": "tide_in_out",
+      "color_primary": "#B3729A",
+      "strengths": [
+        "Tu sais créer une intimité totale quand tu es dans le bon moment",
+        "Tu ressens l'autre intensément, tu offres une vraie présence",
+        "Tu ne te protèges pas, ce qui peut être très touchant",
+        "Tu portes une capacité d'amour réelle, malgré la confusion"
+      ],
+      "watchpoints": [
+        "Tes alternances entre fusion totale et retrait peuvent désespérer ton partenaire",
+        "Tu peux passer de l'idéalisation à la dévalorisation en quelques jours",
+        "Le risque de dynamiques toxiques est réel",
+        "Un soutien thérapeutique régulier est presque essentiel"
+      ],
+      "typical_couple_dynamic": "Avec un partenaire sécure très patient, tu peux trouver une stabilité progressive. Avec un autre désorganisé, l'instabilité s'auto-alimente. Avec un fusionnel anxieux, vous vous engloutissez mutuellement.",
+      "growth_path": "L'intégration émotionnelle. Travailler les blessures qui causent les alternances. Le chemin est long mais possible avec un bon accompagnement."
+    },
+    {
+      "id": "disorganized_independent",
+      "name": "L'Indépendant Désorganisé",
+      "tagline": "Je veux et je ne veux pas",
+      "signature_quote": "Approche-toi pour que je m'enfuie, pars pour que je te rappelle.",
+      "population_pct": 1,
+      "compatibility_top_3": [
+        "secure_independent",
+        "secure_builder",
+        "secure_protector"
+      ],
+      "compatibility_difficult": [
+        "anxious_fusional",
+        "disorganized_adventurer"
+      ],
+      "icon": "path_split",
+      "color_primary": "#7D6B85",
+      "strengths": [
+        "Tu as une vraie autonomie, même au milieu de tes tempêtes",
+        "Tu n'es pas dans la fusion étouffante, ce qui peut sécuriser",
+        "Tu sais te débrouiller seule, qualité réelle",
+        "Tu portes une intensité qui rend la relation jamais banale"
+      ],
+      "watchpoints": [
+        "Tes signaux sont les plus contradictoires de tous les profils",
+        "Tu peux pousser ton partenaire à l'épuisement par tes oscillations",
+        "L'auto-sabotage de la relation est un mécanisme bien installé",
+        "Un travail thérapeutique est une vraie aide pour clarifier"
+      ],
+      "typical_couple_dynamic": "Avec un partenaire sécure très patient et stable, tu peux progressivement te calmer. Avec un anxieux fusionnel, vos peurs amplifient vos comportements. Avec un autre désorganisé, vous vivez en montagnes russes.",
+      "growth_path": "La cohérence interne. Reconnaître les déclencheurs qui te font basculer entre rapprochement et fuite. L'aide professionnelle accélère vraiment le travail."
+    },
+    {
+      "id": "disorganized_builder",
+      "name": "Le Bâtisseur Désorganisé",
+      "tagline": "Construire et démolir",
+      "signature_quote": "Engageons-nous, et puis on verra demain.",
+      "population_pct": 0.5,
+      "compatibility_top_3": [
+        "secure_builder",
+        "secure_protector",
+        "secure_giver"
+      ],
+      "compatibility_difficult": [
+        "disorganized_adventurer",
+        "anxious_adventurer"
+      ],
+      "icon": "house_partially_built",
+      "color_primary": "#8C7855",
+      "strengths": [
+        "Tu cherches la stabilité malgré ta tempête intérieure",
+        "Quand tu construis, tu construis vraiment",
+        "Ta volonté de durer est réelle, même si chahutée",
+        "Tu apportes une capacité à faire ce qui est difficile"
+      ],
+      "watchpoints": [
+        "Tu peux investir massivement puis tout remettre en cause sans signal annonciateur",
+        "Tes décisions impulsives peuvent ébranler les fondations du couple",
+        "Le projet commun peut être à la fois ancrage et menace pour toi",
+        "Un soutien thérapeutique stabilise vraiment cette dynamique"
+      ],
+      "typical_couple_dynamic": "Avec un partenaire sécure builder qui tient bon, vous pouvez progressivement créer une vraie stabilité. Avec un aventurier ou autre désorganisé, l'instabilité est cumulée.",
+      "growth_path": "La consolidation. Apprendre à honorer les engagements pris, même quand tu doutes. Le doute fait partie du chemin, l'action de remise en cause systématique le sabote."
+    }
+  ],
+  "compatibility_matrix_summary": {
+    "description": "Vue d'ensemble des compatibilités entre les 24 profils",
+    "best_pairings_universal": [
+      "secure_builder + secure_giver = couple solide, équilibré, durable",
+      "secure_protector + secure_fusional = couple chaleureux, sécurisant",
+      "secure_independent + secure_adventurer = couple dynamique, respectueux",
+      "secure_builder + anxious_builder = stabilité qui apaise l'anxiété progressivement"
+    ],
+    "difficult_pairings_universal": [
+      "anxious_fusional + avoidant_independent = cycle poursuite-fuite classique",
+      "disorganized + disorganized = orage permanent",
+      "anxious_anxious = épuisement mutuel par sur-investissement",
+      "avoidant_avoidant = solitude à deux, manque de chaleur"
+    ],
+    "compatibility_logic": "Sécure + n'importe quoi = travaillable. Insecure + insecure = demande beaucoup de travail. Le pattern relationnel module la dynamique mais l'attachement détermine la base.",
+    "integrity_note": "Toutes les références de compatibilité (compatibility_top_3 et compatibility_difficult) pointent vers des id de profils existants dans profiles_24. Aucune combinaison du type attachement_attachement (ex disorganized_disorganized) n'est valide : un id est toujours attachement_pattern. Claude Code doit valider que chaque lien de portrait pointe vers un id existant pour éviter les 404, et idéalement rendre non cliquable ou masquer tout lien dont l'id n'existe pas."
+  }
+}

@@ -1,0 +1,808 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MyRelation · Accueil — variante 3 (cockpit bento)</title>
+  <meta name="theme-color" content="#FFF8F0" />
+  <link rel="icon" type="image/png" href="logo.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: { DEFAULT: '#E63E5C', light: '#F08399', deep: '#C42D49', soft: '#FFEEF1' },
+            warm: { DEFAULT: '#FFF8F0', dark: '#F3ECE4', darker: '#EBDFD0' },
+            ink: { DEFAULT: '#2A2A2A', soft: '#5A5A5A', mute: '#8A8A8A' },
+            sage: '#1D9E75', violet: '#7F77DD', coral: '#E68D6B',
+          },
+          fontFamily: { sans: ['Roboto', 'ui-sans-serif', 'system-ui', 'sans-serif'] },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    :root {
+      --brand-accent: #E63E5C;
+      --brand-accent-light: #F08399;
+      --brand-accent-deep: #C42D49;
+      --bg-warm: #FFF8F0;
+      --bg-warm-darker: #F3ECE4;
+      --text-primary: #2A2A2A;
+      --text-secondary: #5A5A5A;
+      --green-validation: #1D9E75;
+      --violet-soft: #7F77DD;
+      --coral-soft: #E68D6B;
+    }
+    body {
+      font-family: 'Roboto', ui-sans-serif, system-ui, sans-serif;
+      color: var(--text-primary);
+      background: var(--bg-warm);
+      -webkit-font-smoothing: antialiased;
+    }
+    h1, h2, h3, h4 { letter-spacing: -0.025em; font-weight: 700; }
+
+    /* Rail (compact left) */
+    .rail {
+      width: 78px;
+      background: #fff;
+      border-right: 1px solid rgba(42,42,42,0.06);
+      min-height: 100vh;
+    }
+    .rail-item {
+      width: 52px; height: 52px;
+      border-radius: 16px;
+      display: flex; align-items: center; justify-content: center;
+      color: var(--text-secondary);
+      cursor: pointer; position: relative;
+      transition: background .2s, color .2s;
+    }
+    .rail-item:hover { background: #FBF3EC; color: var(--text-primary); }
+    .rail-item.active {
+      background: var(--brand-accent); color: #fff;
+      box-shadow: 0 10px 22px -10px rgba(230,62,92,0.5);
+    }
+    .rail-item .tip {
+      position: absolute; left: calc(100% + 8px);
+      top: 50%; transform: translateY(-50%);
+      background: #2A2A2A; color: #fff;
+      padding: 6px 12px; border-radius: 8px;
+      font-size: 11.5px; font-weight: 500; white-space: nowrap;
+      opacity: 0; pointer-events: none; transition: opacity .2s;
+      z-index: 50;
+    }
+    .rail-item:hover .tip { opacity: 1; }
+    .rail-item.soon { color: #BDBDBD; }
+    .rail-item.soon::after {
+      content: ""; position: absolute; top: 6px; right: 6px;
+      width: 8px; height: 8px; border-radius: 50%;
+      background: #E68D6B; border: 2px solid #fff;
+    }
+
+    /* Bento cards */
+    .bento {
+      background: #fff;
+      border-radius: 24px;
+      border: 1px solid rgba(42,42,42,0.06);
+      box-shadow: 0 14px 36px -22px rgba(42,42,42,0.18);
+      padding: 22px;
+      position: relative;
+      overflow: hidden;
+    }
+    .bento-dark {
+      background: linear-gradient(150deg, #2A2A2A 0%, #3a2d35 55%, #4a2530 100%);
+      color: #fff;
+      border: 1px solid rgba(255,255,255,0.06);
+    }
+    .bento-dark::before {
+      content: ""; position: absolute; top: -40%; right: -10%;
+      width: 320px; height: 320px;
+      background: radial-gradient(circle, rgba(230,62,92,0.35), transparent 65%);
+      filter: blur(20px); pointer-events: none;
+    }
+    .bento-dark > * { position: relative; z-index: 1; }
+    .bento-brand {
+      background: linear-gradient(150deg, #F08399 0%, #E63E5C 70%, #C42D49 100%);
+      color: #fff;
+      border: 1px solid rgba(255,255,255,0.10);
+    }
+    .bento-warm {
+      background: linear-gradient(170deg, #FFF6F1 0%, #fff 100%);
+      border: 1px solid rgba(230,62,92,0.10);
+    }
+
+    .bento-label {
+      font-size: 10.5px; font-weight: 700;
+      letter-spacing: 0.16em; text-transform: uppercase;
+      color: var(--text-secondary);
+    }
+    .bento-label.on-dark { color: rgba(255,255,255,0.7); }
+
+    /* Avatars */
+    .avatar {
+      width: 36px; height: 36px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      color: #fff; font-weight: 700; font-size: 13px;
+      border: 2px solid #fff;
+    }
+    .avatar-a { background: linear-gradient(135deg, #F08399, #E63E5C); }
+    .avatar-b { background: linear-gradient(135deg, #7F77DD, #5C53C8); }
+    .avatar-pair { display: inline-flex; }
+    .avatar-pair .avatar + .avatar { margin-left: -10px; }
+
+    /* Buttons */
+    .btn-primary {
+      display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+      background: var(--brand-accent); color: #fff;
+      padding: 14px 24px; border-radius: 999px;
+      font-weight: 600; font-size: 14.5px;
+      box-shadow: 0 14px 32px -12px rgba(230,62,92,0.55);
+      transition: background .2s, transform .2s;
+    }
+    .btn-primary:hover { background: var(--brand-accent-deep); transform: translateY(-1px); }
+    .btn-light {
+      display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+      background: #fff; color: var(--brand-accent);
+      padding: 14px 24px; border-radius: 999px;
+      font-weight: 600; font-size: 14.5px;
+    }
+    .btn-ghost {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 9px 14px; border-radius: 999px;
+      font-size: 12.5px; font-weight: 500;
+      color: var(--text-primary);
+      border: 1px solid rgba(42,42,42,0.10);
+      background: #fff;
+      transition: border-color .2s, color .2s;
+    }
+    .btn-ghost:hover { border-color: var(--brand-accent); color: var(--brand-accent); }
+    .btn-ghost.on-dark {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.15);
+      color: #fff;
+    }
+
+    /* Mood mini */
+    .mood-mini {
+      flex: 1; padding: 12px 4px;
+      border-radius: 14px; background: #fff;
+      border: 1.5px solid rgba(42,42,42,0.08);
+      display: flex; flex-direction: column; align-items: center; gap: 4px;
+      font-size: 10.5px; color: var(--text-secondary); font-weight: 500;
+      cursor: pointer; transition: all .2s;
+    }
+    .mood-mini:hover { border-color: var(--brand-accent); transform: translateY(-2px); }
+    .mood-mini .emo { font-size: 20px; line-height: 1; }
+    .mood-mini.active { background: var(--brand-accent); color: #fff; border-color: var(--brand-accent); }
+
+    /* Module bento (inside grid) */
+    .modlet {
+      background: #fff;
+      border-radius: 16px;
+      border: 1px solid rgba(42,42,42,0.06);
+      padding: 14px;
+      display: flex; flex-direction: column; gap: 10px;
+      cursor: pointer;
+      transition: transform .2s, box-shadow .2s, border-color .2s;
+      position: relative;
+    }
+    .modlet:hover { transform: translateY(-2px); border-color: rgba(230,62,92,0.18); box-shadow: 0 10px 24px -12px rgba(42,42,42,0.16); }
+    .modlet.coming {
+      opacity: 0.55;
+      background: #FBF7F2;
+      border-style: dashed;
+      cursor: not-allowed;
+    }
+    .modlet.coming:hover { transform: none; box-shadow: none; border-color: rgba(42,42,42,0.06); }
+    .modlet-icon {
+      width: 36px; height: 36px; border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .modlet-title { font-size: 13.5px; font-weight: 700; line-height: 1.2; }
+    .modlet-meta { font-size: 11px; color: var(--text-secondary); }
+    .pill-soon {
+      position: absolute; top: 10px; right: 10px;
+      font-size: 9.5px; font-weight: 600;
+      padding: 2px 8px; border-radius: 999px;
+      background: #F3ECE4; color: var(--text-secondary);
+    }
+
+    /* Dim bar */
+    .dim-row {
+      display: flex; align-items: center; gap: 10px;
+      padding: 10px 0;
+    }
+    .dim-row + .dim-row { border-top: 1px solid rgba(42,42,42,0.06); }
+    .dim-row-name {
+      flex: 1; font-size: 12.5px; font-weight: 600;
+    }
+    .dim-row-track {
+      width: 130px; height: 6px;
+      background: rgba(42,42,42,0.07); border-radius: 999px; overflow: hidden;
+    }
+    .dim-row-fill {
+      height: 100%; border-radius: 999px;
+      background: linear-gradient(90deg, #F08399, #E63E5C);
+    }
+    .dim-row-val { font-size: 12px; font-weight: 700; width: 28px; text-align: right; }
+
+    /* Streak heatmap */
+    .streak-grid {
+      display: grid; grid-template-columns: repeat(15, 1fr); gap: 4px;
+    }
+    .streak-cell {
+      aspect-ratio: 1; border-radius: 4px;
+      background: rgba(42,42,42,0.06);
+    }
+    .streak-cell.l1 { background: #FFD9DF; }
+    .streak-cell.l2 { background: #F8AAB7; }
+    .streak-cell.l3 { background: #F08399; }
+    .streak-cell.l4 { background: #E63E5C; }
+    .streak-cell.today { background: #E63E5C; box-shadow: 0 0 0 2px #fff, 0 0 0 4px #E63E5C; }
+
+    /* Days strip */
+    .day-mini {
+      width: 30px; height: 30px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 10.5px; font-weight: 700;
+      color: rgba(255,255,255,0.5);
+      background: rgba(255,255,255,0.08);
+    }
+    .day-mini.done { background: rgba(255,255,255,0.95); color: var(--brand-accent); }
+    .day-mini.today { background: var(--brand-accent); color: #fff; border: 2px solid #fff; }
+
+    .topbar-search {
+      background: #fff; border: 1px solid rgba(42,42,42,0.08);
+      border-radius: 12px;
+      padding: 9px 14px 9px 38px;
+      font-size: 13.5px; width: 360px;
+      color: var(--text-primary);
+    }
+    .topbar-search:focus { outline: none; border-color: var(--brand-accent); box-shadow: 0 0 0 3px rgba(230,62,92,0.12); }
+
+    .ticker {
+      display: flex; align-items: center; gap: 14px;
+      background: #fff; border: 1px solid rgba(42,42,42,0.06);
+      border-radius: 999px;
+      padding: 8px 14px;
+      font-size: 12px; color: var(--text-secondary);
+    }
+    .ticker .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--brand-accent); }
+  </style>
+</head>
+
+<body>
+
+<div class="flex min-h-screen">
+
+  <!-- COMPACT RAIL -->
+  <aside class="rail flex flex-col items-center py-5 gap-3 sticky top-0 h-screen">
+    <a href="/" class="w-11 h-11 rounded-2xl flex items-center justify-center mb-3" style="background: linear-gradient(135deg, #E63E5C 0%, #C42D49 100%); box-shadow: 0 4px 12px -4px rgba(230,62,92,0.45);">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+        <path d="M12 21s-7-4.6-7-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 7 3.5C19 16.4 12 21 12 21Z" fill="#fff"/>
+      </svg>
+    </a>
+
+    <div class="rail-item active">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12l2-2 7-7 7 7 2 2"/><path d="M5 10v10h14V10"/></svg>
+      <span class="tip">Accueil</span>
+    </div>
+    <div class="rail-item">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+      <span class="tip">Session du jour</span>
+    </div>
+    <div class="rail-item">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h4l3-9 4 18 3-9h4"/></svg>
+      <span class="tip">7 dimensions</span>
+    </div>
+    <div class="rail-item">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.6a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.07a5.5 5.5 0 0 0-7.78 7.78l9 9 9-9a5.5 5.5 0 0 0 0-7.78z"/></svg>
+      <span class="tip">Espace couple</span>
+    </div>
+    <div class="rail-item">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="12" r="3"/><circle cx="15" cy="12" r="3"/></svg>
+      <span class="tip">Jeux à deux</span>
+    </div>
+    <div class="rail-item">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M9 9h6v6H9z"/></svg>
+      <span class="tip">Bilans</span>
+    </div>
+    <div class="rail-item">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      <span class="tip">Idées de date</span>
+    </div>
+    <div class="rail-item">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9V5a3 3 0 0 0-6 0v4"/><rect x="3" y="9" width="18" height="12" rx="2"/></svg>
+      <span class="tip">Boîte à outils conflit</span>
+    </div>
+
+    <div class="w-8 h-px bg-black/10 my-2"></div>
+
+    <div class="rail-item soon">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M12 3v18"/></svg>
+      <span class="tip">Parcours · Bientôt</span>
+    </div>
+    <div class="rail-item soon">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 11h.01M12 11h.01M16 11h.01M8 15h8"/></svg>
+      <span class="tip">Coach IA · Bientôt</span>
+    </div>
+
+    <div class="mt-auto flex flex-col items-center gap-3">
+      <div class="rail-item">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33"/></svg>
+        <span class="tip">Réglages</span>
+      </div>
+      <div class="avatar-pair"><div class="avatar avatar-a" style="width:32px;height:32px;font-size:11px;">L</div><div class="avatar avatar-b" style="width:32px;height:32px;font-size:11px;">T</div></div>
+    </div>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="flex-1 min-w-0">
+
+    <!-- Topbar -->
+    <div class="h-16 px-7 flex items-center justify-between border-b border-black/5 bg-warm/80 backdrop-blur sticky top-0 z-30">
+      <div class="flex items-center gap-3">
+        <div class="relative">
+          <svg class="absolute left-3 top-1/2 -translate-y-1/2 text-ink-mute" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+          <input class="topbar-search" placeholder="Trouver un exercice, une fiche, un jeu…" />
+        </div>
+        <div class="ticker hidden md:flex">
+          <span class="dot"></span>
+          <span><b class="text-ink">Saviez-vous ?</b> Les couples qui se posent 3 questions par semaine progressent +28% en 6 mois (Gottman, 2019).</span>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <button class="btn-ghost">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5v14"/></svg>
+          Nouvelle activité
+        </button>
+        <button class="relative w-10 h-10 rounded-full bg-white border border-black/5 flex items-center justify-center hover:border-brand transition-colors">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2A2A2A" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg>
+          <span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-brand"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Greeting -->
+    <div class="px-7 pt-7 pb-2 flex items-end justify-between flex-wrap gap-4 max-w-[1440px] mx-auto">
+      <div>
+        <div class="text-[12px] uppercase tracking-[0.14em] font-semibold text-ink-soft">Jeudi 21 mai · 18h12</div>
+        <h1 class="text-[32px] leading-tight mt-1">Bonsoir Laurène 💗</h1>
+      </div>
+      <div class="flex items-center gap-2">
+        <span class="px-3 py-1.5 rounded-full bg-white border border-black/5 text-[12px] font-medium flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-sage"></span> Thomas en ligne</span>
+        <span class="px-3 py-1.5 rounded-full bg-brand-soft text-brand text-[12px] font-semibold flex items-center gap-2">🔥 Série 14 jours</span>
+        <span class="px-3 py-1.5 rounded-full bg-white border border-black/5 text-[12px] font-medium">Niveau couple · 3,4/5</span>
+      </div>
+    </div>
+
+    <!-- BENTO GRID -->
+    <div class="px-7 pb-10 max-w-[1440px] mx-auto">
+
+      <!-- ROW 1 -->
+      <div class="grid grid-cols-12 gap-4 mb-4">
+
+        <!-- A. Hero session (large dark) -->
+        <div class="col-span-12 lg:col-span-6 bento bento-dark flex flex-col" style="min-height: 290px;">
+          <div class="flex items-center justify-between">
+            <span class="bento-label on-dark">Session du jour · 4 min</span>
+            <span class="px-2.5 py-1 rounded-full bg-white/10 text-[11px] font-semibold">Communication · Niv. 2</span>
+          </div>
+          <h2 class="text-[28px] leading-[1.1] mt-3 max-w-md">Apprendre à écouter sans interrompre</h2>
+          <p class="text-[13.5px] text-white/70 mt-2 max-w-md leading-relaxed">
+            Un exercice tout doux : Thomas parle 90 sec, vous reformulez. Puis on inverse. C'est tout.
+          </p>
+
+          <div class="flex items-center gap-1.5 mt-5">
+            <span class="day-mini done">L</span>
+            <span class="day-mini done">M</span>
+            <span class="day-mini done">M</span>
+            <span class="day-mini today">J</span>
+            <span class="day-mini">V</span>
+            <span class="day-mini">S</span>
+            <span class="day-mini">D</span>
+            <span class="text-[12px] text-white/60 ml-3">3<sup>e</sup> session sur 5</span>
+          </div>
+
+          <div class="flex items-center gap-3 mt-auto pt-6">
+            <button class="btn-light">
+              Commencer la session
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </button>
+            <button class="btn-ghost on-dark">Reporter</button>
+          </div>
+        </div>
+
+        <!-- B. Météo (brand colored) -->
+        <div class="col-span-12 md:col-span-6 lg:col-span-3 bento bento-brand flex flex-col" style="min-height: 290px;">
+          <span class="bento-label on-dark">Météo du couple</span>
+          <div class="mt-2 text-[20px] font-bold leading-tight">Comment ça va à deux<br/>aujourd'hui ?</div>
+
+          <div class="grid grid-cols-3 gap-2 mt-5">
+            <button class="mood-mini"><span class="emo">🌤️</span><span>Douce</span></button>
+            <button class="mood-mini active"><span class="emo">💗</span><span style="color:#fff;">Connectés</span></button>
+            <button class="mood-mini"><span class="emo">😊</span><span>Bien</span></button>
+            <button class="mood-mini"><span class="emo">😐</span><span>Neutre</span></button>
+            <button class="mood-mini"><span class="emo">😔</span><span>Triste</span></button>
+            <button class="mood-mini"><span class="emo">⛈️</span><span>Tendu</span></button>
+          </div>
+
+          <div class="mt-auto pt-4 text-[12px] text-white/85">
+            Thomas a coché 😊 à 17h42
+          </div>
+        </div>
+
+        <!-- C. Streak heatmap -->
+        <div class="col-span-12 md:col-span-6 lg:col-span-3 bento flex flex-col" style="min-height: 290px;">
+          <div class="flex items-center justify-between">
+            <span class="bento-label">Votre série</span>
+            <span class="text-[10.5px] font-semibold text-sage">+3 vs avril</span>
+          </div>
+          <div class="text-[36px] font-extrabold text-brand mt-2 leading-none">14 <span class="text-[14px] text-ink-soft font-medium">jours</span></div>
+          <div class="text-[12px] text-ink-soft">Sans interruption ✨</div>
+
+          <div class="mt-5 streak-grid">
+            <!-- 45 cells (3 weeks-ish viz) -->
+            <div class="streak-cell l2"></div><div class="streak-cell l3"></div><div class="streak-cell l1"></div><div class="streak-cell l3"></div><div class="streak-cell l4"></div>
+            <div class="streak-cell l2"></div><div class="streak-cell l4"></div><div class="streak-cell l3"></div><div class="streak-cell l4"></div><div class="streak-cell l4"></div>
+            <div class="streak-cell l3"></div><div class="streak-cell l4"></div><div class="streak-cell l4"></div><div class="streak-cell l4"></div><div class="streak-cell l4"></div>
+            <div class="streak-cell l2"></div><div class="streak-cell l3"></div><div class="streak-cell l4"></div><div class="streak-cell l4"></div><div class="streak-cell l4"></div>
+            <div class="streak-cell l4"></div><div class="streak-cell l4"></div><div class="streak-cell l4"></div><div class="streak-cell l4"></div><div class="streak-cell l4"></div>
+            <div class="streak-cell l4"></div><div class="streak-cell l4"></div><div class="streak-cell l4"></div><div class="streak-cell l4"></div><div class="streak-cell today"></div>
+          </div>
+
+          <div class="mt-auto pt-4 text-[11.5px] text-ink-soft">
+            Vous tenez ce rythme depuis le <b class="text-ink">7 mai</b>.
+          </div>
+        </div>
+      </div>
+
+      <!-- ROW 2 -->
+      <div class="grid grid-cols-12 gap-4 mb-4">
+
+        <!-- D. 7 dimensions -->
+        <div class="col-span-12 lg:col-span-5 bento">
+          <div class="flex items-center justify-between mb-1">
+            <span class="bento-label">Vos 7 dimensions</span>
+            <button class="text-[12px] text-brand font-semibold hover:underline">Détail →</button>
+          </div>
+          <p class="text-[12px] text-ink-soft mb-3">Niveau du couple, ajusté à chaque session.</p>
+
+          <div class="dim-row">
+            <span class="w-8 h-8 rounded-lg flex items-center justify-center" style="background:#FFEEF1;color:#E63E5C;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
+            <div class="dim-row-name">Communication</div>
+            <div class="dim-row-track"><div class="dim-row-fill" style="width:55%"></div></div>
+            <div class="dim-row-val">2,8</div>
+          </div>
+          <div class="dim-row">
+            <span class="w-8 h-8 rounded-lg flex items-center justify-center" style="background:rgba(230,141,107,0.14);color:#E68D6B;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.6a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.07a5.5 5.5 0 0 0-7.78 7.78l9 9 9-9a5.5 5.5 0 0 0 0-7.78z"/></svg></span>
+            <div class="dim-row-name">Intimité</div>
+            <div class="dim-row-track"><div class="dim-row-fill" style="width:70%"></div></div>
+            <div class="dim-row-val">3,5</div>
+          </div>
+          <div class="dim-row">
+            <span class="w-8 h-8 rounded-lg flex items-center justify-center" style="background:rgba(29,158,117,0.14);color:#1D9E75;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3 5-5"/><circle cx="12" cy="12" r="9"/></svg></span>
+            <div class="dim-row-name">Confiance</div>
+            <div class="dim-row-track"><div class="dim-row-fill" style="width:88%"></div></div>
+            <div class="dim-row-val">4,4</div>
+          </div>
+          <div class="dim-row">
+            <span class="w-8 h-8 rounded-lg flex items-center justify-center" style="background:rgba(127,119,221,0.14);color:#7F77DD;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="12" r="3"/><circle cx="15" cy="12" r="3"/></svg></span>
+            <div class="dim-row-name">Complicité</div>
+            <div class="dim-row-track"><div class="dim-row-fill" style="width:72%"></div></div>
+            <div class="dim-row-val">3,6</div>
+          </div>
+          <div class="dim-row">
+            <span class="w-8 h-8 rounded-lg flex items-center justify-center" style="background:#FFF3D7;color:#C99019;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v6M12 22v-6M2 12h6M22 12h-6"/></svg></span>
+            <div class="dim-row-name">Projets & valeurs</div>
+            <div class="dim-row-track"><div class="dim-row-fill" style="width:48%"></div></div>
+            <div class="dim-row-val">2,4</div>
+          </div>
+          <div class="dim-row">
+            <span class="w-8 h-8 rounded-lg flex items-center justify-center" style="background:#F1EAFF;color:#7F77DD;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9V5a3 3 0 0 0-6 0v4"/><rect x="3" y="9" width="18" height="12" rx="2"/></svg></span>
+            <div class="dim-row-name">Gestion des conflits</div>
+            <div class="dim-row-track"><div class="dim-row-fill" style="width:52%"></div></div>
+            <div class="dim-row-val">2,6</div>
+          </div>
+          <div class="dim-row">
+            <span class="w-8 h-8 rounded-lg flex items-center justify-center" style="background:rgba(230,62,92,0.10);color:#E63E5C;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
+            <div class="dim-row-name">Attention au quotidien</div>
+            <div class="dim-row-track"><div class="dim-row-fill" style="width:74%"></div></div>
+            <div class="dim-row-val">3,7</div>
+          </div>
+        </div>
+
+        <!-- E. Évolution / progression -->
+        <div class="col-span-12 lg:col-span-4 bento">
+          <div class="flex items-center justify-between">
+            <span class="bento-label">Évolution · 6 mois</span>
+            <span class="text-[11px] font-semibold text-sage">↗ +12%</span>
+          </div>
+          <div class="text-[15px] font-bold mt-2">Communication moyenne</div>
+
+          <div class="relative h-[140px] mt-3">
+            <svg viewBox="0 0 400 140" preserveAspectRatio="none" class="w-full h-full">
+              <defs>
+                <linearGradient id="g-brand3" x1="0" x2="0" y1="0" y2="1">
+                  <stop offset="0%" stop-color="#E63E5C" stop-opacity="0.30"/>
+                  <stop offset="100%" stop-color="#E63E5C" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <g stroke="rgba(0,0,0,0.05)" stroke-width="1">
+                <line x1="0" y1="35" x2="400" y2="35"/>
+                <line x1="0" y1="105" x2="400" y2="105"/>
+              </g>
+              <path d="M0,110 C50,100 90,90 130,80 C170,68 200,72 240,58 C280,42 310,48 350,34 C370,28 390,24 400,22 L400,140 L0,140 Z" fill="url(#g-brand3)"/>
+              <path d="M0,110 C50,100 90,90 130,80 C170,68 200,72 240,58 C280,42 310,48 350,34 C370,28 390,24 400,22" fill="none" stroke="#E63E5C" stroke-width="2.5" stroke-linecap="round"/>
+              <circle cx="400" cy="22" r="5" fill="#E63E5C" stroke="#fff" stroke-width="3"/>
+            </svg>
+          </div>
+          <div class="flex justify-between mt-1 text-[10.5px] text-ink-soft font-medium px-1">
+            <span>Déc</span><span>Janv</span><span>Févr</span><span>Mars</span><span>Avr</span><span>Mai</span>
+          </div>
+
+          <!-- Empty state example -->
+          <div class="mt-4 p-3 rounded-2xl bg-warm-dark/40 flex items-start gap-3">
+            <div class="w-8 h-8 rounded-lg flex items-center justify-center flex-shrink-0" style="background:#FFF3D7;color:#C99019;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v6"/><circle cx="12" cy="12" r="9"/></svg></div>
+            <div class="flex-1">
+              <div class="text-[12px] font-semibold">Projets & valeurs</div>
+              <div class="text-[11px] text-ink-soft">Le graphique se remplit à chaque session.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- F. Axes prioritaires -->
+        <div class="col-span-12 lg:col-span-3 bento bento-warm">
+          <span class="bento-label">À renforcer ce mois</span>
+          <div class="text-[15px] font-bold mt-2 mb-4">3 axes prioritaires</div>
+
+          <div class="space-y-3">
+            <div class="flex items-start gap-3">
+              <div class="w-8 h-8 rounded-lg flex items-center justify-center flex-shrink-0" style="background:#FFEEF1;color:#E63E5C;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+              <div class="flex-1 min-w-0">
+                <div class="text-[12.5px] font-bold leading-tight">Renforcer votre communication</div>
+                <div class="text-[11px] text-ink-soft mt-1">5 sessions courtes</div>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <div class="w-8 h-8 rounded-lg flex items-center justify-center flex-shrink-0" style="background:rgba(127,119,221,0.14);color:#7F77DD;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/></svg></div>
+              <div class="flex-1 min-w-0">
+                <div class="text-[12.5px] font-bold leading-tight">Cultiver vos petits rituels</div>
+                <div class="text-[11px] text-ink-soft mt-1">3 rituels du soir</div>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <div class="w-8 h-8 rounded-lg flex items-center justify-center flex-shrink-0" style="background:rgba(230,141,107,0.14);color:#E68D6B;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v6M12 22v-6M2 12h6M22 12h-6"/></svg></div>
+              <div class="flex-1 min-w-0">
+                <div class="text-[12.5px] font-bold leading-tight">Aligner vos projets long terme</div>
+                <div class="text-[11px] text-ink-soft mt-1">Conversation guidée 15 min</div>
+              </div>
+            </div>
+          </div>
+
+          <button class="mt-5 w-full btn-ghost justify-center">Voir le plan</button>
+        </div>
+      </div>
+
+      <!-- ROW 3 — modules bento -->
+      <div class="flex items-end justify-between mb-3 mt-2">
+        <div>
+          <h3 class="text-[20px]">Vos modules</h3>
+          <p class="text-[12.5px] text-ink-soft mt-0.5">11 disponibles, 7 arrivent cet été.</p>
+        </div>
+        <button class="btn-ghost">Explorer tous les modules →</button>
+      </div>
+
+      <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-3 mb-4">
+        <div class="modlet">
+          <div class="modlet-icon" style="background:#FFEEF1;color:#E63E5C;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+          <div>
+            <div class="modlet-title">Session quotidienne</div>
+            <div class="modlet-meta mt-1">Session 3/5 · Niv. 2</div>
+          </div>
+        </div>
+
+        <div class="modlet">
+          <div class="modlet-icon" style="background:rgba(127,119,221,0.14);color:#7F77DD;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h4l3-9 4 18 3-9h4"/></svg></div>
+          <div>
+            <div class="modlet-title">Les 7 dimensions</div>
+            <div class="modlet-meta mt-1">Niveau couple 3,4</div>
+          </div>
+        </div>
+
+        <div class="modlet">
+          <div class="modlet-icon" style="background:rgba(230,141,107,0.14);color:#E68D6B;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.6a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.07a5.5 5.5 0 0 0-7.78 7.78l9 9 9-9a5.5 5.5 0 0 0 0-7.78z"/></svg></div>
+          <div>
+            <div class="modlet-title">Espace couple</div>
+            <div class="modlet-meta mt-1">12 souvenirs · 4 projets</div>
+          </div>
+        </div>
+
+        <div class="modlet">
+          <div class="modlet-icon" style="background:rgba(29,158,117,0.14);color:#1D9E75;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="12" r="3"/><circle cx="15" cy="12" r="3"/></svg></div>
+          <div>
+            <div class="modlet-title">Jeux à deux</div>
+            <div class="modlet-meta mt-1">4 jeux · ~10 min</div>
+          </div>
+        </div>
+
+        <div class="modlet">
+          <div class="modlet-icon" style="background:#F1EAFF;color:#7F77DD;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M9 9h6v6H9z"/></svg></div>
+          <div>
+            <div class="modlet-title">Bilans</div>
+            <div class="modlet-meta mt-1">Prochain dimanche</div>
+          </div>
+        </div>
+
+        <div class="modlet">
+          <div class="modlet-icon" style="background:#FFEEF1;color:#E63E5C;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <div>
+            <div class="modlet-title">Idées de date</div>
+            <div class="modlet-meta mt-1">48 idées</div>
+          </div>
+        </div>
+
+        <div class="modlet">
+          <div class="modlet-icon" style="background:rgba(230,141,107,0.14);color:#E68D6B;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5v14"/></svg></div>
+          <div>
+            <div class="modlet-title">Rituels de couple</div>
+            <div class="modlet-meta mt-1">2 actifs</div>
+          </div>
+        </div>
+
+        <div class="modlet">
+          <div class="modlet-icon" style="background:rgba(127,119,221,0.14);color:#7F77DD;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9V5a3 3 0 0 0-6 0v4"/><rect x="3" y="9" width="18" height="12" rx="2"/></svg></div>
+          <div>
+            <div class="modlet-title">Boîte à outils conflit</div>
+            <div class="modlet-meta mt-1">Méthode Gottman</div>
+          </div>
+        </div>
+
+        <div class="modlet">
+          <div class="modlet-icon" style="background:rgba(29,158,117,0.14);color:#1D9E75;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v16"/><circle cx="12" cy="12" r="8"/></svg></div>
+          <div>
+            <div class="modlet-title">Profils expliqués</div>
+            <div class="modlet-meta mt-1">L : Sécure · T : Anxieux</div>
+          </div>
+        </div>
+
+        <div class="modlet">
+          <div class="modlet-icon" style="background:#FFEEF1;color:#E63E5C;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19V5a2 2 0 0 1 2-2h11l3 3v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/></svg></div>
+          <div>
+            <div class="modlet-title">Fiches & cours</div>
+            <div class="modlet-meta mt-1">7/12 lues</div>
+          </div>
+        </div>
+
+        <div class="modlet">
+          <div class="modlet-icon" style="background:rgba(127,119,221,0.14);color:#7F77DD;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l3 2"/></svg></div>
+          <div>
+            <div class="modlet-title">Sources scientifiques</div>
+            <div class="modlet-meta mt-1">28 références</div>
+          </div>
+        </div>
+
+        <!-- Coming -->
+        <div class="modlet coming">
+          <span class="pill-soon">Bientôt</span>
+          <div class="modlet-icon" style="background:#F3ECE4;color:#8A8A8A;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M12 3v18"/></svg></div>
+          <div>
+            <div class="modlet-title">Parcours thématiques</div>
+            <div class="modlet-meta mt-1">7 ou 30 jours</div>
+          </div>
+        </div>
+
+        <div class="modlet coming">
+          <span class="pill-soon">Bientôt</span>
+          <div class="modlet-icon" style="background:#F3ECE4;color:#8A8A8A;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3 5-5"/><circle cx="12" cy="12" r="9"/></svg></div>
+          <div>
+            <div class="modlet-title">Re-quiz d'évolution</div>
+            <div class="modlet-meta mt-1">Mesurer le chemin</div>
+          </div>
+        </div>
+
+        <div class="modlet coming">
+          <span class="pill-soon">Bientôt</span>
+          <div class="modlet-icon" style="background:#F3ECE4;color:#8A8A8A;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 8h20v8H2z"/></svg></div>
+          <div>
+            <div class="modlet-title">Masterclass</div>
+            <div class="modlet-meta mt-1">Vidéos d'experts</div>
+          </div>
+        </div>
+
+        <div class="modlet coming">
+          <span class="pill-soon">Bientôt</span>
+          <div class="modlet-icon" style="background:#F3ECE4;color:#8A8A8A;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M12 7v6l3 2"/></svg></div>
+          <div>
+            <div class="modlet-title">Capsule temporelle</div>
+            <div class="modlet-meta mt-1">Lettre dans 1 an</div>
+          </div>
+        </div>
+
+        <div class="modlet coming">
+          <span class="pill-soon">Bientôt</span>
+          <div class="modlet-icon" style="background:#F3ECE4;color:#8A8A8A;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a10 10 0 1 0 10 10"/></svg></div>
+          <div>
+            <div class="modlet-title">Mode réconciliation</div>
+            <div class="modlet-meta mt-1">Après la tempête</div>
+          </div>
+        </div>
+
+        <div class="modlet coming">
+          <span class="pill-soon">Bientôt</span>
+          <div class="modlet-icon" style="background:#F3ECE4;color:#8A8A8A;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 11h.01M12 11h.01M16 11h.01M8 15h8"/></svg></div>
+          <div>
+            <div class="modlet-title">Coach IA</div>
+            <div class="modlet-meta mt-1">Avis bienveillant</div>
+          </div>
+        </div>
+
+        <div class="modlet coming">
+          <span class="pill-soon">Bientôt</span>
+          <div class="modlet-icon" style="background:#F3ECE4;color:#8A8A8A;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12h6l3-9 3 18 3-9h5"/></svg></div>
+          <div>
+            <div class="modlet-title">Mode longue distance</div>
+            <div class="modlet-meta mt-1">Garder le lien</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ROW 4 — Duo banner + insights -->
+      <div class="grid grid-cols-12 gap-4">
+
+        <!-- Duo -->
+        <div class="col-span-12 lg:col-span-7 bento flex flex-wrap items-center gap-5 justify-between">
+          <div class="flex items-center gap-4">
+            <div class="avatar-pair scale-110">
+              <div class="avatar avatar-a">L</div>
+              <div class="avatar avatar-b">T</div>
+            </div>
+            <div>
+              <div class="flex items-center gap-2">
+                <span class="text-[15px] font-bold">Laurène & Thomas</span>
+                <span class="px-2 py-0.5 rounded-full bg-brand-soft text-brand text-[10.5px] font-semibold">DUO</span>
+              </div>
+              <div class="text-[12.5px] text-ink-soft">Ensemble depuis le 14 octobre 2022 · Météo & bilans partagés</div>
+            </div>
+          </div>
+          <div class="flex items-center gap-2">
+            <button class="btn-ghost">Manuel du partenaire</button>
+            <button class="btn-primary text-[13.5px] py-3">Session ensemble</button>
+          </div>
+        </div>
+
+        <!-- Insight -->
+        <div class="col-span-12 lg:col-span-5 bento bento-warm">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl flex items-center justify-center" style="background:#FFEEF1;color:#E63E5C;">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12l1 2h6l1-2a7 7 0 0 0-4-12z"/></svg>
+            </div>
+            <div>
+              <div class="bento-label">Insight de la semaine</div>
+              <div class="text-[15px] font-bold">Votre point fort : la confiance</div>
+            </div>
+          </div>
+          <p class="text-[13px] text-ink-soft mt-3 leading-relaxed">
+            Vous êtes solides sur ce pilier (4,4/5). Profitez-en pour expérimenter sur la communication — c'est là qu'un petit effort donnera le plus de progrès.
+          </p>
+          <button class="mt-4 btn-ghost">Voir la fiche détaillée →</button>
+        </div>
+      </div>
+
+      <div class="mt-8 text-center text-[11.5px] text-ink-soft">
+        Variante 3 — rail gauche compact · bento dense · vue cockpit · pour qui aime voir tout d'un coup.
+      </div>
+    </div>
+  </main>
+</div>
+
+</body>
+</html>
