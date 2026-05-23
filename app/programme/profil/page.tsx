@@ -12,6 +12,22 @@ const ATTACHMENT_LABELS: Record<string, string> = {
   disorganized: 'Désorganisé',
 };
 
+// Pattern color tokens — aligned with globals.css --p-*
+const PATTERN_COLORS: Record<string, { primary: string; tint: string; deep: string }> = {
+  giver:       { primary: '#F0D89C', tint: '#FBF3DC', deep: '#8A6F2E' },
+  protector:   { primary: '#B0C3DE', tint: '#ECF1F8', deep: '#46618F' },
+  adventurer:  { primary: '#F0B8A2', tint: '#FCEBE2', deep: '#A56146' },
+  fusional:    { primary: '#E5A8C2', tint: '#F9E6EE', deep: '#944063' },
+  independent: { primary: '#A8CFBA', tint: '#E7F2EC', deep: '#3F7560' },
+  builder:     { primary: '#B8C2CC', tint: '#ECEFF2', deep: '#57677A' },
+};
+
+function patternColors(profileId: string) {
+  const parts = profileId.split('_');
+  const last = parts[parts.length - 1];
+  return PATTERN_COLORS[last] ?? { primary: '#E63E5C', tint: '#FCEDEF', deep: '#B12541' };
+}
+
 function formatDuration(months: number | undefined): string {
   if (months === undefined) return '–';
   if (months < 12) return `${months} mois`;
@@ -58,11 +74,12 @@ export default function ProfilPage() {
               width: 72,
               height: 72,
               borderRadius: '50%',
-              background: 'linear-gradient(135deg, #F3C9B4, #E89F8C)',
+              background: '#E89F8C',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
-              fontWeight: 600,
+              fontFamily: 'var(--font-display), Manrope, sans-serif',
+              fontWeight: 700,
               color: '#7a3a26',
               fontSize: 24,
             }}
@@ -72,10 +89,10 @@ export default function ProfilPage() {
           <div>
             <div
               style={{
-                fontFamily: 'Roboto, ui-sans-serif, system-ui, sans-serif',
+                fontFamily: 'var(--font-display), Manrope, ui-sans-serif, system-ui, sans-serif',
                 fontWeight: 700,
                 fontSize: 26,
-                letterSpacing: '-0.02em',
+                letterSpacing: '-0.035em',
               }}
             >
               {profile.firstName}
@@ -118,6 +135,7 @@ export default function ProfilPage() {
                   .split('_')
                   .map((s) => s.charAt(0).toUpperCase() + s.slice(1))
                   .join(' ');
+                const pc = patternColors(p.profileId);
                 return (
                   <a
                     key={p.profileId + i}
@@ -126,9 +144,10 @@ export default function ProfilPage() {
                       display: 'flex',
                       alignItems: 'center',
                       gap: 12,
-                      padding: '10px 12px',
-                      borderRadius: 10,
-                      border: '1px solid var(--line)',
+                      padding: '12px 14px',
+                      borderRadius: 12,
+                      background: pc.tint,
+                      border: `1px solid ${pc.primary}`,
                       textDecoration: 'none',
                       color: 'var(--ink)',
                       transition: '0.15s',
@@ -139,11 +158,12 @@ export default function ProfilPage() {
                         width: 28,
                         height: 28,
                         borderRadius: '50%',
-                        background: 'var(--rose)',
+                        background: pc.deep,
                         color: '#fff',
                         display: 'flex',
                         alignItems: 'center',
                         justifyContent: 'center',
+                        fontFamily: 'var(--font-display), Manrope, sans-serif',
                         fontWeight: 700,
                         fontSize: 13,
                         flexShrink: 0,
@@ -151,14 +171,21 @@ export default function ProfilPage() {
                     >
                       {i + 1}
                     </span>
-                    <span style={{ flex: 1, fontSize: 14, fontWeight: 500 }}>
+                    <span
+                      style={{
+                        flex: 1,
+                        fontSize: 14,
+                        fontWeight: 600,
+                        color: pc.deep,
+                      }}
+                    >
                       {label}
                     </span>
                     <span
                       style={{
                         fontSize: 14,
                         fontWeight: 700,
-                        color: 'var(--rose)',
+                        color: pc.deep,
                       }}
                     >
                       {p.percentage}%
@@ -199,7 +226,7 @@ export default function ProfilPage() {
                   style={{
                     width: `${att.anxiety}%`,
                     height: '100%',
-                    background: 'var(--d2)',
+                    background: '#F2BAC9',
                     borderRadius: 30,
                   }}
                 ></div>
@@ -229,7 +256,7 @@ export default function ProfilPage() {
                   style={{
                     width: `${att.avoidance}%`,
                     height: '100%',
-                    background: 'var(--d2)',
+                    background: '#F2BAC9',
                     borderRadius: 30,
                   }}
                 ></div>
