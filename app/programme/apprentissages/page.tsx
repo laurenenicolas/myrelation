@@ -19,12 +19,18 @@ export default function ApprentissagesPage() {
   if (!hasCompletedQuiz) return <QuizGateScreen />;
 
   // Récolter tous les mémos disponibles
-  const memos: { dimColor: string; memo: NonNullable<typeof program.communication.niveaux[number]['sessions']>[number]['memo'] }[] = [];
+  const memos: {
+    dimColor: string;
+    dimDeep: string;
+    memo: NonNullable<
+      typeof program.communication.niveaux[number]['sessions']
+    >[number]['memo'];
+  }[] = [];
   for (const dim of Object.values(program)) {
     for (const lvl of dim.niveaux) {
       if (!lvl.sessions) continue;
       for (const s of lvl.sessions) {
-        if (s.memo) memos.push({ dimColor: dim.color, memo: s.memo });
+        if (s.memo) memos.push({ dimColor: dim.color, dimDeep: dim.deep, memo: s.memo });
       }
     }
   }
@@ -101,7 +107,7 @@ export default function ApprentissagesPage() {
                   <div
                     style={{
                       fontSize: 10,
-                      color: m.dimColor,
+                      color: m.dimDeep,
                       fontWeight: 600,
                       letterSpacing: '0.04em',
                       textTransform: 'uppercase',
@@ -126,7 +132,7 @@ export default function ApprentissagesPage() {
                     <b
                       style={{
                         fontSize: 11,
-                        color: m.dimColor,
+                        color: m.dimDeep,
                         display: 'block',
                         marginBottom: 2,
                         fontWeight: 600,
@@ -142,7 +148,7 @@ export default function ApprentissagesPage() {
                     <b
                       style={{
                         fontSize: 11,
-                        color: m.dimColor,
+                        color: m.dimDeep,
                         display: 'block',
                         marginBottom: 2,
                         fontWeight: 600,
@@ -158,7 +164,7 @@ export default function ApprentissagesPage() {
                     <b
                       style={{
                         fontSize: 11,
-                        color: m.dimColor,
+                        color: m.dimDeep,
                         display: 'block',
                         marginBottom: 2,
                         fontWeight: 600,

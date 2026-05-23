@@ -205,11 +205,11 @@ export function AccueilView() {
                 <span
                   style={{
                     fontSize: 11,
-                    fontWeight: 500,
-                    color: d.color,
+                    fontWeight: 600,
+                    color: d.deep,
                     padding: '4px 10px',
                     borderRadius: 30,
-                    background: `${d.color}1a`,
+                    background: d.tint,
                     whiteSpace: 'nowrap',
                   }}
                 >

@@ -11,6 +11,7 @@ import {
   getProfileById,
   dimensionFullLabels,
   dimensionColors,
+  dimensionColorsDeep,
   dimensionColorsTint,
   dimensionLevelMeta,
   getDimensionLevel,
@@ -428,7 +429,8 @@ function DimensionCard({
   const level = getDimensionLevel(score);
   const meta = dimensionLevelMeta[level];
   const content = getDimensionContent(dimension, level, phase);
-  const color = dimensionColors[dimension];
+  const color = dimensionColors[dimension];      // pastel (identité visuelle)
+  const deep = dimensionColorsDeep[dimension];   // deep (texte contrasté)
   const tint = dimensionColorsTint[dimension];
 
   return (
@@ -436,7 +438,7 @@ function DimensionCard({
       className="rounded-3xl p-5 space-y-4"
       style={{
         background: tint,
-        border: `1px solid ${color}33`,
+        border: `1px solid ${color}`,
         borderLeft: `5px solid ${color}`,
       }}
     >
@@ -446,7 +448,7 @@ function DimensionCard({
           style={{
             letterSpacing: '-0.035em',
             fontWeight: 700,
-            color: color,
+            color: deep,
           }}
         >
           {dimensionFullLabels[dimension]}
@@ -471,7 +473,7 @@ function DimensionCard({
         </div>
         <span
           className="font-bold text-[15px] tabular-nums w-8 text-right"
-          style={{ color }}
+          style={{ color: deep }}
         >
           {score}
         </span>

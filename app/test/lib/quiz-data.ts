@@ -79,20 +79,8 @@ export const dimensionFullLabels: Record<DimensionId, string> = {
   soutien_coregulation: 'Soutien & équipe',
 };
 
-// Couleurs deep par dimension (palette pastel v2, voir globals.css --d-*-deep)
-// Utilisées pour texte, accents, jauges
+// Couleur principale par dimension (pastel) — identité visuelle (dots, accents, jauges)
 export const dimensionColors: Record<DimensionId, string> = {
-  communication: '#5A8B97',
-  affection_appreciation: '#B87555',
-  conflits_reparation: '#9B6B5C',
-  intimite: '#B36180',
-  confiance_attachement: '#5F8862',
-  engagement_projet: '#9C7E2A',
-  soutien_coregulation: '#6E5AA8',
-};
-
-// Couleurs primary (pastel doux) par dimension
-export const dimensionColorsPrimary: Record<DimensionId, string> = {
   communication: '#B5D4DD',
   affection_appreciation: '#F5C2A0',
   conflits_reparation: '#DCBAB0',
@@ -100,6 +88,20 @@ export const dimensionColorsPrimary: Record<DimensionId, string> = {
   confiance_attachement: '#BAD3B8',
   engagement_projet: '#ECD9A2',
   soutien_coregulation: '#CCBAE5',
+};
+
+// Alias pour rétro-compat
+export const dimensionColorsPrimary = dimensionColors;
+
+// Couleurs deep par dimension — utilisées UNIQUEMENT pour le texte (contraste)
+export const dimensionColorsDeep: Record<DimensionId, string> = {
+  communication: '#5A8B97',
+  affection_appreciation: '#B87555',
+  conflits_reparation: '#9B6B5C',
+  intimite: '#B36180',
+  confiance_attachement: '#5F8862',
+  engagement_projet: '#9C7E2A',
+  soutien_coregulation: '#6E5AA8',
 };
 
 // Couleurs tint (fonds très doux) par dimension

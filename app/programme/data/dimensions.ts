@@ -5,17 +5,18 @@ export type DimensionMeta = {
   label: string;
   shortLabel: string;
   cssVar: string;
-  color: string;       // deep (use as primary text/accent color)
-  primary: string;     // pastel primary (use as dot/track)
-  tint: string;        // pastel tint (use as card background)
+  color: string;       // PASTEL (identité visuelle : dot, fill de jauge, accent latéral)
+  deep: string;        // DEEP (texte sur fond clair, contraste fort)
+  primary: string;     // alias de color (rétro-compat)
+  tint: string;        // fond très doux (card background)
   description: string;
   startingLevel: number;
   startingPct: number;
 };
 
 /**
- * Les 7 dimensions, dans l'ordre et avec la palette pastel v2 du HANDOFF.
- * color = deep (accent), primary = pastel principal, tint = fond très doux.
+ * Les 7 dimensions, palette pastel principale.
+ * color = pastel (identité visuelle), deep = pour le texte.
  */
 export const dimensionsMeta: DimensionMeta[] = [
   {
@@ -23,8 +24,9 @@ export const dimensionsMeta: DimensionMeta[] = [
     label: 'Communication et écoute',
     shortLabel: 'Communication',
     cssVar: 'var(--d-communication)',
-    color: '#5A8B97',
+    color: '#B5D4DD',
     primary: '#B5D4DD',
+    deep: '#5A8B97',
     tint: '#F1F7F9',
     description: "Tu poses les bonnes intentions mais tu évites encore les sujets tendus.",
     startingLevel: 1,
@@ -35,8 +37,9 @@ export const dimensionsMeta: DimensionMeta[] = [
     label: 'Gestion des conflits',
     shortLabel: 'Conflits',
     cssVar: 'var(--d-conflits)',
-    color: '#9B6B5C',
+    color: '#DCBAB0',
     primary: '#DCBAB0',
+    deep: '#9B6B5C',
     tint: '#F8EEE9',
     description: "Les désaccords montent vite, on installe des pauses et des réparations.",
     startingLevel: 1,
@@ -47,8 +50,9 @@ export const dimensionsMeta: DimensionMeta[] = [
     label: 'Intimité et désir',
     shortLabel: 'Intimité',
     cssVar: 'var(--d-intimite)',
-    color: '#B36180',
+    color: '#F2BAC9',
     primary: '#F2BAC9',
+    deep: '#B36180',
     tint: '#FBECF1',
     description:
       "L'envie est là mais encore peu nommée, on apprend à en parler sans gêne.",
@@ -60,8 +64,9 @@ export const dimensionsMeta: DimensionMeta[] = [
     label: 'Attachement et sécurité',
     shortLabel: 'Attachement',
     cssVar: 'var(--d-confiance)',
-    color: '#5F8862',
+    color: '#BAD3B8',
     primary: '#BAD3B8',
+    deep: '#5F8862',
     tint: '#EEF5ED',
     description:
       "Tu sais rassurer ton partenaire, on travaille à demander toi-même de la réassurance.",
@@ -73,8 +78,9 @@ export const dimensionsMeta: DimensionMeta[] = [
     label: 'Projet commun',
     shortLabel: 'Projet',
     cssVar: 'var(--d-engagement)',
-    color: '#9C7E2A',
+    color: '#ECD9A2',
     primary: '#ECD9A2',
+    deep: '#9C7E2A',
     tint: '#F9F2DE',
     description: "Une vision claire, on la transforme en projets concrets et réguliers.",
     startingLevel: 3,
@@ -85,8 +91,9 @@ export const dimensionsMeta: DimensionMeta[] = [
     label: "Langages d'amour",
     shortLabel: "Langages",
     cssVar: 'var(--d-affection)',
-    color: '#B87555',
+    color: '#F5C2A0',
     primary: '#F5C2A0',
+    deep: '#B87555',
     tint: '#FDF2E8',
     description:
       "Tu repères ce qui touche ton partenaire, on l'exprime dans son langage à lui.",
@@ -98,8 +105,9 @@ export const dimensionsMeta: DimensionMeta[] = [
     label: 'Confiance et soutien',
     shortLabel: 'Confiance',
     cssVar: 'var(--d-soutien)',
-    color: '#6E5AA8',
+    color: '#CCBAE5',
     primary: '#CCBAE5',
+    deep: '#6E5AA8',
     tint: '#F1ECF8',
     description: "Très solide, on consolide la transparence du quotidien.",
     startingLevel: 4,

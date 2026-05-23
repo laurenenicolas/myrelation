@@ -29,6 +29,7 @@ export const program: Record<DimensionKey, DimensionData> = (() => {
       shortLabel: meta.shortLabel,
       cssVar: meta.cssVar,
       color: meta.color,
+      deep: meta.deep,
       niveaux,
     };
   }

@@ -129,8 +129,9 @@ export type DimensionData = {
   key: DimensionKey;
   label: string;
   shortLabel: string;
-  cssVar: string; // ex 'var(--d1)'
-  color: string; // ex '#C2683F' — utile pour calcul JS
+  cssVar: string; // ex 'var(--d-communication)'
+  color: string;  // pastel principal (identité visuelle, dot, fill)
+  deep: string;   // deep tone (texte contrasté sur fond clair)
   niveaux: LevelData[];
 };
 
