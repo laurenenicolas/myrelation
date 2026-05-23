@@ -74,7 +74,7 @@
 }
 
 .brandWord {
-  font-family: 'Roboto', ui-sans-serif, system-ui, sans-serif;
+  font-family: var(--font-display), 'Manrope', ui-sans-serif, system-ui, sans-serif;
   font-weight: 700;
   font-size: 19px;
   letter-spacing: -0.04em;
@@ -83,7 +83,7 @@
 }
 .brandWord b {
   color: var(--rose);
-  font-weight: 800;
+  font-weight: 700;
 }
 .appNav {
   flex: 1;
@@ -122,10 +122,11 @@
   width: 36px;
   height: 36px;
   border-radius: 50%;
-  background: linear-gradient(135deg, #F3C9B4, #E89F8C);
+  background: #E89F8C;
   display: flex;
   align-items: center;
   justify-content: center;
+  font-family: var(--font-display), 'Manrope', ui-sans-serif, system-ui, sans-serif;
   font-weight: 600;
   color: #7a3a26;
   font-size: 14px;
