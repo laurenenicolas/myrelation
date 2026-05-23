@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 import Link from 'next/link';
 import { useMemo } from 'react';
 import { useRouter } from 'next/navigation';
@@ -11,13 +11,34 @@ import {
   getProfileById,
   dimensionFullLabels,
   dimensionColors,
+  dimensionColorsTint,
   dimensionLevelMeta,
   getDimensionLevel,
   attachmentStyles,
 } from '../../lib/quiz-data';
 import { getDimensionContent } from '../../lib/dimension-content';
 import { phasesMeta, formatDuration } from '../../lib/duration';
-import type { DimensionId } from '../../lib/types';
+import type { DimensionId, RelationalPattern } from '../../lib/types';
+
+// Pattern colors (aligned with globals.css --p-* and /test/portrait page)
+const PATTERN_COLORS: Record<
+  RelationalPattern,
+  { primary: string; tint: string; deep: string }
+> = {
+  giver:       { primary: '#F0D89C', tint: '#FBF3DC', deep: '#8A6F2E' },
+  protector:   { primary: '#B0C3DE', tint: '#ECF1F8', deep: '#46618F' },
+  adventurer:  { primary: '#F0B8A2', tint: '#FCEBE2', deep: '#A56146' },
+  fusional:    { primary: '#E5A8C2', tint: '#F9E6EE', deep: '#944063' },
+  independent: { primary: '#A8CFBA', tint: '#E7F2EC', deep: '#3F7560' },
+  builder:     { primary: '#B8C2CC', tint: '#ECEFF2', deep: '#57677A' },
+};
+
+function patternFromProfileId(profileId: string): RelationalPattern | null {
+  const parts = profileId.split('_');
+  const last = parts[parts.length - 1] as RelationalPattern;
+  if (PATTERN_COLORS[last]) return last;
+  return null;
+}
 
 export function ResultsScreen() {
   const router = useRouter();
@@ -51,19 +72,18 @@ export function ResultsScreen() {
           </span>
           <h1
             className="font-display text-[34px] sm:text-[44px] text-[#2A2A2A] leading-tight"
-            style={{ letterSpacing: '-0.02em' }}
+            style={{ letterSpacing: '-0.035em', fontWeight: 700, textWrap: 'balance' }}
           >
             {results.userFirstName
               ? `${results.userFirstName}, voici ce que ton test révèle`
               : 'Voici ce que ton test révèle'}
           </h1>
           <p className="text-[16px] text-[#5A5A5A] leading-relaxed max-w-lg mx-auto pt-2">
-            Tu n'es pas qu'un seul portrait. Tu es un mélange unique. Voici tes portraits
-            dominants — clique sur chacun pour le découvrir en détail.
+            Tu n&apos;es pas qu&apos;un seul portrait. Tu es un mélange unique. Voici tes portraits
+            dominants, clique sur chacun pour le découvrir en détail.
           </p>
         </header>
 
-        {/* Phase banner — l'interprétation des scores est calibrée par la durée */}
         <PhaseBanner phase={phase} durationMonths={results.relationshipDurationMonths} />
 
         {results.redFlags.showResources && <ResourcesCard level={results.redFlags.level} />}
@@ -73,26 +93,45 @@ export function ResultsScreen() {
           {results.profileTop3.map((p, i) => {
             const data = getProfileById(p.profileId);
             if (!data) return null;
+            const pattern = patternFromProfileId(p.profileId);
+            const pc = pattern ? PATTERN_COLORS[pattern] : PATTERN_COLORS.builder;
             return (
               <Link
                 key={p.profileId + i}
                 href={`/test/portrait/${p.profileId}`}
-                className="block rounded-3xl border bg-white p-6 hover:shadow-lg transition-shadow"
-                style={{ borderColor: i === 0 ? data.color_primary : '#E8E2DA' }}
+                className="block rounded-3xl p-6 hover:shadow-md transition-shadow relative overflow-hidden"
+                style={{
+                  background: pc.tint,
+                  border: `1px solid ${pc.primary}`,
+                  borderLeft: `5px solid ${pc.deep}`,
+                }}
               >
                 <div className="flex items-start gap-4">
-                  <ProfileIconBadge color={data.color_primary} index={i + 1} />
+                  <div
+                    className="w-12 h-12 rounded-full flex-shrink-0 flex items-center justify-center text-white text-lg"
+                    style={{
+                      background: pc.deep,
+                      fontFamily: 'var(--font-display), Manrope, sans-serif',
+                      fontWeight: 700,
+                    }}
+                  >
+                    {i + 1}
+                  </div>
                   <div className="flex-1 min-w-0">
                     <div className="flex items-baseline justify-between gap-3">
                       <h2
-                        className="font-display text-[22px] sm:text-2xl text-[#2A2A2A] leading-tight truncate"
-                        style={{ letterSpacing: '-0.01em' }}
+                        className="font-display text-[22px] sm:text-2xl leading-tight truncate"
+                        style={{
+                          letterSpacing: '-0.035em',
+                          color: pc.deep,
+                          fontWeight: 700,
+                        }}
                       >
                         {data.name}
                       </h2>
                       <span
                         className="font-bold text-[22px] tabular-nums flex-shrink-0"
-                        style={{ color: data.color_primary }}
+                        style={{ color: pc.deep }}
                       >
                         {p.percentage}%
                       </span>
@@ -101,12 +140,15 @@ export function ResultsScreen() {
                     {i === 0 && (
                       <p
                         className="mt-3 text-[13px] italic border-l-2 pl-3"
-                        style={{ borderColor: data.color_primary, color: '#5A5A5A' }}
+                        style={{ borderColor: pc.deep, color: '#5A5A5A' }}
                       >
                         « {data.signature_quote} »
                       </p>
                     )}
-                    <p className="mt-3 text-[12px] text-[#E63E5C] font-medium">
+                    <p
+                      className="mt-3 text-[12px] font-medium"
+                      style={{ color: pc.deep }}
+                    >
                       Voir le détail →
                     </p>
                   </div>
@@ -120,11 +162,11 @@ export function ResultsScreen() {
         <section className="rounded-3xl bg-white border border-[#E8E2DA] p-6 space-y-3">
           <div>
             <p className="text-[11px] uppercase tracking-widest text-[#5A5A5A] font-semibold">
-              Style d'attachement
+              Style d&apos;attachement
             </p>
             <h3
               className="mt-1 font-display text-2xl text-[#2A2A2A]"
-              style={{ letterSpacing: '-0.01em' }}
+              style={{ letterSpacing: '-0.035em', fontWeight: 700 }}
             >
               {attachmentMeta?.name}
             </h3>
@@ -144,7 +186,7 @@ export function ResultsScreen() {
           <div className="flex items-baseline justify-between gap-3">
             <h3
               className="font-display text-2xl text-[#2A2A2A]"
-              style={{ letterSpacing: '-0.01em' }}
+              style={{ letterSpacing: '-0.035em', fontWeight: 700 }}
             >
               Tes 7 dimensions
             </h3>
@@ -168,25 +210,23 @@ export function ResultsScreen() {
           </div>
         </section>
 
-        {/* CTA Programme — bridge vers /programme avec injection du profil */}
+        {/* CTA Programme — solid brand color (no gradient per HANDOFF) */}
         <section
           className="rounded-3xl p-7 sm:p-8 text-white text-center space-y-5"
-          style={{
-            background: 'linear-gradient(160deg, #E63E5C 0%, #C42D49 100%)',
-          }}
+          style={{ background: '#E63E5C' }}
         >
           <span className="inline-block text-[11px] font-semibold uppercase tracking-[0.18em] text-white/80">
             Et maintenant ?
           </span>
           <h3
             className="font-display text-2xl sm:text-3xl"
-            style={{ letterSpacing: '-0.025em' }}
+            style={{ letterSpacing: '-0.035em', fontWeight: 700 }}
           >
             Transforme ce que tu viens de découvrir en habitude
           </h3>
           <p className="text-white/90 text-[15px] leading-relaxed max-w-md mx-auto">
-            Le test n'est qu'un début. MyRelation t'accompagne au quotidien avec des
-            sessions courtes, dimension par dimension, calibrées sur ton profil
+            Le test n&apos;est qu&apos;un début. MyRelation t&apos;accompagne au quotidien avec
+            des sessions courtes, dimension par dimension, calibrées sur ton profil
             {results.partnerFirstName ? ` et sur ${results.partnerFirstName}` : ''}.
           </p>
           <button
@@ -196,9 +236,9 @@ export function ResultsScreen() {
               router.push('/programme');
             }}
             className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-full bg-white text-[#E63E5C] font-bold text-[16px] hover:bg-white/90 transition-colors"
-            style={{ minHeight: 60, boxShadow: '0 12px 28px -8px rgba(0,0,0,0.18)' }}
+            style={{ minHeight: 60 }}
           >
-            Commencer à m'améliorer
+            Commencer à m&apos;améliorer
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
               <path
                 d="M5 12h14m0 0-5-5m5 5-5 5"
@@ -220,8 +260,8 @@ export function ResultsScreen() {
             Pour rappel
           </p>
           <p className="text-[15px] text-[#5A5A5A] leading-relaxed">
-            Ce test ne remplace pas un accompagnement professionnel. C'est un point de départ
-            pour mieux te connaître et engager la conversation avec ton partenaire.
+            Ce test ne remplace pas un accompagnement professionnel. C&apos;est un point de
+            départ pour mieux te connaître et engager la conversation avec ton partenaire.
           </p>
           {(results.userAge !== undefined ||
             results.partnerAge !== undefined ||
@@ -323,17 +363,15 @@ function PhaseBanner({
     <section
       className="rounded-3xl p-6 space-y-3"
       style={{
-        background: `linear-gradient(160deg, ${phase.accent}14 0%, ${phase.accent}26 100%)`,
+        background: '#FFF8F0',
         border: `1px solid ${phase.accent}3a`,
+        borderLeft: `5px solid ${phase.accent}`,
       }}
     >
       <div className="flex items-start gap-3">
         <span
-          className="inline-flex items-center justify-center w-10 h-10 rounded-full flex-shrink-0 text-white font-bold"
-          style={{
-            background: phase.accent,
-            boxShadow: `0 8px 20px -8px ${phase.accent}aa`,
-          }}
+          className="inline-flex items-center justify-center w-10 h-10 rounded-full flex-shrink-0 text-white"
+          style={{ background: phase.accent }}
         >
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
             <path
@@ -354,7 +392,7 @@ function PhaseBanner({
           </p>
           <h3
             className="mt-1 font-display text-xl text-[#2A2A2A] leading-tight"
-            style={{ letterSpacing: '-0.01em' }}
+            style={{ letterSpacing: '-0.035em', fontWeight: 700 }}
           >
             {phase.label} <span className="text-[#5A5A5A] text-[15px]">· {phase.range}</span>
           </h3>
@@ -365,20 +403,6 @@ function PhaseBanner({
         {phase.normative_note}
       </p>
     </section>
-  );
-}
-
-function ProfileIconBadge({ color, index }: { color: string; index: number }) {
-  return (
-    <div
-      className="w-14 h-14 rounded-2xl flex-shrink-0 flex items-center justify-center text-white font-bold text-lg"
-      style={{
-        background: `linear-gradient(135deg, ${color} 0%, ${color}cc 100%)`,
-        boxShadow: `0 8px 20px -8px ${color}aa`,
-      }}
-    >
-      {index}
-    </div>
   );
 }
 
@@ -406,26 +430,41 @@ function DimensionCard({
   const meta = dimensionLevelMeta[level];
   const content = getDimensionContent(dimension, level, phase);
   const color = dimensionColors[dimension];
+  const tint = dimensionColorsTint[dimension];
 
   return (
-    <div className="rounded-3xl bg-white border border-[#E8E2DA] p-5 space-y-4">
+    <div
+      className="rounded-3xl p-5 space-y-4"
+      style={{
+        background: tint,
+        border: `1px solid ${color}33`,
+        borderLeft: `5px solid ${color}`,
+      }}
+    >
       <div className="flex items-center justify-between gap-3">
         <h4
-          className="font-display text-[18px] text-[#2A2A2A] leading-tight"
-          style={{ letterSpacing: '-0.01em' }}
+          className="font-display text-[18px] leading-tight"
+          style={{
+            letterSpacing: '-0.035em',
+            fontWeight: 700,
+            color: color,
+          }}
         >
           {dimensionFullLabels[dimension]}
         </h4>
         <span
-          className="text-[12px] font-semibold uppercase tracking-wider"
-          style={{ color: meta.color }}
+          className="level-pill"
+          style={{
+            background: meta.bg,
+            color: meta.color,
+          }}
         >
           {meta.label}
         </span>
       </div>
 
       <div className="flex items-center gap-3">
-        <div className="flex-1 h-2 bg-[#F3ECE4] rounded-full overflow-hidden">
+        <div className="flex-1 h-2 bg-white rounded-full overflow-hidden">
           <div
             className="h-full rounded-full transition-all duration-700"
             style={{ width: `${score}%`, background: color }}
@@ -441,13 +480,13 @@ function DimensionCard({
 
       {content.positives.length > 0 && (
         <div>
-          <p className="text-[11px] uppercase tracking-widest text-[#5B9D7C] font-semibold mb-1.5">
+          <p className="text-[11px] uppercase tracking-widest text-[#5F8862] font-semibold mb-1.5">
             Ce qui va bien
           </p>
           <ul className="space-y-1.5">
             {content.positives.map((p, i) => (
               <li key={i} className="text-[13.5px] text-[#2A2A2A] flex gap-2 leading-snug">
-                <span className="text-[#5B9D7C] font-bold flex-shrink-0">+</span>
+                <span className="text-[#5F8862] font-bold flex-shrink-0">+</span>
                 <span>{p}</span>
               </li>
             ))}
@@ -457,13 +496,13 @@ function DimensionCard({
 
       {content.negatives.length > 0 && (
         <div>
-          <p className="text-[11px] uppercase tracking-widest text-[#C9A86A] font-semibold mb-1.5">
+          <p className="text-[11px] uppercase tracking-widest text-[#9C7E2A] font-semibold mb-1.5">
             Ce qui peut progresser
           </p>
           <ul className="space-y-1.5">
             {content.negatives.map((n, i) => (
               <li key={i} className="text-[13.5px] text-[#2A2A2A] flex gap-2 leading-snug">
-                <span className="text-[#C9A86A] font-bold flex-shrink-0">→</span>
+                <span className="text-[#9C7E2A] font-bold flex-shrink-0">→</span>
                 <span>{n}</span>
               </li>
             ))}
@@ -510,7 +549,7 @@ function ResourcesCard({ level }: { level: 'red' | 'critical' | 'amber' | 'green
           </p>
           <h3
             className="mt-1 font-display text-xl leading-tight"
-            style={{ letterSpacing: '-0.01em' }}
+            style={{ letterSpacing: '-0.035em', fontWeight: 700 }}
           >
             {isCritical
               ? 'Tu mérites d’être en sécurité dans ta relation'
@@ -520,7 +559,7 @@ function ResourcesCard({ level }: { level: 'red' | 'critical' | 'amber' | 'green
       </div>
       <p className="text-[14.5px] leading-relaxed" style={{ opacity: isCritical ? 0.92 : 0.85 }}>
         {isCritical
-          ? "Tes réponses indiquent une situation qui mérite une attention particulière. Tu n'es pas seul·e — un professionnel saura t'écouter, sans jugement."
+          ? "Tes réponses indiquent une situation qui mérite une attention particulière. Tu n'es pas seul·e, un professionnel saura t'écouter, sans jugement."
           : "Tes réponses font remonter quelques points de vigilance autour du contrôle, de la jalousie ou de la confiance. Ce n'est pas un diagnostic, mais un signal qui mérite d'être regardé."}
       </p>
       <ul
