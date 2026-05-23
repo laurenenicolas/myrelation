@@ -34,10 +34,11 @@ export default function ApprentissagesPage() {
       <div className={styles.view}>
         <h1
           style={{
-            fontFamily: 'Instrument Serif, ui-serif, serif',
-            fontSize: 28,
+            fontFamily: 'var(--font-display), Manrope, ui-sans-serif, system-ui, sans-serif',
+            fontSize: 38,
             margin: '0 0 4px',
-            fontWeight: 400,
+            fontWeight: 700,
+            letterSpacing: '-0.035em',
           }}
         >
           Mes apprentissages
@@ -110,11 +111,13 @@ export default function ApprentissagesPage() {
                   </div>
                   <div
                     style={{
-                      fontFamily: 'Instrument Serif, ui-serif, serif',
+                      fontFamily: 'var(--font-display), Manrope, ui-sans-serif, system-ui, sans-serif',
                       fontSize: 19,
                       margin: '8px 0 14px',
                       lineHeight: 1.1,
                       paddingRight: 26,
+                      fontWeight: 700,
+                      letterSpacing: '-0.01em',
                     }}
                   >
                     {genderize(memo.title, profile)}

@@ -21,7 +21,7 @@ export default function ParcoursPage() {
   return (
     <WindowChrome>
       <div className={styles.view}>
-        <h1 className="page" style={{ fontFamily: 'Instrument Serif, ui-serif, serif', fontSize: 28, margin: '0 0 4px', fontWeight: 400 }}>
+        <h1 className="page" style={{ fontFamily: 'var(--font-display), Manrope, ui-sans-serif, system-ui, sans-serif', fontSize: 38, margin: '0 0 4px', fontWeight: 700, letterSpacing: '-0.035em' }}>
           Ton programme
         </h1>
         <p className={styles.pageSub}>
@@ -77,7 +77,7 @@ export default function ParcoursPage() {
                       padding: '4px 9px',
                       borderRadius: 30,
                       background:
-                        readyCount > 0 ? meta.color : 'var(--line)',
+                        readyCount > 0 ? '#E63E5C' : 'var(--line)',
                       color: readyCount > 0 ? '#fff' : 'var(--ink-soft)',
                     }}
                   >
@@ -105,13 +105,15 @@ export default function ParcoursPage() {
                                 width: 26,
                                 height: 26,
                                 borderRadius: '50%',
-                                border: `2px solid ${meta.color}`,
+                                border: `2px solid ${meta.primary}`,
                                 color: meta.color,
+                                background: meta.tint,
                                 display: 'flex',
                                 alignItems: 'center',
                                 justifyContent: 'center',
-                                fontWeight: 600,
+                                fontWeight: 700,
                                 fontSize: 12,
+                                fontFamily: 'var(--font-display), Manrope, sans-serif',
                               }}
                             >
                               {lvl.n}
