@@ -1,4 +1,4 @@
-﻿import Link from 'next/link';
+import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import {
   profiles,
@@ -12,6 +12,28 @@ export function generateStaticParams() {
   return profiles.map((p) => ({ profileId: p.id }));
 }
 
+// Mapping EN (RelationalPattern type) → FR (CSS tokens --p-*)
+const PATTERN_TOKEN: Record<RelationalPattern, string> = {
+  giver: 'donneur',
+  protector: 'protecteur',
+  adventurer: 'aventurier',
+  fusional: 'fusionnel',
+  independent: 'independant',
+  builder: 'batisseur',
+};
+
+const PATTERN_COLORS: Record<
+  RelationalPattern,
+  { primary: string; tint: string; deep: string }
+> = {
+  giver:       { primary: '#F0D89C', tint: '#FBF3DC', deep: '#8A6F2E' },
+  protector:   { primary: '#B0C3DE', tint: '#ECF1F8', deep: '#46618F' },
+  adventurer:  { primary: '#F0B8A2', tint: '#FCEBE2', deep: '#A56146' },
+  fusional:    { primary: '#E5A8C2', tint: '#F9E6EE', deep: '#944063' },
+  independent: { primary: '#A8CFBA', tint: '#E7F2EC', deep: '#3F7560' },
+  builder:     { primary: '#B8C2CC', tint: '#ECEFF2', deep: '#57677A' },
+};
+
 export default async function PortraitPage({
   params,
 }: {
@@ -24,9 +46,8 @@ export default async function PortraitPage({
   const [styleKey, patternKey] = profileId.split('_') as [AttachmentStyle, RelationalPattern];
   const styleMeta = attachmentStyles[styleKey];
   const patternMeta = relationalPatternsMeta[patternKey];
+  const pc = PATTERN_COLORS[patternKey] ?? PATTERN_COLORS.builder;
 
-  // SECURITY : ne render que les ids qui existent vraiment, sinon afficher
-  // un fallback non-cliquable (évite tout 404).
   const renderCompatChip = (id: string) => {
     const p = getProfileById(id);
     if (!p) {
@@ -55,9 +76,7 @@ export default async function PortraitPage({
 
         <header
           className="rounded-3xl p-7 sm:p-9 text-white relative overflow-hidden"
-          style={{
-            background: `linear-gradient(160deg, ${profile.color_primary} 0%, ${profile.color_primary}c4 100%)`,
-          }}
+          style={{ background: pc.deep }}
         >
           <div className="relative space-y-4">
             <p className="text-[11px] uppercase tracking-widest text-white/70 font-semibold">
@@ -65,7 +84,7 @@ export default async function PortraitPage({
             </p>
             <h1
               className="font-display text-[36px] sm:text-[44px] leading-[1.05]"
-              style={{ letterSpacing: '-0.015em' }}
+              style={{ letterSpacing: '-0.035em', fontWeight: 700 }}
             >
               {profile.name}
             </h1>
@@ -76,17 +95,26 @@ export default async function PortraitPage({
           </div>
         </header>
 
-        <section className="rounded-3xl bg-white border border-[#E8E2DA] p-6 space-y-3">
+        <section
+          className="rounded-3xl p-6 space-y-3"
+          style={{
+            background: pc.tint,
+            border: `1px solid ${pc.primary}`,
+          }}
+        >
           <h2
-            className="font-display text-xl text-[#2A2A2A]"
-            style={{ letterSpacing: '-0.01em' }}
+            className="font-display text-xl"
+            style={{ letterSpacing: '-0.035em', color: pc.deep, fontWeight: 700 }}
           >
             Composition de ton portrait
           </h2>
           <div className="grid sm:grid-cols-2 gap-4">
             <div>
-              <p className="text-[11px] uppercase tracking-widest text-[#5A5A5A] font-semibold">
-                Style d'attachement
+              <p
+                className="text-[11px] uppercase tracking-widest font-semibold"
+                style={{ color: pc.deep, opacity: 0.7 }}
+              >
+                Style d&apos;attachement
               </p>
               <p className="mt-1 font-semibold text-[#2A2A2A]">{styleMeta?.name}</p>
               <p className="mt-1 text-[13px] text-[#5A5A5A] leading-relaxed">
@@ -94,7 +122,10 @@ export default async function PortraitPage({
               </p>
             </div>
             <div>
-              <p className="text-[11px] uppercase tracking-widest text-[#5A5A5A] font-semibold">
+              <p
+                className="text-[11px] uppercase tracking-widest font-semibold"
+                style={{ color: pc.deep, opacity: 0.7 }}
+              >
                 Pattern relationnel
               </p>
               <p className="mt-1 font-semibold text-[#2A2A2A]">{patternMeta?.name}</p>
@@ -108,7 +139,7 @@ export default async function PortraitPage({
         <section className="space-y-3">
           <h2
             className="font-display text-2xl text-[#2A2A2A]"
-            style={{ letterSpacing: '-0.01em' }}
+            style={{ letterSpacing: '-0.035em', fontWeight: 700 }}
           >
             La dynamique de couple typique
           </h2>
@@ -121,14 +152,14 @@ export default async function PortraitPage({
           <div className="rounded-3xl bg-white border border-[#E8E2DA] p-6 space-y-3">
             <h3
               className="font-display text-xl text-[#2A2A2A]"
-              style={{ letterSpacing: '-0.01em' }}
+              style={{ letterSpacing: '-0.035em', fontWeight: 700 }}
             >
               Tes 4 forces
             </h3>
             <ul className="space-y-2.5">
               {profile.strengths.map((s, i) => (
                 <li key={i} className="flex gap-2.5 text-[14px] text-[#2A2A2A] leading-snug">
-                  <span className="text-[#5B9D7C] font-bold flex-shrink-0">+</span>
+                  <span className="text-[#5F8862] font-bold flex-shrink-0">+</span>
                   <span>{s}</span>
                 </li>
               ))}
@@ -137,7 +168,7 @@ export default async function PortraitPage({
           <div className="rounded-3xl bg-white border border-[#E8E2DA] p-6 space-y-3">
             <h3
               className="font-display text-xl text-[#2A2A2A]"
-              style={{ letterSpacing: '-0.01em' }}
+              style={{ letterSpacing: '-0.035em', fontWeight: 700 }}
             >
               Tes 4 points de vigilance
             </h3>
@@ -155,16 +186,19 @@ export default async function PortraitPage({
         <section
           className="rounded-3xl p-7 space-y-3"
           style={{
-            background: `linear-gradient(160deg, ${profile.color_primary}0d 0%, ${profile.color_primary}1f 100%)`,
-            border: `1px solid ${profile.color_primary}33`,
+            background: pc.tint,
+            border: `1px solid ${pc.primary}`,
           }}
         >
-          <p className="text-[11px] uppercase tracking-widest font-semibold text-[#5A5A5A]">
+          <p
+            className="text-[11px] uppercase tracking-widest font-semibold"
+            style={{ color: pc.deep, opacity: 0.7 }}
+          >
             Ton chemin de croissance
           </p>
           <h3
-            className="font-display text-xl text-[#2A2A2A]"
-            style={{ letterSpacing: '-0.01em' }}
+            className="font-display text-xl"
+            style={{ letterSpacing: '-0.035em', color: pc.deep, fontWeight: 700 }}
           >
             Où aller maintenant
           </h3>
@@ -174,12 +208,12 @@ export default async function PortraitPage({
         <section className="rounded-3xl bg-white border border-[#E8E2DA] p-6 space-y-4">
           <h3
             className="font-display text-xl text-[#2A2A2A]"
-            style={{ letterSpacing: '-0.01em' }}
+            style={{ letterSpacing: '-0.035em', fontWeight: 700 }}
           >
             Compatibilités
           </h3>
           <div>
-            <p className="text-[11px] uppercase tracking-widest text-[#5B9D7C] font-semibold mb-2">
+            <p className="text-[11px] uppercase tracking-widest text-[#5F8862] font-semibold mb-2">
               Profils qui matchent bien
             </p>
             <ul className="flex flex-wrap gap-2">
@@ -190,7 +224,7 @@ export default async function PortraitPage({
                     <li key={id}>
                       <Link
                         href={`/test/portrait/${id}`}
-                        className="inline-flex items-center px-3 py-1.5 rounded-full bg-[#5B9D7C]/10 text-[#5B9D7C] text-[13px] font-medium hover:bg-[#5B9D7C]/20"
+                        className="inline-flex items-center px-3 py-1.5 rounded-full bg-[#5F8862]/10 text-[#5F8862] text-[13px] font-medium hover:bg-[#5F8862]/20"
                       >
                         {r.name}
                       </Link>
@@ -202,7 +236,7 @@ export default async function PortraitPage({
             </ul>
           </div>
           <div>
-            <p className="text-[11px] uppercase tracking-widest text-[#C9A86A] font-semibold mb-2">
+            <p className="text-[11px] uppercase tracking-widest text-[#9B7C3F] font-semibold mb-2">
               Profils qui demandent plus de travail
             </p>
             <ul className="flex flex-wrap gap-2">
@@ -213,7 +247,7 @@ export default async function PortraitPage({
                     <li key={id}>
                       <Link
                         href={`/test/portrait/${id}`}
-                        className="inline-flex items-center px-3 py-1.5 rounded-full bg-[#C9A86A]/10 text-[#9B7C3F] text-[13px] font-medium hover:bg-[#C9A86A]/20"
+                        className="inline-flex items-center px-3 py-1.5 rounded-full bg-[#9B7C3F]/10 text-[#9B7C3F] text-[13px] font-medium hover:bg-[#9B7C3F]/20"
                       >
                         {r.name}
                       </Link>
@@ -230,7 +264,6 @@ export default async function PortraitPage({
           <Link
             href="/test"
             className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#E63E5C] text-white font-semibold text-[15px] hover:bg-[#D4356B] transition-colors"
-            style={{ boxShadow: '0 12px 28px -10px rgba(230,62,92,0.55)' }}
           >
             ← Retour aux résultats
           </Link>
@@ -239,3 +272,6 @@ export default async function PortraitPage({
     </div>
   );
 }
+
+// PATTERN_TOKEN kept for future use (could drive CSS module classnames if needed)
+void PATTERN_TOKEN;
