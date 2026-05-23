@@ -79,48 +79,24 @@ export const dimensionFullLabels: Record<DimensionId, string> = {
   soutien_coregulation: 'Soutien & équipe',
 };
 
-// Couleurs deep par dimension (pastel v2, voir globals.css --d-*-deep)
 export const dimensionColors: Record<DimensionId, string> = {
-  communication: '#5A8B97',
-  affection_appreciation: '#B87555',
-  conflits_reparation: '#9B6B5C',
-  intimite: '#B36180',
-  confiance_attachement: '#5F8862',
-  engagement_projet: '#9C7E2A',
-  soutien_coregulation: '#6E5AA8',
+  communication: '#5B7C99',
+  affection_appreciation: '#E68D6B',
+  conflits_reparation: '#B85C5C',
+  intimite: '#A86B8C',
+  confiance_attachement: '#6B8E7F',
+  engagement_projet: '#C9A86A',
+  soutien_coregulation: '#7F77DD',
 };
 
-// Couleurs primary (pastel doux) par dimension — pour fonds / accents légers
-export const dimensionColorsPrimary: Record<DimensionId, string> = {
-  communication: '#B5D4DD',
-  affection_appreciation: '#F5C2A0',
-  conflits_reparation: '#DCBAB0',
-  intimite: '#F2BAC9',
-  confiance_attachement: '#BAD3B8',
-  engagement_projet: '#ECD9A2',
-  soutien_coregulation: '#CCBAE5',
-};
-
-// Couleurs tint (fonds très doux) par dimension
-export const dimensionColorsTint: Record<DimensionId, string> = {
-  communication: '#F1F7F9',
-  affection_appreciation: '#FDF2E8',
-  conflits_reparation: '#F8EEE9',
-  intimite: '#FBECF1',
-  confiance_attachement: '#EEF5ED',
-  engagement_projet: '#F9F2DE',
-  soutien_coregulation: '#F1ECF8',
-};
-
-// Pills de niveau sémantiques (rouge → vert pastel)
 export const dimensionLevelMeta: Record<
   DimensionLevel,
-  { label: string; color: string; bg: string; range: [number, number] }
+  { label: string; color: string; range: [number, number] }
 > = {
-  fragile:     { label: 'à renforcer', color: '#9C3F3F', bg: '#F8D7D7', range: [0, 30] },
-  a_renforcer: { label: 'à renforcer', color: '#9C3F3F', bg: '#F8D7D7', range: [31, 50] },
-  solide:      { label: 'solide moyen', color: '#8E6E20', bg: '#F5E3B8', range: [51, 70] },
-  excellent:   { label: 'excellent', color: '#386B33', bg: '#C2E0BD', range: [71, 100] },
+  fragile: { label: 'Fragile', color: '#B85C5C', range: [0, 30] },
+  a_renforcer: { label: 'À renforcer', color: '#C9A86A', range: [31, 50] },
+  solide: { label: 'Solide', color: '#6B8E7F', range: [51, 70] },
+  excellent: { label: 'Excellent', color: '#5B9D7C', range: [71, 100] },
 };
 
 export function getDimensionLevel(score: number): DimensionLevel {

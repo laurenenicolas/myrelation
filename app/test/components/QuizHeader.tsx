@@ -49,7 +49,7 @@ export function QuizHeader({
           />
           <span
             style={{
-              fontFamily: 'var(--font-display), Manrope, ui-sans-serif, system-ui, sans-serif',
+              fontFamily: 'Roboto, ui-sans-serif, system-ui, sans-serif',
               fontWeight: 700,
               fontSize: 19,
               letterSpacing: '-0.04em',
@@ -58,7 +58,7 @@ export function QuizHeader({
             }}
           >
             my
-            <span style={{ color: '#E63E5C', fontWeight: 700 }}>relation</span>
+            <span style={{ color: '#E63E5C', fontWeight: 800 }}>relation</span>
           </span>
         </Link>
       </div>

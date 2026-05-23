@@ -1,46 +1,34 @@
 'use client';
-import { blocks, dimensionColors } from '../lib/quiz-data';
-import type { DimensionId } from '../lib/types';
-
-const BRAND = '#E63E5C';
-const TINT = '#F3ECE4';
-
-function colorForBlock(colorRef: string): string {
-  if ((dimensionColors as Record<string, string>)[colorRef]) {
-    return (dimensionColors as Record<string, string>)[colorRef as DimensionId];
-  }
-  return BRAND;
-}
+import { blocks, designSystem } from '../lib/quiz-data';
 
 export function QuizProgress({
   currentBlockIndex,
+  blockColor,
 }: {
   currentBlockIndex: number;
-  /** @deprecated kept for backward compat, color is now computed per segment */
-  blockColor?: string;
+  blockColor: string;
 }) {
   const total = blocks.length;
   return (
     <div className="w-full max-w-2xl mx-auto px-6 pt-5">
-      <div className="grid gap-1.5" style={{ gridTemplateColumns: `repeat(${total}, 1fr)` }}>
+      <div className="flex gap-1.5">
         {blocks.map((b, i) => {
-          const color = colorForBlock(b.color_ref);
           const done = i < currentBlockIndex - 1;
           const active = i === currentBlockIndex - 1;
-          const reached = done || active;
           return (
             <div
               key={b.id}
+              className="flex-1 h-1 rounded-full overflow-hidden bg-[#E8E2DA]"
               title={b.label}
-              style={{
-                height: 5,
-                borderRadius: 30,
-                background: reached
-                  ? color
-                  : `color-mix(in oklab, ${color} 25%, ${TINT})`,
-                transition: 'background .35s ease',
-              }}
-            />
+            >
+              <div
+                className="h-full transition-all duration-500"
+                style={{
+                  width: done ? '100%' : active ? '50%' : '0%',
+                  background: done || active ? blockColor : designSystem.border_subtle,
+                }}
+              />
+            </div>
           );
         })}
       </div>
