@@ -42,6 +42,22 @@ function buildBaseSequence(): string[] {
   return seq;
 }
 
+/**
+ * Règles de saut conditionnel : certaines questions sont insérées dans la séquence
+ * de base mais ne doivent être posées que sous condition (vs adaptive_branches qui
+ * elles, sont insérées dynamiquement).
+ */
+function shouldSkipQuestion(qid: string, answers: Record<string, Answer>): boolean {
+  // Q7B (infidélité) : ne poser que si Q6 (événements marquants) inclut "trust_crisis"
+  if (qid === 'Q7B') {
+    const q6 = answers['Q6'];
+    if (q6 && Array.isArray(q6.selected)) {
+      if (!q6.selected.includes('trust_crisis')) return true;
+    }
+  }
+  return false;
+}
+
 function applyBranchUpdates(
   sequence: string[],
   triggered: string[],
@@ -146,17 +162,35 @@ export const useQuizStore = create<QuizState>()(
 
       goNext: () => {
         const state = get();
-        if (state.cursor >= state.sequence.length - 1) {
+        let next = state.cursor + 1;
+        while (next < state.sequence.length) {
+          const qid = state.sequence[next];
+          if (qid && shouldSkipQuestion(qid, state.answers)) {
+            next += 1;
+            continue;
+          }
+          break;
+        }
+        if (next >= state.sequence.length) {
           set({ phase: 'calculating' });
           return;
         }
-        set({ cursor: state.cursor + 1 });
+        set({ cursor: next });
       },
 
       goBack: () => {
         const state = get();
-        if (state.cursor <= 0) return;
-        set({ cursor: state.cursor - 1 });
+        let prev = state.cursor - 1;
+        while (prev >= 0) {
+          const qid = state.sequence[prev];
+          if (qid && shouldSkipQuestion(qid, state.answers)) {
+            prev -= 1;
+            continue;
+          }
+          break;
+        }
+        if (prev < 0) return;
+        set({ cursor: prev });
       },
 
       currentQuestionId: () => get().sequence[get().cursor],

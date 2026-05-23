@@ -3,8 +3,8 @@ import Link from 'next/link';
 
 /**
  * En-tête commun aux écrans du quiz (intro, quiz, calcul, résultats).
- * Affiche le logo cliquable à gauche pour revenir à la landing.
- * Variante "compact" pour les écrans de quiz qui ont déjà une barre de progression.
+ * Logo combiné cœur + "myrelation" en un seul PNG haute qualité,
+ * cliquable pour revenir à la landing.
  */
 export function QuizHeader({
   variant = 'default',
@@ -12,6 +12,9 @@ export function QuizHeader({
   variant?: 'default' | 'compact';
 }) {
   const isCompact = variant === 'compact';
+  const height = isCompact ? 32 : 38;
+  const ratio = 1727 / 424;
+  const width = Math.round(height * ratio);
   return (
     <header
       className="w-full"
@@ -27,39 +30,26 @@ export function QuizHeader({
     >
       <div
         className="max-w-7xl mx-auto px-5 sm:px-8 flex items-center justify-between"
-        style={{ height: isCompact ? 56 : 64 }}
+        style={{ height: isCompact ? 60 : 68 }}
       >
         <Link
           href="/landing.html"
-          aria-label="Retour à l'accueil MyRelation"
-          style={{
-            display: 'inline-flex',
-            alignItems: 'center',
-            gap: 10,
-            textDecoration: 'none',
-          }}
+          aria-label="MyRelation, retour à l'accueil"
+          style={{ display: 'inline-flex', alignItems: 'center' }}
         >
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/logo.png"
+            src="/logo-full.png"
             alt="MyRelation"
-            width={isCompact ? 36 : 40}
-            height={isCompact ? 36 : 40}
-            style={{ display: 'block', objectFit: 'contain', flexShrink: 0 }}
-          />
-          <span
+            width={width}
+            height={height}
             style={{
-              fontFamily: 'Roboto, ui-sans-serif, system-ui, sans-serif',
-              fontWeight: 700,
-              fontSize: 19,
-              letterSpacing: '-0.04em',
-              color: '#2A2A2A',
-              lineHeight: 1,
+              display: 'block',
+              objectFit: 'contain',
+              height: height,
+              width: 'auto',
             }}
-          >
-            my
-            <span style={{ color: '#E63E5C', fontWeight: 800 }}>relation</span>
-          </span>
+          />
         </Link>
       </div>
     </header>

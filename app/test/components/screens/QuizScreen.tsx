@@ -55,6 +55,10 @@ export function QuizScreen() {
     if (lastCursorRef.current !== cursor) {
       lastCursorRef.current = cursor;
       setInteractionTick(0);
+      // Scroll en haut pour que la nouvelle question soit visible
+      if (typeof window !== 'undefined') {
+        window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
+      }
     }
   }, [cursor]);
 
@@ -140,7 +144,11 @@ export function QuizScreen() {
           <div key={currentId} className="space-y-6 animate-mr-fade-in">
             <h1
               className="font-display text-[26px] sm:text-[32px] leading-[1.2] text-[#2A2A2A]"
-              style={{ letterSpacing: '-0.01em' }}
+              style={{
+                letterSpacing: '-0.01em',
+                textWrap: 'balance',
+                wordSpacing: '-0.02em',
+              }}
             >
               {question.label}
             </h1>
@@ -172,15 +180,14 @@ export function QuizScreen() {
                 type="button"
                 onClick={() => goNext()}
                 disabled={!isAnswered}
-                className={`inline-flex items-center gap-2 px-6 py-3.5 rounded-full font-semibold text-[15px] transition-all ${
+                className={`inline-flex items-center gap-1.5 px-5 py-2 rounded-full font-medium text-[13.5px] transition-all ${
                   isAnswered
-                    ? 'bg-[#E63E5C] text-white hover:bg-[#D4356B] shadow-[0_12px_28px_-10px_rgba(230,62,92,0.55)]'
+                    ? 'bg-[#E63E5C] text-white hover:bg-[#D4356B]'
                     : 'bg-[#E8E2DA] text-[#A0A0A0] cursor-not-allowed'
                 }`}
-                style={{ minHeight: 52 }}
               >
                 {isLast ? 'Voir mes portraits' : 'Continuer'}
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
                   <path
                     d="M5 12h14m0 0-5-5m5 5-5 5"
                     stroke="currentColor"
@@ -191,12 +198,11 @@ export function QuizScreen() {
                 </svg>
               </button>
             ) : (
-              // For auto-advancing types, show a discreet skip-ahead button when answered
               <button
                 type="button"
                 onClick={() => goNext()}
                 disabled={!isAnswered}
-                className={`inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-[13px] font-medium transition-all ${
+                className={`inline-flex items-center gap-1.5 px-5 py-2 rounded-full text-[13.5px] font-medium transition-all ${
                   isAnswered
                     ? 'text-[#E63E5C] hover:underline'
                     : 'text-[#C4BDB3] cursor-not-allowed'

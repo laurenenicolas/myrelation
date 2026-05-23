@@ -59,11 +59,11 @@ export function ResultsScreen() {
           </h1>
           <p className="text-[16px] text-[#5A5A5A] leading-relaxed max-w-lg mx-auto pt-2">
             Tu n'es pas qu'un seul portrait. Tu es un mélange unique. Voici tes portraits
-            dominants — clique sur chacun pour le découvrir en détail.
+            dominants,clique sur chacun pour le découvrir en détail.
           </p>
         </header>
 
-        {/* Phase banner — l'interprétation des scores est calibrée par la durée */}
+        {/* Phase banner,l'interprétation des scores est calibrée par la durée */}
         <PhaseBanner phase={phase} durationMonths={results.relationshipDurationMonths} />
 
         {results.redFlags.showResources && <ResourcesCard level={results.redFlags.level} />}
@@ -168,7 +168,7 @@ export function ResultsScreen() {
           </div>
         </section>
 
-        {/* CTA Programme — bridge vers /programme avec injection du profil */}
+        {/* CTA Programme,bridge vers /programme avec injection du profil */}
         <section
           className="rounded-3xl p-7 sm:p-8 text-white text-center space-y-5"
           style={{
@@ -520,7 +520,7 @@ function ResourcesCard({ level }: { level: 'red' | 'critical' | 'amber' | 'green
       </div>
       <p className="text-[14.5px] leading-relaxed" style={{ opacity: isCritical ? 0.92 : 0.85 }}>
         {isCritical
-          ? "Tes réponses indiquent une situation qui mérite une attention particulière. Tu n'es pas seul·e — un professionnel saura t'écouter, sans jugement."
+          ? "Tes réponses indiquent une situation qui mérite une attention particulière. Tu n'es pas seul·e,un professionnel saura t'écouter, sans jugement."
           : "Tes réponses font remonter quelques points de vigilance autour du contrôle, de la jalousie ou de la confiance. Ce n'est pas un diagnostic, mais un signal qui mérite d'être regardé."}
       </p>
       <ul

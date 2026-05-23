@@ -153,7 +153,7 @@ export function AccueilView() {
             <p className={styles.sub}>
               {nextSession
                 ? genderize(nextSession.intro, profile)
-                : 'D\'autres modules arrivent bientôt — reviens pour ta prochaine session.'}
+                : 'D\'autres modules arrivent bientôt,reviens pour ta prochaine session.'}
             </p>
             <button
               type="button"
@@ -247,7 +247,7 @@ export function AccueilView() {
             </div>
           </div>
 
-          {/* Top 3 axes à renforcer — basé sur les vrais scores */}
+          {/* Top 3 axes à renforcer,basé sur les vrais scores */}
           <div className={styles.card}>
             <h3>Tes 3 axes à renforcer</h3>
             <div className={styles.hSub}>Là où tes scores sont les plus bas.</div>
@@ -344,7 +344,7 @@ export function AccueilView() {
             }}
           >
             Pour cette version de test, les niveaux 1 de Communication et Intimité sont
-            jouables. Les autres dimensions et niveaux suivants arrivent bientôt — tes
+            jouables. Les autres dimensions et niveaux suivants arrivent bientôt,tes
             retours nous aident à choisir les prochains.
           </p>
         </div>
