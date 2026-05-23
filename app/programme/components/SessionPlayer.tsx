@@ -219,16 +219,22 @@ export function SessionPlayer({
     router.push('/programme');
   }
 
-  // Anchor : nom du niveau ou label de section
-  const anchor =
+  // Anchor : "Dimension · Niveau X" format per HANDOFF
+  const anchor = isQuiz
+    ? `${(dimMeta?.shortLabel ?? '').toUpperCase()} · QUIZ NIVEAU ${level.n}`
+    : `${(dimMeta?.shortLabel ?? '').toUpperCase()} · NIVEAU ${level.n}`;
+
+  // Compteur "X / Y" pour les cartes (le X coloré dans la couleur dim)
+  const counter =
     step.kind === 'card'
-      ? (currentCard?.kicker ?? '').toUpperCase()
-      : isQuiz
-      ? 'QUIZ DE VALIDATION'
-      : (dimMeta?.label ?? '').toUpperCase();
+      ? { current: step.index + 1, total: cards.length }
+      : null;
 
   return (
-    <div className={styles.session}>
+    <div
+      className={styles.session}
+      style={{ ['--d1' as string]: dimMeta?.color ?? '#E63E5C' }}
+    >
       <div className={styles.sTop}>
         <div className={styles.sBar}>
           <button
@@ -244,6 +250,13 @@ export function SessionPlayer({
           <div className={styles.sprog}>
             <i style={{ width: `${progressPct()}%` }} />
           </div>
+          {counter ? (
+            <span className={styles.sCount}>
+              <b>{counter.current}</b> / {counter.total}
+            </span>
+          ) : (
+            <span className={styles.sCount}></span>
+          )}
         </div>
         <div className={styles.sAnchor}>{anchor}</div>
       </div>

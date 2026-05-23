@@ -148,10 +148,11 @@
 }
 
 h1.page {
-  font-family: 'Roboto', ui-sans-serif, system-ui, sans-serif;
-  font-weight: 400;
-  font-size: 28px;
-  margin: 0 0 4px;
+  font-family: var(--font-display), 'Manrope', ui-sans-serif, system-ui, sans-serif;
+  font-weight: 700;
+  font-size: 38px;
+  margin: 0 0 6px;
+  letter-spacing: -0.035em;
 }
 
 .pageSub {
@@ -161,18 +162,20 @@ h1.page {
 }
 
 .greet {
-  font-family: 'Roboto', ui-sans-serif, system-ui, sans-serif;
-  font-size: 26px;
+  font-family: var(--font-display), 'Manrope', ui-sans-serif, system-ui, sans-serif;
+  font-size: 32px;
   margin: 0 0 20px;
-  font-weight: 400;
+  font-weight: 700;
+  letter-spacing: -0.035em;
 }
 
 .greet small {
-  font-family: 'Roboto', ui-sans-serif, system-ui, sans-serif;
+  font-family: var(--font-body), 'Roboto', ui-sans-serif, system-ui, sans-serif;
   font-size: 13px;
   color: var(--ink-soft);
   font-weight: 400;
   margin-left: 8px;
+  letter-spacing: 0;
 }
 
 .grid {
@@ -232,11 +235,12 @@ h1.page {
 }
 
 .hero h2 {
-  font-family: 'Roboto', ui-sans-serif, system-ui, sans-serif;
+  font-family: var(--font-display), 'Manrope', ui-sans-serif, system-ui, sans-serif;
   font-size: 30px;
-  font-weight: 400;
+  font-weight: 700;
   margin: 0 0 6px;
   line-height: 1.05;
+  letter-spacing: -0.035em;
 }
 
 .hero .sub {
@@ -284,10 +288,11 @@ h1.page {
 }
 
 .card h3 {
-  font-family: 'Roboto', ui-sans-serif, system-ui, sans-serif;
-  font-weight: 400;
+  font-family: var(--font-display), 'Manrope', ui-sans-serif, system-ui, sans-serif;
+  font-weight: 700;
   font-size: 18px;
   margin: 0 0 3px;
+  letter-spacing: -0.035em;
 }
 
 .card .hSub {
@@ -562,7 +567,8 @@ h1.page {
 }
 
 .sBar {
-  display: flex;
+  display: grid;
+  grid-template-columns: 1fr minmax(0, 520px) 1fr;
   align-items: center;
   gap: 14px;
   margin-bottom: 11px;
@@ -570,6 +576,17 @@ h1.page {
   margin-left: auto;
   margin-right: auto;
 }
+.sBar > :first-child { justify-self: start; }
+.sCount {
+  justify-self: end;
+  font-family: var(--font-body), 'Roboto', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink-soft);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.sCount b { color: var(--d1); font-weight: 700; }
 
 .sX {
   width: 30px;
@@ -591,12 +608,11 @@ h1.page {
 }
 
 .sprog {
-  flex: 1;
+  width: 100%;
   height: 7px;
   border-radius: 30px;
   background: var(--line);
   overflow: hidden;
-  max-width: 520px;
 }
 
 .sprog i {
@@ -615,6 +631,7 @@ h1.page {
   font-weight: 600;
   max-width: 1060px;
   margin: 0 auto;
+  text-align: center;
 }
 
 .sBody {
@@ -642,12 +659,15 @@ h1.page {
 }
 
 .q {
-  font-family: 'Roboto', ui-sans-serif, system-ui, sans-serif;
-  font-size: 25px;
-  line-height: 1.15;
-  margin: 0 0 18px;
-  font-weight: 400;
+  font-family: var(--font-display), 'Manrope', ui-sans-serif, system-ui, sans-serif;
+  font-size: 30px;
+  line-height: 1.12;
+  margin: 0 0 22px;
+  font-weight: 700;
   color: var(--ink);
+  letter-spacing: -0.035em;
+  text-align: justify;
+  text-align-last: left;
 }
 
 .capsule {
