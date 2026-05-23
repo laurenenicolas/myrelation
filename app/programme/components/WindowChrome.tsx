@@ -28,18 +28,16 @@ export function WindowChrome({ children }: { children: React.ReactNode }) {
             href="/landing.html"
             className={styles.brandLink}
             aria-label="Retour à l'accueil MyRelation"
+            style={{ display: 'inline-flex', alignItems: 'center' }}
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/logo.png"
+              src="/logo-full.png"
               alt="MyRelation"
-              className={styles.brandLogo}
-              width={40}
-              height={40}
+              width={Math.round(38 * (1727 / 424))}
+              height={38}
+              style={{ display: 'block', objectFit: 'contain', height: 38, width: 'auto' }}
             />
-            <span className={styles.brandWord}>
-              my<b>relation</b>
-            </span>
           </a>
           <nav className={styles.appNav}>
             <Link href="/programme" className={active('/programme')}>

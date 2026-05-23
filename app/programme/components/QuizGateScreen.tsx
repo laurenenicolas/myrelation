@@ -40,28 +40,16 @@ export function QuizGateScreen() {
           <Link
             href="/landing.html"
             aria-label="Retour à l'accueil MyRelation"
-            style={{ display: 'inline-flex', alignItems: 'center', gap: 10, textDecoration: 'none' }}
+            style={{ display: 'inline-flex', alignItems: 'center', textDecoration: 'none' }}
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/logo.png"
+              src="/logo-full.png"
               alt="MyRelation"
-              width={40}
-              height={40}
-              style={{ display: 'block', objectFit: 'contain' }}
+              width={Math.round(38 * (1727 / 424))}
+              height={38}
+              style={{ display: 'block', objectFit: 'contain', height: 38, width: 'auto' }}
             />
-            <span
-              style={{
-                fontFamily: 'Roboto, ui-sans-serif, system-ui, sans-serif',
-                fontWeight: 700,
-                fontSize: 19,
-                letterSpacing: '-0.04em',
-                color: '#2A2A2A',
-                lineHeight: 1,
-              }}
-            >
-              my<span style={{ color: '#E63E5C', fontWeight: 800 }}>relation</span>
-            </span>
           </Link>
         </div>
       </header>
