@@ -3,34 +3,129 @@
 @tailwind utilities;
 
 :root {
+  /* Brand */
+  --brand: #E63E5C;
   --brand-accent: #E63E5C;
+  --brand-light: #F08399;
+  --brand-deep: #C42D49;
+  --brand-soft: #FCEDEF;
+  --brand-tint: #F6D3DA;
   --brand-accent-light: #F08399;
+
+  /* Neutres warm */
+  --warm: #FFF8F0;
+  --warm-dark: #F3ECE4;
+  --warm-darker: #EBDFD0;
   --bg-warm: #FFF8F0;
   --bg-quiz: #FFF8F0;
   --bg-warm-darker: #F3ECE4;
+  --ink: #2A2A2A;
+  --ink-soft: #5A5A5A;
+  --ink-faint: #9A9088;
   --text-primary: #2A2A2A;
   --text-secondary: #5A5A5A;
+  --line: rgba(42, 36, 34, 0.10);
+  --paper: #FAF1E6;
+
+  /* Accents généralistes */
+  --sage: #5F8862;
+  --coral: #E68D6B;
   --green-validation: #1D9E75;
   --violet-soft: #7F77DD;
   --coral-soft: #E68D6B;
   --warning-soft: #C9A86A;
+
+  /* 7 dimensions — palette pastel v2 */
+  --d-communication:        #B5D4DD;
+  --d-communication-tint:   #F1F7F9;
+  --d-communication-deep:   #5A8B97;
+
+  --d-affection:            #F5C2A0;
+  --d-affection-tint:       #FDF2E8;
+  --d-affection-deep:       #B87555;
+
+  --d-conflits:             #DCBAB0;
+  --d-conflits-tint:        #F8EEE9;
+  --d-conflits-deep:        #9B6B5C;
+
+  --d-intimite:             #F2BAC9;
+  --d-intimite-tint:        #FBECF1;
+  --d-intimite-deep:        #B36180;
+
+  --d-confiance:            #BAD3B8;
+  --d-confiance-tint:       #EEF5ED;
+  --d-confiance-deep:       #5F8862;
+
+  --d-engagement:           #ECD9A2;
+  --d-engagement-tint:      #F9F2DE;
+  --d-engagement-deep:      #9C7E2A;
+
+  --d-soutien:              #CCBAE5;
+  --d-soutien-tint:         #F1ECF8;
+  --d-soutien-deep:         #6E5AA8;
+
+  /* 6 patterns de profils — palette pastel */
+  --p-donneur:        #F0D89C; --p-donneur-tint: #FBF3DC; --p-donneur-deep: #8A6F2E;
+  --p-protecteur:     #B0C3DE; --p-protecteur-tint: #ECF1F8; --p-protecteur-deep: #46618F;
+  --p-aventurier:     #F0B8A2; --p-aventurier-tint: #FCEBE2; --p-aventurier-deep: #A56146;
+  --p-fusionnel:      #E5A8C2; --p-fusionnel-tint: #F9E6EE; --p-fusionnel-deep: #944063;
+  --p-independant:    #A8CFBA; --p-independant-tint: #E7F2EC; --p-independant-deep: #3F7560;
+  --p-batisseur:      #B8C2CC; --p-batisseur-tint: #ECEFF2; --p-batisseur-deep: #57677A;
+
+  /* 4 attachments */
+  --a-secure:       #C8DAB6; --a-secure-tint:       #EFF5E6; --a-secure-deep:       #4E703A;
+  --a-anxious:      #F2B591; --a-anxious-tint:      #FCEEE0; --a-anxious-deep:      #A05A2F;
+  --a-avoidant:     #C8C2E0; --a-avoidant-tint:     #EFEDF7; --a-avoidant-deep:     #5E5396;
+  --a-disorganized: #DDB3B3; --a-disorganized-tint: #F6E6E6; --a-disorganized-deep: #8C4F4F;
+
+  /* Niveaux sémantiques (résultats) */
+  --level-low-bg:   #F8D7D7; --level-low-text:   #9C3F3F;
+  --level-med-bg:   #F5E3B8; --level-med-text:   #8E6E20;
+  --level-high-bg:  #D6EBD2; --level-high-text:  #4A7344;
+  --level-excel-bg: #C2E0BD; --level-excel-text: #386B33;
+
+  /* Radius */
+  --r-lg: 22px;
+  --r-md: 14px;
+  --r-sm: 10px;
+
+  /* Typo stacks (renseignées par next/font dans layout.tsx) */
+  --font-display: 'Manrope', ui-sans-serif, system-ui, sans-serif;
+  --font-body: 'Roboto', ui-sans-serif, system-ui, sans-serif;
 }
 
 html { scroll-behavior: smooth; }
 body {
-  font-family: 'Roboto', ui-sans-serif, system-ui, sans-serif;
-  color: var(--text-primary);
-  background: var(--bg-warm);
+  font-family: var(--font-body);
+  color: var(--ink);
+  background: var(--warm);
+  letter-spacing: -0.003em;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-/* "display" = titres premium en Roboto bold (mêmes codes que la landing) */
+/* Titres : Manrope par défaut */
+h1, h2, h3, h4, h5,
 .font-display {
-  font-family: 'Roboto', ui-sans-serif, system-ui, sans-serif;
+  font-family: var(--font-display);
   font-weight: 700;
-  letter-spacing: -0.025em;
+  letter-spacing: -0.035em;
 }
+
+/* Pills de niveau sémantiques */
+.level-pill {
+  display: inline-flex;
+  align-items: center;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 30px;
+  letter-spacing: 0.02em;
+}
+.level-low   { background: var(--level-low-bg);   color: var(--level-low-text); }
+.level-med   { background: var(--level-med-bg);   color: var(--level-med-text); }
+.level-high  { background: var(--level-high-bg);  color: var(--level-high-text); }
+.level-excel { background: var(--level-excel-bg); color: var(--level-excel-text); }
 
 @keyframes mr-fade-in {
   from { opacity: 0; transform: translateY(8px); }
