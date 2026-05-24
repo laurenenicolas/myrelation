@@ -82,7 +82,7 @@
       display: inline-flex;
       gap: 28px;
       white-space: nowrap;
-      animation: marquee 38s linear infinite;
+      animation: marquee 22s linear infinite;
       font-size: 13px;
       color: var(--text-secondary);
       font-weight: 500;
@@ -218,7 +218,7 @@
       position: relative;
       z-index: 2;
       width: 100%;
-      max-width: 460px;
+      max-width: 580px;
       background: #fff;
       border-radius: 28px;
       padding: 22px 24px 20px;
@@ -270,7 +270,8 @@
       margin: 2px 0 0;
       font-size: 12.5px;
       color: var(--text-secondary);
-      line-height: 1.4;
+      line-height: 1.3;
+      white-space: nowrap;
     }
     .score-gain b {
       color: var(--green-validation);
@@ -329,11 +330,12 @@
       display: block;
     }
     .radar-caption {
-      margin: -4px 0 0;
+      margin: 8px 0 4px;
       text-align: center;
       font-size: 11px;
       color: var(--text-secondary);
       letter-spacing: 0.02em;
+      font-style: italic;
     }
 
     /* Top 3 profils dans la score-chart — neutre, sans couleurs par profil */
@@ -574,11 +576,7 @@
       background: linear-gradient(90deg, #5BC299, #1D9E75);
     }
     .step-card::before {
-      content: "";
-      position: absolute;
-      top: 0; left: 0; right: 0; height: 4px;
-      background: linear-gradient(90deg, var(--brand-accent), #F08399);
-      opacity: 0.6;
+      display: none;
     }
 
     /* Dimension chips list */
@@ -638,12 +636,12 @@
   <header class="sticky-header sticky top-0 z-50">
     <div class="max-w-7xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between">
       <a href="/landing.html" class="brand-mark" aria-label="MyRelation, retour à l'accueil">
-        <img src="/logo.png" alt="MyRelation" class="brand-logo" />
+        <img src="logo.png" alt="MyRelation" class="brand-logo" />
         <span class="brand-word">my<span class="accent">relation</span></span>
       </a>
       <nav class="hidden md:flex items-center gap-8 text-sm text-ink-soft">
         <a href="#how" class="hover:text-ink transition-colors">Comment ça marche</a>
-        <a href="#journey" class="hover:text-ink transition-colors">Le parcours</a>
+        <a href="#parcours" class="hover:text-ink transition-colors">Le parcours</a>
         <a href="#science" class="hover:text-ink transition-colors">La science</a>
         <a href="/programme" class="hover:text-ink transition-colors text-xs opacity-70" title="Accède à ton programme">Mon programme</a>
         <a href="/test" class="inline-flex items-center gap-2 bg-brand text-white px-4 py-2.5 rounded-full font-medium hover:bg-brand-deep transition-colors">
@@ -657,7 +655,7 @@
     <div id="mobileMenu" class="hidden md:hidden border-t border-black/5 bg-warm">
       <div class="px-5 py-4 flex flex-col gap-1 text-base">
         <a href="#how" class="py-3 px-2 rounded-lg hover:bg-warm-dark">Comment ça marche</a>
-        <a href="#journey" class="py-3 px-2 rounded-lg hover:bg-warm-dark">Le parcours</a>
+        <a href="#parcours" class="py-3 px-2 rounded-lg hover:bg-warm-dark">Le parcours</a>
         <a href="#science" class="py-3 px-2 rounded-lg hover:bg-warm-dark">La science</a>
         <a href="/test" class="mt-2 btn-primary w-full">Faire le test</a>
         <a href="/programme" class="mt-1 text-center py-2 text-xs text-ink-soft hover:text-ink">Accéder à mon programme</a>
@@ -675,7 +673,7 @@
             <h1 class="font-serif text-[44px] sm:text-[60px] lg:text-[80px] leading-[1.0] font-bold text-balance reveal" style="letter-spacing: -0.035em; padding-top: 18px; font-size: 70px">
               Tu veux savoir où en est <em class="text-brand">vraiment</em> ton couple&nbsp;?
             </h1>
-            <p class="mt-7 text-lg sm:text-xl text-ink-soft max-w-xl lg:max-w-lg mx-auto lg:mx-0 leading-relaxed reveal" style="text-align: justify; text-align-last: left; text-wrap: pretty;">Un test adaptatif de 15 minutes. Tu reçois un rapport complet et personnalisé sur 7 dimensions, ton archétype relationnel parmi 24, et un plan d'action concret pour la suite.</p>
+            <p class="mt-7 text-lg sm:text-xl text-ink-soft max-w-xl lg:max-w-xl mx-auto lg:mx-0 leading-relaxed reveal" style="text-align: justify; text-align-last: left; text-wrap: pretty;">Un test adaptatif de 15 minutes. Tu reçois un rapport complet et personnalisé sur 7 dimensions, ton archétype relationnel parmi 24 profils, et un plan d'action concret pour la suite.</p>
             <div class="mt-9 flex flex-col sm:flex-row gap-3 justify-center lg:justify-start reveal">
               <a href="/test" class="btn-primary">
                 Commencer mon test
@@ -687,19 +685,44 @@
             <!-- Trust marquee under CTA -->
             <div class="mt-7 hero-marquee reveal">
               <div class="hero-marquee-track">
-                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M12 2 4 5v6c0 5 3.5 9.4 8 11 4.5-1.6 8-6 8-11V5l-8-3Z" stroke="currentColor" stroke-width="1.6"/><path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg> Inspiré des recherches Gottman, Bowlby &amp; Chapman</span>
-                <span class="sep">•</span>
-                <span class="sep">•</span>
-                <span>15 min adaptatif · anonyme · sans inscription</span>
-                <span class="sep">•</span>
-                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M3 12h18M12 3v18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg> 7 dimensions analysées · plan d'action personnalisé</span>
-                <!-- duplicate set -->
-                <span aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M12 2 4 5v6c0 5 3.5 9.4 8 11 4.5-1.6 8-6 8-11V5l-8-3Z" stroke="currentColor" stroke-width="1.6"/><path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg> Inspiré des recherches Gottman, Bowlby &amp; Chapman</span>
-                <span class="sep" aria-hidden="true">•</span>
-                <span class="sep" aria-hidden="true">•</span>
-                <span aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> ~15 min adaptatif · anonyme · sans inscription</span>
-                <span class="sep" aria-hidden="true">•</span>
-                <span aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M3 12h18M12 3v18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg> 7 dimensions analysées · plan d'action personnalisé</span>
+                <span>7 dimensions analysées</span>
+                <span class="sep">·</span>
+                <span>Ton archétype parmi 24</span>
+                <span class="sep">·</span>
+                <span>Ton style d'attachement</span>
+                <span class="sep">·</span>
+                <span>Score sur 100</span>
+                <span class="sep">·</span>
+                <span>Plan d'action personnalisé</span>
+                <span class="sep">·</span>
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> 15 min</span>
+                <span class="sep">·</span>
+                <span>Gratuit</span>
+                <span class="sep">·</span>
+                <span>Sans inscription</span>
+                <span class="sep">·</span>
+                <span>Fondé sur la recherche clinique</span>
+                <span class="sep">·</span>
+
+                <!-- duplicate set for seamless loop -->
+                <span aria-hidden="true">7 dimensions analysées</span>
+                <span class="sep" aria-hidden="true">·</span>
+                <span aria-hidden="true">Ton archétype parmi 24</span>
+                <span class="sep" aria-hidden="true">·</span>
+                <span aria-hidden="true">Ton style d'attachement</span>
+                <span class="sep" aria-hidden="true">·</span>
+                <span aria-hidden="true">Score sur 100</span>
+                <span class="sep" aria-hidden="true">·</span>
+                <span aria-hidden="true">Plan d'action personnalisé</span>
+                <span class="sep" aria-hidden="true">·</span>
+                <span aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> 15 min</span>
+                <span class="sep" aria-hidden="true">·</span>
+                <span aria-hidden="true">Gratuit</span>
+                <span class="sep" aria-hidden="true">·</span>
+                <span aria-hidden="true">Sans inscription</span>
+                <span class="sep" aria-hidden="true">·</span>
+                <span aria-hidden="true">Fondé sur la recherche clinique</span>
+                <span class="sep" aria-hidden="true">·</span>
               </div>
             </div>
           </div>
@@ -723,7 +746,7 @@
 
                                                 <!-- Radar / spider chart -->
                 <div class="radar-chart">
-                  <svg viewBox="0 0 400 400" aria-hidden="true">
+                  <svg viewBox="0 40 400 320" aria-hidden="true">
                     <defs>
                       <radialGradient id="radarFill" cx="50%" cy="50%" r="50%">
                         <stop offset="0%" stop-color="#F08399" stop-opacity="0.55"/>
@@ -844,7 +867,7 @@
           <h2 class="mt-3 font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-balance reveal" style="letter-spacing:-0.03em;">
             Trois étapes pour transformer ta relation.
           </h2>
-          <p class="mt-5 text-lg text-ink-soft leading-relaxed text-pretty reveal">Le test n'est qu'un début. Derrière, un vrai compagnon de couple : des actions du jour, des jeux à deux, des niveaux à faire monter, des fiches à collectionner, un thérapeute IA à ton écoute.</p>
+          <p class="mt-5 text-lg text-ink-soft leading-relaxed text-pretty reveal">Le test n'est qu'un début. Derrière, un vrai suivi guidé : des actions du jour, des jeux à deux, des niveaux à faire monter, des fiches à collectionner, un thérapeute IA à ton écoute.</p>
         </div>
 
         <div class="mt-16 grid md:grid-cols-3 gap-6 reveal">
@@ -897,7 +920,7 @@
     </section>
 
     <!-- BEFORE / AFTER comparison -->
-    <section class="py-12 lg:py-16 bg-warm-dark/40">
+    <section id="parcours" class="py-12 lg:py-16 bg-warm-dark/40">
       <div class="max-w-6xl mx-auto px-5 sm:px-8">
         <div class="text-center max-w-3xl mx-auto">
           <span class="kicker reveal">Avant / Après</span>
@@ -957,7 +980,6 @@
             </div>
             <h3 class="mt-5 font-serif text-2xl font-bold leading-tight" style="letter-spacing:-0.025em;">Pilier 1, communication et conflits, méthode Gottman</h3>
             <p class="mt-2 text-sm text-ink-soft leading-relaxed" style="text-align: justify; text-align-last: left; text-wrap: pretty;">Plus de 50 ans d'observation de couples au Gottman Institute. Les quatre cavaliers, la maison de la relation, les tentatives de réparation, et les schémas d'interaction fortement liés à la stabilité du couple. Complété par les travaux de Joel et al. (PNAS, 2020) sur les prédicteurs de la qualité relationnelle en machine learning.</p>
-            <p class="mt-4 text-xs text-ink-soft italic">Sources : Gottman Institute (Université de Washington), Joel et al. PNAS 2020.</p>
           </article>
 
           <article class="bg-white rounded-3xl p-7 border border-black/5 shadow-sm">
@@ -969,7 +991,6 @@
             </div>
             <h3 class="mt-5 font-serif text-2xl font-bold leading-tight" style="letter-spacing:-0.025em;">Pilier 2, attachement et sécurité</h3>
             <p class="mt-2 text-sm text-ink-soft leading-relaxed" style="text-align: justify; text-align-last: left; text-wrap: pretty;">Bowlby, Ainsworth, Hazan et Shaver. L'échelle ECR-R (Fraley, Waller et Brennan 2000, d'après Brennan, Clark et Shaver) pour mesurer ton style d'attachement, sécure, anxieux, évitant ou désorganisé. Et l'approche EFT de Sue Johnson pour la réparation du lien.</p>
-            <p class="mt-4 text-xs text-ink-soft italic">Sources : ECR-R Fraley-Waller-Brennan 2000, Johnson 2008 (Hold Me Tight).</p>
           </article>
 
           <article class="bg-white rounded-3xl p-7 border border-black/5 shadow-sm">
@@ -981,7 +1002,6 @@
             </div>
             <h3 class="mt-5 font-serif text-2xl font-bold leading-tight" style="letter-spacing:-0.025em;">Pilier 3, langages d'amour, intimité et lien au quotidien</h3>
             <p class="mt-2 text-sm text-ink-soft leading-relaxed" style="text-align: justify; text-align-last: left; text-wrap: pretty;">Les 5 langages de Gary Chapman pour comprendre comment vous donnez et recevez l'amour. La théorie triangulaire de Sternberg pour cartographier intimité, passion et engagement. Esther Perel et le modèle du désir réactif pour l'intimité et le désir. Et le coping dyadique de Bodenmann pour le soutien mutuel.</p>
-            <p class="mt-4 text-xs text-ink-soft italic">Sources : Chapman, Sternberg 1986, Perel 2006, Falconier et al. 2015 (méta-analyse).</p>
           </article>
         </div>
 
@@ -1009,8 +1029,8 @@
             <div class="answer">Oui, il sert. Tu reçois un rapport complet et personnalisé sur les 7 dimensions de ta relation, avec ton archétype parmi 24 et ton style d'attachement. Il est fondé sur la recherche clinique, pas sur des questions au hasard. Et il reste accessible à vie.</div>
           </details>
           <details class="faq">
-            <summary>C'est quoi exactement le compagnon, après le test ?<span class="chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M12 5v14m-7-7h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span></summary>
-            <div class="answer">Une action chaque jour, choisie pour ton profil et tes scores. Des jeux à deux, des quiz qui débloquent du contenu, des niveaux à faire monter dimension par dimension, et un thérapeute IA qui te répond quand tu en as besoin. Pas de durée imposée, tu avances à ton rythme.</div>
+            <summary>C'est quoi exactement le suivi, après le test ?<span class="chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M12 5v14m-7-7h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span></summary>
+            <div class="answer">Un suivi guidé avec une session courte chaque jour, environ 8 minutes, choisie pour ton profil et tes scores. Des leçons et des exercices concrets, des jeux à deux, des quiz qui débloquent la suite, des niveaux à faire monter dimension par dimension, et un thérapeute IA qui te répond quand tu en as besoin. Pas de durée imposée, tu avances à ton rythme.</div>
           </details>
           <details class="faq">
             <summary>Combien de temps prend le test ?<span class="chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M12 5v14m-7-7h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span></summary>
@@ -1050,7 +1070,7 @@
         <h2 class="font-serif text-5xl sm:text-6xl lg:text-7xl leading-[1.02] font-medium text-balance">
           Prêt·e à voir la vérité ?
         </h2>
-        <p class="mt-6 text-lg sm:text-xl text-white/90 leading-relaxed">15 minutes. Un rapport complet et personnalisé sur sept dimensions de ta relation, ton archétype parmi 24. Et derrière, un compagnon pour la transformer au quotidien.</p>
+        <p class="mt-6 text-lg sm:text-xl text-white/90 leading-relaxed">15 minutes. Un rapport complet et personnalisé sur sept dimensions de ta relation, ton archétype parmi 24. Et derrière, un suivi pour la transformer au quotidien.</p>
         <div class="mt-10 flex flex-col sm:flex-row gap-3 justify-center">
           <a href="/test" class="btn-light">
             Commencer mon test
@@ -1066,7 +1086,7 @@
       <div class="max-w-7xl mx-auto px-5 sm:px-8 grid md:grid-cols-4 gap-10">
         <div class="md:col-span-2">
           <a href="/landing.html" class="brand-mark">
-            <img src="/logo.png" alt="MyRelation" class="brand-logo" />
+            <img src="logo.png" alt="MyRelation" class="brand-logo" />
             <span class="brand-word">my<span class="accent">relation</span></span>
           </a>
           <p class="mt-4 text-ink-soft leading-relaxed max-w-sm">Comprendre son couple, un test à la fois. Inspiré de 50 ans de recherche en psychologie du couple.</p>
@@ -1075,7 +1095,7 @@
           <p class="text-xs uppercase tracking-widest text-ink-soft font-semibold">Produit</p>
           <ul class="mt-4 space-y-2.5 text-sm">
             <li><a href="#how" class="hover:text-brand">Comment ça marche</a></li>
-            <li><a href="#journey" class="hover:text-brand">Le parcours</a></li>
+            <li><a href="#parcours" class="hover:text-brand">Le parcours</a></li>
             <li></li>
             <li><a href="#science" class="hover:text-brand">La science</a></li>
           </ul>
