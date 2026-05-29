@@ -64,7 +64,7 @@
     .legal-content a { color: #E63E5C; text-decoration: underline; }
     .reset-cookies-card {
       margin-top: 36px;
-      padding: 22px;
+      padding: 24px;
       border-radius: 18px;
       background: #FFF;
       border: 1px solid rgba(42,42,42,0.08);
@@ -79,7 +79,57 @@
       transition: background .15s ease;
     }
     .reset-cookies-card .btn:hover { background: #C42D49; }
-    #cookie-status { margin-top: 14px; font-size: 13.5px; color: #5A5A5A; }
+
+    /* Status row : label + badge + détail */
+    #cookie-status {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px 12px;
+      margin-bottom: 18px;
+      font-size: 13.5px;
+    }
+    #cookie-status .status-label {
+      color: #5A5A5A;
+      font-weight: 500;
+    }
+    #cookie-status .status-detail {
+      color: #5A5A5A;
+    }
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      line-height: 1;
+    }
+    .status-pill .dot {
+      width: 7px; height: 7px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+    .status-pill.accepted { background: #EAF6EE; color: #2E7D4F; }
+    .status-pill.accepted .dot { background: #3FA76A; }
+    .status-pill.refused { background: #F3ECE4; color: #6A5040; }
+    .status-pill.refused .dot { background: #9A9088; }
+    .status-pill.pending { background: #FBF3DC; color: #8A6F2E; }
+    .status-pill.pending .dot { background: #D6B85F; }
+
+    /* Note après reset */
+    .reset-note {
+      margin-top: 14px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: #FBECF1;
+      color: #B36180;
+      font-size: 13px;
+      line-height: 1.5;
+      border-left: 3px solid #E63E5C;
+    }
   </style>
 </head>
 <body>
@@ -123,13 +173,14 @@
 
       <div class="reset-cookies-card">
         <h2 style="margin-top:0;font-size:18px;">Revenir sur ton choix cookies</h2>
+        <div id="cookie-status"></div>
         <p style="margin-bottom:14px;">
-          Tu veux modifier ton consentement aux cookies de mesure d'audience ? Clique ci-dessous, le bandeau s'affichera à nouveau.
+          Tu peux modifier ton consentement à tout moment. Clique ci-dessous, le bandeau s'affichera à nouveau.
         </p>
         <button type="button" id="reset-cookies-btn" class="btn">
           Modifier mon choix
         </button>
-        <p id="cookie-status"></p>
+        <div id="reset-note" class="reset-note" hidden></div>
       </div>
     </div>
   </main>
@@ -161,29 +212,47 @@
       onScroll();
     }
 
-    // Affiche le statut actuel + permet de revenir sur le choix
+    // Affiche le statut actuel sous forme de badge + détail
     function refreshStatus() {
       const status = document.getElementById('cookie-status');
       if (!status) return;
       let current = null;
       try { current = localStorage.getItem('mylovelab_cookie_consent'); } catch(e) {}
+
+      let pillClass, pillLabel, detail;
       if (current === 'accepted') {
-        status.textContent = 'Statut actuel : ✅ Accepté (Clarity + GA4 activés).';
+        pillClass = 'accepted';
+        pillLabel = 'Accepté';
+        detail = 'Microsoft Clarity et Google Analytics 4 sont activés.';
       } else if (current === 'refused') {
-        status.textContent = 'Statut actuel : ❌ Refusé (aucun tracking).';
+        pillClass = 'refused';
+        pillLabel = 'Refusé';
+        detail = 'Aucun outil de mesure d’audience n’est chargé.';
       } else {
-        status.textContent = 'Statut actuel : choix non fait, le bandeau s’affichera à ta prochaine visite.';
+        pillClass = 'pending';
+        pillLabel = 'Non défini';
+        detail = 'Le bandeau s’affichera à ta prochaine visite.';
       }
+
+      status.innerHTML =
+        '<span class="status-label">Ton choix actuel</span>' +
+        '<span class="status-pill ' + pillClass + '">' +
+        '  <span class="dot"></span>' + pillLabel +
+        '</span>' +
+        '<span class="status-detail">' + detail + '</span>';
     }
     document.addEventListener('DOMContentLoaded', refreshStatus);
 
     document.getElementById('reset-cookies-btn').addEventListener('click', function() {
+      const note = document.getElementById('reset-note');
       if (typeof window.resetCookieConsent === 'function') {
         const r = window.resetCookieConsent();
-        const status = document.getElementById('cookie-status');
-        if (status && r && r.note) {
-          status.textContent = r.note;
+        if (note && r && r.note) {
+          note.textContent = r.note;
+          note.hidden = false;
         }
+        // Rafraîchit l'affichage du statut (qui devient "non défini")
+        refreshStatus();
       } else {
         // Fallback si le script consent n'est pas chargé
         try { localStorage.removeItem('mylovelab_cookie_consent'); } catch(e) {}

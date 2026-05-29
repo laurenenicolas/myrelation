@@ -125,8 +125,7 @@
     banner.innerHTML =
       '<div class="mlb-wrap">' +
       '  <p class="mlb-text">' +
-      '    On utilise <strong>Microsoft Clarity</strong> et <strong>Google Analytics 4</strong> pour mesurer l’audience et améliorer le site. ' +
-      '    Tes réponses au test, elles, ne sont jamais collectées. ' +
+      '    On utilise des cookies pour mesurer l’audience du site et l’améliorer. Tu peux accepter ou refuser. ' +
       '    <a href="/politique-confidentialite">En savoir plus</a>' +
       '  </p>' +
       '  <div class="mlb-actions">' +
