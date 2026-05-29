@@ -1,0 +1,1190 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MyRelation · Le test qui révèle ce qui se passe vraiment dans ton couple</title>
+  <meta name="description" content="Un test adaptatif de 12 à 15 minutes inspiré des recherches Gottman, Joel (PNAS), Bowlby, Johnson EFT et Chapman. Rapport personnalisé sur 7 dimensions, 24 archétypes relationnels, compagnon quotidien." />
+  <meta name="theme-color" content="#FFF8F0" />
+  <link rel="icon" type="image/png" href="logo.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: { DEFAULT: '#E63E5C', light: '#F08399', deep: '#C42D49' },
+            warm: { DEFAULT: '#FFF8F0', dark: '#F3ECE4', darker: '#EBDFD0' },
+            ink: { DEFAULT: '#2A2A2A', soft: '#5A5A5A' },
+            sage: '#1D9E75',
+            violet: '#7F77DD',
+            coral: '#E68D6B',
+          },
+          fontFamily: {
+            serif: ['Roboto', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+            sans: ['Roboto', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    :root {
+      --brand-accent: #E63E5C;
+      --brand-accent-light: #F08399;
+      --bg-warm: #FFF8F0;
+      --bg-warm-darker: #F3ECE4;
+      --text-primary: #2A2A2A;
+      --text-secondary: #5A5A5A;
+      --green-validation: #1D9E75;
+      --violet-soft: #7F77DD;
+      --coral-soft: #E68D6B;
+    }
+
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Roboto', ui-sans-serif, system-ui, sans-serif;
+      color: var(--text-primary);
+      background: var(--bg-warm);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+    h1, h2, h3, h4, .font-serif {
+      font-family: 'Roboto', ui-sans-serif, system-ui, sans-serif;
+      letter-spacing: -0.025em;
+      font-weight: 700;
+    }
+    .text-balance { text-wrap: balance; }
+    .text-pretty { text-wrap: pretty; }
+
+    /* Hero marquee,under CTA */
+    .hero-marquee {
+      position: relative;
+      max-width: 560px;
+      margin: 0 auto;
+      overflow: hidden;
+      padding: 14px 0;
+      border-top: 1px solid rgba(0,0,0,0.07);
+      border-bottom: 1px solid rgba(0,0,0,0.07);
+      mask-image: linear-gradient(to right, transparent 0, #000 6%, #000 94%, transparent 100%);
+      -webkit-mask-image: linear-gradient(to right, transparent 0, #000 6%, #000 94%, transparent 100%);
+    }
+    @media (min-width: 1024px) {
+      .hero-marquee { margin-left: 0; margin-right: auto; }
+    }
+    .hero-marquee-track {
+      display: inline-flex;
+      gap: 28px;
+      white-space: nowrap;
+      animation: marquee 22s linear infinite;
+      font-size: 13px;
+      color: var(--text-secondary);
+      font-weight: 500;
+      align-items: center;
+    }
+    .hero-marquee-track > span { display: inline-flex; align-items: center; gap: 8px; }
+    .hero-marquee-track .sep { color: rgba(0,0,0,0.18); font-weight: 400; }
+    @keyframes marquee {
+      from { transform: translateX(0); }
+      to { transform: translateX(-50%); }
+    }
+
+    /* Brand wordmark,modern, minimal logotype */
+    .brand-mark {
+      display: inline-flex; align-items: center; gap: 10px;
+    }
+    .brand-mark .brand-glyph {
+      width: 32px; height: 32px; border-radius: 10px;
+      background: linear-gradient(135deg, #E63E5C 0%, #C42D49 100%);
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 4px 12px -4px rgba(230,62,92,0.45);
+      flex-shrink: 0;
+    }
+    .brand-mark .brand-glyph svg { display: block; }
+    .brand-mark .brand-logo {
+      width: 40px; height: 40px; object-fit: contain; display: block; flex-shrink: 0;
+    }
+    .brand-mark .brand-word {
+      font-family: 'Roboto', sans-serif;
+      font-weight: 700;
+      font-size: 19px;
+      letter-spacing: -0.04em;
+      color: var(--text-primary);
+      line-height: 1;
+    }
+    .brand-mark .brand-word .accent {
+      color: var(--brand-accent);
+      font-weight: 800;
+    }
+    .brand-mark .brand-word.on-warm { color: var(--text-primary); }
+
+    /* HERO bg */
+    .hero-bg {
+      background:
+        radial-gradient(70% 60% at 50% 0%, rgba(240,131,153,0.22) 0%, rgba(240,131,153,0) 60%),
+        radial-gradient(40% 50% at 92% 80%, rgba(127,119,221,0.10) 0%, rgba(127,119,221,0) 55%),
+        radial-gradient(40% 50% at 5% 70%, rgba(230,141,107,0.10) 0%, rgba(230,141,107,0) 55%),
+        linear-gradient(180deg, #FFF8F0 0%, #FBEFE2 100%);
+    }
+
+    /* CTA */
+    .btn-primary {
+      display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+      background: var(--brand-accent); color: #fff;
+      padding: 18px 28px; border-radius: 999px;
+      font-weight: 600;
+      box-shadow: 0 12px 28px -10px rgba(230,62,92,0.55);
+      transition: transform .2s ease, box-shadow .3s ease, background .3s ease;
+      min-height: 60px;
+    }
+    .btn-primary:hover { background: #D43151; transform: translateY(-1px); box-shadow: 0 18px 36px -10px rgba(230,62,92,0.6); }
+    .btn-primary:focus-visible { outline: 3px solid #F08399; outline-offset: 3px; }
+
+    .btn-ghost {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 16px 22px; border-radius: 999px;
+      font-weight: 500; color: var(--text-primary);
+      border: 1px solid rgba(42,42,42,0.14);
+      background: #fff;
+    }
+    .btn-ghost:hover { border-color: var(--brand-accent); color: var(--brand-accent); }
+
+    .btn-light {
+      display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+      background: #fff; color: var(--brand-accent);
+      padding: 18px 28px; border-radius: 999px;
+      font-weight: 600; min-height: 60px;
+      box-shadow: 0 12px 28px -8px rgba(0,0,0,0.18);
+    }
+
+    header.sticky-header {
+      backdrop-filter: saturate(140%) blur(12px);
+      -webkit-backdrop-filter: saturate(140%) blur(12px);
+      background: rgba(255, 248, 240, 0.78);
+      border-bottom: 1px solid transparent;
+      transition: border-color .3s ease;
+    }
+    header.sticky-header.scrolled { border-bottom-color: rgba(42,42,42,0.08); }
+
+    .reveal { opacity: 1; transition: transform .8s ease; }
+    .reveal.is-visible { transform: none; }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal { transform: none; transition: none; }
+      html { scroll-behavior: auto; }
+    }
+
+    /* Pricing card */
+    .plan-card {
+      background: #fff;
+      border-radius: 28px;
+      padding: 32px;
+      border: 1px solid rgba(42,42,42,0.08);
+      box-shadow: 0 30px 60px -32px rgba(42,42,42,0.18);
+      position: relative;
+      display: flex; flex-direction: column;
+    }
+    .plan-card.featured {
+      border: 2px solid var(--brand-accent);
+      box-shadow: 0 36px 80px -24px rgba(230,62,92,0.30);
+      transform: scale(1.04);
+      background: linear-gradient(180deg, #fff 0%, #FFF6F1 100%);
+    }
+    @media (max-width: 900px) { .plan-card.featured { transform: none; } }
+
+    /* Hero score chart,sleek myIQ-style centerpiece */
+    .hero-visual {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 1 / 1.05;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .hero-visual::before {
+      content: "";
+      position: absolute;
+      inset: -8% -8% 0 -8%;
+      background: radial-gradient(55% 50% at 50% 50%, rgba(230,62,92,0.18), rgba(127,119,221,0.08) 45%, transparent 72%);
+      filter: blur(20px);
+      z-index: 0;
+    }
+    .score-chart {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      max-width: 580px;
+      background: #fff;
+      border-radius: 28px;
+      padding: 22px 24px 20px;
+      box-shadow:
+        0 1px 0 rgba(255,255,255,0.9) inset,
+        0 30px 70px -25px rgba(42,42,42,0.18),
+        0 60px 120px -40px rgba(230,62,92,0.14);
+      border: 1px solid rgba(0,0,0,0.04);
+    }
+    .score-chart-header {
+      display: flex; justify-content: space-between; align-items: center; gap: 12px;
+    }
+    .score-chart-label {
+      font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase;
+      color: var(--text-secondary); font-weight: 600;
+    }
+    .score-chart-title-row {
+      display: flex; align-items: center; gap: 14px;
+      flex-wrap: wrap;
+    }
+    .score-chart-title {
+      font-family: 'Roboto', sans-serif; font-weight: 700;
+      font-size: 26px; letter-spacing: -0.025em;
+      color: var(--text-primary);
+    }
+    .score-inline {
+      display: inline-flex; align-items: baseline; gap: 2px;
+      font-family: 'Roboto', sans-serif;
+    }
+    .score-inline b {
+      font-weight: 800; font-size: 32px; letter-spacing: -0.04em;
+      color: var(--brand-accent);
+    }
+    .score-inline-suffix {
+      font-size: 15px; color: var(--text-secondary); font-weight: 500;
+    }
+    .score-chart-pill {
+      background: transparent;
+      color: var(--brand-accent);
+      font-size: 13px; font-weight: 700;
+      padding: 0;
+      display: inline-flex; align-items: center; gap: 6px;
+      flex-shrink: 0;
+    }
+    .score-chart-pill::before { display: none; }
+    .score-chart-pill::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--green-validation); }
+
+    .score-gain {
+      margin: 2px 0 0;
+      font-size: 12.5px;
+      color: var(--text-secondary);
+      line-height: 1.3;
+      white-space: nowrap;
+    }
+    .score-gain b {
+      color: var(--green-validation);
+      font-weight: 700;
+    }
+
+    /* Curve chart */
+    .curve-chart {
+      position: relative;
+      margin-top: 22px;
+      height: 130px;
+    }
+    .curve-chart svg { width: 100%; height: 100%; display: block; overflow: visible; }
+    .curve-x-labels {
+      display: flex; justify-content: space-between; margin-top: 8px;
+      font-size: 10px; color: var(--text-secondary); font-weight: 500;
+    }
+
+    /* Dimensions list at bottom */
+    .score-chart-dims {
+      margin-top: 22px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(0,0,0,0.06);
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 8px;
+    }
+    .score-chart-dim {
+      display: flex; flex-direction: column; align-items: center; gap: 6px;
+    }
+    .score-chart-dim-bar {
+      width: 100%; height: 36px; background: rgba(0,0,0,0.05);
+      border-radius: 6px; position: relative; overflow: hidden;
+      display: flex; align-items: flex-end;
+    }
+    .score-chart-dim-bar > i {
+      display: block; width: 100%; border-radius: 4px 4px 6px 6px;
+    }
+    .score-chart-dim-val {
+      font-family: 'Roboto', sans-serif; font-weight: 700; font-size: 11px;
+      color: var(--text-primary); letter-spacing: -0.02em;
+    }
+    .score-chart-dim-name {
+      font-size: 9px; color: var(--text-secondary); font-weight: 500;
+      letter-spacing: 0.04em; text-transform: uppercase;
+    }
+
+    /* Radar (spider) chart */
+    .radar-chart {
+      margin-top: -4px;
+      margin-bottom: -8px;
+      display: flex; justify-content: center;
+    }
+    .radar-chart svg {
+      width: 100%; max-width: 360px; height: auto;
+      display: block;
+    }
+    .radar-caption {
+      margin: 8px 0 4px;
+      text-align: center;
+      font-size: 11px;
+      color: var(--text-secondary);
+      letter-spacing: 0.02em;
+      font-style: italic;
+    }
+
+    /* Top 3 profils dans la score-chart — neutre, sans couleurs par profil */
+    .top-profiles {
+      margin-top: 6px;
+      padding-top: 8px;
+      border-top: 1px solid rgba(0,0,0,0.06);
+    }
+    .top-profiles-label {
+      font-size: 10px; font-weight: 600;
+      text-transform: uppercase; letter-spacing: 0.18em;
+      color: var(--text-secondary);
+      margin-bottom: 6px;
+    }
+    .top-profiles-list {
+      display: flex; flex-direction: column; gap: 2px;
+    }
+    .tp-item {
+      display: flex; align-items: center; gap: 10px;
+      padding: 4px 4px;
+    }
+    .tp-rank {
+      width: 20px; height: 20px; border-radius: 50%;
+      background: rgba(42,42,42,0.08);
+      color: var(--text-secondary);
+      font-weight: 700; font-size: 10.5px;
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+      font-variant-numeric: tabular-nums;
+    }
+    .tp-name {
+      flex: 1;
+      font-family: 'Roboto', sans-serif;
+      font-weight: 500; font-size: 13px;
+      color: var(--text-primary);
+      letter-spacing: -0.005em;
+    }
+    .tp-pct {
+      font-weight: 700; font-size: 12px;
+      color: var(--text-secondary);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Floating chips around the chart */
+    .hero-chip {
+      position: absolute; z-index: 3;
+      background: #fff;
+      border-radius: 16px;
+      padding: 12px 14px;
+      box-shadow: 0 16px 40px -12px rgba(42,42,42,0.18), 0 1px 0 rgba(255,255,255,0.9) inset;
+      display: flex; align-items: center; gap: 10px;
+      font-size: 13px;
+      border: 1px solid rgba(0,0,0,0.04);
+    }
+    .hero-chip-stars { top: -3%; left: -3%; }
+    .hero-chip-profile { bottom: -2%; right: -2%; }
+    .hero-chip .avatar {
+      width: 32px; height: 32px; border-radius: 50%;
+      background: linear-gradient(135deg, #F08399, #E63E5C);
+      display: flex; align-items: center; justify-content: center;
+      color: #fff; font-weight: 700; font-size: 12px;
+      flex-shrink: 0;
+    }
+
+    /* Legacy stack (kept off) */
+    .hero-stack {
+      position: relative;
+      width: 100%;
+      max-width: 540px;
+      margin: 0 auto;
+      aspect-ratio: 1 / 1.05;
+    }
+    .hero-stack .card {
+      position: absolute;
+      background: #fff;
+      border-radius: 22px;
+      box-shadow: 0 30px 60px -22px rgba(42,42,42,0.25);
+      border: 1px solid rgba(42,42,42,0.06);
+      padding: 18px;
+    }
+    .hero-stack .card.c1 { top: 0; left: 4%; width: 60%; transform: rotate(-4deg); z-index: 3; }
+    .hero-stack .card.c2 { top: 16%; right: 0; width: 60%; transform: rotate(4deg); z-index: 4; background: #2A2A2A; color: #fff; }
+    .hero-stack .card.c3 { bottom: 0; left: 14%; width: 70%; transform: rotate(-2deg); z-index: 5; }
+
+    /* FAQ */
+    details.faq {
+      border-bottom: 1px solid rgba(42,42,42,0.10);
+      padding: 22px 0;
+    }
+    details.faq summary {
+      list-style: none; cursor: pointer;
+      display: flex; align-items: center; justify-content: space-between; gap: 24px;
+      font-weight: 500; font-size: 18px;
+      font-family: 'Roboto', sans-serif;
+    }
+    details.faq summary::-webkit-details-marker { display: none; }
+    details.faq .chev {
+      width: 32px; height: 32px; border-radius: 999px;
+      background: #FFEEF1; color: var(--brand-accent);
+      display: inline-flex; align-items: center; justify-content: center;
+      transition: transform .3s ease, background .3s ease;
+      flex-shrink: 0;
+    }
+    details.faq[open] .chev { transform: rotate(45deg); background: var(--brand-accent); color: #fff; }
+    details.faq .answer { margin-top: 14px; color: var(--text-secondary); line-height: 1.65; max-width: 720px; }
+
+    .badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-size: 11px; font-weight: 600;
+      padding: 5px 10px; border-radius: 999px;
+      letter-spacing: 0.06em; text-transform: uppercase;
+    }
+    .tag {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 8px 14px; border-radius: 999px;
+      background: #fff; border: 1px solid rgba(230,62,92,0.18);
+      color: var(--brand-accent);
+      font-size: 13px; font-weight: 500;
+      box-shadow: 0 2px 6px rgba(42,42,42,0.04);
+    }
+    .kicker {
+      display: inline-block;
+      font-size: 13px; font-weight: 600;
+      letter-spacing: 0.18em; text-transform: uppercase;
+      color: var(--brand-accent);
+    }
+
+    .stars { color: #F2B636; display: inline-flex; gap: 2px; }
+    .stat-num { font-family: 'Roboto', sans-serif; font-weight: 800; font-size: 48px; line-height: 1; color: var(--brand-accent); letter-spacing: -0.04em; }
+
+    a:focus-visible, button:focus-visible, summary:focus-visible {
+      outline: 3px solid rgba(230,62,92,0.55);
+      outline-offset: 3px;
+      border-radius: 8px;
+    }
+
+    /* Step card (How it works,beautiful, not 1-2-3 ugly) */
+    .step-card {
+      background: #fff;
+      border-radius: 24px;
+      padding: 32px;
+      border: 1px solid rgba(42,42,42,0.06);
+      box-shadow: 0 18px 50px -28px rgba(42,42,42,0.18);
+      position: relative;
+      overflow: hidden;
+    }
+    .step-num {
+      font-family: 'Roboto', sans-serif;
+      font-weight: 800;
+      font-size: 28px;
+      letter-spacing: -0.04em;
+      color: var(--brand-accent);
+      line-height: 1;
+    }
+
+    /* Feature cards (Companion section) */
+    .feature-card {
+      background: #fff;
+      border-radius: 22px;
+      padding: 28px;
+      border: 1px solid rgba(42,42,42,0.06);
+      box-shadow: 0 14px 40px -28px rgba(42,42,42,0.18);
+      display: flex; flex-direction: column;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .feature-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 22px 60px -28px rgba(42,42,42,0.25);
+    }
+    .feature-card-dark {
+      background: linear-gradient(160deg, #2A2A2A 0%, #3a2d35 60%, #4a2530 100%);
+      color: #fff;
+      border-color: rgba(255,255,255,0.08);
+      position: relative; overflow: hidden;
+    }
+    .feature-card-dark::before {
+      content: ""; position: absolute; top:-30%; right:-20%;
+      width: 240px; height: 240px;
+      background: radial-gradient(circle, rgba(230,62,92,0.30), transparent 65%);
+      filter: blur(20px); pointer-events: none;
+    }
+    .feature-card-dark > * { position: relative; }
+    .feature-icon {
+      width: 44px; height: 44px; border-radius: 12px;
+      display: flex; align-items: center; justify-content: center;
+      margin-bottom: 18px;
+    }
+    .feature-title {
+      font-family: 'DM Serif Display', 'Roboto', serif;
+      font-weight: 700; font-size: 22px;
+      letter-spacing: -0.025em; line-height: 1.2;
+      color: var(--text-primary);
+    }
+    .feature-text {
+      margin-top: 10px;
+      color: var(--text-secondary);
+      line-height: 1.55;
+      font-size: 14.5px;
+    }
+    .feature-text-light {
+      margin-top: 10px;
+      color: rgba(255,255,255,0.78);
+      line-height: 1.55;
+      font-size: 14.5px;
+    }
+    .feature-list, .feature-list-light {
+      margin-top: 14px;
+      list-style: none;
+      padding: 0;
+      display: flex; flex-direction: column; gap: 6px;
+      font-size: 13px;
+    }
+    .feature-list > li { color: var(--text-secondary); position: relative; padding-left: 16px; }
+    .feature-list > li::before {
+      content: ""; position: absolute; left: 0; top: 8px;
+      width: 5px; height: 5px; border-radius: 50%; background: var(--brand-accent);
+    }
+    .feature-list-light > li { color: rgba(255,255,255,0.78); position: relative; padding-left: 16px; }
+    .feature-list-light > li::before {
+      content: ""; position: absolute; left: 0; top: 8px;
+      width: 5px; height: 5px; border-radius: 50%; background: rgba(255,255,255,0.5);
+    }
+    .feature-note {
+      margin-top: 14px;
+      font-size: 12px; color: var(--text-secondary);
+      font-style: italic;
+      padding-top: 12px; border-top: 1px solid rgba(0,0,0,0.06);
+    }
+    .feature-levels {
+      margin-top: 14px;
+      display: flex; align-items: center; gap: 5px;
+    }
+    .feature-levels .lvl {
+      width: 28px; height: 8px; border-radius: 3px;
+      background: rgba(0,0,0,0.08);
+    }
+    .feature-levels .lvl.on {
+      background: linear-gradient(90deg, #5BC299, #1D9E75);
+    }
+    .step-card::before {
+      display: none;
+    }
+
+    /* Dimension chips list */
+    .dim-chip {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 10px 16px; border-radius: 999px;
+      background: #fff; border: 1px solid rgba(42,42,42,0.08);
+      font-size: 14px; font-weight: 500;
+      box-shadow: 0 4px 12px -6px rgba(42,42,42,0.10);
+    }
+
+    /* Animated count-up bars */
+    .progress-bar { transition: width 1.4s cubic-bezier(.2,.7,.2,1); }
+    .reveal.is-visible .progress-bar { width: var(--w); }
+
+    /* Marquee testimonial scroll */
+    .marquee {
+      overflow: hidden;
+      mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+    }
+    .marquee-track {
+      display: flex; gap: 18px;
+      animation: scroll-x 50s linear infinite;
+      width: max-content;
+    }
+    @keyframes scroll-x { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+    /* Press logos row */
+    .press-logo {
+      font-family: 'Roboto', sans-serif; font-style: italic; font-weight: 500;
+      color: #8a8a8a; font-size: 22px;
+      opacity: 0.7;
+    }
+
+    /* Toggle pricing period */
+    .period-toggle {
+      display: inline-flex; align-items: center;
+      background: #fff; border: 1px solid rgba(42,42,42,0.08);
+      border-radius: 999px; padding: 4px;
+      box-shadow: 0 4px 12px -4px rgba(42,42,42,0.08);
+    }
+    .period-toggle button {
+      padding: 10px 22px; border-radius: 999px;
+      font-weight: 500; font-size: 14px;
+      transition: all .25s ease;
+      color: var(--text-secondary);
+    }
+    .period-toggle button.active {
+      background: var(--brand-accent); color: #fff;
+      box-shadow: 0 6px 16px -4px rgba(230,62,92,0.4);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="sticky-header sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between">
+      <a href="Landing Page - GitHub.html" class="brand-mark" aria-label="MyRelation, retour à l'accueil">
+        <img src="logo.png" alt="MyRelation" class="brand-logo" />
+        <span class="brand-word">my<span class="accent">relation</span></span>
+      </a>
+      <nav class="hidden md:flex items-center gap-8 text-sm text-ink-soft">
+        <a href="#how" class="hover:text-ink transition-colors">Comment ça marche</a>
+        <a href="#parcours" class="hover:text-ink transition-colors">Le parcours</a>
+        <a href="#science" class="hover:text-ink transition-colors">La science</a>
+        <a href="/programme" class="hover:text-ink transition-colors text-xs opacity-70" title="Accède à ton programme">Mon programme</a>
+        <a href="/test" class="inline-flex items-center gap-2 bg-brand text-white px-4 py-2.5 rounded-full font-medium hover:bg-brand-deep transition-colors">
+          Faire le test
+        </a>
+      </nav>
+      <button id="menuToggle" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-lg" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobileMenu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+    <div id="mobileMenu" class="hidden md:hidden border-t border-black/5 bg-warm">
+      <div class="px-5 py-4 flex flex-col gap-1 text-base">
+        <a href="#how" class="py-3 px-2 rounded-lg hover:bg-warm-dark">Comment ça marche</a>
+        <a href="#parcours" class="py-3 px-2 rounded-lg hover:bg-warm-dark">Le parcours</a>
+        <a href="#science" class="py-3 px-2 rounded-lg hover:bg-warm-dark">La science</a>
+        <a href="/test" class="mt-2 btn-primary w-full">Faire le test</a>
+        <a href="/programme" class="mt-1 text-center py-2 text-xs text-ink-soft hover:text-ink">Accéder à mon programme</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero-bg relative overflow-hidden">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 pt-4 pb-8 lg:pt-8 lg:pb-12">
+        <div class="grid lg:grid-cols-12 gap-10 items-start">
+          <div class="lg:col-span-7 text-center lg:text-left">
+            <h1 class="font-serif text-[44px] sm:text-[60px] lg:text-[80px] leading-[1.0] font-bold text-balance reveal" style="letter-spacing: -0.035em; padding-top: 18px; font-size: 70px">
+              Tu veux savoir où en est <em class="text-brand">vraiment</em> ton couple&nbsp;?
+            </h1>
+            <p class="mt-7 text-lg sm:text-xl text-ink-soft max-w-xl lg:max-w-xl mx-auto lg:mx-0 leading-relaxed reveal" style="text-align: justify; text-align-last: left; text-wrap: pretty;">Un test adaptatif de 15 minutes. Tu reçois un rapport complet et personnalisé sur 7 dimensions, ton archétype relationnel parmi 24 profils, et un plan d'action concret pour la suite.</p>
+            <div class="mt-9 flex flex-col sm:flex-row gap-3 justify-center lg:justify-start reveal">
+              <a href="/test" class="btn-primary">
+                Commencer mon test
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12h14m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <a href="#how" class="btn-ghost">Voir comment ça marche</a>
+            </div>
+
+            <!-- Trust marquee under CTA -->
+            <div class="mt-7 hero-marquee reveal">
+              <div class="hero-marquee-track">
+                <span>7 dimensions analysées</span>
+                <span class="sep">·</span>
+                <span>Ton archétype parmi 24</span>
+                <span class="sep">·</span>
+                <span>Ton style d'attachement</span>
+                <span class="sep">·</span>
+                <span>Score sur 100</span>
+                <span class="sep">·</span>
+                <span>Plan d'action personnalisé</span>
+                <span class="sep">·</span>
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> 15 min</span>
+                <span class="sep">·</span>
+                <span>Gratuit</span>
+                <span class="sep">·</span>
+                <span>Sans inscription</span>
+                <span class="sep">·</span>
+                <span>Fondé sur la recherche clinique</span>
+                <span class="sep">·</span>
+
+                <!-- duplicate set for seamless loop -->
+                <span aria-hidden="true">7 dimensions analysées</span>
+                <span class="sep" aria-hidden="true">·</span>
+                <span aria-hidden="true">Ton archétype parmi 24</span>
+                <span class="sep" aria-hidden="true">·</span>
+                <span aria-hidden="true">Ton style d'attachement</span>
+                <span class="sep" aria-hidden="true">·</span>
+                <span aria-hidden="true">Score sur 100</span>
+                <span class="sep" aria-hidden="true">·</span>
+                <span aria-hidden="true">Plan d'action personnalisé</span>
+                <span class="sep" aria-hidden="true">·</span>
+                <span aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> 15 min</span>
+                <span class="sep" aria-hidden="true">·</span>
+                <span aria-hidden="true">Gratuit</span>
+                <span class="sep" aria-hidden="true">·</span>
+                <span aria-hidden="true">Sans inscription</span>
+                <span class="sep" aria-hidden="true">·</span>
+                <span aria-hidden="true">Fondé sur la recherche clinique</span>
+                <span class="sep" aria-hidden="true">·</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero visual: sleek score curve chart -->
+          <div class="lg:col-span-5 reveal">
+            <div class="hero-visual">
+
+              <!-- Main score chart card -->
+              <div class="score-chart">
+                <div class="score-chart-header">
+                  <div class="score-chart-title-row">
+                    <span class="score-chart-title">MyRelation Score</span>
+                    <span class="score-inline"><b>72</b><span class="score-inline-suffix">/100</span></span>
+                  </div>
+                  <span class="score-chart-pill">Top 36 %</span>
+                </div>
+
+                <!-- Top 3 portraits dominants (juste sous le Top 36 %) -->
+                <p class="score-gain">Vous avez gagné <b style="color: rgb(230, 62, 92)">12 points</b> sur l'ensemble des dimensions ces 3 derniers mois.</p>
+
+                                                <!-- Radar / spider chart -->
+                <div class="radar-chart">
+                  <svg viewBox="0 40 400 320" aria-hidden="true">
+                    <defs>
+                      <radialGradient id="radarFill" cx="50%" cy="50%" r="50%">
+                        <stop offset="0%" stop-color="#F08399" stop-opacity="0.55"/>
+                        <stop offset="100%" stop-color="#E63E5C" stop-opacity="0.32"/>
+                      </radialGradient>
+                    </defs>
+
+                    <!-- Grid: concentric circles (more symmetric, cleaner) -->
+                    <g class="radar-grid" fill="none" stroke="rgba(42,42,42,0.08)" stroke-width="1">
+                      <circle cx="200" cy="200" r="27.5"/>
+                      <circle cx="200" cy="200" r="55"/>
+                      <circle cx="200" cy="200" r="82.5"/>
+                      <circle cx="200" cy="200" r="110" stroke="rgba(42,42,42,0.14)"/>
+                    </g>
+
+                    <!-- Axes lines -->
+                    <g class="radar-axes" stroke="rgba(42,42,42,0.08)" stroke-width="1">
+                      <line x1="200" y1="200" x2="200" y2="90"/>
+                      <line x1="200" y1="200" x2="286.0" y2="131.4"/>
+                      <line x1="200" y1="200" x2="307.24" y2="224.48"/>
+                      <line x1="200" y1="200" x2="247.73" y2="299.1"/>
+                      <line x1="200" y1="200" x2="152.27" y2="299.1"/>
+                      <line x1="200" y1="200" x2="92.76" y2="224.48"/>
+                      <line x1="200" y1="200" x2="114.0" y2="131.4"/>
+                    </g>
+
+                    <!-- Data polygon -->
+                    <polygon points="200,125.2 270.52,143.76 257.91,213.22 242.0,287.21 164.68,273.33 115.28,219.34 121.74,137.59"
+                             fill="url(#radarFill)"
+                             stroke="#E63E5C" stroke-width="2.5" stroke-linejoin="round"/>
+
+                    <!-- Data points -->
+                    <g class="radar-dots">
+                      <circle cx="200"    cy="125.2"  r="5" fill="#fff" stroke="#E63E5C" stroke-width="2.5"/>
+                      <circle cx="270.52" cy="143.76" r="5" fill="#fff" stroke="#E63E5C" stroke-width="2.5"/>
+                      <circle cx="257.91" cy="213.22" r="5" fill="#fff" stroke="#E63E5C" stroke-width="2.5"/>
+                      <circle cx="242.0"  cy="287.21" r="5" fill="#fff" stroke="#E63E5C" stroke-width="2.5"/>
+                      <circle cx="164.68" cy="273.33" r="5" fill="#fff" stroke="#E63E5C" stroke-width="2.5"/>
+                      <circle cx="115.28" cy="219.34" r="5" fill="#fff" stroke="#E63E5C" stroke-width="2.5"/>
+                      <circle cx="121.74" cy="137.59" r="5" fill="#fff" stroke="#E63E5C" stroke-width="2.5"/>
+                    </g>
+
+                    <!-- Labels (avec score juste dessous) -->
+                    <g class="radar-labels" font-family="Roboto, sans-serif" font-weight="600" font-size="12" letter-spacing="-0.005em">
+                      <!-- 0 Communication (haut) -->
+                      <text x="200" y="64" text-anchor="middle" fill="#E63E5C">Communication</text>
+                      <text x="200" y="79" text-anchor="middle" fill="#E63E5C" font-weight="700" font-size="11">68</text>
+
+                      <!-- 1 Affection (haut droite) -->
+                      <text x="305" y="113" text-anchor="start" fill="#E63E5C">Affection</text>
+                      <text x="305" y="128" text-anchor="start" fill="#E63E5C" font-weight="700" font-size="11">82</text>
+
+                      <!-- 2 Conflits (droite) -->
+                      <text x="332" y="225" text-anchor="start" fill="#E63E5C">Conflits</text>
+                      <text x="332" y="240" text-anchor="start" fill="#E63E5C" font-weight="700" font-size="11">54</text>
+
+                      <!-- 3 Intimité (bas droite) -->
+                      <text x="258" y="328" text-anchor="middle" fill="#E63E5C">Intimité</text>
+                      <text x="258" y="343" text-anchor="middle" fill="#E63E5C" font-weight="700" font-size="11">88</text>
+
+                      <!-- 4 Confiance (bas gauche) -->
+                      <text x="142" y="328" text-anchor="middle" fill="#E63E5C">Confiance</text>
+                      <text x="142" y="343" text-anchor="middle" fill="#E63E5C" font-weight="700" font-size="11">74</text>
+
+                      <!-- 5 Engagement (gauche) -->
+                      <text x="68" y="225" text-anchor="end" fill="#E63E5C">Engagement</text>
+                      <text x="68" y="240" text-anchor="end" fill="#E63E5C" font-weight="700" font-size="11">79</text>
+
+                      <!-- 6 Soutien (haut gauche) -->
+                      <text x="95" y="113" text-anchor="end" fill="#E63E5C">Soutien</text>
+                      <text x="95" y="128" text-anchor="end" fill="#E63E5C" font-weight="700" font-size="11">91</text>
+                    </g>
+                  </svg>
+                </div>
+                <p class="radar-caption">Score moyen sur 100, calculé à partir de tes 7 dimensions.</p>
+
+                <!-- Top 3 portraits dominants (en bas) -->
+                <div class="top-profiles">
+                  <div class="top-profiles-label">Tes 3 portraits dominants</div>
+                  <div class="top-profiles-list">
+                    <div class="tp-item">
+                      <span class="tp-rank">1</span>
+                      <span class="tp-name">Le Bâtisseur Sécure</span>
+                      <span class="tp-pct">38&nbsp;%</span>
+                    </div>
+                    <div class="tp-item">
+                      <span class="tp-rank">2</span>
+                      <span class="tp-name">Le Protecteur Sécure</span>
+                      <span class="tp-pct">28&nbsp;%</span>
+                    </div>
+                    <div class="tp-item">
+                      <span class="tp-rank">3</span>
+                      <span class="tp-name">L'Indépendant Sécure</span>
+                      <span class="tp-pct">19&nbsp;%</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Stat strip -->
+        <div class="mt-10 grid grid-cols-2 md:grid-cols-4 gap-y-8 gap-x-6 text-center reveal">
+          <div><div class="stat-num count-up" data-target="50">0</div><p class="mt-1 text-sm text-ink-soft">ans de recherche en psychologie du couple</p></div>
+          <div><div class="stat-num"><span class="count-up" data-target="200">0</span>+</div><p class="mt-1 text-sm text-ink-soft">études scientifiques croisées</p></div>
+          <div><div class="stat-num">7</div><p class="mt-1 text-sm text-ink-soft">dimensions analysées en profondeur</p></div>
+          <div><div class="stat-num">24</div><p class="mt-1 text-sm text-ink-soft">portraits relationnels possibles</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS,beautiful step cards -->
+    <section id="how" class="py-12 lg:py-16 bg-warm">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <div class="text-center max-w-3xl mx-auto">
+          <span class="kicker reveal">Comment ça marche</span>
+          <h2 class="mt-3 font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-balance reveal" style="letter-spacing:-0.03em;">
+            Trois étapes pour transformer ta relation.
+          </h2>
+          <p class="mt-5 text-lg text-ink-soft leading-relaxed text-pretty reveal">Le test n'est qu'un début. Derrière, un vrai suivi guidé : des actions du jour, des jeux à deux, des niveaux à faire monter, des fiches à collectionner, un thérapeute IA à ton écoute.</p>
+        </div>
+
+        <div class="mt-16 grid md:grid-cols-3 gap-6 reveal">
+          <!-- step 1 -->
+          <article class="step-card relative overflow-hidden">
+            <div class="relative">
+              <div class="flex items-center gap-3">
+                <span class="step-num">01</span>
+                <span class="badge bg-brand/10 text-brand">15 MIN</span>
+              </div>
+              <div class="mt-6 w-14 h-14 rounded-2xl bg-brand/10 flex items-center justify-center text-brand">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M9 11h6M9 7h6M9 15h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><rect x="4" y="3" width="16" height="18" rx="2.5" stroke="currentColor" stroke-width="1.8"/></svg>
+              </div>
+              <h3 class="mt-5 font-serif text-2xl font-bold leading-tight" style="letter-spacing:-0.025em;">Tu fais le test</h3>
+              <p class="mt-3 text-ink-soft leading-relaxed">Un test adaptatif dont les questions <strong class="text-ink">s'ajustent en temps réel</strong> à tes réponses. Fondé sur la recherche clinique (Gottman, Joel 2020, échelle d'attachement ECR-R). Pause possible à tout moment.</p>
+            </div>
+          </article>
+
+          <!-- step 2 -->
+          <article class="step-card relative overflow-hidden">
+            <div class="relative">
+              <div class="flex items-center gap-3">
+                <span class="step-num">02</span>
+                <span class="badge bg-brand/10 text-brand">Reçu immédiatement</span>
+              </div>
+              <div class="mt-6 w-14 h-14 rounded-2xl bg-brand/10 flex items-center justify-center text-brand">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0Z" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              </div>
+              <h3 class="mt-5 font-serif text-2xl font-bold leading-tight" style="letter-spacing:-0.025em;">Tu reçois ton rapport</h3>
+              <p class="mt-3 text-ink-soft leading-relaxed">Un score global sur 100, tes 7 dimensions analysées en profondeur, ton archétype parmi 24 portraits relationnels, ton style d'attachement, ton <strong class="text-ink">niveau de départ</strong> sur chaque dimension et tes angles morts.</p>
+            </div>
+          </article>
+
+          <!-- step 3 -->
+          <article class="step-card relative overflow-hidden">
+            <div class="relative">
+              <div class="flex items-center gap-3">
+                <span class="step-num">03</span>
+                <span class="badge bg-brand/10 text-brand">Au quotidien</span>
+              </div>
+              <div class="mt-6 w-14 h-14 rounded-2xl bg-brand/10 flex items-center justify-center text-brand">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M4 12h4l3-7 4 14 3-7h2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <h3 class="mt-5 font-serif text-2xl font-bold leading-tight" style="letter-spacing:-0.025em;">Tu progresses</h3>
+              <p class="mt-3 text-ink-soft leading-relaxed">Des sessions courtes chaque jour : une action ciblée, des jeux à deux, des quiz de validation qui débloquent les niveaux suivants, et un thérapeute IA à ton écoute. Tu fais monter tes niveaux dimension par dimension, à travers trois phases : <strong class="text-ink">comprendre, pratiquer, co-créer</strong>.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEFORE / AFTER comparison -->
+    <section id="parcours" class="py-12 lg:py-16 bg-warm-dark/40">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <div class="text-center max-w-3xl mx-auto">
+          <span class="kicker reveal">Avant / Après</span>
+          <h2 class="mt-3 font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-balance reveal" style="letter-spacing:-0.03em;">Ce que vise le parcours guidé.</h2>
+          <p class="mt-5 text-lg text-ink-soft leading-relaxed reveal">L'objectif d'un accompagnement guidé sur MyRelation, faire avancer ta relation étape par étape.</p>
+        </div>
+        <div class="mt-14 grid md:grid-cols-2 gap-6 reveal">
+          <!-- BEFORE -->
+          <div class="bg-white rounded-3xl p-8 border border-black/5 shadow-md">
+            <div class="flex items-center justify-between">
+              <span class="badge bg-warm-darker text-ink-soft">Au démarrage</span>
+            </div>
+            <p class="mt-2 text-ink-soft text-sm">Ce que vivent beaucoup de couples au moment du test.</p>
+            <ul class="mt-6 space-y-3 text-sm">
+              <li class="flex items-center gap-3"><span class="w-5 h-5 rounded-full bg-warm-darker flex items-center justify-center text-ink-soft text-[11px]">·</span> Communication tendue, malentendus fréquents</li>
+              <li class="flex items-center gap-3"><span class="w-5 h-5 rounded-full bg-warm-darker flex items-center justify-center text-ink-soft text-[11px]">·</span> Sentiment de routine, peu d'élans</li>
+              <li class="flex items-center gap-3"><span class="w-5 h-5 rounded-full bg-warm-darker flex items-center justify-center text-ink-soft text-[11px]">·</span> Conflits qui durent et ne se règlent pas</li>
+              <li class="flex items-center gap-3"><span class="w-5 h-5 rounded-full bg-warm-darker flex items-center justify-center text-ink-soft text-[11px]">·</span> Difficulté à se sentir vraiment écouté ou écoutée</li>
+            </ul>
+          </div>
+          <!-- AFTER -->
+          <div class="rounded-3xl p-8 text-white shadow-xl" style="background: #E63E5C;">
+            <div class="flex items-center justify-between">
+              <span class="badge bg-white/20 text-white">L'objectif du parcours</span>
+            </div>
+            <p class="mt-2 text-white/80 text-sm">Ce vers quoi MyRelation t'aide à avancer.</p>
+            <ul class="mt-6 space-y-3 text-sm">
+              <li class="flex items-center gap-3"><span class="w-5 h-5 rounded-full bg-white/20 flex items-center justify-center text-white text-[11px]"><svg width="11" height="11" viewBox="0 0 24 24" fill="none"><path d="m5 12 5 5L20 7" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></span> Des conversations qui désamorcent les tensions</li>
+              <li class="flex items-center gap-3"><span class="w-5 h-5 rounded-full bg-white/20 flex items-center justify-center text-white text-[11px]"><svg width="11" height="11" viewBox="0 0 24 24" fill="none"><path d="m5 12 5 5L20 7" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></span> Des rituels qui réveillent l'intimité</li>
+              <li class="flex items-center gap-3"><span class="w-5 h-5 rounded-full bg-white/20 flex items-center justify-center text-white text-[11px]"><svg width="11" height="11" viewBox="0 0 24 24" fill="none"><path d="m5 12 5 5L20 7" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></span> Des conflits qui se règlent sans traîner</li>
+              <li class="flex items-center gap-3"><span class="w-5 h-5 rounded-full bg-white/20 flex items-center justify-center text-white text-[11px]"><svg width="11" height="11" viewBox="0 0 24 24" fill="none"><path d="m5 12 5 5L20 7" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></span> Le sentiment d'être vu, entendu, compris</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPANION,formerly 90-day journey -->
+    <!-- SCIENCE -->
+    <section id="science" class="py-12 lg:py-16 bg-warm">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <div class="text-center max-w-3xl mx-auto">
+          <span class="kicker reveal">La science derrière le test</span>
+          <h2 class="mt-3 font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-balance reveal" style="letter-spacing:-0.03em;">
+            Sur quoi on s'appuie.
+          </h2>
+          <p class="mt-5 text-lg text-ink-soft leading-relaxed text-pretty reveal">Notre test combine les grands piliers de la psychologie du couple, validés par des décennies de recherche clinique et longitudinale.</p>
+        </div>
+
+        <div class="mt-14 grid md:grid-cols-3 gap-6 reveal">
+          <article class="bg-white rounded-3xl p-7 border border-black/5 shadow-sm">
+            <div class="flex items-center gap-3">
+              <div class="w-12 h-12 rounded-2xl bg-brand/10 flex items-center justify-center text-brand">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7.5-4.6-7.5-10.5A4.5 4.5 0 0 1 12 6a4.5 4.5 0 0 1 7.5 4.5C19.5 16.4 12 21 12 21Z" stroke="currentColor" stroke-width="1.6"/></svg>
+              </div>
+              <span class="badge bg-brand/10 text-brand">Pilier 1</span>
+            </div>
+            <h3 class="mt-5 font-serif text-2xl font-bold leading-tight" style="letter-spacing:-0.025em;">Pilier 1, communication et conflits, méthode Gottman</h3>
+            <p class="mt-2 text-sm text-ink-soft leading-relaxed" style="text-align: justify; text-align-last: left; text-wrap: pretty;">Plus de 50 ans d'observation de couples au Gottman Institute. Les quatre cavaliers, la maison de la relation, les tentatives de réparation, et les schémas d'interaction fortement liés à la stabilité du couple. Complété par les travaux de Joel et al. (PNAS, 2020) sur les prédicteurs de la qualité relationnelle en machine learning.</p>
+          </article>
+
+          <article class="bg-white rounded-3xl p-7 border border-black/5 shadow-sm">
+            <div class="flex items-center gap-3">
+              <div class="w-12 h-12 rounded-2xl bg-brand/10 flex items-center justify-center text-brand">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/><path d="M8 12h8M12 8v8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              </div>
+              <span class="badge bg-brand/10 text-brand">Pilier 2</span>
+            </div>
+            <h3 class="mt-5 font-serif text-2xl font-bold leading-tight" style="letter-spacing:-0.025em;">Pilier 2, attachement et sécurité</h3>
+            <p class="mt-2 text-sm text-ink-soft leading-relaxed" style="text-align: justify; text-align-last: left; text-wrap: pretty;">Bowlby, Ainsworth, Hazan et Shaver. L'échelle ECR-R (Fraley, Waller et Brennan 2000, d'après Brennan, Clark et Shaver) pour mesurer ton style d'attachement, sécure, anxieux, évitant ou désorganisé. Et l'approche EFT de Sue Johnson pour la réparation du lien.</p>
+          </article>
+
+          <article class="bg-white rounded-3xl p-7 border border-black/5 shadow-sm">
+            <div class="flex items-center gap-3">
+              <div class="w-12 h-12 rounded-2xl bg-brand/10 flex items-center justify-center text-brand">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M3 12h6m6 0h6M12 3v6m0 6v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              </div>
+              <span class="badge bg-brand/10 text-brand">Pilier 3</span>
+            </div>
+            <h3 class="mt-5 font-serif text-2xl font-bold leading-tight" style="letter-spacing:-0.025em;">Pilier 3, langages d'amour, intimité et lien au quotidien</h3>
+            <p class="mt-2 text-sm text-ink-soft leading-relaxed" style="text-align: justify; text-align-last: left; text-wrap: pretty;">Les 5 langages de Gary Chapman pour comprendre comment vous donnez et recevez l'amour. La théorie triangulaire de Sternberg pour cartographier intimité, passion et engagement. Esther Perel et le modèle du désir réactif pour l'intimité et le désir. Et le coping dyadique de Bodenmann pour le soutien mutuel.</p>
+          </article>
+        </div>
+
+        <div class="mt-12 text-center reveal">
+          <a href="#" class="inline-flex items-center gap-2 text-sm font-medium text-brand hover:underline">
+            Lire notre méthodologie complète
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 12h14m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+    <!-- FAQ -->
+    <section class="py-12 lg:py-16 bg-white">
+      <div class="max-w-3xl mx-auto px-5 sm:px-8">
+        <div class="text-center reveal">
+          <span class="kicker">FAQ</span>
+          <h2 class="mt-3 font-serif text-4xl sm:text-5xl font-bold text-balance" style="letter-spacing:-0.025em;">
+            FAQ
+          </h2>
+        </div>
+
+                <div class="mt-12 reveal">
+          <details class="faq" open>
+            <summary>Le test sert vraiment à quelque chose, ou c'est juste un quiz de plus ?<span class="chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M12 5v14m-7-7h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span></summary>
+            <div class="answer">Oui, il sert. Tu reçois un rapport complet et personnalisé sur les 7 dimensions de ta relation, avec ton archétype parmi 24 et ton style d'attachement. Il est fondé sur la recherche clinique, pas sur des questions au hasard. Et il reste accessible à vie.</div>
+          </details>
+          <details class="faq">
+            <summary>C'est quoi exactement le suivi, après le test ?<span class="chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M12 5v14m-7-7h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span></summary>
+            <div class="answer">Un suivi guidé avec une session courte chaque jour, environ 8 minutes, choisie pour ton profil et tes scores. Des leçons et des exercices concrets, des jeux à deux, des quiz qui débloquent la suite, des niveaux à faire monter dimension par dimension, et un thérapeute IA qui te répond quand tu en as besoin. Pas de durée imposée, tu avances à ton rythme.</div>
+          </details>
+          <details class="faq">
+            <summary>Combien de temps prend le test ?<span class="chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M12 5v14m-7-7h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span></summary>
+            <div class="answer">Environ 15 minutes. Les questions s'adaptent à tes réponses en temps réel, et tu peux faire une pause à tout moment et reprendre où tu en étais.</div>
+          </details>
+          <details class="faq">
+            <summary>Est-ce que ça marche pour tous les couples ?<span class="chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M12 5v14m-7-7h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span></summary>
+            <div class="answer">Oui. MyRelation est pensé pour tous les couples, quelles que soient l'orientation et l'identité de genre. Le test et le parcours s'adaptent à ta relation, pas à un modèle unique.</div>
+          </details>
+          <details class="faq">
+            <summary>Mon ou ma partenaire doit aussi payer ?<span class="chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M12 5v14m-7-7h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span></summary>
+            <div class="answer">Non. Avec le palier Premium, ton ou ta partenaire fait le test gratuitement. Un seul accès pour les deux, et tu débloques le rapport comparatif et le mode synchronisé.</div>
+          </details>
+          <details class="faq">
+            <summary>Mes réponses sont-elles vraiment privées ?<span class="chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M12 5v14m-7-7h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span></summary>
+            <div class="answer">Oui. Le test est anonyme et ne demande aucune inscription pour démarrer. Aucune donnée n'est revendue. On ne garde que ce qui sert ton parcours, et tu peux supprimer tes données à tout moment.</div>
+          </details>
+          <details class="faq">
+            <summary>Je peux annuler quand je veux ?<span class="chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M12 5v14m-7-7h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span></summary>
+            <div class="answer">Oui, à tout moment depuis ton espace personnel, en un clic, sans justification. Tu gardes l'accès à ton rapport à vie, même après annulation.</div>
+          </details>
+          <details class="faq">
+            <summary>Et si je mets le parcours en pause ?<span class="chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M12 5v14m-7-7h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span></summary>
+            <div class="answer">Aucun souci. Tu reprends quand tu veux, ta progression est conservée, et ton rapport reste accessible à vie.</div>
+          </details>
+          <details class="faq">
+            <summary>Et si le test me montre quelque chose de difficile sur mon couple ?<span class="chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M12 5v14m-7-7h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span></summary>
+            <div class="answer">C'est justement là que c'est utile. Le but n'est pas de juger ta relation, mais de te donner des angles clairs et des actions concrètes pour avancer. Tu décides ce que tu en fais, à ton rythme. Le test ne remplace pas une thérapie de couple.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section id="cta" class="py-12 lg:py-16 relative overflow-hidden" style="background: #E63E5C;">
+      <div class="relative max-w-4xl mx-auto px-5 sm:px-8 text-center text-white">
+        <h2 class="font-serif text-5xl sm:text-6xl lg:text-7xl leading-[1.02] font-medium text-balance">
+          Prêt·e à voir la vérité ?
+        </h2>
+        <p class="mt-6 text-lg sm:text-xl text-white/90 leading-relaxed">15 minutes. Un rapport complet et personnalisé sur sept dimensions de ta relation, ton archétype parmi 24. Et derrière, un suivi pour la transformer au quotidien.</p>
+        <div class="mt-10 flex flex-col sm:flex-row gap-3 justify-center">
+          <a href="/test" class="btn-light">
+            Commencer mon test
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12h14m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </a>
+        </div>
+        <p class="mt-6 text-sm text-white/80">Anonyme · Sans inscription · 100% gratuit</p>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-16 bg-warm border-t border-black/5">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 grid md:grid-cols-4 gap-10">
+        <div class="md:col-span-2">
+          <a href="Landing Page - GitHub.html" class="brand-mark">
+            <img src="logo.png" alt="MyRelation" class="brand-logo" />
+            <span class="brand-word">my<span class="accent">relation</span></span>
+          </a>
+          <p class="mt-4 text-ink-soft leading-relaxed max-w-sm">Comprendre son couple, un test à la fois. Inspiré de 50 ans de recherche en psychologie du couple.</p>
+        </div>
+        <div>
+          <p class="text-xs uppercase tracking-widest text-ink-soft font-semibold">Produit</p>
+          <ul class="mt-4 space-y-2.5 text-sm">
+            <li><a href="#how" class="hover:text-brand">Comment ça marche</a></li>
+            <li><a href="#parcours" class="hover:text-brand">Le parcours</a></li>
+            <li></li>
+            <li><a href="#science" class="hover:text-brand">La science</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="text-xs uppercase tracking-widest text-ink-soft font-semibold">À propos</p>
+          <ul class="mt-4 space-y-2.5 text-sm">
+            <li><a href="#" class="hover:text-brand">Notre méthode</a></li>
+            <li><a href="#" class="hover:text-brand">Confidentialité</a></li>
+            <li><a href="#" class="hover:text-brand">Conditions</a></li>
+            <li><a href="#" class="hover:text-brand">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 mt-12 pt-6 border-t border-black/5 text-sm text-ink-soft flex flex-col sm:flex-row gap-3 justify-between">
+        <p>© 2026 MyRelation.</p>
+        <p>Le test ne remplace pas une thérapie de couple.</p>
+      </div>
+    </footer>
+
+  </main>
+
+  <script>
+    // sticky shadow
+    const header = document.querySelector('header.sticky-header');
+    const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 8);
+    window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+    // mobile menu
+    const menu = document.getElementById('mobileMenu');
+    document.getElementById('menuToggle').addEventListener('click', () => menu.classList.toggle('hidden'));
+
+    // reveal on scroll
+    const revealItems = Array.from(document.querySelectorAll('.reveal'));
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('is-visible'); io.unobserve(e.target); } });
+    }, { threshold: 0.08 });
+    revealItems.forEach(el => {
+      const r = el.getBoundingClientRect();
+      if (r.top < window.innerHeight && r.bottom > 0) {
+        el.classList.add('is-visible');
+      } else {
+        io.observe(el);
+      }
+    });
+    // safety net: if anything is still hidden after 1.5s, force show
+    setTimeout(() => revealItems.forEach(el => el.classList.add('is-visible')), 1500);
+
+    // count-up
+    const countObs = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          const el = e.target;
+          const target = parseFloat(el.dataset.target);
+          const suffix = el.dataset.suffix || '';
+          const dur = 1400;
+          const start = performance.now();
+          const fmt = (n) => target >= 1000 ? Math.round(n).toLocaleString('fr-FR') : Math.round(n).toString();
+          const tick = (t) => {
+            const p = Math.min(1, (t - start) / dur);
+            const eased = 1 - Math.pow(1 - p, 3);
+            el.textContent = fmt(target * eased) + suffix;
+            if (p < 1) requestAnimationFrame(tick);
+          };
+          requestAnimationFrame(tick);
+          countObs.unobserve(el);
+        }
+      });
+    }, { threshold: 0.4 });
+    document.querySelectorAll('.count-up').forEach(el => countObs.observe(el));
+
+    // pricing toggle
+    const btnM = document.getElementById('period-month');
+    const btnY = document.getElementById('period-year');
+    if (btnM && btnY) {
+      const setPeriod = (period) => {
+        const isYear = period === 'year';
+        document.querySelectorAll('[data-period]').forEach((el) => {
+          el.classList.toggle('hidden', el.dataset.period !== period);
+        });
+        btnM.classList.toggle('active', !isYear);
+        btnY.classList.toggle('active', isYear);
+        btnM.setAttribute('aria-pressed', String(!isYear));
+        btnY.setAttribute('aria-pressed', String(isYear));
+      };
+      btnM.addEventListener('click', () => setPeriod('month'));
+      btnY.addEventListener('click', () => setPeriod('year'));
+    }
+  </script>
+  </script>
+</body>
+</html>

@@ -32,25 +32,16 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="fr" className={`${manrope.variable} ${roboto.variable}`}>
       <head>
-        {/* Microsoft Clarity */}
-        <Script id="ms-clarity" strategy="afterInteractive">
-          {`(function(c,l,a,r,i,t,y){
-              c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-              t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-              y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-            })(window, document, "clarity", "script", "wu92rr32yp");`}
-        </Script>
-        {/* Google Analytics 4 */}
-        <Script
-          src="https://www.googletagmanager.com/gtag/js?id=G-CE0CDHM7KM"
-          strategy="afterInteractive"
-        />
-        <Script id="ga4" strategy="afterInteractive">
-          {`window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', 'G-CE0CDHM7KM');`}
-        </Script>
+        {/*
+          Consentement cookies + chargement conditionnel de Clarity + GA4.
+          Le script /cookie-consent.js (dans public/) gère :
+          - le bandeau "Accepter / Refuser" à la 1re visite
+          - le stockage du choix dans localStorage
+          - le chargement de Microsoft Clarity (wu92rr32yp) et Google Analytics 4 (G-CE0CDHM7KM) UNIQUEMENT si "accepted"
+          - window.resetCookieConsent() pour revenir sur son choix (utilisé sur /politique-confidentialite)
+          Aucun tracking n'est chargé tant que l'utilisateur n'a pas cliqué "Accepter".
+        */}
+        <Script src="/cookie-consent.js" strategy="afterInteractive" />
       </head>
       <body>{children}</body>
     </html>
