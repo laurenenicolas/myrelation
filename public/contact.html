@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Contact · MyLoveLab</title>
-  <meta name="description" content="Une question, une remarque, envie de participer à la bêta ? Écris-nous." />
+  <meta name="description" content="Une question, une remarque ? Écris-nous." />
   <meta name="theme-color" content="#FFF8F0" />
   <link rel="icon" type="image/png" href="/logo.png" />
 
@@ -35,7 +35,9 @@
       background: #FFF8F0;
       -webkit-font-smoothing: antialiased;
     }
+    body.modal-open { overflow: hidden; }
     h1, h2, h3 { font-family: 'Roboto', sans-serif; letter-spacing: -0.025em; font-weight: 700; }
+
     .brand-mark { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; }
     .brand-mark img { width: 36px; height: 36px; object-fit: contain; }
     .brand-mark .brand-word { font-weight: 700; font-size: 18px; letter-spacing: -0.04em; color: #2A2A2A; line-height: 1; }
@@ -51,34 +53,124 @@
 
     .contact-hero {
       text-align: center;
-      padding: 30px 0 28px;
+      padding: 60px 0 40px;
     }
     .contact-hero h1 {
-      font-size: clamp(28px, 5vw, 38px);
+      font-size: clamp(28px, 5vw, 42px);
       line-height: 1.15;
       max-width: 680px;
-      margin: 0 auto 12px;
+      margin: 0 auto 16px;
       text-wrap: balance;
     }
     .contact-hero p {
-      font-size: 16px;
+      font-size: 17px;
       color: #5A5A5A;
       max-width: 540px;
       margin: 0 auto;
       line-height: 1.55;
     }
 
-    /* Formulaire */
-    .contact-card {
-      background: #fff;
-      border: 1px solid rgba(42,42,42,0.08);
-      border-radius: 22px;
-      padding: 28px 26px;
+    .contact-actions {
+      display: flex; flex-direction: column; align-items: center;
+      gap: 18px;
+      margin: 40px 0 16px;
     }
-    @media (min-width: 640px) { .contact-card { padding: 32px; } }
+    .contact-btn-primary {
+      display: inline-flex; align-items: center; gap: 10px;
+      background: #E63E5C; color: #fff;
+      padding: 16px 28px; border-radius: 999px;
+      font-weight: 600; font-size: 16px;
+      text-decoration: none;
+      border: none; cursor: pointer; font-family: inherit;
+      box-shadow: 0 12px 28px -10px rgba(230,62,92,0.55);
+      transition: background .2s ease, transform .2s ease;
+    }
+    .contact-btn-primary:hover {
+      background: #C42D49;
+      transform: translateY(-1px);
+    }
+    .contact-instagram {
+      display: inline-flex; align-items: center; gap: 10px;
+      color: #2A2A2A;
+      font-size: 15px; font-weight: 500;
+      text-decoration: none;
+      padding: 12px 22px; border-radius: 999px;
+      border: 1px solid rgba(42,42,42,0.14);
+      background: #fff;
+      transition: border-color .2s ease, color .2s ease;
+    }
+    .contact-instagram:hover {
+      border-color: #E63E5C;
+      color: #E63E5C;
+    }
 
+    .contact-email {
+      margin-top: 8px;
+      font-size: 14px;
+      color: #5A5A5A;
+    }
+    .contact-email a {
+      color: #2A2A2A;
+      text-decoration: underline;
+      font-weight: 500;
+    }
+    .contact-email a:hover { color: #E63E5C; }
+
+    /* ───── Modal Form ───── */
+    .modal-overlay {
+      position: fixed; inset: 0;
+      background: rgba(42,42,42,0.55);
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+      z-index: 100;
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      padding: 24px 16px;
+      overflow-y: auto;
+      animation: mlb-fade .25s ease-out;
+    }
+    @keyframes mlb-fade { from { opacity: 0; } to { opacity: 1; } }
+    .modal-overlay[hidden] { display: none !important; }
+    .modal-card {
+      background: #fff;
+      border-radius: 22px;
+      width: 100%;
+      max-width: 600px;
+      margin: auto;
+      padding: 28px 26px;
+      position: relative;
+      box-shadow: 0 24px 60px -20px rgba(0,0,0,0.3);
+      animation: mlb-slide .3s ease-out;
+    }
+    @keyframes mlb-slide { from { transform: translateY(20px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+    @media (min-width: 640px) { .modal-card { padding: 34px; } }
+    .modal-close {
+      position: absolute;
+      top: 14px; right: 14px;
+      width: 36px; height: 36px;
+      border-radius: 50%;
+      background: #FFF8F0;
+      border: 1px solid rgba(42,42,42,0.10);
+      display: flex; align-items: center; justify-content: center;
+      cursor: pointer;
+      color: #5A5A5A;
+      transition: background .15s ease, color .15s ease;
+    }
+    .modal-close:hover { background: #FFF1F4; color: #E63E5C; }
+    .modal-card h2 {
+      font-size: 22px;
+      margin: 0 0 6px;
+      padding-right: 36px;
+    }
+    .modal-card .modal-sub {
+      font-size: 14px; color: #5A5A5A;
+      margin: 0 0 22px;
+    }
+
+    /* Form fields */
     .form-row { display: grid; gap: 14px; margin-bottom: 14px; }
-    @media (min-width: 640px) { .form-row.cols-2 { grid-template-columns: 1fr 1fr; } }
+    @media (min-width: 540px) { .form-row.cols-2 { grid-template-columns: 1fr 1fr; } }
 
     .field label {
       display: block;
@@ -109,14 +201,13 @@
       border-color: #E63E5C;
       background: #fff;
     }
-    .field textarea { min-height: 130px; resize: vertical; line-height: 1.5; }
+    .field textarea { min-height: 120px; resize: vertical; line-height: 1.5; }
 
-    /* File input custom-look */
     .field-file {
       display: flex; flex-direction: column;
       border: 1px dashed rgba(42,42,42,0.18);
       border-radius: 12px;
-      padding: 14px;
+      padding: 12px 14px;
       background: #FFF8F0;
       transition: border-color .15s ease, background .15s ease;
     }
@@ -127,13 +218,12 @@
       font-weight: 500; font-size: 14px;
       color: #2A2A2A;
     }
-    .field-file label.upload-label svg { flex-shrink: 0; }
     .field-file input[type="file"] {
       position: absolute; left: -9999px; opacity: 0;
     }
     .field-file .upload-hint {
       font-size: 12px; color: #5A5A5A;
-      margin-top: 6px;
+      margin-top: 4px;
     }
     .field-file .file-list {
       margin-top: 8px;
@@ -162,38 +252,17 @@
       font-size: 12px; color: #5A5A5A;
       margin-top: 12px;
     }
+    .form-note a { color: #E63E5C; text-decoration: underline; }
 
-    /* Alternatives en bas */
-    .contact-alt {
-      margin-top: 28px;
-      padding: 22px;
-      border-radius: 18px;
-      background: #FFF;
-      border: 1px solid rgba(42,42,42,0.08);
-      text-align: center;
-    }
-    .contact-alt h3 {
-      font-size: 15px; font-weight: 600;
-      margin: 0 0 12px;
-    }
-    .contact-alt-row {
-      display: flex; flex-wrap: wrap; gap: 12px;
-      justify-content: center;
-    }
-    .contact-alt a {
-      display: inline-flex; align-items: center; gap: 8px;
-      padding: 10px 18px; border-radius: 999px;
-      border: 1px solid rgba(42,42,42,0.14);
-      color: #2A2A2A; text-decoration: none;
-      font-size: 14px; font-weight: 500;
-      transition: border-color .15s ease, color .15s ease;
-    }
-    .contact-alt a:hover { border-color: #E63E5C; color: #E63E5C; }
-
-    /* Success screen */
+    /* Success card */
     .success-card {
+      max-width: 520px;
+      margin: 60px auto 0;
       text-align: center;
-      padding: 50px 28px;
+      background: #fff;
+      border: 1px solid rgba(42,42,42,0.08);
+      border-radius: 22px;
+      padding: 44px 28px;
     }
     .success-card .check {
       width: 64px; height: 64px;
@@ -210,7 +279,7 @@
     .success-card p {
       color: #5A5A5A;
       font-size: 15px;
-      max-width: 440px;
+      max-width: 420px;
       margin: 0 auto 20px;
       line-height: 1.55;
     }
@@ -239,15 +308,15 @@
     </div>
   </header>
 
-  <main class="max-w-2xl mx-auto px-5 sm:px-8 py-8 sm:py-12">
-    <a href="/landing.html" class="inline-flex items-center gap-1.5 text-sm text-ink-soft hover:text-brand mb-2">
+  <main class="max-w-3xl mx-auto px-5 sm:px-8 py-10 sm:py-16">
+    <a href="/landing.html" class="inline-flex items-center gap-1.5 text-sm text-ink-soft hover:text-brand mb-4">
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M19 12H5m0 0 5 5m-5-5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
       Retour à l'accueil
     </a>
 
-    <!-- État succès (affiché si ?sent=1 dans l'URL) -->
+    <!-- État SUCCÈS (affiché si ?sent=1) -->
     <div id="success-state" style="display:none;">
-      <div class="contact-card success-card">
+      <div class="success-card">
         <div class="check">
           <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
             <path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
@@ -262,101 +331,111 @@
       </div>
     </div>
 
-    <!-- Formulaire (affiché par défaut) -->
-    <div id="form-state">
+    <!-- État par DÉFAUT : hero + boutons -->
+    <div id="default-state">
       <section class="contact-hero">
-        <h1>Une question, une remarque, envie de participer à la bêta ?</h1>
+        <h1>Une question, une remarque ?</h1>
         <p>Écris-nous, on répond à chaque message.</p>
-      </section>
 
-      <div class="contact-card">
-        <form id="contact-form" action="https://formsubmit.co/contact@mylovelab.fr" method="POST" enctype="multipart/form-data">
-          <!-- Champs cachés FormSubmit -->
-          <input type="hidden" name="_subject" value="Nouveau message via mylovelab.fr" />
-          <input type="hidden" name="_template" value="table" />
-          <input type="hidden" name="_captcha" value="false" />
-          <input type="hidden" name="_next" value="https://www.mylovelab.fr/contact?sent=1" />
-          <input type="hidden" name="_autoresponse" value="Hello,&#10;&#10;On a bien reçu ton message, merci de nous avoir écrit.&#10;On te répond très vite (généralement sous 48h).&#10;&#10;À très bientôt,&#10;L'équipe MyLoveLab" />
-          <!-- Honeypot anti-spam -->
-          <input type="text" name="_honey" style="position:absolute;left:-9999px;opacity:0" tabindex="-1" autocomplete="off" />
-
-          <div class="form-row cols-2">
-            <div class="field">
-              <label for="nom">Nom</label>
-              <input id="nom" type="text" name="Nom" required autocomplete="name" placeholder="Ton prénom" />
-            </div>
-            <div class="field">
-              <label for="email">Email</label>
-              <input id="email" type="email" name="Email" required autocomplete="email" placeholder="toi@exemple.fr" />
-            </div>
-          </div>
-
-          <div class="form-row cols-2">
-            <div class="field">
-              <label for="tel">Téléphone <span class="opt">(facultatif)</span></label>
-              <input id="tel" type="tel" name="Téléphone" autocomplete="tel" placeholder="06 12 34 56 78" />
-            </div>
-            <div class="field">
-              <label for="objet">Objet</label>
-              <input id="objet" type="text" name="Objet" required placeholder="Sujet de ta demande" />
-            </div>
-          </div>
-
-          <div class="form-row">
-            <div class="field">
-              <label for="message">Comment pouvons-nous t'aider ?</label>
-              <textarea id="message" name="Message" required placeholder="Décris ta demande aussi librement que tu veux."></textarea>
-            </div>
-          </div>
-
-          <div class="form-row">
-            <div class="field">
-              <label>Pièce jointe <span class="opt">(facultatif)</span></label>
-              <div class="field-file">
-                <label class="upload-label" for="attachment">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M21.5 11.5 12.7 20.3a5 5 0 1 1-7-7L14.5 4.5a3.3 3.3 0 1 1 4.7 4.7l-8.5 8.5a1.7 1.7 0 1 1-2.4-2.3l7.8-7.8" />
-                  </svg>
-                  Ajouter un ou plusieurs fichiers
-                </label>
-                <input id="attachment" type="file" name="attachment" multiple />
-                <div class="upload-hint">Capture d'écran, document, etc. (5 Mo max au total).</div>
-                <div id="file-list" class="file-list"></div>
-              </div>
-            </div>
-          </div>
-
-          <button type="submit" class="submit-btn" id="submit-btn">
-            Envoyer
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12h14m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </button>
-
-          <p class="form-note">En envoyant ce formulaire, tu acceptes qu'on traite ton message pour te répondre. Voir notre <a href="/politique-confidentialite" style="color:#E63E5C;text-decoration:underline;">politique de confidentialité</a>.</p>
-        </form>
-      </div>
-
-      <div class="contact-alt">
-        <h3>Tu préfères un autre canal ?</h3>
-        <div class="contact-alt-row">
-          <a href="mailto:contact@mylovelab.fr">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <div class="contact-actions">
+          <button type="button" id="open-form-btn" class="contact-btn-primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <path d="M3 7l9 6 9-6" />
               <rect x="3" y="5" width="18" height="14" rx="2.5" />
             </svg>
-            contact@mylovelab.fr
-          </a>
-          <a href="https://instagram.com/mylovelab.co" target="_blank" rel="noopener noreferrer">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            Nous écrire
+          </button>
+
+          <a href="https://instagram.com/mylovelab.co" target="_blank" rel="noopener noreferrer" class="contact-instagram" aria-label="Instagram MyLoveLab">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
               <rect x="3" y="3" width="18" height="18" rx="5" />
               <circle cx="12" cy="12" r="4" />
               <circle cx="17.5" cy="6.5" r="0.9" fill="currentColor" stroke="none" />
             </svg>
-            @mylovelab.co
+            Suis-nous sur Instagram
           </a>
+
+          <p class="contact-email">
+            ou directement : <a href="mailto:contact@mylovelab.fr">contact@mylovelab.fr</a>
+          </p>
         </div>
-      </div>
+      </section>
     </div>
   </main>
+
+  <!-- MODAL : formulaire -->
+  <div id="form-modal" class="modal-overlay" hidden role="dialog" aria-modal="true" aria-labelledby="form-modal-title">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="close-form-btn" aria-label="Fermer">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+
+      <h2 id="form-modal-title">Écris-nous</h2>
+      <p class="modal-sub">Remplis ce formulaire, on te répond rapidement.</p>
+
+      <form id="contact-form" action="https://formsubmit.co/contact@mylovelab.fr" method="POST" enctype="multipart/form-data">
+        <input type="hidden" name="_subject" value="Nouveau message via mylovelab.fr" />
+        <input type="hidden" name="_template" value="table" />
+        <input type="hidden" name="_captcha" value="false" />
+        <input type="hidden" name="_next" value="https://www.mylovelab.fr/contact?sent=1" />
+        <input type="hidden" name="_autoresponse" value="Hello,&#10;&#10;On a bien reçu ton message, merci de nous avoir écrit.&#10;On te répond très vite (généralement sous 48h).&#10;&#10;À très bientôt,&#10;L'équipe MyLoveLab" />
+        <input type="text" name="_honey" style="position:absolute;left:-9999px;opacity:0" tabindex="-1" autocomplete="off" />
+
+        <div class="form-row cols-2">
+          <div class="field">
+            <label for="nom">Nom</label>
+            <input id="nom" type="text" name="Nom" required autocomplete="name" placeholder="Ton prénom" />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" type="email" name="Email" required autocomplete="email" placeholder="toi@exemple.fr" />
+          </div>
+        </div>
+
+        <div class="form-row cols-2">
+          <div class="field">
+            <label for="tel">Téléphone <span class="opt">(facultatif)</span></label>
+            <input id="tel" type="tel" name="Téléphone" autocomplete="tel" placeholder="06 12 34 56 78" />
+          </div>
+          <div class="field">
+            <label for="objet">Objet</label>
+            <input id="objet" type="text" name="Objet" required placeholder="Sujet de ta demande" />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="message">Comment pouvons-nous t'aider ?</label>
+            <textarea id="message" name="Message" required placeholder="Décris ta demande aussi librement que tu veux."></textarea>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label>Pièce jointe <span class="opt">(facultatif)</span></label>
+            <div class="field-file">
+              <label class="upload-label" for="attachment">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21.5 11.5 12.7 20.3a5 5 0 1 1-7-7L14.5 4.5a3.3 3.3 0 1 1 4.7 4.7l-8.5 8.5a1.7 1.7 0 1 1-2.4-2.3l7.8-7.8" />
+                </svg>
+                Ajouter un ou plusieurs fichiers
+              </label>
+              <input id="attachment" type="file" name="attachment" multiple />
+              <div class="upload-hint">Capture d'écran, document, etc. (5 Mo max au total).</div>
+              <div id="file-list" class="file-list"></div>
+            </div>
+          </div>
+        </div>
+
+        <button type="submit" class="submit-btn" id="submit-btn">
+          Envoyer
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12h14m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+
+        <p class="form-note">En envoyant ce formulaire, tu acceptes qu'on traite ton message pour te répondre. Voir notre <a href="/politique-confidentialite">politique de confidentialité</a>.</p>
+      </form>
+    </div>
+  </div>
 
   <footer class="py-12 bg-warm border-t border-black/5 mt-12">
     <div class="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row gap-6 sm:gap-3 items-start sm:items-center justify-between text-sm text-ink-soft">
@@ -386,13 +465,44 @@
       onScroll();
     }
 
-    // Toggle success state si ?sent=1
+    // Si ?sent=1 → état succès, cache l'état par défaut
     const params = new URLSearchParams(window.location.search);
     if (params.get('sent') === '1') {
-      document.getElementById('form-state').style.display = 'none';
+      document.getElementById('default-state').style.display = 'none';
       document.getElementById('success-state').style.display = 'block';
       window.scrollTo({ top: 0, behavior: 'instant' });
     }
+
+    // Modal open/close
+    const modal = document.getElementById('form-modal');
+    const openBtn = document.getElementById('open-form-btn');
+    const closeBtn = document.getElementById('close-form-btn');
+
+    function openModal() {
+      modal.hidden = false;
+      document.body.classList.add('modal-open');
+      // Focus du premier champ après l'animation
+      setTimeout(() => {
+        const first = modal.querySelector('input:not([type="hidden"]):not([type="text"][name="_honey"])');
+        if (first) first.focus();
+      }, 100);
+    }
+    function closeModal() {
+      modal.hidden = true;
+      document.body.classList.remove('modal-open');
+    }
+    if (openBtn) openBtn.addEventListener('click', openModal);
+    if (closeBtn) closeBtn.addEventListener('click', closeModal);
+    // Click on overlay (mais pas sur la card) ferme
+    if (modal) {
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) closeModal();
+      });
+    }
+    // Touche Escape
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !modal.hidden) closeModal();
+    });
 
     // Affiche les noms des fichiers sélectionnés
     const fileInput = document.getElementById('attachment');
