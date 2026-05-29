@@ -225,7 +225,7 @@ export function ResultsScreen() {
             Transforme ce que tu viens de découvrir en habitude
           </h3>
           <p className="text-white/90 text-[15px] leading-relaxed max-w-md mx-auto">
-            Le test n&apos;est qu&apos;un début. MyRelation t&apos;accompagne au quotidien
+            Le test n&apos;est qu&apos;un début. MyLoveLab t&apos;accompagne au quotidien
             avec des sessions courtes, dimension par dimension, calibrées sur ton profil
             {results.partnerFirstName ? ` et sur ${results.partnerFirstName}` : ''}.
           </p>

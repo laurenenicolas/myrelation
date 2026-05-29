@@ -1,5 +1,5 @@
 /**
- * Types du moteur de session post-abonnement MyRelation.
+ * Types du moteur de session post-abonnement MyLoveLab.
  * Inspirés directement de la maquette de référence (myrelation_webapp 5.html).
  *
  * Une session = liste de cartes typées (cards). Le moteur joue les cartes

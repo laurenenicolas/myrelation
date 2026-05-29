@@ -27,14 +27,14 @@ export function WindowChrome({ children }: { children: React.ReactNode }) {
           <a
             href="/landing.html"
             className={styles.brandLink}
-            aria-label="Retour à l'accueil MyRelation"
+            aria-label="Retour à l'accueil MyLoveLab"
             style={{ display: 'inline-flex', alignItems: 'center' }}
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/logo-full.png"
-              alt="MyRelation"
-              width={Math.round(38 * (1727 / 424))}
+              alt="MyLoveLab"
+              width={Math.round(38 * (1689 / 424))}
               height={38}
               style={{ display: 'block', objectFit: 'contain', height: 38, width: 'auto' }}
             />

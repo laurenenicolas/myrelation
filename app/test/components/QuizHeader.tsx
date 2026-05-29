@@ -3,7 +3,7 @@ import Link from 'next/link';
 
 /**
  * En-tête commun aux écrans du quiz (intro, quiz, calcul, résultats).
- * Logo combiné cœur + "myrelation" en un seul PNG haute qualité,
+ * Logo combiné cœur + "mylovelab" en un seul PNG haute qualité,
  * cliquable pour revenir à la landing.
  */
 export function QuizHeader({
@@ -13,7 +13,7 @@ export function QuizHeader({
 }) {
   const isCompact = variant === 'compact';
   const height = isCompact ? 32 : 38;
-  const ratio = 1727 / 424;
+  const ratio = 1689 / 424;
   const width = Math.round(height * ratio);
   return (
     <header
@@ -34,13 +34,13 @@ export function QuizHeader({
       >
         <Link
           href="/landing.html"
-          aria-label="MyRelation, retour à l'accueil"
+          aria-label="MyLoveLab, retour à l'accueil"
           style={{ display: 'inline-flex', alignItems: 'center' }}
         >
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src="/logo-full.png"
-            alt="MyRelation"
+            alt="MyLoveLab"
             width={width}
             height={height}
             style={{

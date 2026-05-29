@@ -18,10 +18,27 @@ const roboto = Roboto({
 });
 
 export const metadata: Metadata = {
-  title: 'MyRelation · Le test qui révèle ce qui se passe vraiment dans ton couple',
+  title: 'MyLoveLab · Le test qui révèle ce qui se passe vraiment dans ton couple',
   description:
-    "Un test adaptatif de 15 minutes inspiré des recherches Gottman, Joel (PNAS), Bowlby, Johnson EFT et Chapman. 7 dimensions, 24 portraits relationnels, gratuit et confidentiel.",
+    "Un test adaptatif de 15 minutes inspiré des recherches Gottman, Joel (PNAS), Bowlby, Johnson EFT et Chapman. 7 dimensions, 24 portraits relationnels, confidentiel.",
   icons: { icon: '/logo.png' },
+  openGraph: {
+    type: 'website',
+    siteName: 'MyLoveLab',
+    title: 'MyLoveLab · Le test qui révèle ce qui se passe vraiment dans ton couple',
+    description:
+      'Un test adaptatif de 15 minutes inspiré des recherches Gottman, Bowlby et Chapman. 7 dimensions, 24 portraits relationnels.',
+    url: 'https://www.mylovelab.fr',
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'MyLoveLab' }],
+    locale: 'fr_FR',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'MyLoveLab · Le test qui révèle ce qui se passe vraiment dans ton couple',
+    description:
+      'Un test adaptatif de 15 minutes pour comprendre ton couple. 7 dimensions, 24 portraits.',
+    images: ['/og-image.png'],
+  },
 };
 
 export const viewport: Viewport = {

@@ -44,7 +44,7 @@ export function IntroScreen() {
         <div className="max-w-xl w-full space-y-10">
         <header className="text-center space-y-4">
           <span className="inline-block text-[11px] font-semibold uppercase tracking-[0.18em] text-[#E63E5C]">
-            Le test MyRelation
+            Le test MyLoveLab
           </span>
           <h1
             className="font-display text-[40px] sm:text-5xl lg:text-[56px] text-[#2A2A2A] leading-[1.05]"
