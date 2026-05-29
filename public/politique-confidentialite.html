@@ -163,7 +163,7 @@
 
       <h2>Cookies et mesure d'audience</h2>
       <p>
-        Le site utilise <strong>Microsoft Clarity</strong> et <strong>Google Analytics 4</strong>, qui déposent des cookies pour mesurer l'audience. Ils ne sont activés <strong>qu'avec ton consentement</strong>, donné via le bandeau à ta première visite. Tu peux refuser ou retirer ton consentement à tout moment.
+        Le site utilise <strong>Microsoft Clarity</strong> et <strong>Google Analytics 4</strong>, qui déposent des cookies pour mesurer l'audience et améliorer le service. Dans la phase actuelle du site (test avec un cercle restreint), ces outils sont activés pour tous les visiteurs. Une gestion fine du consentement (bandeau « Accepter / Refuser ») sera proposée prochainement, dès l'ouverture publique du site.
       </p>
 
       <h2>Tes droits</h2>
@@ -172,9 +172,9 @@
       </p>
 
       <div class="reset-cookies-card">
-        <h2 style="margin-top:0;font-size:18px;">Revenir sur ton choix cookies</h2>
+        <h2 style="margin-top:0;font-size:18px;">Cookies de mesure d'audience</h2>
         <div id="cookie-status"></div>
-        <p style="margin-bottom:14px;">
+        <p id="reset-cookies-desc" style="margin-bottom:14px;">
           Tu peux modifier ton consentement à tout moment. Clique ci-dessous, le bandeau s'affichera à nouveau.
         </p>
         <button type="button" id="reset-cookies-btn" class="btn">
@@ -212,10 +212,36 @@
       onScroll();
     }
 
-    // Affiche le statut actuel sous forme de badge + détail
+    // Affiche le statut actuel sous forme de badge + détail.
+    // Deux modes selon CONSENT_REQUIRED dans cookie-consent.js :
+    //   - "always-on" (MVP) : tracking actif pour tous, pas de bandeau
+    //   - "gated" (RGPD strict) : lit le choix utilisateur dans localStorage
     function refreshStatus() {
       const status = document.getElementById('cookie-status');
+      const btn = document.getElementById('reset-cookies-btn');
+      const desc = document.getElementById('reset-cookies-desc');
       if (!status) return;
+
+      const mode = window.__mlbCookieMode || 'gated';
+
+      if (mode === 'always-on') {
+        // Phase MVP : pas de gestion individuelle, mesure active pour tous
+        status.innerHTML =
+          '<span class="status-label">Statut actuel</span>' +
+          '<span class="status-pill accepted">' +
+          '  <span class="dot"></span>Mesure d’audience active' +
+          '</span>';
+        if (btn) btn.hidden = true;
+        if (desc) {
+          desc.innerHTML =
+            'La gestion individuelle du consentement n’est pas activée dans la phase actuelle du site. ' +
+            'Microsoft Clarity et Google Analytics 4 sont actifs pour tous les visiteurs afin d’améliorer le service. ' +
+            'Une gestion fine du consentement sera proposée prochainement.';
+        }
+        return;
+      }
+
+      // Mode RGPD strict : lecture du choix utilisateur
       let current = null;
       try { current = localStorage.getItem('mylovelab_cookie_consent'); } catch(e) {}
 
@@ -240,8 +266,21 @@
         '  <span class="dot"></span>' + pillLabel +
         '</span>' +
         '<span class="status-detail">' + detail + '</span>';
+      if (btn) btn.hidden = false;
     }
-    document.addEventListener('DOMContentLoaded', refreshStatus);
+
+    // Attend que cookie-consent.js ait défini __mlbCookieMode (chargé en defer)
+    function whenConsentReady(cb, tries) {
+      tries = tries || 0;
+      if (typeof window.__mlbCookieMode !== 'undefined' || tries > 60) {
+        cb();
+      } else {
+        setTimeout(function () { whenConsentReady(cb, tries + 1); }, 30);
+      }
+    }
+    document.addEventListener('DOMContentLoaded', function () {
+      whenConsentReady(refreshStatus);
+    });
 
     document.getElementById('reset-cookies-btn').addEventListener('click', function() {
       const note = document.getElementById('reset-note');
@@ -251,10 +290,8 @@
           note.textContent = r.note;
           note.hidden = false;
         }
-        // Rafraîchit l'affichage du statut (qui devient "non défini")
         refreshStatus();
       } else {
-        // Fallback si le script consent n'est pas chargé
         try { localStorage.removeItem('mylovelab_cookie_consent'); } catch(e) {}
         location.reload();
       }

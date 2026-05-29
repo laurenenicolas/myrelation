@@ -2,19 +2,33 @@
  * Vanilla JS, partage entre les pages HTML statiques (landing, mentions, etc.)
  * et les pages Next.js (via <Script src="/cookie-consent.js" /> dans layout.tsx).
  *
- * Comportement :
- *   - 1re visite : affiche le bandeau "Accepter / Refuser"
- *   - Accepter : stocke "accepted" en localStorage, charge Clarity + GA4
- *   - Refuser  : stocke "refused", ne charge rien
- *   - Visites suivantes : pas de bandeau, applique le choix précédent
- *   - window.resetCookieConsent() : efface le choix, réaffiche le bandeau
+ * ============================================================
+ * ⚠️  TOGGLE PRINCIPAL — phase MVP vs phase publique
+ * ============================================================
+ * CONSENT_REQUIRED contrôle le comportement :
+ *   - false (MVP, test avec amis) : Clarity + GA4 sont chargés
+ *     IMMÉDIATEMENT pour tout le monde, pas de bandeau. Tous les
+ *     visiteurs sont analysés. Toute la mécanique de consentement
+ *     reste en place dans le code, juste désactivée.
+ *   - true  (production / RGPD strict) : bandeau "Accepter/Refuser"
+ *     à la 1re visite, tracking conditionnel, choix mémorisé.
+ *
+ * Pour réactiver le mode RGPD strict : passer à true et redéployer.
+ * ============================================================
  */
 (function () {
   'use strict';
 
+  // ⬇⬇⬇  LE SEUL ENDROIT À MODIFIER POUR RÉACTIVER LE BANDEAU  ⬇⬇⬇
+  var CONSENT_REQUIRED = false;
+  // ⬆⬆⬆
+
   var STORAGE_KEY = 'mylovelab_cookie_consent';
   var CLARITY_ID = 'wu92rr32yp';
   var GA4_ID = 'G-CE0CDHM7KM';
+
+  // Exposé pour permettre aux pages d'adapter leur UI (ex: politique-confidentialite)
+  window.__mlbCookieMode = CONSENT_REQUIRED ? 'gated' : 'always-on';
 
   // ---------- Tracking loaders ----------
   function loadClarity() {
@@ -149,6 +163,14 @@
   // ---------- Public API ----------
   // Permet de re-demander le consentement (utilisé sur la page politique-confidentialite)
   window.resetCookieConsent = function () {
+    if (!CONSENT_REQUIRED) {
+      // En mode MVP, le bandeau n'existe pas. On informe via la valeur de retour.
+      return {
+        reset: false,
+        mode: 'always-on',
+        note: "La gestion individuelle du consentement n’est pas activée dans la phase actuelle du site. Microsoft Clarity et Google Analytics 4 sont actifs pour tous les visiteurs afin d’améliorer le service.",
+      };
+    }
     try {
       localStorage.removeItem(STORAGE_KEY);
     } catch (e) {
@@ -159,6 +181,7 @@
     showBanner();
     return {
       reset: true,
+      mode: 'gated',
       note: 'Le bandeau cookies est à nouveau affiché. Si tu avais accepté précédemment, rafraîchis la page pour que Clarity et GA4 ne soient plus actifs.',
     };
   };
@@ -170,6 +193,13 @@
 
   // ---------- Init ----------
   function init() {
+    // Mode MVP : on charge le tracking direct, sans bandeau
+    if (!CONSENT_REQUIRED) {
+      loadTracking();
+      return;
+    }
+
+    // Mode RGPD strict : on respecte le choix utilisateur
     var consent = getConsent();
     if (consent === 'accepted') {
       loadTracking();
