@@ -1,33 +1,59 @@
 'use client';
-import { blocks, dimensionColors } from '../lib/quiz-data';
-import type { DimensionId } from '../lib/types';
+import { blocks } from '../lib/quiz-data';
 
 const BRAND = '#E63E5C';
-const TINT = '#F3ECE4';
+const TRACK = '#E8E2DA';
 
-function colorForBlock(colorRef: string): string {
-  if ((dimensionColors as Record<string, string>)[colorRef]) {
-    return (dimensionColors as Record<string, string>)[colorRef as DimensionId];
-  }
-  return BRAND;
-}
-
+/**
+ * Barre de progression du quiz :
+ * - 11 segments visuels (un par bloc)
+ * - Tout en rose brand (uniforme, plus de couleurs par dimension)
+ * - Chaque segment se remplit en CONTINU au fur et à mesure que la personne
+ *   répond aux questions, pas juste en 0 / 50 / 100% par bloc.
+ *
+ * Si on passe `cursor` + `total` (recommandé), on calcule la progression
+ * fine. Sinon on retombe sur une approximation par bloc.
+ */
 export function QuizProgress({
   currentBlockIndex,
+  cursor,
+  total,
 }: {
   currentBlockIndex: number;
-  /** @deprecated kept for backward compat, color is now computed per segment */
+  cursor?: number;
+  total?: number;
+  /** @deprecated kept for backward compat */
   blockColor?: string;
 }) {
-  const total = blocks.length;
+  const blockCount = blocks.length;
+
+  // Progression globale (0 → 1) sur l'ensemble de la séquence.
+  // Si on a cursor + total, on l'utilise. Sinon on approxime par bloc.
+  const overallProgress = (() => {
+    if (typeof cursor === 'number' && typeof total === 'number' && total > 0) {
+      // cursor est 0-based, on ajoute 1 pour compter la question en cours
+      return Math.max(0, Math.min(1, (cursor + 1) / total));
+    }
+    // Fallback : approximation par bloc (la question en cours = moitié du bloc)
+    const idx = Math.max(0, currentBlockIndex - 1);
+    return Math.max(0, Math.min(1, (idx + 0.5) / blockCount));
+  })();
+
+  const segmentSize = 1 / blockCount;
+
   return (
     <div className="w-full max-w-2xl mx-auto px-6 pt-5">
-      <div className="grid gap-1.5" style={{ gridTemplateColumns: `repeat(${total}, 1fr)` }}>
+      <div
+        className="grid gap-1.5"
+        style={{ gridTemplateColumns: `repeat(${blockCount}, 1fr)` }}
+      >
         {blocks.map((b, i) => {
-          const color = colorForBlock(b.color_ref);
-          const done = i < currentBlockIndex - 1;
-          const active = i === currentBlockIndex - 1;
-          const reached = done || active;
+          // Portion de la progression globale qui appartient à ce segment
+          const segStart = i * segmentSize;
+          const localFill = Math.max(
+            0,
+            Math.min(1, (overallProgress - segStart) / segmentSize),
+          );
           return (
             <div
               key={b.id}
@@ -35,18 +61,26 @@ export function QuizProgress({
               style={{
                 height: 5,
                 borderRadius: 30,
-                background: reached
-                  ? color
-                  : `color-mix(in oklab, ${color} 25%, ${TINT})`,
-                transition: 'background .35s ease',
+                background: TRACK,
+                overflow: 'hidden',
               }}
-            />
+            >
+              <div
+                style={{
+                  width: `${localFill * 100}%`,
+                  height: '100%',
+                  background: BRAND,
+                  borderRadius: 30,
+                  transition: 'width .35s ease',
+                }}
+              />
+            </div>
           );
         })}
       </div>
       <div className="mt-3 flex items-center justify-between text-[11px] uppercase tracking-widest text-[#5A5A5A]">
         <span className="font-semibold">
-          Bloc {currentBlockIndex} sur {total}
+          Bloc {currentBlockIndex} sur {blockCount}
         </span>
         <span>{blocks[currentBlockIndex - 1]?.label}</span>
       </div>

@@ -121,7 +121,11 @@ export function QuizScreen() {
   return (
     <div className="min-h-screen flex flex-col" style={{ background: '#FFF8F0' }}>
       <QuizHeader variant="compact" />
-      <QuizProgress currentBlockIndex={block.block_index} blockColor={blockColor} />
+      <QuizProgress
+        currentBlockIndex={block.block_index}
+        cursor={cursor}
+        total={sequence.length}
+      />
 
       <main className="flex-1 flex flex-col px-5 py-6 sm:py-10">
         <div className="max-w-xl mx-auto w-full flex-1 flex flex-col">
