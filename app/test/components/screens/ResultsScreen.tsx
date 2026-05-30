@@ -65,20 +65,38 @@ export function ResultsScreen() {
     <div style={{ background: '#FFF8F0' }}>
       <QuizHeader />
       <div className="min-h-screen px-5 py-10 sm:py-16">
-      <div className="max-w-2xl mx-auto space-y-12">
-        <header className="text-center space-y-3">
+      <div className="mx-auto space-y-7" style={{ maxWidth: 640 }}>
+        <header className="space-y-2">
           <span className="inline-block text-[11px] font-semibold uppercase tracking-[0.18em] text-[#E63E5C]">
-            Tes portraits relationnels
+            Les portraits relationnels
           </span>
           <h1
-            className="font-display text-[34px] sm:text-[44px] text-[#2A2A2A] leading-tight"
-            style={{ letterSpacing: '-0.035em', fontWeight: 700, textWrap: 'balance' }}
+            className="font-display text-[#2A2A2A] leading-[1.1]"
+            style={{
+              fontSize: 'clamp(30px, 4.2vw, 44px)',
+              letterSpacing: '-0.03em',
+              fontWeight: 700,
+              textAlign: 'justify',
+              textAlignLast: 'left',
+              textWrap: 'pretty',
+              wordSpacing: '-0.05em',
+              margin: '12px 0 14px',
+            }}
           >
             {results.userFirstName
               ? `${results.userFirstName}, voici ce que ton test révèle`
               : 'Voici ce que ton test révèle'}
           </h1>
-          <p className="text-[16px] text-[#5A5A5A] leading-relaxed max-w-lg mx-auto pt-2">
+          <p
+            className="text-[15.5px] text-[#5A5A5A]"
+            style={{
+              lineHeight: 1.6,
+              textAlign: 'justify',
+              textAlignLast: 'left',
+              textWrap: 'pretty',
+              margin: 0,
+            }}
+          >
             Tu n&apos;es pas qu&apos;un seul portrait. Tu es un mélange unique. Voici tes
             portraits dominants, clique sur chacun pour le découvrir en détail.
           </p>
@@ -88,8 +106,8 @@ export function ResultsScreen() {
 
         {results.redFlags.showResources && <ResourcesCard level={results.redFlags.level} />}
 
-        {/* Top 3 portraits avec couleurs pastel par pattern */}
-        <section className="space-y-4">
+        {/* Top 3 portraits, pas de bande latérale, badge carré arrondi */}
+        <section className="space-y-3.5">
           {results.profileTop3.map((p, i) => {
             const data = getProfileById(p.profileId);
             if (!data) return null;
@@ -99,54 +117,72 @@ export function ResultsScreen() {
               <Link
                 key={p.profileId + i}
                 href={`/test/portrait/${p.profileId}`}
-                className="block rounded-3xl p-6 hover:shadow-md transition-shadow relative overflow-hidden"
+                className="block hover:shadow-md transition-shadow relative overflow-hidden"
                 style={{
                   background: pc.tint,
                   border: `1px solid ${pc.primary}`,
-                  borderLeft: `5px solid ${pc.deep}`,
+                  borderRadius: 18,
+                  padding: 18,
+                  textDecoration: 'none',
+                  color: 'inherit',
                 }}
               >
-                <div className="flex items-start gap-4">
+                <div className="flex items-start gap-3.5">
                   <div
-                    className="w-12 h-12 rounded-full flex-shrink-0 flex items-center justify-center text-white text-lg"
+                    className="flex-shrink-0 flex items-center justify-center text-white"
                     style={{
+                      width: 42,
+                      height: 42,
+                      borderRadius: 14,
                       background: pc.deep,
                       fontFamily: 'var(--font-display), Manrope, sans-serif',
                       fontWeight: 700,
+                      fontSize: 15,
                     }}
                   >
                     {i + 1}
                   </div>
                   <div className="flex-1 min-w-0">
-                    <div className="flex items-baseline justify-between gap-3">
+                    <div className="flex items-baseline justify-between gap-2.5">
                       <h2
-                        className="font-display text-[22px] sm:text-2xl leading-tight truncate"
+                        className="font-display leading-[1.15] truncate"
                         style={{
-                          letterSpacing: '-0.035em',
+                          fontSize: 19,
+                          letterSpacing: '-0.025em',
                           color: pc.deep,
                           fontWeight: 700,
+                          margin: 0,
                         }}
                       >
                         {data.name}
                       </h2>
                       <span
-                        className="font-bold text-[22px] tabular-nums flex-shrink-0"
-                        style={{ color: pc.deep }}
+                        className="font-display tabular-nums flex-shrink-0"
+                        style={{
+                          fontSize: 19,
+                          letterSpacing: '-0.02em',
+                          color: pc.deep,
+                          fontWeight: 700,
+                        }}
                       >
                         {p.percentage}%
                       </span>
                     </div>
-                    <p className="mt-1 text-[14px] text-[#5A5A5A]">{data.tagline}</p>
+                    <p className="mt-1.5 text-[14px] text-[#5A5A5A]">{data.tagline}</p>
                     {i === 0 && (
                       <p
-                        className="mt-3 text-[13px] italic border-l-2 pl-3"
-                        style={{ borderColor: pc.deep, color: '#5A5A5A' }}
+                        className="mt-3.5 text-[13px] italic"
+                        style={{
+                          borderLeft: `2px solid ${pc.deep}`,
+                          paddingLeft: 14,
+                          color: '#5A5A5A',
+                        }}
                       >
                         « {data.signature_quote} »
                       </p>
                     )}
                     <p
-                      className="mt-3 text-[12px] font-medium"
+                      className="mt-3 text-[12.5px] font-semibold"
                       style={{ color: pc.deep }}
                     >
                       Voir le détail →
@@ -418,19 +454,24 @@ function PhaseBanner({
   phase: import('../../lib/duration').PhaseMeta;
   durationMonths: number | undefined;
 }) {
+  // Lavande pastel (soutien) pour le bandeau phase, couleur unie
+  const TINT = '#F1ECF8';
+  const PRIMARY = '#CCBAE5';
+  const DEEP = '#6E5AA8';
   return (
     <section
-      className="rounded-3xl p-6 space-y-3"
+      className="space-y-3"
       style={{
-        background: '#FFF8F0',
-        border: `1px solid ${phase.accent}3a`,
-        borderLeft: `5px solid ${phase.accent}`,
+        background: TINT,
+        border: `1px solid ${PRIMARY}`,
+        borderRadius: 24,
+        padding: '22px 24px',
       }}
     >
-      <div className="flex items-start gap-3">
+      <div className="flex items-start gap-3.5">
         <span
-          className="inline-flex items-center justify-center w-10 h-10 rounded-full flex-shrink-0 text-white"
-          style={{ background: phase.accent }}
+          className="inline-flex items-center justify-center flex-shrink-0 text-white"
+          style={{ width: 40, height: 40, borderRadius: '50%', background: DEEP }}
         >
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
             <path
@@ -443,22 +484,38 @@ function PhaseBanner({
         </span>
         <div className="flex-1">
           <p
-            className="text-[11px] uppercase tracking-widest font-semibold"
-            style={{ color: '#5A5A5A' }}
+            className="text-[11px] uppercase font-semibold"
+            style={{ color: '#5A5A5A', letterSpacing: '0.18em' }}
           >
             Phase de votre relation
             {durationMonths !== undefined && ` · ${formatDuration(durationMonths)}`}
           </p>
           <h3
-            className="mt-1 font-display text-xl text-[#2A2A2A] leading-tight"
-            style={{ letterSpacing: '-0.035em', fontWeight: 700 }}
+            className="font-display text-[#2A2A2A] leading-tight"
+            style={{
+              fontSize: 19,
+              letterSpacing: '-0.015em',
+              fontWeight: 700,
+              margin: '4px 0 0',
+            }}
           >
-            {phase.label} <span className="text-[#5A5A5A] text-[15px]">· {phase.range}</span>
+            {phase.label}{' '}
+            <span style={{ color: '#5A5A5A', fontWeight: 400, fontSize: 15 }}>
+              · {phase.range}
+            </span>
           </h3>
         </div>
       </div>
-      <p className="text-[14.5px] text-[#2A2A2A] leading-relaxed">{phase.interpretation}</p>
-      <p className="text-[13px] text-[#5A5A5A] italic leading-relaxed">
+      <p
+        className="text-[14.5px] text-[#2A2A2A]"
+        style={{ lineHeight: 1.55, margin: 0 }}
+      >
+        {phase.interpretation}
+      </p>
+      <p
+        className="text-[13px] text-[#5A5A5A] italic"
+        style={{ lineHeight: 1.55, margin: 0 }}
+      >
         {phase.normative_note}
       </p>
     </section>
@@ -476,6 +533,20 @@ function Mini({ label, value }: { label: string; value: string }) {
   );
 }
 
+/**
+ * Pill semantic colors, mapping local à ResultsScreen :
+ *  < 50  → low    (rouge pastel, "à renforcer")
+ *  50-60 → med    (jaune pastel, "correct")
+ *  60-75 → high   (vert clair pastel, "solide")
+ *  75+   → excel  (vert pastel saturé, "excellent")
+ */
+function pillForScore(score: number): { label: string; bg: string; color: string } {
+  if (score >= 75) return { label: 'excellent', bg: '#C2E0BD', color: '#386B33' };
+  if (score >= 60) return { label: 'solide', bg: '#D6EBD2', color: '#4A7344' };
+  if (score >= 50) return { label: 'correct', bg: '#F5E3B8', color: '#8E6E20' };
+  return { label: 'à renforcer', bg: '#F8D7D7', color: '#9C3F3F' };
+}
+
 function DimensionCard({
   dimension,
   score,
@@ -486,53 +557,71 @@ function DimensionCard({
   phase: import('../../lib/types').RelationshipPhaseKey;
 }) {
   const level = getDimensionLevel(score);
-  const meta = dimensionLevelMeta[level];
   const content = getDimensionContent(dimension, level, phase);
   const color = dimensionColors[dimension];      // pastel (identité visuelle)
   const deep = dimensionColorsDeep[dimension];   // deep (texte contrasté)
   const tint = dimensionColorsTint[dimension];
+  const pill = pillForScore(score);
 
   return (
     <div
-      className="rounded-3xl p-5 space-y-4"
+      className="space-y-3.5"
       style={{
         background: tint,
         border: `1px solid ${color}`,
-        borderLeft: `5px solid ${color}`,
+        borderRadius: 18,
+        padding: '18px 20px',
       }}
     >
-      <div className="flex items-center justify-between gap-3">
+      <div className="flex items-center justify-between gap-2.5">
         <h4
-          className="font-display text-[18px] leading-tight"
+          className="font-display leading-tight"
           style={{
-            letterSpacing: '-0.035em',
+            fontSize: 16,
+            letterSpacing: '-0.025em',
             fontWeight: 700,
             color: deep,
+            margin: 0,
           }}
         >
           {dimensionFullLabels[dimension]}
         </h4>
         <span
-          className="level-pill"
           style={{
-            background: meta.bg,
-            color: meta.color,
+            fontSize: 10.5,
+            fontWeight: 600,
+            textTransform: 'uppercase',
+            letterSpacing: '0.14em',
+            padding: '4px 10px',
+            borderRadius: 30,
+            background: pill.bg,
+            color: pill.color,
+            whiteSpace: 'nowrap',
           }}
         >
-          {meta.label}
+          {pill.label}
         </span>
       </div>
 
       <div className="flex items-center gap-3">
-        <div className="flex-1 h-2 bg-white rounded-full overflow-hidden">
+        <div
+          className="flex-1 overflow-hidden"
+          style={{ height: 8, background: 'rgba(255,255,255,0.7)', borderRadius: 30 }}
+        >
           <div
-            className="h-full rounded-full transition-all duration-700"
-            style={{ width: `${score}%`, background: color }}
+            className="h-full transition-all duration-700"
+            style={{ width: `${score}%`, background: deep, borderRadius: 30 }}
           />
         </div>
         <span
-          className="font-bold text-[15px] tabular-nums w-8 text-right"
-          style={{ color: deep }}
+          className="font-display tabular-nums text-right"
+          style={{
+            fontSize: 18,
+            fontWeight: 700,
+            color: deep,
+            letterSpacing: '-0.02em',
+            minWidth: 32,
+          }}
         >
           {score}
         </span>
@@ -540,13 +629,30 @@ function DimensionCard({
 
       {content.positives.length > 0 && (
         <div>
-          <p className="text-[11px] uppercase tracking-widest text-[#5F8862] font-semibold mb-1.5">
+          <p
+            className="uppercase font-semibold mb-2"
+            style={{
+              fontSize: 10.5,
+              letterSpacing: '0.14em',
+              color: deep,
+              opacity: 0.7,
+            }}
+          >
             Ce qui va bien
           </p>
           <ul className="space-y-1.5">
             {content.positives.map((p, i) => (
-              <li key={i} className="text-[13.5px] text-[#2A2A2A] flex gap-2 leading-snug">
-                <span className="text-[#5F8862] font-bold flex-shrink-0">+</span>
+              <li
+                key={i}
+                className="text-[13.5px] text-[#2A2A2A] flex gap-2"
+                style={{ lineHeight: 1.45 }}
+              >
+                <span
+                  className="font-bold flex-shrink-0"
+                  style={{ color: deep }}
+                >
+                  +
+                </span>
                 <span>{p}</span>
               </li>
             ))}
@@ -556,13 +662,30 @@ function DimensionCard({
 
       {content.negatives.length > 0 && (
         <div>
-          <p className="text-[11px] uppercase tracking-widest text-[#9C7E2A] font-semibold mb-1.5">
+          <p
+            className="uppercase font-semibold mb-2"
+            style={{
+              fontSize: 10.5,
+              letterSpacing: '0.14em',
+              color: deep,
+              opacity: 0.7,
+            }}
+          >
             Ce qui peut progresser
           </p>
           <ul className="space-y-1.5">
             {content.negatives.map((n, i) => (
-              <li key={i} className="text-[13.5px] text-[#2A2A2A] flex gap-2 leading-snug">
-                <span className="text-[#9C7E2A] font-bold flex-shrink-0">→</span>
+              <li
+                key={i}
+                className="text-[13.5px] text-[#2A2A2A] flex gap-2"
+                style={{ lineHeight: 1.45 }}
+              >
+                <span
+                  className="font-bold flex-shrink-0"
+                  style={{ color: deep, opacity: 0.6 }}
+                >
+                  →
+                </span>
                 <span>{n}</span>
               </li>
             ))}

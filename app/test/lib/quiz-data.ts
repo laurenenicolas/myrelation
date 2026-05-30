@@ -70,13 +70,13 @@ export const dimensionLabels: Record<DimensionId, string> = {
 };
 
 export const dimensionFullLabels: Record<DimensionId, string> = {
-  communication: 'Communication & écoute',
-  affection_appreciation: 'Affection & appréciation',
-  conflits_reparation: 'Conflits & réparation',
+  communication: 'Communication + écoute',
+  affection_appreciation: 'Affection + appréciation',
+  conflits_reparation: 'Conflits + réparation',
   intimite: 'Intimité',
-  confiance_attachement: 'Confiance & sécurité',
-  engagement_projet: 'Engagement & projet',
-  soutien_coregulation: 'Soutien & équipe',
+  confiance_attachement: 'Confiance + sécurité',
+  engagement_projet: 'Engagement + projet',
+  soutien_coregulation: 'Soutien + équipe',
 };
 
 // Couleur principale par dimension (pastel) — identité visuelle (dots, accents, jauges)
