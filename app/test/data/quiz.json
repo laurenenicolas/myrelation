@@ -139,13 +139,13 @@
           "id": "Q0",
           "type": "date_picker",
           "label": "Depuis quand êtes-vous en couple ?",
-          "subtitle": "Sélectionne le mois et l'année, une date approximative suffit.",
-          "picker_style": "dropdown_month_year",
+          "subtitle": "Sélectionne le jour, le mois et l'année. Si tu n'es pas sûr·e du jour exact, mets une date approximative, on pourra l'affiner plus tard.",
+          "picker_style": "dropdown_day_month_year",
           "required": true,
           "store_as": "couple_start_date",
-          "computed": "relationship_duration (calculée automatiquement, en mois/années)",
+          "computed": "relationship_duration (calculée automatiquement) + couple_anniversary (jour précis, pour rappels symboliques)",
           "scoring": "none",
-          "note": "CRITIQUE pour l'interprétation des résultats. La durée de la relation contextualise toutes les réponses : 5 semaines vs 5 ans change radicalement la lecture. Voir relationship_duration_weighting."
+          "note": "CRITIQUE pour l'interprétation des résultats. La durée de la relation contextualise toutes les réponses : 5 semaines vs 5 ans change radicalement la lecture. Voir relationship_duration_weighting. Le jour précis est récupéré pour générer plus tard des rappels symboliques (anniversaire du couple)."
         },
         {
           "id": "Q1A",
