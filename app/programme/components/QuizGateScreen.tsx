@@ -54,17 +54,28 @@ export function QuizGateScreen() {
         </div>
       </header>
 
-      {/* Contenu central */}
+      {/* Contenu central, centré verticalement sur desktop, plus haut sur mobile */}
       <main
+        className="mlb-gate-main"
         style={{
           flex: 1,
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'center',
-          padding: '40px 24px',
+          padding: '40px 20px',
         }}
       >
-        <div style={{ maxWidth: 520, textAlign: 'center' }}>
+        <style>{`
+          @media (max-width: 640px) {
+            .mlb-gate-main {
+              align-items: flex-start !important;
+              padding: 28px 20px 40px !important;
+            }
+            .mlb-gate-title { font-size: 26px !important; }
+            .mlb-gate-desc { font-size: 14.5px !important; }
+          }
+        `}</style>
+        <div style={{ maxWidth: 520, textAlign: 'center', width: '100%' }}>
           <span
             style={{
               display: 'inline-block',
@@ -79,20 +90,24 @@ export function QuizGateScreen() {
           </span>
 
           <h1
+            className="mlb-gate-title"
             style={{
               marginTop: 16,
               fontFamily: 'Roboto, ui-sans-serif, system-ui, sans-serif',
               fontWeight: 700,
-              fontSize: 'clamp(28px, 5vw, 44px)',
-              lineHeight: 1.1,
+              fontSize: 'clamp(26px, 5vw, 44px)',
+              lineHeight: 1.15,
               letterSpacing: '-0.025em',
               color: '#2A2A2A',
+              overflowWrap: 'break-word',
+              wordBreak: 'break-word',
             }}
           >
             Fais d&apos;abord le test pour débloquer ton programme
           </h1>
 
           <p
+            className="mlb-gate-desc"
             style={{
               marginTop: 20,
               fontSize: 16,

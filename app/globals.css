@@ -132,3 +132,19 @@ h1, h2, h3, h4, h5,
   to { opacity: 1; transform: none; }
 }
 .animate-mr-fade-in { animation: mr-fade-in .3s cubic-bezier(0.4,0,0.2,1); }
+
+/* ============================================================
+ *  Safety nets mobile (n'affecte que <= 640px, desktop intact)
+ * ============================================================ */
+html { -webkit-text-size-adjust: 100%; }
+
+@media (max-width: 640px) {
+  /* Empêche tout débordement horizontal */
+  html, body { max-width: 100vw; overflow-x: hidden; }
+
+  /* Titres : si trop longs, ils cassent au lieu de déborder */
+  h1, h2, h3 {
+    overflow-wrap: break-word;
+    word-break: break-word;
+  }
+}

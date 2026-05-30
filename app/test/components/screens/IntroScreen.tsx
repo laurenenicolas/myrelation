@@ -47,10 +47,10 @@ export function IntroScreen() {
             Le test MyLoveLab
           </span>
           <h1
-            className="font-display text-[40px] sm:text-5xl lg:text-[56px] text-[#2A2A2A] leading-[1.05]"
-            style={{ letterSpacing: '-0.02em' }}
+            className="font-display text-[28px] sm:text-5xl lg:text-[56px] text-[#2A2A2A] leading-[1.1] sm:leading-[1.05]"
+            style={{ letterSpacing: '-0.02em', overflowWrap: 'break-word', wordBreak: 'break-word' }}
           >
-            Découvre tes portraits<br />relationnels en 15 minutes
+            Découvre tes portraits relationnels en 15 minutes
           </h1>
           <ul className="text-[14.5px] text-[#5A5A5A] leading-relaxed space-y-1 pt-2">
             <li>· Une cinquantaine de questions adaptatives sur 7 dimensions de couple</li>
