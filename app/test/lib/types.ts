@@ -146,6 +146,36 @@ export type RelationshipPhaseKey =
   | 'etablissement'
   | 'longue_duree';
 
+/**
+ * Contexte de cohabitation, dérivé de Q2 + Q2_BIS_distance_frequency.
+ * Cf. lib/scoring-context.ts pour la définition complète et l'usage.
+ */
+export type DistanceContextKey =
+  | 'cohab'
+  | 'distance_frequent'
+  | 'distance_regular'
+  | 'distance_monthly'
+  | 'distance_rare';
+
+/**
+ * Indications de tonalité pour adapter la narration du portrait selon
+ * l'âge / l'écart d'âge / la phase / le contexte distance.
+ * NE MODIFIE JAMAIS LE SCORE. Cf. lib/portrait-tone.ts.
+ */
+export type PortraitToneHintsData = {
+  userBracket: 'young_adult' | 'adult' | 'mid_life' | 'mature' | 'senior' | 'unknown';
+  partnerBracket: 'young_adult' | 'adult' | 'mid_life' | 'mature' | 'senior' | 'unknown';
+  ageGap: {
+    years: number | undefined;
+    category: 'none' | 'small' | 'notable' | 'large' | 'unknown';
+    userIsOlder: boolean | undefined;
+  };
+  phase: RelationshipPhaseKey;
+  distanceContext: DistanceContextKey;
+  shouldMentionAgeGap: boolean;
+  toneRegister: 'casual_warm' | 'grounded' | 'mature_warm';
+};
+
 export type QuizResults = {
   dimensionScores: DimensionScores;
   attachment: AttachmentScores;
@@ -162,6 +192,10 @@ export type QuizResults = {
   partnerAge?: number;
   relationshipDurationMonths?: number;
   relationshipPhase: RelationshipPhaseKey;
+  /** Contexte de cohabitation (cohab par défaut, sinon une nuance de distance) */
+  distanceContext: DistanceContextKey;
+  /** Hints pour la tonalité du portrait. JAMAIS exposés tels quels à l'UI. */
+  toneHints: PortraitToneHintsData;
   metadata: {
     completedAt: number;
     durationSeconds: number;

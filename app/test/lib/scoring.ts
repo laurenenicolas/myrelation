@@ -16,6 +16,13 @@ import type {
 import { getQuestionById } from './quiz-data';
 import { ageFromDate } from './genderize';
 import { monthsSince, getPhase } from './duration';
+import {
+  applyPhaseCoefficients,
+  getDistanceContext,
+  getDistanceWeightFactor,
+  type DistanceContext,
+} from './scoring-context';
+import { computePortraitToneHints } from './portrait-tone';
 
 const DIM_KEYS: DimensionId[] = [
   'communication',
@@ -58,17 +65,36 @@ function emptyAcc() {
   return acc;
 }
 
-export function calculateDimensionScores(answers: Record<string, Answer>): DimensionScores {
+/**
+ * Calcule les scores bruts par dimension à partir des réponses.
+ *
+ * @param answers          Réponses indexées par questionId
+ * @param distanceContext  Contexte de cohabitation (cohab par défaut).
+ *                         Si fourni, certaines questions cohab-dépendantes
+ *                         (Q15, Q25, Q26, Q27, Q39) voient leur poids
+ *                         réduit ou annulé pour les couples à distance.
+ *                         Cf. scoring-context.ts.
+ */
+export function calculateDimensionScores(
+  answers: Record<string, Answer>,
+  distanceContext: DistanceContext = 'cohab',
+): DimensionScores {
   const acc = emptyAcc();
 
   for (const [qid, ans] of Object.entries(answers)) {
     const q = getQuestionById(qid);
     if (!q) continue;
 
+    // Modificateur distance : 1 si la question n'est pas cohab-dépendante,
+    // sinon coefficient entre 0 (neutralisée) et 1 (pleinement comptée).
+    const distFactor = getDistanceWeightFactor(qid, distanceContext);
+    // Si la question est totalement neutralisée par la distance, on saute.
+    if (distFactor === 0) continue;
+
     let s = getNumericValue(ans);
     if (s !== undefined) {
       if (q.scoring_inverse) s = 10 - s;
-      const weight = q.scoring_weight ?? 1;
+      const weight = (q.scoring_weight ?? 1) * distFactor;
       if (q.scoring_dimension) {
         acc[q.scoring_dimension].total += s * weight;
         acc[q.scoring_dimension].weight += weight;
@@ -76,8 +102,9 @@ export function calculateDimensionScores(answers: Record<string, Answer>): Dimen
       if (q.scoring_secondary) {
         for (const [dim, w] of Object.entries(q.scoring_secondary)) {
           const d = dim as DimensionId;
-          acc[d].total += s * (w as number);
-          acc[d].weight += w as number;
+          const wAdj = (w as number) * distFactor;
+          acc[d].total += s * wAdj;
+          acc[d].weight += wAdj;
         }
       }
     }
@@ -481,7 +508,37 @@ export function calculateQuizResults(
   answers: Record<string, Answer>,
   metadata: { startedAt: number; branchesTriggered: string[] },
 ): QuizResults {
-  const dimensionScores = calculateDimensionScores(answers);
+  // -----------------------------------------------------------------------
+  // 1. Contexte : durée, phase, distance.
+  //    Ces trois éléments conditionnent la suite. Aucun n'est exposé à l'UI
+  //    tel quel (sauf relationshipDurationMonths/Phase qui sont utilisés
+  //    pour adapter le texte narratif, pas les bandes de score).
+  // -----------------------------------------------------------------------
+  const relationshipDurationMonths = monthsSince(answers.Q0?.value as string);
+  const relationshipPhase = getPhase(relationshipDurationMonths);
+  const distanceContext = getDistanceContext(answers);
+
+  // -----------------------------------------------------------------------
+  // 2. Scores bruts par dimension, avec pondération DISTANCE appliquée
+  //    au niveau des questions (Q15/Q26 neutralisées si distance régulière,
+  //    Q25/Q27/Q39 poids réduit selon fréquence). Cf. scoring-context.ts.
+  // -----------------------------------------------------------------------
+  const rawDimensionScores = calculateDimensionScores(answers, distanceContext);
+
+  // -----------------------------------------------------------------------
+  // 3. Pondération PHASE de durée appliquée au niveau dimension
+  //    (multiplicateur 0.90-1.10 selon dimension × phase, borné 0-100).
+  //    Cf. PHASE_DIMENSION_COEFFICIENTS dans scoring-context.ts.
+  // -----------------------------------------------------------------------
+  const dimensionScores = applyPhaseCoefficients(rawDimensionScores, relationshipPhase);
+
+  // -----------------------------------------------------------------------
+  // 4. Calculs annexes (attachement, red flags, patterns) inchangés.
+  //    Ils sont sur des échelles séparées et ne sont pas affectés par
+  //    les pondérations contextuelles (par décision : ECR-R doit rester
+  //    comparable à la littérature, et l'index red flags est un signal
+  //    de sécurité qui ne doit pas être adouci par la phase).
+  // -----------------------------------------------------------------------
   const attachment = calculateAttachment(answers);
   const redFlags = calculateRedFlags(answers);
   const patternTop3 = calculatePatternTop3(answers);
@@ -492,6 +549,11 @@ export function calculateQuizResults(
   const q8score = getNumericValue(answers.Q8);
   const satisfactionGlobale = q8score ?? 5;
 
+  // -----------------------------------------------------------------------
+  // 5. Métadonnées démographiques. RÈGLE : âge et écart d'âge ne touchent
+  //    PAS le score (cf. portrait-tone.ts). Ils alimentent uniquement les
+  //    `toneHints` pour adapter la formulation du portrait.
+  // -----------------------------------------------------------------------
   const genderIdentity = (answers.Q3?.key ?? 'other') as GenderIdentity;
   const coupleConfiguration = (answers.Q4?.key ?? 'prefer_not_say') as CoupleConfiguration;
   const userAge = ageFromDate(answers.Q1?.value as string);
@@ -500,8 +562,14 @@ export function calculateQuizResults(
     typeof answers.Q1A?.value === 'string' ? (answers.Q1A.value as string).trim() : undefined;
   const partnerFirstName =
     typeof answers.Q1C?.value === 'string' ? (answers.Q1C.value as string).trim() : undefined;
-  const relationshipDurationMonths = monthsSince(answers.Q0?.value as string);
-  const relationshipPhase = getPhase(relationshipDurationMonths);
+
+  // Tone hints : pour le portrait UNIQUEMENT, jamais pour le score.
+  const toneHints = computePortraitToneHints({
+    userAge,
+    partnerAge,
+    phase: relationshipPhase,
+    distanceContext,
+  });
 
   return {
     dimensionScores,
@@ -519,6 +587,8 @@ export function calculateQuizResults(
     partnerFirstName,
     relationshipDurationMonths,
     relationshipPhase,
+    distanceContext,
+    toneHints,
     metadata: {
       completedAt: Date.now(),
       durationSeconds: (Date.now() - metadata.startedAt) / 1000,

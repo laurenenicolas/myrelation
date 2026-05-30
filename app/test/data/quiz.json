@@ -2058,6 +2058,35 @@
       "ecr_axis": "avoidance",
       "ecr_weight": 1.0,
       "note": "Ne se déclenche que si la personne s'appuie sur son partenaire (Q31 >=6). Capte l'évitement chez quelqu'un qui EST dépendant mais que ça inconforte."
+    },
+    "Q2_BIS_distance_frequency": {
+      "trigger": "Q2 == long_distance",
+      "insert_after": "Q2",
+      "type": "choice",
+      "label": "À quelle fréquence vous arrivez à vous voir en vrai ?",
+      "subtitle": "Pour adapter l'analyse à votre réalité de couple à distance. Certaines questions seront pondérées différemment.",
+      "options": [
+        {
+          "key": "see_often",
+          "label": "Plusieurs fois par semaine"
+        },
+        {
+          "key": "see_regular",
+          "label": "Environ une fois par semaine"
+        },
+        {
+          "key": "see_monthly",
+          "label": "Une à deux fois par mois"
+        },
+        {
+          "key": "see_rarely",
+          "label": "Moins d'une fois par mois"
+        }
+      ],
+      "required": true,
+      "store_as": "distance_meeting_frequency",
+      "scoring": "none",
+      "note": "Module la pondération des questions cohabitation-dépendantes (Q15, Q25, Q26, Q27, Q39). Plus la fréquence est basse, plus on neutralise ou réduit le poids de ces questions dans le calcul des dimensions intimité et affection."
     }
   },
   "scoring_algorithm": {
@@ -2274,6 +2303,30 @@
       }
     },
     "implementation": "Calculer relationship_duration depuis Q0 au moment du rapport. Sélectionner la phase correspondante. Adapter : (a) le ton et les formulations du rapport, (b) les seuils d'alerte par dimension (ex un score d'intimité de 50 est normal en établissement, plus inquiétant en lune de miel), (c) les recommandations et le programme post-quiz. Ne JAMAIS comparer les scores bruts d'un couple à des normes universelles sans tenir compte de la phase.",
-    "scoring_impact": "Les 7 scores bruts restent inchangés (comparables dans le temps). C'est la COUCHE D'INTERPRÉTATION qui est modulée par la durée."
+    "scoring_impact_v10": "À partir de v10, la phase de durée modifie EFFECTIVEMENT le score final de chaque dimension via un coefficient multiplicateur borné 0-100 (cf. scoring-context.ts, table PHASE_DIMENSION_COEFFICIENTS). Coefficients entre 0.90 et 1.10 (max ±10 %). Logique : on est plus indulgent sur intimité/affection en longue durée (baisse d'intensité normale, Perel), plus exigeant sur conflits/réparation (5+ ans pour apprendre). Les coefficients ne sont JAMAIS exposés à l'UI."
+  },
+  "scoring_context_modulation_v10": {
+    "purpose": "Module v10 du scoring : deux familles d'ajustements contextuels appliqués à des étages différents et qui se cumulent sans interaction aberrante.",
+    "axis_1_distance": {
+      "trigger": "Q2 == long_distance, raffiné par Q2_BIS_distance_frequency",
+      "level": "Au niveau QUESTION, avant agrégation par dimension",
+      "questions_modulated": {
+        "Q15": "Accueil le soir (scène cohabitation) — neutralisée ou poids réduit",
+        "Q26": "Tendresse non sexuelle quotidienne — neutralisée ou poids réduit",
+        "Q25": "Qualité intimité physique — poids réduit (reste pertinente)",
+        "Q27": "Réconfort journée difficile (câlin, présence) — poids réduit",
+        "Q39": "Réaction quand bouleversé — poids réduit"
+      },
+      "rationale": "Un couple à distance ne doit pas être pénalisé sur des questions pensées pour une vie quotidienne commune."
+    },
+    "axis_2_phase": {
+      "trigger": "Phase calculée depuis Q0 (lune_de_miel, consolidation, etablissement, longue_duree)",
+      "level": "Au niveau DIMENSION, post-agrégation, borné 0-100",
+      "coefficients_table": "Voir PHASE_DIMENSION_COEFFICIENTS dans lib/scoring-context.ts",
+      "rationale": "Les normes statistiques évoluent avec la durée du couple. Une même réponse n'a pas la même valeur en lune de miel qu'en longue durée."
+    },
+    "combination": "Distance agit avant l'agrégation, phase agit après. Les deux passes sont séquentielles : aucun cumul aberrant possible. Tout score final reste dans [0, 100].",
+    "age_neutrality": "L'âge et l'écart d'âge ne modifient PAS le calcul du score (cf. lib/portrait-tone.ts). Ils servent uniquement à adapter la tonalité du texte du portrait. Garantit la neutralité scientifique : réponses identiques → score identique quel que soit l'âge.",
+    "ui_invisibility": "Aucun coefficient, aucune bande, aucune mention de phase de durée n'est exposée à l'utilisateur. L'utilisateur voit son portrait et ses 7 dimensions."
   }
 }

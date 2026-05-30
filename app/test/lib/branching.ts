@@ -13,6 +13,14 @@ export type BranchTrigger = {
  * juste après leur ancre `insertAfter`.
  */
 export const branchTriggers: BranchTrigger[] = [
+  // --- Q2 : si couple à distance, demander la fréquence des rencontres ---
+  // Sert à raffiner la pondération distance dans scoring-context.ts.
+  {
+    branchId: 'Q2_BIS_distance_frequency',
+    triggerQuestion: 'Q2',
+    triggerCondition: (a) => a.key === 'long_distance',
+    insertAfter: 'Q2',
+  },
   // --- Q6 multi-select : événements marquants ---
   {
     branchId: 'Q6_BIS_trust_crisis_depth',
