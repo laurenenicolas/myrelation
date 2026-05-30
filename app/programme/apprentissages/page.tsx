@@ -35,6 +35,15 @@ export default function ApprentissagesPage() {
     }
   }
 
+  // Faire remonter les favoris en premier. Tri stable (V8 garantit la stabilité
+  // depuis 2018) → l'ordre d'origine est préservé à l'intérieur de chaque groupe :
+  // les favoris gardent leur ordre relatif, les non-favoris aussi.
+  memos.sort((a, b) => {
+    const aFav = favs.includes(a.memo!.tag) ? 0 : 1;
+    const bFav = favs.includes(b.memo!.tag) ? 0 : 1;
+    return aFav - bFav;
+  });
+
   return (
     <WindowChrome>
       <div className={styles.view}>
@@ -67,18 +76,26 @@ export default function ApprentissagesPage() {
               maxWidth: 900,
             }}
           >
-            {memos.map((m, i) => {
+            {memos.map((m) => {
               const memo = m.memo!;
               const isFav = favs.includes(memo.tag);
               return (
                 <div
-                  key={i}
+                  key={memo.tag}
                   style={{
                     background: 'var(--paper)',
-                    border: '1px solid rgba(194,104,63,0.22)',
+                    // Bordure plus marquée + ombre rosée discrète quand c'est un favori,
+                    // pour rendre visible d'un coup d'œil que la carte est épinglée.
+                    border: isFav
+                      ? '1.5px solid var(--rose)'
+                      : '1px solid rgba(194,104,63,0.22)',
+                    boxShadow: isFav
+                      ? '0 6px 18px -10px rgba(230,62,92,0.35)'
+                      : 'none',
                     borderRadius: 14,
                     padding: 18,
                     position: 'relative',
+                    transition: 'border-color .25s ease, box-shadow .25s ease',
                   }}
                 >
                   <button
