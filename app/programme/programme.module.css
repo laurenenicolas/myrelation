@@ -1201,3 +1201,12 @@ input[type=range].progRange::-moz-range-thumb {
   .grid { grid-template-columns: 1fr; }
   .nav { gap: 14px; padding: 12px 16px; flex-wrap: wrap; }
 }
+
+/* CTA bêta : boutons côte à côte sur desktop, empilés sur mobile */
+@media (min-width: 540px) {
+  .betaActions {
+    flex-direction: row !important;
+    align-items: center !important;
+    gap: 16px !important;
+  }
+}

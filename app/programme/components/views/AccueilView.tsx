@@ -17,6 +17,73 @@ const WEATHERS = [
   { key: 5, label: 'à plat' },
 ];
 
+/**
+ * Pills de niveau sémantiques : rouge pastel → vert pastel,
+ * indépendantes des couleurs de dimension. Plus le score est faible,
+ * plus c'est rouge ; plus il est élevé, plus c'est vert.
+ */
+function getLevelPill(score: number): { label: string; bg: string; color: string } {
+  if (score >= 71) return { label: 'excellent', bg: '#C2E0BD', color: '#386B33' };
+  if (score >= 51) return { label: 'solide', bg: '#DCE9C8', color: '#5F7A30' };
+  if (score >= 31) return { label: 'à renforcer', bg: '#FCE0CB', color: '#A85C2B' };
+  return { label: 'fragile', bg: '#F8D7D7', color: '#9C3F3F' };
+}
+
+/**
+ * Modules à venir, affichés en "locked" avec un cadenas.
+ * Ce sont les futures briques de MyLoveLab, encore en construction.
+ */
+const UPCOMING_MODULES = [
+  {
+    key: 'jeux',
+    title: 'Jeux en couple',
+    desc: 'À deux, sans téléphone',
+    icon: (
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <rect x="3" y="6" width="9" height="9" rx="2" />
+        <rect x="12" y="9" width="9" height="9" rx="2" />
+        <circle cx="7.5" cy="10.5" r="0.8" fill="currentColor" />
+        <circle cx="16.5" cy="13.5" r="0.8" fill="currentColor" />
+      </svg>
+    ),
+  },
+  {
+    key: 'masterclass',
+    title: 'Masterclass',
+    desc: 'Des thérapeutes, en vidéo',
+    icon: (
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <rect x="2.5" y="5" width="19" height="12" rx="2" />
+        <path d="M10 9l5 3-5 3z" fill="currentColor" stroke="none" />
+        <path d="M8 21h8M12 17v4" />
+      </svg>
+    ),
+  },
+  {
+    key: 'podcasts',
+    title: 'Podcasts',
+    desc: 'À écouter en voiture',
+    icon: (
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <rect x="9" y="3" width="6" height="11" rx="3" />
+        <path d="M5 11v1a7 7 0 0 0 14 0v-1M12 19v3" />
+      </svg>
+    ),
+  },
+  {
+    key: 'mode-couple',
+    title: 'Mode couple',
+    desc: 'Vos deux profils en miroir',
+    icon: (
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <circle cx="8" cy="9" r="3" />
+        <circle cx="16" cy="9" r="3" />
+        <path d="M3 20c0-3 2-5 5-5s5 2 5 5M11 20c0-3 2-5 5-5s5 2 5 5" />
+      </svg>
+    ),
+  },
+];
+
 function formatTodayFr(): string {
   const d = new Date();
   const days = [
@@ -193,36 +260,33 @@ export function AccueilView() {
             <div className={styles.hSub}>
               Scores établis à partir de ton test. Ton niveau monte avec les sessions.
             </div>
-            {dimensionsWithScores.map((d) => (
-              <div key={d.key} className={styles.axis}>
-                <span className={styles.dot} style={{ background: d.color }}></span>
-                <div className={styles.body}>
-                  <div className={styles.name}>{d.label}</div>
-                  <div className={styles.lvl}>
-                    niveau {d.level} sur 10 · score {d.score}/100
+            {dimensionsWithScores.map((d) => {
+              const pill = getLevelPill(d.score);
+              return (
+                <div key={d.key} className={styles.axis}>
+                  <span className={styles.dot} style={{ background: d.color }}></span>
+                  <div className={styles.body}>
+                    <div className={styles.name}>{d.label}</div>
+                    <div className={styles.lvl}>
+                      niveau {d.level} sur 10 · score {d.score}/100
+                    </div>
                   </div>
+                  <span
+                    style={{
+                      fontSize: 11,
+                      fontWeight: 600,
+                      color: pill.color,
+                      padding: '4px 10px',
+                      borderRadius: 30,
+                      background: pill.bg,
+                      whiteSpace: 'nowrap',
+                    }}
+                  >
+                    {pill.label}
+                  </span>
                 </div>
-                <span
-                  style={{
-                    fontSize: 11,
-                    fontWeight: 600,
-                    color: d.deep,
-                    padding: '4px 10px',
-                    borderRadius: 30,
-                    background: d.tint,
-                    whiteSpace: 'nowrap',
-                  }}
-                >
-                  {d.score >= 71
-                    ? 'excellent'
-                    : d.score >= 51
-                      ? 'solide'
-                      : d.score >= 31
-                        ? 'à renforcer'
-                        : 'fragile'}
-                </span>
-              </div>
-            ))}
+              );
+            })}
           </div>
         </div>
 
@@ -296,6 +360,97 @@ export function AccueilView() {
               Voir mes mémos
             </button>
           </div>
+
+          {/* Modules à venir, cartes verrouillées */}
+          <div className={styles.card}>
+            <h3>Modules à venir</h3>
+            <div className={styles.hSub}>Bientôt disponibles dans MyLoveLab.</div>
+            <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
+              {UPCOMING_MODULES.map((m) => (
+                <div
+                  key={m.key}
+                  style={{
+                    display: 'flex',
+                    alignItems: 'center',
+                    gap: 12,
+                    padding: '12px 14px',
+                    borderRadius: 12,
+                    border: '1px solid var(--line)',
+                    background: 'var(--warm-dark, #F3ECE4)',
+                  }}
+                >
+                  <span
+                    style={{
+                      width: 36,
+                      height: 36,
+                      borderRadius: 10,
+                      background: '#fff',
+                      border: '1px solid var(--line)',
+                      display: 'flex',
+                      alignItems: 'center',
+                      justifyContent: 'center',
+                      color: '#9A9088',
+                      flexShrink: 0,
+                    }}
+                  >
+                    {m.icon}
+                  </span>
+                  <div style={{ flex: 1, minWidth: 0 }}>
+                    <div
+                      style={{
+                        fontSize: 13.5,
+                        fontWeight: 500,
+                        color: 'var(--ink)',
+                      }}
+                    >
+                      {m.title}
+                    </div>
+                    <div
+                      style={{
+                        fontSize: 11.5,
+                        color: 'var(--ink-soft)',
+                        marginTop: 2,
+                      }}
+                    >
+                      {m.desc}
+                    </div>
+                  </div>
+                  <span
+                    style={{
+                      display: 'inline-flex',
+                      alignItems: 'center',
+                      gap: 5,
+                      fontSize: 10.5,
+                      fontWeight: 600,
+                      color: '#9A9088',
+                      background: 'rgba(154,144,136,0.14)',
+                      padding: '4px 9px',
+                      borderRadius: 30,
+                      whiteSpace: 'nowrap',
+                      flexShrink: 0,
+                    }}
+                    aria-label="Bientôt disponible"
+                  >
+                    <svg
+                      width="11"
+                      height="11"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="2"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      aria-hidden="true"
+                    >
+                      <rect x="4.5" y="11" width="15" height="9.5" rx="2" />
+                      <path d="M8 11V7.5a4 4 0 0 1 8 0V11" />
+                    </svg>
+                    Bientôt
+                  </span>
+                </div>
+              ))}
+            </div>
+          </div>
         </div>
       </div>
 
@@ -347,6 +502,125 @@ export function AccueilView() {
             jouables. Les autres dimensions et niveaux suivants arrivent bientôt,tes
             retours nous aident à choisir les prochains.
           </p>
+        </div>
+      </section>
+
+      {/* Beta CTA, invitation à s'inscrire à la bêta + donner un avis
+          (identique à la section sur l'écran de résultats du quiz) */}
+      <section
+        style={{
+          marginTop: 28,
+          padding: 'clamp(24px, 4vw, 32px)',
+          borderRadius: 'var(--r-lg, 22px)',
+          background: '#fff',
+          border: '1px solid var(--line)',
+          textAlign: 'center',
+        }}
+      >
+        <span
+          style={{
+            display: 'inline-block',
+            fontSize: 11,
+            fontWeight: 600,
+            letterSpacing: '0.18em',
+            textTransform: 'uppercase',
+            color: '#E63E5C',
+            marginBottom: 12,
+          }}
+        >
+          Bêta
+        </span>
+        <h3
+          style={{
+            fontFamily: 'var(--font-display), Manrope, sans-serif',
+            fontSize: 'clamp(22px, 3vw, 28px)',
+            fontWeight: 700,
+            letterSpacing: '-0.035em',
+            color: 'var(--ink)',
+            margin: '0 0 12px',
+            textWrap: 'balance',
+          }}
+        >
+          Envie d&apos;aller plus loin&nbsp;?
+        </h3>
+        <p
+          style={{
+            fontSize: 15,
+            color: 'var(--ink-soft)',
+            lineHeight: 1.55,
+            maxWidth: 540,
+            margin: '0 auto 22px',
+          }}
+        >
+          On prépare la version complète de My Love Lab. Inscris-toi à la bêta pour être
+          parmi les premiers prévenus au lancement, et si tu as quelques minutes, ton avis
+          nous aide énormément à l&apos;améliorer.
+        </p>
+        <div
+          style={{
+            display: 'flex',
+            flexDirection: 'column',
+            gap: 12,
+            alignItems: 'stretch',
+            justifyContent: 'center',
+          }}
+          className={styles.betaActions}
+        >
+          <a
+            href="https://docs.google.com/forms/d/e/1FAIpQLSfqXXAj87UlxTObWnGf01gQInKBiTzZFSwdQoomm-PEFKTqVw/viewform"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              gap: 8,
+              padding: '14px 28px',
+              borderRadius: 999,
+              fontFamily: 'inherit',
+              fontWeight: 600,
+              fontSize: 15,
+              textDecoration: 'none',
+              minHeight: 52,
+              background: '#E63E5C',
+              color: '#fff',
+              boxShadow: '0 12px 28px -10px rgba(230,62,92,0.55)',
+            }}
+          >
+            S&apos;inscrire à la bêta
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+              <path
+                d="M5 12h14m0 0-5-5m5 5-5 5"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              />
+            </svg>
+          </a>
+          <a
+            href="https://docs.google.com/forms/d/e/1FAIpQLSfqXXAj87UlxTObWnGf01gQInKBiTzZFSwdQoomm-PEFKTqVw/viewform"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              gap: 8,
+              padding: '14px 28px',
+              borderRadius: 999,
+              fontFamily: 'inherit',
+              fontWeight: 600,
+              fontSize: 15,
+              textDecoration: 'none',
+              minHeight: 52,
+              background: '#fff',
+              color: '#E63E5C',
+              border: '1.5px solid #E63E5C',
+            }}
+          >
+            Donner mon avis
+          </a>
         </div>
       </section>
     </div>
