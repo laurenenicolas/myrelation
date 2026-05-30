@@ -90,7 +90,17 @@ export default async function PortraitPage({
               {profile.name}
             </h1>
             <p className="text-[16px] text-white/90">{profile.tagline}</p>
-            <blockquote className="border-l-2 border-white/40 pl-4 italic text-[15px] text-white/95 mt-4">
+            <blockquote
+              className="border-l-2 border-white/40 italic text-white/95 mt-4"
+              style={{
+                // Padding gauche compact + taille de texte qui respire bien
+                // sur mobile pour éviter le wrap moche avec » seul à la ligne.
+                paddingLeft: 10,
+                fontSize: 'clamp(13.5px, 3.6vw, 15px)',
+                lineHeight: 1.45,
+                textWrap: 'balance',
+              }}
+            >
               « {profile.signature_quote} »
             </blockquote>
           </div>

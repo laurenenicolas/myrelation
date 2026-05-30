@@ -209,11 +209,16 @@ export function ResultsScreen() {
                     <p className="mt-1.5 text-[14px] text-[#5A5A5A]">{data.tagline}</p>
                     {i === 0 && (
                       <p
-                        className="mt-3.5 text-[13px] italic"
+                        className="mt-3.5 text-[12.5px] sm:text-[13px] italic"
                         style={{
-                          borderLeft: `2px solid ${pc.deep}`,
-                          paddingLeft: 14,
+                          // Barre + padding compacts pour laisser le maximum
+                          // de largeur à la citation (sinon le » tombe seul
+                          // sur une 2e ligne en mobile).
+                          borderLeft: `1.5px solid ${pc.deep}`,
+                          paddingLeft: 9,
                           color: '#5A5A5A',
+                          textWrap: 'balance',
+                          lineHeight: 1.4,
                         }}
                       >
                         « {data.signature_quote} »
