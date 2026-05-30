@@ -200,17 +200,6 @@ h1.page {
   overflow: hidden;
 }
 
-.hero::after {
-  content: "";
-  position: absolute;
-  right: -50px;
-  top: -50px;
-  width: 170px;
-  height: 170px;
-  border-radius: 50%;
-  background: rgba(255, 255, 255, 0.10);
-}
-
 .fragilePill {
   display: inline-block;
   background: rgba(255, 255, 255, 0.18);
