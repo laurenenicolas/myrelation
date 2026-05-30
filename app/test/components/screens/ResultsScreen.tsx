@@ -254,6 +254,65 @@ export function ResultsScreen() {
           </p>
         </section>
 
+        {/* Beta CTA — invitation à s'inscrire à la bêta + collecter un avis */}
+        <section className="rounded-3xl bg-white border border-[#E8E2DA] p-6 sm:p-8 text-center space-y-5">
+          <div className="space-y-3">
+            <span className="inline-block text-[11px] font-semibold uppercase tracking-[0.18em] text-[#E63E5C]">
+              Bêta
+            </span>
+            <h3
+              className="font-display text-2xl sm:text-[28px] text-[#2A2A2A]"
+              style={{ letterSpacing: '-0.035em', fontWeight: 700, textWrap: 'balance' }}
+            >
+              Envie d&apos;aller plus loin&nbsp;?
+            </h3>
+            <p className="text-[15px] text-[#5A5A5A] leading-relaxed max-w-lg mx-auto">
+              On prépare la version complète de My Love Lab. Inscris-toi à la bêta pour
+              être parmi les premiers prévenus au lancement, et si tu as quelques minutes,
+              ton avis nous aide énormément à l&apos;améliorer.
+            </p>
+          </div>
+          <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center items-stretch sm:items-center pt-2">
+            <a
+              href="https://docs.google.com/forms/d/e/1FAIpQLSfqXXAj87UlxTObWnGf01gQInKBiTzZFSwdQoomm-PEFKTqVw/viewform"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-[#E63E5C] text-white hover:bg-[#C42D49] transition-colors"
+              style={{
+                fontWeight: 600,
+                fontSize: 15,
+                minHeight: 52,
+                boxShadow: '0 12px 28px -10px rgba(230,62,92,0.55)',
+              }}
+            >
+              S&apos;inscrire à la bêta
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M5 12h14m0 0-5-5m5 5-5 5"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+              </svg>
+            </a>
+            <a
+              href="https://docs.google.com/forms/d/e/1FAIpQLSfqXXAj87UlxTObWnGf01gQInKBiTzZFSwdQoomm-PEFKTqVw/viewform"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-white text-[#E63E5C] hover:bg-[#FFF1F4] transition-colors"
+              style={{
+                fontWeight: 600,
+                fontSize: 15,
+                minHeight: 52,
+                border: '1.5px solid #E63E5C',
+              }}
+            >
+              Donner mon avis
+            </a>
+          </div>
+        </section>
+
         {/* Synthesis */}
         <section className="rounded-3xl bg-white border border-[#E8E2DA] p-6 text-center space-y-3">
           <p className="text-[11px] uppercase tracking-widest text-[#5A5A5A] font-semibold">
