@@ -7,6 +7,7 @@ import {
   relationalPatternsMeta,
 } from '../../lib/quiz-data';
 import type { AttachmentStyle, RelationalPattern } from '../../lib/types';
+import { PortraitPersonalization } from './PortraitPersonalization';
 
 export function generateStaticParams() {
   return profiles.map((p) => ({ profileId: p.id }));
@@ -135,6 +136,13 @@ export default async function PortraitPage({
             </div>
           </div>
         </section>
+
+        {/*
+          Section personnalisée client-side : adaptation âge / écart / distance.
+          S'affiche uniquement si l'utilisateur a fait le quiz (sinon null).
+          La page reste pleinement utile en consultation pure.
+        */}
+        <PortraitPersonalization tint={pc.tint} primary={pc.primary} deep={pc.deep} />
 
         <section className="space-y-3">
           <h2

@@ -20,6 +20,12 @@ import {
 import { getDimensionContent } from '../../lib/dimension-content';
 import { phasesMeta, formatDuration } from '../../lib/duration';
 import type { DimensionId, RelationalPattern } from '../../lib/types';
+import {
+  getIntroSubtitle,
+  getAgeGapBanner,
+  getDistanceBanner,
+  getPhaseToneSuffix,
+} from '../../lib/narrative';
 
 // Pattern colors pastel (aligned with globals.css --p-*)
 const PATTERN_COLORS: Record<
@@ -61,6 +67,13 @@ export function ResultsScreen() {
   const attachmentMeta = attachmentStyles[results.attachment.style];
   const phase = phasesMeta[results.relationshipPhase];
 
+  // Variations narratives à partir des toneHints (âge, écart, phase, distance).
+  // Ces helpers ne touchent JAMAIS le score : c'est uniquement du texte adapté.
+  const introSubtitle = getIntroSubtitle(results.toneHints);
+  const ageGapBanner = getAgeGapBanner(results.toneHints, results.partnerFirstName);
+  const distanceBanner = getDistanceBanner(results.toneHints, results.partnerFirstName);
+  const phaseToneSuffix = getPhaseToneSuffix(results.toneHints);
+
   return (
     <div style={{ background: '#FFF8F0' }}>
       <QuizHeader />
@@ -97,12 +110,37 @@ export function ResultsScreen() {
               margin: 0,
             }}
           >
-            Tu n&apos;es pas qu&apos;un seul portrait. Tu es un mélange unique. Voici tes
-            portraits dominants, clique sur chacun pour le découvrir en détail.
+            {introSubtitle}
           </p>
         </header>
 
-        <PhaseBanner phase={phase} durationMonths={results.relationshipDurationMonths} />
+        <PhaseBanner
+          phase={phase}
+          durationMonths={results.relationshipDurationMonths}
+          toneSuffix={phaseToneSuffix}
+        />
+
+        {distanceBanner && (
+          <ContextualBanner
+            title={distanceBanner.title}
+            body={distanceBanner.body}
+            tint="#EAF2F6"
+            primary="#B5D4DD"
+            deep="#5A8B97"
+            iconPath="M3 12c4-7 14-7 18 0M6 12c2.5-4 9.5-4 12 0M9 12c1.5-2 4.5-2 6 0"
+          />
+        )}
+
+        {ageGapBanner && (
+          <ContextualBanner
+            title={ageGapBanner.title}
+            body={ageGapBanner.body}
+            tint="#FBF3DC"
+            primary="#F0D89C"
+            deep="#8A6F2E"
+            iconPath="M12 5a3 3 0 1 0 0 6 3 3 0 0 0 0-6Zm-7 16c0-3.5 3-6 7-6s7 2.5 7 6"
+          />
+        )}
 
         {results.redFlags.showResources && <ResourcesCard level={results.redFlags.level} />}
 
@@ -450,9 +488,12 @@ export function ResultsScreen() {
 function PhaseBanner({
   phase,
   durationMonths,
+  toneSuffix,
 }: {
   phase: import('../../lib/duration').PhaseMeta;
   durationMonths: number | undefined;
+  /** Phrase additionnelle adaptée au registre tonal (peut être null). */
+  toneSuffix?: string | null;
 }) {
   // Lavande pastel (soutien) pour le bandeau phase, couleur unie
   const TINT = '#F1ECF8';
@@ -517,6 +558,85 @@ function PhaseBanner({
         style={{ lineHeight: 1.55, margin: 0 }}
       >
         {phase.normative_note}
+      </p>
+      {toneSuffix && (
+        <p
+          className="text-[13.5px] text-[#2A2A2A]"
+          style={{
+            lineHeight: 1.6,
+            margin: 0,
+            paddingTop: 10,
+            borderTop: `1px dashed ${PRIMARY}`,
+          }}
+        >
+          {toneSuffix}
+        </p>
+      )}
+    </section>
+  );
+}
+
+/**
+ * Bannière contextuelle réutilisable, dans le style du PhaseBanner mais
+ * customisable couleur. Utilisée pour la nuance distance et l'écart d'âge.
+ */
+function ContextualBanner({
+  title,
+  body,
+  tint,
+  primary,
+  deep,
+  iconPath,
+}: {
+  title: string;
+  body: string;
+  tint: string;
+  primary: string;
+  deep: string;
+  iconPath: string;
+}) {
+  return (
+    <section
+      className="space-y-3"
+      style={{
+        background: tint,
+        border: `1px solid ${primary}`,
+        borderRadius: 24,
+        padding: '20px 22px',
+      }}
+    >
+      <div className="flex items-start gap-3">
+        <span
+          className="inline-flex items-center justify-center flex-shrink-0 text-white"
+          style={{ width: 36, height: 36, borderRadius: '50%', background: deep }}
+        >
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none">
+            <path
+              d={iconPath}
+              stroke="currentColor"
+              strokeWidth="2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            />
+          </svg>
+        </span>
+        <h3
+          className="font-display text-[#2A2A2A] leading-tight flex-1"
+          style={{
+            fontSize: 17,
+            letterSpacing: '-0.015em',
+            fontWeight: 700,
+            margin: '6px 0 0',
+          }}
+        >
+          {title}
+        </h3>
+      </div>
+      <p
+        className="text-[14px] text-[#2A2A2A]"
+        style={{ lineHeight: 1.6, margin: 0 }}
+      >
+        {body}
       </p>
     </section>
   );
