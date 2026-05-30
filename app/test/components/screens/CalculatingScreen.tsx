@@ -29,7 +29,7 @@ export function CalculatingScreen() {
       <main className="flex-1 flex items-center justify-center px-6">
         <div className="text-center space-y-10">
         <div className="relative w-24 h-24 mx-auto">
-          <svg viewBox="0 0 100 100" className="w-full h-full">
+          <svg viewBox="0 0 100 100" className="w-full h-full overflow-visible">
             <circle cx="50" cy="50" r="42" fill="none" stroke="#E8E2DA" strokeWidth="6" />
             <circle
               cx="50"
@@ -41,11 +41,14 @@ export function CalculatingScreen() {
               strokeLinecap="round"
               strokeDasharray="264"
               strokeDashoffset="66"
-              transform="rotate(-90 50 50)"
-              style={{ animation: 'mr-spin 1.8s linear infinite' }}
+              style={{
+                transformBox: 'fill-box',
+                transformOrigin: 'center',
+                animation: 'mr-spin 1.4s linear infinite',
+              }}
             />
           </svg>
-          <style>{`@keyframes mr-spin { to { transform: rotate(360deg); transform-origin: center; } }`}</style>
+          <style>{`@keyframes mr-spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }`}</style>
         </div>
 
         <p
