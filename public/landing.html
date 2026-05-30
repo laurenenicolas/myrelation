@@ -697,10 +697,25 @@
       .hero-visual {
         aspect-ratio: auto !important;
         height: auto !important;
+        min-height: 0 !important;
+        display: block !important;
       }
+      .hero-visual::before {
+        display: none !important;
+      }
+      .hero-bg .lg\:col-span-5 { min-height: 0 !important; }
 
-      /* Stats strip : réduire le gap avec la section précédente */
-      section.hero-bg > .max-w-7xl > .mt-10 { margin-top: 24px !important; }
+      /* Hero container : moins de padding bottom sur mobile (était pb-8 = 32px) */
+      section.hero-bg > .max-w-7xl { padding-bottom: 12px !important; }
+
+      /* Grid hero : gap réduit entre text col et visual col quand stackés */
+      section.hero-bg > .max-w-7xl > .grid { gap: 18px !important; }
+
+      /* Stats strip : margin très réduit (était mt-10 = 40px) */
+      section.hero-bg > .max-w-7xl > .mt-10 { margin-top: 12px !important; }
+
+      /* Section hero entière : padding bottom global réduit */
+      section.hero-bg { padding-bottom: 0 !important; }
     }
   </style>
 </head>
