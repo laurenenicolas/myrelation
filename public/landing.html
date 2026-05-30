@@ -684,6 +684,23 @@
 
       /* Conteneur principal : padding latéral plus serré */
       .max-w-7xl { padding-left: 16px !important; padding-right: 16px !important; }
+
+      /* Texte "Vous avez gagné 12 points..." : autoriser le wrap (était nowrap) */
+      .score-gain {
+        white-space: normal !important;
+        font-size: 12px !important;
+        line-height: 1.4 !important;
+      }
+
+      /* Carte visuelle : ne plus forcer une hauteur carrée (créait un grand vide
+         sous la carte score sur mobile). Hauteur auto = juste ce qu'il faut. */
+      .hero-visual {
+        aspect-ratio: auto !important;
+        height: auto !important;
+      }
+
+      /* Stats strip : réduire le gap avec la section précédente */
+      section.hero-bg > .max-w-7xl > .mt-10 { margin-top: 24px !important; }
     }
   </style>
 </head>
