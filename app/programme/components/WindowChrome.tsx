@@ -30,13 +30,23 @@ export function WindowChrome({ children }: { children: React.ReactNode }) {
             aria-label="Retour à l'accueil MyLoveLab"
             style={{ display: 'inline-flex', alignItems: 'center' }}
           >
-            {/* eslint-disable-next-line @next/next/no-img-element */}
+            {/*
+              On utilise le logo cœur seul (carré, compact) plutôt que le
+              logo-full (cœur + mot mylovelab) qui prenait trop de largeur
+              sur mobile et coupait les onglets de nav.
+              eslint-disable-next-line @next/next/no-img-element
+            */}
             <img
-              src="/logo-full.png"
+              src="/logo.png"
               alt="MyLoveLab"
-              width={Math.round(38 * (1689 / 424))}
+              width={38}
               height={38}
-              style={{ display: 'block', objectFit: 'contain', height: 38, width: 'auto' }}
+              style={{
+                display: 'block',
+                objectFit: 'contain',
+                height: 38,
+                width: 38,
+              }}
             />
           </a>
           <nav className={styles.appNav}>

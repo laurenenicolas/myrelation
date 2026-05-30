@@ -731,18 +731,15 @@
       .hero-bg .hero-visual::before { display: none !important; }
       .hero-bg .hero-visual { display: block !important; }
 
-      /* La colonne visuelle reste alignée en haut, ne s'étire pas */
-      .hero-bg .lg\:col-span-5 { align-self: flex-start !important; }
+      /* La stat strip respire (28px) sans coller la carte score.
+         Évite le grand vide ET la superposition visuelle. */
+      .hero-bg .mt-10 { margin-top: 28px !important; }
+      .hero-bg .lg\:pb-12, .hero-bg .pb-8 { padding-bottom: 14px !important; }
 
-      /* La stat strip colle directement à la carte score */
-      .hero-bg .mt-10 { margin-top: 12px !important; }
-      .hero-bg .lg\:pb-12, .hero-bg .pb-8 { padding-bottom: 8px !important; }
-      .hero-bg > div { padding-bottom: 8px !important; }
+      /* La grille hero : si stackée, gap maxi 16px */
+      .hero-bg .grid.gap-10 { gap: 16px !important; }
 
-      /* La grille hero : si stackée, gap maxi 14px */
-      .hero-bg .grid.gap-10 { gap: 14px !important; }
-
-      /* Le bottom de hero-bg lui-même : 0 */
+      /* Le bottom de hero-bg lui-même : modéré */
       .hero-bg { padding-bottom: 0 !important; margin-bottom: 0 !important; }
 
       /* SVG du radar : forcer un ratio raisonnable, jamais plus haut que large.
@@ -757,22 +754,22 @@
         max-height: 260px !important;
       }
 
-      /* La carte score : padding bottom raisonnable, pas de hauteur fantôme */
+      /* La carte score : padding bottom suffisant pour ne pas coller la stat strip */
       .hero-bg .score-chart {
-        padding: 14px 16px 14px !important;
+        padding: 16px 16px 18px !important;
         min-height: 0 !important;
         height: auto !important;
       }
 
-      /* La caption radar : pas de marge en bas excessive */
+      /* La caption radar : marge en bas correcte pour bien séparer du bloc top portraits */
       .hero-bg .radar-caption {
-        margin: 4px 0 6px !important;
+        margin: 6px 0 8px !important;
       }
 
-      /* top-profiles : padding réduit pour densifier */
+      /* top-profiles : padding modéré */
       .hero-bg .top-profiles {
-        margin-top: 4px !important;
-        padding-top: 6px !important;
+        margin-top: 6px !important;
+        padding-top: 8px !important;
       }
     }
   </style>

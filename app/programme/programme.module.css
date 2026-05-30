@@ -1191,44 +1191,40 @@ input[type=range].progRange::-moz-range-thumb {
   .nav { gap: 14px; padding: 12px 16px; flex-wrap: wrap; }
 }
 
-/* Navigation programme en mobile : onglets compacts + scrollable horizontalement
-   pour éviter que "Mes résultats" soit coupé sur les petits écrans. */
+/* Navigation programme en mobile : onglets compacts.
+   Le logo est maintenant le cœur seul (38×38 au lieu d'une bande wide),
+   ce qui libère assez de place pour les 4 onglets sur la plupart des
+   mobiles. On garde quand même un overflow-x auto en garde-fou pour les
+   très petits écrans (< 360px). */
 @media (max-width: 720px) {
   .appHeaderInner {
-    padding: 12px 14px;
+    padding: 11px 14px;
     gap: 10px;
   }
   .appNav {
     gap: 14px;
     overflow-x: auto;
     overflow-y: hidden;
-    /* masquer la scrollbar horizontale (Firefox + IE/Edge legacy) */
     scrollbar-width: none;
     -ms-overflow-style: none;
-    /* fluidifier le scroll tactile */
     -webkit-overflow-scrolling: touch;
-    /* permettre au flex de scroller */
     min-width: 0;
   }
-  /* masquer la scrollbar (WebKit / Blink) */
   .appNav::-webkit-scrollbar {
     display: none;
     width: 0;
     height: 0;
   }
   .appNav a {
-    font-size: 12.5px;
+    font-size: 13px;
     padding: 6px 0;
-    /* éviter le wrap des labels longs ("Mes apprentissages", "Mes résultats") */
     white-space: nowrap;
     flex-shrink: 0;
   }
-  /* Le pill rose "Mes résultats" : on garde sa forme mais on le compacte
-     et on retire le margin-left auto qui le poussait à droite. */
   .testLink {
     margin-left: 4px !important;
     padding: 5px 11px !important;
-    font-size: 12px !important;
+    font-size: 12.5px !important;
   }
   .av {
     width: 32px;
