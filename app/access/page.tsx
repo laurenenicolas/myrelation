@@ -3,7 +3,7 @@ import { redirect } from 'next/navigation';
 import { AccessForm } from './AccessForm';
 
 /**
- * Page de garde /access — affichée si l'utilisateur n'a pas (encore)
+ * Page de garde /access, affichée si l'utilisateur n'a pas (encore)
  * saisi le bon code d'accès. Bloque tout le reste du site via le
  * middleware racine.
  *
@@ -13,9 +13,10 @@ import { AccessForm } from './AccessForm';
  * - Le formulaire de saisie est un client component (AccessForm) qui
  *   gère l'état de saisie, l'appel à /api/access et l'affichage d'erreur.
  *
- * Design : crème #FBF9F6, accent #E63E5C, Instrument Serif pour le
- * titre, Inter pour le texte. Logo MyLoveLab en haut. Tout est centré
- * verticalement et horizontalement.
+ * Design : crème #FBF9F6, accent #E63E5C. On utilise les polices du
+ * reste du site (Manrope pour les titres, Roboto pour le corps) pour
+ * garder une harmonie visuelle avec la landing, le quiz et le programme.
+ * Logo MyLoveLab en haut, tout centré.
  */
 
 export const metadata = {
@@ -51,7 +52,8 @@ export default async function AccessPage({
         alignItems: 'center',
         justifyContent: 'center',
         padding: '48px 24px',
-        fontFamily: 'var(--font-access-body), Inter, system-ui, sans-serif',
+        // Roboto comme partout sur le site (chargé par le root layout)
+        fontFamily: 'var(--font-body), Roboto, system-ui, sans-serif',
         color: '#2A2422',
       }}
     >
@@ -95,29 +97,23 @@ export default async function AccessPage({
           }}
         />
 
-        {/* Titre */}
+        {/* Titre : Manrope comme le reste du site (chargé via root layout) */}
         <h1
           style={{
-            fontFamily: 'var(--font-access-display), "Instrument Serif", Georgia, serif',
+            fontFamily: 'var(--font-display), Manrope, system-ui, sans-serif',
             fontSize: 'clamp(28px, 6vw, 38px)',
             lineHeight: 1.15,
-            fontWeight: 400,
-            letterSpacing: '-0.01em',
+            fontWeight: 700,
+            letterSpacing: '-0.035em',
             margin: 0,
             color: '#2A2422',
           }}
         >
           Ce site est actuellement
           <br />
-          <em
-            style={{
-              fontStyle: 'italic',
-              color: '#E63E5C',
-              fontWeight: 400,
-            }}
-          >
+          <span style={{ color: '#E63E5C', fontWeight: 700 }}>
             réservé à nos testeurs
-          </em>
+          </span>
         </h1>
 
         {/* Pitch court */}
@@ -131,7 +127,7 @@ export default async function AccessPage({
           }}
         >
           Si tu fais partie du groupe de test, saisis ton code d&apos;accès
-          ci-dessous. Sinon, reviens nous voir bientôt — le lancement public
+          ci-dessous. Sinon, reviens nous voir bientôt, le lancement public
           arrive très vite.
         </p>
 
@@ -150,10 +146,10 @@ export default async function AccessPage({
         >
           Un souci avec ton code ?{' '}
           <a
-            href="mailto:hello@mylovelab.fr"
+            href="mailto:contact@mylovelab.fr"
             style={{ color: '#E63E5C', textDecoration: 'none', fontWeight: 500 }}
           >
-            hello@mylovelab.fr
+            contact@mylovelab.fr
           </a>
         </p>
       </div>
