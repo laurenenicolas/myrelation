@@ -2,14 +2,39 @@ import { NextResponse, type NextRequest } from 'next/server';
 
 /**
  * POST /api/access
- * Reçoit { code: string } et compare au mot de passe défini en variable
- * d'environnement ACCESS_CODE. Si OK, set un cookie HttpOnly qui sera
- * vérifié par le middleware pour autoriser l'accès au site.
+ * Reçoit { code: string } et compare au mot de passe d'accès.
+ * Si OK, set un cookie HttpOnly qui sera vérifié par le middleware
+ * pour autoriser l'accès au site.
  *
  * Le mot de passe N'EST JAMAIS exposé côté client : la comparaison se
  * fait uniquement côté serveur, et la réponse JSON ne dit que "ok" ou
  * "invalid" — pas plus.
+ *
+ * ============================================================
+ * 🔑 POUR CHANGER LE MOT DE PASSE
+ * ============================================================
+ *
+ * Option 1 (la plus simple) : modifie la constante FALLBACK_CODE
+ * juste en dessous, commit, push. Vercel redéploie automatiquement
+ * et le nouveau mot de passe est actif en ~1 min.
+ *
+ * Option 2 (plus propre, pour quand tu auras le temps) : sur Vercel,
+ * Project Settings > Environment Variables, ajoute ACCESS_CODE avec
+ * la nouvelle valeur. Si cette variable est définie, elle OVERRIDE
+ * le fallback ci-dessous (et tu n'as plus à toucher le code).
+ *
+ * Voir docs/ACCESS_GATE.md pour les détails.
+ * ============================================================
  */
+
+/**
+ * Mot de passe de secours, utilisé si la variable d'environnement
+ * ACCESS_CODE n'est pas configurée sur Vercel. Pour la phase de test
+ * fermée. Pas une vraie protection — quiconque lit le repo le voit.
+ *
+ * Pour le changer : édite cette ligne, commit, push.
+ */
+const FALLBACK_CODE = 'Kfn7Lp3a';
 
 const COOKIE_NAME = 'mll-access';
 const COOKIE_VALUE = 'ok';
@@ -17,18 +42,10 @@ const COOKIE_VALUE = 'ok';
 const COOKIE_MAX_AGE_SECONDS = 60 * 60 * 24 * 7;
 
 export async function POST(req: NextRequest) {
-  const expected = process.env.ACCESS_CODE;
-
-  // Garde-fou serveur : si la variable n'est pas configurée, refuser tout
-  // et logger pour qu'on s'en aperçoive (mais ne pas exposer l'info au client).
-  if (!expected || expected.length === 0) {
-    console.error(
-      '[access] ACCESS_CODE non défini en variable d\'environnement. ' +
-        'La gate refuse tout. Ajoute ACCESS_CODE dans .env.local (dev) ' +
-        'et dans Vercel Project Settings > Environment Variables (prod).',
-    );
-    return NextResponse.json({ ok: false }, { status: 500 });
-  }
+  // Priorité à la variable d'env Vercel si définie ; sinon fallback hardcodé.
+  // Comme ça ça marche out-of-the-box dès le push, sans config Vercel,
+  // et reste customisable par variable d'env pour ceux qui préfèrent.
+  const expected = (process.env.ACCESS_CODE || FALLBACK_CODE).trim();
 
   let body: unknown;
   try {
@@ -68,13 +85,16 @@ export async function POST(req: NextRequest) {
 
 /**
  * GET /api/access — health check léger qui dit juste si la gate est
- * configurée ou non. Pratique pour debug ; ne révèle pas le code.
+ * active. Pratique pour debug ; ne révèle jamais le code lui-même.
  */
 export async function GET() {
-  const configured = Boolean(process.env.ACCESS_CODE);
+  // La gate est toujours configurée maintenant (fallback hardcodé garantit
+  // qu'il y a TOUJOURS un mot de passe valide à comparer).
+  const usingEnvVar = Boolean(process.env.ACCESS_CODE);
   const gateOff = process.env.ACCESS_GATE === 'off';
   return NextResponse.json({
-    configured,
-    gateActive: configured && !gateOff,
+    configured: true,
+    usingEnvVar,
+    gateActive: !gateOff,
   });
 }

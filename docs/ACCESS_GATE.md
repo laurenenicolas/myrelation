@@ -3,86 +3,96 @@
 Page de garde par mot de passe à l'entrée du site, pour la phase de test
 fermée avant le lancement public.
 
-## Comment changer le mot de passe
+## 🔑 Mot de passe actuel
 
-**1. En local (pour le dev) :** modifier la valeur `ACCESS_CODE` dans
-`.env.local` (à la racine du projet) puis relancer `npm run dev`.
+```
+Kfn7Lp3a
+```
 
-**2. En production (sur le vrai site mylovelab.fr) :** le `.env.local`
-n'est pas déployé (il est dans `.gitignore`). Pour la prod, il faut :
+Défini dans `app/api/access/route.ts`, constante `FALLBACK_CODE`.
 
-1. Aller sur https://vercel.com/dashboard
-2. Sélectionner le projet `myrelation`
-3. **Settings** > **Environment Variables**
-4. Modifier la variable `ACCESS_CODE` (ou la créer si elle n'existe pas)
-   avec la nouvelle valeur
-5. Cocher **Production** (et **Preview** + **Development** si tu veux que
-   ce soit le même partout)
-6. **Save**
-7. Sur le dashboard du projet, onglet **Deployments**, cliquer sur les
-   trois points du dernier déploiement et **Redeploy** (sans cache si
-   besoin)
+## Comment changer le mot de passe (option simple ✅)
 
-> ⚠️ Sans le re-deploy, la nouvelle valeur n'est PAS appliquée — Vercel
-> ne propage les variables d'env qu'au build.
+**La méthode rapide, qui ne demande PAS de toucher à Vercel :**
+
+1. Ouvre `app/api/access/route.ts`
+2. Trouve la ligne `const FALLBACK_CODE = 'Kfn7Lp3a';`
+3. Remplace `'Kfn7Lp3a'` par le nouveau mot de passe
+4. Sauvegarde, commit, push (ou demande à Claude de le faire)
+5. Vercel redéploie automatiquement en ~1 min
+6. Le nouveau mot de passe est actif
+
+**Avantage** : zéro étape sur Vercel, ça marche directement.
+**Inconvénient** : le mot de passe est visible dans le code GitHub. Pas
+un problème pour une phase de test fermée (qui n'est pas une vraie
+protection de toute façon, cf. section Sécurité plus bas).
+
+## Comment changer le mot de passe (option propre, si tu as le temps)
+
+Pour cacher le mot de passe du code GitHub, tu peux le mettre en
+variable d'environnement Vercel. Si cette variable existe, elle
+**override** la valeur du code.
+
+1. Va sur https://vercel.com/dashboard
+2. Sélectionne le projet `myrelation`
+3. **Settings** (en haut) → **Environment Variables** (à gauche)
+4. **Add New** :
+   - Key : `ACCESS_CODE`
+   - Value : ton mot de passe
+   - Coche **Production** + **Preview** + **Development**
+5. **Save**
+6. Onglet **Deployments** → 3 points sur le dernier → **Redeploy**
+
+> Note : c'est disponible sur le plan **Hobby** (gratuit) de Vercel, pas
+> besoin de Pro. Si l'UI te perd, reste sur l'option simple ci-dessus.
 
 ## Comment désactiver complètement la gate (passer en site public)
 
-Sur Vercel, ajouter une variable d'environnement :
+Quand tu seras prête à lancer, deux options :
 
-- Name : `ACCESS_GATE`
-- Value : `off`
+**Option A (simple, via code)** : ouvre `middleware.ts` à la racine et
+remplace tout le contenu de la fonction `middleware` par :
+```ts
+export function middleware() {
+  return NextResponse.next();
+}
+```
+Push, déploiement, la gate ne bloque plus personne.
 
-Puis redéployer. Le middleware laisse passer tout le monde dès qu'il voit
-`ACCESS_GATE=off`. Pour réactiver : supprimer la variable (ou la mettre à
-n'importe quelle autre valeur) et redéployer.
+**Option B (via Vercel)** : Settings → Environment Variables → ajoute
+`ACCESS_GATE` = `off` → Save → Redeploy.
 
 ## Fichiers concernés
 
 - `middleware.ts` (racine) — intercepte toutes les requêtes et redirige
   vers `/access` si pas de cookie valide
-- `app/access/page.tsx` — page de garde (server component, vérifie le
-  cookie pour rediriger si déjà loggé)
+- `app/access/page.tsx` — page de garde (server component)
 - `app/access/AccessForm.tsx` — formulaire client de saisie du code
-- `app/access/layout.tsx` — charge Instrument Serif + Inter pour la page
-- `app/api/access/route.ts` — API qui compare le code à `ACCESS_CODE`
-  côté serveur et set le cookie `mll-access` (HttpOnly, 7 jours)
-- `.env.local` — variable `ACCESS_CODE` pour le dev local (ignoré par git)
-- `.env.example` — modèle commitable, pas de vraie valeur
+- `app/access/layout.tsx` — charge Instrument Serif + Inter
+- `app/api/access/route.ts` — **ici qu'on change le mot de passe**
+- `.env.local` (local uniquement, ignoré par git) — surcharge pour le dev
+- `.env.example` — modèle pour la doc
 
 ## Sécurité — ce que cette gate fait et ne fait PAS
 
 ✅ **Empêche le grand public de tomber sur le site** pendant la phase de
 test fermée. C'est le but principal.
 
-✅ Le mot de passe **n'est jamais envoyé au navigateur** : la vérification
-se fait côté serveur (API route), et la réponse ne dit que "ok" ou
-"invalid".
+✅ Cookie HttpOnly (pas accessible au JS client).
 
-✅ Le cookie est **HttpOnly** : pas accessible au JavaScript côté client.
+✅ Comparaison côté serveur uniquement (la requête ne renvoie que
+"ok" / "invalid", jamais le mot de passe).
 
-❌ **Ce n'est pas un système d'authentification.** Quelqu'un de technique
-qui veut entrer pourrait :
-- Forger manuellement le cookie `mll-access=ok` dans son navigateur (rien
-  ne le signe / le HMAC)
-- Inspecter la console réseau et brute-forcer le mot de passe via
-  l'API (pas de rate-limiting)
+❌ **Ce n'est pas un système d'authentification.** Quelqu'un de
+technique pourrait :
+- Lire le `FALLBACK_CODE` dans le repo GitHub si tu n'as pas configuré
+  la variable d'env Vercel
+- Forger manuellement le cookie `mll-access=ok` dans son navigateur
+- Brute-forcer l'API (pas de rate-limiting)
 
-Pour un test entre testeurs c'est largement suffisant. Pour de la vraie
-protection (données sensibles, RGPD strict), il faudrait :
-- Signer le cookie avec un secret HMAC
-- Ajouter un rate-limit sur `/api/access`
-- Passer à un vrai système d'auth (NextAuth, Clerk, etc.)
+Pour de la vraie protection (données sensibles, RGPD strict), il
+faudrait un vrai système d'auth (NextAuth, Clerk, etc.) et un cookie
+signé HMAC.
 
-## Mot de passe initial
-
-Au moment de la mise en place, le mot de passe initial est :
-
-```
-Kfn7Lp3a
-```
-
-(8 caractères, mix casse + chiffres, pas d'ambiguïté 0/O/1/l).
-
-Il est dans `.env.local` (dev). Pour la prod, à toi de le configurer
-dans Vercel comme décrit plus haut.
+Pour une phase de test fermée entre testeurs prévenus, c'est largement
+suffisant.
