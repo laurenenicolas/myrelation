@@ -1012,8 +1012,8 @@
 
         <!-- Stat strip -->
         <div class="mt-10 grid grid-cols-2 md:grid-cols-4 gap-y-8 gap-x-6 text-center reveal">
-          <div><div class="stat-num count-up" data-target="50">0</div><p class="mt-1 text-sm text-ink-soft">ans de recherche en psychologie du couple</p></div>
-          <div><div class="stat-num"><span class="count-up" data-target="200">0</span>+</div><p class="mt-1 text-sm text-ink-soft">études scientifiques croisées</p></div>
+          <div><div class="stat-num count-up" data-target="50">50</div><p class="mt-1 text-sm text-ink-soft">ans de recherche en psychologie du couple</p></div>
+          <div><div class="stat-num"><span class="count-up" data-target="200">200</span>+</div><p class="mt-1 text-sm text-ink-soft">études scientifiques croisées</p></div>
           <div><div class="stat-num">7</div><p class="mt-1 text-sm text-ink-soft">dimensions analysées en profondeur</p></div>
           <div><div class="stat-num">24</div><p class="mt-1 text-sm text-ink-soft">portraits relationnels possibles</p></div>
         </div>
@@ -1328,7 +1328,7 @@
           countObs.unobserve(el);
         }
       });
-    }, { threshold: 0.4 });
+    }, { threshold: 0.1 });
     document.querySelectorAll('.count-up').forEach(el => countObs.observe(el));
 
     // pricing toggle
