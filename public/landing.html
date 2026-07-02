@@ -731,16 +731,24 @@
       .hero-bg .hero-visual::before { display: none !important; }
       .hero-bg .hero-visual { display: block !important; }
 
-      /* La stat strip : très grosse marge (60px) + z-index élevé pour
-         passer devant la carte score. Cause du bug précédent : la carte
-         score a position:relative + z-index:2 → elle crée un stacking
-         context qui pouvait cacher visuellement les chiffres 50/200+
-         sur certains Safari mobile. On force la stat strip à être
-         DEVANT dans le stacking order. */
+      /* PROTECTION DOUBLE contre la superposition carte score / stat strip.
+         Ceinture ET bretelles : si l'un des deux fixes ne s'applique pas
+         (spécificité CSS, cache Safari), l'autre garantit un vrai espace
+         physique de 40+ px entre les deux blocs.
+
+         1) padding-bottom sur le CONTAINER de la carte score */
+      .hero-bg .hero-visual,
+      .hero-bg .lg\:col-span-5 {
+        padding-bottom: 40px !important;
+      }
+
+      /* 2) margin-top + z-index élevé sur la stat strip pour être
+            DEVANT et NETTEMENT séparée de la carte */
       .hero-bg .mt-10 {
-        margin-top: 60px !important;
+        margin-top: 40px !important;
         position: relative !important;
-        z-index: 5 !important;
+        z-index: 10 !important;
+        clear: both !important;
       }
       .hero-bg .lg\:pb-12, .hero-bg .pb-8 { padding-bottom: 14px !important; }
 
