@@ -72,10 +72,15 @@ export function ExerciseView({
 
 type GFn = (t: string | undefined) => string;
 
-/** Contexte de mise en situation, affiché avant la question. */
+/** Contexte de mise en situation, affiché avant la question.
+ *  pre-line : respecte les retours à la ligne des scènes de dialogue. */
 function Contexte({ texte, g }: { texte?: string; g: GFn }) {
   if (!texte) return null;
-  return <div className={styles.scenario}>{g(texte)}</div>;
+  return (
+    <div className={styles.scenario} style={{ whiteSpace: 'pre-line' }}>
+      {g(texte)}
+    </div>
+  );
 }
 
 /** Feedback pédagogique, toujours affiché après réponse (hors quiz). */
