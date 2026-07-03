@@ -602,7 +602,8 @@ export function SessionPlayerV2({
                   <b>Action :</b> {capitalizeFirst(g(session.action.action))}
                 </div>
                 <div className={styles.adTxt}>
-                  <b>Variante à deux :</b> {capitalizeFirst(g(session.action.variante))}
+                  <b>{session.action.varianteLabel ?? 'Variante à deux'} :</b>{' '}
+                  {capitalizeFirst(g(session.action.variante))}
                 </div>
               </div>
               <ActionDoneToggle

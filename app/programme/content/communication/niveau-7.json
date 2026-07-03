@@ -1,0 +1,714 @@
+{
+  "id": "COM.7",
+  "dimension": "communication",
+  "niveau": 7,
+  "titre": "les conversations qui comptent",
+  "phase": "pratiquer",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "la carte qui se périme en silence",
+      "rappels": [
+        {
+          "id": "COM.7.S1.R1",
+          "type": "qcm",
+          "question": "Pourquoi la pause dure-t-elle au moins 20 minutes ?",
+          "options": [
+            "Par convention",
+            "Les hormones de stress mettent au moins ce temps à être métabolisées",
+            "Pour laisser l'autre réfléchir à ses torts",
+            "C'est la durée d'une promenade"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.7.S1.R2",
+          "type": "qcm",
+          "question": "«p» demande une pause en pleine tension. Le protocole dit :",
+          "options": [
+            "Insister pour finir",
+            "L'accorder sans un mot de plus, et garder ton point pour le retour",
+            "Suivre «p» dans l'autre pièce",
+            "Prendre acte de la fuite"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.7.S1.R3",
+          "type": "qcm",
+          "question": "Ce qui distingue les couples heureux au sujet des réparations :",
+          "options": [
+            "Elles sont plus élégantes",
+            "Elles sont reçues, même maladroites",
+            "Ils n'en ont pas besoin",
+            "Elles sont toujours drôles"
+          ],
+          "bonneReponse": 1
+        }
+      ],
+      "fiche": {
+        "titre": "le danger n'est pas l'ignorance, c'est la certitude",
+        "resume": "La **love map**, c'est la carte détaillée que tu as du monde intérieur de «p» : ses stress du moment, ses envies, ses amitiés, ses rêves, ses petites victoires. La découverte dérangeante : les couples en difficulté n'ont pas des cartes absentes, ils ont **des cartes périmées**. Ils connaissent l'autre par cœur... dans sa version d'il y a 3 ans. Car «p» change, et rien de tout ça ne s'annonce. **La carte ne se met pas à jour par amour, elle se met à jour par questions.** Et la phrase qui fait si peur, \"on n'a plus rien à se dire\", est presque toujours un diagnostic mal posé : la vérité, plus réparable, c'est qu'**on ne se pose plus de questions**.",
+        "contenu": "Gottman appelle **love maps** la carte détaillée que tu as du monde intérieur de «p» : ses stress du moment, ses envies, ses amitiés, ses rêves, ses petites victoires. Sa découverte dérangeante : les couples en difficulté n'ont pas des cartes absentes, ils ont **des cartes périmées**. Ils connaissent l'autre par cœur... dans sa version d'il y a 3 ans.\n\nCar «p» change, et rien de tout ça ne s'annonce : un poste qui évolue, une amitié qui naît, un rêve qui s'éteint pendant qu'un autre s'allume, une inquiétude nouvelle. **La carte ne se met pas à jour par amour. Elle se met à jour par questions.** Tu as appris les bonnes au niveau 2 (ouvertes, tournées vers le vécu) : ce niveau va leur donner des rendez-vous.\n\nEt la phrase qui fait si peur, \"on n'a plus rien à se dire\", est presque toujours un diagnostic mal posé. La vérité est plus réparable : **on ne se pose plus de questions**. Cette semaine, tu installes les conversations qui comptent, celles qui gardent la carte vivante, du micro-rituel de 2 minutes jusqu'au rendez-vous hebdomadaire promis depuis le niveau 5. Il arrive en session 3.",
+        "source": "Source : Gottman (love maps, Les couples heureux ont leurs secrets)."
+      },
+      "exercices": [
+        {
+          "id": "COM.7.S1.E1",
+          "type": "qcm",
+          "question": "D'après Gottman, le vrai danger pour la carte que tu as de «p» :",
+          "options": [
+            "Ne pas tout savoir",
+            "La certitude : connaître «p» par cœur, dans sa version d'il y a 3 ans",
+            "Poser trop de questions",
+            "Oublier des dates d'anniversaire"
+          ],
+          "bonneReponse": 1,
+          "feedback": "l'ignorance se corrige d'une question. La certitude, elle, n'en pose plus aucune : c'est ça qui périme une carte sans bruit."
+        },
+        {
+          "id": "COM.7.S1.E2",
+          "type": "vrai_faux",
+          "affirmation": "Quand on s'aime, la carte de l'autre se met à jour toute seule.",
+          "bonneReponse": false,
+          "feedback": "l'amour donne l'envie de connaître, pas l'information. Seules les questions écrivent sur la carte. Tu reconnais un vieux principe du niveau 1 : rien ne voyage tout seul, ni tes messages, ni son monde intérieur."
+        },
+        {
+          "id": "COM.7.S1.E3",
+          "type": "qcm",
+          "contexte": "«p» a changé d'équipe au travail il y a 2 mois. Tu réalises que tu ne connais ni le nom de son nouveau manager, ni ce qui l'angoisse ou l'excite dans ce poste.",
+          "question": "La lecture la plus utile :",
+          "options": [
+            "Pas grave : tu connais «p» par cœur",
+            "Ta carte a une zone périmée, et une question ce soir suffit à commencer la mise à jour",
+            "«p» aurait dû t'en parler spontanément",
+            "Attendre que ça sorte tout seul un jour"
+          ],
+          "bonneReponse": 1,
+          "feedback": "c mérite une seconde de réflexion : exiger que «p» raconte sans qu'on demande, c'est l'illusion de transparence à l'envers. Et a est exactement la certitude dont parlait la fiche. La bonne nouvelle : une carte se répare à la vitesse d'une question."
+        },
+        {
+          "id": "COM.7.S1.E4",
+          "type": "tri",
+          "consigne": "Classe chaque geste : \"met à jour la carte\" ou \"n'y touche pas\".",
+          "categories": ["met à jour la carte", "n'y touche pas"],
+          "items": [
+            {
+              "texte": "\"C'est quoi le truc qui occupe le plus ta tête cette semaine ?\"",
+              "categorie": 0
+            },
+            { "texte": "Un \"ça va ?\" lancé en passant", "categorie": 1 },
+            {
+              "texte": "\"Tu en es où de ton envie de te remettre à la course ?\"",
+              "categorie": 0
+            },
+            { "texte": "Une série regardée côte à côte en silence", "categorie": 1 },
+            {
+              "texte": "\"Il devient quoi, ton projet de potager sur le balcon ?\"",
+              "categorie": 0
+            },
+            { "texte": "Liker sa story", "categorie": 1 }
+          ],
+          "feedback": "attention à la nuance : la série côte à côte compte pour le lien, et c'est précieux. Mais elle n'écrit rien sur la carte. Un couple a besoin des deux : des moments côte à côte, et des moments face à face."
+        },
+        {
+          "id": "COM.7.S1.E5",
+          "type": "auto_positionnement",
+          "question": "La zone la plus périmée de ta carte de «p», honnêtement :",
+          "options": [
+            "Ses stress et soucis actuels",
+            "Ses envies et ses rêves du moment",
+            "Ses amitiés et ses relations",
+            "Son monde intérieur : peurs, fiertés, doutes"
+          ],
+          "feedbacksParOption": [
+            "c'est la zone qui se périme le plus vite, elle change chaque mois. Bonne nouvelle : c'est aussi la plus facile à remettre à jour. Garde-la en tête, ton action de ce soir la vise, et elle revient en session 5.",
+            "les rêves sont la zone la plus silencieuse : personne n'annonce qu'un rêve s'est éteint. Ta question de ce soir vise cette zone, et la session 5 y reviendra.",
+            "les amitiés de «p» sont une fenêtre directe sur son monde. Zone notée : action ce soir, retour en session 5.",
+            "la zone la plus profonde, celle qui demande les questions les plus douces. C'est ta cible de ce soir, et la session 5 la retrouvera."
+          ],
+          "autre": {
+            "label": "Plusieurs zones à la fois, ou difficile à dire",
+            "feedback": "c'est déjà une information précieuse : une carte dont on ne sait plus quelle zone est à jour mérite une tournée générale. Choisis n'importe laquelle pour ta question de ce soir, la session 5 fera le point."
+          },
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "COM.7.F1",
+        "texte": "La carte de «p» se périme en silence : le danger n'est pas l'ignorance, c'est la certitude. \"On n'a plus rien à se dire\" veut presque toujours dire \"on ne se pose plus de questions\"."
+      },
+      "action": {
+        "declencheur": "ce soir, un moment calme avec «p».",
+        "action": "pose une seule question ouverte de mise à jour, visant la zone périmée que tu viens d'identifier (\"c'est quoi ton plus gros truc en tête en ce moment ?\", \"tu en es où de... ?\"). Puis écoute avec la boucle du niveau 2, filtre solution au vestiaire.",
+        "variante": "le jeu des paris de carte : \"ton stress numéro 1 en ce moment, je parie que c'est X. J'ai bon ?\" Chacun son tour. Les paris perdus sont les meilleures mises à jour, et on rit en apprenant."
+      }
+    },
+    {
+      "numero": 2,
+      "titre": "les rituels du quotidien",
+      "rappels": [
+        {
+          "id": "COM.7.S2.R1",
+          "type": "qcm",
+          "question": "Le vrai danger pour ta carte de «p» :",
+          "options": [
+            "L'ignorance",
+            "La certitude périmée",
+            "Les questions trop directes",
+            "Le manque de mémoire"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.7.S2.R2",
+          "type": "vrai_faux",
+          "affirmation": "Regarder des séries ensemble suffit à maintenir la carte à jour.",
+          "bonneReponse": false,
+          "feedback": "le côte à côte nourrit le lien, seules les questions nourrissent la carte. Il faut les deux."
+        }
+      ],
+      "fiche": {
+        "titre": "deux minutes qui valent des soirées",
+        "resume": "La connexion d'un couple se joue moins dans les grandes soirées que dans **4 micro-moments quotidiens** : se dire bonjour, se quitter, se retrouver, se dire bonsoir. Les transitions. Un départ soigné : savoir une chose de la journée qui attend «p», et un au revoir avec attention, **le baiser de 6 secondes**, trop long pour être fait distraitement, et c'est précisément le point. Des retrouvailles soignées : les 10 premières minutes donnent la température de toute la soirée, **présence d'abord, logistique ensuite**. Et le soir, **le débrief anti-stress** : 15 à 20 minutes où chacun décharge sa journée, avec une règle étrange : **on n'y parle jamais du couple**, que du stress extérieur, en alliés à 100 %. C'est exactement pour ça que ce rituel qui ne parle jamais du couple est l'un de ceux qui le renforcent le plus.",
+        "contenu": "Gottman observe que la connexion d'un couple se joue moins dans les grandes soirées que dans **4 micro-moments quotidiens** : se dire bonjour, se quitter, se retrouver, se dire bonsoir. **Les transitions.**\n\nUn départ soigné tient en deux gestes : savoir une chose de la journée qui attend «p» (\"c'est aujourd'hui ta présentation, non ?\") et un au revoir avec attention. Les Gottman recommandent **le baiser de 6 secondes**, et le chiffre n'est pas décoratif : 6 secondes, c'est **trop long pour être fait distraitement**. C'est précisément le point. Des retrouvailles soignées, ensuite : les 10 premières minutes donnent la température de toute la soirée, tu reconnais l'effet des 3 premières minutes du niveau 5, en version domestique. **Présence d'abord, logistique ensuite.**\n\nEt le soir, **le débrief anti-stress** : 15 à 20 minutes où chacun décharge sa journée, avec une règle étrange : **on n'y parle jamais du couple**. Que du stress extérieur, travail, famille, monde. Pourquoi ? Parce que sur ces sujets-là, vous êtes **alliés à 100 %**, zéro dossier entre vous : c'est le seul terrain où toute ton écoute du niveau 2 peut s'entraîner sans le moindre enjeu. Et c'est exactement pour ça que ce rituel qui ne parle jamais du couple est l'un de ceux qui le renforcent le plus.",
+        "source": "Source : Gottman (rituels de connexion, conversation anti-stress de fin de journée)."
+      },
+      "exercices": [
+        {
+          "id": "COM.7.S2.E1",
+          "type": "qcm",
+          "question": "D'après Gottman, la connexion quotidienne d'un couple se joue surtout :",
+          "options": [
+            "Dans les grandes soirées et les weekends",
+            "Dans les 4 transitions : bonjour, départ, retrouvailles, bonsoir",
+            "Dans les messages échangés la journée",
+            "Dans les vacances"
+          ],
+          "bonneReponse": 1,
+          "feedback": "4 moments, quelques minutes chacun, tous les jours. C'est du rendement pur : personne n'a le temps pour des grandes soirées quotidiennes, tout le monde a 2 minutes pour une vraie transition."
+        },
+        {
+          "id": "COM.7.S2.E2",
+          "type": "qcm",
+          "question": "Pourquoi le baiser recommandé par les Gottman dure-t-il 6 secondes ?",
+          "options": [
+            "C'est un chiffre porte-bonheur",
+            "Parce que 6 secondes, c'est trop long pour être fait distraitement : la présence devient obligatoire",
+            "Pour des raisons hormonales précises à la seconde près",
+            "Parce qu'au-delà, c'est gênant"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le bisou d'une seconde peut se faire en pensant aux clés de voiture. Pas celui de 6. Ce n'est pas un geste romantique de plus, c'est un anti-pilote-automatique."
+        },
+        {
+          "id": "COM.7.S2.E3",
+          "type": "qcm",
+          "contexte": "Tu rentres, la tête encore au travail. «p» est dans le salon.",
+          "question": "L'option qui donne la meilleure température à la soirée :",
+          "options": [
+            "\"On a reçu le courrier de la banque ?\" dès l'entrée",
+            "2 minutes de vraies retrouvailles : un vrai bonjour, un vrai regard, \"raconte-moi ta journée en une phrase\", et la logistique après",
+            "Filer sous la douche sans un mot, tu es ⟨épuisée|épuisé⟩",
+            "Dérouler ta journée en monologue de 20 minutes"
+          ],
+          "bonneReponse": 1,
+          "feedback": "a n'a rien de méchant, c'est juste une soirée qui s'ouvre en réunion logistique, et tu sais depuis le niveau 5 que tout finit sur la note de départ. c s'entend, mais un \"dure journée, douche et je suis à toi\" coûte 3 secondes et change tout : tu connais l'illusion de transparence."
+        },
+        {
+          "id": "COM.7.S2.E4",
+          "type": "qcm",
+          "question": "La règle étrange du débrief anti-stress du soir :",
+          "options": [
+            "Il doit durer au moins une heure",
+            "On n'y parle jamais des sujets du couple : uniquement du stress extérieur",
+            "Il faut le faire par messages",
+            "Un seul des deux parle"
+          ],
+          "bonneReponse": 1,
+          "feedback": "zéro dossier entre vous sur ces sujets-là, donc alliés à 100 %. C'est le paradoxe du niveau : le rituel qui ne parle jamais du couple est l'un de ceux qui le renforcent le plus, parce qu'il entraîne l'écoute sans enjeu."
+        },
+        {
+          "id": "COM.7.S2.E5",
+          "type": "qcm",
+          "contexte": "Pendant le débrief, «p» raconte la réorganisation de son service, la voix à bout.",
+          "question": "Ta meilleure ouverture :",
+          "options": [
+            "\"Tu veux des idées, ou juste que je t'écoute ?\"",
+            "\"À ta place, j'aurais déjà démissionné.\"",
+            "\"Attends, ça me fait penser : nous aussi il faut qu'on parle du budget.\"",
+            "\"Oh ça va se tasser, c'est rien.\""
+          ],
+          "bonneReponse": 0,
+          "feedback": "le débrief est le terrain d'entraînement rêvé de tout ton niveau 2 : la question d'intention, la boucle, la validation. c casse la règle d'or (aucun dossier couple pendant le débrief), b cumule filtre solution et jugement, d est la minimisation du niveau 1. Joli musée, mais on le visite plus."
+        }
+      ],
+      "memo": {
+        "id": "COM.7.F2",
+        "texte": "Quatre transitions par jour : bonjour, départ, retrouvailles, bonsoir. Deux minutes de présence, logistique ensuite. Et le soir, le débrief anti-stress : que du stress extérieur, jamais le couple, alliés à 100 %."
+      },
+      "action": {
+        "declencheur": "ton prochain départ ou tes prochaines retrouvailles avec «p», aujourd'hui.",
+        "action": "soigne la transition. Au départ : une vraie question sur la journée qui attend «p», et un au revoir non distrait (6 secondes si ça vous ressemble). Aux retrouvailles : 2 minutes de présence avant le moindre sujet logistique.",
+        "variante": "teste le débrief anti-stress ce soir. 15 minutes, chacun sa journée, règle annoncée avec le sourire : zéro sujet couple. Et en ouverture, la question du niveau 2 : \"solutions ou oreille ?\""
+      }
+    },
+    {
+      "numero": 3,
+      "titre": "l'état des lieux hebdomadaire, la promesse tenue",
+      "rappels": [
+        {
+          "id": "COM.7.S3.R1",
+          "type": "qcm",
+          "question": "La règle d'or du débrief anti-stress du soir :",
+          "options": [
+            "Une heure minimum",
+            "On n'y parle jamais des sujets du couple",
+            "On y règle les comptes de la journée",
+            "Il remplace toutes les autres conversations"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.7.S3.R2",
+          "type": "qcm",
+          "question": "Les retrouvailles du soir :",
+          "options": [
+            "Commencent idéalement par la logistique, pour s'en débarrasser",
+            "Donnent la température de la soirée : 2 minutes de présence d'abord, logistique ensuite",
+            "N'ont aucun impact",
+            "Doivent durer une heure"
+          ],
+          "bonneReponse": 1
+        }
+      ],
+      "fiche": {
+        "titre": "trente minutes par semaine qui changent toutes les autres",
+        "resume": "Semé au niveau 5, confirmé au niveau 6 : le voici. **Promesse tenue.** L'état des lieux hebdomadaire : **30 minutes, une fois par semaine, créneau fixe, lieu agréable**. Le format, en 4 temps : **les appréciations** (chacun en offre 3, rien d'autre ne commence avant), **ce qui a bien marché** cette semaine dans le couple, **le point à discuter, un seul**, ouvert avec le démarrage en douceur et sa première phrase préparée, et **les demandes concrètes** pour la semaine. L'idée contre-intuitive qui fait toute la valeur du rituel : le rendez-vous fixe libère toute la semaine, plus besoin d'embuscades, le stock a enfin une maison. **La spontanéité a besoin d'un agenda pour exister.** Et ton sujet récurrent vient de trouver sa maison définitive : un point d'ordre du jour ordinaire, plus jamais une bombe.",
+        "contenu": "Semé au niveau 5, confirmé au niveau 6 : le voici. **Promesse tenue.** L'état des lieux hebdomadaire est adapté du rendez-vous de couple que les Gottman font pratiquer depuis des années : **30 minutes, une fois par semaine, créneau fixe, lieu agréable**.\n\nLe format, en 4 temps. Un : **les appréciations**, chacun en offre 3, précises, et la règle est stricte : rien d'autre ne commence avant. Deux : **ce qui a bien marché** cette semaine dans le couple, et pourquoi. Trois : **le point à discuter. Un seul.** Ouvert avec le démarrage en douceur du niveau 5, première phrase préparée. Quatre : **les demandes concrètes** pour la semaine, aux critères du niveau 3 : concrètes, positives, et un non se négocie.\n\nL'idée contre-intuitive qui fait toute la valeur du rituel : planifier une conversation de couple semble tuer la spontanéité. C'est l'inverse. **Le rendez-vous fixe libère toute la semaine** : plus besoin d'embuscades, le stock a enfin une maison (adieu la cocotte du niveau 5), les soirées redeviennent des soirées. **La spontanéité a besoin d'un agenda pour exister.**\n\nEt ton sujet récurrent, celui qui voyage avec toi depuis le niveau 3 : il vient de trouver **sa maison définitive**. Un point d'ordre du jour ordinaire, traité un peu chaque semaine. Plus jamais une bombe.",
+        "source": "Source : adapté de Gottman (le rendez-vous hebdomadaire du couple)."
+      },
+      "exercices": [
+        {
+          "id": "COM.7.S3.E1",
+          "type": "qcm",
+          "question": "L'ordre des 4 temps de l'état des lieux :",
+          "options": [
+            "Le point à discuter, les excuses, les promesses, le dessert",
+            "Les appréciations, ce qui a bien marché, un seul point à discuter (démarrage doux), les demandes de la semaine",
+            "Les reproches, les défenses, le compromis, la réconciliation",
+            "La logistique, le budget, les enfants ou projets, le film"
+          ],
+          "bonneReponse": 1,
+          "feedback": "l'ordre n'est pas une suggestion, c'est le mécanisme. On ouvre le réservoir avant d'ouvrir les dossiers : tu sais pourquoi depuis le niveau 4."
+        },
+        {
+          "id": "COM.7.S3.E2",
+          "type": "vrai_faux",
+          "affirmation": "Planifier une conversation de couple tue la spontanéité.",
+          "bonneReponse": false,
+          "feedback": "c'est l'objection numéro 1, et c'est l'inverse qui est vrai. Le rendez-vous fixe désarme la semaine entière : plus d'embuscade nécessaire, plus de sujet qui rôde au-dessus des dîners. La spontanéité respire précisément parce que le sérieux a son créneau."
+        },
+        {
+          "id": "COM.7.S3.E3",
+          "type": "qcm",
+          "question": "Le lien entre l'état des lieux et le stock du niveau 5 :",
+          "options": [
+            "Aucun",
+            "Le rendez-vous est la maison du stock : chaque contrariété sait où et quand elle sera traitée, la cocotte ne monte plus en pression",
+            "L'état des lieux sert à tout déverser d'un coup",
+            "Le stock disparaît tout seul avec le temps"
+          ],
+          "bonneReponse": 1,
+          "feedback": "c'est l'anti-cocotte-minute structurel. Une contrariété qui a un rendez-vous n'a plus besoin d'exploser pour être entendue : elle attend son tour, tranquillement, sur la liste."
+        },
+        {
+          "id": "COM.7.S3.E4",
+          "type": "qcm",
+          "contexte": "Vous choisissez le créneau du rituel.",
+          "question": "La meilleure option :",
+          "options": [
+            "\"On le fera quand on aura le temps.\"",
+            "Dimanche 18 h, canapé, café, téléphones dans l'autre pièce, inscrit dans les deux agendas.",
+            "Tous les soirs, une heure, pour bien faire.",
+            "Le samedi pendant le match, la télé en fond."
+          ],
+          "bonneReponse": 1,
+          "feedback": "a signifie jamais, un rituel sans créneau est un vœu pieux. c confond l'hebdo et le quotidien : le soir a déjà son rituel (le débrief), l'hebdo n'a besoin que de 30 minutes. d, tu connais la musique de l'attention divisée depuis le niveau 1."
+        },
+        {
+          "id": "COM.7.S3.E5",
+          "type": "association",
+          "consigne": "Associe chaque temps du rituel au niveau qui l'a préparé.",
+          "gauche": [
+            "les 3 appréciations précises",
+            "le point unique avec première phrase préparée",
+            "les demandes concrètes qui survivent au non",
+            "le kit si la tension monte"
+          ],
+          "droite": [
+            "niveau 4 (le ratio 5 pour 1)",
+            "niveau 5 (le démarrage en douceur)",
+            "niveau 3 (la demande)",
+            "niveau 6 (pause et réparations)"
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "regarde bien ce tableau : l'état des lieux n'est pas un outil de plus. C'est la scène où tous tes outils jouent ensemble, chaque semaine. Tu ne le savais pas encore, mais tu t'y prépares depuis le niveau 3."
+        }
+      ],
+      "memo": {
+        "id": "COM.7.F3",
+        "texte": "L'état des lieux : 30 minutes, créneau fixe, 4 temps dans l'ordre (appréciations, ce qui a marché, un seul point en démarrage doux, demandes de la semaine). Le rendez-vous fixe libère la semaine : la spontanéité a besoin d'un agenda."
+      },
+      "action": {
+        "declencheur": "aujourd'hui, un moment détendu avec «p».",
+        "action": "propose le rendez-vous et fixez ensemble le créneau hebdomadaire : jour, heure, lieu agréable, inscrit dans les deux agendas. Phrase d'invitation prête à l'emploi : \"j'ai un rituel de 30 minutes à nous proposer. Il paraît que ça rend toutes les autres soirées plus légères. On teste dimanche ?\"",
+        "variante": "si «p» ne se joint pas à toi pour l'instant, installe ton état des lieux personnel au même créneau : stock vidé sur papier, 3 appréciations notées (à dire dans la semaine), ton point préparé avec sa première phrase. Tous les bénéfices d'organisation restent, et la curiosité de «p» fait très souvent le reste.",
+        "varianteLabel": "Variante solo"
+      }
+    },
+    {
+      "numero": 4,
+      "titre": "faire vivre le rituel",
+      "rappels": [
+        {
+          "id": "COM.7.S4.R1",
+          "type": "qcm",
+          "question": "Le premier temps de l'état des lieux, toujours :",
+          "options": [
+            "Le point qui fâche, pour s'en débarrasser",
+            "Les appréciations, 3 chacun, précises",
+            "La logistique de la semaine",
+            "Le silence"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.7.S4.R2",
+          "type": "vrai_faux",
+          "affirmation": "Le rendez-vous hebdomadaire fixe libère le reste de la semaine.",
+          "bonneReponse": true
+        }
+      ],
+      "fiche": {
+        "titre": "un rituel ne survit que s'il est bon à vivre",
+        "resume": "Cinq règles de terrain pour que l'état des lieux tienne des années, pas trois semaines. Un : **l'ordre est sacré**, les appréciations d'abord, un réservoir rempli ouvre l'écoute. Deux : **un seul sujet chaud par semaine**, l'état des lieux n'est pas un tribunal de rattrapage des 6 derniers mois. Trois : **le confort compte**, café, canapé, téléphones ailleurs, et finir par quelque chose d'agréable. Quatre : **les semaines \"sans rien\", on le tient quand même**, en 10 minutes : les semaines vides sont celles qui protègent les pleines, elles prouvent que le rendez-vous n'est pas une convocation. Cinq : si ça chauffe malgré tout, **le kit du niveau 6 s'applique ici comme partout** : mot code, pause, heure de retour.",
+        "contenu": "Cinq règles de terrain pour que l'état des lieux tienne des années, pas trois semaines.\n\nUn : **l'ordre est sacré**. Les appréciations d'abord, et ce n'est pas de la politesse décorative : **un réservoir rempli ouvre l'écoute**, c'est la chimie du ratio 5 pour 1 du niveau 4, appliquée en préambule.\n\nDeux : **un seul sujet chaud par semaine**. L'état des lieux n'est pas un tribunal de rattrapage des 6 derniers mois. Si tu sens l'évier de cuisine arriver, tu connais la réparation depuis le niveau 5 : on trie, on garde un point, le reste va sur la liste.\n\nTrois : **le confort compte**. Café, canapé, téléphones ailleurs, et finir par quelque chose d'agréable. Le cerveau doit associer ce rendez-vous à un bon moment, sinon il trouvera des excuses dès la troisième semaine.\n\nQuatre : **les semaines \"sans rien\"**. On le tient quand même, en 10 minutes : appréciations, ce qui a marché, terminé. C'est contre-intuitif, et c'est capital : **les semaines vides sont celles qui protègent les pleines**. Elles entretiennent le réflexe et prouvent que le rendez-vous n'est pas une convocation.\n\nCinq : si ça chauffe malgré tout, **le kit du niveau 6 s'applique ici comme partout** : mot code, pause, heure de retour. Un état des lieux interrompu proprement et repris vaut mieux qu'un état des lieux gagné aux points.",
+        "source": "Source : Gottman."
+      },
+      "exercices": [
+        {
+          "id": "COM.7.S4.E1",
+          "type": "qcm",
+          "question": "Pourquoi commencer par les appréciations n'est-il pas décoratif ?",
+          "options": [
+            "C'est plus poli",
+            "Un réservoir rempli ouvre physiquement l'écoute : c'est le ratio 5 pour 1 appliqué en préambule",
+            "Ça fait gagner du temps",
+            "C'est la tradition"
+          ],
+          "bonneReponse": 1,
+          "feedback": "la même phrase difficile, entendue après 3 vraies appréciations ou à froid, ne produit pas la même soirée. L'ordre du rituel est un outil, pas un cérémonial."
+        },
+        {
+          "id": "COM.7.S4.E2",
+          "type": "qcm",
+          "contexte": "Dixième minute. Le point unique de la semaine (l'organisation des matins) dérive : \"et puis pendant qu'on y est, il y a aussi tes retards, et le frigo jamais rempli, et la fois où...\"",
+          "question": "Que se passe-t-il, et que faire ?",
+          "options": [
+            "Continuer : c'est le moment ou jamais de tout dire",
+            "Reconnaître l'évier et trier : \"pardon, je déborde. On garde les matins pour aujourd'hui, le reste part sur la liste de la semaine prochaine.\"",
+            "Annuler le rituel, la preuve que ça ne marche pas",
+            "Laisser dire et noter les points pour la contre-attaque"
+          ],
+          "bonneReponse": 1,
+          "feedback": "l'évier de cuisine du niveau 5 adore les rituels : enfin une audience captive. La réparation de tri est ta meilleure amie ici, et remarque le bonus : \"la semaine prochaine\" existe vraiment, donc rien n'est perdu pour les autres sujets. C'est toute la force de l'hebdomadaire."
+        },
+        {
+          "id": "COM.7.S4.E3",
+          "type": "qcm",
+          "question": "Une semaine se termine sans aucun point à discuter. Le protocole :",
+          "options": [
+            "On saute le rituel, rien à dire",
+            "On le tient quand même, version 10 minutes : appréciations et ce qui a marché",
+            "On invente un problème pour meubler",
+            "On double la semaine suivante"
+          ],
+          "bonneReponse": 1,
+          "feedback": "c'est l'idée contre-intuitive de la session : les semaines vides protègent les pleines. Elles gardent le réflexe vivant et prouvent que le rendez-vous n'est pas une convocation au tribunal. Le jour où une vraie tempête arrive, le rendez-vous existe déjà."
+        },
+        {
+          "id": "COM.7.S4.E4",
+          "type": "tri",
+          "consigne": "Classe chaque élément : \"nourrit le rituel\" ou \"le tue à petit feu\".",
+          "categories": ["nourrit le rituel", "le tue à petit feu"],
+          "items": [
+            { "texte": "Café et canapé réservés au créneau", "categorie": 0 },
+            { "texte": "Un téléphone qui vibre sur la table", "categorie": 1 },
+            {
+              "texte": "Ouvrir par \"bon, on va parler de ce qui ne va pas\"",
+              "categorie": 1
+            },
+            {
+              "texte": "Finir par un épisode ou un dessert décidé d'avance",
+              "categorie": 0
+            },
+            {
+              "texte": "Sauter 3 semaines \"parce que ça va en ce moment\"",
+              "categorie": 1
+            },
+            { "texte": "Le tenir en 10 minutes les semaines calmes", "categorie": 0 }
+          ],
+          "feedback": "\"on va parler de ce qui ne va pas\" mérite sa mention : c'est un état des lieux qui commence par le troisième temps. L'ordre est sacré, et tu sais maintenant pourquoi."
+        },
+        {
+          "id": "COM.7.S4.E5",
+          "type": "vrai_faux",
+          "affirmation": "L'état des lieux sert à vider d'un coup tout ce qui s'est accumulé depuis des mois.",
+          "bonneReponse": false,
+          "feedback": "c'est un rituel d'entretien hebdomadaire, pas une révision générale annuelle. S'il y a des mois de stock au départ, on étale : un point par semaine, dans l'ordre d'importance. La liste est patiente, c'est sa qualité première."
+        }
+      ],
+      "memo": {
+        "id": "COM.7.F4",
+        "texte": "L'ordre est sacré, un seul sujet chaud, du confort, et on tient le rituel même les semaines vides (10 minutes) : ce sont elles qui protègent les pleines. Si ça chauffe, le kit du niveau 6 s'applique."
+      },
+      "action": {
+        "declencheur": "ton premier état des lieux, cette semaine, au créneau fixé hier.",
+        "action": "déroule les 4 temps dans l'ordre. Deux consignes de pro : la première phrase de ton point unique, prépare-la à l'avance (ton réflexe du niveau 5, le voilà qui revient en service), et inscris ton sujet récurrent à l'ordre du jour, de cette semaine ou de la prochaine : c'est officiellement sa nouvelle maison.",
+        "variante": "préparez chacun vos 3 appréciations avant de vous asseoir (l'exercice du niveau 4, devenu rituel), et décidez d'avance de la récompense de fin : épisode, dessert, balade. Le cerveau retient la fin."
+      }
+    },
+    {
+      "numero": 5,
+      "titre": "la pyramide des conversations",
+      "rappels": [
+        {
+          "id": "COM.7.S5.R1",
+          "type": "qcm",
+          "question": "Combien de sujets chauds maximum par état des lieux ?",
+          "options": ["Autant qu'il en reste", "Un seul", "Trois", "Aucun, jamais"],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.7.S5.R2",
+          "type": "qcm",
+          "question": "Une semaine sans rien à discuter :",
+          "options": [
+            "On saute le rituel",
+            "On le tient en 10 minutes : ce sont les semaines vides qui protègent les pleines",
+            "On double la durée",
+            "On en profite pour rouvrir de vieux dossiers"
+          ],
+          "bonneReponse": 1
+        }
+      ],
+      "fiche": {
+        "titre": "les couples meurent d'un manque de petites conversations",
+        "resume": "Assemble tout : en bas de la pyramide, **les transitions**, 2 minutes, plusieurs fois par jour. Au milieu : **le débrief anti-stress**, 15 minutes le soir. Au-dessus : **l'état des lieux**, 30 minutes par semaine. Et au sommet, rares et précieuses : **les grandes conversations** des projets et des rêves. La découverte qui déculpabilise : **les couples ne meurent presque jamais d'un manque de grandes conversations, ils meurent d'un manque de petites.** Le sommet de la pyramide ne tient que si la base existe : personne ne parle de ses rêves à quelqu'un avec qui il n'a pas parlé de sa journée. Et te voilà au bout de la **phase Pratiquer** : quatre niveaux, quatre compétences d'interaction, **la boîte à outils est complète**. La suite s'appelle **Co-créer**, et elle s'ouvre sur un secret : la plupart des messages importants d'un couple ne sont jamais prononcés.",
+        "contenu": "Assemble tout. En bas de la pyramide : **les transitions**, 2 minutes, plusieurs fois par jour. Au milieu : **le débrief anti-stress**, 15 minutes le soir. Au-dessus : **l'état des lieux**, 30 minutes par semaine. Et au sommet, rares et précieuses : **les grandes conversations**, celles des projets et des rêves, auxquelles toute une dimension du programme est dédiée (Projet commun).\n\nLa découverte qui déculpabilise : **les couples ne meurent presque jamais d'un manque de grandes conversations. Ils meurent d'un manque de petites.** L'essentiel de la connexion tient dans des échanges de moins de 15 minutes, répétés, protégés, rituels. Le sommet de la pyramide ne tient que si la base existe : personne ne parle de ses rêves à quelqu'un avec qui il n'a pas parlé de sa journée.\n\nEt te voilà au bout de la **phase Pratiquer**. Depuis le niveau 4, tu as appris à désarmer les 4 cavaliers, à ouvrir une conversation sensible, à piloter la pause et les réparations, et à installer les rendez-vous qui font que la plupart des tempêtes n'ont plus besoin d'éclater. Quatre niveaux, quatre compétences d'interaction : **la boîte à outils est complète**.\n\nLa suite s'appelle **Co-créer**, niveaux 8 à 10. Et elle s'ouvre sur un secret : **la plupart des messages importants d'un couple ne sont jamais prononcés**. Apprendre à entendre ce qui n'est pas dit, c'est le niveau 8.",
+        "source": "Source : synthèse Gottman."
+      },
+      "exercices": [
+        {
+          "id": "COM.7.S5.E1",
+          "type": "association",
+          "consigne": "Associe chaque étage de la pyramide à son rituel.",
+          "gauche": [
+            "le quotidien, 2 minutes",
+            "le soir, 15 minutes",
+            "la semaine, 30 minutes",
+            "le rare et le grand"
+          ],
+          "droite": [
+            "les transitions (bonjour, départ, retrouvailles, bonsoir)",
+            "le débrief anti-stress",
+            "l'état des lieux",
+            "les grandes conversations de projets et de rêves"
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "quatre étages, et remarque leur coût total : moins d'une heure par semaine en dehors des transitions. La connexion d'un couple est l'un des meilleurs rapports temps investi sur effet de toute une vie."
+        },
+        {
+          "id": "COM.7.S5.E2",
+          "type": "qcm",
+          "question": "De quoi les couples meurent-ils le plus souvent, côté conversations ?",
+          "options": [
+            "D'un manque de grandes conversations profondes",
+            "D'un manque de petites conversations régulières",
+            "De trop de conversations",
+            "De sujets trop sérieux"
+          ],
+          "bonneReponse": 1,
+          "feedback": "c'est l'idée qui déculpabilise et qui responsabilise à la fois : pas besoin de nuits entières à refaire le monde. Besoin de 2 minutes ce soir, et demain, et après-demain. La base de la pyramide se construit en petite monnaie."
+        },
+        {
+          "id": "COM.7.S5.E3",
+          "type": "qcm",
+          "contexte": "Un couple a deux grandes discussions profondes par an, en vacances, dont ils ressortent toujours émus. Le reste de l'année : logistique pure.",
+          "question": "Ton diagnostic de pyramide :",
+          "options": [
+            "Tout va bien, le sommet existe",
+            "Le sommet existe, la base manque : les transitions et le débrief du soir sont la prescription, avant tout le reste",
+            "Il faut plus de vacances",
+            "Il faut supprimer la logistique"
+          ],
+          "bonneReponse": 1,
+          "feedback": "deux sommets par an ne portent pas 363 jours de silence relationnel. La prescription commence toujours par le bas de la pyramide : c'est là que le rendement est maximal, et c'est là que le sommet puise sa matière."
+        },
+        {
+          "id": "COM.7.S5.E4",
+          "type": "vrai_faux",
+          "affirmation": "Les grandes conversations de projets remplacent avantageusement les petits rituels quotidiens.",
+          "bonneReponse": false,
+          "feedback": "elles les couronnent, elles ne les remplacent pas. Personne ne confie ses rêves à quelqu'un avec qui il n'a pas parlé de sa journée. La grandeur du sommet dépend de la solidité de la base."
+        },
+        {
+          "id": "COM.7.S5.E5",
+          "type": "association",
+          "consigne": "Associe chaque niveau de la phase à son réflexe.",
+          "gauche": [
+            "les 4 cavaliers (niveau 4)",
+            "le démarrage en douceur (niveau 5)",
+            "la pause et le kit (niveau 6)",
+            "les conversations qui comptent (niveau 7)"
+          ],
+          "droite": [
+            "\"lequel vient de parler, chez moi d'abord ?\"",
+            "\"c'est quoi ma première note ?\"",
+            "\"mur ou pause annoncée ?\"",
+            "\"la carte est-elle à jour, et le rendez-vous tenu ?\""
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "quatre niveaux, quatre réflexes, une phase entière dans la poche. Avec la phase Comprendre (niveaux 1 à 3), tu portes maintenant 7 niveaux d'outils. La phase Co-créer va t'apprendre à en faire une seconde nature."
+        }
+      ],
+      "memo": {
+        "id": "COM.7.F5",
+        "texte": "La pyramide : transitions (2 min), débrief du soir (15 min), état des lieux (30 min par semaine), grandes conversations (rares). Les couples meurent d'un manque de petites conversations, pas de grandes."
+      },
+      "action": {
+        "declencheur": "5 minutes ce soir, ⟨seule|seul⟩ ou à deux, de quoi noter.",
+        "action": "dessine votre pyramide actuelle et coche honnêtement ce qui existe déjà. Choisis le barreau manquant le plus facile et installe-le cette semaine. Et retourne à ta zone périmée de la session 1 : si sa question n'a pas encore été posée, elle a désormais un rendez-vous tout trouvé, l'état des lieux de dimanche.",
+        "variante": "le mini bilan de phase : demande à «p» \"depuis quelques semaines, qu'est-ce qui a le plus changé dans nos conversations ?\" et écoute la réponse avec tout ce que tu sais faire maintenant. C'est aussi une mise à jour de carte."
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "COM.7.Q1",
+        "type": "qcm",
+        "question": "D'après Gottman, le vrai danger pour ta carte du monde intérieur de «p» :",
+        "options": [
+          "L'ignorance",
+          "La certitude : le connaître par cœur, version d'il y a 3 ans",
+          "Les questions indiscrètes",
+          "La routine des séries"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.7.Q2",
+        "type": "qcm",
+        "question": "\"On n'a plus rien à se dire\" signifie le plus souvent :",
+        "options": [
+          "Que l'amour est fini",
+          "Qu'on ne se pose plus de questions",
+          "Qu'il faut plus de vacances",
+          "Que tout a déjà été dit"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.7.Q3",
+        "type": "qcm",
+        "question": "La règle d'or du débrief anti-stress du soir :",
+        "options": [
+          "Une heure minimum",
+          "On n'y parle jamais des sujets du couple : uniquement du stress extérieur, en alliés à 100 %",
+          "On y règle un dossier de couple par soir",
+          "Il se fait par écrit"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.7.Q4",
+        "type": "qcm",
+        "question": "Les transitions quotidiennes (bonjour, départ, retrouvailles, bonsoir) :",
+        "options": [
+          "Sont négligeables face aux grandes soirées",
+          "Sont les moments au meilleur rendement de connexion : 2 minutes de présence, logistique ensuite",
+          "Ne servent qu'aux nouveaux couples",
+          "Doivent être longues pour compter"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.7.Q5",
+        "type": "qcm",
+        "question": "L'ordre des 4 temps de l'état des lieux hebdomadaire :",
+        "options": [
+          "Point chaud, excuses, promesses, dessert",
+          "Appréciations, ce qui a bien marché, un seul point en démarrage doux, demandes de la semaine",
+          "Logistique, budget, reproches, réconciliation",
+          "Libre, selon l'humeur"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.7.Q6",
+        "type": "vrai_faux",
+        "affirmation": "Planifier une conversation de couple tue la spontanéité.",
+        "bonneReponse": false
+      },
+      {
+        "id": "COM.7.Q7",
+        "type": "qcm",
+        "question": "Combien de sujets chauds maximum par état des lieux ?",
+        "options": ["Un seul", "Trois", "Tous ceux en attente", "Zéro"],
+        "bonneReponse": 0
+      },
+      {
+        "id": "COM.7.Q8",
+        "type": "qcm",
+        "question": "Une semaine sans rien à discuter :",
+        "options": [
+          "On saute le rituel",
+          "On le tient en version 10 minutes : les semaines vides protègent les pleines",
+          "On rouvre de vieux dossiers",
+          "On double la semaine suivante"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.7.Q9",
+        "type": "qcm",
+        "question": "Pourquoi l'état des lieux hebdomadaire est-il l'anti-cocotte-minute ?",
+        "options": [
+          "Parce qu'on y crie une bonne fois pour toutes",
+          "Parce que le stock a une maison : chaque contrariété sait où et quand elle sera traitée, la pression ne monte plus",
+          "Parce qu'on y évite les sujets qui fâchent",
+          "Parce qu'il dure des heures"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.7.Q10",
+        "type": "qcm",
+        "question": "Laquelle de ces questions est ouverte et tournée vers le vécu ?",
+        "options": [
+          "\"C'était bien ?\"",
+          "\"Tu comptes encore laisser passer ?\"",
+          "\"Qu'est-ce qui t'a le plus marqué dans cette journée ?\"",
+          "\"Tu as fini à quelle heure ?\""
+        ],
+        "bonneReponse": 2
+      }
+    ],
+    "messageValidation": "Niveau 7 validé, et avec lui toute la phase Pratiquer : les cavaliers, le démarrage, la pause, et maintenant les rendez-vous qui font que la plupart des tempêtes n'éclatent plus. Au niveau 8, la phase Co-créer s'ouvre sur un secret : la plupart des messages importants d'un couple ne sont jamais prononcés. Apprendre à les entendre, c'est le prochain chapitre.",
+    "messageEchec": "Pas encore, et c'est normal : ce niveau installe plusieurs rituels avec chacun leurs règles. Tes 5 fiches mémo les résument tous. Relis-les tranquillement, et retente quand tu veux."
+  },
+  "special": null
+}

@@ -138,6 +138,12 @@ export type ActionDuJour = {
   declencheur: string;
   action: string;
   variante: string;
+  /**
+   * Libellé du bloc variante. "Variante à deux" par défaut ;
+   * certains niveaux proposent une "Variante solo" (rituel praticable
+   * sans la participation du ou de la partenaire).
+   */
+  varianteLabel?: string;
 };
 
 export type SessionV2 = {
