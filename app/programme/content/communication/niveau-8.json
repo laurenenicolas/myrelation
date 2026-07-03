@@ -1,0 +1,748 @@
+{
+  "id": "COM.8",
+  "dimension": "communication",
+  "niveau": 8,
+  "titre": "décoder l'implicite",
+  "phase": "co-creer",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "les messages jamais prononcés",
+      "rappels": [
+        {
+          "id": "COM.8.S1.R1",
+          "type": "qcm",
+          "question": "Le vrai danger pour ta carte du monde intérieur de «p» :",
+          "options": [
+            "L'ignorance",
+            "La certitude : le connaître par cœur, version d'il y a 3 ans",
+            "Les questions trop fréquentes",
+            "Le manque de mémoire"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.8.S1.R2",
+          "type": "qcm",
+          "question": "La règle d'or du débrief anti-stress du soir :",
+          "options": [
+            "Une heure minimum",
+            "On n'y parle jamais des sujets du couple",
+            "Un seul des deux parle",
+            "Il se termine par un compte rendu écrit"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.8.S1.R3",
+          "type": "qcm",
+          "question": "Le premier temps de l'état des lieux hebdomadaire, toujours :",
+          "options": [
+            "Le point qui fâche",
+            "Les appréciations, 3 chacun, précises",
+            "La logistique",
+            "Le bilan des torts"
+          ],
+          "bonneReponse": 1
+        }
+      ],
+      "fiche": {
+        "titre": "plus un message compte, plus il se déguise",
+        "resume": "Promesse tenue : **la plupart des messages importants d'un couple ne sont jamais prononcés**. Ils voyagent déguisés : \"tu rentres encore tard\" transporte souvent \"tu me manques\", \"fais comme tu veux\" transporte \"j'aimerais compter dans cette décision\". Pourquoi ? Formuler un besoin expose, alors on blinde : **plus l'enjeu est grand, plus le message se protège**. Les phrases les plus anodines d'un couple sont souvent ses phrases les plus chargées. Bienvenue dans la phase Co-créer : la compétence reine s'appelle **la double lecture**, entendre le contenu, et entendre le message dessous. Et tu possèdes déjà les deux moitiés du décodeur : **la musique** (niveau 1) et **le besoin sous le reproche** (niveau 3). Ce niveau les soude en un seul réflexe.",
+        "contenu": "Promesse tenue : **la plupart des messages importants d'un couple ne sont jamais prononcés**. Ils voyagent déguisés. \"Tu rentres encore tard\" transporte souvent \"tu me manques\". \"Fais comme tu veux\" transporte \"j'aimerais compter dans cette décision\". \"Je suis ⟨fatiguée|fatigué⟩\" transporte parfois \"j'ai besoin d'aide et je n'ose pas la demander\".\n\nPourquoi ce déguisement ? Tu connais la réponse depuis le niveau 3 : formuler un besoin expose, alors on blinde. Le niveau 8 généralise la loi : **plus l'enjeu est grand, plus le message se protège**. Les phrases les plus anodines d'un couple sont souvent ses phrases les plus chargées, précisément parce qu'elles sont chargées.\n\nBienvenue dans la phase Co-créer : à partir d'ici, on travaille **ce que les thérapeutes de couple travaillent en séance**. Et la compétence reine s'appelle **la double lecture** : entendre le contenu, et entendre le message dessous. La bonne nouvelle, c'est que tu possèdes déjà les deux moitiés du décodeur. **La musique**, depuis le niveau 1. **Le besoin sous le reproche**, depuis le niveau 3. Ce niveau les soude en un seul réflexe, puis t'apprend son mode d'emploi et ses limites, parce qu'**un décodeur sans limites devient un détecteur de fantômes**.",
+        "source": "Sources : Rosenberg (le besoin derrière le mot), Watzlawick (les deux niveaux du message), Sue Johnson."
+      },
+      "exercices": [
+        {
+          "id": "COM.8.S1.E1",
+          "type": "qcm",
+          "question": "Pourquoi les messages les plus importants d'un couple voyagent-ils déguisés ?",
+          "options": [
+            "Par paresse",
+            "Parce que plus l'enjeu est grand, plus on se protège : l'importance fabrique le déguisement",
+            "Par manque de vocabulaire",
+            "Pour tester l'autre volontairement"
+          ],
+          "bonneReponse": 1,
+          "feedback": "c'est la loi du niveau 3, généralisée : l'armure grandit avec l'enjeu. Conséquence vertigineuse : les phrases les plus banales de «p» méritent parfois ta meilleure écoute."
+        },
+        {
+          "id": "COM.8.S1.E2",
+          "type": "qcm",
+          "question": "La double lecture, c'est :",
+          "options": [
+            "Lire deux fois les messages avant de répondre",
+            "Entendre le contenu, et le message dessous : la musique plus le besoin, soudés en réflexe",
+            "Deviner les pensées de «p»",
+            "Analyser chaque phrase pendant des heures"
+          ],
+          "bonneReponse": 1,
+          "feedback": "rien de nouveau à acheter : la musique (niveau 1) et le besoin (niveau 3) étaient les deux moitiés. Le niveau 8 est la soudure. Tu reconnais le mécanisme du niveau 5 : l'expertise, c'est souvent des acquis qui fusionnent."
+        },
+        {
+          "id": "COM.8.S1.E3",
+          "type": "association",
+          "consigne": "Associe chaque phrase déguisée à son message probable.",
+          "gauche": [
+            "\"Tu rentres encore tard.\"",
+            "\"Fais comme tu veux.\"",
+            "\"Ok.\" (par message, avec le point)",
+            "\"C'est bon, laisse tomber.\""
+          ],
+          "droite": [
+            "\"tu me manques\"",
+            "\"j'aimerais compter dans cette décision\"",
+            "\"quelque chose coince et je ne le dis pas\"",
+            "\"je renonce à me faire comprendre, et ça me coûte\""
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "remarque le mot \"probable\" : la double lecture produit des hypothèses, jamais des certitudes. La différence entre les deux fait toute la session 5."
+        },
+        {
+          "id": "COM.8.S1.E4",
+          "type": "qcm",
+          "contexte": "Vous préparez le réveillon. Tu demandes à «p» ce qu'on fait pour le menu. Réponse, ton plat : \"Fais comme tu veux, de toute façon c'est toujours très bien.\"",
+          "question": "Ta double lecture la plus utile :",
+          "options": [
+            "Contenu validé : tu as carte blanche, dossier clos",
+            "La musique est plate et le \"de toute façon\" cloche : hypothèse d'un besoin de compter dans la décision, à vérifier en douceur",
+            "«p» est passif-agressif, tu le notes pour plus tard",
+            "Tu réponds \"super merci\" et tu passes à autre chose"
+          ],
+          "bonneReponse": 1,
+          "feedback": "a lit le texte et rate la chanson. c décode puis condamne : c'est un verdict, pas une hypothèse. b entend les deux pistes et prévoit de vérifier : \"tu es sûr que ça te va, ou tu aimerais qu'on le construise ensemble ?\" coûte 5 secondes et peut changer le réveillon."
+        },
+        {
+          "id": "COM.8.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Et toi ? Ta phrase-code, celle qui sort quand quelque chose de plus grand se cache dessous :",
+          "options": [
+            "\"C'est bon.\" ou \"Laisse tomber.\"",
+            "\"Fais comme tu veux.\"",
+            "\"Je suis ⟨fatiguée|fatigué⟩.\"",
+            "\"Non mais ça va, t'inquiète.\""
+          ],
+          "feedbacksParOption": [
+            "ta phrase-code ferme la porte en espérant qu'on la rouvre. Garde-la en tête : la session 5 t'apprendra à la traduire toi-même, et c'est l'un des gestes les plus puissants du programme.",
+            "ta phrase-code offre une liberté que tu ne veux pas vraiment donner. Notée : la session 5 la fera parler pour de vrai.",
+            "ta phrase-code est vraie et incomplète à la fois, c'est ce qui la rend indéchiffrable. Retiens-la : rendez-vous en session 5.",
+            "ta phrase-code rassure pour ne pas déranger. La session 5 lui donnera des sous-titres."
+          ],
+          "autre": {
+            "label": "Une autre phrase, ou plusieurs selon les jours",
+            "feedback": "chacun a son dialecte. Repère celle qui revient le plus quand quelque chose de plus grand se cache dessous : la session 5 t'apprendra à la traduire toi-même, et c'est l'un des gestes les plus puissants du programme."
+          },
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "COM.8.F1",
+        "texte": "Plus un message compte, plus il se déguise. La double lecture : le contenu, et le message dessous (musique plus besoin). Toujours en hypothèse, jamais en verdict."
+      },
+      "action": {
+        "declencheur": "aujourd'hui, la première phrase de «p» qui te semble plus grande que ses mots (un ton qui cloche, un \"de toute façon\", un silence après).",
+        "action": "fais la double lecture en silence, deux questions : qu'est-ce que la musique dit ? Quel besoin pourrait se cacher dessous ? Ne change rien à ta réponse aujourd'hui : tu entraînes le décodeur, pas encore la suite.",
+        "variante": "raconte à «p» l'idée des messages déguisés, et demandez-vous en riant : \"c'est quoi ta phrase-code, à toi ?\" Chacun ne révèle que la sienne. C'est souvent l'une des conversations préférées de tout le programme."
+      }
+    },
+    {
+      "numero": 2,
+      "titre": "l'émotion sous l'émotion",
+      "rappels": [
+        {
+          "id": "COM.8.S2.R1",
+          "type": "qcm",
+          "question": "Pourquoi les messages importants voyagent-ils déguisés ?",
+          "options": [
+            "Parce que l'importance fabrique le déguisement : plus l'enjeu est grand, plus on se protège",
+            "Par habitude culturelle",
+            "Parce que les mots manquent",
+            "Pour pimenter la relation"
+          ],
+          "bonneReponse": 0
+        },
+        {
+          "id": "COM.8.S2.R2",
+          "type": "qcm",
+          "question": "La double lecture produit :",
+          "options": [
+            "Des certitudes sur ce que pense «p»",
+            "Des hypothèses, à vérifier à voix haute",
+            "Des diagnostics",
+            "Des dossiers pour plus tard"
+          ],
+          "bonneReponse": 1
+        }
+      ],
+      "fiche": {
+        "titre": "la colère est un garde du corps",
+        "resume": "Il existe deux étages d'émotions. **L'émotion secondaire**, celle qui s'affiche : colère, agacement, froideur, sarcasme. Et **l'émotion primaire**, celle qui se cache dessous : peur, blessure, solitude, tristesse. **La colère est un garde du corps** : elle monte au front pour que la peur n'ait pas à se montrer. Conséquence pratique énorme : répondre à l'émotion affichée entretient la boucle, **répondre à l'émotion cachée dissout souvent la scène**, une peur reconnue n'a plus besoin de son garde du corps. Mais l'émotion primaire de «p», tu ne la connais pas, tu la supposes : la formule interdite est le verdict (\"tu dis ça parce que tu as peur\"), la formule experte est **l'hypothèse douce, vérifiée**. **Décoder pour soi, vérifier avec l'autre. Toujours dans cet ordre.**",
+        "contenu": "Sue Johnson, à partir de milliers de séances, distingue deux étages d'émotions. **L'émotion secondaire**, celle qui s'affiche : colère, agacement, froideur, sarcasme. Et **l'émotion primaire**, celle qui se cache dessous : peur, blessure, solitude, honte, tristesse. La secondaire protège la primaire, exactement comme le reproche protège le besoin. **La colère est un garde du corps** : elle monte au front pour que la peur n'ait pas à se montrer.\n\nConséquence pratique énorme : **répondre à l'émotion affichée entretient la boucle**. Tu te défends contre la colère, la colère se renforce, la peur en dessous n'est jamais rencontrée. **Répondre à l'émotion cachée, elle, dissout souvent la scène** : une peur reconnue n'a plus besoin de son garde du corps.\n\nMais attention, et c'est le garde-fou qui sépare l'expert de l'apprenti sorcier : l'émotion primaire de «p», **tu ne la connais pas, tu la supposes**. La formule interdite : \"tu dis ça parce que tu as peur\", un verdict, cousin de l'interprétation sauvage du niveau 2, qui déclenche exactement la défense qu'il prétend comprendre. La formule experte : **l'hypothèse douce, vérifiée**. \"J'ai l'impression qu'il y a de l'inquiétude là-dessous, je me trompe ?\" **Décoder pour soi, vérifier avec l'autre. Toujours dans cet ordre.**",
+        "source": "Source : Sue Johnson (Serre-moi fort, émotions primaires et secondaires)."
+      },
+      "exercices": [
+        {
+          "id": "COM.8.S2.E1",
+          "type": "qcm",
+          "question": "D'après Sue Johnson, la colère est le plus souvent :",
+          "options": [
+            "L'émotion la plus profonde qui existe",
+            "Une émotion secondaire : le garde du corps d'une émotion plus tendre (peur, blessure, solitude)",
+            "Un trait de caractère",
+            "Un choix délibéré"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le garde du corps est réel, la menace qu'il protège aussi. L'erreur classique est de se battre avec le garde du corps toute la soirée sans jamais rencontrer la personne qu'il protège."
+        },
+        {
+          "id": "COM.8.S2.E2",
+          "type": "association",
+          "consigne": "Associe chaque émotion affichée à sa primaire fréquente (fréquente, pas garantie).",
+          "gauche": [
+            "l'irritabilité de veille d'échéance",
+            "la froideur après une soirée où l'un s'est senti mis de côté",
+            "le sarcasme sur un sujet qui revient",
+            "l'agacement logistique en rafale"
+          ],
+          "droite": [
+            "la peur de ne pas être à la hauteur",
+            "la blessure de ne pas avoir compté",
+            "la lassitude de ne pas être entendu, teintée de tristesse",
+            "l'anxiété qui cherche du contrôle"
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "note bien la parenthèse : fréquente, pas garantie. Ce tableau donne des pistes d'hypothèses, jamais des réponses. La seule personne qui peut confirmer, c'est «p»."
+        },
+        {
+          "id": "COM.8.S2.E3",
+          "type": "qcm",
+          "contexte": "«p» a un entretien décisif demain. Ce soir, «p» est sec sur tout : le dîner, le bruit, la lumière.",
+          "question": "Ta lecture experte :",
+          "options": [
+            "«p» est désagréable, tu le seras aussi, égalité",
+            "Hypothèse : sous l'agacement, probablement la peur de demain. Tu réponds à la peur : \"gros enjeu demain, hein. Tu te sens comment, là, vraiment ?\"",
+            "Tu diagnostiques : \"tu es agressif parce que tu stresses, calme-toi.\"",
+            "Tu quittes la pièce pour la soirée"
+          ],
+          "bonneReponse": 1,
+          "feedback": "c a la bonne intuition et la pire exécution : le diagnostic déclenche la défense, et \"calme-toi\" n'a calmé personne dans l'histoire de l'humanité. b répond à la primaire en question ouverte : si l'hypothèse est bonne, le garde du corps rentre au vestiaire ; si elle est fausse, «p» corrige, et tu as quand même ouvert une porte."
+        },
+        {
+          "id": "COM.8.S2.E4",
+          "type": "qcm_multi",
+          "contexte": "L'anniversaire du décès d'un proche de «p» approche. Depuis quelques jours, «p» est distant, répond court, s'isole.",
+          "question": "Deux réponses valables se cachent dans la liste. Lesquelles ?",
+          "options": [
+            "\"Bon, tu comptes faire la tête encore longtemps ?\"",
+            "\"Je sais que la date approche. Je suis là, à ta façon à toi : parler, ou juste être ensemble.\"",
+            "Respecter le silence tout en restant présent : un thé posé à côté, une main sur l'épaule, sans exiger de mots",
+            "Faire comme si de rien n'était pour ne pas raviver"
+          ],
+          "bonnesReponses": [1, 2],
+          "feedback": "la primaire ici est un chagrin, et le retrait est sa protection. b la reconnaît avec des mots et laisse le choix du canal, c la reconnaît sans mots du tout : les deux répondent à l'émotion cachée. a se bat avec le garde du corps, d confond respecter et abandonner. Et remarque : c'est le premier exercice du programme à deux bonnes réponses assumées. Bienvenue au niveau expert : le réel a rarement une seule bonne réponse."
+        },
+        {
+          "id": "COM.8.S2.E5",
+          "type": "vrai_faux",
+          "affirmation": "Si mon hypothèse sur l'émotion primaire de «p» est juste, je n'ai pas besoin de la vérifier à voix haute.",
+          "bonneReponse": false,
+          "feedback": "même juste, une hypothèse non vérifiée reste une lecture dans le dos de «p». La vérification n'est pas une précaution, c'est le geste qui transforme le décodage en rencontre : \"je te vois, dis-moi si je vois juste.\""
+        }
+      ],
+      "memo": {
+        "id": "COM.8.F2",
+        "texte": "La colère et la froideur sont des gardes du corps : cherche la peur, la blessure ou la tristesse dessous. En hypothèse douce, vérifiée à voix haute. Jamais en diagnostic."
+      },
+      "action": {
+        "declencheur": "la prochaine émotion dure qui s'affichera aujourd'hui, chez «p» ou chez toi (agacement, froideur, sarcasme).",
+        "action": "formule intérieurement une hypothèse d'émotion primaire. Si le moment s'y prête et que c'est «p», vérifie en douceur : \"j'ai l'impression qu'il y a autre chose là-dessous, je me trompe ?\" Si c'est toi, nomme ta primaire pour toi-même : c'est le même muscle.",
+        "variante": "ce soir, raconte à «p» l'idée du garde du corps. C'est un concept qui change la lecture des disputes dans les deux sens, et qui donne au couple un mot de plus dans sa langue commune."
+      }
+    },
+    {
+      "numero": 3,
+      "titre": "les questions d'amour mal posées",
+      "rappels": [
+        {
+          "id": "COM.8.S3.R1",
+          "type": "qcm",
+          "question": "D'après Sue Johnson, la colère est le plus souvent :",
+          "options": [
+            "L'émotion la plus profonde",
+            "Le garde du corps d'une émotion plus tendre",
+            "Un défaut d'éducation",
+            "Une stratégie consciente"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.8.S3.R2",
+          "type": "qcm",
+          "question": "La formule experte face à une émotion primaire supposée chez «p» :",
+          "options": [
+            "\"Tu dis ça parce que tu as peur.\"",
+            "Une hypothèse douce, vérifiée : \"j'ai l'impression qu'il y a autre chose là-dessous, je me trompe ?\"",
+            "Garder l'analyse pour soi définitivement",
+            "L'écrire dans un message détaillé"
+          ],
+          "bonneReponse": 1
+        }
+      ],
+      "fiche": {
+        "titre": "derrière les comportements agaçants, une question",
+        "resume": "Beaucoup des comportements les plus agaçants d'un couple sont en réalité des **protestations d'attachement** : des questions d'amour mal posées, \"es-tu là pour moi ? est-ce que je compte encore ?\". La rafale de messages quand tu ne réponds pas, les reproches répétés sur tes absences, la bouderie à ton retour de soirée. Le fond de ces comportements n'est pas le contrôle : c'est **la vérification du lien**, dans sa version la plus maladroite. La bascule experte : **répondre à la question, pas au comportement**. Dix justifications enveniment ; un \"hé. Je suis là, et tu comptes\" désarme : **on ne peut pas gagner contre une protestation d'attachement**, donne la réponse et le combat n'a plus de raison d'être. Limite honnête : certains comportements ne sont pas des protestations mais **du contrôle** (surveillance, restrictions, isolement), autre sujet, autre réponse, et un signal sérieux si c'est le quotidien.",
+        "contenu": "Sue Johnson a donné un nom à un phénomène que tous les couples vivent sans le voir : **la protestation d'attachement**. Beaucoup des comportements les plus agaçants d'un couple sont en réalité **des questions d'amour mal posées** : \"es-tu là pour moi ? est-ce que je compte encore ?\". La rafale de messages quand tu ne réponds pas. Les reproches répétés sur tes absences. La bouderie à ton retour de soirée, alors même que «p» t'avait dit d'y aller. Le fond de ces comportements n'est pas le contrôle : c'est **la vérification du lien**, dans sa version la plus maladroite.\n\nLa bascule experte : **répondre à la question, pas au comportement**. Dix justifications sur ton retard enveniment ; un \"hé. Je suis là, et tu comptes\" désarme. **On ne peut pas gagner contre une protestation d'attachement**, parce que la personne ne se bat pas pour avoir raison : elle vérifie qu'elle est aimée. Donne la réponse, et le combat n'a plus de raison d'être.\n\nDeux limites honnêtes. Un : la mécanique complète de ces cycles (qui poursuit, qui se retire, et pourquoi) est le cœur de la dimension Attachement et sécurité, niveaux 2 et 4 : ici, tu apprends la lecture en conversation, là-bas tu apprendras le moteur. Deux : **certains comportements ne sont pas des protestations mais du contrôle** (surveillance, restrictions, isolement). La dimension Confiance et soutien y consacre un niveau, et si tu vis ça au quotidien, c'est un signal qui mérite l'avis d'un professionnel.",
+        "source": "Source : Sue Johnson (la protestation d'attachement, Serre-moi fort)."
+      },
+      "exercices": [
+        {
+          "id": "COM.8.S3.E1",
+          "type": "qcm",
+          "question": "Une protestation d'attachement, c'est :",
+          "options": [
+            "Une manipulation consciente",
+            "Une question d'amour mal posée : \"es-tu là pour moi ?\" déguisée en comportement agaçant",
+            "Un trouble à faire soigner",
+            "Un caprice"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le déguisement est si bon que même la personne qui proteste ne voit souvent pas sa propre question. C'est toi, avec ton décodeur, qui peux la voir en premier, et y répondre."
+        },
+        {
+          "id": "COM.8.S3.E2",
+          "type": "association",
+          "consigne": "Associe chaque comportement à la question qu'il pose probablement.",
+          "gauche": [
+            "la rafale de messages quand tu ne réponds pas depuis 3 heures",
+            "les reproches répétés sur tes sessions de sport du samedi matin",
+            "la bouderie à ton retour, alors que «p» t'avait dit \"vas-y, amuse-toi\"",
+            "la multiplication de questions logistiques la veille de votre déménagement"
+          ],
+          "droite": [
+            "\"tu es où pour moi, là ?\"",
+            "\"est-ce que je passe après tout le reste ?\"",
+            "\"est-ce que tu m'as ⟨choisie|choisi⟩ quand même, même en y allant ?\"",
+            "\"on tient le choc ensemble, hein ?\""
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "quatre comportements pénibles, quatre questions touchantes. La traduction ne rend pas les comportements agréables : elle rend ta réponse efficace. Et \"probablement\" reste le mot-clé : chaque hypothèse se vérifie."
+        },
+        {
+          "id": "COM.8.S3.E3",
+          "type": "qcm",
+          "contexte": "Tu rentres d'une soirée que «p» t'avait ⟨encouragée|encouragé⟩ à faire (\"vas-y, profite\"). Accueil : silence et monosyllabes.",
+          "question": "La bascule experte :",
+          "options": [
+            "\"Tu m'avais dit d'y aller ! Fallait le dire si ça te dérangeait.\"",
+            "Répondre à la question sous le comportement : t'approcher, un vrai contact, \"je suis là. Raconte-moi ta soirée à toi, et je te raconte la mienne.\"",
+            "Bouder aussi, par équité",
+            "Lister les fois où «p» est sorti sans que tu boudes"
+          ],
+          "bonneReponse": 1,
+          "feedback": "a gagne le débat et perd la soirée : la logique est de ton côté, mais personne ne protestait pour de la logique. b donne la réponse (\"je suis là, tu comptes\") sans plaider : la protestation, une fois entendue, n'a plus de travail. Et si le comportement se répète souvent, le sujet a désormais une maison : l'état des lieux."
+        },
+        {
+          "id": "COM.8.S3.E4",
+          "type": "vrai_faux",
+          "affirmation": "Répondre à la question d'attachement ('je suis là, tu comptes'), c'est céder et encourager le comportement pénible.",
+          "bonneReponse": false,
+          "feedback": "c'est l'inverse, et c'est contre-intuitif : le comportement pénible est le symptôme d'une question sans réponse. Répondre à la question assèche le symptôme. Ce qui l'encourage, c'est le combat : chaque justification prouve à la protestation qu'elle doit crier plus fort."
+        },
+        {
+          "id": "COM.8.S3.E5",
+          "type": "qcm",
+          "question": "La limite honnête de cette lecture :",
+          "options": [
+            "Elle ne s'applique qu'aux femmes",
+            "Certains comportements ne sont pas des protestations mais du contrôle (surveillance, restrictions) : autre sujet, autre réponse, et un signal sérieux si c'est le quotidien",
+            "Elle ne marche qu'au début d'une relation",
+            "Il n'y a pas de limite"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le décodeur expert connaît sa zone de validité. La protestation vérifie le lien, le contrôle veut le posséder. Le premier se répare par la réponse d'amour, le second se traite avec des limites, et souvent avec de l'aide extérieure."
+        }
+      ],
+      "memo": {
+        "id": "COM.8.F3",
+        "texte": "Beaucoup de comportements agaçants sont des questions d'amour mal posées : \"es-tu là pour moi ?\". Réponds à la question, pas au comportement : on ne gagne pas contre une protestation, on la rassure."
+      },
+      "action": {
+        "declencheur": "le prochain comportement de «p» qui t'agace de façon récurrente (relances, remarques, bouderie légère).",
+        "action": "teste la lecture protestation une seule fois : réponds à la question supposée (\"je suis là\", \"tu comptes\", ou un geste qui le dit) au lieu de répondre au comportement. Puis observe ce que ça change, sans commentaire.",
+        "variante": "dans un moment léger, partagez chacun une de vos protestations favorites, en n'exposant que la sienne propre : \"moi, quand je t'envoie 4 messages d'affilée, en vrai je demande...\". Règle d'or de la maison : on ne diagnostique jamais celle de l'autre."
+      }
+    },
+    {
+      "numero": 4,
+      "titre": "monter d'un étage",
+      "rappels": [
+        {
+          "id": "COM.8.S4.R1",
+          "type": "qcm",
+          "question": "Une protestation d'attachement se désarme :",
+          "options": [
+            "En gagnant le débat point par point",
+            "En répondant à la question dessous (\"je suis là, tu comptes\"), pas au comportement",
+            "En l'ignorant fermement",
+            "En protestant plus fort"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.8.S4.R2",
+          "type": "vrai_faux",
+          "affirmation": "Certains comportements ne sont pas des protestations mais du contrôle, et ce n'est pas la même réponse.",
+          "bonneReponse": true
+        }
+      ],
+      "fiche": {
+        "titre": "une conversation bloquée ne se débloque jamais à son propre niveau",
+        "resume": "**La méta-communication**, c'est communiquer sur la communication : arrêter de parler du sujet pour parler de la conversation elle-même. Le théorème tient en une phrase : **une conversation qui tourne en rond ne se débloque presque jamais à son propre niveau**, il faut monter d'un étage. Trois gestes : **nommer le pattern** en caméra (\"c'est la troisième fois que cette conversation se termine au même endroit\"), **la question de décodage** (\"qu'est-ce que tu voudrais que je comprenne, là, vraiment ?\"), et **l'hypothèse de vrai sujet** (\"j'ai l'impression que le vrai sujet est ailleurs. Je me trompe ?\"). Trois garde-fous : **pas de méta en submersion** (le kit du niveau 6 passe d'abord), la méta parle **en \"nous\", jamais en \"tu\"**, et la méta n'est pas de la psychologie de comptoir : \"tu projettes\", c'est **un cavalier avec un divan**.",
+        "contenu": "Watzlawick appelle **méta-communication** le fait de communiquer sur la communication : arrêter de parler du sujet pour parler de la conversation elle-même. C'est l'outil expert par excellence, et son théorème tient en une phrase : **une conversation qui tourne en rond ne se débloque presque jamais à son propre niveau**. Continuer à argumenter sur la vaisselle quand le vrai sujet est ailleurs, c'est pédaler dans une côte en regardant sa roue. **Il faut monter d'un étage.**\n\nTrois gestes de méta-communication. **Nommer le pattern**, en caméra du niveau 3 : \"c'est la troisième fois que cette conversation se termine au même endroit. Il se passe quoi, à ton avis ?\". **La question de décodage**, offerte à «p» : \"qu'est-ce que tu voudrais que je comprenne, là, vraiment ?\". Et **l'hypothèse de vrai sujet** : \"j'ai l'impression qu'on parle du planning, mais que le vrai sujet est ailleurs. Je me trompe ?\".\n\nTrois garde-fous, parce que la méta est puissante et donc dangereuse. **Pas de méta en submersion** : un cerveau inondé ne monte aucun étage, le kit du niveau 6 passe d'abord. La méta parle **en \"nous\", jamais en \"tu\"** : \"on tourne en rond\" ouvre, \"tu tournes en rond\" accuse. Et la méta n'est pas de la psychologie de comptoir : \"tu projettes\", \"c'est ton enfance qui parle\", c'est **du mépris déguisé en profondeur, un cavalier avec un divan**.",
+        "source": "Source : Watzlawick (la méta-communication, Une logique de la communication)."
+      },
+      "exercices": [
+        {
+          "id": "COM.8.S4.E1",
+          "type": "qcm",
+          "question": "La méta-communication, c'est :",
+          "options": [
+            "Communiquer par messages uniquement",
+            "Parler de la conversation elle-même au lieu de continuer le sujet : monter d'un étage",
+            "Parler plus fort",
+            "Résumer la conversation à la fin"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le théorème à retenir : une conversation bloquée ne se débloque presque jamais à son propre niveau. Quand tu pédales dans le vide, le problème n'est plus le sujet, c'est la conversation : c'est donc d'elle qu'il faut parler."
+        },
+        {
+          "id": "COM.8.S4.E2",
+          "type": "qcm",
+          "contexte": "Chaque dimanche soir, la même tension monte chez vous, sans sujet précis : petites piques, agacement flottant, soirée gâchée une semaine sur deux.",
+          "question": "Le geste méta :",
+          "options": [
+            "Dimanche prochain, être plus gentil et espérer",
+            "Un soir calme de semaine : \"j'ai remarqué un truc : nos dimanches soirs se tendent presque à chaque fois, sans vrai sujet. Tu le sens aussi ? C'est quoi, à ton avis ?\"",
+            "Éviter de se croiser le dimanche soir",
+            "Accuser : \"tu es imbuvable le dimanche.\""
+          ],
+          "bonneReponse": 1,
+          "feedback": "b nomme le pattern en caméra, en \"nous\", au bon moment (pas dimanche soir en pleine tension). Le simple fait de nommer un pattern le fait souvent dégonfler : un phénomène observé à deux cesse d'être une fatalité subie. Et si une cause apparaît (l'angoisse du lundi, le stock de la semaine), elle a une maison : l'état des lieux."
+        },
+        {
+          "id": "COM.8.S4.E3",
+          "type": "tri",
+          "consigne": "Classe chaque phrase : méta-communication saine ou fausse méta (cavalier déguisé).",
+          "categories": ["méta saine", "fausse méta (cavalier déguisé)"],
+          "items": [
+            {
+              "texte": "\"On dirait qu'on refait la même boucle, on monte d'un étage ?\"",
+              "categorie": 0
+            },
+            { "texte": "\"Tu projettes, c'est ton passé qui parle.\"", "categorie": 1 },
+            {
+              "texte": "\"Qu'est-ce que tu voudrais que je comprenne, là, vraiment ?\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"Je vais t'expliquer pourquoi tu réagis comme ça.\"",
+              "categorie": 1
+            },
+            {
+              "texte": "\"J'ai l'impression que le vrai sujet est ailleurs, je me trompe ?\"",
+              "categorie": 0
+            },
+            { "texte": "\"C'est ton ego qui parle, pas toi.\"", "categorie": 1 }
+          ],
+          "feedback": "le test infaillible : la vraie méta parle de la conversation en \"nous\" et se termine en question ouverte. La fausse méta parle de la psychologie de «p» en verdict : c'est le mépris du niveau 4 en blouse blanche."
+        },
+        {
+          "id": "COM.8.S4.E4",
+          "type": "qcm",
+          "question": "Le moment où la méta-communication ne fonctionne pas :",
+          "options": [
+            "Le matin",
+            "En pleine submersion : un cerveau inondé ne monte aucun étage, le kit du niveau 6 passe d'abord",
+            "Le weekend",
+            "Après un compliment"
+          ],
+          "bonneReponse": 1,
+          "feedback": "ordre des outils sous tension : signal corporel, pause annoncée, retour, et alors seulement la méta. Monter d'un étage exige un rez-de-chaussée stable."
+        },
+        {
+          "id": "COM.8.S4.E5",
+          "type": "qcm",
+          "contexte": "En plein désaccord sur l'organisation, «p» te lance : \"De toute façon, on n'arrive plus à se parler.\"",
+          "question": "C'est une phrase méta. Ta meilleure réponse :",
+          "options": [
+            "\"Mais si, on se parle, la preuve.\"",
+            "La prendre comme une porte : \"tu as peut-être raison. On la refait autrement ? Toi d'abord, je t'écoute pour de vrai.\"",
+            "\"À qui la faute ?\"",
+            "L'ignorer et revenir au planning"
+          ],
+          "bonneReponse": 1,
+          "feedback": "quand c'est «p» qui monte d'un étage, même maladroitement, c'est une perche méta : la refuser (a, d) ou la retourner (c) ferme l'étage pour longtemps. b l'attrape et y répond avec les outils du niveau 2 : tu reconnais l'art de recevoir, appris au niveau 6 avec les réparations. Même règle, étage supérieur."
+        }
+      ],
+      "memo": {
+        "id": "COM.8.F4",
+        "texte": "Une conversation bloquée ne se débloque jamais à son propre niveau : monte d'un étage. En \"nous\", en question ouverte, jamais en submersion, et jamais en psychologue de comptoir."
+      },
+      "action": {
+        "declencheur": "cette semaine, la première conversation avec «p» qui tourne en rond (deuxième tour du même argument, chacun répète plus fort).",
+        "action": "monte d'un étage, une fois : nomme le pattern en caméra et en \"nous\" (\"on refait la boucle, là, non ?\"), puis pose la question de décodage : \"qu'est-ce que tu voudrais que je comprenne, vraiment ?\". Puis écoute avec la boucle du niveau 2.",
+        "variante": "à inscrire à votre état des lieux : le point méta du mois. Une fois par mois, 5 minutes sur \"comment on s'est parlé ces temps-ci\", jamais sur les sujets eux-mêmes. C'est l'entretien de la machine, pas des trajets."
+      }
+    },
+    {
+      "numero": 5,
+      "titre": "le décodeur complet, et ses limites",
+      "rappels": [
+        {
+          "id": "COM.8.S5.R1",
+          "type": "qcm",
+          "question": "Le théorème de la méta-communication :",
+          "options": [
+            "Toute conversation finit par se débloquer seule",
+            "Une conversation bloquée ne se débloque presque jamais à son propre niveau : il faut monter d'un étage",
+            "Il faut parler plus lentement",
+            "Le silence règle tout"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.8.S5.R2",
+          "type": "qcm",
+          "question": "La fausse méta (\"tu projettes\", \"c'est ton ego qui parle\") est en réalité :",
+          "options": [
+            "De la psychologie avancée",
+            "Du mépris déguisé en profondeur : un cavalier avec un divan",
+            "Une technique de thérapeute",
+            "Inoffensive"
+          ],
+          "bonneReponse": 1
+        }
+      ],
+      "fiche": {
+        "titre": "l'expert décode moins, mais vérifie toujours",
+        "resume": "Le décodeur complet, en quatre temps : **la musique** (qu'est-ce que le ton et le moment racontent ?), **l'émotion** (quelle primaire possible sous la secondaire affichée ?), **la question** (quel besoin ou quelle vérification de lien ?), et le temps qui change tout : **vérifier à voix haute, en hypothèse douce**. Puis les limites, parce que c'est elles qui font l'expert. **Le sur-décodage** : tout n'est pas un message caché, chercher un sous-texte partout épuise, rend paranoïaque, et transforme la vie de couple en salle d'interrogatoire feutrée. **Parfois, un chat est un chat.** **L'illusion du décodeur** : à force de bien lire, on se croit infaillible et on cesse de vérifier, l'illusion de transparence retournée comme un gant. D'où la devise du niveau : **l'expert décode moins souvent, mais vérifie toujours**.",
+        "contenu": "Assemble ton décodeur. Face à un message qui semble plus grand que ses mots, quatre temps. Un : **la musique**, qu'est-ce que le ton et le moment racontent ? Deux : **l'émotion**, quelle primaire possible sous la secondaire affichée ? Trois : **la question**, quel besoin ou quelle vérification de lien pourrait se cacher là ? Quatre, le temps qui change tout : **vérifier à voix haute, en hypothèse douce**. \"J'ai l'impression que... je me trompe ?\"\n\nEt maintenant, les limites, parce que c'est elles qui font l'expert. Première limite : **le sur-décodage**. Tout n'est pas un message caché. \"Grosse fatigue, je vais me coucher\" veut très souvent dire exactement ça. Chercher un sous-texte partout épuise, rend paranoïaque, et transforme la vie de couple en salle d'interrogatoire feutrée. **Parfois, un chat est un chat.**\n\nDeuxième limite : **l'illusion du décodeur**. À force de bien lire, on se croit infaillible, et on cesse de vérifier. C'est l'illusion de transparence du niveau 1, retournée comme un gant : croire que le monde intérieur de «p» t'est visible est exactement aussi faux que croire que le tien est visible. **La vérification n'est pas une étape pour débutant qu'on abandonne en progressant : c'est la signature permanente de l'expert.**\n\nD'où la devise du niveau : **l'expert décode moins souvent, mais vérifie toujours**. Prochaine étape, la dernière ligne droite avant le sommet : **il existe des désaccords qui ne se résoudront jamais, et les couples heureux en sont pleins**. Apprendre à leur parler, c'est le niveau 9.",
+        "source": "Sources : synthèse Johnson, Watzlawick, Rosenberg, avec Gilovich (illusion de transparence) en miroir."
+      },
+      "exercices": [
+        {
+          "id": "COM.8.S5.E1",
+          "type": "remise_en_ordre",
+          "consigne": "Remets les 4 temps du décodeur dans l'ordre.",
+          "items": [
+            "vérifier à voix haute en hypothèse douce",
+            "la musique (ton, moment)",
+            "la question de lien ou le besoin possible",
+            "l'émotion primaire possible sous l'affichée"
+          ],
+          "ordreCorrect": [1, 3, 2, 0],
+          "feedback": "trois lectures silencieuses, une parole. Remarque la proportion : le décodage expert est un travail intérieur discret qui ne produit qu'une seule phrase, et c'est une question."
+        },
+        {
+          "id": "COM.8.S5.E2",
+          "type": "qcm",
+          "contexte": "Mardi soir ordinaire. «p» bâille : \"Grosse fatigue, je vais me coucher.\"",
+          "question": "Ton décodeur expert dit :",
+          "options": [
+            "Musique plate plus retrait précoce : hypothèse d'évitement, tu lances une vérification approfondie",
+            "Rien à décoder : «p» a sommeil, un chat est un chat, bonne nuit et un bisou",
+            "Tu notes l'heure du coucher dans un coin de ta tête pour repérer un éventuel pattern",
+            "Tu proposes une conversation méta sur vos soirées"
+          ],
+          "bonneReponse": 1,
+          "feedback": "voici le piège de l'excès du niveau : a et d appliquent brillamment les outils au mauvais endroit, et c transforme ton couple en dossier de surveillance. Le contexte décide : un mardi banal, sans musique qui cloche, sans pattern, la fatigue est de la fatigue. Sur-décoder use la confiance aussi sûrement que sous-écouter."
+        },
+        {
+          "id": "COM.8.S5.E3",
+          "type": "qcm",
+          "question": "L'illusion du décodeur, c'est :",
+          "options": [
+            "Croire que décoder est impossible",
+            "À force de bien lire, se croire infaillible et cesser de vérifier : l'illusion de transparence retournée",
+            "Décoder trop lentement",
+            "Un problème de débutant uniquement"
+          ],
+          "bonneReponse": 1,
+          "feedback": "c'est le seul piège qui grandit avec la compétence. Plus ton décodeur devient bon, plus la tentation de sauter la vérification augmente, et plus l'erreur, quand elle arrive, fait de dégâts. La vérification est la signature de l'expert, pas sa béquille."
+        },
+        {
+          "id": "COM.8.S5.E4",
+          "type": "qcm",
+          "contexte": "Mardi soir banal, «p» lâche soudain, mi-figue mi-raisin : \"De toute façon, on ne part jamais nulle part, nous.\"",
+          "question": "Déroule le décodeur. La meilleure séquence :",
+          "options": [
+            "\"C'est faux, on est partis en mai. Tu exagères toujours.\"",
+            "Musique : une pointe sous la blague. Primaire possible : une lassitude, un besoin de nouveauté ou de projet à deux. Vérification : \"dit comme ça, en rigolant à moitié... il y a une vraie envie là-dessous, non ? Raconte.\"",
+            "\"Ok, je réserve un truc demain.\" (dossier réglé)",
+            "\"Qu'est-ce que tu veux dire exactement ? Sois précis.\""
+          ],
+          "bonneReponse": 1,
+          "feedback": "a répond au contenu et dégaine un contre-exemple, tu connais ce piège depuis le niveau 3, mais dans l'autre sens. c saute à la solution sans avoir rencontré le besoin : il se peut que l'envie soit de rêver ensemble, pas de réserver. d interroge comme un commissariat. b déroule les 4 temps et finit par une porte ouverte : c'est exactement ça, co-créer une conversation."
+        },
+        {
+          "id": "COM.8.S5.E5",
+          "type": "association",
+          "consigne": "Associe chaque session à sa question réflexe.",
+          "gauche": [
+            "les messages déguisés",
+            "l'émotion sous l'émotion",
+            "les protestations d'attachement",
+            "la méta-communication",
+            "les limites du décodeur"
+          ],
+          "droite": [
+            "\"qu'est-ce qui se dit dessous ?\"",
+            "\"quelle primaire sous l'affichée ?\"",
+            "\"quelle question d'amour est mal posée, là ?\"",
+            "\"on monte d'un étage ?\"",
+            "\"chat ou message ? et ai-je vérifié ?\""
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3], [4, 4]],
+          "feedback": "cinq questions réflexes de plus, et pas n'importe lesquelles : celles-là, la plupart des couples ne les découvrent qu'en thérapie, quand ils les découvrent. Tu les as en poche. Il reste deux niveaux avant le sommet de la dimension."
+        }
+      ],
+      "memo": {
+        "id": "COM.8.F5",
+        "texte": "Le décodeur : musique, primaire possible, question de lien, puis vérification à voix haute. Tout n'est pas un message (parfois un chat est un chat), et l'expert décode moins souvent, mais vérifie toujours."
+      },
+      "action": {
+        "declencheur": "cette semaine, un moment calme et complice avec «p».",
+        "action": "traduis ta propre phrase-code, celle de la session 1, en direct et à voix haute : \"je viens de dire 'c'est bon'. En vrai, je crois que je dis...\". Une seule fois. Se décoder soi-même devant «p» est le geste le plus désarmant de tout le niveau : tu montres la machine au lieu de la subir.",
+        "variante": "l'échange de décodage vérifié. Chacun propose une hypothèse douce sur un message récent de l'autre (\"l'autre jour, quand tu as dit X, j'ai cru entendre Y, je me trompe ?\"), l'autre confirme ou corrige, et on s'arrête là. Pas de deuxième couche, pas de procès : deux hypothèses, deux vérifications, terminé."
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "COM.8.Q1",
+        "type": "qcm",
+        "question": "Pourquoi les messages les plus importants d'un couple voyagent-ils déguisés ?",
+        "options": [
+          "Par manque de temps",
+          "Parce que plus l'enjeu est grand, plus on se protège : l'importance fabrique le déguisement",
+          "Par tradition",
+          "Pour tester l'autre"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.8.Q2",
+        "type": "qcm",
+        "question": "La double lecture assemble :",
+        "options": [
+          "La grammaire et le vocabulaire",
+          "La musique (niveau 1) et le besoin sous le mot (niveau 3), en hypothèse à vérifier",
+          "Le passé et le présent",
+          "Les faits et les preuves"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.8.Q3",
+        "type": "qcm",
+        "question": "D'après Sue Johnson, la colère et la froideur sont le plus souvent :",
+        "options": [
+          "Les émotions les plus profondes",
+          "Des émotions secondaires : les gardes du corps d'une émotion plus tendre (peur, blessure, tristesse)",
+          "Des traits de personnalité",
+          "Des stratégies délibérées"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.8.Q4",
+        "type": "qcm",
+        "question": "Face à une émotion primaire supposée chez «p», la formule experte :",
+        "options": [
+          "\"Tu dis ça parce que tu as peur.\"",
+          "L'hypothèse douce vérifiée : \"j'ai l'impression qu'il y a autre chose là-dessous, je me trompe ?\"",
+          "Garder l'analyse pour soi pour toujours",
+          "Un message écrit détaillé"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.8.Q5",
+        "type": "qcm",
+        "question": "Une protestation d'attachement, c'est :",
+        "options": [
+          "Un caprice à ignorer",
+          "Une question d'amour mal posée (\"es-tu là pour moi ?\") : on y répond par la réponse (\"je suis là, tu comptes\"), pas par le débat",
+          "Une manipulation consciente",
+          "Un signe de rupture imminente"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.8.Q6",
+        "type": "qcm",
+        "question": "La méta-communication, c'est :",
+        "options": [
+          "Communiquer par écrans interposés",
+          "Parler de la conversation elle-même, en \"nous\" et en question ouverte : monter d'un étage",
+          "Analyser la psychologie de «p» à voix haute",
+          "Faire des résumés"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.8.Q7",
+        "type": "qcm",
+        "question": "Quand la méta-communication ne fonctionne-t-elle pas ?",
+        "options": [
+          "Le weekend",
+          "En pleine submersion : le kit du niveau 6 passe d'abord, la méta ensuite",
+          "Après un compliment",
+          "Le matin"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.8.Q8",
+        "type": "qcm",
+        "question": "Le sur-décodage :",
+        "options": [
+          "N'existe pas : tout est message",
+          "Épuise et rend paranoïaque : parfois un chat est un chat, et l'expert décode moins souvent mais vérifie toujours",
+          "Est la marque des vrais experts",
+          "Ne concerne que les débuts de relation"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.8.Q9",
+        "type": "qcm",
+        "question": "Les deux niveaux présents dans tout message :",
+        "options": [
+          "Le vrai et le faux",
+          "Le fond (l'information) et la musique (ce que le ton, le moment et le corps disent du lien)",
+          "L'oral et l'écrit",
+          "Le poli et le direct"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.8.Q10",
+        "type": "qcm",
+        "question": "D'après Rosenberg, un reproche est le plus souvent :",
+        "options": [
+          "Un trait de caractère",
+          "L'expression maladroite d'un besoin insatisfait",
+          "Une preuve d'incompatibilité",
+          "Un manque d'éducation"
+        ],
+        "bonneReponse": 1
+      }
+    ],
+    "messageValidation": "Niveau 8 validé : tu possèdes le décodeur, et surtout son mode d'emploi. Au niveau 9, la dernière ligne droite avant le sommet : il existe des désaccords qui ne se résoudront jamais, les couples heureux en sont pleins, et il y a une manière de leur parler. C'est le prochain chapitre.",
+    "messageEchec": "Pas encore, et c'est normal : ce niveau travaille des lectures fines, celles qu'on apprend d'habitude en thérapie. Tes 5 fiches mémo les résument toutes. Relis-les tranquillement, et retente quand tu veux."
+  },
+  "special": null
+}
