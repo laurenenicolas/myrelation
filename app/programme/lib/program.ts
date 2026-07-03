@@ -84,16 +84,27 @@ export function todaysFocusDimension(): DimensionKey {
 }
 
 /**
- * Pour un focus donné, propose la prochaine session non terminée.
+ * Pour un focus donné, propose la prochaine session non terminée,
+ * tous niveaux ready confondus, dans l'ordre. On ne saute jamais un
+ * niveau incomplet : la première session non finie du premier niveau
+ * incomplet est toujours la prochaine étape (progression séquentielle).
+ * Si tout le contenu disponible est fait, retombe sur la première
+ * session du premier niveau (mode "rejouer").
  */
 export function nextSessionFor(
   dim: DimensionKey,
   finishedIds: string[],
 ): { session: SessionData; level: LevelData } | null {
-  const lvl = firstReadyLevel(dim);
-  if (!lvl?.sessions) return null;
-  const next = lvl.sessions.find((s) => !finishedIds.includes(s.id));
-  if (next) return { session: next, level: lvl };
-  // Si toutes les sessions du premier niveau ready sont faites, retomber sur la 1ère
-  return { session: lvl.sessions[0], level: lvl };
+  const d = program[dim];
+  if (!d) return null;
+  for (const lvl of d.niveaux) {
+    if (!lvl.ready || !lvl.sessions) continue;
+    const next = lvl.sessions.find((s) => !finishedIds.includes(s.id));
+    if (next) return { session: next, level: lvl };
+    // niveau entièrement terminé → on regarde le suivant
+  }
+  // Tout le contenu disponible est fait : retomber sur la 1ère session
+  const first = firstReadyLevel(dim);
+  if (!first?.sessions?.length) return null;
+  return { session: first.sessions[0], level: first };
 }

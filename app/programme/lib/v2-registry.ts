@@ -1,6 +1,7 @@
 import type { LevelV2 } from './level-types';
 import type { DimensionKey, LevelData, SessionData } from './types';
 import communicationNiveau1 from '../content/communication/niveau-1.json';
+import communicationNiveau2 from '../content/communication/niveau-2.json';
 
 /**
  * Registre des niveaux disponibles au format v2 (contenu JSON).
@@ -13,6 +14,7 @@ import communicationNiveau1 from '../content/communication/niveau-1.json';
 const V2_LEVELS: Partial<Record<DimensionKey, Record<number, LevelV2>>> = {
   communication: {
     1: communicationNiveau1 as unknown as LevelV2,
+    2: communicationNiveau2 as unknown as LevelV2,
   },
 };
 

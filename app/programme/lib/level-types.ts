@@ -56,7 +56,10 @@ export type ExoQcmMulti = ExoBase & {
 export type ExoTri = ExoBase & {
   type: 'tri';
   consigne: string;
-  /** Exactement 2 libellés de catégories */
+  /**
+   * Libellés de catégories : 2 en général, 3 possibles (ex COM.2.S3.E1
+   * "ouverte, fermée ou déguisée"). Le rendu s'adapte au nombre.
+   */
   categories: string[];
   items: { texte: string; categorie: number }[];
   feedback?: string;

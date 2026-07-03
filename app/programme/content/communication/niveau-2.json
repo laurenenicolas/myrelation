@@ -1,0 +1,641 @@
+{
+  "id": "COM.2",
+  "dimension": "communication",
+  "niveau": 2,
+  "titre": "écouter pour comprendre",
+  "phase": "comprendre",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "le choix d'écouter",
+      "rappels": [
+        {
+          "id": "COM.2.S1.R1",
+          "type": "qcm",
+          "question": "Les deux niveaux présents dans tout message sont :",
+          "options": [
+            "Le fond et la musique",
+            "Le vrai et le faux",
+            "Le poli et l'impoli",
+            "Le court et le long"
+          ],
+          "bonneReponse": 0
+        },
+        {
+          "id": "COM.2.S1.R2",
+          "type": "qcm",
+          "question": "«p» te raconte un souci et tu réponds : \"Oh ça va, c'est pas si grave.\" Quel filtre vient de parler ?",
+          "options": ["Solution", "Comparaison", "Minimisation", "Jugement"],
+          "bonneReponse": 2
+        },
+        {
+          "id": "COM.2.S1.R3",
+          "type": "vrai_faux",
+          "affirmation": "Ce que je ressens fortement à l'intérieur est forcément visible pour «p».",
+          "bonneReponse": false,
+          "feedback": "c'est l'illusion de transparence. Dire remplace deviner, et ce niveau va te donner les outils du côté de celui qui écoute."
+        }
+      ],
+      "fiche": {
+        "titre": "écouter est une décision, pas un temps d'attente",
+        "contenu": "On croit que l'écoute commence avec les oreilles. Elle commence avant : par une décision. Gottman le formule en une règle simple observée chez les couples qui durent : **comprendre doit précéder le conseil**. Tant que l'autre ne se sent pas compris, tout le reste (avis, solutions, réponses) tombe à côté, même quand c'est pertinent.\n\nLe moyen le plus direct de bien écouter est souvent le plus désarmant : **demander ce que l'autre attend**. \"Tu veux qu'on cherche des solutions, ou tu as besoin que je t'écoute ?\" La question paraît étrange la première fois. Elle change tout : elle empêche ton filtre solution de saboter un moment où «p» voulait juste une oreille, et elle t'évite d'écouter en silence quand «p» attendait justement ton avis. C'est **du sur-mesure au lieu de la devinette**, et c'est exactement la réponse à la question laissée ouverte au niveau 1.\n\nRogers ajoute la boussole : l'écoute qui aide n'est pas celle où tu brilles, c'est celle après laquelle **l'autre se sent compris**. Cette semaine, chaque session ajoute une pièce de cette compétence. Aujourd'hui, la pièce numéro 1 : **décider, et si besoin demander**.",
+        "source": "Sources : Gottman (comprendre avant de conseiller, Les couples heureux ont leurs secrets), Rogers (écoute centrée sur la personne)."
+      },
+      "exercices": [
+        {
+          "id": "COM.2.S1.E1",
+          "type": "vrai_faux",
+          "affirmation": "Bien écouter, c'est surtout laisser l'autre finir ses phrases.",
+          "bonneReponse": false,
+          "feedback": "on peut se taire en préparant sa réplique, tu as vu ça au niveau 1. Le silence n'est pas l'écoute : l'écoute est une intention, le silence n'est que son emballage."
+        },
+        {
+          "id": "COM.2.S1.E2",
+          "type": "qcm",
+          "question": "D'après Gottman, avant de donner un conseil, il faut :",
+          "options": [
+            "Attendre le bon moment de la journée",
+            "Que l'autre se sente d'abord compris dans ce qu'il vit",
+            "Avoir vécu la même chose soi-même",
+            "Avoir raison sur le fond"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le meilleur conseil du monde glisse sur quelqu'un qui ne se sent pas entendu. L'ordre n'est pas un détail, c'est le mécanisme."
+        },
+        {
+          "id": "COM.2.S1.E3",
+          "type": "qcm",
+          "contexte": "«p» rentre et raconte une réunion pénible, la voix tendue. Tu ne sais pas si «p» attend des idées ou juste de vider son sac.",
+          "question": "La meilleure option :",
+          "options": [
+            "Proposer directement 3 solutions, c'est efficace",
+            "Demander : \"tu veux qu'on cherche quoi faire, ou d'abord que je t'écoute ?\"",
+            "Écouter en silence total et deviner",
+            "Détendre l'atmosphère en changeant de sujet"
+          ],
+          "bonneReponse": 1,
+          "feedback": "demander n'est pas un aveu d'incompétence, c'est du sur-mesure. Et deviner, c'est l'illusion de transparence jouée à l'envers : tu n'es pas plus télépathe que «p»."
+        },
+        {
+          "id": "COM.2.S1.E4",
+          "type": "tri",
+          "consigne": "Pour chaque situation, classe : \"écoute d'abord\" ou \"solution d'abord\".",
+          "categories": ["écoute d'abord", "solution d'abord"],
+          "items": [
+            {
+              "texte": "«p» raccroche après un appel difficile avec sa famille et a les larmes aux yeux",
+              "categorie": 0
+            },
+            { "texte": "«p» te demande \"tu ferais quoi à ma place ?\"", "categorie": 1 },
+            {
+              "texte": "«p» lâche \"journée de merde\" en enlevant ses chaussures",
+              "categorie": 0
+            },
+            {
+              "texte": "«p» te demande comment configurer le nouveau routeur",
+              "categorie": 1
+            }
+          ],
+          "feedback": "une demande explicite change la donne : y répondre n'est pas un filtre, c'est répondre. Dans tous les autres cas, le doute se règle en demandant."
+        },
+        {
+          "id": "COM.2.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Quand «p» te raconte un problème, ta tendance naturelle, honnêtement :",
+          "options": [
+            "Je passe en mode réparation immédiate",
+            "J'écoute, mais je décroche au bout d'une minute",
+            "J'écoute bien, mais je ne sais jamais quoi dire après",
+            "Je ramène à une histoire à moi"
+          ],
+          "feedbacksParOption": [
+            "ton filtre solution est ton point fort déguisé : l'envie d'aider est là, il ne manque que le timing. Ce niveau va te le donner.",
+            "décrocher n'est pas un crime, c'est souvent le signe qu'on écoute sans savoir quoi faire de ce qu'on entend. La boucle de ce niveau va te donner quoi en faire.",
+            "bonne nouvelle : la session 4 va te donner des phrases exactes. Spoiler : il en faut moins que tu ne crois.",
+            "le \"moi aussi\" cherche à créer du lien, tu l'as vu au niveau 1. Ce niveau t'apprend à le garder pour plus tard dans la conversation, là où il fait vraiment du lien."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "COM.2.F1",
+        "texte": "Écouter est une décision. Dans le doute, demande : \"des solutions, ou juste une oreille ?\" Comprendre passe avant conseiller, toujours dans cet ordre."
+      },
+      "action": {
+        "declencheur": "aujourd'hui, quand quelqu'un (idéalement «p») commencera à te raconter quelque chose de chargé.",
+        "action": "pose la question une fois, avec tes mots : \"tu veux des idées, ou juste que je t'écoute ?\" Puis respecte la réponse, même si elle contrarie ton filtre.",
+        "variante": "raconte à «p» que tu as appris cette question, et proposez qu'elle devienne un code entre vous, utilisable dans les deux sens."
+      }
+    },
+    {
+      "numero": 2,
+      "titre": "reformuler sans faire le perroquet",
+      "rappels": [
+        {
+          "id": "COM.2.S2.R1",
+          "type": "qcm",
+          "question": "D'après Gottman, qu'est-ce qui doit précéder le conseil ?",
+          "options": ["L'humour", "La compréhension", "Le compromis", "Le silence"],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.2.S2.R2",
+          "type": "vrai_faux",
+          "affirmation": "Quand «p» demande explicitement une solution, en proposer une n'est pas un filtre.",
+          "bonneReponse": true,
+          "feedback": "le filtre, c'est la solution non demandée. Répondre à une demande, c'est juste répondre."
+        }
+      ],
+      "fiche": {
+        "titre": "reformuler, l'outil le plus rentable de l'écoute",
+        "contenu": "Reformuler, c'est **redire avec tes mots l'essentiel** de ce que tu as compris, **puis vérifier**. Rogers et Farson en ont fait le cœur de l'écoute active, et il y a une raison : c'est le seul outil qui fait deux choses à la fois. Il montre à l'autre qu'il a été entendu, et il tue les malentendus à la naissance, avant qu'ils n'explosent trois jours plus tard (souviens-toi de l'illusion de transparence).\n\nDeux erreurs classiques. **Le perroquet** : répéter mot pour mot, ce qui sonne mécanique et un peu inquiétant. **L'interprétation sauvage** : réécrire le vécu de l'autre (\"en fait, tu cherches le conflit\"), ce qui n'est plus de l'écoute mais un diagnostic. La bonne reformulation est **courte, dans tes mots, centrée sur l'essentiel** (souvent l'émotion plus le point clé), et se termine par une vérification : **\"c'est ça ?\"**.\n\nDernier bénéfice, non négligeable : pendant que ta bouche reformule, **elle ne peut pas filtrer**. La reformulation occupe physiquement la place du conseil précipité.",
+        "source": "Source : Rogers et Farson, Active Listening (1957)."
+      },
+      "exercices": [
+        {
+          "id": "COM.2.S2.E1",
+          "type": "qcm",
+          "question": "Une bonne reformulation, c'est :",
+          "options": [
+            "Répéter mot pour mot",
+            "Redire l'essentiel avec ses propres mots, puis vérifier",
+            "Expliquer à l'autre ce qu'il ressent vraiment",
+            "Résumer en donnant son avis"
+          ],
+          "bonneReponse": 1,
+          "feedback": "tes mots, l'essentiel, une vérification. Trois ingrédients, pas un de plus."
+        },
+        {
+          "id": "COM.2.S2.E2",
+          "type": "association",
+          "contexte": "«p» dit : \"Je n'en peux plus de ma sœur. Elle appelle uniquement quand elle a besoin de quelque chose.\"",
+          "consigne": "Associe chaque réponse à son étiquette.",
+          "gauche": [
+            "\"Tu n'en peux plus de ta sœur, elle appelle uniquement quand elle a besoin de quelque chose.\"",
+            "\"En fait, tu cherches le conflit avec elle.\"",
+            "\"Tu as l'impression de compter seulement quand elle a besoin de toi, c'est ça ?\"",
+            "\"Réponds plus, c'est réglé.\""
+          ],
+          "droite": ["perroquet", "interprétation sauvage", "reformulation juste", "filtre solution"],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "la reformulation juste a trouvé l'essentiel : le sentiment de ne compter que par utilité. C'est ça, écouter en dessous des mots."
+        },
+        {
+          "id": "COM.2.S2.E3",
+          "type": "qcm",
+          "contexte": "Tu reformules, et «p» répond : \"Non, c'est pas ça du tout.\"",
+          "question": "Que fais-tu ?",
+          "options": [
+            "Tu te justifies : \"c'est pourtant ce que tu as dit\"",
+            "Tu accueilles : \"ok, dis-m'en plus, j'ai envie de comprendre\"",
+            "Tu abandonnes la conversation",
+            "Tu répètes la même reformulation, plus lentement"
+          ],
+          "bonneReponse": 1,
+          "feedback": "une reformulation corrigée est une réussite d'écoute, pas un échec : un malentendu vient de mourir sous tes yeux au lieu de vivre sa vie dans l'ombre. C'est exactement pour ça qu'on vérifie."
+        },
+        {
+          "id": "COM.2.S2.E4",
+          "type": "vrai_faux",
+          "affirmation": "Une reformulation doit surtout reprendre les faits précis : les dates, les noms, les détails.",
+          "bonneReponse": false,
+          "feedback": "l'essentiel est rarement dans les détails, il est dans l'émotion et le point clé. \"Tu t'es senti mis de côté\" vaut mieux que la chronologie exacte de la réunion."
+        },
+        {
+          "id": "COM.2.S2.E5",
+          "type": "qcm",
+          "contexte": "«p» te confie : \"J'ai l'impression que mes efforts au travail ne servent à rien.\"",
+          "question": "La meilleure reformulation :",
+          "options": [
+            "\"Tu bosses trop, ralentis un peu.\"",
+            "\"Tu donnes beaucoup et tu te sens invisible, c'est ça ?\"",
+            "\"Tu disais déjà ça la semaine dernière.\"",
+            "\"Ah, moi aussi en ce moment, attends que je te raconte.\""
+          ],
+          "bonneReponse": 1,
+          "feedback": "a est un filtre solution, c est un jugement déguisé en mémoire, d est le filtre comparaison. b reprend l'essentiel et vérifie. Tu commences à les voir partout ? C'est le but."
+        }
+      ],
+      "memo": {
+        "id": "COM.2.F2",
+        "texte": "Reformuler : l'essentiel, avec tes mots, puis \"c'est ça ?\". Se faire corriger est une victoire : un malentendu de moins dans la nature."
+      },
+      "action": {
+        "declencheur": "quand «p» te confiera quelque chose qui compte aujourd'hui, même de petit.",
+        "action": "avant toute réponse, une reformulation en une phrase, qui commence par \"si je comprends bien...\" et se termine par \"c'est ça ?\". Puis laisse «p» confirmer ou corriger, sans te défendre.",
+        "variante": "après coup, demande à «p» de te reformuler une fois à son tour, pour que vous goûtiez tous les deux l'effet que ça fait d'être ⟨reformulée|reformulé⟩."
+      }
+    },
+    {
+      "numero": 3,
+      "titre": "les questions qui ouvrent",
+      "rappels": [
+        {
+          "id": "COM.2.S3.R1",
+          "type": "qcm",
+          "question": "Les 3 ingrédients d'une bonne reformulation :",
+          "options": [
+            "Les faits, les dates, les preuves",
+            "L'essentiel, tes propres mots, une vérification",
+            "Un résumé, un conseil, une conclusion",
+            "La répétition, la lenteur, le contact visuel"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.2.S3.R2",
+          "type": "vrai_faux",
+          "affirmation": "Si «p» corrige ma reformulation, c'est que j'ai mal écouté.",
+          "bonneReponse": false,
+          "feedback": "c'est que la vérification a fonctionné. Un malentendu attrapé vivant, c'est le but de la manœuvre."
+        }
+      ],
+      "fiche": {
+        "titre": "ouverte, fermée ou déguisée",
+        "contenu": "Après reformuler, relancer. Et toutes les questions ne se valent pas. **Les questions fermées** appellent un oui ou un non (\"c'était bien ?\") : utiles pour préciser un point, elles referment la conversation si on n'a qu'elles. **Les questions ouvertes** (\"comment...\", \"qu'est-ce qui...\", \"raconte...\") rendent la parole : elles disent \"j'ai de la place pour ta réponse, quelle qu'elle soit\".\n\nEt puis il y a la fausse question : **la question déguisée**. \"Tu comptes vraiment lui répondre ça ?\" a la grammaire d'une question et **la musique d'un verdict**. Tu connais la musique depuis le niveau 1 : l'autre ne répond pas à ta question, il répond à ton jugement. Si tu as un avis, donne un avis. Une question doit être une vraie porte ouverte, pas un piège avec un point d'interrogation.\n\nGottman ajoute une dimension : les couples qui restent connectés continuent de se poser de vraies questions au fil des années. Il appelle ça **entretenir sa carte de l'autre (love maps)** : on croit connaître «p» par cœur, mais «p» change, ses stress changent, ses envies changent. La meilleure question d'écoute vise **le vécu, pas l'enquête** : \"qu'est-ce qui t'a le plus touché là-dedans ?\" ouvre plus de portes que \"il a dit ça à quelle heure ?\".",
+        "source": "Sources : Gottman (love maps), Rogers."
+      },
+      "exercices": [
+        {
+          "id": "COM.2.S3.E1",
+          "type": "tri",
+          "consigne": "Classe chaque question : ouverte, fermée ou déguisée.",
+          "categories": ["ouverte", "fermée", "déguisée"],
+          "items": [
+            { "texte": "\"Comment tu te sens avec tout ça ?\"", "categorie": 0 },
+            { "texte": "\"C'était bien ?\"", "categorie": 1 },
+            { "texte": "\"Tu vas encore laisser passer ?\"", "categorie": 2 },
+            { "texte": "\"Qu'est-ce qui te ferait du bien, là ?\"", "categorie": 0 },
+            { "texte": "\"Tu as fini à quelle heure ?\"", "categorie": 1 },
+            { "texte": "\"Sérieusement, tu comptes y retourner ?\"", "categorie": 2 }
+          ],
+          "feedback": "le test est simple : est-ce que toutes les réponses sont vraiment bienvenues ? Si une seule réponse est \"la bonne\", ce n'était pas une question."
+        },
+        {
+          "id": "COM.2.S3.E2",
+          "type": "qcm",
+          "question": "Le problème de la question déguisée, c'est que :",
+          "options": [
+            "Elle est trop longue",
+            "Sa musique est un jugement : l'autre répond à l'attaque, pas à la question",
+            "Elle demande trop de réflexion",
+            "Elle est impolie dans certaines cultures"
+          ],
+          "bonneReponse": 1,
+          "feedback": "fond interrogatif, musique accusatrice. Et comme tu le sais depuis le niveau 1, c'est toujours à la musique qu'on répond."
+        },
+        {
+          "id": "COM.2.S3.E3",
+          "type": "qcm",
+          "contexte": "«p» te raconte une dispute avec un ami proche. Tu veux relancer.",
+          "question": "La meilleure question :",
+          "options": [
+            "\"C'est lui qui a commencé, non ?\"",
+            "\"Qu'est-ce qui t'a fait le plus mal dans ce qu'il a dit ?\"",
+            "\"C'était quand, exactement ?\"",
+            "\"Tu vas t'excuser ?\""
+          ],
+          "bonneReponse": 1,
+          "feedback": "a cherche un coupable, c fait l'enquêteur, d est une question déguisée. b vise le vécu : c'est là que la conversation devient une vraie conversation."
+        },
+        {
+          "id": "COM.2.S3.E4",
+          "type": "vrai_faux",
+          "affirmation": "Les questions fermées sont à bannir de toute conversation de couple.",
+          "bonneReponse": false,
+          "feedback": "elles servent à préciser, et parfois «p» a juste besoin d'une question simple. Le problème n'est pas la question fermée, c'est le régime tout-fermé."
+        },
+        {
+          "id": "COM.2.S3.E5",
+          "type": "association",
+          "consigne": "Associe chaque question à la partie de ta carte de «p» qu'elle met à jour.",
+          "gauche": [
+            "\"C'est quoi ton plus gros stress en ce moment ?\"",
+            "\"Qu'est-ce qui te ferait vraiment plaisir pour ton anniversaire, cette année ?\"",
+            "\"Tu nous imagines où, dans 5 ans ?\""
+          ],
+          "droite": ["le présent de «p»", "les envies qui changent", "la carte du futur"],
+          "paires": [[0, 0], [1, 1], [2, 2]],
+          "feedback": "la carte de «p» se périme en silence. Ces questions la remettent à jour, et poser la question est déjà, en soi, une déclaration : \"tu m'intéresses encore\"."
+        }
+      ],
+      "memo": {
+        "id": "COM.2.F3",
+        "texte": "Les ouvertes rendent la parole, les fermées précisent, les déguisées jugent. Vise le vécu, pas l'enquête. Et si tu as un avis, donne un avis, pas une question piégée."
+      },
+      "action": {
+        "declencheur": "la prochaine fois, aujourd'hui, où tu t'apprêtes à poser à «p» une question fermée ou une question déguisée.",
+        "action": "transforme-la en question ouverte qui vise le vécu, en commençant par \"qu'est-ce qui...\" ou \"comment...\". Une seule fois suffit.",
+        "variante": "ce soir, pose à «p» une question de mise à jour de carte (\"c'est quoi le truc qui occupe le plus ta tête en ce moment ?\") et écoute la réponse avec les outils des sessions 1 et 2."
+      }
+    },
+    {
+      "numero": 4,
+      "titre": "valider sans capituler",
+      "rappels": [
+        {
+          "id": "COM.2.S4.R1",
+          "type": "qcm",
+          "question": "\"Tu vas encore laisser passer ?\" est une question :",
+          "options": ["Ouverte", "Fermée", "Déguisée", "Rhétorique et donc inoffensive"],
+          "bonneReponse": 2
+        },
+        {
+          "id": "COM.2.S4.R2",
+          "type": "vrai_faux",
+          "affirmation": "Une bonne question d'écoute vise le vécu plutôt que les détails factuels.",
+          "bonneReponse": true
+        }
+      ],
+      "fiche": {
+        "titre": "valider une émotion n'est pas donner raison",
+        "contenu": "Valider, c'est **reconnaître que ce que ressent l'autre a du sens** de son point de vue, vu son histoire et sa lecture de la situation. Ce n'est ni approuver les faits, ni t'excuser, ni renoncer à ta version. Sue Johnson, à partir de milliers de séances de couple, résume ce que chacun cherche dans les moments chargés : un signal qui dit \"ton vécu compte pour moi, **ta réaction a du sens**\".\n\nLa peur classique : \"si je valide, j'admets que j'ai tort\". **C'est faux**, et c'est la confusion qui coûte le plus cher aux couples. Tu peux dire \"je comprends que tu aies eu peur quand je n'ai pas répondu de la soirée\" tout en sachant que tu n'as rien fait de mal. Tu valides **l'émotion, pas le verdict**.\n\nL'inverse, **l'invalidation**, tu la connais déjà sous d'autres noms : \"tu exagères\", \"c'est rien\", \"tu es trop sensible\". Effet garanti : quand un vécu est nié, **il se crie plus fort**. Une grande partie des escalades de couple, ce sont des émotions qui montent le volume parce qu'on leur a dit de se taire.\n\nDernier piège, le plus sournois : le \"mais\". \"Je comprends, mais...\" **efface tout ce qui précède**. **La validation se termine par un point**. Ton point de vue à toi aura sa place, juste après, dans une autre phrase.",
+        "source": "Sources : Sue Johnson (EFT, Serre-moi fort), Gottman."
+      },
+      "exercices": [
+        {
+          "id": "COM.2.S4.E1",
+          "type": "qcm",
+          "question": "Valider, c'est :",
+          "options": [
+            "Être d'accord avec les faits présentés",
+            "Reconnaître que l'émotion de l'autre a du sens de son point de vue",
+            "S'excuser pour clore le sujet",
+            "Répéter ce que l'autre a dit"
+          ],
+          "bonneReponse": 1,
+          "feedback": "on valide un vécu, pas un procès-verbal. Les faits pourront se discuter après, et ils se discuteront d'ailleurs beaucoup mieux."
+        },
+        {
+          "id": "COM.2.S4.E2",
+          "type": "vrai_faux",
+          "affirmation": "Valider l'émotion de «p», c'est admettre que j'ai tort sur le fond.",
+          "bonneReponse": false,
+          "feedback": "c'est LA confusion à démonter. \"Je comprends que ça t'ait fait mal\" et \"j'ai eu tort\" sont deux phrases indépendantes. La première n'implique jamais la seconde."
+        },
+        {
+          "id": "COM.2.S4.E3",
+          "type": "tri",
+          "consigne": "Classe chaque phrase : validation ou invalidation.",
+          "categories": ["validation", "invalidation"],
+          "items": [
+            { "texte": "\"Tu exagères.\"", "categorie": 1 },
+            { "texte": "\"Ça a du sens que ça t'ait fait mal.\"", "categorie": 0 },
+            { "texte": "\"Franchement, c'est pas si grave.\"", "categorie": 1 },
+            { "texte": "\"Vu ce que tu me racontes, je comprends ta colère.\"", "categorie": 0 },
+            { "texte": "\"Tu es trop sensible.\"", "categorie": 1 },
+            { "texte": "\"Je vois que ça te touche encore.\"", "categorie": 0 }
+          ],
+          "feedback": "remarque le point commun des invalidations : elles jugent l'intensité de l'émotion au lieu d'en accueillir l'existence. Et une émotion jugée monte toujours le son."
+        },
+        {
+          "id": "COM.2.S4.E4",
+          "type": "qcm",
+          "contexte": "«p» t'en veut : tu as annulé votre soirée au dernier moment pour le travail. Toi, tu estimes que tu n'avais pas le choix.",
+          "question": "Ta première phrase la plus utile :",
+          "options": [
+            "\"J'avais pas le choix, tu le sais très bien.\"",
+            "\"Je comprends ta déception, cette soirée comptait.\"",
+            "\"On la refera, c'est bon.\"",
+            "\"Tu savais que cette semaine était chargée.\""
+          ],
+          "bonneReponse": 1,
+          "feedback": "valider d'abord ne t'empêche pas d'expliquer ensuite. L'ordre change tout : une explication après validation est entendue, la même explication à la place de la validation est une plaidoirie. Et le \"mais\" reste au vestiaire."
+        },
+        {
+          "id": "COM.2.S4.E5",
+          "type": "qcm",
+          "question": "Le mot qui annule une validation :",
+          "options": ["\"Peut-être\"", "\"Toujours\"", "\"Mais\"", "\"Bref\""],
+          "bonneReponse": 2,
+          "feedback": "\"je comprends, mais\" se traduit dans l'oreille de l'autre par \"je ne comprends pas, voici pourquoi tu as tort\". Validation, point final. Ta phrase à toi vient après."
+        }
+      ],
+      "memo": {
+        "id": "COM.2.F4",
+        "texte": "Valider l'émotion n'est pas donner raison sur les faits. \"Je comprends que...\", puis un point. Le \"mais\" efface tout ce qu'il suit."
+      },
+      "action": {
+        "declencheur": "la prochaine émotion que «p» exprimera devant toi aujourd'hui, agréable ou non (agacement, fatigue, enthousiasme, déception).",
+        "action": "valide en une phrase sans \"mais\" et sans conseil (\"je comprends que...\", \"ça a du sens que...\"), puis laisse 2 secondes de silence avant quoi que ce soit d'autre.",
+        "variante": "repense à une invalidation récente de ta part (un \"c'est rien\" ou un \"tu exagères\") et dis simplement à «p» : \"l'autre jour j'ai dit c'est rien. Je crois que ce n'était pas rien pour toi.\" Rien d'autre à ajouter."
+      }
+    },
+    {
+      "numero": 5,
+      "titre": "la boucle d'écoute complète",
+      "rappels": [
+        {
+          "id": "COM.2.S5.R1",
+          "type": "vrai_faux",
+          "affirmation": "Valider l'émotion de «p», c'est capituler sur le fond.",
+          "bonneReponse": false
+        },
+        {
+          "id": "COM.2.S5.R2",
+          "type": "qcm",
+          "question": "\"Je comprends que tu sois fatigué de cette situation, mais tu en fais trop.\" Qu'est-ce qui cloche ?",
+          "options": [
+            "Rien, c'est une validation parfaite",
+            "Le \"mais\" vient d'effacer la validation",
+            "Il manque un conseil",
+            "La phrase est trop courte"
+          ],
+          "bonneReponse": 1
+        }
+      ],
+      "fiche": {
+        "titre": "la boucle, du choix à la réponse",
+        "contenu": "Tu as maintenant toutes les pièces. Assemblées, elles forment **la boucle d'écoute complète, en 5 temps**. **Un : décider** (mon objectif des 2 prochaines minutes est de comprendre) et, dans le doute, demander (\"solutions ou oreille ?\"). **Deux : se taire utilement**, c'est-à-dire laisser finir et retenir son filtre 3 secondes, le geste appris au niveau 1. **Trois : reformuler** l'essentiel et vérifier. **Quatre : valider** l'émotion, sans \"mais\". **Cinq : seulement maintenant, répondre** : donner ton avis, proposer de l'aide, poser une question ouverte, ou simplement demander \"qu'est-ce que je peux faire pour toi ?\".\n\nLa boucle entière tient en 1 ou 2 minutes, et elle change la température d'une conversation de façon presque injuste. Elle s'entraîne sur **les petites conversations du quotidien** : c'est là qu'elle devient un réflexe, disponible le jour où la conversation sera grande.\n\nLe cas le plus difficile : quand le reproche **te vise, toi**. La boucle fonctionne encore, mais ton corps proteste (tu connais tes réflexes de protection depuis le niveau 1). Si la submersion monte, la sortie saine n'est pas de simuler l'écoute les mâchoires serrées : c'est de le dire et de **proposer de reprendre à un moment précis**. Cette pause structurée, on l'apprend en détail au niveau 6. Et au niveau 3, on change de casquette : après avoir appris à écouter, tu apprendras à dire sans accuser.",
+        "source": "Sources : synthèse Rogers, Gottman, Sue Johnson."
+      },
+      "exercices": [
+        {
+          "id": "COM.2.S5.E1",
+          "type": "remise_en_ordre",
+          "consigne": "Remets les 5 temps de la boucle d'écoute dans l'ordre.",
+          "items": [
+            "valider l'émotion sans \"mais\"",
+            "décider et, si besoin, demander ce que l'autre attend",
+            "répondre, aider ou questionner",
+            "reformuler l'essentiel et vérifier",
+            "se taire utilement en retenant son filtre 3 secondes"
+          ],
+          "ordreCorrect": [1, 4, 3, 0, 2],
+          "feedback": "remarque où se trouve \"répondre\" : en dernier. Tout ce que tu voulais dire depuis le début a toujours sa place, elle est juste au bout de la boucle."
+        },
+        {
+          "id": "COM.2.S5.E2",
+          "type": "qcm",
+          "contexte": "«p» rentre et lance, tendu : \"Ta mère m'a encore fait une réflexion ce midi. Et toi, tu ne dis jamais rien.\" Le reproche te vise.",
+          "question": "Choisis la meilleure séquence.",
+          "options": [
+            "\"Attends, j'étais même pas là ce midi, qu'est-ce que tu voulais que je fasse ?\"",
+            "\"Ok. Tu veux qu'on cherche quoi faire avec elle, ou d'abord que je t'écoute ? ... Donc tu as l'impression d'affronter ses réflexions sans mon soutien, c'est ça ? ... Je comprends, c'est notre équipe qui est en jeu pour toi. Voilà ce que je te propose...\"",
+            "\"Et toi avec ta famille, on en parle ?\"",
+            "\"Elle est comme ça, ignore-la.\""
+          ],
+          "bonneReponse": 1,
+          "feedback": "b déroule la boucle entière alors même que le reproche te vise : demander, reformuler, valider, puis seulement répondre. C'est le niveau difficile de l'exercice, et c'est là que la boucle rapporte le plus. a est une plaidoirie, c une contre-attaque, d une minimisation."
+        },
+        {
+          "id": "COM.2.S5.E3",
+          "type": "qcm",
+          "question": "Pendant que «p» t'adresse un reproche, tu sens ton cœur cogner et tes réponses se préparer toutes seules. Le plus sain :",
+          "options": [
+            "Continuer coûte que coûte, c'est le moment de vérité",
+            "Le reconnaître et proposer de reprendre à un moment précis, plutôt que simuler l'écoute",
+            "Quitter la pièce sans un mot",
+            "Monter le ton pour équilibrer"
+          ],
+          "bonneReponse": 1,
+          "feedback": "tu reconnais la submersion du niveau 1. Écouter en état de submersion, c'est faire semblant. La pause propre (avec un moment de retour annoncé) sera détaillée au niveau 6 : pour l'instant, sache qu'elle existe et qu'elle est légitime."
+        },
+        {
+          "id": "COM.2.S5.E4",
+          "type": "vrai_faux",
+          "affirmation": "La boucle d'écoute, c'est pour les grandes conversations et les crises.",
+          "bonneReponse": false,
+          "feedback": "90 % de son effet se joue sur les conversations ordinaires : le récit d'une journée, une contrariété de rien. C'est aussi le seul terrain d'entraînement réaliste : personne n'apprend un geste nouveau en pleine tempête."
+        },
+        {
+          "id": "COM.2.S5.E5",
+          "type": "association",
+          "consigne": "Associe chaque session de ce niveau à sa question réflexe.",
+          "gauche": [
+            "le choix d'écouter",
+            "la reformulation",
+            "les questions",
+            "la validation",
+            "la boucle"
+          ],
+          "droite": [
+            "\"solutions ou oreille ?\"",
+            "\"si je comprends bien..., c'est ça ?\"",
+            "\"ouverte, fermée ou déguisée ?\"",
+            "\"où est le mais ?\"",
+            "\"dans quel ordre ?\""
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3], [4, 4]],
+          "feedback": "5 questions réflexes, et te voilà avec une vraie compétence d'écoute. Ta carte du niveau 1 t'a appris à te voir, ce niveau t'a appris quoi faire de l'autre côté du message."
+        }
+      ],
+      "memo": {
+        "id": "COM.2.F5",
+        "texte": "La boucle : décider (et demander), se taire utilement, reformuler, valider, puis répondre. Elle s'entraîne sur les petites conversations pour être prête dans les grandes."
+      },
+      "action": {
+        "declencheur": "la première conversation à faible enjeu de la journée avec «p» (le récit de sa journée, une anecdote, une contrariété ordinaire).",
+        "action": "déroule la boucle complète une fois, discrètement, du premier au dernier temps. «p» n'a pas besoin de savoir que tu t'entraînes : l'effet parlera de lui-même.",
+        "variante": "propose un mini rituel ce soir : 5 minutes chacun. L'un raconte, l'autre ne fait qu'écouter avec la boucle, puis on échange les rôles. C'est court, et c'est souvent le moment préféré de la semaine."
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "COM.2.Q1",
+        "type": "qcm",
+        "question": "D'après Gottman, ce qui doit toujours précéder le conseil :",
+        "options": ["L'humour", "La compréhension", "L'excuse", "La preuve"],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.2.Q2",
+        "type": "qcm",
+        "question": "Tu ne sais pas si «p» attend des idées ou une oreille. Le mieux :",
+        "options": [
+          "Deviner d'après son humeur",
+          "Demander : \"des solutions, ou juste que je t'écoute ?\"",
+          "Proposer des solutions par défaut",
+          "Attendre que ça passe"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.2.Q3",
+        "type": "qcm",
+        "question": "Les 3 ingrédients d'une bonne reformulation :",
+        "options": [
+          "Mot pour mot, lentement, avec un sourire",
+          "L'essentiel, tes propres mots, une vérification",
+          "Les faits, les dates, les détails",
+          "Un résumé, un diagnostic, un conseil"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.2.Q4",
+        "type": "vrai_faux",
+        "affirmation": "Si «p» corrige ma reformulation, l'écoute a échoué.",
+        "bonneReponse": false
+      },
+      {
+        "id": "COM.2.Q5",
+        "type": "qcm",
+        "question": "Parmi ces questions, laquelle est déguisée ?",
+        "options": [
+          "\"Comment tu te sens avec tout ça ?\"",
+          "\"Tu as fini à quelle heure ?\"",
+          "\"Tu comptes vraiment le laisser te parler comme ça ?\"",
+          "\"Qu'est-ce qui te ferait du bien ?\""
+        ],
+        "bonneReponse": 2
+      },
+      {
+        "id": "COM.2.Q6",
+        "type": "qcm",
+        "question": "Valider, c'est :",
+        "options": [
+          "Donner raison sur les faits",
+          "Reconnaître que l'émotion de l'autre a du sens de son point de vue",
+          "S'excuser systématiquement",
+          "Éviter le sujet qui fâche"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.2.Q7",
+        "type": "qcm",
+        "question": "Le mot qui annule une validation :",
+        "options": ["\"Encore\"", "\"Mais\"", "\"Bon\"", "\"Franchement\""],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.2.Q8",
+        "type": "qcm",
+        "question": "Dans la boucle d'écoute, quelle étape vient juste après la reformulation ?",
+        "options": [
+          "Répondre et donner son avis",
+          "Valider l'émotion",
+          "Changer de sujet",
+          "Poser une question fermée"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.2.Q9",
+        "type": "qcm",
+        "question": "La submersion (flooding), c'est :",
+        "options": [
+          "Un trop-plein de larmes",
+          "Un état physiologique où le corps passe en défense et où écouter devient quasi impossible",
+          "Une technique d'écoute avancée",
+          "Un excès de questions"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.2.Q10",
+        "type": "qcm",
+        "question": "«p» raconte une galère de boulot et tu réponds : \"Bah démissionne, c'est réglé.\" Quel filtre vient de parler ?",
+        "options": ["Comparaison", "Minimisation", "Jugement", "Solution"],
+        "bonneReponse": 3
+      }
+    ],
+    "messageValidation": "Niveau 2 validé. Tu sais maintenant écouter pour comprendre : décider, reformuler, questionner, valider, répondre. Au niveau 3, on retourne la caméra : apprendre à dire les choses sans accuser.",
+    "messageEchec": "Pas encore, et c'est normal : ce niveau contient beaucoup d'outils très concrets. Tes 5 fiches mémo résument tout. Relis-les tranquillement, et retente quand tu veux."
+  },
+  "special": null
+}

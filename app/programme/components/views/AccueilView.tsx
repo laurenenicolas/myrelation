@@ -180,11 +180,16 @@ export function AccueilView() {
     return sorted[0];
   }, [dimensionsWithScores]);
 
-  const focusReadyLevel = program[focusDim.key].niveaux.find((n) => n.ready);
+  // Prochaine session de la dimension focus, tous niveaux confondus
+  // (passe au niveau 2 quand le niveau 1 est terminé, etc.)
   const finishedIds = prog[focusDim.key]?.sessionsDone ?? [];
-  const nextSession = focusReadyLevel?.sessions?.find(
-    (s) => !finishedIds.includes(s.id),
-  );
+  const nextFound = nextSessionFor(focusDim.key, finishedIds);
+  // Si nextSessionFor retombe sur une session déjà faite, c'est que tout
+  // le contenu disponible est terminé → le hero passe en mode "à venir".
+  const nextSession =
+    nextFound && !finishedIds.includes(nextFound.session.id)
+      ? nextFound.session
+      : undefined;
 
   function startDaily() {
     if (!nextSession) return;

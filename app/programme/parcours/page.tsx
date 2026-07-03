@@ -129,7 +129,12 @@ export default function ParcoursPage() {
                     })()}
                     {dim.niveaux
                       .filter((n) => n.ready && n.sessions)
-                      .map((lvl) => (
+                      .map((lvl) => {
+                        // Verrou inter-niveaux : le niveau n se débloque
+                        // quand le quiz du niveau n-1 est validé.
+                        const levelLocked =
+                          lvl.n > 1 && !sessionsDone.includes(`${lvl.n - 1}.6`);
+                        return (
                         <div key={lvl.n} style={{ marginBottom: 12 }}>
                           <div
                             style={{
@@ -169,17 +174,23 @@ export default function ParcoursPage() {
                               >
                                 {lvl.phase} · {lvl.palier} · {lvl.sessions?.length ?? 0}{' '}
                                 sessions
+                                {levelLocked &&
+                                  ` · valide le quiz du niveau ${lvl.n - 1} pour débloquer`}
                               </span>
                             </div>
                           </div>
                           {lvl.sessions?.map((s, si) => {
                             const done = sessionsDone.includes(s.id);
                             // Progression séquentielle : la session n+1 se
-                            // débloque quand la n est terminée. La première
-                            // session du niveau est toujours accessible.
+                            // débloque quand la n est terminée, et le niveau
+                            // entier quand le quiz du niveau précédent est validé.
                             const prev = lvl.sessions?.[si - 1];
                             const locked =
-                              si > 0 && prev !== undefined && !sessionsDone.includes(prev.id) && !done;
+                              levelLocked ||
+                              (si > 0 &&
+                                prev !== undefined &&
+                                !sessionsDone.includes(prev.id) &&
+                                !done);
                             return (
                               <button
                                 key={s.id}
@@ -259,7 +270,8 @@ export default function ParcoursPage() {
                             );
                           })}
                         </div>
-                      ))}
+                        );
+                      })}
                   </div>
                 )}
               </div>
