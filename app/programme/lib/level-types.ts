@@ -171,6 +171,27 @@ export type QuizV2 = {
   messageEchec: string;
 };
 
+/**
+ * Écran de fin de dimension — déclenché à la validation du quiz du
+ * niveau 10. Composant standard répliqué pour les 7 dimensions : seul
+ * le contenu ci-dessous change (sceau, titre décerné, stats, pont).
+ * Le copy commun (titre "Dimension complétée.", collection des sceaux,
+ * recommandation par score) vit dans FinDimensionScreen.
+ */
+export type FinDimensionSpec = {
+  type: 'fin_dimension';
+  /** Sous-titre de l'écran (ex : "10 niveaux. 60 sessions. Une langue commune.") */
+  sousTitre: string;
+  /** Nom de la dimension tel qu'écrit sur le diplôme (ex : "Communication et écoute") */
+  dimensionTitre: string;
+  /** Titre décerné, accordé via ⟨fém|masc⟩ (ex : "⟨Experte|Expert⟩ en…") */
+  titreDiplome: string;
+  /** Ligne de stats du diplôme (ex : "60 sessions · 10 quiz validés · 1 langue commune") */
+  statsDiplome: string;
+  /** Pont anti-churn : l'écran ne se termine jamais sur une fin */
+  pont: { texte: string; derniereLigne: string };
+};
+
 export type LevelV2 = {
   /** Ex : COM.1 */
   id: string;
@@ -180,6 +201,12 @@ export type LevelV2 = {
   phase: 'comprendre' | 'pratiquer' | 'co-creer';
   sessions: SessionV2[];
   quiz: QuizV2;
-  /** Section spéciale éventuelle (ex : écran de fin de dimension au niveau 10) */
-  special: unknown | null;
+  /** Section spéciale éventuelle (écran de fin de dimension au niveau 10) */
+  special: FinDimensionSpec | null;
 };
+
+/** Renvoie la spécification d'écran de fin si le niveau en porte une. */
+export function finDimensionOf(level: LevelV2): FinDimensionSpec | null {
+  const s = level.special;
+  return s && s.type === 'fin_dimension' ? s : null;
+}

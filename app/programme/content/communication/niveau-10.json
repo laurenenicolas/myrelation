@@ -1,0 +1,747 @@
+{
+  "id": "COM.10",
+  "dimension": "communication",
+  "niveau": 10,
+  "titre": "le couple qui se parle",
+  "phase": "co-creer",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "la langue maternelle",
+      "rappels": [
+        {
+          "id": "COM.10.S1.R1",
+          "type": "qcm",
+          "question": "D'après Rosenberg, un reproche est le plus souvent :",
+          "options": [
+            "Un trait de caractère",
+            "L'expression maladroite d'un besoin insatisfait",
+            "Une preuve d'incompatibilité",
+            "Une attaque calculée"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.10.S1.R2",
+          "type": "qcm",
+          "question": "L'étude des 3 premières minutes (Carrère et Gottman) a montré que :",
+          "options": [
+            "Les conversations courtes sont les meilleures",
+            "L'issue d'une conversation se prédit très largement à sa façon de commencer",
+            "Il faut toujours commencer par s'excuser",
+            "Les 3 premières minutes n'ont aucun poids particulier"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.10.S1.R3",
+          "type": "qcm",
+          "question": "Sur un sujet perpétuel, une conversation réussie :",
+          "options": [
+            "Se conclut par une décision définitive",
+            "Se termine avec plus de compréhension qu'avant et un lien intact",
+            "Évite le sujet",
+            "Dure moins de 5 minutes"
+          ],
+          "bonneReponse": 1
+        }
+      ],
+      "fiche": {
+        "titre": "promesse tenue, et le dernier passage",
+        "resume": "Presque rien de neuf à apprendre, tout à transformer : votre langue à vous, et la page qui reste. Le modèle des **quatre stades de la compétence** décrit tout apprentissage profond : **l'incompétence inconsciente** (on parlait mal sans le savoir, et c'était fluide), **l'incompétence consciente** (quand tu as commencé à voir tout ce qui t'échappait), **la compétence consciente** (aujourd'hui : les outils fonctionnent, mais il faut y penser), et **la compétence inconsciente** : la langue maternelle, le démarrage doux qui sort tout seul. Ce niveau organise le passage du stade 3 au stade 4 : il se pratique, s'écrit (la charte), se transmet, et finit par s'oublier. Deux bonnes nouvelles contre-intuitives : **te sentir parfois maladroit avec les outils est un signe du stade 3, pas une régression**, et **la maîtrise finale sera invisible**. Le diplôme, lui, arrive au bout de ce niveau.",
+        "contenu": "Presque rien de neuf à apprendre, tout à transformer : votre langue à vous, et la page qui reste. Voilà le programme de ce dernier niveau, et il commence par une carte du chemin.\n\nLe modèle des **quatre stades de la compétence** (souvent attribué à Noel Burch) décrit tout apprentissage profond. Stade 1, **l'incompétence inconsciente** : on parlait mal sans le savoir, et c'était fluide. Stade 2, **l'incompétence consciente** : les premiers niveaux, quand tu as commencé à voir tout ce qui t'échappait. Inconfortable, et précieux. Stade 3, **la compétence consciente** : aujourd'hui. Les outils fonctionnent, mais il faut y penser : préparer sa première note, se rappeler la boucle, choisir sa réparation. Stade 4, **la compétence inconsciente** : la langue maternelle. Le démarrage doux qui sort tout seul, la perche qui se tend sans décision.\n\nCe niveau organise le passage du stade 3 au stade 4, et ce passage ne s'apprend pas dans une fiche : il **se pratique** (session 2), **s'écrit** (session 3, la charte), **se transmet** (session 4) et finit par **s'oublier** (session 5).\n\nDeux bonnes nouvelles contre-intuitives pour la route. **Te sentir parfois maladroit avec les outils est un signe du stade 3, pas une régression** : avant, tu étais fluide et nocif à la fois. Et **la maîtrise finale sera invisible** : le jour où tu ne remarqueras plus que tu utilises les outils, tu auras fini. Le diplôme, lui, arrive au bout de ce niveau. Tu l'as mérité ligne à ligne.",
+        "source": "Source : modèle des quatre stades de la compétence (Burch), synthèse du programme."
+      },
+      "exercices": [
+        {
+          "id": "COM.10.S1.E1",
+          "type": "remise_en_ordre",
+          "consigne": "Remets les quatre stades de la compétence dans l'ordre.",
+          "items": [
+            "la compétence consciente (ça marche, mais il faut y penser)",
+            "l'incompétence inconsciente (on parle mal sans le savoir)",
+            "la compétence inconsciente (la langue maternelle)",
+            "l'incompétence consciente (on voit tout ce qu'on rate)"
+          ],
+          "ordreCorrect": [1, 3, 0, 2],
+          "feedback": "remarque le stade 2 : c'est le plus inconfortable du chemin, et c'est pourtant le premier progrès réel. Voir ce qu'on rate est le prix d'entrée de tout le reste."
+        },
+        {
+          "id": "COM.10.S1.E2",
+          "type": "qcm",
+          "question": "Te sentir parfois ⟨maladroite|maladroit⟩ en appliquant les outils signifie :",
+          "options": [
+            "Que tu régresses",
+            "Que tu es au stade 3 : la compétence consciente. Avant, tu étais fluide et nocif à la fois",
+            "Que les outils ne te conviennent pas",
+            "Qu'il faut tout reprendre au niveau 1"
+          ],
+          "bonneReponse": 1,
+          "feedback": "la fluidité d'avant n'était pas de la maîtrise, c'était de l'automatisme non choisi. La maladresse d'aujourd'hui est celle de quelqu'un qui apprend à écrire de la main qui lui servira toute sa vie."
+        },
+        {
+          "id": "COM.10.S1.E3",
+          "type": "qcm",
+          "contexte": "Un ami proche vous lance, mi-étonné mi-admiratif : \"C'est fou, on ne vous entend plus jamais vous accrocher, vous deux. C'est quoi votre secret ?\"",
+          "question": "La lecture la plus juste :",
+          "options": [
+            "Un hasard de calendrier",
+            "Le progrès se voit souvent de l'extérieur avant de se sentir de l'intérieur : ce compliment est une mesure objective du chemin parcouru",
+            "Vous évitez simplement les sujets qui fâchent maintenant",
+            "Il exagère, rien n'a changé"
+          ],
+          "bonneReponse": 1,
+          "feedback": "c mérite l'examen : tu sais depuis le niveau 5 que le stock des sujets évités finit toujours par déborder. Or ton état des lieux tourne, ton grand classique a un nom et un rendez-vous : vous n'évitez pas, vous traitez autrement. C'est exactement ça que l'ami entend, sans savoir le nommer."
+        },
+        {
+          "id": "COM.10.S1.E4",
+          "type": "tri",
+          "consigne": "Classe chaque scène : stade 3 (compétence consciente) ou stade 4 (langue maternelle).",
+          "categories": ["stade 3 (compétence consciente)", "stade 4 (langue maternelle)"],
+          "items": [
+            {
+              "texte": "Tu prépares ta première phrase dans ta tête avant d'ouvrir un sujet",
+              "categorie": 0
+            },
+            {
+              "texte": "\"Solutions ou oreille ?\" sort de ta bouche avant même que tu aies décidé de le dire",
+              "categorie": 1
+            },
+            {
+              "texte": "Tu relis le mémo de la pause avant une conversation sensible",
+              "categorie": 0
+            },
+            {
+              "texte": "Ta main se pose sur le genou de «p» en plein désaccord, sans consigne",
+              "categorie": 1
+            },
+            {
+              "texte": "Tu vérifies mentalement les critères de la demande, un par un",
+              "categorie": 0
+            },
+            {
+              "texte": "La private joke sort toute seule au premier signe du grand classique",
+              "categorie": 1
+            }
+          ],
+          "feedback": "ne classe pas le stade 3 comme une version ratée du 4 : c'est son unique chemin. Chaque réflexe du stade 4 a été une checklist du stade 3 pendant des semaines."
+        },
+        {
+          "id": "COM.10.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Lequel de ces outils est déjà passé en langue maternelle chez toi, celui qui sort tout seul ?",
+          "options": [
+            "La boucle d'écoute et le \"solutions ou oreille ?\"",
+            "Le démarrage en douceur",
+            "La pause et ses réparations",
+            "La double lecture, le décodeur"
+          ],
+          "feedbacksParOption": [
+            "l'écoute en premier, c'est la fondation qui s'est installée : logique et magnifique. Note-le : c'est la première ligne de ta charte, rubrique \"nos réflexes\", rendez-vous en session 3.",
+            "les ouvertures te viennent naturellement : le niveau 5 a fait son travail en profondeur. Garde-le : première ligne de ta rubrique \"nos réflexes\", session 3.",
+            "le plus dur à automatiser, et c'est celui-là qui t'est venu : respect. Note-le pour ta charte, session 3.",
+            "entendre sous les mots est devenu ton réflexe : le palier expert t'a marqué. Première ligne de ta rubrique \"nos réflexes\", session 3."
+          ],
+          "autre": {
+            "label": "Un autre outil, ou aucun encore",
+            "feedback": "chaque langue s'installe à son rythme, et certains réflexes arrivent sans prévenir. Repère dans les prochains jours le premier geste qui sort tout seul : ce sera la première ligne de ta charte, rubrique \"nos réflexes\", rendez-vous en session 3."
+          },
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "COM.10.F1",
+        "texte": "Quatre stades : on parle mal sans le savoir, on voit ce qu'on rate, ça marche en y pensant, ça sort tout seul. La maladresse du stade 3 est un progrès. La maîtrise finale est invisible : les outils s'oublient."
+      },
+      "action": {
+        "declencheur": "aujourd'hui, au fil de la journée, puis 2 minutes ce soir.",
+        "action": "repère un moment où un outil est sorti tout seul, sans décision consciente : une question d'intention, une perche, un silence bien placé. Note-le ce soir : c'est ton premier échantillon certifié de langue maternelle.",
+        "variante": "demandez-vous mutuellement \"c'est quoi le truc qui te sort tout seul maintenant ?\". Savoure la réponse de «p» à ton sujet : on voit toujours mieux la langue de l'autre que la sienne."
+      }
+    },
+    {
+      "numero": 2,
+      "titre": "l'entretien de la langue",
+      "rappels": [
+        {
+          "id": "COM.10.S2.R1",
+          "type": "qcm",
+          "question": "Le bon ordre des quatre stades de la compétence :",
+          "options": [
+            "Conscient, inconscient, conscient, inconscient",
+            "Incompétence inconsciente, incompétence consciente, compétence consciente, compétence inconsciente",
+            "Ça dépend des personnes",
+            "Compétence d'abord, incompétence ensuite"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.10.S2.R2",
+          "type": "qcm",
+          "question": "Se sentir maladroit en appliquant les outils :",
+          "options": [
+            "Signale une régression",
+            "Signale le stade 3 : avant, on était fluide et nocif à la fois",
+            "Signale qu'il faut arrêter",
+            "N'arrive qu'aux débutants"
+          ],
+          "bonneReponse": 1
+        }
+      ],
+      "fiche": {
+        "titre": "une langue vivante a deux ennemis",
+        "resume": "Une langue vivante a deux ennemis : **le silence, et le stress**. Le silence : la carte de «p» se périme sans bruit, et une langue qu'on ne parle plus s'appauvrit pareil. L'antidote existe déjà : **la question de mise à jour de carte**, remise officiellement en service, avec un rendez-vous permanent cette fois. Le stress : sous pression, **le cerveau repasse en langue d'origine**, comme les personnes bilingues sous le coup de l'émotion. **Les rechutes sous stress sont la norme, pas l'exception.** D'où le **protocole de rechute**, trois gestes, 90 secondes : repérer (tes détecteurs existent déjà), nommer sans drame en externalisant, rouvrir un seul mémo. Et la règle d'or de l'entretien : **une rechute traversée avec le protocole renforce la langue plus qu'une semaine parfaite**. Mieux vaut trois rituels tenus que sept rituels rêvés.",
+        "contenu": "Le silence, et le stress.\n\nLe silence d'abord : tu le connais depuis le niveau 7, **la carte de «p» se périme sans bruit**, et une langue qu'on ne parle plus s'appauvrit pareil. L'antidote existe déjà : **la question de mise à jour de carte**. Ce niveau la remet officiellement en service, avec un rendez-vous permanent cette fois.\n\nLe stress ensuite, et c'est la partie que personne ne t'a dite : sous pression (semaine noire, fatigue, nouveauté), **le cerveau repasse en langue d'origine**. Comme les personnes bilingues qui retournent à leur première langue sous le coup de l'émotion. Les études de suivi en thérapie de couple le confirment : **les rechutes sous stress sont la norme, pas l'exception** (Jacobson). Le vieux cavalier qui ressort un jeudi soir de semaine noire ne prouve pas que rien n'a changé : il prouve que tu es humain et que la semaine était noire.\n\nD'où **le protocole de rechute**, trois gestes, 90 secondes. **Repérer** : tes détecteurs existent déjà (le signal corporel n°1, la phrase-code qui ressort, le cavalier dominant qui remonte). **Nommer sans drame**, en externalisant : \"tiens, les vieux réflexes sont de sortie cette semaine\", en \"nous\", avec le sourire du niveau 9. **Rouvrir la boîte** : relire un seul mémo, refaire une seule action. Pas tout le programme : un mémo.\n\nEt la règle d'or de l'entretien, contre-intuitive comme il se doit : **une rechute traversée avec le protocole renforce la langue plus qu'une semaine parfaite**. C'est la preuve qu'elle survit au stress. **Mieux vaut trois rituels tenus que sept rituels rêvés.**",
+        "source": "Sources : Jacobson (suivi post-thérapie de couple), Gottman."
+      },
+      "exercices": [
+        {
+          "id": "COM.10.S2.E1",
+          "type": "qcm",
+          "question": "Les deux ennemis d'une langue de couple vivante :",
+          "options": [
+            "Le temps et l'argent",
+            "Le silence (la carte se périme) et le stress (le cerveau repasse en langue d'origine)",
+            "Les amis et la famille",
+            "Les écrans et le travail"
+          ],
+          "bonneReponse": 1,
+          "feedback": "deux ennemis, deux antidotes déjà en ta possession : la question de carte pour le silence, le protocole de rechute pour le stress. L'entretien d'une langue n'exige rien que tu n'aies déjà."
+        },
+        {
+          "id": "COM.10.S2.E2",
+          "type": "vrai_faux",
+          "affirmation": "Une rechute dans les vieux réflexes prouve que le programme n'a pas fonctionné.",
+          "bonneReponse": false,
+          "feedback": "les études de suivi montrent l'inverse : la rechute sous stress est la norme documentée, chez tout le monde. Ce qui distingue les couples qui tiennent, c'est le protocole de retour, pas l'absence de chute. Une langue maternelle aussi a ses jours de fatigue."
+        },
+        {
+          "id": "COM.10.S2.E3",
+          "type": "qcm",
+          "contexte": "La semaine noire : une échéance au travail, la voiture au garage, la machine à laver rendue. Jeudi soir, tu t'entends lancer un \"évidemment, tu n'as rien fait\" première époque, critique pur jus.",
+          "question": "Le protocole :",
+          "options": [
+            "Conclure que rien n'a changé en 10 niveaux",
+            "Repérer (\"tiens, la critique d'avant\"), nommer avec un demi-sourire (\"les vieux réflexes profitent de la semaine noire\"), offrir un take 2, et rouvrir un seul mémo ce soir",
+            "Enchaîner : c'est la faute de la semaine, pas la tienne",
+            "Attendre que la semaine passe et faire comme si de rien n'était"
+          ],
+          "bonneReponse": 1,
+          "feedback": "chronomètre le protocole : 90 secondes, tout compris. Et remarque le take 2 du niveau 4, toujours en service des semaines plus tard : les outils ne rouillent pas, ils attendent."
+        },
+        {
+          "id": "COM.10.S2.E4",
+          "type": "association",
+          "consigne": "Ton tableau de bord personnel : associe chaque détecteur à ce qu'il signale.",
+          "gauche": [
+            "Ton signal corporel n°1",
+            "Ta phrase-code qui ressort",
+            "Ton cavalier dominant qui remonte",
+            "Trois soirées d'affilée en logistique pure"
+          ],
+          "droite": [
+            "\"la submersion approche : pause en vue\"",
+            "\"un message plus grand se cache : traduis-toi\"",
+            "\"le réservoir est bas : appréciations, ratio\"",
+            "\"la base de la pyramide s'effrite : transitions et débrief\""
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "regarde ce tableau : quatre données que tu as identifiées niveau après niveau, devenues un tableau de bord complet. Le programme ne t'a pas donné des règles, il t'a appris à te lire."
+        },
+        {
+          "id": "COM.10.S2.E5",
+          "type": "qcm",
+          "question": "Le minimum vital des semaines chargées :",
+          "options": [
+            "Tout suspendre jusqu'à des jours meilleurs",
+            "Trois rituels tenus valent mieux que sept rêvés : l'état des lieux même en version 10 minutes, une transition soignée par jour, la question de carte hebdomadaire",
+            "Doubler tous les rituels pour compenser",
+            "Il n'y a pas de minimum, c'est tout ou rien"
+          ],
+          "bonneReponse": 1,
+          "feedback": "les semaines noires sont précisément celles où le minimum vital rapporte le plus : c'est l'assurance de la langue. Et tu sais depuis le niveau 7 que les versions courtes protègent les versions longues."
+        }
+      ],
+      "memo": {
+        "id": "COM.10.F2",
+        "texte": "Deux ennemis : le silence (question de carte en service permanent) et le stress (rechute = norme). Protocole 90 secondes : repérer avec tes détecteurs, nommer en souriant, rouvrir un seul mémo. Trois rituels tenus valent mieux que sept rêvés."
+      },
+      "action": {
+        "declencheur": "ce soir, un moment calme avec «p».",
+        "action": "remets officiellement en service la question de mise à jour de carte (ton réflexe du niveau 7, le voilà qui revient) : une question ouverte sur la zone de «p» qui a le plus de chances d'avoir bougé récemment. Puis donne-lui son rendez-vous permanent : la même, chaque semaine, à l'état des lieux.",
+        "variante": "écrivez ensemble votre minimum vital : les trois rituels non négociables des semaines noires. Gardez la liste : c'est une future rubrique de votre charte, et la session 3 arrive."
+      }
+    },
+    {
+      "numero": 3,
+      "titre": "la charte de votre langue commune",
+      "rappels": [
+        {
+          "id": "COM.10.S3.R1",
+          "type": "qcm",
+          "question": "Le protocole de rechute, trois gestes :",
+          "options": [
+            "Nier, oublier, recommencer",
+            "Repérer (avec ses détecteurs), nommer sans drame (en externalisant), rouvrir un seul mémo",
+            "S'excuser pendant une semaine",
+            "Reprendre le programme au niveau 1"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.10.S3.R2",
+          "type": "vrai_faux",
+          "affirmation": "Les rechutes sous stress sont la norme documentée, pas un échec du programme.",
+          "bonneReponse": true
+        }
+      ],
+      "fiche": {
+        "titre": "la page qui reste",
+        "resume": "Tout ce que vous avez créé en neuf niveaux vit pour l'instant dans vos mémoires et des notes éparpillées. **La charte de votre langue commune** rassemble tout sur une page. Ce n'est **pas un contrat** (elle n'oblige personne), pas un règlement (elle ne punit rien) : c'est **un dictionnaire, le vôtre**. Six rubriques : **nos codes** (le mot code, les phrases-codes traduites, les private jokes), **nos classiques** (leurs noms, leurs cartes d'identité), **nos rituels**, **nos réparations**, **nos questions réflexes**, et **la page blanche** : ce que les années viendront ajouter. L'idée contre-intuitive : **écrire ne fige pas une langue, ça la protège**. Orale, elle dépend de la mémoire et de l'humeur du jour ; écrite, elle survit aux mauvais jours. Le garde-fou, sérieux : le jour où la charte sert d'arme (\"tu ne respectes pas la charte !\"), elle a changé de camp. On la repose, et on repart au démarrage doux.",
+        "contenu": "Tout ce que vous avez créé en neuf niveaux vit pour l'instant dans vos mémoires et dans des notes éparpillées : le mot code et le kit, la phrase-code traduite, le nom de votre grand classique et ses trois lignes de sens (tu les as notées au niveau 9 en lisant \"le niveau 10 en aura besoin\" : c'est maintenant), les rituels, les questions réflexes. **La charte de votre langue commune rassemble tout sur une page.**\n\nCe qu'elle est, et ce qu'elle n'est pas : ce n'est **pas un contrat**, elle n'oblige personne. Pas un règlement, elle ne punit rien. **C'est un dictionnaire, le vôtre.** Six rubriques. Un, **nos codes** : le mot code de pause, les phrases-codes de chacun avec leur traduction, les private jokes. Deux, **nos classiques** : leurs noms, leurs cartes d'identité, ce qu'ils représentent pour chacun. Trois, **nos rituels** : le créneau de l'état des lieux, le débrief, les transitions, le point méta, le minimum vital. Quatre, **nos réparations** : les attitrées par cavalier, les signaux corporels. Cinq, **nos questions réflexes** : les trois préférées de chacun. Six, **la page blanche** : ce que les années, et les autres dimensions du programme, viendront ajouter.\n\nL'idée contre-intuitive : **écrire ne fige pas une langue, ça la protège**. Orale, elle dépend de la mémoire et de l'humeur du jour ; écrite, elle survit aux mauvais jours et aux semaines noires.\n\nLe garde-fou, sérieux : le jour où la charte sert d'arme (\"tu ne respectes pas la charte !\"), **elle a changé de camp**. Un dictionnaire ne condamne personne : il aide à se comprendre. Si ça arrive, on la repose, et on repart au démarrage doux.",
+        "source": "Source : synthèse du programme, dans la tradition des rituels et accords explicites (Gottman)."
+      },
+      "exercices": [
+        {
+          "id": "COM.10.S3.E1",
+          "type": "qcm",
+          "question": "La charte de la langue commune est :",
+          "options": [
+            "Un contrat avec des clauses",
+            "Un dictionnaire : elle n'oblige et ne punit rien, elle aide à se comprendre",
+            "Un règlement intérieur",
+            "Un test à réussir"
+          ],
+          "bonneReponse": 1,
+          "feedback": "la distinction n'est pas cosmétique : un contrat se brandit, un dictionnaire se consulte. Le jour où quelqu'un brandit la charte, elle a cessé d'être la charte."
+        },
+        {
+          "id": "COM.10.S3.E2",
+          "type": "association",
+          "consigne": "Range chaque élément dans sa rubrique.",
+          "gauche": [
+            "Le mot code de pause",
+            "Le Dossier Dimanche, sa carte d'identité et ses trois lignes",
+            "Dimanche 18 h, canapé, café",
+            "La perche attitrée de ton cavalier dominant",
+            "\"Plus proches ou plus loin qu'avant ?\"",
+            "L'espace réservé à la dimension Attachement"
+          ],
+          "droite": [
+            "nos codes",
+            "nos classiques",
+            "nos rituels",
+            "nos réparations",
+            "nos questions réflexes",
+            "la page blanche"
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3], [4, 4], [5, 5]],
+          "feedback": "six rubriques, et remarque d'où vient chaque élément : niveau 6, niveau 9, niveau 7, niveaux 4 et 6, niveau 9, et l'avenir. La charte n'invente rien : elle rassemble ce que vous avez déjà construit."
+        },
+        {
+          "id": "COM.10.S3.E3",
+          "type": "qcm_multi",
+          "contexte": "En écrivant la rubrique des classiques, «p» propose une formulation de sa version du grand classique qui te semble injuste envers toi.",
+          "question": "Deux réponses valables se cachent dans la liste. Lesquelles ?",
+          "options": [
+            "La boucle : reformuler sa version jusqu'à son \"exactement\", puis écrire les deux versions côte à côte : la charte n'arbitre pas",
+            "La question du niveau 9 : \"qu'est-ce que ça représente pour toi, écrit comme ça ?\", et écouter l'histoire avant d'écrire quoi que ce soit",
+            "Corriger sa version : tu connais le programme mieux que «p»",
+            "Abandonner la rubrique, trop sensible"
+          ],
+          "bonnesReponses": [0, 1],
+          "feedback": "c est le piège du diplômé, retiens-le bien : ta maîtrise ne te donne pas la garde du dictionnaire. La charte appartient aux deux voix, y compris quand l'une des deux te pique. a et b sont deux portes vers la même page : celle où les deux versions coexistent, écrites."
+        },
+        {
+          "id": "COM.10.S3.E4",
+          "type": "vrai_faux",
+          "affirmation": "La charte doit être complète et parfaite dès le premier soir.",
+          "bonneReponse": false,
+          "feedback": "elle naît petite : six rubriques, quelques lignes chacune, 30 minutes. Sa rubrique la plus importante est la page blanche : une charte finie serait une langue morte. La vôtre a prévu de grandir."
+        },
+        {
+          "id": "COM.10.S3.E5",
+          "type": "qcm",
+          "question": "\"Tu ne respectes pas la charte !\" signifie que :",
+          "options": [
+            "Il faut ajouter des sanctions à la charte",
+            "La charte a changé de camp : de dictionnaire à tribunal. On la repose, et on repart au démarrage doux",
+            "La charte était une mauvaise idée",
+            "Il faut la réécrire entièrement"
+          ],
+          "bonneReponse": 1,
+          "feedback": "n'importe quel outil du programme peut être retourné en arme, tu l'as vu avec la fausse méta du niveau 8. Le test reste le même : est-ce que cette phrase rapproche ou est-ce qu'elle marque un point ? La charte marque des pages, jamais des points."
+        }
+      ],
+      "memo": {
+        "id": "COM.10.F3",
+        "texte": "La charte : un dictionnaire en six rubriques (codes, classiques, rituels, réparations, questions réflexes, page blanche). Écrire protège la langue, ne la fige pas. Si elle sert d'arme, elle a changé de camp : on la repose."
+      },
+      "action": {
+        "declencheur": "cette semaine, 30 minutes, idéalement au créneau de votre état des lieux.",
+        "action": "écrivez votre charte. Un seul endroit accessible aux deux (note partagée, page de carnet). Commencez par recopier ce qui existe déjà : le kit du niveau 6, le nom du grand classique et ses trois lignes du niveau 9, le créneau du dimanche, le minimum vital d'hier. Puis chacun ajoute ses trois questions réflexes préférées. Datez la première page.",
+        "variante": "écris ta charte personnelle, les six rubriques, tes lignes à toi, et laisse en face de chaque rubrique une colonne vide : la place de «p», prête pour le jour où la curiosité gagne. Une charte à une voix est une vraie charte : la tienne.",
+        "varianteLabel": "Variante solo"
+      }
+    },
+    {
+      "numero": 4,
+      "titre": "transmettre sans enseigner",
+      "rappels": [
+        {
+          "id": "COM.10.S4.R1",
+          "type": "qcm",
+          "question": "La charte est un dictionnaire, ce qui veut dire :",
+          "options": [
+            "Qu'elle liste des définitions officielles",
+            "Qu'elle aide à se comprendre sans obliger ni punir personne",
+            "Qu'elle doit être exhaustive",
+            "Qu'elle se consulte en cas de litige pour trancher"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.10.S4.R2",
+          "type": "qcm",
+          "question": "Le jour où quelqu'un lance \"tu ne respectes pas la charte !\" :",
+          "options": [
+            "La charte fonctionne enfin",
+            "La charte a changé de camp : on la repose et on repart au démarrage doux",
+            "Il faut la faire signer",
+            "Il faut un arbitre extérieur"
+          ],
+          "bonneReponse": 1
+        }
+      ],
+      "fiche": {
+        "titre": "une langue s'attrape plus qu'elle ne s'enseigne",
+        "resume": "Tu parles maintenant une langue que «p» n'a peut-être pas apprise. Trois voies de transmission, de la plus puissante à la plus fragile. Un : **la parler**. Dans un système à deux, on ne peut pas ne pas influencer : chaque démarrage doux change la réponse de «p», **un seul danseur qui change change la danse**. C'est la transmission qui ne peut pas être refusée, parce qu'elle ne demande rien à personne. Deux : **l'offrir, un mot à la fois**, comme un cadeau, jamais comme un devoir : le jeu des paris de carte, la private joke, le nom du grand classique. Trois : **l'expliquer**, la plus fragile, réservée aux moments où «p» demande. Et là, le piège mortel du diplômé : **le jargon comme arme** (\"tu es en pleine défensive, là\"). La règle absolue de toute la dimension : **le vocabulaire sert à te lire toi et à comprendre «p», jamais à étiqueter «p» à voix haute**. Et le jour où «p» sort un de tes mots sans y penser : aucun commentaire. Souris, et réponds dans la même langue.",
+        "contenu": "Tu parles maintenant une langue que «p» n'a peut-être pas apprise. Comment la transmettre ? Trois voies, de la plus puissante à la plus fragile.\n\nUn : **la parler**. Watzlawick l'a établi : dans un système à deux, **on ne peut pas ne pas influencer**. Chaque démarrage doux change la réponse de «p», chaque perche reçue change la perche suivante : **un seul danseur qui change change la danse**. C'est la transmission qui ne peut pas être refusée, parce qu'elle ne demande rien à personne.\n\nDeux : **l'offrir, un mot à la fois**. Un outil partagé comme un cadeau, jamais comme un devoir : le jeu des paris de carte un soir léger, la private joke, le nom du grand classique. Au bon moment, une fois, sans suite exigée.\n\nTrois : **l'expliquer**. La plus fragile, réservée aux moments où «p» demande. Et là, le piège mortel du diplômé : **le jargon comme arme**. \"Tu es en pleine défensive, là\", \"c'est une protestation d'attachement, ça\". Tu reconnais la fausse méta du niveau 8 : du mépris en costume de psychologue, aggravé d'un costume de professeur. La règle absolue de toute la dimension : **le vocabulaire du programme sert à te lire toi et à comprendre «p», jamais à étiqueter «p» à voix haute**.\n\nEt le signe que la langue s'attrape, tu le reconnaîtras : le jour où «p» sort un de tes mots sans y penser. Ce jour-là, aucun commentaire. **Souris, et réponds dans la même langue.**",
+        "source": "Source : Watzlawick (l'influence dans les systèmes), synthèse."
+      },
+      "exercices": [
+        {
+          "id": "COM.10.S4.E1",
+          "type": "qcm",
+          "question": "La voie de transmission la plus puissante :",
+          "options": [
+            "Expliquer le programme en détail",
+            "La parler : le modeling ne peut pas être refusé, parce qu'il ne demande rien. Un seul danseur qui change change la danse",
+            "Offrir l'abonnement en cadeau",
+            "Laisser des mémos bien en évidence"
+          ],
+          "bonneReponse": 1,
+          "feedback": "c'est de la systémique pure : tes démarrages doux, tes perches reçues, tes validations modifient mécaniquement les réponses de «p», sans que «p» ait rien à apprendre. Tes dernières semaines en sont déjà la preuve."
+        },
+        {
+          "id": "COM.10.S4.E2",
+          "type": "qcm",
+          "question": "\"Tu es en pleine défensive, là\" est :",
+          "options": [
+            "Une méta-communication de bon niveau",
+            "Le jargon comme arme : la fausse méta du niveau 8 en costume de professeur. Le vocabulaire sert à se lire, jamais à étiqueter l'autre à voix haute",
+            "Un bon moyen de transmettre le programme",
+            "Acceptable si c'est factuel"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le test ne change pas : cette phrase rapproche-t-elle, ou marque-t-elle un point avec un mot savant ? Un diagnostic lancé à voix haute déclenche exactement la défense qu'il prétend nommer, et il salit un mot qui t'était utile."
+        },
+        {
+          "id": "COM.10.S4.E3",
+          "type": "qcm",
+          "contexte": "«p» rentre en rogne contre un collègue et déroule l'histoire, débit mitraillette.",
+          "question": "L'occasion de transmission :",
+          "options": [
+            "\"Tu devrais lui faire un message je, à ce collègue.\"",
+            "Parler ta langue : \"solutions ou oreille ?\", puis la boucle, la validation. «p» reçoit toute l'écoute du programme sans un mot de théorie.",
+            "Résumer les 4 cavaliers appliqués à la situation du collègue",
+            "Rien : ce n'est pas un sujet de couple"
+          ],
+          "bonneReponse": 1,
+          "feedback": "b est la meilleure publicité qui existe pour ta langue : «p» repartira avec la sensation rare d'avoir été pleinement entendu, sans savoir pourquoi. a et c donnent un cours que personne n'a demandé. Et d oublie que le débrief du soir est précisément un rituel du programme : les sujets extérieurs sont son terrain."
+        },
+        {
+          "id": "COM.10.S4.E4",
+          "type": "qcm",
+          "contexte": "Un soir, «p», qui n'a jamais ouvert l'application, lâche avec un demi-sourire : \"Bon. C'est le Dossier Dimanche qui frappe à la porte, là, non ?\"",
+          "question": "Ta meilleure réponse :",
+          "options": [
+            "\"Ah, tu vois que ça marche, mon programme !\"",
+            "Sourire, et répondre dans la même langue : \"Lui-même. On lui donne ses 10 minutes maintenant, ou rendez-vous dimanche ?\"",
+            "Expliquer d'où vient la technique de l'externalisation, c'est passionnant",
+            "Noter mentalement que «p» progresse"
+          ],
+          "bonneReponse": 1,
+          "feedback": "ce moment est l'un des plus beaux de tout le programme : la langue vient de s'attraper. a et c la renvoient immédiatement à l'école, et d transforme un moment complice en évaluation. Une langue commune n'a pas d'auteur : elle a deux locuteurs."
+        },
+        {
+          "id": "COM.10.S4.E5",
+          "type": "vrai_faux",
+          "affirmation": "Si «p» ne s'intéresse jamais au programme, toute ta progression ne sert à rien.",
+          "bonneReponse": false,
+          "feedback": "un système à deux change dès qu'un seul change : tes démarrages, tes écoutes, tes réparations reçues ont déjà modifié la danse, que «p» connaisse ou non le nom des pas. La voie 1 ne demande la permission de personne, et c'est elle la plus puissante."
+        }
+      ],
+      "memo": {
+        "id": "COM.10.F4",
+        "texte": "Trois voies : la parler (imparable), l'offrir un mot à la fois (léger), l'expliquer (seulement sur demande). Le jargon comme arme est le piège du diplômé. Quand «p» sort un de tes mots : souris, et réponds dans la même langue."
+      },
+      "action": {
+        "declencheur": "cette semaine, une occasion naturelle avec «p».",
+        "action": "une transmission par la voie 1 ou 2, au choix : parle ta langue dans un moment où «p» en bénéficie directement (un débrief pleinement écouté, une perche reçue royalement), ou offre un seul mot en cadeau (le jeu des paris de carte, la private joke). Interdiction formelle de la voie 3, sauf demande explicite de «p».",
+        "variante": "si «p» suit aussi le programme, échangez vos rubriques \"questions réflexes\" de la charte, et adoptez chacun une question de l'autre. Une langue commune se métisse."
+      }
+    },
+    {
+      "numero": 5,
+      "titre": "le sommet, et l'art de ne plus y penser",
+      "rappels": [
+        {
+          "id": "COM.10.S5.R1",
+          "type": "qcm",
+          "question": "La voie de transmission la plus puissante :",
+          "options": [
+            "L'explication détaillée",
+            "La parler : le modeling, qui ne peut pas être refusé",
+            "Les mémos partagés",
+            "La répétition du vocabulaire"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.10.S5.R2",
+          "type": "qcm",
+          "question": "\"C'est une protestation d'attachement, ça\" lancé à «p» en pleine discussion :",
+          "options": [
+            "Est une belle preuve de maîtrise",
+            "Est le jargon comme arme : le vocabulaire sert à se lire, pas à étiqueter l'autre",
+            "Aide «p» à progresser",
+            "Est neutre"
+          ],
+          "bonneReponse": 1
+        }
+      ],
+      "fiche": {
+        "titre": "le tour d'honneur",
+        "resume": "Regarde le chemin : dix niveaux, et la plupart des couples n'en apprennent pas trois dans toute une vie. Un dernier piège t'attend, le plus élégant de tous : **le couple-laboratoire**. À trop aimer la langue, on peut se mettre à parler d'elle sans arrêt : évaluer chaque échange, débriefer chaque soirée, faire de la méta sur la méta. **Le but de la langue est de vivre, pas de parler de la langue.** Car le signe ultime de maîtrise : **des semaines entières sans penser aux outils, et des soirées qui coulent**. C'est le stade 4, une victoire qui ne se remarque pas, et c'est exactement pour ça qu'elle est la plus grande. Et maintenant, la suite : **la communication est la langue de votre couple, les six autres dimensions sont ce que vous avez à vous dire avec elle**. Ton examen de langue t'attend en session 6, et derrière lui, ton diplôme.",
+        "contenu": "Regarde le chemin. La carte et la musique. L'écoute qui ne répare pas. Le besoin sous le reproche. Les cavaliers et leurs antidotes. Les trois premières minutes. La pause et les perches. Les rendez-vous qui comptent. Les messages jamais prononcés. L'insoluble apprivoisé. Et maintenant : la langue écrite, entretenue, transmise. **Dix niveaux. La plupart des couples n'en apprennent pas trois dans toute une vie.**\n\nUn dernier piège t'attend, le plus élégant de tous : **le couple-laboratoire**. À trop aimer la langue, on peut se mettre à parler d'elle sans arrêt : évaluer chaque échange, débriefer chaque soirée, faire de la méta sur la méta. **Le but de la langue est de vivre, pas de parler de la langue.** Les outils sont au service des soirées ordinaires, jamais l'inverse.\n\nCar le signe ultime de maîtrise, tu le connais depuis la session 1 : **des semaines entières sans penser aux outils, et des soirées qui coulent**. C'est le stade 4. C'est une victoire qui ne se remarque pas, et c'est exactement pour ça qu'elle est la plus grande.\n\nEt maintenant, la suite. **La communication est la langue de votre couple. Les six autres dimensions sont ce que vous avez à vous dire avec elle** : la sécurité (Attachement), le désir (Intimité), les tempêtes (Gestion des conflits), les preuves d'amour (Langages), le soutien (Confiance), la direction (Projet commun). Une langue est faite pour dire quelque chose.\n\nTon examen de langue t'attend en session 6, et derrière lui, **ton diplôme**. Tu l'as mérité ligne à ligne.",
+        "source": "Source : synthèse des dix niveaux."
+      },
+      "exercices": [
+        {
+          "id": "COM.10.S5.E1",
+          "type": "association",
+          "consigne": "Associe chaque phase à sa conquête.",
+          "gauche": [
+            "Comprendre (niveaux 1 à 3)",
+            "Pratiquer (niveaux 4 à 7)",
+            "Co-créer (niveaux 8 à 10)"
+          ],
+          "droite": [
+            "voir sa carte, écouter vraiment, traduire les reproches en besoins",
+            "désarmer les cavaliers, ouvrir en douceur, réparer en vol, installer les rendez-vous",
+            "décoder l'implicite, dialoguer avec l'insoluble, écrire et transmettre sa langue"
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2]],
+          "feedback": "trois phases, une architecture : comprendre ce qui se passe, changer ce qui se joue, créer ce qui reste. C'est le plan de toutes les dimensions du programme : tu sais désormais exactement comment tu apprends."
+        },
+        {
+          "id": "COM.10.S5.E2",
+          "type": "qcm",
+          "contexte": "Depuis quelques semaines, chaque soirée se termine par son débrief, chaque échange reçoit sa note mentale, chaque dimanche son point méta approfondi. Hier, «p» a soupiré : \"On peut juste... passer une soirée, parfois ?\"",
+          "question": "Ton diagnostic d'expert :",
+          "options": [
+            "«p» rejette le programme, c'est inquiétant",
+            "Le couple-laboratoire : la langue est devenue surveillance. Prescription : une semaine de vacances d'outils délibérée (les réflexes du stade 4 continueront tout seuls, c'est justement le test), et le point méta redevient mensuel",
+            "Il manque un rituel supplémentaire pour cadrer les débriefs",
+            "Tout arrêter définitivement, le programme a échoué"
+          ],
+          "bonneReponse": 1,
+          "feedback": "c'est le piège de l'excès de tout le programme, réservé aux meilleurs élèves : sur-traiter la relation elle-même. Le soupir de «p» n'attaque pas la langue, il réclame ce pour quoi elle existe : des soirées ordinaires qui coulent. Et note la beauté du test : si pendant les vacances d'outils tes réflexes sortent tout seuls, tu viens de te prouver le stade 4."
+        },
+        {
+          "id": "COM.10.S5.E3",
+          "type": "qcm",
+          "question": "Le signe ultime de maîtrise de cette dimension :",
+          "options": [
+            "Citer les dix niveaux de mémoire",
+            "Des semaines entières sans penser aux outils, et des soirées qui coulent : la victoire invisible du stade 4",
+            "Utiliser consciemment un outil par heure",
+            "Gagner tous les désaccords"
+          ],
+          "bonneReponse": 1,
+          "feedback": "d mérite un dernier sourire d'adieu : tu sais depuis le niveau 9 que sur l'essentiel, gagner n'a jamais été le but. Et b dit la vérité étrange de cette formation : sa réussite finale, c'est qu'on l'oublie. Le diplôme, lui, ne s'oubliera pas."
+        },
+        {
+          "id": "COM.10.S5.E4",
+          "type": "vrai_faux",
+          "affirmation": "Terminer cette dimension signifie que le travail de communication est terminé.",
+          "bonneReponse": false,
+          "feedback": "une langue s'entretient (la question de carte, le protocole de rechute, le minimum vital, la charte qui grandit), et surtout : elle attend d'avoir des choses à dire. Six territoires t'attendent, et ta langue les rendra tous plus faciles à explorer."
+        },
+        {
+          "id": "COM.10.S5.E5",
+          "type": "tri",
+          "consigne": "Associe chaque question réflexe à sa phase d'origine.",
+          "categories": ["Comprendre", "Pratiquer", "Co-créer"],
+          "items": [
+            { "texte": "\"Qu'est-ce que la musique dit ?\"", "categorie": 0 },
+            { "texte": "\"Solutions ou oreille ?\"", "categorie": 0 },
+            { "texte": "\"C'est quoi ma première note ?\"", "categorie": 1 },
+            { "texte": "\"Mur ou pause annoncée ?\"", "categorie": 1 },
+            { "texte": "\"On monte d'un étage ?\"", "categorie": 2 },
+            { "texte": "\"Chat ou message, et ai-je vérifié ?\"", "categorie": 2 }
+          ],
+          "feedback": "six questions, dix niveaux, une langue. Elles tiennent sur la dernière page de ta charte, et bientôt, tu n'auras même plus besoin de les lire."
+        }
+      ],
+      "memo": {
+        "id": "COM.10.F5",
+        "texte": "Dernier piège : le couple-laboratoire (le but de la langue est de vivre, pas de parler de la langue). Signe ultime de maîtrise : des semaines sans y penser. La communication est la langue ; les six autres dimensions sont ce qu'on se dit avec."
+      },
+      "action": {
+        "declencheur": "ce soir, 10 minutes, ⟨seule|seul⟩ ou à deux.",
+        "action": "la cérémonie privée. Relis ta charte à voix haute, du premier code à la page blanche. Ajoute la date en bas. Puis va passer ton examen de langue : la session 6 t'attend, et derrière elle, ton diplôme.",
+        "variante": "décidez ensemble du premier mot de la page blanche : la prochaine dimension que vous ouvrez, et pourquoi celle-là. C'est votre premier choix de couple diplômé."
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "COM.10.Q1",
+        "type": "qcm",
+        "question": "Le bon ordre des quatre stades de la compétence :",
+        "options": [
+          "Compétence consciente, compétence inconsciente, incompétence consciente, incompétence inconsciente",
+          "Incompétence inconsciente, incompétence consciente, compétence consciente, compétence inconsciente",
+          "L'ordre varie selon les personnes",
+          "Il n'y a que deux stades"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.10.Q2",
+        "type": "qcm",
+        "question": "Se sentir parfois maladroit en appliquant les outils signifie :",
+        "options": [
+          "Une régression",
+          "Le stade 3, la compétence consciente : avant, on était fluide et nocif à la fois",
+          "Que les outils sont mauvais",
+          "Qu'il faut abandonner"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.10.Q3",
+        "type": "qcm",
+        "question": "Sous stress (semaine noire, fatigue), le cerveau :",
+        "options": [
+          "Devient meilleur en communication",
+          "Repasse en langue d'origine : la rechute est la norme documentée, et le protocole tient en trois gestes (repérer, nommer, rouvrir un mémo)",
+          "Oublie définitivement le programme",
+          "Doit être ménagé par le silence total"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.10.Q4",
+        "type": "qcm",
+        "question": "Ta phrase-code qui ressort en rafale signale :",
+        "options": [
+          "Rien de particulier",
+          "Qu'un message plus grand se cache : c'est un détecteur de ton tableau de bord, l'heure de te traduire",
+          "Que «p» doit deviner",
+          "Que la conversation est finie"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.10.Q5",
+        "type": "qcm",
+        "question": "La charte de la langue commune est :",
+        "options": [
+          "Un contrat qui engage",
+          "Un dictionnaire : six rubriques, dont la page blanche, qui aide à se comprendre sans obliger ni punir",
+          "Un règlement avec des sanctions",
+          "Un document à faire valider par un tiers"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.10.Q6",
+        "type": "qcm",
+        "question": "\"Tu ne respectes pas la charte !\" :",
+        "options": [
+          "Prouve que la charte fonctionne",
+          "Signale qu'elle a changé de camp, de dictionnaire à tribunal : on la repose et on repart au démarrage doux",
+          "Est une méta-communication saine",
+          "Mérite une clause supplémentaire"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.10.Q7",
+        "type": "qcm",
+        "question": "La voie de transmission la plus puissante de ta langue à «p» :",
+        "options": [
+          "L'expliquer en détail",
+          "La parler : le modeling ne peut pas être refusé, un seul danseur qui change change la danse",
+          "L'imposer par des règles",
+          "Le jargon utilisé à voix haute"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.10.Q8",
+        "type": "qcm",
+        "question": "Le couple-laboratoire (tout débriefer, tout évaluer, méta permanente) :",
+        "options": [
+          "Est le but final du programme",
+          "Est le piège de l'excès du diplômé : le but de la langue est de vivre, pas de parler de la langue. Prescription : des vacances d'outils, les réflexes du stade 4 continuent seuls",
+          "Est recommandé la première année",
+          "N'existe pas"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.10.Q9",
+        "type": "qcm",
+        "question": "Les deux niveaux présents dans tout message :",
+        "options": [
+          "Le vrai et le faux",
+          "Le fond (l'information) et la musique (ce que le ton, le moment et le corps disent du lien)",
+          "Le poli et le direct",
+          "L'oral et l'écrit"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.10.Q10",
+        "type": "qcm",
+        "question": "Le ratio des couples qui durent, selon Gottman :",
+        "options": [
+          "1 interaction positive pour 1 négative",
+          "5 interactions positives pour 1 négative : le réservoir qui permet d'encaisser les secousses",
+          "2 pour 1",
+          "10 pour 1, sinon rien"
+        ],
+        "bonneReponse": 1
+      }
+    ],
+    "messageValidation": "Dimension complétée.",
+    "messageEchec": "Pas encore, et aucune inquiétude : ce dernier examen balaie tout le niveau. Tes 5 fiches mémo contiennent chaque réponse. Relis-les tranquillement, le diplôme ne s'envole pas : il t'attend."
+  },
+  "special": {
+    "type": "fin_dimension",
+    "sousTitre": "10 niveaux. 60 sessions. Une langue commune.",
+    "dimensionTitre": "Communication et écoute",
+    "titreDiplome": "⟨Experte|Expert⟩ en communication et écoute",
+    "statsDiplome": "60 sessions · 10 quiz validés · 1 langue commune",
+    "pont": {
+      "texte": "Une langue est faite pour dire quelque chose. La vôtre est prête : il lui reste des territoires.",
+      "derniereLigne": "Votre charte a une page blanche. Chaque dimension terminée y ajoutera la sienne."
+    }
+  }
+}

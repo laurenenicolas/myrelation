@@ -2,11 +2,13 @@
 import { useMemo, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import type { FicheCours, LevelV2, QuizQuestion, SessionV2 } from '../lib/level-types';
+import { finDimensionOf } from '../lib/level-types';
 import type { DimensionKey, UserProfile } from '../lib/types';
 import { useProgrammeStore } from '../lib/store';
 import { getDimensionMeta } from '../data/dimensions';
 import { genderize, capitalizeFirst } from '../lib/accord';
 import { ExerciseView, type ExerciseResult } from './exercises/ExerciseView';
+import { FinDimensionScreen } from './FinDimensionScreen';
 import {
   trackDimensionTerminee,
   trackNiveauValide,
@@ -45,7 +47,8 @@ type QuizStep =
   | { kind: 'quiz-intro' }
   | { kind: 'quiz-q'; i: number }
   | { kind: 'quiz-result' }
-  | { kind: 'quiz-memos' };
+  | { kind: 'quiz-memos' }
+  | { kind: 'fin-dimension' };
 
 type Step = LearnStep | QuizStep;
 
@@ -256,7 +259,13 @@ export function SessionPlayerV2({
     } else {
       trackQuizEchoue(dimensionKey, level.niveau, finalScore);
     }
-    setStep({ kind: 'quiz-result' });
+    // Niveau 10 validé → l'écran de fin de dimension remplace le message
+    // de validation (diplôme, collection, pont vers la suite).
+    if (passed && finDimensionOf(level)) {
+      setStep({ kind: 'fin-dimension' });
+    } else {
+      setStep({ kind: 'quiz-result' });
+    }
     setAnswered(false);
     scrollTop();
   }
@@ -738,6 +747,13 @@ export function SessionPlayerV2({
             </div>
           )}
 
+          {isQuiz && step.kind === 'fin-dimension' && finDimensionOf(level) && (
+            <FinDimensionScreen
+              spec={finDimensionOf(level)!}
+              dimensionKey={dimensionKey}
+            />
+          )}
+
           {isQuiz && step.kind === 'quiz-memos' && (
             <div>
               <p className={styles.qKicker}>Tes 5 mémos du niveau {level.niveau}</p>
@@ -758,16 +774,18 @@ export function SessionPlayerV2({
         </div>
       </div>
 
-      <div className={styles.sFoot}>
-        <button
-          type="button"
-          className={styles.next}
-          disabled={!canContinue}
-          onClick={advance}
-        >
-          {footLabel}
-        </button>
-      </div>
+      {step.kind !== 'fin-dimension' && (
+        <div className={styles.sFoot}>
+          <button
+            type="button"
+            className={styles.next}
+            disabled={!canContinue}
+            onClick={advance}
+          >
+            {footLabel}
+          </button>
+        </div>
+      )}
     </div>
   );
 }

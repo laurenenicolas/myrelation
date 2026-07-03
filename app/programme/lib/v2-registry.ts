@@ -9,6 +9,7 @@ import communicationNiveau6 from '../content/communication/niveau-6.json';
 import communicationNiveau7 from '../content/communication/niveau-7.json';
 import communicationNiveau8 from '../content/communication/niveau-8.json';
 import communicationNiveau9 from '../content/communication/niveau-9.json';
+import communicationNiveau10 from '../content/communication/niveau-10.json';
 
 /**
  * Registre des niveaux disponibles au format v2 (contenu JSON).
@@ -29,6 +30,7 @@ const V2_LEVELS: Partial<Record<DimensionKey, Record<number, LevelV2>>> = {
     7: communicationNiveau7 as unknown as LevelV2,
     8: communicationNiveau8 as unknown as LevelV2,
     9: communicationNiveau9 as unknown as LevelV2,
+    10: communicationNiveau10 as unknown as LevelV2,
   },
 };
 
