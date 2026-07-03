@@ -5,7 +5,7 @@ import { useProgrammeStore } from '../../lib/store';
 import { dimensionsMeta } from '../../data/dimensions';
 import { program, nextSessionFor } from '../../lib/program';
 import type { DimensionKey } from '../../lib/types';
-import { genderize } from '../../lib/accord';
+import { genderize, capitalizeFirst } from '../../lib/accord';
 import styles from '../../programme.module.css';
 
 const WEATHERS = [
@@ -219,12 +219,12 @@ export function AccueilView() {
             <div className={styles.anchor2}>{focusDim.label}</div>
             <h2>
               {nextSession
-                ? genderize(nextSession.title, profile)
+                ? capitalizeFirst(genderize(nextSession.title, profile))
                 : 'Tout le contenu disponible est fait pour aujourd\'hui'}
             </h2>
             <p className={styles.sub}>
               {nextSession
-                ? genderize(nextSession.intro, profile)
+                ? capitalizeFirst(genderize(nextSession.intro, profile))
                 : 'D\'autres modules arrivent bientôt,reviens pour ta prochaine session.'}
             </p>
             <button

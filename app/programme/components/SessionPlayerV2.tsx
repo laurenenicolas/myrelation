@@ -1,11 +1,11 @@
 'use client';
 import { useMemo, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
-import type { LevelV2, QuizQuestion, SessionV2 } from '../lib/level-types';
+import type { FicheCours, LevelV2, QuizQuestion, SessionV2 } from '../lib/level-types';
 import type { DimensionKey, UserProfile } from '../lib/types';
 import { useProgrammeStore } from '../lib/store';
 import { getDimensionMeta } from '../data/dimensions';
-import { genderize } from '../lib/accord';
+import { genderize, capitalizeFirst } from '../lib/accord';
 import { ExerciseView, type ExerciseResult } from './exercises/ExerciseView';
 import {
   trackDimensionTerminee,
@@ -188,10 +188,26 @@ export function SessionPlayerV2({
     setAnswered(true);
   }
 
+  /**
+   * En quiz, la sélection reste MODIFIABLE jusqu'au "Continuer" : chaque
+   * clic ré-émet la réponse, on ne garde que la dernière (bufferisée ici),
+   * appliquée au score au moment d'avancer.
+   */
+  const pendingQuiz = useRef<{ index: number; result: ExerciseResult } | null>(null);
+
   function handleQuizAnswered(idx: number, r: ExerciseResult) {
-    const item = asked[idx];
-    setExerciseAnswer(item.q.id, r.value);
-    const correct = r.correct === true;
+    pendingQuiz.current = { index: idx, result: r };
+    setAnswered(true);
+  }
+
+  /** Applique la dernière réponse de la question courante. Renvoie le delta de score. */
+  function commitQuizAnswer(): number {
+    const p = pendingQuiz.current;
+    if (!p) return 0;
+    pendingQuiz.current = null;
+    const item = asked[p.index];
+    setExerciseAnswer(item.q.id, p.result.value);
+    const correct = p.result.correct === true;
     if (correct) setQuizScore((s) => s + 1);
 
     // Trace pour la correction finale
@@ -200,12 +216,12 @@ export function SessionPlayerV2({
     let expected: string;
     if (item.q.type === 'vrai_faux') {
       enonce = item.q.affirmation;
-      given = (r.value as boolean) ? 'Vrai' : 'Faux';
+      given = (p.result.value as boolean) ? 'Vrai' : 'Faux';
       expected = item.q.bonneReponse ? 'Vrai' : 'Faux';
     } else {
       enonce = item.q.question;
-      // r.value est un index dans l'ordre AFFICHÉ ; remap vers l'original
-      const shownIdx = r.value as number;
+      // value est un index dans l'ordre AFFICHÉ ; remap vers l'original
+      const shownIdx = p.result.value as number;
       const origIdx = item.optionOrder ? item.optionOrder[shownIdx] : shownIdx;
       given = item.q.options[origIdx];
       expected = item.q.options[item.q.bonneReponse];
@@ -214,7 +230,7 @@ export function SessionPlayerV2({
       ...t,
       { id: item.q.id, enonce, given, expected, correct },
     ]);
-    setAnswered(true);
+    return correct ? 1 : 0;
   }
 
   function finishLearnSession() {
@@ -225,17 +241,17 @@ export function SessionPlayerV2({
     scrollTop();
   }
 
-  function finishQuiz() {
-    const passed = quizScore >= level.quiz.seuil;
+  function finishQuiz(finalScore: number) {
+    const passed = finalScore >= level.quiz.seuil;
     incrementQuizAttempt(level.id);
     if (passed) {
       markSessionFinished(dimensionKey, sessionId);
       markLevelValidated(dimensionKey, level.niveau);
-      trackQuizReussi(dimensionKey, level.niveau, quizScore);
+      trackQuizReussi(dimensionKey, level.niveau, finalScore);
       trackNiveauValide(dimensionKey, level.niveau);
       if (level.niveau === 10) trackDimensionTerminee(dimensionKey);
     } else {
-      trackQuizEchoue(dimensionKey, level.niveau, quizScore);
+      trackQuizEchoue(dimensionKey, level.niveau, finalScore);
     }
     setStep({ kind: 'quiz-result' });
     setAnswered(false);
@@ -253,6 +269,7 @@ export function SessionPlayerV2({
     setAsked(reshuffled);
     setQuizTraces([]);
     setQuizScore(0);
+    pendingQuiz.current = null;
     setAttemptNumber((n) => n + 1);
     setStep({ kind: 'quiz-q', i: 0 });
     setAnswered(false);
@@ -323,10 +340,13 @@ export function SessionPlayerV2({
       case 'quiz-intro':
         setStep({ kind: 'quiz-q', i: 0 });
         return;
-      case 'quiz-q':
+      case 'quiz-q': {
+        // Applique la dernière réponse choisie (modifiable jusqu'ici)
+        const delta = commitQuizAnswer();
         if (step.i + 1 < asked.length) setStep({ kind: 'quiz-q', i: step.i + 1 });
-        else finishQuiz();
+        else finishQuiz(quizScore + delta);
         return;
+      }
       case 'quiz-result':
         router.push('/programme');
         return;
@@ -438,10 +458,10 @@ export function SessionPlayerV2({
                 </svg>
               </div>
               <p className={styles.qKicker}>
-                {level.titre} · session {sessionNumero} sur 6
+                {capitalizeFirst(level.titre)} · session {sessionNumero} sur 6
               </p>
-              <h2>{g(session.titre)}</h2>
-              <p>{g(session.fiche.titre)}</p>
+              <h2>{capitalizeFirst(g(session.titre))}</h2>
+              <p>{capitalizeFirst(g(session.fiche.titre))}</p>
             </div>
           )}
 
@@ -474,27 +494,7 @@ export function SessionPlayerV2({
           )}
 
           {session && step.kind === 'fiche' && (
-            <div>
-              <p className={styles.qKicker}>Fiche de cours</p>
-              <h2 className={styles.q}>{g(session.fiche.titre)}</h2>
-              <div className={styles.capsule}>
-                {session.fiche.contenu.split('\n\n').map((para, i) => (
-                  <p key={i} style={{ margin: i === 0 ? 0 : '12px 0 0' }}>
-                    {renderBold(g(para))}
-                  </p>
-                ))}
-                <p
-                  style={{
-                    margin: '14px 0 0',
-                    fontSize: 12,
-                    fontStyle: 'italic',
-                    opacity: 0.75,
-                  }}
-                >
-                  {g(session.fiche.source)}
-                </p>
-              </div>
-            </div>
+            <FicheView fiche={session.fiche} g={g} />
           )}
 
           {session && step.kind === 'exo' && (
@@ -589,13 +589,13 @@ export function SessionPlayerV2({
                   Ton action du jour
                 </div>
                 <div className={styles.adTxt}>
-                  <b>Déclencheur :</b> {g(session.action.declencheur)}
+                  <b>Déclencheur :</b> {capitalizeFirst(g(session.action.declencheur))}
                 </div>
                 <div className={styles.adTxt}>
-                  <b>Action :</b> {g(session.action.action)}
+                  <b>Action :</b> {capitalizeFirst(g(session.action.action))}
                 </div>
                 <div className={styles.adTxt}>
-                  <b>Variante à deux :</b> {g(session.action.variante)}
+                  <b>Variante à deux :</b> {capitalizeFirst(g(session.action.variante))}
                 </div>
               </div>
               <ActionDoneToggle
@@ -638,7 +638,7 @@ export function SessionPlayerV2({
                 </svg>
               </div>
               <p className={styles.qKicker}>
-                {level.titre} · quiz de validation
+                {capitalizeFirst(level.titre)} · quiz de validation
               </p>
               <h2>Quiz de validation du niveau {level.niveau}</h2>
               <p>
@@ -759,6 +759,74 @@ export function SessionPlayerV2({
         >
           {footLabel}
         </button>
+      </div>
+    </div>
+  );
+}
+
+/* ---------------------------------------------------------------------------
+ * Fiche de cours — version condensée par défaut, "En savoir plus" déplie
+ * le contenu complet (verbatim). Si pas de résumé, contenu complet direct.
+ * -------------------------------------------------------------------------*/
+
+function FicheView({
+  fiche,
+  g,
+}: {
+  fiche: FicheCours;
+  g: (t: string | undefined) => string;
+}) {
+  const [expanded, setExpanded] = useState(false);
+  const hasResume = Boolean(fiche.resume);
+  const showFull = !hasResume || expanded;
+
+  return (
+    <div>
+      <p className={styles.qKicker}>Fiche de cours</p>
+      <h2 className={styles.q}>{capitalizeFirst(g(fiche.titre))}</h2>
+      <div className={styles.capsule}>
+        {!showFull && fiche.resume && (
+          <>
+            <p style={{ margin: 0 }}>{renderBold(g(fiche.resume))}</p>
+            <button
+              type="button"
+              className={styles.link}
+              style={{ marginTop: 12 }}
+              onClick={() => setExpanded(true)}
+            >
+              En savoir plus
+            </button>
+          </>
+        )}
+        {showFull && (
+          <>
+            {fiche.contenu.split('\n\n').map((para, i) => (
+              <p key={i} style={{ margin: i === 0 ? 0 : '12px 0 0' }}>
+                {renderBold(g(para))}
+              </p>
+            ))}
+            {hasResume && (
+              <button
+                type="button"
+                className={styles.link}
+                style={{ marginTop: 12 }}
+                onClick={() => setExpanded(false)}
+              >
+                Réduire
+              </button>
+            )}
+          </>
+        )}
+        <p
+          style={{
+            margin: '14px 0 0',
+            fontSize: 12,
+            fontStyle: 'italic',
+            opacity: 0.75,
+          }}
+        >
+          {g(fiche.source)}
+        </p>
       </div>
     </div>
   );

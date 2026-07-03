@@ -12,7 +12,7 @@ import type {
 } from '../../lib/level-types';
 import type { UserProfile } from '../../lib/types';
 import type { StoredExerciseAnswer } from '../../lib/store';
-import { genderize } from '../../lib/accord';
+import { genderize, capitalizeFirst } from '../../lib/accord';
 import styles from '../../programme.module.css';
 
 /**
@@ -81,7 +81,31 @@ function Contexte({ texte, g }: { texte?: string; g: GFn }) {
 /** Feedback pédagogique, toujours affiché après réponse (hors quiz). */
 function Feedback({ texte, g }: { texte?: string; g: GFn }) {
   if (!texte) return null;
-  return <div className={styles.qnote}>{g(texte)}</div>;
+  return <div className={styles.qnote}>{capitalizeFirst(g(texte))}</div>;
+}
+
+/** Bouton de validation interne à l'exercice (avant lui, la sélection
+ *  reste modifiable : on peut corriger un mauvais clic). */
+function ValidateButton({
+  disabled,
+  onClick,
+  label = 'Valider ma réponse',
+}: {
+  disabled: boolean;
+  onClick: () => void;
+  label?: string;
+}) {
+  return (
+    <button
+      type="button"
+      className={styles.next}
+      style={{ marginTop: 10 }}
+      disabled={disabled}
+      onClick={onClick}
+    >
+      {label}
+    </button>
+  );
 }
 
 /* ---------------------------------------------------------------------------
@@ -100,12 +124,22 @@ function QcmView({
   onAnswered: (r: ExerciseResult) => void;
 }) {
   const [pick, setPick] = useState<number | null>(null);
-  const revealed = pick !== null && !hideFeedback;
+  const [validated, setValidated] = useState(false);
+  const revealed = validated && !hideFeedback;
 
   function choose(i: number) {
-    if (pick !== null) return;
+    if (validated) return;
     setPick(i);
-    onAnswered({ correct: i === exo.bonneReponse, value: i });
+    // Mode quiz : pas de bouton valider, la sélection reste modifiable
+    // jusqu'au "Continuer" ; chaque changement ré-émet la réponse et le
+    // player ne garde que la dernière.
+    if (hideFeedback) onAnswered({ correct: i === exo.bonneReponse, value: i });
+  }
+
+  function validate() {
+    if (pick === null || validated) return;
+    setValidated(true);
+    onAnswered({ correct: pick === exo.bonneReponse, value: pick });
   }
 
   return (
@@ -114,17 +148,18 @@ function QcmView({
       <h2 className={styles.q}>{g(exo.question)}</h2>
       {exo.options.map((opt, i) => {
         let cls = styles.opt;
-        if (pick !== null) {
-          if (revealed && i === exo.bonneReponse) cls += ` ${styles.good}`;
-          else if (revealed && i === pick) cls += ` ${styles.bad}`;
-          else if (!revealed && i === pick) cls += ` ${styles.pick}`;
-        }
+        if (revealed && i === exo.bonneReponse) cls += ` ${styles.good}`;
+        else if (revealed && i === pick) cls += ` ${styles.bad}`;
+        else if (!revealed && i === pick) cls += ` ${styles.pick}`;
         return (
           <button key={i} type="button" className={cls} onClick={() => choose(i)}>
             {g(opt)}
           </button>
         );
       })}
+      {!hideFeedback && !validated && (
+        <ValidateButton disabled={pick === null} onClick={validate} />
+      )}
       {revealed && <Feedback texte={exo.feedback} g={g} />}
     </div>
   );
@@ -146,12 +181,19 @@ function VraiFauxView({
   onAnswered: (r: ExerciseResult) => void;
 }) {
   const [pick, setPick] = useState<boolean | null>(null);
-  const revealed = pick !== null && !hideFeedback;
+  const [validated, setValidated] = useState(false);
+  const revealed = validated && !hideFeedback;
 
   function choose(v: boolean) {
-    if (pick !== null) return;
+    if (validated) return;
     setPick(v);
-    onAnswered({ correct: v === exo.bonneReponse, value: v });
+    if (hideFeedback) onAnswered({ correct: v === exo.bonneReponse, value: v });
+  }
+
+  function validate() {
+    if (pick === null || validated) return;
+    setValidated(true);
+    onAnswered({ correct: pick === exo.bonneReponse, value: pick });
   }
 
   return (
@@ -161,17 +203,18 @@ function VraiFauxView({
       <h2 className={styles.q}>&laquo;&nbsp;{g(exo.affirmation)}&nbsp;&raquo;</h2>
       {[true, false].map((v) => {
         let cls = styles.opt;
-        if (pick !== null) {
-          if (revealed && v === exo.bonneReponse) cls += ` ${styles.good}`;
-          else if (revealed && v === pick) cls += ` ${styles.bad}`;
-          else if (!revealed && v === pick) cls += ` ${styles.pick}`;
-        }
+        if (revealed && v === exo.bonneReponse) cls += ` ${styles.good}`;
+        else if (revealed && v === pick) cls += ` ${styles.bad}`;
+        else if (!revealed && v === pick) cls += ` ${styles.pick}`;
         return (
           <button key={String(v)} type="button" className={cls} onClick={() => choose(v)}>
             {v ? 'Vrai' : 'Faux'}
           </button>
         );
       })}
+      {!hideFeedback && !validated && (
+        <ValidateButton disabled={pick === null} onClick={validate} />
+      )}
       {revealed && <Feedback texte={exo.feedback} g={g} />}
     </div>
   );
@@ -295,6 +338,15 @@ function TriView({
           <p className={styles.microNote}>
             Élément {current + 1} sur {exo.items.length}
           </p>
+          {answers.length > 0 && (
+            <button
+              type="button"
+              className={styles.link}
+              onClick={() => setAnswers([])}
+            >
+              Recommencer le classement
+            </button>
+          )}
         </>
       )}
 
@@ -383,6 +435,15 @@ function AssociationView({
           <p className={styles.microNote}>
             Élément {current + 1} sur {exo.gauche.length}
           </p>
+          {picks.length > 0 && (
+            <button
+              type="button"
+              className={styles.link}
+              onClick={() => setPicks([])}
+            >
+              Recommencer les associations
+            </button>
+          )}
         </>
       )}
 
@@ -488,15 +549,21 @@ function AutoPositionnementView({
   onAnswered: (r: ExerciseResult) => void;
 }) {
   const [pick, setPick] = useState<number | null>(null);
+  const [validated, setValidated] = useState(false);
 
   function choose(i: number) {
-    if (pick !== null) return;
+    if (validated) return;
     setPick(i);
-    onAnswered({ value: i });
+  }
+
+  function validate() {
+    if (pick === null || validated) return;
+    setValidated(true);
+    onAnswered({ value: pick });
   }
 
   const feedback =
-    pick === null
+    !validated || pick === null
       ? undefined
       : exo.feedbacksParOption?.[pick] ?? exo.feedbackCommun;
 
@@ -512,14 +579,15 @@ function AutoPositionnementView({
             key={i}
             type="button"
             className={cls}
-            style={pick !== null && pick !== i ? { opacity: 0.45 } : undefined}
+            style={validated && pick !== i ? { opacity: 0.45 } : undefined}
             onClick={() => choose(i)}
           >
             {g(opt)}
           </button>
         );
       })}
-      {pick !== null && <Feedback texte={feedback} g={g} />}
+      {!validated && <ValidateButton disabled={pick === null} onClick={validate} />}
+      {validated && <Feedback texte={feedback} g={g} />}
     </div>
   );
 }

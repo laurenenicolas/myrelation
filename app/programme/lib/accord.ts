@@ -32,3 +32,17 @@ export function genderizeAll(items: string[] | undefined, profile: UserProfile):
   if (!items) return [];
   return items.map((s) => genderize(s, profile));
 }
+
+/**
+ * Met en majuscule la première lettre d'un texte à l'AFFICHAGE.
+ * Le contenu source (markdown/JSON) reste verbatim : beaucoup de
+ * feedbacks et de titres y commencent volontairement en minuscule,
+ * mais à l'écran une phrase qui démarre sans majuscule perturbe.
+ * Saute les caractères non alphabétiques (guillemets, chiffres…).
+ */
+export function capitalizeFirst(text: string | undefined): string {
+  if (!text) return '';
+  const i = text.search(/\p{L}/u);
+  if (i === -1) return text;
+  return text.slice(0, i) + text[i].toUpperCase() + text.slice(i + 1);
+}

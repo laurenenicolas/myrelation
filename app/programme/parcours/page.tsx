@@ -6,6 +6,7 @@ import { QuizGateScreen } from '../components/QuizGateScreen';
 import { dimensionsMeta } from '../data/dimensions';
 import { program, nextSessionFor } from '../lib/program';
 import { useProgrammeStore } from '../lib/store';
+import { capitalizeFirst } from '../lib/accord';
 import styles from '../programme.module.css';
 
 export default function ParcoursPage() {
@@ -164,7 +165,7 @@ export default function ParcoursPage() {
                               {lvl.n}
                             </div>
                             <div style={{ flex: 1, fontSize: 13.5 }}>
-                              <b style={{ fontWeight: 500 }}>{lvl.title}</b>
+                              <b style={{ fontWeight: 500 }}>{capitalizeFirst(lvl.title)}</b>
                               <span
                                 style={{
                                   display: 'block',
@@ -235,7 +236,9 @@ export default function ParcoursPage() {
                                 >
                                   {done ? '✓' : s.kind === 'quiz' ? 'Q' : s.id.split('.').pop()}
                                 </div>
-                                <div style={{ flex: 1, fontSize: 12.5 }}>{s.title}</div>
+                                <div style={{ flex: 1, fontSize: 12.5 }}>
+                                  {capitalizeFirst(s.title)}
+                                </div>
                                 {/* Vrai badge-bouton, bien visible et tapable */}
                                 <span
                                   style={{

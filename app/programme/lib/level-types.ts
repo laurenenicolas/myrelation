@@ -111,6 +111,12 @@ export type Exercice =
 
 export type FicheCours = {
   titre: string;
+  /**
+   * Version condensée de la fiche (2-4 phrases), affichée par défaut.
+   * Le contenu complet reste accessible via "En savoir plus".
+   * Si absent, le contenu complet est affiché directement.
+   */
+  resume?: string;
   /** Paragraphes séparés par \n\n */
   contenu: string;
   source: string;
