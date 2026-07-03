@@ -1,0 +1,730 @@
+{
+  "id": "COM.6",
+  "dimension": "communication",
+  "niveau": 6,
+  "titre": "réparer en pleine conversation",
+  "phase": "pratiquer",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "pourquoi 20 minutes (la promesse tenue)",
+      "rappels": [
+        {
+          "id": "COM.6.S1.R1",
+          "type": "qcm",
+          "question": "D'après l'étude de Carrère et Gottman, l'issue d'une conversation de 15 minutes :",
+          "options": [
+            "Dépend surtout du sujet",
+            "Se lit dans ses 3 premières minutes",
+            "Est imprévisible",
+            "Dépend de qui parle en premier"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.6.S1.R2",
+          "type": "qcm",
+          "question": "La recette du démarrage en douceur :",
+          "options": [
+            "Compliment, critique, compliment",
+            "Reconnaissance sincère, je plus fait caméra, sentiment, besoin, demande polie",
+            "Humour, surprise, conclusion",
+            "Preuves, arguments, verdict"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.6.S1.R3",
+          "type": "qcm",
+          "question": "«p» ouvre la conversation brutalement. Tes deux outils :",
+          "options": [
+            "Se défendre ou se taire",
+            "Entendre le besoin sous l'emballage, ou proposer un redémarrage (\"on la refait ?\")",
+            "Répondre sur le même ton",
+            "Noter le grief pour plus tard"
+          ],
+          "bonneReponse": 1
+        }
+      ],
+      "fiche": {
+        "titre": "vingt minutes, la promesse la plus ancienne du programme",
+        "resume": "Depuis le niveau 1, ce programme te promet un protocole complet de pause : **promesse tenue**, ce niveau le livre, de la demande au retour. Quand la submersion arrive, le corps injecte ses hormones de stress : vision tunnel, mémoire réduite, capacité d'écoute quasi nulle. Le cerveau ne peut littéralement plus traiter ce que dit «p» : **la volonté ne suffit pas, c'est de la chimie**. Et ces hormones mettent **au moins 20 minutes** à être métabolisées : vingt minutes n'est pas une politesse, c'est de la plomberie hormonale. \"Compter jusqu'à 10\" est un mythe sympathique : 10 secondes ne métabolisent rien du tout. **Demander la pause n'est pas fuir la conversation : c'est la seule manœuvre qui peut encore la sauver.**",
+        "contenu": "Depuis le niveau 1, ce programme te promet un protocole complet de pause. **Promesse tenue** : bienvenue dans le niveau qui le livre, de la demande au retour.\n\nD'abord, le pourquoi. Quand la submersion arrive (tu la connais depuis le niveau 1 : dans les mesures de Gottman et Levenson, le cœur dépasse souvent les 100 battements par minute), le corps injecte ses hormones de stress, adrénaline et cortisol. Conséquences mesurables : vision tunnel, mémoire de travail réduite, capacité d'écoute quasi nulle. Le cerveau ne peut littéralement plus traiter ce que dit «p», même avec la meilleure volonté du monde. **La volonté ne suffit pas : c'est de la chimie.**\n\nEt voici le point que presque tout le monde ignore : ces hormones mettent **au moins 20 minutes** à être métabolisées. Vingt minutes n'est donc pas une politesse, **c'est de la plomberie hormonale**. \"Compter jusqu'à 10\" est un mythe sympathique : 10 secondes ne métabolisent rien du tout.\n\nC'est pour ça que **demander la pause n'est pas fuir la conversation**. C'est **la seule manœuvre qui peut encore la sauver**. Celui qui pose la pause proprement n'abandonne pas le navire : il ferme les voiles avant la tempête.",
+        "source": "Sources : Gottman et Levenson (submersion, seuil des 100 battements par minute), Gottman (pause d'au moins 20 minutes)."
+      },
+      "exercices": [
+        {
+          "id": "COM.6.S1.E1",
+          "type": "qcm",
+          "question": "Pourquoi la pause dure-t-elle 20 minutes minimum ?",
+          "options": [
+            "C'est la durée d'un épisode court",
+            "Les hormones de stress mettent au moins ce temps à être métabolisées par le corps",
+            "C'est symbolique",
+            "Pour punir gentiment l'autre"
+          ],
+          "bonneReponse": 1,
+          "feedback": "ce n'est pas une convention sociale, c'est de la biologie. Revenir au bout de 5 minutes, c'est revenir avec le même sang chargé, et donc la même conversation."
+        },
+        {
+          "id": "COM.6.S1.E2",
+          "type": "vrai_faux",
+          "affirmation": "Compter jusqu'à 10 suffit à redescendre d'une vraie submersion.",
+          "bonneReponse": false,
+          "feedback": "10 secondes ne métabolisent aucune hormone. Ce conseil marche pour un agacement léger, pas pour un corps en mode défense. Confondre les deux, c'est croire qu'un pansement soigne une fracture."
+        },
+        {
+          "id": "COM.6.S1.E3",
+          "type": "qcm",
+          "question": "Sous submersion, le cerveau :",
+          "options": [
+            "Réfléchit plus vite, c'est un avantage",
+            "Perd l'accès à l'écoute : vision tunnel, mémoire réduite, traitement quasi nul de ce que dit «p»",
+            "Fonctionne normalement si on se concentre",
+            "Devient plus créatif"
+          ],
+          "bonneReponse": 1,
+          "feedback": "c'est la donnée qui change tout : continuer à parler à quelqu'un de submergé, c'est parler à un répondeur saturé. Rien de ce qui est dit n'arrive à destination, dans aucun des deux sens."
+        },
+        {
+          "id": "COM.6.S1.E4",
+          "type": "qcm",
+          "contexte": "Veille de départ en vacances, 23 h. Les valises ne sont pas finies, et le ton monte sur qui devait imprimer les documents de voyage. Tu sens ton cœur cogner, tu n'écoutes plus, tes répliques se préparent toutes seules.",
+          "question": "La meilleure option :",
+          "options": [
+            "Continuer coûte que coûte, on part demain matin",
+            "\"On sature tous les deux. Pause : on finit les valises en silence, et on règle les documents à 23 h 30.\"",
+            "Claquer la porte de la chambre",
+            "\"Tu gâches toujours les départs, c'est un don.\""
+          ],
+          "bonneReponse": 1,
+          "feedback": "b nomme l'état, pose la pause, fixe le retour, et trouve même quoi faire pendant. a produit une heure de dispute stérile la veille d'un réveil à 6 h. d ajoute une critique généralisante, et c, tu reconnais la dérobade du niveau 4."
+        },
+        {
+          "id": "COM.6.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Ton signal corporel n°1 quand la submersion arrive, honnêtement :",
+          "options": [
+            "La mâchoire ou les épaules qui se serrent",
+            "Le cœur qui cogne, la chaleur qui monte",
+            "La tête qui se vide, plus de mots disponibles",
+            "L'envie physique de partir, de bouger, de sortir"
+          ],
+          "feedbacksParOption": [
+            "ton corps verrouille avant ta tête. Ce serrement est ton témoin lumineux : garde-le en mémoire, il déclenche tout le protocole de la semaine, et la session 5 l'inscrira dans votre kit.",
+            "ton alarme est cardiaque, la plus proche des mesures de laboratoire. C'est ton témoin lumineux personnel : la session 5 l'inscrira dans votre kit.",
+            "le vide mental est une submersion déguisée en calme. Le repérer comme signal, et non comme \"je n'ai rien à dire\", change toute la lecture. Ton kit de la session 5 le mentionnera.",
+            "ton corps vote pour la dérobade avant toi. Bonne nouvelle : cette envie de partir, canalisée dans une pause annoncée, devient exactement le bon geste. Ton kit de la session 5 le retiendra."
+          ],
+          "autre": {
+            "label": "Un autre signal, ou plusieurs à la fois",
+            "feedback": "les signaux varient d'un corps à l'autre : souffle court, ventre noué, voix qui monte... L'important est d'en repérer un, le plus fréquent, comme témoin lumineux. Ton kit de la session 5 lui gardera une ligne."
+          },
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "COM.6.F1",
+        "texte": "Sous submersion, écouter est chimiquement impossible, et il faut au moins 20 minutes pour redescendre. Demander la pause, ce n'est pas fuir la conversation : c'est la sauver."
+      },
+      "action": {
+        "declencheur": "aujourd'hui, dès que ton signal corporel n°1 s'allume, même hors dispute (embouteillage, mail agaçant, file d'attente).",
+        "action": "chronomètre mentalement le temps que ton corps met à redescendre vraiment. Tu vas découvrir que c'est plus long que tu ne crois, et c'est la meilleure preuve personnelle du \"20 minutes minimum\".",
+        "variante": "raconte à «p» la chimie des 20 minutes. Ce fait-là légitime d'avance toutes vos futures pauses, dans les deux sens : personne ne pourra plus les prendre pour de la fuite."
+      }
+    },
+    {
+      "numero": 2,
+      "titre": "demander la pause, accorder la pause",
+      "rappels": [
+        {
+          "id": "COM.6.S2.R1",
+          "type": "qcm",
+          "question": "Le \"20 minutes minimum\" de la pause vient :",
+          "options": [
+            "D'une tradition de thérapie",
+            "Du temps que mettent les hormones de stress à être métabolisées",
+            "De la durée moyenne d'une dispute",
+            "D'un choix arbitraire du programme"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.6.S2.R2",
+          "type": "vrai_faux",
+          "affirmation": "Demander une pause en pleine dispute, c'est fuir la conversation.",
+          "bonneReponse": false,
+          "feedback": "c'est la seule manœuvre qui peut encore la sauver. On ne fuit pas un navire en fermant les voiles avant la tempête."
+        }
+      ],
+      "fiche": {
+        "titre": "la demande complète, et la moitié oubliée du protocole",
+        "resume": "La phrase de pause complète a **3 ingrédients** : l'état nommé (\"je sature\"), la pause demandée, et l'heure de retour. Votre mot code peut remplacer toute la phrase : c'est exactement son travail, dire les trois ingrédients en un mot. Première règle de sortie : **pas de phrase assassine en franchissant la porte**, elle annule toute la pause, «p» va ruminer cette flèche pendant 20 minutes. Deuxième règle, la moitié oubliée du protocole : **savoir accorder la pause**. Poursuivre quelqu'un de submergé garantit l'escalade : son corps est en mode défense, il n'entendra rien. **Accorder la pause vaut autant que savoir la demander.** Et la pause s'adapte au terrain : la forme change, les 3 ingrédients restent.",
+        "contenu": "La phrase de pause complète a **3 ingrédients**, et tu en connais déjà deux depuis le niveau 4 : **l'état nommé** (\"je sature\"), **la pause demandée**, et **l'heure de retour** (\"on reprend à 20 h 45\"). Le mot code que vous avez peut-être choisi au niveau 4 peut remplacer toute la phrase : c'est exactement son travail, dire les trois ingrédients en un mot, même devant des invités.\n\nDeux règles de sortie. Première règle : **pas de phrase assassine en franchissant la porte**. \"De toute façon tu ne changeras jamais\", suivi d'une sortie, annule toute la pause : «p» va ruminer cette flèche pendant 20 minutes, et tu reviendras face à quelqu'un de plus submergé qu'au départ. **La pause commence au dernier mot prononcé : choisis-le bien.**\n\nDeuxième règle, la moitié oubliée du protocole : **savoir accorder la pause**. Quand c'est «p» qui la demande, le réflexe est de poursuivre : \"non, on finit maintenant !\" Poursuivre quelqu'un de submergé garantit l'escalade : son corps est en mode défense, il n'entendra rien, et ta poursuite confirme exactement ce qui le fait fuir. **Accorder la pause vaut autant que savoir la demander.** C'est même le plus beau cadeau silencieux du protocole.\n\nDernier point : la pause s'adapte au terrain. Le mot code au restaurant devant des amis, \"on arrête par écrit, je t'appelle à 18 h 30\" par messages. **La forme change, les 3 ingrédients restent.**",
+        "source": "Source : Gottman."
+      },
+      "exercices": [
+        {
+          "id": "COM.6.S2.E1",
+          "type": "qcm",
+          "question": "Les 3 ingrédients d'une demande de pause complète :",
+          "options": [
+            "Excuse, silence, départ",
+            "État nommé, pause demandée, heure de retour",
+            "Reproche, pause, conditions",
+            "Explication, justification, sortie"
+          ],
+          "bonneReponse": 1,
+          "feedback": "l'état dit pourquoi, la pause dit quoi, l'heure de retour dit que tu reviens. Sans le troisième, la même sortie devient un abandon : tu le sais depuis le niveau 4."
+        },
+        {
+          "id": "COM.6.S2.E2",
+          "type": "qcm",
+          "contexte": "Une discussion par messages avec «p» dégénère : les textos partent de plus en plus secs, les points finaux se multiplient.",
+          "question": "La meilleure option :",
+          "options": [
+            "Rédiger un long message de mise au point, une bonne fois pour toutes",
+            "\"On arrête par écrit, ça part en vrille. Je t'appelle à 18 h 30 ?\"",
+            "Laisser le dernier message en vu, sans répondre",
+            "Envoyer un vocal énervé de 3 minutes"
+          ],
+          "bonneReponse": 1,
+          "feedback": "l'écrit n'a pas de musique (tu le sais depuis le niveau 1) : c'est une machine à malentendus dès que la tension monte. b pose la pause adaptée au canal, avec retour fixé. c est un mur numérique, et a une plaidoirie que «p» lira avec la pire musique possible."
+        },
+        {
+          "id": "COM.6.S2.E3",
+          "type": "vrai_faux",
+          "affirmation": "Une dernière vérité bien sentie avant de sortir permet de vider son sac et de mieux profiter de la pause.",
+          "bonneReponse": false,
+          "feedback": "la flèche décochée en sortant annule la pause : «p» va la ruminer pendant 20 minutes, et toi tu reviendras face à un incendie que tu as toi-même arrosé en partant. La pause commence à ton dernier mot."
+        },
+        {
+          "id": "COM.6.S2.E4",
+          "type": "qcm",
+          "contexte": "En pleine tension, «p» te lance : \"Stop. J'ai besoin d'une pause, on reprend après le dîner.\" Toi, tu bous : tu veux finir maintenant.",
+          "question": "La meilleure réponse :",
+          "options": [
+            "\"Non non, on termine. C'est trop facile de partir.\"",
+            "\"Ok. Après le dîner, promis ?\" et tu laisses partir.",
+            "Suivre «p» dans la pièce d'à côté pour continuer",
+            "\"C'est ça, fuis. Comme d'habitude.\""
+          ],
+          "bonneReponse": 1,
+          "feedback": "poursuivre un corps submergé garantit l'escalade, et d cumule la critique généralisante et la poursuite, le combo le plus inflammable du niveau 4. Accorder la pause quand tu meurs d'envie de finir, c'est le geste le plus difficile et le plus rentable de tout le protocole."
+        },
+        {
+          "id": "COM.6.S2.E5",
+          "type": "tri",
+          "consigne": "Classe chaque sortie : demande de pause complète ou incomplète.",
+          "categories": ["complète", "incomplète"],
+          "items": [
+            { "texte": "\"Pause.\" puis porte qui claque", "categorie": 1 },
+            { "texte": "\"Je sature, pause, on reprend à 21 h.\"", "categorie": 0 },
+            {
+              "texte": "\"J'ai besoin de 20 minutes pour redescendre, après je t'écoute vraiment.\"",
+              "categorie": 0
+            },
+            { "texte": "\"Laisse-moi tranquille.\"", "categorie": 1 },
+            {
+              "texte": "Votre mot code, connu des deux, avec l'heure de retour par défaut",
+              "categorie": 0
+            },
+            { "texte": "\"On en reparlera un jour.\"", "categorie": 1 }
+          ],
+          "feedback": "\"on en reparlera un jour\" mérite une mention spéciale : un retour flou est un enterrement de première classe. Tu connais la cocotte du niveau 5 : ce sujet-là ressortira, avec intérêts."
+        }
+      ],
+      "memo": {
+        "id": "COM.6.F2",
+        "texte": "La demande complète : état nommé, pause, heure de retour (ou votre mot code). Pas de flèche en sortant. Et accorder la pause vaut autant que savoir la demander."
+      },
+      "action": {
+        "declencheur": "la prochaine montée de tension aujourd'hui, avec «p», en personne ou par messages.",
+        "action": "pose la pause complète en une phrase (ou le mot code). Et si c'est «p» qui la pose, accorde-la sans ajouter un seul mot de plus. Le dernier mot que tu voulais placer, garde-le pour le retour : il aura probablement fondu d'ici là.",
+        "variante": "si vous n'avez pas encore de mot code (proposé au niveau 4), choisissez-le maintenant. Si vous en avez un, ajoutez-lui une heure de retour par défaut : mot code prononcé = pause de 30 minutes, retour automatique. Un protocole qui se déclenche en un mot est un protocole qui sera vraiment utilisé."
+      }
+    },
+    {
+      "numero": 3,
+      "titre": "vingt minutes à ne pas ruminer",
+      "rappels": [
+        {
+          "id": "COM.6.S3.R1",
+          "type": "qcm",
+          "question": "Les 3 ingrédients de la demande de pause complète :",
+          "options": [
+            "Reproche, silence, retour",
+            "État nommé, pause demandée, heure de retour",
+            "Excuse, explication, sortie",
+            "Pause, punition, pardon"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.6.S3.R2",
+          "type": "qcm",
+          "question": "«p» demande une pause en pleine tension. Le geste juste :",
+          "options": [
+            "Insister pour finir maintenant",
+            "L'accorder, et garder ton dernier mot pour le retour",
+            "Suivre «p» pour continuer",
+            "Commenter la fuite"
+          ],
+          "bonneReponse": 1
+        }
+      ],
+      "fiche": {
+        "titre": "une pause passée à ruminer est une dispute en solitaire",
+        "resume": "Ce qui sépare une vraie pause de 20 minutes de dispute en solo : **ce que tu fais pendant**. Le piège s'appelle **la rumination** : rejouer le procès, préparer ta plaidoirie, chercher la réplique parfaite. Ces pensées maintiennent ton corps en submersion aussi sûrement que si «p» était encore dans la pièce. L'objectif contre-intuitif des 20 minutes : **penser à autre chose**, laisser le corps redescendre. Les solutions viendront à froid, au retour, et elles seront meilleures. Ce qui marche : marcher, une douche, de la musique, ranger, n'importe quoi d'assez absorbant. Si une pensée revient en boucle : **note-la en 3 mots sur un papier, \"pour le retour\"**, c'est stocké, ton cerveau peut lâcher.",
+        "contenu": "Voici le secret qui sépare une vraie pause de 20 minutes de dispute en solo : **ce que tu fais pendant**. Le piège s'appelle **la rumination**. Rejouer le procès, préparer ta plaidoirie, relire les messages, chercher la réplique parfaite. Gottman appelle ça les pensées qui entretiennent la détresse : elles **maintiennent ton corps en submersion** aussi sûrement que si «p» était encore dans la pièce. Tu peux passer 20 minutes \"en pause\" et revenir plus ⟨chargée|chargé⟩ qu'au départ, avec en prime un réquisitoire tout chaud.\n\nD'où l'objectif contre-intuitif des 20 minutes : **penser à autre chose**. Pas résoudre le problème, pas préparer le retour. **Laisser le corps redescendre.** Tout le monde croit qu'il faut \"réfléchir sérieusement au problème\" pendant la pause : c'est exactement l'inverse. Les solutions viendront à froid, au retour, et elles seront meilleures.\n\nCe qui marche : marcher, une douche, de la musique, respirer lentement (l'expiration plus longue que l'inspiration), ranger, un épisode, n'importe quoi d'assez absorbant pour occuper la tête. Si une pensée revient en boucle : **note-la en 3 mots sur un papier, \"pour le retour\", et repose le stylo**. C'est stocké, ton cerveau peut lâcher.\n\nLes faux amis notables : rédiger le message de 15 paragraphes (**ruminer avec un clavier**), appeler quelqu'un pour refaire le match (ruminer à deux), relire vos anciennes disputes. **La pause est un sas de décompression, pas une salle de préparation au combat.**",
+        "source": "Source : Gottman (pensées qui entretiennent la détresse, auto-apaisement)."
+      },
+      "exercices": [
+        {
+          "id": "COM.6.S3.E1",
+          "type": "qcm",
+          "question": "Ruminer pendant la pause (rejouer le procès, préparer sa réplique) :",
+          "options": [
+            "Aide à structurer ses idées",
+            "Maintient le corps en submersion comme si la dispute continuait",
+            "Est neutre",
+            "Accélère la réconciliation"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le corps ne fait pas la différence entre la dispute réelle et la dispute rejouée dans ta tête. Vingt minutes de procès mental = zéro minute de pause."
+        },
+        {
+          "id": "COM.6.S3.E2",
+          "type": "tri",
+          "consigne": "Classe chaque activité : vraie pause ou dispute en solitaire.",
+          "categories": ["vraie pause", "dispute en solitaire"],
+          "items": [
+            {
+              "texte": "Marcher autour du pâté de maisons avec un album dans les oreilles",
+              "categorie": 0
+            },
+            {
+              "texte": "Rejouer la scène en préparant la réplique parfaite",
+              "categorie": 1
+            },
+            { "texte": "Douche chaude et respiration lente", "categorie": 0 },
+            {
+              "texte": "Relire vos trois dernières disputes par messages",
+              "categorie": 1
+            },
+            { "texte": "Ranger la cuisine à fond", "categorie": 0 },
+            { "texte": "Appeler un ami pour refaire le match", "categorie": 1 }
+          ],
+          "feedback": "le test est simple : est-ce que ton cœur ralentit ou est-ce qu'il continue de plaider ? Refaire le match avec un ami compte double : tu rumines, et tu recrutes un juré."
+        },
+        {
+          "id": "COM.6.S3.E3",
+          "type": "qcm",
+          "question": "Une pensée revient en boucle pendant ta pause. Le geste juste :",
+          "options": [
+            "La suivre jusqu'au bout, elle doit être importante",
+            "La noter en 3 mots sur un papier, \"pour le retour\", et lâcher",
+            "L'envoyer à «p» par message pour ne pas l'oublier",
+            "L'ignorer en serrant les dents"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le papier est un disque dur externe : une fois la pensée stockée, le cerveau accepte de la lâcher. L'envoyer à «p» en pleine pause, c'est rallumer l'incendie par la fenêtre."
+        },
+        {
+          "id": "COM.6.S3.E4",
+          "type": "qcm",
+          "contexte": "Pendant ta pause, tu te surprends à rédiger mentalement un message de 12 paragraphes, avec introduction et conclusion.",
+          "question": "Que fais-tu ?",
+          "options": [
+            "Tu l'écris et tu l'envoies, au moins tout sera dit",
+            "Tu notes 3 mots sur un papier (\"documents, ton, répartition\"), et tu lances un épisode",
+            "Tu retournes finir la dispute maintenant, tant pis pour l'heure convenue",
+            "Tu le rédiges en entier sans l'envoyer, pour t'occuper pendant les 20 minutes"
+          ],
+          "bonneReponse": 1,
+          "feedback": "d a l'air sage, c'est le piège le plus élégant : rédiger sans envoyer, c'est ruminer avec un clavier, et ton corps reste en plaidoirie. a envoie un réquisitoire écrit dont «p» inventera la musique, forcément la pire. c casse la poignée que tu avais laissée sur la porte."
+        },
+        {
+          "id": "COM.6.S3.E5",
+          "type": "vrai_faux",
+          "affirmation": "Pendant la pause, il faut réfléchir sérieusement au problème pour revenir avec des solutions.",
+          "bonneReponse": false,
+          "feedback": "c'est l'intuition de tout le monde, et c'est l'inverse. Le travail des 20 minutes est de laisser le corps redescendre : les solutions trouvées en submersion sont des armes, celles trouvées à froid sont des solutions. Ton seul livrable de pause, c'est un rythme cardiaque normal."
+        }
+      ],
+      "memo": {
+        "id": "COM.6.F3",
+        "texte": "Une pause passée à ruminer est une dispute en solitaire. Le travail des 20 minutes : penser à autre chose. Pensée en boucle ? Trois mots sur un papier, et on lâche."
+      },
+      "action": {
+        "declencheur": "ta prochaine vraie pause, ou, à défaut, le prochain moment de tension solo de la journée.",
+        "action": "établis maintenant ta recette de décompression personnelle : choisis tes 2 valeurs sûres (marche plus musique, douche plus respiration lente, rangement plus podcast) et note-les. En pleine tempête, on n'improvise pas : on suit la recette décidée au calme.",
+        "variante": "partagez vos recettes respectives. Savoir ce que fait «p» pendant sa pause (\"il marche\", \"elle met son casque\") évite de lire son absence comme de l'indifférence : c'est un protocole en marche, pas un abandon."
+      }
+    },
+    {
+      "numero": 4,
+      "titre": "le retour, la deuxième première impression",
+      "rappels": [
+        {
+          "id": "COM.6.S4.R1",
+          "type": "vrai_faux",
+          "affirmation": "Rejouer mentalement la dispute pendant la pause maintient le corps en submersion.",
+          "bonneReponse": true
+        },
+        {
+          "id": "COM.6.S4.R2",
+          "type": "qcm",
+          "question": "Une pensée tourne en boucle pendant la pause. Le protocole dit :",
+          "options": [
+            "La creuser à fond",
+            "La noter en 3 mots pour le retour, puis lâcher",
+            "L'envoyer par message",
+            "Écourter la pause"
+          ],
+          "bonneReponse": 1
+        }
+      ],
+      "fiche": {
+        "titre": "revenir est la moitié du protocole",
+        "resume": "**Revenir à l'heure dite est sacré** : ne pas revenir transforme rétroactivement ta pause en fuite et grille la crédibilité de toutes les pauses futures. Le retour est une deuxième ouverture de conversation, et les ouvertures décident de tout : **réentrée douce obligatoire**, un merci d'être là, une réparation d'abord si besoin, puis un mini démarrage en douceur. **Trois issues sont légitimes** : reprendre le sujet à froid, reporter à un moment précis, ou constater que le sujet a dégonflé. Dégonflé n'est pas de la lâcheté, c'est une information, à une seule condition : **le dire à voix haute** (\"pour moi c'est retombé, et toi ?\"). Et si la tension remonte : **re-pause autorisée, sans honte**. Deux pauses propres ne sont pas un échec, c'est un couple qui pilote.",
+        "contenu": "**Revenir à l'heure dite est sacré.** C'est la poignée que tu as laissée sur la porte au niveau 4 : ne pas revenir la casse, **transforme rétroactivement ta pause en fuite**, et grille la crédibilité de toutes les pauses futures. Un protocole ne survit pas à un retour manqué.\n\nLe retour est **une deuxième ouverture de conversation**, et tu sais depuis le niveau 5 que les ouvertures décident de tout. **Réentrée douce obligatoire** : un merci d'être là, une réparation d'abord si tu as des tons à te faire pardonner (\"désolé pour le ton de tout à l'heure, pas pour le fond\"), puis un mini démarrage en douceur.\n\n**Trois issues sont possibles au retour, et les trois sont légitimes.** Un : **reprendre** le sujet, à froid, avec la recette du niveau 5. Deux : **reporter**, mais à un moment précis (\"demain 8 h 30 au café\"), sinon c'est du stockage et tu connais la cocotte. Trois, la plus déroutante : **constater que le sujet a dégonflé**. Ça arrive très souvent : à froid, l'affaire du siècle pèse 3 grammes. Ce n'est pas de la lâcheté, c'est une information, à une seule condition : **le dire à voix haute** (\"pour moi c'est retombé, et toi ?\") plutôt que l'enterrer en silence. Dégonflé pour toi ne veut pas dire dégonflé pour «p».\n\nEt si la tension remonte au retour : **re-pause autorisée, sans honte**. Les hormones ne lisent pas l'heure. **Deux pauses propres ne sont pas un échec, c'est un couple qui pilote.**",
+        "source": "Source : Gottman."
+      },
+      "exercices": [
+        {
+          "id": "COM.6.S4.E1",
+          "type": "qcm",
+          "question": "Ne pas revenir à l'heure annoncée :",
+          "options": [
+            "N'est pas grave si le sujet était mineur",
+            "Transforme rétroactivement la pause en fuite et grille la crédibilité des pauses futures",
+            "Est une technique de désescalade avancée",
+            "Montre que tu as pris du recul"
+          ],
+          "bonneReponse": 1,
+          "feedback": "la pause n'est crue que si le retour est tenu. Un seul retour manqué, et la prochaine fois que tu diras \"pause\", «p» entendra \"adieu\". Le protocole entier repose sur cette heure-là."
+        },
+        {
+          "id": "COM.6.S4.E2",
+          "type": "qcm",
+          "contexte": "La dispute portait sur la déclaration d'impôts en retard et sur qui gère la paperasse. Retour de pause à 21 h, comme convenu.",
+          "question": "La meilleure réentrée :",
+          "options": [
+            "\"Bon. Donc comme je disais, c'est TOI qui devais l'envoyer.\"",
+            "\"Merci d'être là. Pardon pour le ton de tout à l'heure, pas pour le fond. On regarde ça à froid ?\"",
+            "Faire comme si de rien n'était et lancer un film",
+            "\"Alors, tu as réfléchi à tes torts ?\""
+          ],
+          "bonneReponse": 1,
+          "feedback": "b enchaîne réparation puis réentrée douce : la deuxième première impression est réussie. a redémarre exactement au bord de la falaise où vous vous étiez arrêtés. c enterre le sujet (stockage), et d est une question déguisée, tu la connais depuis le niveau 2 : jolie collection en une seule phrase."
+        },
+        {
+          "id": "COM.6.S4.E3",
+          "type": "qcm",
+          "question": "Au retour, le sujet te semble avoir complètement dégonflé. Le geste juste :",
+          "options": [
+            "Ne plus jamais en parler, c'est réglé",
+            "Le dire : \"pour moi c'est retombé, et toi ?\" et vérifier à deux",
+            "Relancer la dispute par principe, pour aller au bout",
+            "T'excuser de tout, dans le doute"
+          ],
+          "bonneReponse": 1,
+          "feedback": "dégonflé chez toi ne veut pas dire dégonflé chez «p». Une phrase de vérification transforme un possible malentendu en clôture propre. Le silence, lui, fabrique du stock : tu connais la suite."
+        },
+        {
+          "id": "COM.6.S4.E4",
+          "type": "tri",
+          "consigne": "Classe chaque retour : propre ou raté.",
+          "categories": ["propre", "raté"],
+          "items": [
+            { "texte": "Revenir à l'heure avec deux tasses de thé", "categorie": 0 },
+            {
+              "texte": "Revenir 2 heures plus tard : \"désolé, j'ai pas vu l'heure\"",
+              "categorie": 1
+            },
+            { "texte": "\"On le reprend demain à 8 h 30 au café ?\"", "categorie": 0 },
+            {
+              "texte": "Ne plus jamais en reparler et espérer que ça passe",
+              "categorie": 1
+            },
+            {
+              "texte": "Poser une deuxième pause proprement quand la tension remonte",
+              "categorie": 0
+            }
+          ],
+          "feedback": "remarque que le report et la re-pause sont dans les retours propres : le protocole n'exige pas de tout régler ce soir, il exige que chaque suite ait une heure. C'est l'heure qui fait la différence entre piloter et fuir."
+        },
+        {
+          "id": "COM.6.S4.E5",
+          "type": "vrai_faux",
+          "affirmation": "Devoir prendre une deuxième pause dans la même soirée est le signe que le couple va mal.",
+          "bonneReponse": false,
+          "feedback": "c'est le signe d'un couple qui pilote ses submersions au lieu de les subir. Les hormones ne lisent pas l'heure : si ça remonte, on redescend. Deux pauses propres valent infiniment mieux qu'une escalade complète."
+        }
+      ],
+      "memo": {
+        "id": "COM.6.F4",
+        "texte": "Revenir à l'heure est sacré. Réentrée douce, réparation d'abord si besoin, puis trois issues légitimes : reprendre, reporter à un moment précis, ou constater à voix haute que ça a dégonflé."
+      },
+      "action": {
+        "declencheur": "ton prochain retour de pause, ou la prochaine conversation que vous avez reportée.",
+        "action": "ouvre par la séquence complète : merci, réparation si besoin, mini démarrage doux. Puis choisis explicitement l'une des trois issues, à voix haute. Le retour est une conversation qui commence, pas une dispute qui reprend.",
+        "variante": "convenez d'un rituel de retour fixe : le canapé, deux verres d'eau, téléphones dans l'autre pièce. Un lieu de retour connu rend l'heure de retour dix fois plus facile à honorer, parce qu'on sait exactement où l'on va."
+      }
+    },
+    {
+      "numero": 5,
+      "titre": "le kit de réparation, et l'art de recevoir",
+      "rappels": [
+        {
+          "id": "COM.6.S5.R1",
+          "type": "qcm",
+          "question": "Pourquoi revenir à l'heure annoncée est-il sacré ?",
+          "options": [
+            "Par politesse",
+            "Parce qu'un retour manqué transforme la pause en fuite et grille les pauses futures",
+            "Pour ne pas rater le dîner",
+            "Ce n'est pas si important"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.6.S5.R2",
+          "type": "vrai_faux",
+          "affirmation": "Une deuxième pause dans la même conversation est un échec du protocole.",
+          "bonneReponse": false
+        }
+      ],
+      "fiche": {
+        "titre": "ce n'est pas la réparation qui compte, c'est sa réception",
+        "resume": "La pause est le frein d'urgence ; **les tentatives de réparation** sont les petits coups de frein en plein vol : une excuse partielle, une main tendue, un take 2, une phrase méta (\"on est en train de dérailler, là\"). **L'humour est la réparation la plus puissante de toutes**, à une frontière près : l'humour qui rit avec désamorce, l'humour qui rit de l'autre est un cavalier déguisé. Et voici la découverte qui change tout : ce qui distingue les couples heureux, **ce n'est pas la qualité de leurs réparations, c'est leur réception**. La compétence est donc double : émettre les tiennes, même bancales, et surtout **attraper celles de «p», même mal emballées**. Une réparation ratée mais reçue bat une réparation parfaite ignorée. D'où ta mission du soir : **écrire le kit de réparation de votre couple**.",
+        "contenu": "La pause est le frein d'urgence. **Les tentatives de réparation sont les petits coups de frein en plein vol**, avant la submersion : tout ce qui fait redescendre la tension d'un cran sans quitter la conversation. Une excuse partielle (\"pardon pour le ton, pas pour le fond\"), une main tendue, un take 2 du niveau 5, une phrase méta (\"on est en train de dérailler, là\"), un \"je suis de ton côté, même là\". Gottman considère **l'échec répété des réparations comme l'un des meilleurs prédicteurs de séparation** : c'est dire leur poids.\n\n**L'humour est la réparation la plus puissante de toutes**, à une frontière près : **l'humour qui rit avec désamorce, l'humour qui rit de l'autre est un cavalier déguisé**, tu l'as rencontré au niveau 4 sous le nom de mépris. Votre private joke en plein débat est un trésor ; l'imitation moqueuse est une arme.\n\nEt voici la découverte de Gottman qui change tout : ce qui distingue les couples heureux, **ce n'est pas la qualité de leurs réparations, c'est leur réception**. Dans les couples solides, une réparation maladroite est entendue et acceptée. Dans les couples en détresse, même les réparations parfaites rebondissent sur l'armure. La compétence est donc double : **émettre les tiennes, même bancales, et surtout détecter celles de «p», même mal emballées**. Le \"bon... on commande une pizza ?\" lâché en pleine tension est très souvent une perche. **Une réparation ratée mais reçue bat une réparation parfaite ignorée.**\n\nD'où ta mission du soir : **écrire le kit de réparation de votre couple**.",
+        "source": "Source : Gottman (l'échec des tentatives de réparation comme prédicteur majeur, l'humour et l'affection comme réparations les plus efficaces)."
+      },
+      "exercices": [
+        {
+          "id": "COM.6.S5.E1",
+          "type": "qcm",
+          "question": "Une tentative de réparation, c'est :",
+          "options": [
+            "Des excuses complètes et solennelles, uniquement",
+            "Tout ce qui fait redescendre la tension d'un cran sans quitter la conversation, même maladroit",
+            "Un compromis signé",
+            "Changer de sujet discrètement"
+          ],
+          "bonneReponse": 1,
+          "feedback": "la barre est volontairement basse : une grimace complice, un \"attends, on recommence\", une main sur l'épaule. Ce ne sont pas des grandes cérémonies, ce sont des coups de frein d'un cran. Leur pouvoir est dans le moment, pas dans la forme."
+        },
+        {
+          "id": "COM.6.S5.E2",
+          "type": "qcm",
+          "question": "D'après Gottman, ce qui distingue les couples heureux des couples en détresse :",
+          "options": [
+            "Ils formulent des réparations plus élégantes",
+            "Leurs réparations sont reçues, même maladroites",
+            "Ils n'ont pas besoin de réparations",
+            "Ils s'excusent plus vite"
+          ],
+          "bonneReponse": 1,
+          "feedback": "c'est la découverte contre-intuitive du niveau : le facteur décisif est du côté de celui qui écoute. La perche la plus tordue, attrapée, sauve une soirée. La perche parfaite, ignorée, ne sauve rien."
+        },
+        {
+          "id": "COM.6.S5.E3",
+          "type": "tri",
+          "consigne": "Classe chaque geste : réparation ou cavalier déguisé.",
+          "categories": ["réparation", "cavalier déguisé"],
+          "items": [
+            {
+              "texte": "Ressortir votre private joke des vacances en plein débat",
+              "categorie": 0
+            },
+            {
+              "texte": "Imiter la voix de «p» en répétant sa phrase",
+              "categorie": 1
+            },
+            {
+              "texte": "\"Ok, on dirait deux avocats de série des années 90. Objection ?\" en riant de vous deux",
+              "categorie": 0
+            },
+            { "texte": "\"Ah bravo, très mature.\"", "categorie": 1 },
+            {
+              "texte": "Proposer soudain : \"pizza d'abord, guerre après ?\"",
+              "categorie": 0
+            },
+            {
+              "texte": "Rire au moment précis où «p» exprime sa peine",
+              "categorie": 1
+            }
+          ],
+          "feedback": "la frontière tient en une préposition : rire avec répare, rire de détruit. Et rire au mauvais moment, même sans méchanceté, invalide l'émotion : tu connais l'effet depuis le niveau 2."
+        },
+        {
+          "id": "COM.6.S5.E4",
+          "type": "qcm",
+          "contexte": "Montage d'une étagère en kit, notice incompréhensible, le ton grimpe sur \"tu tiens mal le côté\". Soudain, «p» lâche, bougon mais avec un demi-sourire : \"Bon... on la finira jamais cette étagère de malheur, hein.\"",
+          "question": "Que vient-il de se passer, et que fais-tu ?",
+          "options": [
+            "\"Non mais c'est de ta faute aussi.\" (tu n'as rien remarqué)",
+            "Tu reconnais une tentative de réparation mal emballée, et tu la reçois : \"Jamais. Elle nous enterrera tous les deux. Pause goûter et on retente ?\"",
+            "\"C'est pas drôle.\"",
+            "Tu poses la visseuse et tu quittes la pièce sans un mot."
+          ],
+          "bonneReponse": 1,
+          "feedback": "la perche de «p» était tordue, bougonne, à moitié drôle, et c'est exactement le test de Gottman : les couples solides attrapent les perches tordues. a et c la font rebondir sur l'armure, d transforme un moment récupérable en dérobade. Et remarque : b répond à l'humour par l'humour, puis pose une micro-pause. Tout le niveau en une réplique."
+        },
+        {
+          "id": "COM.6.S5.E5",
+          "type": "association",
+          "consigne": "Associe chaque cavalier dominant (le tien date du niveau 4) à sa réparation attitrée.",
+          "gauche": ["la critique", "la défensive", "le mépris", "la dérobade"],
+          "droite": [
+            "\"Stop, je suis ⟨partie|parti⟩ en critique. Je reformule en plainte.\"",
+            "\"Ok. Ma part d'abord : ...\"",
+            "\"Pardon, c'était méprisant. Je le redis avec respect.\" plus une appréciation vraie dans l'heure",
+            "Le mot code, avec l'heure de retour"
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "ta réparation attitrée est celle qui désarme ton propre cavalier, celui que tu as identifié au niveau 4. C'est la ligne la plus importante de ton kit : quand ton cavalier parle, ta réparation attitrée doit sortir dans la minute, en pilote automatique."
+        }
+      ],
+      "memo": {
+        "id": "COM.6.F5",
+        "texte": "Une réparation vaut par sa réception, pas par son élégance. Attrape les perches de «p» même tordues, tends les tiennes même bancales. L'humour qui rit avec répare, celui qui rit de l'autre est un cavalier."
+      },
+      "action": {
+        "declencheur": "ce soir, 10 minutes au calme, à deux si possible, ⟨seule|seul⟩ sinon (la version solo compte pleinement).",
+        "action": "écrivez le kit de réparation de votre couple, 4 lignes, dans les notes du téléphone : votre mot code de pause avec son heure de retour par défaut, la réparation attitrée de chacun (selon vos cavaliers du niveau 4), vos signaux corporels n°1 respectifs (le tien date de la session 1), et une private joke officielle de désamorçage. Quatre lignes qui valent plus que la plupart des grandes résolutions.",
+        "variante": "pour financer le kit, remets en route pendant une semaine les 3 appréciations précises par jour du niveau 4. Un couple au réservoir plein reçoit les réparations bien plus facilement : c'est le même compte en banque."
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "COM.6.Q1",
+        "type": "qcm",
+        "question": "La pause dure au moins 20 minutes parce que :",
+        "options": [
+          "C'est la tradition",
+          "Les hormones de stress mettent au moins ce temps à être métabolisées",
+          "C'est la durée d'une promenade",
+          "Il faut punir l'attente"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.6.Q2",
+        "type": "qcm",
+        "question": "La demande de pause complète contient :",
+        "options": [
+          "Une excuse et une explication",
+          "L'état nommé, la pause, l'heure de retour (ou le mot code qui dit les trois)",
+          "Un reproche et une sortie",
+          "Une justification détaillée"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.6.Q3",
+        "type": "qcm",
+        "question": "«p» demande une pause en pleine tension. Le protocole dit :",
+        "options": [
+          "Refuser : on termine ce qu'on commence",
+          "L'accorder sans ajouter un mot, et garder ton point pour le retour",
+          "Suivre «p» pour finir la phrase",
+          "Prendre note de la fuite"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.6.Q4",
+        "type": "qcm",
+        "question": "La \"phrase assassine\" lancée en sortant de la pièce :",
+        "options": [
+          "Permet de vider son sac",
+          "Annule la pause : l'autre la rumine 20 minutes et la tension remonte",
+          "Est efficace si elle est vraie",
+          "N'a aucun effet"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.6.Q5",
+        "type": "qcm",
+        "question": "Pendant les 20 minutes, ruminer la dispute (procès mental, plaidoirie, relecture des messages) :",
+        "options": [
+          "Prépare un bon retour",
+          "Maintient le corps en submersion : la pause doit servir à penser à autre chose",
+          "Est recommandé par le protocole",
+          "Raccourcit la pause nécessaire"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.6.Q6",
+        "type": "qcm",
+        "question": "Au retour de pause, les trois issues légitimes sont :",
+        "options": [
+          "Gagner, perdre, ou match nul",
+          "Reprendre à froid, reporter à un moment précis, ou constater à voix haute que ça a dégonflé",
+          "S'excuser, se justifier, ou se taire",
+          "Reprendre, abandonner, ou changer de sujet discrètement"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.6.Q7",
+        "type": "qcm",
+        "question": "Une tentative de réparation, c'est :",
+        "options": [
+          "Une excuse complète et solennelle uniquement",
+          "Tout ce qui fait redescendre la tension d'un cran sans quitter la conversation, et ce qui compte le plus est qu'elle soit reçue",
+          "Un document signé",
+          "Une technique réservée aux thérapeutes"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.6.Q8",
+        "type": "qcm",
+        "question": "La frontière entre l'humour qui répare et l'humour qui détruit :",
+        "options": [
+          "Le volume du rire",
+          "Rire avec l'autre répare, rire de l'autre est du mépris déguisé",
+          "Le moment de la journée",
+          "Il n'y en a pas, l'humour est toujours bon"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.6.Q9",
+        "type": "qcm",
+        "question": "Sous submersion, les 4 réflexes de protection sont :",
+        "options": [
+          "Attaque, justification, retrait, sur-adaptation",
+          "Fuite, déni, colère, oubli",
+          "Critique, écoute, pause, humour",
+          "Silence, cris, larmes, rires"
+        ],
+        "bonneReponse": 0
+      },
+      {
+        "id": "COM.6.Q10",
+        "type": "qcm",
+        "question": "«p» ouvre une conversation brutalement. Tes deux outils du niveau 5 :",
+        "options": [
+          "Contre-attaquer ou te taire",
+          "Entendre le besoin sous l'emballage, ou proposer un redémarrage (\"on la refait ?\")",
+          "Noter le grief et sortir",
+          "Répondre sur le même ton pour équilibrer"
+        ],
+        "bonneReponse": 1
+      }
+    ],
+    "messageValidation": "Niveau 6 validé, et avec lui la promesse la plus ancienne du programme : tu as maintenant le protocole complet de la pause et un kit de réparation à votre nom. Au niveau 7, on change de registre : les conversations qui comptent, avec l'état des lieux hebdomadaire, le rituel qui fait que la plupart des tempêtes n'auront plus besoin d'éclater.",
+    "messageEchec": "Pas encore, et c'est normal : ce niveau contient un protocole complet, avec ses règles et ses exceptions. Tes 5 fiches mémo le résument entièrement. Relis-les tranquillement, et retente quand tu veux."
+  },
+  "special": null
+}
