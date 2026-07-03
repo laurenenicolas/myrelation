@@ -1,0 +1,677 @@
+{
+  "id": "ATT.1",
+  "dimension": "attachement_securite",
+  "niveau": 1,
+  "titre": "d'où vient ton style d'attachement",
+  "phase": "comprendre",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "ton profil n'est pas ta personnalité",
+      "rappels": [],
+      "fiche": {
+        "titre": "ton profil n'est pas ta personnalité",
+        "resume": "Ton test t'a donné un repère : un style d'attachement. Mise au point que la plupart des tests ne font jamais : **ce style n'est pas un trait de ta personnalité, c'est l'état d'un système**. L'attachement est **un système de survie** : un programme câblé en chacun de nous, dont le travail est de surveiller une seule chose, **la disponibilité des personnes qui comptent**. Et un système, ça ne tourne pas en continu : le tien **s'allume quand le lien semble incertain** (un silence inhabituel, une distance, une tension) et se rendort quand la sécurité revient. D'où une conséquence que peu de gens voient : **les jours calmes, ton style est presque invisible**. Tu peux être d'une stabilité exemplaire au travail et réagir tout autrement dans ton couple : ce n'est pas de l'incohérence, le système ne s'occupe que des liens qui comptent le plus. Ton profil est **un repère sur une carte, jamais une case**.",
+        "contenu": "Ton test t'a donné un repère : un style d'attachement. Avant d'aller plus loin, une mise au point que la plupart des tests ne font jamais : **ce style n'est pas un trait de ta personnalité. C'est l'état d'un système.**\n\nBowlby, le père de la théorie, décrit l'attachement comme **un système de survie** : un programme câblé en chacun de nous, dont le travail est de surveiller une seule chose, **la disponibilité des personnes qui comptent**. Et un système, ça ne tourne pas en continu : ça s'active et ça se met en veille. Le tien **s'allume quand le lien semble incertain** (un silence inhabituel, une distance, une tension) et se rendort quand la sécurité revient.\n\nD'où une conséquence que peu de gens voient : **les jours calmes, ton style est presque invisible**. Tu peux être d'une stabilité exemplaire au travail ou avec tes amis, et réagir tout autrement dans ton couple dès que quelque chose vacille. Ce n'est pas de l'incohérence : le système d'attachement ne s'occupe que des liens qui comptent le plus.\n\nCe niveau raconte d'où vient ce système, pourquoi il a la forme qu'il a chez toi, et ce que ton profil est vraiment : **un repère sur une carte, jamais une case**. (Pas de résultat de test sous la main ? Aucun souci : l'observation que tu vas apprendre ici le remplace très bien.)",
+        "source": "Sources : Bowlby (Attachment and Loss, 1969), Hazan et Shaver (1987) pour le passage à l'amour adulte."
+      },
+      "exercices": [
+        {
+          "id": "ATT.1.S1.E1",
+          "type": "vrai_faux",
+          "affirmation": "Mon style d'attachement influence tous les domaines de ma vie, en permanence et au même degré.",
+          "bonneReponse": false,
+          "feedback": "c'est un système de sécurité du lien, pas un filtre permanent sur le monde. Il prend surtout les commandes quand un lien qui compte semble menacé. Les jours calmes, il dort, et c'est pour ça qu'on peut se croire tranquille jusqu'à la prochaine alerte."
+        },
+        {
+          "id": "ATT.1.S1.E2",
+          "type": "qcm",
+          "question": "Au sens de Bowlby, l'attachement est avant tout :",
+          "options": [
+            "Un trait de caractère, comme être introverti",
+            "Un système de survie qui surveille la disponibilité des personnes qui comptent",
+            "Une préférence affective qu'on choisit",
+            "Une faiblesse à corriger"
+          ],
+          "bonneReponse": 1,
+          "feedback": "un système, donc quelque chose qui s'active, se régule et s'apaise. Ce cadrage change tout pour la suite : on ne \"corrige\" pas un caractère, on apprend à piloter un système."
+        },
+        {
+          "id": "ATT.1.S1.E3",
+          "type": "qcm",
+          "contexte": "«p» est en déplacement pour 3 jours. D'habitude, vous vous écrivez le soir. Là, rien depuis hier matin, et tu te surprends à relire vos derniers messages pour vérifier si quelque chose clochait.",
+          "question": "Que vient-il de se passer ?",
+          "options": [
+            "Tu manques de confiance en toi, c'est un défaut",
+            "Ton système d'attachement s'est activé : il a détecté une incertitude sur le lien et il cherche des données",
+            "Rien de spécial, tout le monde fait ça sans raison",
+            "C'est la preuve que cette relation a un problème"
+          ],
+          "bonneReponse": 1,
+          "feedback": "relire les messages, c'est ton système qui enquête. Ni un défaut, ni un verdict sur la relation : une alarme qui fait son travail. Savoir la nommer, c'est déjà reprendre un peu la main, et c'est tout l'objet du niveau 2."
+        },
+        {
+          "id": "ATT.1.S1.E4",
+          "type": "tri",
+          "consigne": "Classe chaque situation : \"système probablement en veille\" ou \"système probablement activé\".",
+          "categories": ["probablement en veille", "probablement activé"],
+          "items": [
+            { "texte": "Vous cuisinez ensemble un dimanche soir tranquille", "categorie": 0 },
+            {
+              "texte": "«p» annule votre soirée à la dernière minute, sans explication",
+              "categorie": 1
+            },
+            { "texte": "Tu racontes ta journée, «p» écoute et relance", "categorie": 0 },
+            {
+              "texte": "Un désaccord monte sur les vacances et «p» quitte la pièce",
+              "categorie": 1
+            },
+            { "texte": "Vous regardez votre série habituelle côte à côte", "categorie": 0 },
+            {
+              "texte": "«p» mentionne un prénom que tu n'as jamais entendu, puis change de sujet",
+              "categorie": 1
+            }
+          ],
+          "feedback": "le point commun des situations qui activent : une incertitude sur le lien (disponibilité, priorité, transparence). Le système ne réagit pas aux événements en eux-mêmes, il réagit à ce qu'ils semblent dire du lien."
+        },
+        {
+          "id": "ATT.1.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Quand le lien avec «p» devient incertain (froid inexpliqué, réponse qui tarde, tension qui monte), ton tout premier mouvement intérieur, avant toute réflexion, ressemble le plus souvent à :",
+          "options": [
+            "Je me rapproche : je cherche le contact, je questionne, je veux rétablir le lien maintenant",
+            "Je m'éloigne : je me referme, je m'occupe ailleurs, je gère de mon côté",
+            "Les deux se disputent : une partie de moi veut foncer vers «p», une autre veut prendre le large",
+            "Je reste à peu près ⟨posée|posé⟩ : je remarque l'incertitude sans qu'elle prenne les commandes"
+          ],
+          "feedbacksParOption": [
+            "ton système préfère amplifier le signal pour obtenir une réponse. C'est une stratégie, pas un défaut : quelque part, elle a été la meilleure option disponible. La session 2 te montre où ce genre de stratégie s'apprend, et le niveau 2 comment la tienne s'allume.",
+            "ton système préfère couper le signal et se mettre à l'abri. C'est une stratégie de protection à part entière, pas de la froideur. La session 2 te montre où elle s'apprend, et pourquoi elle a été intelligente.",
+            "deux stratégies qui tirent chacune de leur côté, c'est épuisant, et c'est plus courant qu'on ne le dit. Ce niveau va te donner une carte où ce tiraillement a une place et un nom.",
+            "ton système signale sans s'emballer. Garde cette réponse avec honnêteté : la suite du niveau t'aidera à vérifier s'il s'agit de sécurité ou d'une distance qui s'ignore, sans jugement dans les deux cas."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "ATT.1.F1",
+        "texte": "Ton style d'attachement est l'état d'un système de sécurité, pas un trait de personnalité. Il ne se montre vraiment que quand le lien semble menacé : les jours calmes, il dort."
+      },
+      "action": {
+        "declencheur": "la prochaine fois, aujourd'hui ou demain, qu'une petite inquiétude ou un agacement lié à «p» monte (réponse qui tarde, ton un peu sec, programme flou).",
+        "action": "nomme la chose intérieurement, en une phrase : \"mon système vient de s'allumer\". Rien d'autre : pas de correction, pas d'analyse, juste la nommer.",
+        "variante": "raconte à «p» l'idée du jour (un système qui s'allume, pas un caractère) et demande à «p» si l'image parle aussi de son côté. Sans comparer vos réponses : juste poser le vocabulaire."
+      }
+    },
+    {
+      "numero": 2,
+      "titre": "là où ton système a appris son métier",
+      "rappels": [
+        {
+          "id": "ATT.1.S2.R1",
+          "type": "qcm",
+          "question": "Ton système d'attachement s'active surtout :",
+          "options": [
+            "Le matin",
+            "Quand un lien qui compte semble incertain",
+            "En présence d'inconnus",
+            "Pendant les vacances"
+          ],
+          "bonneReponse": 1,
+          "feedback": "il surveille le lien, pas le calendrier."
+        },
+        {
+          "id": "ATT.1.S2.R2",
+          "type": "vrai_faux",
+          "affirmation": "Être ⟨posée|posé⟩ au travail et ⟨bouleversée|bouleversé⟩ dans son couple est une incohérence de caractère.",
+          "bonneReponse": false,
+          "feedback": "le système d'attachement ne s'occupe que des liens qui comptent le plus. Deux contextes, deux enjeux, pas d'incohérence."
+        }
+      ],
+      "fiche": {
+        "titre": "ton système a été entraîné avant tes premiers souvenirs",
+        "resume": "À la naissance, ton système d'attachement était prêt à fonctionner, mais pas encore réglé. **Le réglage s'est fait sur le terrain**, dans des milliers d'interactions minuscules : tu envoies un signal, l'environnement répond d'une certaine manière, et ton système **retient ce qui marche le mieux pour garder le lien**. La recherche a d'abord renversé une croyance : un bébé ne s'attache pas à la personne qui le nourrit, **le lien est un besoin primaire en soi**. Puis l'observation en laboratoire a livré la découverte la plus contre-intuitive : **les bébés qui ne montraient rien n'étaient pas calmes**, les mesures physiologiques racontaient un stress bien réel appris à ne pas montrer. **Ne rien montrer est une stratégie d'attachement au même titre qu'amplifier.** La vraie question d'adulte n'est pas \"pourquoi je suis comme ça\", c'est **\"cette stratégie est-elle encore la bonne, ici, avec «p» ?\"**. Et ce n'est pas un procès de tes parents : un système qui apprend, et qui **apprend encore**.",
+        "contenu": "À la naissance, ton système d'attachement était prêt à fonctionner, mais pas encore réglé. **Le réglage s'est fait sur le terrain**, dans des milliers d'interactions minuscules : tu envoies un signal (pleur, bras tendus, regard), l'environnement répond d'une certaine manière, et ton système **retient ce qui marche le mieux pour garder le lien**.\n\nBowlby a d'abord renversé une croyance de son époque : un bébé ne s'attache pas à la personne qui le nourrit, il s'attache parce que **le lien est un besoin primaire en soi**. Puis Ainsworth a observé le réglage en direct avec la situation étrange, de courtes séparations et retrouvailles en laboratoire. Certains bébés protestent puis se consolent vite. D'autres amplifient et peinent à s'apaiser. D'autres enfin semblent à peine remarquer le départ.\n\nC'est là que se cache la découverte la plus contre-intuitive : **les bébés qui ne montraient rien n'étaient pas calmes**. Les mesures physiologiques racontaient une autre histoire, celle d'un stress bien réel appris à ne pas montrer, parce que le montrer ne ramenait personne. **Ne rien montrer est une stratégie d'attachement au même titre qu'amplifier.**\n\nTon système a fait le même travail : il a retenu **la stratégie la plus efficace dans ton environnement d'origine**. Elle était intelligente là-bas. La vraie question d'adulte n'est pas \"pourquoi je suis comme ça\", c'est **\"cette stratégie est-elle encore la bonne, ici, avec «p» ?\"**.\n\nEt non, ce n'est pas un procès de tes parents : des adultes qui faisaient ce qu'ils pouvaient, un système qui apprend, et toute la suite du programme repose sur le fait qu'**il apprend encore**.",
+        "source": "Sources : Bowlby (1969), Ainsworth et al. (Patterns of Attachment, 1978), Sroufe et Waters (1977) pour les mesures physiologiques."
+      },
+      "exercices": [
+        {
+          "id": "ATT.1.S2.E1",
+          "type": "qcm",
+          "question": "Dans la situation étrange, le bébé qui semble indifférent au départ de sa figure d'attachement :",
+          "options": [
+            "Est simplement plus mature que les autres",
+            "N'a pas encore développé d'attachement",
+            "Vit un stress bien réel, mais a appris à ne pas le montrer",
+            "Prouve que l'attachement est une question de tempérament"
+          ],
+          "bonneReponse": 2,
+          "feedback": "les mesures physiologiques, comme le rythme cardiaque, montrent une activation bien réelle. L'indifférence apparente est une stratégie : couper le signal quand le signal ne ramène personne. Retiens cette idée, elle éclaire énormément de comportements d'adultes."
+        },
+        {
+          "id": "ATT.1.S2.E2",
+          "type": "vrai_faux",
+          "affirmation": "Un bébé s'attache d'abord à la personne qui le nourrit.",
+          "bonneReponse": false,
+          "feedback": "c'était la théorie dominante avant Bowlby. Le lien est un besoin primaire en soi : on s'attache à qui répond, pas à qui remplit le biberon. Chez l'adulte, même logique : la présence qui répond crée plus de lien que les services rendus."
+        },
+        {
+          "id": "ATT.1.S2.E3",
+          "type": "association",
+          "consigne": "Associe chaque environnement d'apprentissage à la stratégie que le système en retire.",
+          "gauche": [
+            "Les signaux reçoivent une réponse chaleureuse et globalement prévisible",
+            "Les signaux reçoivent une réponse en pointillé : parfois tout, parfois rien",
+            "Les signaux tombent à plat, dérangent ou sont découragés"
+          ],
+          "droite": [
+            "\"J'amplifie : plus fort, plus longtemps, pour être ⟨sûre|sûr⟩ d'obtenir une réponse\"",
+            "\"Je signale simplement : on répondra\"",
+            "\"Je coupe le signal : je me débrouille\""
+          ],
+          "paires": [[0, 1], [1, 0], [2, 2]],
+          "feedback": "trois environnements, trois stratégies parfaitement logiques. Aucun de ces réglages n'est une erreur du système : chacun est la meilleure réponse possible à ce qui était disponible."
+        },
+        {
+          "id": "ATT.1.S2.E4",
+          "type": "qcm",
+          "contexte": "Dîner chez des amis. Tu fais une blague, «p» ne réagit pas et continue de regarder ailleurs. Sur le trajet du retour, tu ne dis presque rien, et quand «p» demande si ça va, tu réponds \"rien, tout va bien\".",
+          "question": "Au sens de cette session, que fait ton système ?",
+          "options": [
+            "Il est en veille : il ne s'est rien passé d'important",
+            "Il applique une vieille stratégie (couper le signal) apprise bien avant de connaître «p»",
+            "Il punit «p» de façon calculée et volontaire",
+            "Il prouve que tu es ⟨rancunière|rancunier⟩"
+          ],
+          "bonneReponse": 1,
+          "feedback": "\"rien, tout va bien\" est rarement une information, c'est souvent un réglage d'usine. Le remarquer sans te juger, c'est exactement le travail de cette phase du programme : observer le système en train de faire son vieux métier."
+        },
+        {
+          "id": "ATT.1.S2.E5",
+          "type": "remise_en_ordre",
+          "consigne": "Remets dans l'ordre la chaîne d'apprentissage d'une stratégie d'attachement.",
+          "items": [
+            "La stratégie gagnante devient automatique",
+            "Le bébé ressent un besoin de proximité",
+            "L'environnement répond d'une certaine manière",
+            "Il envoie un signal",
+            "Le système retient ce qui a le mieux marché"
+          ],
+          "ordreCorrect": [1, 3, 2, 4, 0],
+          "feedback": "cette chaîne a tourné des milliers de fois avant tes premiers souvenirs. C'est pour ça que ton premier mouvement d'aujourd'hui te semble \"naturel\" : il l'est devenu, à force. Et ce qui s'est appris par l'expérience peut se rééduquer par l'expérience."
+        }
+      ],
+      "memo": {
+        "id": "ATT.1.F2",
+        "texte": "Ton système a appris sa stratégie avant tes premiers souvenirs, en retenant ce qui gardait le lien le plus sûrement. Ne rien montrer est une stratégie au même titre qu'amplifier."
+      },
+      "action": {
+        "declencheur": "ce soir, un moment calme où tu es ⟨seule|seul⟩.",
+        "action": "repense à une réaction récente qui t'a ⟨surprise|surpris⟩ toi-même dans ton couple (trop fort, trop froid, trop vite). Pose-toi une seule question, celle de la session : \"qu'est-ce que cette réaction essayait de protéger ?\". Pas \"pourquoi je suis comme ça\" : \"qu'est-ce qu'elle protégeait\".",
+        "variante": "demande à «p» de te raconter un souvenir d'enfance où montrer une émotion était bienvenu, ou au contraire malvenu, et raconte le tien. Sans analyse, sans étiquette : deux histoires, c'est tout. Si le sujet est lourd pour l'un de vous, on le referme sans insister : il aura toute sa place plus tard dans le programme."
+      }
+    },
+    {
+      "numero": 3,
+      "titre": "2 curseurs, pas 4 cases",
+      "rappels": [
+        {
+          "id": "ATT.1.S3.R1",
+          "type": "qcm",
+          "question": "Dans la situation étrange, la découverte la plus contre-intuitive concerne :",
+          "options": [
+            "Les bébés qui pleurent le plus fort",
+            "Les bébés qui semblent indifférents : leur corps montre un stress bien réel",
+            "La durée idéale d'une séparation",
+            "Le rôle de la nourriture"
+          ],
+          "bonneReponse": 1,
+          "feedback": "l'absence de signal n'est pas l'absence de stress. C'est un signal coupé."
+        },
+        {
+          "id": "ATT.1.S3.R2",
+          "type": "vrai_faux",
+          "affirmation": "Ne rien montrer, c'est n'avoir aucune stratégie d'attachement.",
+          "bonneReponse": false,
+          "feedback": "couper le signal est une stratégie apprise, aussi active qu'amplifier."
+        }
+      ],
+      "fiche": {
+        "titre": "la carte a 2 dimensions, pas 4 cases",
+        "resume": "Voici le secret de fabrication que la plupart des contenus sur l'attachement passent sous silence : **la recherche ne mesure pas des cases, elle mesure 2 curseurs**. **L'anxiété d'abandon** : à quel point l'idée de perdre le lien t'alarme. **L'évitement de l'intimité** : à quel point la grande proximité te met mal à l'aise. C'est aussi la base scientifique de ton test MyLoveLab. Les 4 styles que tu croiseras partout (sécure, préoccupé, évitant, craintif) sont **4 régions de cette carte, pas 4 boîtes**. Deux conséquences qui changent tout : **personne n'habite un point fixe**, tes coordonnées bougent selon les relations, les périodes, les épreuves ; et **personne n'est \"100 % sécure\"**, la sécurité est une région, pas un badge. Ton profil du test est donc exactement ceci : **la région où tu te trouves en ce moment, avec «p»**. Un repère de départ honnête. Pas un verdict, pas une identité, pas une prophétie.",
+        "contenu": "Voici le secret de fabrication que la plupart des contenus sur l'attachement passent sous silence : **la recherche ne mesure pas des cases, elle mesure 2 curseurs**.\n\nFraley et Waller ont posé la question frontalement en 1998 : les styles d'attachement sont-ils des catégories (on est dedans ou dehors) ou des dimensions (on est quelque part sur un continuum) ? Leur analyse tranche : des dimensions. Le questionnaire de référence qui en découle (l'ECR-R de Fraley, Waller et Brennan, 2000) mesure 2 choses. **L'anxiété d'abandon** : à quel point l'idée de perdre le lien t'alarme. **L'évitement de l'intimité** : à quel point la grande proximité te met mal à l'aise. C'est aussi la base scientifique de ton test MyLoveLab.\n\nLes 4 styles que tu croiseras partout (sécure, préoccupé, évitant, craintif) sont **4 régions de cette carte, pas 4 boîtes**. Deux conséquences qui changent tout. Un : **personne n'habite un point fixe**, tes coordonnées bougent selon les relations, les périodes, les épreuves. Deux : **personne n'est \"100 % sécure\"**, la sécurité est une région, pas un badge, et tout le monde a des coordonnées.\n\nTon profil du test est donc exactement ceci : **la région où tu te trouves en ce moment, avec «p»**. Un repère de départ honnête. Pas un verdict, pas une identité, pas une prophétie.",
+        "source": "Sources : Fraley et Waller (1998), Fraley, Waller et Brennan (2000, ECR-R)."
+      },
+      "exercices": [
+        {
+          "id": "ATT.1.S3.E1",
+          "type": "qcm",
+          "question": "Les 2 dimensions que mesure la recherche sur l'attachement adulte sont :",
+          "options": [
+            "L'amour et la haine",
+            "L'anxiété d'abandon et l'évitement de l'intimité",
+            "La jalousie et la confiance",
+            "L'extraversion et l'introversion"
+          ],
+          "bonneReponse": 1,
+          "feedback": "2 curseurs indépendants. On peut avoir l'un haut et l'autre bas, les deux hauts ou les deux bas : c'est cette combinaison qui dessine les 4 régions."
+        },
+        {
+          "id": "ATT.1.S3.E2",
+          "type": "tri",
+          "consigne": "Classe chaque phrase selon le curseur qu'elle fait monter : \"anxiété d'abandon\" ou \"évitement de l'intimité\".",
+          "categories": ["anxiété d'abandon", "évitement de l'intimité"],
+          "items": [
+            {
+              "texte": "\"Si «p» ne répond pas, c'est qu'il se passe quelque chose de grave\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"Quand ça devient trop intense entre nous, j'ai besoin d'air\"",
+              "categorie": 1
+            },
+            {
+              "texte": "\"J'ai besoin qu'on me redise souvent que ça va, nous deux\"",
+              "categorie": 0
+            },
+            { "texte": "\"Je préfère régler mes soucis sans en parler\"", "categorie": 1 },
+            { "texte": "\"Je guette les signes que «p» s'éloigne\"", "categorie": 0 },
+            {
+              "texte": "\"Les conversations très intimes me donnent envie de changer de sujet\"",
+              "categorie": 1
+            }
+          ],
+          "feedback": "l'anxiété surveille la perte, l'évitement surveille l'envahissement. Deux vigiles différents, deux peurs différentes, et beaucoup de malentendus de couple naissent là : chacun protège autre chose."
+        },
+        {
+          "id": "ATT.1.S3.E3",
+          "type": "vrai_faux",
+          "affirmation": "Être sécure, c'est ne plus avoir besoin de l'autre.",
+          "bonneReponse": false,
+          "feedback": "la sécurité n'est pas l'absence de besoin, c'est la confiance que le besoin peut être montré et recevra une réponse. Les personnes sécures demandent, protestent et se rapprochent aussi : elles le font juste sans alarme générale."
+        },
+        {
+          "id": "ATT.1.S3.E4",
+          "type": "qcm",
+          "contexte": "Gros rush au travail pour toi depuis 2 semaines. Tu remarques que tu proposes moins de moments à deux, que tu réponds plus court, et que les questions de «p» sur ta journée t'agacent un peu.",
+          "question": "Au sens de cette session, que se passe-t-il ?",
+          "options": [
+            "Ton style vient de changer définitivement",
+            "Ton curseur d'évitement monte temporairement sous la charge : les coordonnées bougent avec les périodes",
+            "Tu n'aimes plus «p»",
+            "Tu deviens quelqu'un d'autre"
+          ],
+          "bonneReponse": 1,
+          "feedback": "des coordonnées, pas une identité. Et le lire comme un curseur qui monte, au lieu de \"je suis ⟨devenue distante|devenu distant⟩\", change la conversation possible : tu peux dire \"je suis en surchauffe en ce moment\" au lieu de laisser «p» inventer une explication."
+        },
+        {
+          "id": "ATT.1.S3.E5",
+          "type": "qcm",
+          "question": "Le style que ton test MyLoveLab t'a attribué est :",
+          "options": [
+            "Une case définitive dont il faudra t'accommoder",
+            "Un diagnostic",
+            "La région de la carte où tu te trouves en ce moment, avec «p» : un repère de départ",
+            "Une prédiction sur l'avenir de votre couple"
+          ],
+          "bonneReponse": 2,
+          "feedback": "et si tu n'as pas ton résultat sous la main, ou pas passé le test, aucune importance : les 2 curseurs se découvrent très bien par l'observation, et c'est exactement ce que tu apprends à faire ici. Un outil honnête te dit ce qu'il mesure et ce qu'il ne mesure pas : c'est le cas de celui-ci."
+        }
+      ],
+      "memo": {
+        "id": "ATT.1.F3",
+        "texte": "La recherche mesure 2 curseurs, l'anxiété d'abandon et l'évitement de l'intimité, pas 4 cases. Ton profil est la région où tu te trouves en ce moment, jamais un point fixe ni un verdict."
+      },
+      "action": {
+        "declencheur": "la prochaine fois que tu te surprends à penser ou dire \"je suis comme ça\" (ou \"«p» est comme ça\") à propos de votre lien.",
+        "action": "traduis en coordonnées du moment : \"en ce moment, mon curseur d'anxiété est haut\" ou \"cette semaine, mon curseur d'évitement monte\". Le verbe être devient un bulletin météo.",
+        "variante": "proposez-vous un point curseurs express : chacun place ses 2 curseurs de la semaine (haut, moyen, bas), sans justification ni commentaire. 2 minutes, montre en main, et on range."
+      }
+    },
+    {
+      "numero": 4,
+      "titre": "2 stratégies, une même intention",
+      "rappels": [
+        {
+          "id": "ATT.1.S4.R1",
+          "type": "qcm",
+          "question": "La sécurité d'attachement, c'est :",
+          "options": [
+            "L'absence totale de besoin de l'autre",
+            "La confiance que le besoin peut être montré et recevra une réponse",
+            "Un badge qu'on obtient une fois pour toutes",
+            "Ne jamais ressentir d'anxiété"
+          ],
+          "bonneReponse": 1,
+          "feedback": "les personnes sécures ont des besoins et les montrent. La différence est dans la confiance, pas dans le silence."
+        },
+        {
+          "id": "ATT.1.S4.R2",
+          "type": "vrai_faux",
+          "affirmation": "Mes coordonnées sur la carte de l'attachement peuvent bouger selon les périodes.",
+          "bonneReponse": true,
+          "feedback": "et c'est la meilleure nouvelle de ce niveau. La session 5 te dira jusqu'où ça peut aller."
+        }
+      ],
+      "fiche": {
+        "titre": "le même geste peut sortir de 2 systèmes opposés",
+        "resume": "Les 2 grands cartographes de l'attachement adulte résument tout en **2 grandes stratégies**. **L'hyperactivation** : amplifier les signaux (relancer, questionner, protester, se rapprocher coûte que coûte), typique de la région anxieuse. **La désactivation** : couper les signaux (prendre de la distance, revendiquer l'autonomie, minimiser), typique de la région évitante. La région sécure **signale simplement et fait confiance**, la région craintive voit les 2 stratégies se disputer le volant. Retiens surtout ceci : **chaque stratégie poursuit la même intention, se protéger dans le lien**. Et l'idée qui va t'éviter des années d'erreurs de lecture : **un geste isolé ne dit jamais le style**. On ne lit pas un style dans un geste, on le lit dans **ce que le geste protège, sur la durée**. D'où 2 garde-fous définitifs : ton repère est **une loupe pour toi, pas un tampon pour «p»**, et un style **n'est jamais une excuse**.",
+        "contenu": "Maintenant que tu as la carte, voici les régions en action. Mikulincer et Shaver, les 2 grands cartographes de l'attachement adulte, résument tout en **2 grandes stratégies**. **L'hyperactivation** : amplifier les signaux (relancer, questionner, protester, se rapprocher coûte que coûte), typique de la région anxieuse. **La désactivation** : couper les signaux (prendre de la distance, revendiquer l'autonomie, minimiser), typique de la région évitante. La région sécure **signale simplement et fait confiance**. La région craintive voit les 2 stratégies se disputer le volant.\n\nRetiens surtout ceci : **chaque stratégie poursuit la même intention, se protéger dans le lien**. Personne ne s'accroche ou ne fuit par plaisir.\n\nEt voici l'idée qui va t'éviter des années d'erreurs de lecture : **un geste isolé ne dit jamais le style**. Ne pas répondre à un message peut être de la désactivation (protéger son espace) comme de l'hyperactivation (faire réagir). Poser beaucoup de questions peut être de l'anxiété comme de la simple curiosité. On ne lit pas un style dans un geste, on le lit dans **ce que le geste protège, sur la durée**.\n\nD'où 2 garde-fous définitifs. Ton repère est **une loupe pour toi, pas un tampon pour «p»** : l'étiquette à voix haute ferme la conversation, et lire l'autre avec précaution est tout l'objet du niveau 3. Et **un style n'est jamais une excuse** : l'anxiété peut expliquer l'envie d'envoyer 15 messages, elle n'autorise pas de le faire.",
+        "source": "Sources : Mikulincer et Shaver (Attachment in Adulthood), Levine et Heller (Attached) pour les 2 stratégies vulgarisées."
+      },
+      "exercices": [
+        {
+          "id": "ATT.1.S4.E1",
+          "type": "qcm",
+          "question": "L'hyperactivation du système d'attachement consiste à :",
+          "options": [
+            "Faire plus de sport",
+            "Amplifier les signaux (relancer, questionner, protester) pour obtenir une réponse",
+            "Couper toute communication",
+            "Parler plus fort en toutes circonstances"
+          ],
+          "bonneReponse": 1,
+          "feedback": "c'est la stratégie \"plus fort, plus longtemps\", apprise quand les réponses arrivaient en pointillé. Son intention est saine (rétablir le lien), c'est son coût qui pose question : elle épuise les deux personnes."
+        },
+        {
+          "id": "ATT.1.S4.E2",
+          "type": "association",
+          "consigne": "Associe chaque réaction à sa stratégie la plus probable.",
+          "gauche": [
+            "Envoyer un troisième message dans l'heure pour demander si tout va bien",
+            "Répondre \"on en parlera plus tard\" et remplir sa soirée pour ne pas y penser",
+            "Dire \"ton silence me pèse, tu peux me dire où tu en es ?\"",
+            "Écrire un long message, le supprimer, s'en vouloir, recommencer"
+          ],
+          "droite": [
+            "Désactivation",
+            "Signal simple (sécure)",
+            "Hyperactivation",
+            "Les 2 stratégies en même temps"
+          ],
+          "paires": [[0, 2], [1, 0], [2, 1], [3, 3]],
+          "feedback": "remarque que le signal simple (3) n'est ni le plus discret ni le plus héroïque : c'est le plus lisible. Dire ce qui se passe et demander une information, sans amplifier ni couper. C'est un art, et il s'apprend : toute la phase Pratiquer y travaillera."
+        },
+        {
+          "id": "ATT.1.S4.E3",
+          "type": "qcm_multi",
+          "contexte": "Vous deviez caler votre week-end, et «p» n'a pas répondu à ton message depuis ce matin.",
+          "question": "Parmi ces lectures, lesquelles sont plausibles (2 réponses) ?",
+          "options": [
+            "«p» protège peut-être son espace dans une journée chargée",
+            "«p» a forcément un problème avec toi",
+            "Le silence peut être un geste de désactivation comme un simple emploi du temps : impossible de trancher sur un geste isolé",
+            "C'est la preuve que le lien se défait"
+          ],
+          "bonnesReponses": [0, 2],
+          "feedback": "b et d sont des verdicts fabriqués à partir d'un seul geste, exactement ce que cette session t'apprend à repérer. Un geste isolé ouvre des hypothèses, jamais des conclusions. Et si le silence se répète et te pèse, la réponse n'est pas le verdict non plus : c'est le signal simple de l'exercice précédent."
+        },
+        {
+          "id": "ATT.1.S4.E4",
+          "type": "vrai_faux",
+          "affirmation": "Quelqu'un de très indépendant, qui ne demande jamais rien, a forcément un attachement sécure.",
+          "bonneReponse": false,
+          "feedback": "l'autonomie revendiquée peut être une désactivation en costume de force. La sécurité, ce n'est pas ne rien demander : c'est pouvoir compter sur l'autre autant que sur soi, et passer de l'un à l'autre sans alarme."
+        },
+        {
+          "id": "ATT.1.S4.E5",
+          "type": "qcm",
+          "contexte": "Vous préparez des cartons pour votre déménagement. La tension monte sur la méthode, «p» s'agace et va faire autre chose dans la pièce d'à côté. Tu as ce niveau en tête et l'envie te vient de lancer : \"c'est ça, fuis, comme d'habitude\".",
+          "question": "Pourquoi ce réflexe est-il piégeux ?",
+          "options": [
+            "Parce que «p» pourrait se vexer, et qu'il faut éviter les vagues à tout prix",
+            "Parce que c'est une étiquette-verdict : elle transforme un repère de compréhension en arme, et elle ferme la conversation au moment où il faudrait la garder ouverte",
+            "Parce que le mot \"fuir\" n'existe pas en théorie de l'attachement",
+            "Parce qu'il aurait fallu dire \"évitant\", le terme exact"
+          ],
+          "bonneReponse": 1,
+          "feedback": "la version qui garde la porte ouverte décrit le geste et son effet sur toi : \"quand tu pars au milieu, je me retrouve ⟨seule|seul⟩ avec les cartons et la tension\". Même information, zéro tampon. Et note l'option d : le piège n'était pas le vocabulaire, c'est le geste d'étiqueter. Le terme \"exact\" à voix haute reste un tampon."
+        }
+      ],
+      "memo": {
+        "id": "ATT.1.F4",
+        "texte": "Un geste isolé ne dit jamais le style : on lit ce qu'un geste protège, sur la durée. Ton repère est une loupe pour toi, pas un tampon pour «p», et jamais une excuse."
+      },
+      "action": {
+        "declencheur": "la prochaine fois que l'envie te vient de coller un mot de ce niveau sur «p», dans ta tête ou à voix haute.",
+        "action": "remplace l'étiquette par une description en 2 temps : le geste précis de «p», puis son effet sur toi. \"Tu t'éloignes tout le temps\" devient \"tu as passé la soirée sur ton téléphone et je me suis ⟨sentie|senti⟩ à distance\".",
+        "variante": "offrez-vous un code léger, utilisable dans les deux sens : quand l'un de vous étiquette, l'autre dit \"loupe, pas tampon\". 3 mots qui désamorcent sans accuser."
+      }
+    },
+    {
+      "numero": 5,
+      "titre": "ton point de départ n'est pas ton destin",
+      "rappels": [
+        {
+          "id": "ATT.1.S5.R1",
+          "type": "qcm",
+          "question": "Ne pas répondre à un message peut relever :",
+          "options": [
+            "Uniquement de la désactivation",
+            "Uniquement de l'hyperactivation",
+            "De l'une comme de l'autre : un geste isolé ne dit pas le style",
+            "D'aucune stratégie : c'est toujours neutre"
+          ],
+          "bonneReponse": 2,
+          "feedback": "le même geste, deux moteurs possibles. On lit ce que le geste protège, sur la durée."
+        },
+        {
+          "id": "ATT.1.S5.R2",
+          "type": "vrai_faux",
+          "affirmation": "Expliquer un comportement par son style d'attachement revient à l'excuser.",
+          "bonneReponse": false,
+          "feedback": "le style éclaire le premier mouvement, il n'autorise jamais le comportement. Comprendre et excuser sont deux gestes différents, et ce programme ne les confond pas."
+        }
+      ],
+      "fiche": {
+        "titre": "la sécurité se gagne",
+        "resume": "Dernière pièce du niveau, et c'est la plus importante : **rien de tout cela n'est une condamnation**. D'abord parce que **les coordonnées bougent** : la stabilité de l'attachement est réelle mais modérée, **ton passé pèse, il ne verrouille pas**. Ensuite et surtout parce que la recherche a documenté un phénomène remarquable : **la sécurité gagnée**. Certaines personnes à l'enfance objectivement difficile présentent tous les marqueurs de la sécurité, et leur point commun n'est pas un passé embelli : c'est **un récit cohérent**, raconter ce qui leur est arrivé, avec ses ombres, sans être submergées ni couper court. D'où cette idée renversante : **ce qui pèse le plus sur ta sécurité d'aujourd'hui n'est pas ce qui t'est arrivé, c'est là où en est ton récit de ce qui t'est arrivé**. Et un récit, ça se réécrit : dans une relation qui répond, une amitié solide, une thérapie, un travail patient comme celui que tu viens de commencer. Voilà l'horizon de toute la dimension : pas changer qui tu es, **gagner de la sécurité, expérience par expérience**.",
+        "contenu": "Dernière pièce du niveau, et c'est la plus importante : **rien de tout cela n'est une condamnation**.\n\nD'abord parce que **les coordonnées bougent**. La méta-analyse de Fraley (2002) sur la stabilité de l'attachement conclut à une stabilité réelle mais modérée : **ton passé pèse, il ne verrouille pas**.\n\nEnsuite et surtout parce que la recherche a documenté un phénomène remarquable : **la sécurité gagnée** (earned security). Dans les entretiens d'attachement adulte étudiés par Main et son équipe, certaines personnes à l'enfance objectivement difficile présentent tous les marqueurs de la sécurité. Leur point commun n'est pas un passé embelli. C'est **un récit cohérent** : elles peuvent raconter ce qui leur est arrivé, avec ses ombres, sans être submergées ni couper court. D'où cette idée renversante : **ce qui pèse le plus sur ta sécurité d'aujourd'hui n'est pas ce qui t'est arrivé, c'est là où en est ton récit de ce qui t'est arrivé**. Et un récit, ça se réécrit : dans une relation qui répond, une amitié solide, une thérapie, un travail patient comme celui que tu viens de commencer.\n\nVoilà l'horizon de toute la dimension : pas changer qui tu es, **gagner de la sécurité, expérience par expérience**. Ton premier mouvement de la session 1 est ton point de départ. Le prochain niveau ouvre le capot : ce mouvement a un moteur, un système d'alarme avec ses déclencheurs et ses boutons, et tu vas apprendre à le voir s'allumer en direct, avant qu'il ne prenne le volant.",
+        "source": "Sources : Fraley (2002, méta-analyse sur la stabilité de l'attachement), Main et Goldwyn (Adult Attachment Interview, sécurité gagnée)."
+      },
+      "exercices": [
+        {
+          "id": "ATT.1.S5.E1",
+          "type": "qcm",
+          "question": "La sécurité gagnée (earned security), c'est :",
+          "options": [
+            "Un attachement sécure hérité de parents parfaits",
+            "Un attachement sécure construit à l'âge adulte malgré un départ difficile",
+            "Une technique de séduction",
+            "Un mythe sans base scientifique"
+          ],
+          "bonneReponse": 1,
+          "feedback": "documentée dans les entretiens d'attachement adulte. C'est la preuve vivante que le système continue d'apprendre, et la raison d'être des 9 niveaux qui viennent."
+        },
+        {
+          "id": "ATT.1.S5.E2",
+          "type": "vrai_faux",
+          "affirmation": "Le meilleur indicateur de sécurité chez un adulte est d'avoir eu une enfance sans nuages.",
+          "bonneReponse": false,
+          "feedback": "c'est la cohérence du récit qui distingue les adultes sécures, pas la météo du passé. Certains récits sans drame restent confus, certains récits douloureux sont limpides. Ce qu'on fait de l'histoire pèse plus que l'histoire."
+        },
+        {
+          "id": "ATT.1.S5.E3",
+          "type": "remise_en_ordre",
+          "consigne": "Remets dans l'ordre le chemin de la sécurité gagnée, tel que ce programme le pratique.",
+          "items": [
+            "Le nouveau réflexe devient peu à peu le premier mouvement",
+            "Repérer son premier mouvement sans se juger",
+            "Vivre et remarquer des expériences répétées où le lien répond",
+            "Comprendre ce que ce mouvement protège",
+            "Mettre à jour le récit (\"j'ai appris ceci, je ne suis plus là-bas\")"
+          ],
+          "ordreCorrect": [1, 3, 2, 4, 0],
+          "feedback": "dans la vraie vie, c et e s'alimentent l'un l'autre : chaque expérience nourrit le récit, chaque mise à jour du récit rend la prochaine expérience plus probable. L'ordre proposé est celui du programme : d'abord voir, ensuite comprendre, puis vivre autrement. Tu es exactement à l'étape b, et c'est la bonne."
+        },
+        {
+          "id": "ATT.1.S5.E4",
+          "type": "qcm",
+          "contexte": "Tu prends un risque : tu dis à «p» \"quand nos plans changent sans prévenir, ça me remue plus que je ne le montre\". «p» te remercie de l'avoir dit et propose de te prévenir plus tôt la prochaine fois.",
+          "question": "Que vient-il de se passer pour ton système ?",
+          "options": [
+            "Rien de particulier",
+            "Une expérience de sécurité : un signal simple a reçu une réponse, exactement le matériau dont la sécurité gagnée est faite",
+            "Un coup de chance qui ne compte pas",
+            "Une dette : tu devras faire pareil en retour"
+          ],
+          "bonneReponse": 1,
+          "feedback": "une seule expérience ne réécrit pas un système, c'est la répétition qui le fait. Mais chaque réponse reçue est une brique, et les remarquer consciemment accélère le travail : le système met à jour ce qu'il croit possible."
+        },
+        {
+          "id": "ATT.1.S5.E5",
+          "type": "qcm_multi",
+          "question": "Qu'est-ce qui fait réellement bouger des coordonnées d'attachement (2 réponses) ?",
+          "options": [
+            "Une relation où les signaux reçoivent des réponses, de façon répétée",
+            "La volonté seule, du jour au lendemain",
+            "Un travail patient sur le récit et les expériences (un programme comme celui-ci, une thérapie, une pratique régulière)",
+            "Un ultimatum bien senti de «p»"
+          ],
+          "bonnesReponses": [0, 2],
+          "feedback": "la volonté compte, mais comme carburant d'un travail répété, pas comme baguette magique. Et l'ultimatum produit l'inverse : une menace sur le lien active le système au lieu de l'apaiser. La sécurité se gagne comme une langue s'apprend, par la pratique, pas par décret."
+        }
+      ],
+      "memo": {
+        "id": "ATT.1.F5",
+        "texte": "Ta sécurité d'aujourd'hui dépend moins de ce qui t'est arrivé que du récit que tu en fais. Elle se gagne, expérience par expérience, chaque fois qu'un signal reçoit une réponse."
+      },
+      "action": {
+        "declencheur": "ce soir, au moment de fermer l'app.",
+        "action": "reprends ton premier mouvement de la session 1 (l'app te le remontre) et écris ta prédiction en une phrase : \"la prochaine fois que le lien deviendra incertain, je prédis que mon premier mouvement sera...\" (le même, ou déjà un peu différent, et pourquoi). Le niveau 2 ouvrira en vérifiant ta prédiction sur du réel : c'est un rendez-vous.",
+        "variante": "partagez vos prédictions respectives, chacun la sienne, sans corriger celle de l'autre. La règle d'or : on prédit son propre système, jamais celui de l'autre.",
+        "rappelStockage": {
+          "exerciceId": "ATT.1.S1.E5",
+          "etiquette": "Ton premier mouvement (session 1)"
+        },
+        "saisie": {
+          "id": "ATT.1.S5.PRED",
+          "etiquette": "Ta prédiction",
+          "placeholder": "La prochaine fois que le lien deviendra incertain, je prédis que mon premier mouvement sera..."
+        }
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "ATT.1.Q1",
+        "type": "qcm",
+        "question": "Au sens de Bowlby, ton style d'attachement est avant tout :",
+        "options": [
+          "Un trait de personnalité stable et global",
+          "L'état d'un système de survie qui surveille la disponibilité des personnes qui comptent",
+          "Une préférence qu'on choisit à l'âge adulte",
+          "Un défaut de caractère"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.1.Q2",
+        "type": "qcm",
+        "question": "Ton système d'attachement s'active surtout :",
+        "options": [
+          "En permanence, dans tous les domaines de ta vie",
+          "Quand un lien qui compte semble incertain ou menacé",
+          "Uniquement pendant les disputes",
+          "Le soir"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.1.Q3",
+        "type": "qcm",
+        "question": "Dans la situation étrange d'Ainsworth, les bébés qui semblaient indifférents au départ de leur figure d'attachement :",
+        "options": [
+          "Étaient les plus sereins",
+          "Vivaient un stress bien réel, appris à ne pas montrer",
+          "N'avaient pas de système d'attachement",
+          "Étaient simplement fatigués"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.1.Q4",
+        "type": "vrai_faux",
+        "affirmation": "Un bébé s'attache d'abord à la personne qui le nourrit.",
+        "bonneReponse": false
+      },
+      {
+        "id": "ATT.1.Q5",
+        "type": "qcm",
+        "question": "Les 2 dimensions mesurées par la recherche sur l'attachement adulte (et par ton test) sont :",
+        "options": [
+          "La passion et la raison",
+          "L'anxiété d'abandon et l'évitement de l'intimité",
+          "La confiance et la jalousie",
+          "Le donné et le reçu"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.1.Q6",
+        "type": "qcm",
+        "question": "\"Personne n'est 100 % sécure\" signifie que :",
+        "options": [
+          "Tout le monde est condamné à l'insécurité",
+          "La sécurité est une région de la carte, pas un badge : tout le monde a des coordonnées, et elles bougent",
+          "Les tests ne servent à rien",
+          "Le style sécure n'existe pas"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.1.Q7",
+        "type": "qcm",
+        "question": "L'hyperactivation et la désactivation sont :",
+        "options": [
+          "Deux maladies à faire diagnostiquer",
+          "Deux stratégies de protection du lien : amplifier les signaux, ou les couper",
+          "Deux phases du sommeil",
+          "Deux étapes obligatoires de toute relation"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.1.Q8",
+        "type": "qcm",
+        "question": "«p» met une journée entière à répondre à un message. La lecture juste, au sens de ce niveau :",
+        "options": [
+          "C'est de la désactivation, c'est certain",
+          "C'est de l'hyperactivation, c'est certain",
+          "Un geste isolé ne dit pas le style : plusieurs lectures restent possibles, on observe sur la durée",
+          "C'est la preuve d'un désamour"
+        ],
+        "bonneReponse": 2
+      },
+      {
+        "id": "ATT.1.Q9",
+        "type": "qcm",
+        "question": "\"Je suis ⟨anxieuse|anxieux⟩, donc «p» n'a qu'à supporter mes 15 messages.\" Le problème de cette phrase :",
+        "options": [
+          "15 messages, ce n'est pas assez",
+          "Elle transforme une explication en excuse : le style éclaire le premier mouvement, il n'autorise pas le comportement",
+          "Il ne faut jamais parler de son style",
+          "L'anxiété n'existe pas"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.1.Q10",
+        "type": "qcm",
+        "question": "La sécurité gagnée montre que :",
+        "options": [
+          "Seule une enfance parfaite mène à la sécurité",
+          "On peut construire un attachement sécure à l'âge adulte, grâce à un récit cohérent et à des expériences répétées où le lien répond",
+          "Le changement est impossible après 30 ans",
+          "Il faut oublier son passé"
+        ],
+        "bonneReponse": 1
+      }
+    ],
+    "messageValidation": "Niveau 1 validé : tu sais désormais ce que ton profil est (un repère sur une carte à 2 dimensions) et surtout ce qu'il n'est pas (une case, un verdict, une excuse). Au niveau 2, ton premier mouvement révèle son moteur : un système d'alarme avec ses déclencheurs et ses boutons, et tu vas apprendre à le voir s'allumer en direct, avant qu'il ne prenne le volant. Ta prédiction de la session 5 t'y attend.",
+    "messageEchec": "Pas encore, et c'est très bien comme ça : ce niveau pose un vocabulaire entièrement neuf, et un vocabulaire s'installe en plusieurs passages. Tes 5 fiches mémo résument l'essentiel. Relis-les tranquillement, puis retente quand tu veux : les questions t'attendront dans un ordre différent."
+  },
+  "special": null
+}

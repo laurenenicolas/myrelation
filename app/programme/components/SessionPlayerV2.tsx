@@ -615,6 +615,14 @@ export function SessionPlayerV2({
                   {capitalizeFirst(g(session.action.variante))}
                 </div>
               </div>
+              {session.action.rappelStockage && (
+                <StoredAnswerRecall
+                  level={level}
+                  spec={session.action.rappelStockage}
+                  g={g}
+                />
+              )}
+              {session.action.saisie && <ActionSaisie spec={session.action.saisie} />}
               <ActionDoneToggle
                 id={`${level.id}.S${sessionNumero}`}
                 done={actionsDone.includes(`${level.id}.S${sessionNumero}`)}
@@ -951,6 +959,131 @@ function QuizQuestionView({
       hideFeedback
       onAnswered={onAnswered}
     />
+  );
+}
+
+/* ---------------------------------------------------------------------------
+ * Rappel d'une réponse stockée ("l'app te le remontre") — composant
+ * prédiction, spécifié au niveau ATT.1. Retrouve l'exercice par son
+ * identifiant stable dans le niveau courant et affiche l'option choisie.
+ * Repli gracieux : rien ne s'affiche si la réponse n'existe pas, le texte
+ * verbatim de l'action suffit alors.
+ * -------------------------------------------------------------------------*/
+
+function StoredAnswerRecall({
+  level,
+  spec,
+  g,
+}: {
+  level: LevelV2;
+  spec: { exerciceId: string; etiquette: string };
+  g: (t: string | undefined) => string;
+}) {
+  const exerciseAnswers = useProgrammeStore((s) => s.exerciseAnswers);
+  const stored = exerciseAnswers[spec.exerciceId];
+
+  let label: string | null = null;
+  for (const s of level.sessions) {
+    for (const e of [...s.rappels, ...s.exercices]) {
+      if (e.id !== spec.exerciceId) continue;
+      if (e.type === 'auto_positionnement' || e.type === 'qcm') {
+        if (typeof stored === 'number' && e.options[stored] !== undefined) {
+          label = e.options[stored];
+        } else if (
+          stored === 'autre' &&
+          e.type === 'auto_positionnement' &&
+          e.autre
+        ) {
+          label = e.autre.label;
+        }
+      }
+    }
+  }
+  if (!label) return null;
+
+  return (
+    <div
+      style={{
+        marginTop: 14,
+        padding: '14px 16px',
+        background: '#fff',
+        border: '1px solid rgba(42,36,34,0.1)',
+        borderLeft: '3px solid var(--d1, #E63E5C)',
+        borderRadius: 12,
+      }}
+    >
+      <p
+        style={{
+          fontSize: 10.5,
+          textTransform: 'uppercase',
+          letterSpacing: '0.14em',
+          fontWeight: 700,
+          color: '#9A9088',
+          margin: '0 0 6px',
+        }}
+      >
+        {spec.etiquette}
+      </p>
+      <p style={{ fontSize: 14.5, margin: 0 }}>{g(label)}</p>
+    </div>
+  );
+}
+
+/* ---------------------------------------------------------------------------
+ * Saisie libre de l'action (prédiction) — stockée durablement sous son
+ * identifiant stable, enregistrée à la frappe, jamais bloquante.
+ * -------------------------------------------------------------------------*/
+
+function ActionSaisie({
+  spec,
+}: {
+  spec: { id: string; etiquette: string; placeholder?: string };
+}) {
+  const exerciseAnswers = useProgrammeStore((s) => s.exerciseAnswers);
+  const setExerciseAnswer = useProgrammeStore((s) => s.setExerciseAnswer);
+  const stored = exerciseAnswers[spec.id];
+  const [text, setText] = useState(typeof stored === 'string' ? stored : '');
+
+  return (
+    <div style={{ marginTop: 14 }}>
+      <p
+        style={{
+          fontSize: 10.5,
+          textTransform: 'uppercase',
+          letterSpacing: '0.14em',
+          fontWeight: 700,
+          color: '#9A9088',
+          margin: '0 0 8px',
+        }}
+      >
+        {spec.etiquette}
+      </p>
+      <textarea
+        value={text}
+        onChange={(e) => {
+          setText(e.target.value);
+          setExerciseAnswer(spec.id, e.target.value);
+        }}
+        placeholder={spec.placeholder}
+        rows={3}
+        style={{
+          width: '100%',
+          padding: '12px 14px',
+          fontSize: 14.5,
+          fontFamily: 'inherit',
+          lineHeight: 1.5,
+          color: 'inherit',
+          background: '#fff',
+          border: '1.5px solid rgba(42,36,34,0.14)',
+          borderRadius: 12,
+          outline: 'none',
+          resize: 'vertical',
+        }}
+      />
+      <p className={styles.microNote}>
+        Enregistrée automatiquement. Optionnelle, jamais bloquante.
+      </p>
+    </div>
   );
 }
 

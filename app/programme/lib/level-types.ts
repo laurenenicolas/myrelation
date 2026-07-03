@@ -144,6 +144,18 @@ export type ActionDuJour = {
    * sans la participation du ou de la partenaire).
    */
   varianteLabel?: string;
+  /**
+   * Rappel d'une réponse stockée, affiché dans l'action ("l'app te le
+   * remontre") : l'app retrouve l'exercice par son identifiant stable
+   * et affiche l'option choisie. Repli gracieux : rien si pas de réponse.
+   */
+  rappelStockage?: { exerciceId: string; etiquette: string };
+  /**
+   * Saisie libre courte, stockée durablement sous `id` dans
+   * exerciseAnswers (composant prédiction : formulée en fin de niveau,
+   * vérifiée en ouverture du suivant). Optionnelle, jamais bloquante.
+   */
+  saisie?: { id: string; etiquette: string; placeholder?: string };
 };
 
 export type SessionV2 = {
