@@ -2,6 +2,8 @@
 import { useEffect, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { useProgrammeStore, type QuizResultsBridge } from '../lib/store';
+import { program } from '../lib/program';
+import type { DimensionKey } from '../lib/types';
 
 /**
  * Mode testeur — page cachée /programme/demo.
@@ -95,6 +97,48 @@ export default function DemoPage() {
       hasCompletedQuiz: true,
     });
     router.push('/programme');
+  }
+
+  /**
+   * Mode admin : marque TOUTES les sessions des niveaux disponibles comme
+   * terminées et valide tous les niveaux. Plus aucun verrou : tout le
+   * parcours est librement navigable (en mode "rejouer"). Active aussi le
+   * profil de démo si aucun profil n'est en cours.
+   */
+  function unlockAll() {
+    const state = useProgrammeStore.getState();
+    const progress = { ...state.progress };
+    for (const dim of Object.values(program)) {
+      const done: string[] = [];
+      const validated: number[] = [];
+      let maxLevel = 1;
+      for (const lvl of dim.niveaux) {
+        if (!lvl.ready || !lvl.sessions) continue;
+        for (const s of lvl.sessions) done.push(s.id);
+        validated.push(lvl.n);
+        maxLevel = Math.max(maxLevel, Math.min(10, lvl.n + 1));
+      }
+      const key = dim.key as DimensionKey;
+      progress[key] = {
+        ...progress[key],
+        level: Math.max(progress[key]?.level ?? 1, maxLevel),
+        sessionsDone: Array.from(
+          new Set([...(progress[key]?.sessionsDone ?? []), ...done]),
+        ),
+        validatedLevels: Array.from(
+          new Set([...(progress[key]?.validatedLevels ?? []), ...validated]),
+        ),
+      };
+    }
+    useProgrammeStore.setState({
+      progress,
+      hasCompletedQuiz: true,
+      quizResults: state.quizResults ?? { ...DEMO_RESULTS, completedAt: Date.now() },
+      profile: state.hasCompletedQuiz
+        ? state.profile
+        : { firstName: 'Léa', gender: 'f', partnerName: 'Mehdi' },
+    });
+    router.push('/programme/parcours');
   }
 
   function resetAll() {
@@ -221,6 +265,13 @@ export default function DemoPage() {
             </button>
             <button
               type="button"
+              style={{ ...btnStyle, background: '#2A2422' }}
+              onClick={unlockAll}
+            >
+              Tout déverrouiller (mode admin)
+            </button>
+            <button
+              type="button"
               style={{
                 ...btnStyle,
                 background: '#fff',
@@ -233,8 +284,8 @@ export default function DemoPage() {
             </button>
             <p style={{ fontSize: 12, color: '#9A9088', lineHeight: 1.5, margin: '4px 0 0' }}>
               {hasCompletedQuiz
-                ? 'Un profil est déjà actif. Activer la démo l’écrase ; réinitialiser remet tout à zéro (profil, progression, réponses).'
-                : 'Profil démo : Léa et Mehdi, ensemble depuis 2 ans et demi, portrait Bâtisseur Sécure.'}
+                ? 'Un profil est déjà actif. Activer la démo l’écrase ; tout déverrouiller marque toutes les sessions comme faites (plus aucun verrou, tout est rejouable) ; réinitialiser remet tout à zéro.'
+                : 'Profil démo : Léa et Mehdi, ensemble depuis 2 ans et demi, portrait Bâtisseur Sécure. « Tout déverrouiller » ouvre en plus l’accès direct à toutes les sessions de tous les niveaux.'}
             </p>
           </div>
         )}
