@@ -4,7 +4,7 @@ import { useRouter } from 'next/navigation';
 import { WindowChrome } from '../components/WindowChrome';
 import { QuizGateScreen } from '../components/QuizGateScreen';
 import { dimensionsMeta } from '../data/dimensions';
-import { program } from '../lib/program';
+import { program, nextSessionFor } from '../lib/program';
 import { useProgrammeStore } from '../lib/store';
 import styles from '../programme.module.css';
 
@@ -87,6 +87,46 @@ export default function ParcoursPage() {
 
                 {readyCount > 0 && (
                   <div style={{ padding: '8px 16px 14px', background: 'var(--cream)' }}>
+                    {/* Gros bouton : reprendre directement là où on est rendu */}
+                    {(() => {
+                      const next = nextSessionFor(meta.key, sessionsDone);
+                      if (!next) return null;
+                      const started = sessionsDone.length > 0;
+                      return (
+                        <button
+                          type="button"
+                          onClick={() =>
+                            router.push(
+                              `/programme/session/${meta.key}/${next.session.id}`,
+                            )
+                          }
+                          style={{
+                            display: 'flex',
+                            alignItems: 'center',
+                            justifyContent: 'center',
+                            gap: 10,
+                            width: '100%',
+                            padding: '14px 18px',
+                            margin: '6px 0 10px',
+                            borderRadius: 12,
+                            border: 'none',
+                            background: '#E63E5C',
+                            color: '#fff',
+                            fontFamily: 'inherit',
+                            fontWeight: 600,
+                            fontSize: 14,
+                            cursor: 'pointer',
+                            boxShadow: '0 10px 24px -10px rgba(230,62,92,0.55)',
+                          }}
+                        >
+                          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M8 5v14l11-7z" />
+                          </svg>
+                          {started ? 'Reprendre' : 'Commencer'} · niveau{' '}
+                          {next.level.n}, session {next.session.id.split('.').pop()}
+                        </button>
+                      );
+                    })()}
                     {dim.niveaux
                       .filter((n) => n.ready && n.sessions)
                       .map((lvl) => (
@@ -185,14 +225,35 @@ export default function ParcoursPage() {
                                   {done ? '✓' : s.kind === 'quiz' ? 'Q' : s.id.split('.').pop()}
                                 </div>
                                 <div style={{ flex: 1, fontSize: 12.5 }}>{s.title}</div>
+                                {/* Vrai badge-bouton, bien visible et tapable */}
                                 <span
                                   style={{
                                     fontSize: 11,
-                                    color: 'var(--rose)',
-                                    fontWeight: 500,
+                                    fontWeight: 600,
+                                    padding: '6px 13px',
+                                    borderRadius: 30,
+                                    whiteSpace: 'nowrap',
+                                    background: locked
+                                      ? 'var(--line)'
+                                      : done
+                                      ? '#fff'
+                                      : '#E63E5C',
+                                    color: locked
+                                      ? 'var(--ink-faint)'
+                                      : done
+                                      ? '#E63E5C'
+                                      : '#fff',
+                                    border:
+                                      done && !locked
+                                        ? '1.5px solid #E63E5C'
+                                        : '1px solid transparent',
+                                    boxShadow:
+                                      !locked && !done
+                                        ? '0 6px 14px -6px rgba(230,62,92,0.5)'
+                                        : 'none',
                                   }}
                                 >
-                                  {done ? 'rejouer' : locked ? 'verrouillé' : 'play'}
+                                  {done ? 'rejouer' : locked ? 'verrouillé' : 'jouer'}
                                 </span>
                               </button>
                             );

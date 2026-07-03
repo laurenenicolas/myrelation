@@ -35,6 +35,8 @@ type LearnStep =
   | { kind: 'rappel'; i: number }
   | { kind: 'fiche' }
   | { kind: 'exo'; i: number }
+  | { kind: 'review-banner' }
+  | { kind: 'review'; i: number }
   | { kind: 'memo' }
   | { kind: 'action' }
   | { kind: 'done' };
@@ -75,6 +77,17 @@ function shuffle<T>(arr: T[]): T[] {
   return a;
 }
 
+/**
+ * Rend un texte de fiche en mettant en <b> les passages marqués **…**
+ * dans le JSON de contenu. La mise en gras facilite le survol de lecture
+ * des paragraphes longs ; le texte lui-même reste verbatim.
+ */
+function renderBold(text: string): React.ReactNode {
+  const parts = text.split(/\*\*(.+?)\*\*/g);
+  if (parts.length === 1) return text;
+  return parts.map((part, i) => (i % 2 === 1 ? <b key={i}>{part}</b> : part));
+}
+
 export function SessionPlayerV2({
   level,
   sessionNumero,
@@ -111,6 +124,15 @@ export function SessionPlayerV2({
   /** L'étape courante a-t-elle reçu une réponse (active "Continuer") ? */
   const [answered, setAnswered] = useState(false);
 
+  /* ----- Révision des exercices ratés (mode learn) -----
+   * Les exercices répondus faux reviennent en fin de session, rejoués
+   * jusqu'à réussite avant le mémo. Les auto-positionnements (pas de
+   * bonne réponse) ne sont jamais concernés. */
+  const [failed, setFailed] = useState<number[]>([]);
+  const lastReviewCorrect = useRef(false);
+  /** Compteur pour forcer le re-montage quand on rejoue le même exercice */
+  const [reviewRound, setReviewRound] = useState(0);
+
   /* ----- État quiz ----- */
   const [asked, setAsked] = useState<AskedQuestion[]>(() =>
     level.quiz.questions.map((q) => ({ q })),
@@ -133,6 +155,8 @@ export function SessionPlayerV2({
       else if (step.kind === 'rappel') done = 2 + step.i;
       else if (step.kind === 'fiche') done = 2 + session.rappels.length;
       else if (step.kind === 'exo') done = 3 + session.rappels.length + step.i;
+      else if (step.kind === 'review-banner' || step.kind === 'review')
+        done = learnTotal - 1;
       else if (step.kind === 'memo') done = learnTotal - 1;
       else if (step.kind === 'action') done = learnTotal;
       return Math.min(100, Math.round((done / (learnTotal + 1)) * 100));
@@ -147,8 +171,20 @@ export function SessionPlayerV2({
     bodyRef.current?.scrollTo({ top: 0 });
   }
 
-  function handleExerciseAnswered(id: string, r: ExerciseResult) {
+  function handleExerciseAnswered(
+    id: string,
+    r: ExerciseResult,
+    opts?: { exoIndex?: number; isReview?: boolean },
+  ) {
     setExerciseAnswer(id, r.value);
+    // Exercice raté en première passe → à rejouer en fin de session
+    if (opts?.exoIndex !== undefined && !opts.isReview && r.correct === false) {
+      const idx = opts.exoIndex;
+      setFailed((prev) => (prev.includes(idx) ? prev : [...prev, idx]));
+    }
+    if (opts?.isReview) {
+      lastReviewCorrect.current = r.correct === true;
+    }
     setAnswered(true);
   }
 
@@ -248,8 +284,29 @@ export function SessionPlayerV2({
         case 'exo':
           if (step.i + 1 < session.exercices.length)
             setStep({ kind: 'exo', i: step.i + 1 });
+          else if (failed.length > 0) setStep({ kind: 'review-banner' });
           else setStep({ kind: 'memo' });
           return;
+        case 'review-banner':
+          setStep({ kind: 'review', i: failed[0] });
+          setReviewRound((r) => r + 1);
+          return;
+        case 'review': {
+          // Réussi → on retire de la liste ; raté → on le garde pour plus tard
+          const remaining = lastReviewCorrect.current
+            ? failed.filter((x) => x !== step.i)
+            : failed;
+          setFailed(remaining);
+          if (remaining.length === 0) {
+            setStep({ kind: 'memo' });
+            return;
+          }
+          // Prochain exercice à revoir : un autre que le courant si possible
+          const next = remaining.find((x) => x !== step.i) ?? remaining[0];
+          setStep({ kind: 'review', i: next });
+          setReviewRound((r) => r + 1);
+          return;
+        }
         case 'memo':
           setStep({ kind: 'action' });
           return;
@@ -301,6 +358,7 @@ export function SessionPlayerV2({
         return true; // jamais bloquante : "passer" = continuer sans choisir
       case 'rappel':
       case 'exo':
+      case 'review':
       case 'quiz-q':
         return answered;
       default:
@@ -316,6 +374,8 @@ export function SessionPlayerV2({
         return 'Commencer le quiz';
       case 'meteo':
         return answered ? 'Continuer' : 'Passer';
+      case 'review-banner':
+        return 'Commencer la révision';
       case 'action':
         return 'Terminer la session';
       case 'done':
@@ -365,7 +425,7 @@ export function SessionPlayerV2({
 
       <div className={styles.sBody} ref={bodyRef}>
         <div
-          key={JSON.stringify(step) + attemptNumber}
+          key={JSON.stringify(step) + attemptNumber + '-' + reviewRound}
           className={styles.sInner}
         >
           {/* ------------------- Sessions d'apprentissage ------------------- */}
@@ -420,7 +480,7 @@ export function SessionPlayerV2({
               <div className={styles.capsule}>
                 {session.fiche.contenu.split('\n\n').map((para, i) => (
                   <p key={i} style={{ margin: i === 0 ? 0 : '12px 0 0' }}>
-                    {g(para)}
+                    {renderBold(g(para))}
                   </p>
                 ))}
                 <p
@@ -446,7 +506,56 @@ export function SessionPlayerV2({
                 exercice={session.exercices[step.i]}
                 profile={profile}
                 onAnswered={(r) =>
-                  handleExerciseAnswered(session.exercices[step.i].id, r)
+                  handleExerciseAnswered(session.exercices[step.i].id, r, {
+                    exoIndex: step.i,
+                  })
+                }
+              />
+            </div>
+          )}
+
+          {session && step.kind === 'review-banner' && (
+            <div className={styles.center}>
+              <div
+                className={styles.seal}
+                style={{ background: (dimMeta?.color ?? '#C2683F') + '22' }}
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke={dimMeta?.deep ?? '#C2683F'}
+                  strokeWidth="2"
+                >
+                  <path
+                    d="M3 12a9 9 0 0 1 16-5l2-2v6h-6l2-2A6 6 0 1 0 18 12"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                </svg>
+              </div>
+              <h2>On revoit ensemble</h2>
+              <p>
+                Tu as raté {failed.length}{' '}
+                {failed.length > 1 ? 'exercices' : 'exercice'} dans la session.
+                On {failed.length > 1 ? 'les' : 'le'} rejoue maintenant pour
+                ancrer la réponse. Sans pression.
+              </p>
+            </div>
+          )}
+
+          {session && step.kind === 'review' && (
+            <div>
+              <p className={styles.qKicker}>
+                On revoit ensemble · encore {failed.length}{' '}
+                {failed.length > 1 ? 'exercices' : 'exercice'}
+              </p>
+              <ExerciseView
+                exercice={session.exercices[step.i]}
+                profile={profile}
+                onAnswered={(r) =>
+                  handleExerciseAnswered(session.exercices[step.i].id, r, {
+                    isReview: true,
+                  })
                 }
               />
             </div>

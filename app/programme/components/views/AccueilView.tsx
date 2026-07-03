@@ -3,7 +3,7 @@ import { useMemo } from 'react';
 import { useRouter } from 'next/navigation';
 import { useProgrammeStore } from '../../lib/store';
 import { dimensionsMeta } from '../../data/dimensions';
-import { program } from '../../lib/program';
+import { program, nextSessionFor } from '../../lib/program';
 import type { DimensionKey } from '../../lib/types';
 import { genderize } from '../../lib/accord';
 import styles from '../../programme.module.css';
@@ -254,16 +254,47 @@ export function AccueilView() {
             </div>
           </div>
 
-          {/* 7 dimensions avec vrais scores */}
+          {/* 7 dimensions avec vrais scores — cliquer lance directement
+              la prochaine session jouable de la dimension */}
           <div className={styles.card}>
             <h3>Tes 7 dimensions</h3>
             <div className={styles.hSub}>
-              Scores établis à partir de ton test. Ton niveau monte avec les sessions.
+              Scores établis à partir de ton test. Touche une dimension jouable
+              pour lancer ta prochaine session.
             </div>
             {dimensionsWithScores.map((d) => {
               const pill = getLevelPill(d.score);
+              const playable = program[d.key].niveaux.some((n) => n.ready);
+              const goPlay = () => {
+                if (!playable) return;
+                const next = nextSessionFor(d.key, prog[d.key]?.sessionsDone ?? []);
+                if (next)
+                  router.push(`/programme/session/${d.key}/${next.session.id}`);
+                else router.push('/programme/parcours');
+              };
               return (
-                <div key={d.key} className={styles.axis}>
+                <button
+                  key={d.key}
+                  type="button"
+                  className={styles.axis}
+                  onClick={goPlay}
+                  disabled={!playable}
+                  aria-label={
+                    playable
+                      ? `Lancer la prochaine session de ${d.label}`
+                      : `${d.label}, bientôt disponible`
+                  }
+                  style={{
+                    width: '100%',
+                    background: 'transparent',
+                    borderLeft: 'none',
+                    borderRight: 'none',
+                    borderBottom: 'none',
+                    cursor: playable ? 'pointer' : 'default',
+                    textAlign: 'left',
+                    fontFamily: 'inherit',
+                  }}
+                >
                   <span className={styles.dot} style={{ background: d.color }}></span>
                   <div className={styles.body}>
                     <div className={styles.name}>{d.label}</div>
@@ -284,7 +315,28 @@ export function AccueilView() {
                   >
                     {pill.label}
                   </span>
-                </div>
+                  {playable && (
+                    <span
+                      aria-hidden="true"
+                      style={{
+                        width: 28,
+                        height: 28,
+                        borderRadius: '50%',
+                        background: '#E63E5C',
+                        color: '#fff',
+                        display: 'flex',
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                        flexShrink: 0,
+                        boxShadow: '0 6px 14px -6px rgba(230,62,92,0.55)',
+                      }}
+                    >
+                      <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M8 5v14l11-7z" />
+                      </svg>
+                    </span>
+                  )}
+                </button>
               );
             })}
           </div>
