@@ -1,0 +1,525 @@
+'use client';
+import { useMemo, useState } from 'react';
+import type {
+  Exercice,
+  ExoAssociation,
+  ExoAutoPositionnement,
+  ExoQcm,
+  ExoQcmMulti,
+  ExoRemiseEnOrdre,
+  ExoTri,
+  ExoVraiFaux,
+} from '../../lib/level-types';
+import type { UserProfile } from '../../lib/types';
+import type { StoredExerciseAnswer } from '../../lib/store';
+import { genderize } from '../../lib/accord';
+import styles from '../../programme.module.css';
+
+/**
+ * Rendu générique d'un exercice v2 (7 types).
+ *
+ * - L'utilisateur répond, puis la correction et le feedback (verbatim)
+ *   sont révélés. Le feedback s'affiche toujours, réponse juste ou fausse :
+ *   c'est le cœur pédagogique.
+ * - En mode quiz (hideFeedback), on enregistre la réponse SANS révéler
+ *   la correction : elle arrive à la fin du quiz.
+ * - `onAnswered` remonte { correct, value } au player. `value` est
+ *   stockée durablement pour les auto-positionnements.
+ */
+export type ExerciseResult = {
+  correct?: boolean;
+  value: StoredExerciseAnswer;
+};
+
+export function ExerciseView({
+  exercice,
+  profile,
+  hideFeedback = false,
+  onAnswered,
+}: {
+  exercice: Exercice;
+  profile: UserProfile;
+  hideFeedback?: boolean;
+  onAnswered: (r: ExerciseResult) => void;
+}) {
+  const g = (t: string | undefined) => genderize(t, profile);
+
+  switch (exercice.type) {
+    case 'qcm':
+      return (
+        <QcmView exo={exercice} g={g} hideFeedback={hideFeedback} onAnswered={onAnswered} />
+      );
+    case 'vrai_faux':
+      return (
+        <VraiFauxView exo={exercice} g={g} hideFeedback={hideFeedback} onAnswered={onAnswered} />
+      );
+    case 'qcm_multi':
+      return (
+        <QcmMultiView exo={exercice} g={g} hideFeedback={hideFeedback} onAnswered={onAnswered} />
+      );
+    case 'tri':
+      return <TriView exo={exercice} g={g} onAnswered={onAnswered} />;
+    case 'association':
+      return <AssociationView exo={exercice} g={g} onAnswered={onAnswered} />;
+    case 'remise_en_ordre':
+      return <RemiseEnOrdreView exo={exercice} g={g} onAnswered={onAnswered} />;
+    case 'auto_positionnement':
+      return <AutoPositionnementView exo={exercice} g={g} onAnswered={onAnswered} />;
+    default:
+      return null;
+  }
+}
+
+type GFn = (t: string | undefined) => string;
+
+/** Contexte de mise en situation, affiché avant la question. */
+function Contexte({ texte, g }: { texte?: string; g: GFn }) {
+  if (!texte) return null;
+  return <div className={styles.scenario}>{g(texte)}</div>;
+}
+
+/** Feedback pédagogique, toujours affiché après réponse (hors quiz). */
+function Feedback({ texte, g }: { texte?: string; g: GFn }) {
+  if (!texte) return null;
+  return <div className={styles.qnote}>{g(texte)}</div>;
+}
+
+/* ---------------------------------------------------------------------------
+ * QCM
+ * -------------------------------------------------------------------------*/
+
+function QcmView({
+  exo,
+  g,
+  hideFeedback,
+  onAnswered,
+}: {
+  exo: ExoQcm;
+  g: GFn;
+  hideFeedback: boolean;
+  onAnswered: (r: ExerciseResult) => void;
+}) {
+  const [pick, setPick] = useState<number | null>(null);
+  const revealed = pick !== null && !hideFeedback;
+
+  function choose(i: number) {
+    if (pick !== null) return;
+    setPick(i);
+    onAnswered({ correct: i === exo.bonneReponse, value: i });
+  }
+
+  return (
+    <div>
+      <Contexte texte={exo.contexte} g={g} />
+      <h2 className={styles.q}>{g(exo.question)}</h2>
+      {exo.options.map((opt, i) => {
+        let cls = styles.opt;
+        if (pick !== null) {
+          if (revealed && i === exo.bonneReponse) cls += ` ${styles.good}`;
+          else if (revealed && i === pick) cls += ` ${styles.bad}`;
+          else if (!revealed && i === pick) cls += ` ${styles.pick}`;
+        }
+        return (
+          <button key={i} type="button" className={cls} onClick={() => choose(i)}>
+            {g(opt)}
+          </button>
+        );
+      })}
+      {revealed && <Feedback texte={exo.feedback} g={g} />}
+    </div>
+  );
+}
+
+/* ---------------------------------------------------------------------------
+ * Vrai / Faux
+ * -------------------------------------------------------------------------*/
+
+function VraiFauxView({
+  exo,
+  g,
+  hideFeedback,
+  onAnswered,
+}: {
+  exo: ExoVraiFaux;
+  g: GFn;
+  hideFeedback: boolean;
+  onAnswered: (r: ExerciseResult) => void;
+}) {
+  const [pick, setPick] = useState<boolean | null>(null);
+  const revealed = pick !== null && !hideFeedback;
+
+  function choose(v: boolean) {
+    if (pick !== null) return;
+    setPick(v);
+    onAnswered({ correct: v === exo.bonneReponse, value: v });
+  }
+
+  return (
+    <div>
+      <Contexte texte={exo.contexte} g={g} />
+      <p className={styles.qKicker}>Vrai ou faux ?</p>
+      <h2 className={styles.q}>&laquo;&nbsp;{g(exo.affirmation)}&nbsp;&raquo;</h2>
+      {[true, false].map((v) => {
+        let cls = styles.opt;
+        if (pick !== null) {
+          if (revealed && v === exo.bonneReponse) cls += ` ${styles.good}`;
+          else if (revealed && v === pick) cls += ` ${styles.bad}`;
+          else if (!revealed && v === pick) cls += ` ${styles.pick}`;
+        }
+        return (
+          <button key={String(v)} type="button" className={cls} onClick={() => choose(v)}>
+            {v ? 'Vrai' : 'Faux'}
+          </button>
+        );
+      })}
+      {revealed && <Feedback texte={exo.feedback} g={g} />}
+    </div>
+  );
+}
+
+/* ---------------------------------------------------------------------------
+ * QCM multi (plusieurs bonnes réponses)
+ * -------------------------------------------------------------------------*/
+
+function QcmMultiView({
+  exo,
+  g,
+  hideFeedback,
+  onAnswered,
+}: {
+  exo: ExoQcmMulti;
+  g: GFn;
+  hideFeedback: boolean;
+  onAnswered: (r: ExerciseResult) => void;
+}) {
+  const [picks, setPicks] = useState<number[]>([]);
+  const [validated, setValidated] = useState(false);
+  const revealed = validated && !hideFeedback;
+
+  function toggle(i: number) {
+    if (validated) return;
+    setPicks((p) => (p.includes(i) ? p.filter((x) => x !== i) : [...p, i]));
+  }
+
+  function validate() {
+    if (validated || picks.length === 0) return;
+    setValidated(true);
+    const sorted = [...picks].sort();
+    const good = [...exo.bonnesReponses].sort();
+    const correct =
+      sorted.length === good.length && sorted.every((v, i) => v === good[i]);
+    onAnswered({ correct, value: sorted });
+  }
+
+  return (
+    <div>
+      <Contexte texte={exo.contexte} g={g} />
+      <h2 className={styles.q}>{g(exo.question)}</h2>
+      {exo.options.map((opt, i) => {
+        let cls = styles.opt;
+        if (revealed) {
+          if (exo.bonnesReponses.includes(i)) cls += ` ${styles.good}`;
+          else if (picks.includes(i)) cls += ` ${styles.bad}`;
+        } else if (picks.includes(i)) {
+          cls += ` ${styles.pick}`;
+        }
+        return (
+          <button key={i} type="button" className={cls} onClick={() => toggle(i)}>
+            {g(opt)}
+          </button>
+        );
+      })}
+      {!validated && (
+        <button
+          type="button"
+          className={styles.next}
+          style={{ marginTop: 10 }}
+          disabled={picks.length === 0}
+          onClick={validate}
+        >
+          Valider ma sélection
+        </button>
+      )}
+      {revealed && <Feedback texte={exo.feedback} g={g} />}
+    </div>
+  );
+}
+
+/* ---------------------------------------------------------------------------
+ * Tri en 2 catégories — item par item, tapable au pouce
+ * -------------------------------------------------------------------------*/
+
+function TriView({
+  exo,
+  g,
+  onAnswered,
+}: {
+  exo: ExoTri;
+  g: GFn;
+  onAnswered: (r: ExerciseResult) => void;
+}) {
+  const [answers, setAnswers] = useState<number[]>([]);
+  const done = answers.length === exo.items.length;
+  const current = answers.length;
+
+  function choose(cat: number) {
+    if (done) return;
+    const next = [...answers, cat];
+    setAnswers(next);
+    if (next.length === exo.items.length) {
+      const correct = next.every((c, i) => c === exo.items[i].categorie);
+      onAnswered({ correct, value: next });
+    }
+  }
+
+  return (
+    <div>
+      <Contexte texte={exo.contexte} g={g} />
+      <h2 className={styles.q}>{g(exo.consigne)}</h2>
+
+      {!done && (
+        <>
+          <div className={styles.phrase}>{g(exo.items[current].texte)}</div>
+          <div className={styles.opts4}>
+            {exo.categories.map((cat, ci) => (
+              <button
+                key={ci}
+                type="button"
+                className={styles.opt4}
+                onClick={() => choose(ci)}
+              >
+                {g(cat)}
+              </button>
+            ))}
+          </div>
+          <p className={styles.microNote}>
+            Élément {current + 1} sur {exo.items.length}
+          </p>
+        </>
+      )}
+
+      {done && (
+        <>
+          {exo.items.map((item, i) => {
+            const ok = answers[i] === item.categorie;
+            return (
+              <div
+                key={i}
+                className={`${styles.opt} ${ok ? styles.good : styles.bad}`}
+                style={{ cursor: 'default' }}
+              >
+                {g(item.texte)}
+                <span style={{ display: 'block', fontSize: 11.5, marginTop: 3, opacity: 0.8 }}>
+                  {ok
+                    ? g(exo.categories[item.categorie])
+                    : `${g(exo.categories[answers[i]])} → ${g(exo.categories[item.categorie])}`}
+                </span>
+              </div>
+            );
+          })}
+          <Feedback texte={exo.feedback} g={g} />
+        </>
+      )}
+    </div>
+  );
+}
+
+/* ---------------------------------------------------------------------------
+ * Association gauche → droite, élément par élément
+ * -------------------------------------------------------------------------*/
+
+function AssociationView({
+  exo,
+  g,
+  onAnswered,
+}: {
+  exo: ExoAssociation;
+  g: GFn;
+  onAnswered: (r: ExerciseResult) => void;
+}) {
+  const [picks, setPicks] = useState<number[]>([]); // picks[i] = index droite choisi pour gauche[i]
+  const done = picks.length === exo.gauche.length;
+  const current = picks.length;
+
+  const expected = useMemo(() => {
+    const map = new Map<number, number>();
+    for (const [gi, di] of exo.paires) map.set(gi, di);
+    return map;
+  }, [exo.paires]);
+
+  function choose(di: number) {
+    if (done || picks.includes(di)) return;
+    const next = [...picks, di];
+    setPicks(next);
+    if (next.length === exo.gauche.length) {
+      const correct = next.every((d, i) => expected.get(i) === d);
+      onAnswered({ correct, value: next });
+    }
+  }
+
+  return (
+    <div>
+      <Contexte texte={exo.contexte} g={g} />
+      <h2 className={styles.q}>{g(exo.consigne)}</h2>
+
+      {!done && (
+        <>
+          <div className={styles.phrase}>{g(exo.gauche[current])}</div>
+          {exo.droite.map((d, di) => {
+            const used = picks.includes(di);
+            return (
+              <button
+                key={di}
+                type="button"
+                className={styles.opt}
+                style={used ? { opacity: 0.35, cursor: 'default' } : undefined}
+                disabled={used}
+                onClick={() => choose(di)}
+              >
+                {g(d)}
+              </button>
+            );
+          })}
+          <p className={styles.microNote}>
+            Élément {current + 1} sur {exo.gauche.length}
+          </p>
+        </>
+      )}
+
+      {done && (
+        <>
+          {exo.gauche.map((gs, i) => {
+            const ok = expected.get(i) === picks[i];
+            return (
+              <div
+                key={i}
+                className={`${styles.opt} ${ok ? styles.good : styles.bad}`}
+                style={{ cursor: 'default' }}
+              >
+                {g(gs)}
+                <span style={{ display: 'block', fontSize: 11.5, marginTop: 3, opacity: 0.8 }}>
+                  {ok
+                    ? g(exo.droite[picks[i]])
+                    : `${g(exo.droite[picks[i]])} → ${g(exo.droite[expected.get(i) ?? 0])}`}
+                </span>
+              </div>
+            );
+          })}
+          <Feedback texte={exo.feedback} g={g} />
+        </>
+      )}
+    </div>
+  );
+}
+
+/* ---------------------------------------------------------------------------
+ * Remise en ordre — tap dans l'ordre
+ * -------------------------------------------------------------------------*/
+
+function RemiseEnOrdreView({
+  exo,
+  g,
+  onAnswered,
+}: {
+  exo: ExoRemiseEnOrdre;
+  g: GFn;
+  onAnswered: (r: ExerciseResult) => void;
+}) {
+  const [order, setOrder] = useState<number[]>([]); // indices tapés dans l'ordre
+  const done = order.length === exo.items.length;
+
+  function tap(i: number) {
+    if (done || order.includes(i)) return;
+    const next = [...order, i];
+    setOrder(next);
+    if (next.length === exo.items.length) {
+      const correct = next.every((v, k) => v === exo.ordreCorrect[k]);
+      onAnswered({ correct, value: next });
+    }
+  }
+
+  function resetOrder() {
+    if (done) return;
+    setOrder([]);
+  }
+
+  return (
+    <div>
+      <Contexte texte={exo.contexte} g={g} />
+      <h2 className={styles.q}>{g(exo.consigne)}</h2>
+      {exo.items.map((item, i) => {
+        const pos = order.indexOf(i);
+        const picked = pos !== -1;
+        let cls = styles.opt;
+        if (done) {
+          const ok = exo.ordreCorrect[pos] === i;
+          cls += ` ${ok ? styles.good : styles.bad}`;
+        } else if (picked) {
+          cls += ` ${styles.pick}`;
+        }
+        return (
+          <button key={i} type="button" className={cls} onClick={() => tap(i)}>
+            {picked && <b style={{ marginRight: 8 }}>{pos + 1}.</b>}
+            {g(item)}
+          </button>
+        );
+      })}
+      {!done && order.length > 0 && (
+        <button type="button" className={styles.link} onClick={resetOrder}>
+          Recommencer l&apos;ordre
+        </button>
+      )}
+      {done && <Feedback texte={exo.feedback} g={g} />}
+    </div>
+  );
+}
+
+/* ---------------------------------------------------------------------------
+ * Auto-positionnement — pas de bonne réponse, feedback qui éclaire
+ * -------------------------------------------------------------------------*/
+
+function AutoPositionnementView({
+  exo,
+  g,
+  onAnswered,
+}: {
+  exo: ExoAutoPositionnement;
+  g: GFn;
+  onAnswered: (r: ExerciseResult) => void;
+}) {
+  const [pick, setPick] = useState<number | null>(null);
+
+  function choose(i: number) {
+    if (pick !== null) return;
+    setPick(i);
+    onAnswered({ value: i });
+  }
+
+  const feedback =
+    pick === null
+      ? undefined
+      : exo.feedbacksParOption?.[pick] ?? exo.feedbackCommun;
+
+  return (
+    <div>
+      <Contexte texte={exo.contexte} g={g} />
+      <h2 className={styles.q}>{g(exo.question)}</h2>
+      {exo.options.map((opt, i) => {
+        let cls = styles.opt;
+        if (pick === i) cls += ` ${styles.pick}`;
+        return (
+          <button
+            key={i}
+            type="button"
+            className={cls}
+            style={pick !== null && pick !== i ? { opacity: 0.45 } : undefined}
+            onClick={() => choose(i)}
+          >
+            {g(opt)}
+          </button>
+        );
+      })}
+      {pick !== null && <Feedback texte={feedback} g={g} />}
+    </div>
+  );
+}

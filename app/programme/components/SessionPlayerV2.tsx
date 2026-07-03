@@ -1,0 +1,752 @@
+'use client';
+import { useMemo, useRef, useState } from 'react';
+import { useRouter } from 'next/navigation';
+import type { LevelV2, QuizQuestion, SessionV2 } from '../lib/level-types';
+import type { DimensionKey, UserProfile } from '../lib/types';
+import { useProgrammeStore } from '../lib/store';
+import { getDimensionMeta } from '../data/dimensions';
+import { genderize } from '../lib/accord';
+import { ExerciseView, type ExerciseResult } from './exercises/ExerciseView';
+import {
+  trackDimensionTerminee,
+  trackNiveauValide,
+  trackQuizEchoue,
+  trackQuizReussi,
+  trackSessionTerminee,
+} from '../lib/analytics';
+import styles from '../programme.module.css';
+
+/**
+ * Lecteur de session v2 — moteur générique du programme.
+ *
+ * Joue n'importe quelle session d'un niveau JSON (schéma level-types.ts) :
+ *   - sessions 1-5 : météo → rappels → fiche → exercices → mémo → action
+ *   - session 6    : quiz de validation (correction à la fin, seuil 7/10,
+ *                    retentatives illimitées avec ordre mélangé)
+ *
+ * Une session = un écran mobile first. En-tête : dimension, niveau,
+ * session x sur 6, barre de progression. Le contenu (questions, options,
+ * feedbacks, fiches, mémos, actions, messages) vient VERBATIM du JSON.
+ */
+
+type LearnStep =
+  | { kind: 'intro' }
+  | { kind: 'meteo' }
+  | { kind: 'rappel'; i: number }
+  | { kind: 'fiche' }
+  | { kind: 'exo'; i: number }
+  | { kind: 'memo' }
+  | { kind: 'action' }
+  | { kind: 'done' };
+
+type QuizStep =
+  | { kind: 'quiz-intro' }
+  | { kind: 'quiz-q'; i: number }
+  | { kind: 'quiz-result' }
+  | { kind: 'quiz-memos' };
+
+type Step = LearnStep | QuizStep;
+
+/** Libellés météo relationnelle (composant standard, jamais bloquant). */
+const METEO_OPTIONS = ['Très tendu', 'Tendu', 'Neutre', 'Bien', 'Très bien'];
+
+/** Question posée pendant une tentative de quiz (options éventuellement mélangées). */
+type AskedQuestion = {
+  q: QuizQuestion;
+  /** Pour un qcm : ordre d'affichage des options (indices d'origine) */
+  optionOrder?: number[];
+};
+
+/** Trace de réponse pour l'écran de correction final. */
+type QuizTrace = {
+  id: string;
+  enonce: string;
+  given: string;
+  expected: string;
+  correct: boolean;
+};
+
+function shuffle<T>(arr: T[]): T[] {
+  const a = [...arr];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+export function SessionPlayerV2({
+  level,
+  sessionNumero,
+  dimensionKey,
+}: {
+  level: LevelV2;
+  sessionNumero: number; // 1-6, 6 = quiz
+  dimensionKey: DimensionKey;
+}) {
+  const router = useRouter();
+  const profile = useProgrammeStore((s) => s.profile);
+  const markSessionFinished = useProgrammeStore((s) => s.markSessionFinished);
+  const markLevelValidated = useProgrammeStore((s) => s.markLevelValidated);
+  const setExerciseAnswer = useProgrammeStore((s) => s.setExerciseAnswer);
+  const addMeteo = useProgrammeStore((s) => s.addMeteo);
+  const incrementQuizAttempt = useProgrammeStore((s) => s.incrementQuizAttempt);
+  const actionsDone = useProgrammeStore((s) => s.actionsDone);
+  const toggleActionDone = useProgrammeStore((s) => s.toggleActionDone);
+  const streakDays = useProgrammeStore((s) => s.streakDays);
+
+  const dimMeta = getDimensionMeta(dimensionKey);
+  const isQuiz = sessionNumero === 6;
+  const session: SessionV2 | null = isQuiz
+    ? null
+    : level.sessions.find((s) => s.numero === sessionNumero) ?? null;
+  const sessionId = `${level.niveau}.${sessionNumero}`;
+
+  const g = (t: string | undefined) => genderize(t, profile);
+  const bodyRef = useRef<HTMLDivElement>(null);
+
+  const [step, setStep] = useState<Step>(
+    isQuiz ? { kind: 'quiz-intro' } : { kind: 'intro' },
+  );
+  /** L'étape courante a-t-elle reçu une réponse (active "Continuer") ? */
+  const [answered, setAnswered] = useState(false);
+
+  /* ----- État quiz ----- */
+  const [asked, setAsked] = useState<AskedQuestion[]>(() =>
+    level.quiz.questions.map((q) => ({ q })),
+  );
+  const [quizTraces, setQuizTraces] = useState<QuizTrace[]>([]);
+  const [quizScore, setQuizScore] = useState(0);
+  const [attemptNumber, setAttemptNumber] = useState(1);
+
+  const learnTotal = session
+    ? 1 + session.rappels.length + 1 + session.exercices.length + 2
+    : 0;
+
+  function progressPct(): number {
+    if (step.kind === 'intro' || step.kind === 'quiz-intro') return 3;
+    if (step.kind === 'done' || step.kind === 'quiz-result') return 100;
+    if (step.kind === 'quiz-memos') return 100;
+    let done = 0;
+    if (session) {
+      if (step.kind === 'meteo') done = 1;
+      else if (step.kind === 'rappel') done = 2 + step.i;
+      else if (step.kind === 'fiche') done = 2 + session.rappels.length;
+      else if (step.kind === 'exo') done = 3 + session.rappels.length + step.i;
+      else if (step.kind === 'memo') done = learnTotal - 1;
+      else if (step.kind === 'action') done = learnTotal;
+      return Math.min(100, Math.round((done / (learnTotal + 1)) * 100));
+    }
+    if (step.kind === 'quiz-q') {
+      return Math.min(100, Math.round(((step.i + 1) / asked.length) * 96));
+    }
+    return 0;
+  }
+
+  function scrollTop() {
+    bodyRef.current?.scrollTo({ top: 0 });
+  }
+
+  function handleExerciseAnswered(id: string, r: ExerciseResult) {
+    setExerciseAnswer(id, r.value);
+    setAnswered(true);
+  }
+
+  function handleQuizAnswered(idx: number, r: ExerciseResult) {
+    const item = asked[idx];
+    setExerciseAnswer(item.q.id, r.value);
+    const correct = r.correct === true;
+    if (correct) setQuizScore((s) => s + 1);
+
+    // Trace pour la correction finale
+    let enonce: string;
+    let given: string;
+    let expected: string;
+    if (item.q.type === 'vrai_faux') {
+      enonce = item.q.affirmation;
+      given = (r.value as boolean) ? 'Vrai' : 'Faux';
+      expected = item.q.bonneReponse ? 'Vrai' : 'Faux';
+    } else {
+      enonce = item.q.question;
+      // r.value est un index dans l'ordre AFFICHÉ ; remap vers l'original
+      const shownIdx = r.value as number;
+      const origIdx = item.optionOrder ? item.optionOrder[shownIdx] : shownIdx;
+      given = item.q.options[origIdx];
+      expected = item.q.options[item.q.bonneReponse];
+    }
+    setQuizTraces((t) => [
+      ...t,
+      { id: item.q.id, enonce, given, expected, correct },
+    ]);
+    setAnswered(true);
+  }
+
+  function finishLearnSession() {
+    markSessionFinished(dimensionKey, sessionId);
+    trackSessionTerminee(dimensionKey, level.niveau, sessionNumero);
+    setStep({ kind: 'done' });
+    setAnswered(false);
+    scrollTop();
+  }
+
+  function finishQuiz() {
+    const passed = quizScore >= level.quiz.seuil;
+    incrementQuizAttempt(level.id);
+    if (passed) {
+      markSessionFinished(dimensionKey, sessionId);
+      markLevelValidated(dimensionKey, level.niveau);
+      trackQuizReussi(dimensionKey, level.niveau, quizScore);
+      trackNiveauValide(dimensionKey, level.niveau);
+      if (level.niveau === 10) trackDimensionTerminee(dimensionKey);
+    } else {
+      trackQuizEchoue(dimensionKey, level.niveau, quizScore);
+    }
+    setStep({ kind: 'quiz-result' });
+    setAnswered(false);
+    scrollTop();
+  }
+
+  /** Nouvelle tentative : questions ET options dans un ordre mélangé. */
+  function retryQuiz() {
+    const reshuffled: AskedQuestion[] = shuffle(level.quiz.questions).map((q) => {
+      if (q.type === 'qcm') {
+        return { q, optionOrder: shuffle(q.options.map((_, i) => i)) };
+      }
+      return { q };
+    });
+    setAsked(reshuffled);
+    setQuizTraces([]);
+    setQuizScore(0);
+    setAttemptNumber((n) => n + 1);
+    setStep({ kind: 'quiz-q', i: 0 });
+    setAnswered(false);
+    scrollTop();
+  }
+
+  function advance() {
+    setAnswered(false);
+    scrollTop();
+
+    if (session) {
+      switch (step.kind) {
+        case 'intro':
+          setStep({ kind: 'meteo' });
+          return;
+        case 'meteo':
+          setStep(
+            session.rappels.length > 0 ? { kind: 'rappel', i: 0 } : { kind: 'fiche' },
+          );
+          return;
+        case 'rappel':
+          if (step.i + 1 < session.rappels.length)
+            setStep({ kind: 'rappel', i: step.i + 1 });
+          else setStep({ kind: 'fiche' });
+          return;
+        case 'fiche':
+          setStep({ kind: 'exo', i: 0 });
+          return;
+        case 'exo':
+          if (step.i + 1 < session.exercices.length)
+            setStep({ kind: 'exo', i: step.i + 1 });
+          else setStep({ kind: 'memo' });
+          return;
+        case 'memo':
+          setStep({ kind: 'action' });
+          return;
+        case 'action':
+          finishLearnSession();
+          return;
+        case 'done':
+          router.push('/programme');
+          return;
+      }
+    }
+
+    switch (step.kind) {
+      case 'quiz-intro':
+        setStep({ kind: 'quiz-q', i: 0 });
+        return;
+      case 'quiz-q':
+        if (step.i + 1 < asked.length) setStep({ kind: 'quiz-q', i: step.i + 1 });
+        else finishQuiz();
+        return;
+      case 'quiz-result':
+        router.push('/programme');
+        return;
+      case 'quiz-memos':
+        setStep({ kind: 'quiz-result' });
+        return;
+    }
+  }
+
+  function closeAndExit() {
+    router.push('/programme');
+  }
+
+  const anchor = `${(dimMeta?.shortLabel ?? '').toUpperCase()} · NIVEAU ${level.niveau} · SESSION ${sessionNumero} SUR 6`;
+
+  /** Le bouton "Continuer" est-il actif ? */
+  const canContinue = (() => {
+    switch (step.kind) {
+      case 'intro':
+      case 'quiz-intro':
+      case 'fiche':
+      case 'memo':
+      case 'action':
+      case 'done':
+      case 'quiz-result':
+      case 'quiz-memos':
+        return true;
+      case 'meteo':
+        return true; // jamais bloquante : "passer" = continuer sans choisir
+      case 'rappel':
+      case 'exo':
+      case 'quiz-q':
+        return answered;
+      default:
+        return true;
+    }
+  })();
+
+  const footLabel = (() => {
+    switch (step.kind) {
+      case 'intro':
+        return 'Commencer';
+      case 'quiz-intro':
+        return 'Commencer le quiz';
+      case 'meteo':
+        return answered ? 'Continuer' : 'Passer';
+      case 'action':
+        return 'Terminer la session';
+      case 'done':
+      case 'quiz-result':
+        return "Revenir à l'accueil";
+      case 'quiz-memos':
+        return 'Revenir au résultat';
+      case 'quiz-q':
+        return step.i + 1 === asked.length ? 'Voir mon résultat' : 'Continuer';
+      default:
+        return 'Continuer';
+    }
+  })();
+
+  const passed = quizScore >= level.quiz.seuil;
+
+  return (
+    <div
+      className={styles.session}
+      style={{ ['--d1' as string]: dimMeta?.color ?? '#E63E5C' }}
+    >
+      <div className={styles.sTop}>
+        <div className={styles.sBar}>
+          <button
+            type="button"
+            className={styles.sX}
+            onClick={closeAndExit}
+            aria-label="Fermer la session"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4">
+              <path d="M6 6l12 12M18 6L6 18" strokeLinecap="round" />
+            </svg>
+          </button>
+          <div className={styles.sprog}>
+            <i style={{ width: `${progressPct()}%` }} />
+          </div>
+          {step.kind === 'quiz-q' ? (
+            <span className={styles.sCount}>
+              <b>{step.i + 1}</b> / {asked.length}
+            </span>
+          ) : (
+            <span className={styles.sCount}></span>
+          )}
+        </div>
+        <div className={styles.sAnchor}>{anchor}</div>
+      </div>
+
+      <div className={styles.sBody} ref={bodyRef}>
+        <div
+          key={JSON.stringify(step) + attemptNumber}
+          className={styles.sInner}
+        >
+          {/* ------------------- Sessions d'apprentissage ------------------- */}
+
+          {session && step.kind === 'intro' && (
+            <div className={styles.center}>
+              <div className={styles.seal} aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                  <path d="M12 21s-7-4.6-7-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 7 3.5C19 16.4 12 21 12 21Z" />
+                </svg>
+              </div>
+              <p className={styles.qKicker}>
+                {level.titre} · session {sessionNumero} sur 6
+              </p>
+              <h2>{g(session.titre)}</h2>
+              <p>{g(session.fiche.titre)}</p>
+            </div>
+          )}
+
+          {session && step.kind === 'meteo' && (
+            <div>
+              <p className={styles.qKicker}>Météo relationnelle</p>
+              <h2 className={styles.q}>Comment ça va entre vous aujourd&apos;hui ?</h2>
+              <MeteoPicker
+                onPick={(i) => {
+                  addMeteo(i);
+                  setAnswered(true);
+                }}
+              />
+            </div>
+          )}
+
+          {session && step.kind === 'rappel' && (
+            <div>
+              <p className={styles.qKicker}>
+                {session.rappelsTitre ?? 'Rappel express'}
+              </p>
+              <ExerciseView
+                exercice={session.rappels[step.i]}
+                profile={profile}
+                onAnswered={(r) =>
+                  handleExerciseAnswered(session.rappels[step.i].id, r)
+                }
+              />
+            </div>
+          )}
+
+          {session && step.kind === 'fiche' && (
+            <div>
+              <p className={styles.qKicker}>Fiche de cours</p>
+              <h2 className={styles.q}>{g(session.fiche.titre)}</h2>
+              <div className={styles.capsule}>
+                {session.fiche.contenu.split('\n\n').map((para, i) => (
+                  <p key={i} style={{ margin: i === 0 ? 0 : '12px 0 0' }}>
+                    {g(para)}
+                  </p>
+                ))}
+                <p
+                  style={{
+                    margin: '14px 0 0',
+                    fontSize: 12,
+                    fontStyle: 'italic',
+                    opacity: 0.75,
+                  }}
+                >
+                  {g(session.fiche.source)}
+                </p>
+              </div>
+            </div>
+          )}
+
+          {session && step.kind === 'exo' && (
+            <div>
+              <p className={styles.qKicker}>
+                Exercice {step.i + 1} sur {session.exercices.length}
+              </p>
+              <ExerciseView
+                exercice={session.exercices[step.i]}
+                profile={profile}
+                onAnswered={(r) =>
+                  handleExerciseAnswered(session.exercices[step.i].id, r)
+                }
+              />
+            </div>
+          )}
+
+          {session && step.kind === 'memo' && (
+            <div className={styles.center}>
+              <div className={styles.memoFinal}>
+                <div className={styles.tag}>{session.memo.id}</div>
+                <div className={styles.blk}>
+                  <span>{g(session.memo.texte)}</span>
+                </div>
+              </div>
+              <div className={styles.added}>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
+                  <path d="m5 12 5 5L20 7" strokeLinecap="round" />
+                </svg>
+                Mémo ajouté à tes apprentissages
+              </div>
+            </div>
+          )}
+
+          {session && step.kind === 'action' && (
+            <div>
+              <div className={styles.actionDay} style={{ maxWidth: 'none', margin: 0 }}>
+                <div className={styles.adLab}>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                    <circle cx="12" cy="12" r="9" />
+                    <path d="M12 7v5l3 2" strokeLinecap="round" />
+                  </svg>
+                  Ton action du jour
+                </div>
+                <div className={styles.adTxt}>
+                  <b>Déclencheur :</b> {g(session.action.declencheur)}
+                </div>
+                <div className={styles.adTxt}>
+                  <b>Action :</b> {g(session.action.action)}
+                </div>
+                <div className={styles.adTxt}>
+                  <b>Variante à deux :</b> {g(session.action.variante)}
+                </div>
+              </div>
+              <ActionDoneToggle
+                id={`${level.id}.S${sessionNumero}`}
+                done={actionsDone.includes(`${level.id}.S${sessionNumero}`)}
+                onToggle={toggleActionDone}
+              />
+            </div>
+          )}
+
+          {session && step.kind === 'done' && (
+            <div className={styles.center}>
+              <div className={styles.seal}>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                  <path d="m5 12 5 5L20 7" strokeLinecap="round" />
+                </svg>
+              </div>
+              <h2>Session terminée</h2>
+              <p>
+                Session {sessionNumero} sur 6 du niveau {level.niveau} faite. Ton
+                mémo est rangé dans tes apprentissages, ton action du jour
+                t&apos;attend dans la vraie vie.
+              </p>
+              <div className={styles.streakUp}>
+                <svg className={styles.flame} viewBox="0 0 24 24" fill={dimMeta?.color ?? '#C2683F'}>
+                  <path d="M12 2c1 3-1 4.5-1 7 0 1.5 1 2 2 2s2-1 1.5-3c2 1.5 3.5 4 3.5 6.5A6 6 0 1 1 7 14c0-2 1-3 1.5-4.5C9 11 10 11.5 10.5 11 9 8 11 4 12 2z" />
+                </svg>
+                Série de {streakDays} jours
+              </div>
+            </div>
+          )}
+
+          {/* ------------------------- Quiz (session 6) ------------------------- */}
+
+          {isQuiz && step.kind === 'quiz-intro' && (
+            <div className={styles.center}>
+              <div className={styles.seal} aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                  <path d="M9 11l3 3 8-8M20 12a8 8 0 1 1-8-8" strokeLinecap="round" />
+                </svg>
+              </div>
+              <p className={styles.qKicker}>
+                {level.titre} · quiz de validation
+              </p>
+              <h2>Quiz de validation du niveau {level.niveau}</h2>
+              <p>
+                {asked.length} questions, {level.quiz.seuil} bonnes réponses pour
+                valider. La correction s&apos;affiche à la fin, pas pendant. Tu
+                peux retenter autant de fois que tu veux.
+              </p>
+              {attemptNumber > 1 && (
+                <p className={styles.microNote}>Tentative {attemptNumber}</p>
+              )}
+            </div>
+          )}
+
+          {isQuiz && step.kind === 'quiz-q' && (
+            <QuizQuestionView
+              key={`${attemptNumber}-${step.i}`}
+              item={asked[step.i]}
+              profile={profile}
+              onAnswered={(r) => handleQuizAnswered(step.i, r)}
+            />
+          )}
+
+          {isQuiz && step.kind === 'quiz-result' && (
+            <div className={styles.center}>
+              <div
+                className={styles.seal}
+                style={{ background: passed ? '#e9f5ee' : '#fbeaea' }}
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke={passed ? '#3a9b6b' : '#d35b5b'}
+                  strokeWidth="2.5"
+                >
+                  {passed ? (
+                    <path d="m5 12 5 5L20 7" strokeLinecap="round" />
+                  ) : (
+                    <path d="M6 6l12 12M18 6L6 18" strokeLinecap="round" />
+                  )}
+                </svg>
+              </div>
+              <h2>{passed ? 'Niveau validé' : 'Pas encore'}</h2>
+              <div className={styles.scorebig}>
+                {quizScore}{' '}
+                <span style={{ fontSize: 18, color: 'var(--ink-soft)' }}>
+                  / {asked.length}
+                </span>
+              </div>
+              <p>{g(passed ? level.quiz.messageValidation : level.quiz.messageEchec)}</p>
+
+              {!passed && (
+                <div className={styles.dual}>
+                  <button
+                    type="button"
+                    className={styles.btnPrimary}
+                    onClick={() => {
+                      setStep({ kind: 'quiz-memos' });
+                      scrollTop();
+                    }}
+                  >
+                    Relire mes 5 mémos
+                  </button>
+                  <button type="button" className={styles.btnGhost} onClick={retryQuiz}>
+                    Retenter le quiz
+                  </button>
+                </div>
+              )}
+
+              {/* Correction détaillée, à la fin seulement */}
+              <div style={{ width: '100%', maxWidth: 480, marginTop: 22, textAlign: 'left' }}>
+                <p className={styles.qKicker}>Ta correction</p>
+                {quizTraces.map((t) => (
+                  <div
+                    key={t.id}
+                    className={`${styles.opt} ${t.correct ? styles.good : styles.bad}`}
+                    style={{ cursor: 'default' }}
+                  >
+                    <span style={{ fontSize: 12.5 }}>{g(t.enonce)}</span>
+                    <span
+                      style={{ display: 'block', fontSize: 11.5, marginTop: 4, opacity: 0.85 }}
+                    >
+                      {t.correct
+                        ? `Ta réponse : ${g(t.given)}`
+                        : `Ta réponse : ${g(t.given)} → ${g(t.expected)}`}
+                    </span>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
+
+          {isQuiz && step.kind === 'quiz-memos' && (
+            <div>
+              <p className={styles.qKicker}>Tes 5 mémos du niveau {level.niveau}</p>
+              {level.sessions.map((s) => (
+                <div
+                  key={s.memo.id}
+                  className={styles.memoFinal}
+                  style={{ maxWidth: 'none', margin: '0 0 14px', transform: 'none' }}
+                >
+                  <div className={styles.tag}>{s.memo.id}</div>
+                  <div className={styles.blk}>
+                    <span>{g(s.memo.texte)}</span>
+                  </div>
+                </div>
+              ))}
+            </div>
+          )}
+        </div>
+      </div>
+
+      <div className={styles.sFoot}>
+        <button
+          type="button"
+          className={styles.next}
+          disabled={!canContinue}
+          onClick={advance}
+        >
+          {footLabel}
+        </button>
+      </div>
+    </div>
+  );
+}
+
+/* ---------------------------------------------------------------------------
+ * Météo relationnelle — 5 réponses, jamais bloquante
+ * -------------------------------------------------------------------------*/
+
+function MeteoPicker({ onPick }: { onPick: (i: number) => void }) {
+  const [pick, setPick] = useState<number | null>(null);
+  return (
+    <div>
+      {METEO_OPTIONS.map((opt, i) => (
+        <button
+          key={i}
+          type="button"
+          className={`${styles.opt} ${pick === i ? styles.pick : ''}`}
+          onClick={() => {
+            if (pick !== null) return;
+            setPick(i);
+            onPick(i);
+          }}
+        >
+          {opt}
+        </button>
+      ))}
+      <p className={styles.microNote}>
+        Juste pour toi, jamais bloquant. Tu peux aussi passer.
+      </p>
+    </div>
+  );
+}
+
+/* ---------------------------------------------------------------------------
+ * Question de quiz (feedback masqué, options éventuellement mélangées)
+ * -------------------------------------------------------------------------*/
+
+function QuizQuestionView({
+  item,
+  profile,
+  onAnswered,
+}: {
+  item: AskedQuestion;
+  profile: UserProfile;
+  onAnswered: (r: ExerciseResult) => void;
+}) {
+  // Question avec options réordonnées pour l'affichage (retentatives)
+  const displayed = useMemo(() => {
+    if (item.q.type === 'qcm' && item.optionOrder) {
+      const q = item.q;
+      const order = item.optionOrder;
+      return {
+        ...q,
+        options: order.map((oi) => q.options[oi]),
+        bonneReponse: order.indexOf(q.bonneReponse),
+      };
+    }
+    return item.q;
+  }, [item]);
+
+  return (
+    <ExerciseView
+      exercice={displayed}
+      profile={profile}
+      hideFeedback
+      onAnswered={onAnswered}
+    />
+  );
+}
+
+/* ---------------------------------------------------------------------------
+ * Case "faite" de l'action du jour — optionnelle, non bloquante
+ * -------------------------------------------------------------------------*/
+
+function ActionDoneToggle({
+  id,
+  done,
+  onToggle,
+}: {
+  id: string;
+  done: boolean;
+  onToggle: (id: string) => void;
+}) {
+  return (
+    <button
+      type="button"
+      className={`${styles.commit} ${done ? styles.on : ''}`}
+      style={{ marginTop: 14 }}
+      onClick={() => onToggle(id)}
+    >
+      <span className={styles.box}>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3">
+          <path d="m5 12 5 5L20 7" strokeLinecap="round" />
+        </svg>
+      </span>
+      <span>Je l&apos;ai faite (optionnel)</span>
+    </button>
+  );
+}

@@ -1,0 +1,164 @@
+/**
+ * Types du moteur de niveau v2 — schéma générique pour les 420 sessions.
+ *
+ * Un niveau = 1 fichier JSON dans content/<dimension>/niveau-<n>.json.
+ * Le lecteur (SessionPlayerV2) joue n'importe quel niveau à partir de ce
+ * schéma : interdiction de coder des pages sur mesure par session.
+ *
+ * Conventions de personnalisation (héritées du moteur existant accord.ts) :
+ *   - «p»                    → prénom du ou de la partenaire
+ *   - ⟨forme fém|forme masc⟩ → accord selon le genre de la personne
+ * Ces marqueurs restent TELS QUELS dans le JSON (verbatim du markdown
+ * source) et sont résolus au rendu par genderize().
+ *
+ * Chaque exercice/question garde son identifiant stable du markdown
+ * (COM.1.S1.E3, COM.1.Q4…) : c'est la clé de stockage des réponses,
+ * indispensable pour les auto-positionnements réutilisés dans les
+ * niveaux ultérieurs.
+ */
+
+/* ---------------------------------------------------------------------------
+ * Exercices
+ * -------------------------------------------------------------------------*/
+
+export type ExoBase = {
+  /** Identifiant stable du markdown (ex : COM.1.S1.E1) */
+  id: string;
+  /** Petit scénario de mise en situation affiché avant la question */
+  contexte?: string;
+};
+
+export type ExoQcm = ExoBase & {
+  type: 'qcm';
+  question: string;
+  options: string[];
+  /** Index de la bonne réponse dans options */
+  bonneReponse: number;
+  feedback?: string;
+};
+
+export type ExoVraiFaux = ExoBase & {
+  type: 'vrai_faux';
+  affirmation: string;
+  bonneReponse: boolean;
+  feedback?: string;
+};
+
+export type ExoQcmMulti = ExoBase & {
+  type: 'qcm_multi';
+  question: string;
+  options: string[];
+  /** Indices des bonnes réponses (plusieurs) */
+  bonnesReponses: number[];
+  feedback?: string;
+};
+
+export type ExoTri = ExoBase & {
+  type: 'tri';
+  consigne: string;
+  /** Exactement 2 libellés de catégories */
+  categories: string[];
+  items: { texte: string; categorie: number }[];
+  feedback?: string;
+};
+
+export type ExoAssociation = ExoBase & {
+  type: 'association';
+  consigne: string;
+  gauche: string[];
+  droite: string[];
+  /** Couples d'indices [indexGauche, indexDroite] */
+  paires: number[][];
+  feedback?: string;
+};
+
+export type ExoRemiseEnOrdre = ExoBase & {
+  type: 'remise_en_ordre';
+  consigne: string;
+  items: string[];
+  /** Indices des items dans le bon ordre */
+  ordreCorrect: number[];
+  feedback?: string;
+};
+
+export type ExoAutoPositionnement = ExoBase & {
+  type: 'auto_positionnement';
+  question: string;
+  options: string[];
+  /** Un feedback par option (même longueur que options)… */
+  feedbacksParOption?: string[];
+  /** …OU un feedback commun à toutes les options */
+  feedbackCommun?: string;
+  /** Toujours true : la réponse est stockée durablement sous l'id stable */
+  stocke: true;
+};
+
+export type Exercice =
+  | ExoQcm
+  | ExoVraiFaux
+  | ExoQcmMulti
+  | ExoTri
+  | ExoAssociation
+  | ExoRemiseEnOrdre
+  | ExoAutoPositionnement;
+
+/* ---------------------------------------------------------------------------
+ * Session, quiz, niveau
+ * -------------------------------------------------------------------------*/
+
+export type FicheCours = {
+  titre: string;
+  /** Paragraphes séparés par \n\n */
+  contenu: string;
+  source: string;
+};
+
+export type MemoV2 = {
+  /** Identifiant stable (ex : COM.1.F1) */
+  id: string;
+  texte: string;
+};
+
+export type ActionDuJour = {
+  declencheur: string;
+  action: string;
+  variante: string;
+};
+
+export type SessionV2 = {
+  numero: number; // 1..5
+  titre: string;
+  /**
+   * Titre du bloc de rappel. "Rappel express" par défaut ;
+   * la toute première session d'une dimension utilise "Point de départ".
+   */
+  rappelsTitre?: string;
+  rappels: Exercice[];
+  fiche: FicheCours;
+  exercices: Exercice[];
+  memo: MemoV2;
+  action: ActionDuJour;
+};
+
+/** Question de quiz : mêmes types que les exercices (qcm / vrai_faux). */
+export type QuizQuestion = ExoQcm | ExoVraiFaux;
+
+export type QuizV2 = {
+  seuil: number; // 7
+  questions: QuizQuestion[];
+  messageValidation: string;
+  messageEchec: string;
+};
+
+export type LevelV2 = {
+  /** Ex : COM.1 */
+  id: string;
+  dimension: string; // clé DimensionKey
+  niveau: number;
+  titre: string;
+  phase: 'comprendre' | 'pratiquer' | 'co-creer';
+  sessions: SessionV2[];
+  quiz: QuizV2;
+  /** Section spéciale éventuelle (ex : écran de fin de dimension au niveau 10) */
+  special: unknown | null;
+};

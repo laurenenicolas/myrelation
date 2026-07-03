@@ -2,10 +2,11 @@ import type { DimensionData, DimensionKey, LevelData, SessionData } from './type
 import { communicationLevels } from '../data/communication';
 import { intimiteLevels } from '../data/intimite';
 import { dimensionsMeta } from '../data/dimensions';
+import { getLevelV2, levelDataFromV2 } from './v2-registry';
 
 /**
  * Cartographie complète des dimensions et de leur contenu disponible.
- * Pour l'instant : Communication (N1 jouable) + Intimité (N1 partiel).
+ * Pour l'instant : Communication (N1 au format v2) + Intimité (N1 partiel).
  * Les autres dimensions sont marquées non disponibles (ready=false).
  */
 const placeholderLevels: LevelData[] = Array.from({ length: 10 }, (_, i) => ({
@@ -15,6 +16,18 @@ const placeholderLevels: LevelData[] = Array.from({ length: 10 }, (_, i) => ({
   palier: i < 5 ? 'Fondations' : 'Maîtrise',
   ready: false,
 }));
+
+/**
+ * Substitue chaque niveau disponible au format v2 (contenu JSON du
+ * registre) à sa version legacy : le contenu v2 est la source de vérité,
+ * l'ancien contenu du fichier data/ n'est plus référencé pour ce niveau.
+ */
+function withV2(key: DimensionKey, base: LevelData[]): LevelData[] {
+  return base.map((lvl) => {
+    const v2 = getLevelV2(key, lvl.n);
+    return v2 ? levelDataFromV2(v2) : lvl;
+  });
+}
 
 export const program: Record<DimensionKey, DimensionData> = (() => {
   const map: Record<DimensionKey, DimensionData> = {} as never;
@@ -30,7 +43,7 @@ export const program: Record<DimensionKey, DimensionData> = (() => {
       cssVar: meta.cssVar,
       color: meta.color,
       deep: meta.deep,
-      niveaux,
+      niveaux: withV2(meta.key, niveaux),
     };
   }
   return map;

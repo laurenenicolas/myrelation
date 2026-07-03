@@ -132,67 +132,84 @@ export default function ApprentissagesPage() {
                   >
                     {memo.tag}
                   </div>
-                  <div
-                    style={{
-                      fontFamily: 'var(--font-display), Manrope, ui-sans-serif, system-ui, sans-serif',
-                      fontSize: 19,
-                      margin: '8px 0 14px',
-                      lineHeight: 1.1,
-                      paddingRight: 26,
-                      fontWeight: 700,
-                      letterSpacing: '-0.01em',
-                    }}
-                  >
-                    {genderize(memo.title, profile)}
-                  </div>
-                  <div style={{ marginBottom: 10 }}>
-                    <b
+                  {memo.texte ? (
+                    /* Mémo v2 : texte unique verbatim du contenu markdown */
+                    <p
                       style={{
-                        fontSize: 11,
-                        color: m.dimDeep,
-                        display: 'block',
-                        marginBottom: 2,
-                        fontWeight: 600,
+                        margin: '10px 0 0',
+                        fontSize: 13,
+                        color: 'var(--ink)',
+                        lineHeight: 1.6,
+                        paddingRight: 26,
                       }}
                     >
-                      L&apos;essentiel
-                    </b>
-                    <span style={{ fontSize: 12, color: 'var(--ink-soft)', lineHeight: 1.5 }}>
-                      {genderize(memo.e, profile)}
-                    </span>
-                  </div>
-                  <div style={{ marginBottom: 10 }}>
-                    <b
-                      style={{
-                        fontSize: 11,
-                        color: m.dimDeep,
-                        display: 'block',
-                        marginBottom: 2,
-                        fontWeight: 600,
-                      }}
-                    >
-                      L&apos;astuce
-                    </b>
-                    <span style={{ fontSize: 12, color: 'var(--ink-soft)', lineHeight: 1.5 }}>
-                      {genderize(memo.a, profile)}
-                    </span>
-                  </div>
-                  <div>
-                    <b
-                      style={{
-                        fontSize: 11,
-                        color: m.dimDeep,
-                        display: 'block',
-                        marginBottom: 2,
-                        fontWeight: 600,
-                      }}
-                    >
-                      Le piège
-                    </b>
-                    <span style={{ fontSize: 12, color: 'var(--ink-soft)', lineHeight: 1.5 }}>
-                      {genderize(memo.p, profile)}
-                    </span>
-                  </div>
+                      {genderize(memo.texte, profile)}
+                    </p>
+                  ) : (
+                    <>
+                      <div
+                        style={{
+                          fontFamily: 'var(--font-display), Manrope, ui-sans-serif, system-ui, sans-serif',
+                          fontSize: 19,
+                          margin: '8px 0 14px',
+                          lineHeight: 1.1,
+                          paddingRight: 26,
+                          fontWeight: 700,
+                          letterSpacing: '-0.01em',
+                        }}
+                      >
+                        {genderize(memo.title, profile)}
+                      </div>
+                      <div style={{ marginBottom: 10 }}>
+                        <b
+                          style={{
+                            fontSize: 11,
+                            color: m.dimDeep,
+                            display: 'block',
+                            marginBottom: 2,
+                            fontWeight: 600,
+                          }}
+                        >
+                          L&apos;essentiel
+                        </b>
+                        <span style={{ fontSize: 12, color: 'var(--ink-soft)', lineHeight: 1.5 }}>
+                          {genderize(memo.e, profile)}
+                        </span>
+                      </div>
+                      <div style={{ marginBottom: 10 }}>
+                        <b
+                          style={{
+                            fontSize: 11,
+                            color: m.dimDeep,
+                            display: 'block',
+                            marginBottom: 2,
+                            fontWeight: 600,
+                          }}
+                        >
+                          L&apos;astuce
+                        </b>
+                        <span style={{ fontSize: 12, color: 'var(--ink-soft)', lineHeight: 1.5 }}>
+                          {genderize(memo.a, profile)}
+                        </span>
+                      </div>
+                      <div>
+                        <b
+                          style={{
+                            fontSize: 11,
+                            color: m.dimDeep,
+                            display: 'block',
+                            marginBottom: 2,
+                            fontWeight: 600,
+                          }}
+                        >
+                          Le piège
+                        </b>
+                        <span style={{ fontSize: 12, color: 'var(--ink-soft)', lineHeight: 1.5 }}>
+                          {genderize(memo.p, profile)}
+                        </span>
+                      </div>
+                    </>
+                  )}
                 </div>
               );
             })}

@@ -1,0 +1,87 @@
+import type { LevelV2 } from './level-types';
+import type { DimensionKey, LevelData, SessionData } from './types';
+import communicationNiveau1 from '../content/communication/niveau-1.json';
+
+/**
+ * Registre des niveaux disponibles au format v2 (contenu JSON).
+ *
+ * Quand un niveau existe ici, la page session monte SessionPlayerV2
+ * (moteur générique) au lieu de l'ancien SessionPlayer à cartes.
+ * Pour ajouter un niveau : déposer le JSON dans content/<dimension>/
+ * et l'enregistrer dans cette map. Rien d'autre à coder.
+ */
+const V2_LEVELS: Partial<Record<DimensionKey, Record<number, LevelV2>>> = {
+  communication: {
+    1: communicationNiveau1 as unknown as LevelV2,
+  },
+};
+
+export function getLevelV2(dim: DimensionKey, niveau: number): LevelV2 | null {
+  return V2_LEVELS[dim]?.[niveau] ?? null;
+}
+
+/**
+ * Résout un sessionId legacy ("1.3") vers le niveau v2 et le numéro de
+ * session (1-6, 6 = quiz). Renvoie null si ce niveau n'est pas en v2.
+ */
+export function resolveV2Session(
+  dim: DimensionKey,
+  sessionId: string,
+): { level: LevelV2; sessionNumero: number } | null {
+  const m = sessionId.match(/^(\d+)\.(\d+)$/);
+  if (!m) return null;
+  const niveau = Number(m[1]);
+  const numero = Number(m[2]);
+  const level = getLevelV2(dim, niveau);
+  if (!level) return null;
+  if (numero < 1 || numero > 6) return null;
+  return { level, sessionNumero: numero };
+}
+
+/**
+ * Adaptateur : produit un LevelData léger pour les vues existantes
+ * (AccueilView, parcours, apprentissages) à partir d'un niveau v2.
+ * Les `cards` restent vides : le contenu réel est joué par
+ * SessionPlayerV2 depuis le JSON, jamais par l'ancien moteur.
+ */
+export function levelDataFromV2(level: LevelV2): LevelData {
+  const sessions: SessionData[] = level.sessions.map((s) => ({
+    id: `${level.niveau}.${s.numero}`,
+    kind: 'learn' as const,
+    title: s.titre,
+    // Affiché dans le hero de l'accueil : le titre de la fiche du jour.
+    intro: s.fiche.titre,
+    cards: [],
+    memo: {
+      tag: s.memo.id,
+      title: '',
+      e: '',
+      a: '',
+      p: '',
+      texte: s.memo.texte,
+    },
+  }));
+
+  sessions.push({
+    id: `${level.niveau}.6`,
+    kind: 'quiz',
+    title: `quiz de validation du niveau ${level.niveau}`,
+    intro: `10 questions, ${level.quiz.seuil} bonnes réponses pour valider le niveau.`,
+    cards: [],
+  });
+
+  return {
+    n: level.niveau,
+    title: level.titre,
+    phase:
+      level.phase === 'comprendre'
+        ? 'Comprendre'
+        : level.phase === 'pratiquer'
+        ? 'Pratiquer'
+        : 'Co-créer',
+    palier: level.niveau <= 5 ? 'Fondations' : 'Maîtrise',
+    ready: true,
+    recap: level.sessions.map((s) => s.fiche.titre),
+    sessions,
+  };
+}

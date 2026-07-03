@@ -1,0 +1,666 @@
+{
+  "id": "COM.1",
+  "dimension": "communication",
+  "niveau": 1,
+  "titre": "ta carte de la communication",
+  "phase": "comprendre",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "la communication s'apprend",
+      "rappelsTitre": "Point de départ",
+      "rappels": [
+        {
+          "id": "COM.1.S1.P1",
+          "type": "auto_positionnement",
+          "question": "Quand une conversation devient tendue avec «p», qu'est-ce qui te ressemble le plus ?",
+          "options": [
+            "Je monte le ton et je vide mon sac",
+            "Je me justifie point par point",
+            "Je me ferme et j'attends que ça passe",
+            "Je dis ce qu'il faut pour que ça s'arrête"
+          ],
+          "feedbackCommun": "il n'y a pas de bonne réponse ici. Tu viens de repérer ton point de départ, on y revient en session 3.",
+          "stocke": true
+        },
+        {
+          "id": "COM.1.S1.P2",
+          "type": "auto_positionnement",
+          "question": "Quand «p» te raconte un problème, ta toute première envie c'est souvent de :",
+          "options": [
+            "Proposer une solution",
+            "Dire ce que tu en penses",
+            "Raconter un truc similaire qui t'est arrivé",
+            "Rassurer, dédramatiser"
+          ],
+          "feedbackCommun": "note ta réponse quelque part dans un coin de ta tête, la session 4 va t'étonner.",
+          "stocke": true
+        },
+        {
+          "id": "COM.1.S1.P3",
+          "type": "auto_positionnement",
+          "question": "La phrase qui te ressemble le plus :",
+          "options": [
+            "\"Dans ma famille, on disait les choses cash\"",
+            "\"Chez moi, on évitait les sujets qui fâchent\"",
+            "\"Ça criait facilement, puis ça passait\"",
+            "\"On parlait de tout, sauf des émotions\""
+          ],
+          "feedbackCommun": "garde ça en tête, la fiche du jour explique pourquoi cette question compte autant.",
+          "stocke": true
+        }
+      ],
+      "fiche": {
+        "titre": "ta façon de communiquer n'est pas toi",
+        "contenu": "Tu as appris à communiquer bien avant de savoir que tu apprenais quelque chose. En observant les adultes autour de toi, tu as enregistré un modèle : on hausse le ton ou on se tait, on dit les choses ou on les fait deviner, on répare ou on fait comme si de rien n'était. La recherche sur l'apprentissage social (Bandura) montre que c'est le mécanisme principal : on reproduit ce qu'on a vu fonctionner, ou ce qu'on a vu tout court.\n\nLa bonne nouvelle tient en une phrase : la communication est une compétence, pas un trait de personnalité. John Gottman a passé des décennies à observer des couples dans son laboratoire, et son constat central est que les couples qui vont bien ne sont pas des gens \"naturellement doués\" : ils font des choses précises, observables, et surtout apprenables. Les travaux de Carol Dweck sur l'état d'esprit vont dans le même sens : croire qu'une capacité peut se développer change concrètement les résultats qu'on obtient.\n\nTon style actuel est donc un point de départ, pas une identité. Cette semaine, on ne change rien : on cartographie. On regarde ce que tu fais déjà, sans jugement, parce qu'on ne peut pas modifier ce qu'on n'a jamais observé.",
+        "source": "Sources : Bandura (apprentissage social), Gottman (observation des couples en laboratoire), Dweck (état d'esprit de développement)."
+      },
+      "exercices": [
+        {
+          "id": "COM.1.S1.E1",
+          "type": "vrai_faux",
+          "affirmation": "Bien communiquer, c'est un talent : on l'a ou on ne l'a pas.",
+          "bonneReponse": false,
+          "feedback": "c'est le mythe qui empêche le plus de progresser. Gottman a montré que les couples solides font des choses précises et apprenables, et Dweck que croire au progrès change le progrès lui-même."
+        },
+        {
+          "id": "COM.1.S1.E2",
+          "type": "qcm",
+          "question": "D'où viennent principalement nos réflexes de communication ?",
+          "options": [
+            "De la génétique",
+            "Des modèles qu'on a observés en grandissant",
+            "Du hasard",
+            "De notre intelligence"
+          ],
+          "bonneReponse": 1,
+          "feedback": "on communique d'abord comme on a vu communiquer. C'est l'apprentissage social décrit par Bandura, et c'est une excellente nouvelle : ce qui s'est appris peut se réapprendre."
+        },
+        {
+          "id": "COM.1.S1.E3",
+          "type": "tri",
+          "consigne": "Classe chaque élément dans la bonne colonne : \"modifiable avec de la pratique\" ou \"pas modifiable\".",
+          "categories": ["modifiable avec de la pratique", "pas modifiable"],
+          "items": [
+            { "texte": "ta façon d'écouter", "categorie": 0 },
+            { "texte": "ta tendance à hausser le ton", "categorie": 0 },
+            { "texte": "le fait d'avoir des émotions", "categorie": 1 },
+            { "texte": "tes réflexes quand la tension monte", "categorie": 0 },
+            { "texte": "ton envie de fuir les conflits", "categorie": 0 }
+          ],
+          "feedback": "les émotions arrivent, elles ne se commandent pas. Ce qui se travaille, c'est tout ce que tu fais avec. La nuance est importante : le but ne sera jamais de moins ressentir, mais de mieux répondre."
+        },
+        {
+          "id": "COM.1.S1.E4",
+          "type": "auto_positionnement",
+          "contexte": "Tu rentres ⟨épuisée|épuisé⟩ d'une grosse journée. À peine la porte fermée, «p» te lance : \"Tu as vu mes messages ? Tu n'as pas répondu de la journée.\"",
+          "question": "Quel est ton tout premier mouvement intérieur ?",
+          "options": [
+            "\"Et c'est reparti, toujours des reproches\"",
+            "\"Attends, je vais expliquer pourquoi je n'ai pas pu\"",
+            "Envie de tourner les talons et d'aller ailleurs",
+            "\"Pardon, pardon, désolé\" pour couper court"
+          ],
+          "feedbackCommun": "aucune de ces réactions n'est une faute. Ce sont 4 réflexes appris, et le simple fait de savoir lequel est le tien te met déjà en avance sur la plupart des gens. On les décortique en session 3.",
+          "stocke": true
+        },
+        {
+          "id": "COM.1.S1.E5",
+          "type": "qcm",
+          "question": "Que montre la recherche de Gottman sur les couples qui vont bien ?",
+          "options": [
+            "Ils ne se disputent presque jamais",
+            "Ils sont naturellement compatibles",
+            "Ils font des choses précises et apprenables",
+            "Ils évitent les sujets sensibles"
+          ],
+          "bonneReponse": 2,
+          "feedback": "les couples heureux se disputent aussi. La différence ne se joue pas sur l'absence de tension, mais sur des comportements concrets, que tu vas apprendre un par un."
+        }
+      ],
+      "memo": {
+        "id": "COM.1.F1",
+        "texte": "La communication est une compétence, pas une identité. Tu as appris ta façon de communiquer en observant, tu peux en apprendre une autre en pratiquant. Cette semaine : observer, sans rien changer."
+      },
+      "action": {
+        "declencheur": "aujourd'hui, quand tu sentiras une conversation se tendre, avec «p» ou avec n'importe qui.",
+        "action": "ne change rien à ta réaction. Note juste mentalement ton premier réflexe, comme ⟨une observatrice|un observateur⟩ : \"tiens, voilà ce que je fais quand ça chauffe\".",
+        "variante": "si le moment s'y prête, dis simplement à «p» que tu commences un programme où tu observes ta propre façon de communiquer. Rien à lui demander, rien à changer chez «p». Juste le dire crée souvent une curiosité positive."
+      }
+    },
+    {
+      "numero": 2,
+      "titre": "le fond et la musique",
+      "rappels": [
+        {
+          "id": "COM.1.S2.R1",
+          "type": "vrai_faux",
+          "affirmation": "Mon style de communication est fixé par ma personnalité.",
+          "bonneReponse": false,
+          "feedback": "c'est une compétence apprise par observation, donc modifiable par la pratique."
+        },
+        {
+          "id": "COM.1.S2.R2",
+          "type": "qcm",
+          "question": "Nos réflexes de communication viennent surtout :",
+          "options": [
+            "Des modèles observés en grandissant",
+            "De notre signe astrologique",
+            "De notre niveau d'études",
+            "Du caractère de «p»"
+          ],
+          "bonneReponse": 0
+        }
+      ],
+      "fiche": {
+        "titre": "chaque message a un fond et une musique",
+        "contenu": "L'école de Palo Alto (Watzlawick et ses collègues, 1967) a posé une idée devenue fondatrice : tout message circule sur deux niveaux en même temps. Le niveau du contenu, c'est l'information brute, le fond. Le niveau de la relation, c'est tout ce qui accompagne les mots et qui dit quelque chose du lien : le ton, le moment choisi, le regard, le soupir. Appelons ça la musique.\n\n\"Tu as encore oublié le pain.\" Le fond : il manque du pain. La musique possible, selon le ton : \"je ne peux pas compter sur toi\". Et c'est à la musique que l'autre répond. C'est pour ça que tant de disputes semblent porter \"sur rien\" : personne ne se fâche vraiment pour du pain. On se fâche pour ce que le pain a l'air de dire du lien.\n\nAutre conséquence posée par Watzlawick : on ne peut pas ne pas communiquer. Ton silence, ton \"ça va\" plat, ton téléphone consulté pendant que «p» parle : tout émet de la musique, que tu le veuilles ou non. Cette semaine, tu apprends juste à entendre les deux pistes séparément. D'abord chez les autres, c'est plus facile. Puis chez toi.",
+        "source": "Source : Watzlawick, Beavin et Jackson, Une logique de la communication (1967)."
+      },
+      "exercices": [
+        {
+          "id": "COM.1.S2.E1",
+          "type": "association",
+          "consigne": "Associe chaque phrase à la musique qu'elle risque de jouer.",
+          "gauche": [
+            "\"C'est bon, fais comme tu veux\" (ton sec)",
+            "\"Laisse, je vais le faire\"",
+            "\"Tu comptes vraiment t'y prendre comme ça ?\"",
+            "\"On en reparle ce soir ?\" (ton calme)"
+          ],
+          "droite": [
+            "je renonce et je t'en veux",
+            "tu es trop ⟨lente|lent⟩ à mon goût",
+            "je doute de toi",
+            "j'ai besoin d'un meilleur moment, pas de te fuir"
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "la même bouche peut dire \"c'est bon\" en chanson d'apaisement ou en chanson de guerre. Les mots sont innocents, la musique rarement."
+        },
+        {
+          "id": "COM.1.S2.E2",
+          "type": "qcm",
+          "question": "D'après Watzlawick, quand un couple se dispute violemment à propos de la vaisselle, le vrai sujet est le plus souvent :",
+          "options": [
+            "La vaisselle",
+            "La fatigue",
+            "Ce que le geste semble dire du lien",
+            "Le manque d'organisation"
+          ],
+          "bonneReponse": 2,
+          "feedback": "le fond (une assiette sale) est rarement à la hauteur de l'intensité de la dispute. L'intensité vient de la musique : \"ce que je fais compte-t-il pour toi ?\"."
+        },
+        {
+          "id": "COM.1.S2.E3",
+          "type": "qcm",
+          "contexte": "Tu annonces à «p» que tu vas rentrer tard vendredi, encore une fois. «p» répond, d'un ton plat, sans lever les yeux : \"Ok. Super.\"",
+          "question": "Que dit probablement la musique ?",
+          "options": [
+            "Tout va bien, le message est validé",
+            "Une déception qui ne se dit pas avec des mots",
+            "«p» n'a pas entendu",
+            "Impossible à savoir, donc autant ignorer"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le fond dit oui, la musique dit autre chose. Attention quand même : la musique s'interprète, elle ne se lit pas à coup sûr. La seule façon d'en avoir le cœur net, c'est de vérifier, et c'est exactement ce qu'on apprendra au niveau 2."
+        },
+        {
+          "id": "COM.1.S2.E4",
+          "type": "vrai_faux",
+          "affirmation": "Si je choisis parfaitement mes mots, mon message passera forcément bien.",
+          "bonneReponse": false,
+          "feedback": "les mots ne sont qu'une des deux pistes. Un \"je t'écoute\" prononcé les yeux sur un écran joue une musique qui contredit le texte. Et comme on ne peut pas ne pas communiquer, la musique sort toujours."
+        },
+        {
+          "id": "COM.1.S2.E5",
+          "type": "tri",
+          "consigne": "Classe chaque élément : \"fond\" ou \"musique\".",
+          "categories": ["fond", "musique"],
+          "items": [
+            { "texte": "les mots choisis", "categorie": 0 },
+            { "texte": "le ton employé", "categorie": 1 },
+            { "texte": "le moment choisi pour parler", "categorie": 1 },
+            { "texte": "l'information donnée", "categorie": 0 },
+            { "texte": "le soupir avant de répondre", "categorie": 1 },
+            { "texte": "les faits rapportés", "categorie": 0 }
+          ],
+          "feedback": "à partir d'aujourd'hui, tu as deux oreilles distinctes : une pour le texte, une pour la bande-son."
+        }
+      ],
+      "memo": {
+        "id": "COM.1.F2",
+        "texte": "Chaque message a un fond (l'information) et une musique (ce que le ton, le moment et le corps disent du lien). Les disputes \"pour rien\" sont presque toujours des disputes de musique."
+      },
+      "action": {
+        "declencheur": "aujourd'hui, la prochaine fois qu'une phrase de «p» te pique, même légèrement.",
+        "action": "avant de répondre, pose-toi une seule question : \"qu'est-ce que j'entends dans la musique, au-delà des mots ?\" Puis réponds comme tu veux. L'objectif n'est pas de mieux répondre, c'est d'entendre les deux pistes.",
+        "variante": "ce soir, raconte à «p» le concept du fond et de la musique. C'est le genre d'idée qui donne un vocabulaire commun, et avoir des mots pour le dire change déjà les disputes."
+      }
+    },
+    {
+      "numero": 3,
+      "titre": "tes réflexes sous pression",
+      "rappels": [
+        {
+          "id": "COM.1.S3.R1",
+          "type": "qcm",
+          "question": "Les deux niveaux de tout message sont :",
+          "options": [
+            "Le vrai et le faux",
+            "Le fond et la musique",
+            "Le verbal et l'écrit",
+            "Le positif et le négatif"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.1.S3.R2",
+          "type": "vrai_faux",
+          "affirmation": "On peut choisir de ne pas communiquer du tout.",
+          "bonneReponse": false,
+          "feedback": "silence, ton plat, regard fuyant : tout émet de la musique. On ne peut pas ne pas communiquer (Watzlawick)."
+        }
+      ],
+      "fiche": {
+        "titre": "quand la tension monte, ton corps décide avant toi",
+        "contenu": "Gottman a mesuré ce qui se passe physiologiquement pendant les disputes de couple : au-delà d'un certain seuil de tension, le rythme cardiaque s'emballe et le corps bascule en mode protection. Il appelle cet état la submersion (flooding). Sous submersion, le cerveau ne cherche plus à comprendre : il cherche à se défendre. C'est un réflexe de survie, pas un défaut de caractère, et personne n'y échappe.\n\nSous submersion, on retombe presque toujours sur l'un de 4 réflexes de protection. L'attaque : on liste les torts de l'autre, on monte le ton. La justification : on plaide sa cause point par point, comme au tribunal. Le retrait : on se ferme, on répond par monosyllabes, on fuit la pièce ou on se réfugie dans son téléphone. La sur-adaptation : on dit \"oui, pardon, tu as raison\" uniquement pour que ça s'arrête.\n\nAucun de ces réflexes n'est mauvais en soi : chacun t'a protégé un jour de quelque chose. Le problème commence quand un réflexe décide à ta place, à chaque fois, sans que tu l'aies choisi. La première compétence, celle de cette session, c'est de le reconnaître pendant qu'il se produit. On apprendra quoi en faire plus tard, notamment la pause structurée, au niveau 6 de cette dimension et dans la dimension Gestion des conflits.",
+        "source": "Sources : Gottman et Levenson (mesures physiologiques pendant les interactions de couple), Gottman (submersion et comportements de protection)."
+      },
+      "exercices": [
+        {
+          "id": "COM.1.S3.E1",
+          "type": "association",
+          "consigne": "Associe chaque scène intérieure au réflexe correspondant.",
+          "gauche": [
+            "\"je liste mentalement tout ce que «p» a fait de travers ce mois-ci\"",
+            "\"j'explique pour la troisième fois pourquoi ce n'est pas ma faute\"",
+            "\"je fixe mon téléphone et je réponds par oui, non, hm\"",
+            "\"je dis pardon tu as raison, juste pour que la soirée ne soit pas gâchée\""
+          ],
+          "droite": ["attaque", "justification", "retrait", "sur-adaptation"],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "les 4 protections en une soirée type. Les reconnaître chez soi demande plus d'honnêteté que de les reconnaître chez «p», et c'est bien chez soi qu'on commence."
+        },
+        {
+          "id": "COM.1.S3.E2",
+          "type": "qcm",
+          "question": "La submersion (flooding), c'est :",
+          "options": [
+            "Pleurer pendant une dispute",
+            "Un état physiologique où le corps passe en mode défense et où comprendre l'autre devient quasi impossible",
+            "Parler trop longtemps",
+            "Une technique de manipulation"
+          ],
+          "bonneReponse": 1,
+          "feedback": "c'est un état du corps, mesurable, décrit par Gottman. Tant qu'on est submergé, aucune technique de communication ne fonctionne : c'est pour ça qu'on apprend d'abord à le repérer."
+        },
+        {
+          "id": "COM.1.S3.E3",
+          "type": "qcm",
+          "contexte": "En pleine discussion tendue avec «p», tu remarques que ton cœur cogne, que tu prépares ta réplique pendant que «p» parle encore, et que tu n'as pas vraiment entendu la dernière phrase.",
+          "question": "Que se passe-t-il ?",
+          "options": [
+            "Tu es ⟨concentrée|concentré⟩ sur le débat",
+            "Tu es probablement en submersion : ton corps est passé en défense",
+            "«p» parle trop",
+            "Rien de spécial"
+          ],
+          "bonneReponse": 1,
+          "feedback": "préparer sa réplique au lieu d'entendre, c'est le signe le plus fiable. À ce stade, continuer la discussion coûte que coûte produit rarement autre chose que des dégâts. La sortie propre, la pause structurée, arrive plus loin dans le programme : pour l'instant, savoir nommer l'état suffit."
+        },
+        {
+          "id": "COM.1.S3.E4",
+          "type": "auto_positionnement",
+          "question": "Sous pression, ton réflexe dominant, honnêtement :",
+          "options": ["L'attaque", "La justification", "Le retrait", "La sur-adaptation"],
+          "feedbacksParOption": [
+            "l'attaque protège souvent d'un sentiment d'impuissance : attaquer, c'est reprendre du contrôle. Le repérer, c'est déjà desserrer sa prise.",
+            "la justification protège l'image de soi : être ⟨comprise|compris⟩ semble vital sur le moment. Le paradoxe, c'est que plaider éloigne souvent d'être ⟨entendue|entendu⟩.",
+            "le retrait protège de la surcharge : trop d'intensité, le système coupe. Ce n'est pas de l'indifférence, mais c'est souvent ce que «p» y lit. On travaillera ce malentendu précis.",
+            "la sur-adaptation protège du conflit lui-même : la paix tout de suite, à n'importe quel prix. Le prix, justement, se paie plus tard, en rancune ou en fatigue. Le voir, c'est le début."
+          ],
+          "stocke": true
+        },
+        {
+          "id": "COM.1.S3.E5",
+          "type": "vrai_faux",
+          "affirmation": "Quand la tension est à son maximum, le mieux est de continuer la discussion coûte que coûte pour crever l'abcès.",
+          "bonneReponse": false,
+          "feedback": "sous submersion, le cerveau ne peut plus écouter, donc rien de ce qui se dit ne construit. Reconnaître l'état passe avant toute technique. Crever l'abcès, oui, mais pas avec un corps en mode défense."
+        }
+      ],
+      "memo": {
+        "id": "COM.1.F3",
+        "texte": "Sous pression, ton corps choisit avant toi : attaque, justification, retrait ou sur-adaptation. Ce sont des protections apprises, pas des défauts. Les nommer à chaud, c'est reprendre la main."
+      },
+      "action": {
+        "declencheur": "aujourd'hui, quand tu sentiras la tension monter dans ton corps (mâchoire qui serre, ventre qui se noue, cœur qui accélère), quelle que soit la situation.",
+        "action": "nomme intérieurement ton réflexe, à la troisième personne, comme un présentateur météo : \"tiens, voilà mon réflexe justification qui arrive\". Juste le nommer. Nommer un état le fait déjà redescendre d'un cran.",
+        "variante": "dans un moment calme, partage avec «p» quel est ton réflexe dominant, en ne parlant que de toi : \"j'ai découvert que sous pression, moi, je fais plutôt ça\". Ne demande pas à «p» quel est le sien : si «p» a envie de le dire, ça viendra tout seul."
+      }
+    },
+    {
+      "numero": 4,
+      "titre": "tes filtres d'écoute",
+      "rappels": [
+        {
+          "id": "COM.1.S4.R1",
+          "type": "qcm",
+          "question": "Lequel de ces comportements n'est pas l'un des 4 réflexes de protection vus hier ?",
+          "options": ["L'attaque", "La justification", "La reformulation", "Le retrait"],
+          "bonneReponse": 2,
+          "feedback": "la reformulation est au contraire un outil d'écoute, on la travaillera au niveau 2."
+        },
+        {
+          "id": "COM.1.S4.R2",
+          "type": "vrai_faux",
+          "affirmation": "La submersion est un choix : on décide de s'énerver.",
+          "bonneReponse": false,
+          "feedback": "c'est un état physiologique qui se déclenche avant la décision consciente. Ce qui se choisit, c'est ce qu'on en fait une fois qu'on l'a repérée."
+        }
+      ],
+      "fiche": {
+        "titre": "on croit écouter, on prépare surtout sa réponse",
+        "contenu": "Carl Rogers, le psychologue qui a formalisé l'écoute active avec Richard Farson, partait d'un constat simple : la plupart du temps, ce qu'on appelle écouter consiste à attendre son tour de parler. Pendant que l'autre s'exprime, un filtre transforme déjà son message en matière première pour notre réponse.\n\nLes 4 filtres les plus courants. Le filtre solution : on coupe pour régler le problème (\"tu n'as qu'à lui dire que...\"). Le filtre jugement : on évalue (\"aussi, tu acceptes tout, il ne faut pas t'étonner\"). Le filtre comparaison : on ramène à soi (\"ah moi, il m'est arrivé pire\"). Le filtre minimisation : on éteint (\"ce n'est pas si grave, ça ira mieux demain\").\n\nLe piège, c'est que ces 4 filtres partent presque toujours d'une bonne intention : aider vite, protéger, créer du lien, rassurer. Mais ils produisent le même effet : la personne ne se sent pas entendue, parce que son vécu a été remplacé par autre chose avant même d'avoir existé entre vous. Parfois «p» veut vraiment une solution, et on verra au niveau 2 comment le savoir au lieu de le deviner. Cette semaine, l'objectif est plus modeste et plus puissant : identifier ton filtre par défaut, celui qui sort tout seul.",
+        "source": "Source : Rogers et Farson, Active Listening (1957)."
+      },
+      "exercices": [
+        {
+          "id": "COM.1.S4.E1",
+          "type": "association",
+          "contexte": "«p» rentre et lâche : \"Journée horrible. Mon boss m'a pourri la vie devant toute l'équipe.\"",
+          "consigne": "Associe chaque réponse au filtre qu'elle utilise.",
+          "gauche": [
+            "\"Tu n'as qu'à demander un entretien et mettre les choses au clair\"",
+            "\"Aussi, tu ne dis jamais non, il ne faut pas t'étonner\"",
+            "\"Ah, moi cette semaine c'était encore pire, attends que je te raconte\"",
+            "\"Oh ça va, demain tout le monde aura oublié\""
+          ],
+          "droite": ["solution", "jugement", "comparaison", "minimisation"],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "4 réponses différentes, un seul résultat : le vécu de «p» a été remplacé par un conseil, un verdict, ton histoire ou un extincteur."
+        },
+        {
+          "id": "COM.1.S4.E2",
+          "type": "qcm",
+          "question": "Quel est le point commun des 4 filtres d'écoute ?",
+          "options": [
+            "Ils sont malveillants",
+            "L'autre ne se sent pas entendu, même quand l'intention est bonne",
+            "Ils font gagner du temps",
+            "Ils ne concernent que les hommes"
+          ],
+          "bonneReponse": 1,
+          "feedback": "c'est tout le paradoxe : on filtre par amour, par envie d'aider, et l'effet reçu est l'inverse de l'intention. C'est pour ça qu'on travaille l'effet, pas l'intention."
+        },
+        {
+          "id": "COM.1.S4.E3",
+          "type": "qcm",
+          "contexte": "«p» te confie une inquiétude au sujet de sa famille. Au bout de 10 secondes, tu as déjà la solution en tête et elle te brûle les lèvres.",
+          "question": "Que fait le filtre solution s'il sort maintenant ?",
+          "options": [
+            "Il fait gagner du temps à tout le monde",
+            "Il court-circuite le premier besoin de «p» : de l'écoute, avant toute solution",
+            "Il prouve ton intelligence",
+            "Il règle l'inquiétude"
+          ],
+          "bonneReponse": 1,
+          "feedback": "une inquiétude n'est pas un problème de logistique. Parfois la solution sera la bienvenue, mais après. Comment savoir ce que «p» attend ? C'est littéralement la première leçon du niveau 2."
+        },
+        {
+          "id": "COM.1.S4.E4",
+          "type": "auto_positionnement",
+          "question": "Ton filtre par défaut, celui qui sort tout seul :",
+          "options": ["Solution", "Jugement", "Comparaison", "Minimisation"],
+          "feedbacksParOption": [
+            "le filtre solution vient de l'envie d'aider vite et de mal supporter que «p» souffre. C'est de l'amour pressé. On apprendra à le faire patienter 30 secondes.",
+            "le filtre jugement vient souvent de la peur pour l'autre : on critique la situation en croyant protéger la personne. Repérer la nuance change tout.",
+            "le filtre comparaison vient de l'envie de créer du lien : \"moi aussi\" veut dire \"tu n'es pas ⟨seule|seul⟩\". Dit trop tôt, il vole la scène. Le timing sera la clé.",
+            "le filtre minimisation vient de l'inconfort face aux émotions : on éteint le feu chez l'autre pour ne pas le sentir chez soi. Le voir, c'est déjà en sortir."
+          ],
+          "stocke": true
+        },
+        {
+          "id": "COM.1.S4.E5",
+          "type": "tri",
+          "consigne": "Classe chaque réponse : \"filtre\" ou \"écoute\".",
+          "categories": ["filtre", "écoute"],
+          "items": [
+            { "texte": "\"Et ensuite, qu'est-ce qui s'est passé ?\"", "categorie": 1 },
+            { "texte": "\"Tu aurais dû partir tout de suite\"", "categorie": 0 },
+            { "texte": "\"Qu'est-ce qui t'a le plus touché là-dedans ?\"", "categorie": 1 },
+            { "texte": "\"Ce n'est rien, ça va passer\"", "categorie": 0 },
+            { "texte": "\"Attends, moi une fois...\"", "categorie": 0 }
+          ],
+          "feedback": "les réponses d'écoute ont un point commun : elles rendent la parole au lieu de la prendre. Garde ce critère, il vaut de l'or."
+        }
+      ],
+      "memo": {
+        "id": "COM.1.F4",
+        "texte": "On écoute presque toujours à travers un filtre : solution, jugement, comparaison ou minimisation. Bonne intention, même effet : l'autre ne se sent pas entendu. Connais ton filtre par défaut."
+      },
+      "action": {
+        "declencheur": "aujourd'hui, quand quelqu'un te racontera un problème, à commencer par «p».",
+        "action": "retiens ta première réponse pendant 3 secondes, le temps d'identifier le filtre qui allait sortir. Ensuite, réponds exactement comme tu veux, filtre compris. Le but du jour n'est pas de mieux répondre : c'est de prendre ton filtre en flagrant délit.",
+        "variante": "demande à «p», avec le sourire : \"quand je te donne des conseils alors que tu racontes ta journée, ça te fait quoi ?\" Écoute la réponse sans te justifier. Si le réflexe justification arrive, tu sais maintenant le nommer."
+      }
+    },
+    {
+      "numero": 5,
+      "titre": "l'illusion de transparence",
+      "rappels": [
+        {
+          "id": "COM.1.S5.R1",
+          "type": "qcm",
+          "question": "«p» raconte un souci et tu réponds : \"Bah change de boulot, c'est simple.\" Quel filtre vient de parler ?",
+          "options": ["Comparaison", "Minimisation", "Solution", "Jugement"],
+          "bonneReponse": 2
+        },
+        {
+          "id": "COM.1.S5.R2",
+          "type": "vrai_faux",
+          "affirmation": "Les 4 filtres d'écoute partent généralement d'une mauvaise intention.",
+          "bonneReponse": false,
+          "feedback": "c'est justement le piège : intention bonne, effet raté. On corrige l'effet, pas les gens."
+        }
+      ],
+      "fiche": {
+        "titre": "ton intention ne voyage pas avec ton message",
+        "contenu": "Tu sais exactement ce que tu ressens. Alors tu supposes, sans même y penser, que ça se voit et que ça s'entend. La recherche a donné un nom à ce biais : l'illusion de transparence. Dans les études de Gilovich, Savitsky et Medvec (1998), les gens surestiment systématiquement à quel point leurs états internes, stress, agacement, attentes, sont perceptibles par les autres. Nous nous croyons en verre. Nous sommes opaques.\n\nEn couple, ce biais fabrique un malentendu en boucle : ton \"ça va\" fatigué te semble crier \"j'ai besoin d'aide\", et «p» entend \"ça va\". Ta soirée silencieuse te paraît limpide, et «p» y voit une soirée silencieuse. Puis vient la phrase qui empoisonne : \"tu aurais dû le voir\". Elle transforme un simple manque d'information en preuve de désamour, alors que l'amour ne rend personne télépathe.\n\nTa carte du niveau 1 est complète : ton héritage (d'où vient ton style), la musique (ce que ton ton raconte), tes réflexes de protection (ce que ton corps fait sous pression), tes filtres (comment tu écoutes), et maintenant l'angle mort : ce qui est évident dedans est invisible dehors. La conséquence pratique tient en trois mots, et c'est le pont vers le niveau 2 : dire remplace deviner.",
+        "source": "Source : Gilovich, Savitsky et Medvec, The illusion of transparency (1998)."
+      },
+      "exercices": [
+        {
+          "id": "COM.1.S5.E1",
+          "type": "qcm",
+          "question": "L'illusion de transparence, c'est :",
+          "options": [
+            "Croire que les autres nous mentent",
+            "Croire que nos états internes sont plus visibles qu'ils ne le sont réellement",
+            "Être trop honnête",
+            "Ne rien vouloir cacher"
+          ],
+          "bonneReponse": 1,
+          "feedback": "tu es la seule personne qui vit de l'intérieur ce que tu ressens. Pour tout le monde, y compris «p», il n'y a que ce qui sort : les mots, le ton, les gestes."
+        },
+        {
+          "id": "COM.1.S5.E2",
+          "type": "qcm",
+          "contexte": "Tu as passé la soirée à espérer que «p» remarque que quelque chose ne va pas. «p» a regardé une série avant d'aller se coucher.",
+          "question": "La conclusion la plus juste :",
+          "options": [
+            "«p» s'en fiche de toi",
+            "Ton signal était bien moins visible que tu ne le croyais",
+            "Cette relation est condamnée",
+            "Il faut bouder plus fort la prochaine fois"
+          ],
+          "bonneReponse": 1,
+          "feedback": "de l'intérieur, ta soirée hurlait. De l'extérieur, c'était une soirée calme. Ce n'est ni ta faute ni celle de «p» : c'est l'illusion de transparence. La sortie fiable existe, elle tient en une phrase dite à voix haute."
+        },
+        {
+          "id": "COM.1.S5.E3",
+          "type": "vrai_faux",
+          "affirmation": "Si «p» m'aimait vraiment, «p» devinerait ce que je ressens sans que j'aie besoin de le dire.",
+          "bonneReponse": false,
+          "feedback": "c'est l'un des mythes les plus toxiques du couple. L'amour donne envie de comprendre, il ne donne pas accès à ton monde intérieur. Faire de la divination un test d'amour, c'est fabriquer des échecs en série pour tout le monde."
+        },
+        {
+          "id": "COM.1.S5.E4",
+          "type": "association",
+          "consigne": "Associe chaque découverte du niveau à la question qu'elle t'a apprise à te poser.",
+          "gauche": [
+            "ton héritage",
+            "la musique",
+            "tes réflexes de protection",
+            "tes filtres d'écoute",
+            "l'illusion de transparence"
+          ],
+          "droite": [
+            "\"où ai-je appris à faire ça ?\"",
+            "\"qu'est-ce que mon ton raconte en ce moment ?\"",
+            "\"qui décide là, moi ou ma protection ?\"",
+            "\"est-ce que j'écoute ou est-ce que je prépare ma réponse ?\"",
+            "\"est-ce que je l'ai dit, ou juste pensé très fort ?\""
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3], [4, 4]],
+          "feedback": "5 questions, c'est toute ta carte. Tu n'as encore rien changé à ta communication, et pourtant tu ne l'entendras plus jamais pareil."
+        },
+        {
+          "id": "COM.1.S5.E5",
+          "type": "qcm_multi",
+          "contexte": "La scène complète. Tu rentres ⟨vidée|vidé⟩. «p» demande : \"Un souci ?\" Tu réponds \"non, rien\" en soupirant, puis tu passes la soirée en silence. Trois jours plus tard, en pleine tension, tu lâches : \"De toute façon tu ne t'intéresses jamais à ce que je vis.\"",
+          "question": "Quels éléments de ta carte étaient en jeu ce soir-là ? (plusieurs réponses possibles)",
+          "options": [
+            "Une musique qui contredisait le fond (\"non, rien\" + soupir)",
+            "L'illusion de transparence (croire que ta détresse était visible)",
+            "Le réflexe retrait",
+            "Le filtre comparaison"
+          ],
+          "bonnesReponses": [0, 1, 2],
+          "feedback": "trois pièces de ta carte dans une seule soirée ordinaire, et un reproche qui explose 3 jours plus tard. C'est exactement ce genre d'enchaînement que le programme va démonter, pièce par pièce. Le filtre comparaison, lui, n'y était pas : il concerne l'écoute, pas l'expression."
+        }
+      ],
+      "memo": {
+        "id": "COM.1.F5",
+        "texte": "Ton intention ne voyage pas avec ton message. Ce que tu ressens très fort à l'intérieur peut être invisible à l'extérieur, même pour «p». Dire remplace deviner."
+      },
+      "action": {
+        "declencheur": "aujourd'hui, au moment précis où tu te surprendras à attendre que «p» devine quelque chose : une fatigue, une envie, un besoin.",
+        "action": "dis-le à voix haute, en une phrase simple, sans reproche : \"je suis ⟨crevée|crevé⟩ ce soir, j'aurais besoin d'un coup de main\" ou \"j'aimerais qu'on passe un moment tous les deux ce weekend\". Une seule fois aujourd'hui. Observe ce que ça change par rapport à la version devinette.",
+        "variante": "raconte à «p» l'expérience de l'illusion de transparence et demande : \"il y a un moment récent où tu pensais que c'était évident et où je n'ai rien vu ?\" Écoute la réponse comme ⟨une exploratrice|un explorateur⟩, pas comme ⟨une accusée|un accusé⟩."
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "COM.1.Q1",
+        "type": "qcm",
+        "question": "La communication est avant tout :",
+        "options": [
+          "Un talent inné",
+          "Une compétence qui s'apprend et se pratique",
+          "Une question de compatibilité",
+          "Une affaire de personnalité"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.1.Q2",
+        "type": "qcm",
+        "question": "Nos réflexes de communication viennent principalement :",
+        "options": [
+          "Des modèles observés en grandissant",
+          "De la génétique",
+          "Du hasard",
+          "De notre partenaire"
+        ],
+        "bonneReponse": 0
+      },
+      {
+        "id": "COM.1.Q3",
+        "type": "qcm",
+        "question": "Les deux niveaux présents dans tout message sont :",
+        "options": [
+          "La forme et la grammaire",
+          "Le fond (l'information) et la musique (ce que ton, moment et corps disent du lien)",
+          "Le vrai et le faux",
+          "L'oral et l'écrit"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.1.Q4",
+        "type": "vrai_faux",
+        "affirmation": "Quand un couple se dispute pour une broutille, l'intensité vient généralement de la musique, pas du fond.",
+        "bonneReponse": true
+      },
+      {
+        "id": "COM.1.Q5",
+        "type": "qcm",
+        "question": "La submersion (flooding) décrite par Gottman, c'est :",
+        "options": [
+          "Un excès de larmes",
+          "Un état physiologique où le corps passe en mode défense et où écouter devient quasi impossible",
+          "Une façon de parler trop vite",
+          "Un manque d'amour"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.1.Q6",
+        "type": "qcm",
+        "question": "Lequel de ces comportements n'est pas l'un des 4 réflexes de protection ?",
+        "options": ["L'attaque", "La justification", "La reformulation", "La sur-adaptation"],
+        "bonneReponse": 2
+      },
+      {
+        "id": "COM.1.Q7",
+        "type": "qcm",
+        "question": "Le point commun des 4 filtres d'écoute (solution, jugement, comparaison, minimisation) :",
+        "options": [
+          "Ils sont réservés aux disputes",
+          "L'autre ne se sent pas entendu, même quand l'intention est bonne",
+          "Ils font toujours du bien",
+          "Ils prouvent qu'on n'aime pas l'autre"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.1.Q8",
+        "type": "qcm",
+        "question": "«p» raconte une galère et tu réponds : \"Ah moi il m'est arrivé bien pire, écoute ça.\" Quel filtre vient de parler ?",
+        "options": ["Solution", "Jugement", "Comparaison", "Minimisation"],
+        "bonneReponse": 2
+      },
+      {
+        "id": "COM.1.Q9",
+        "type": "qcm",
+        "question": "L'illusion de transparence (Gilovich et Savitsky), c'est :",
+        "options": [
+          "Croire que nos états internes sont plus visibles qu'ils ne le sont",
+          "Tout dire sans filtre",
+          "Lire dans les pensées de l'autre",
+          "Être honnête en toutes circonstances"
+        ],
+        "bonneReponse": 0
+      },
+      {
+        "id": "COM.1.Q10",
+        "type": "qcm",
+        "question": "\"Si tu m'aimais, tu devinerais.\" La réponse la plus juste à ce mythe :",
+        "options": [
+          "C'est vrai, l'amour rend intuitif",
+          "L'amour ne rend pas télépathe : dire remplace deviner",
+          "Il faut envoyer des signaux plus forts",
+          "Mieux vaut ne rien attendre de personne"
+        ],
+        "bonneReponse": 1
+      }
+    ],
+    "messageValidation": "Niveau 1 validé. Tu as maintenant ta carte : ton héritage, ta musique, tes réflexes, tes filtres et ton angle mort. Au niveau 2, on passe de l'observation à la pratique : écouter pour comprendre, vraiment.",
+    "messageEchec": "Pas encore, et c'est normal : ce niveau pose beaucoup de vocabulaire nouveau. Tes 5 fiches mémo contiennent tout ce qu'il faut. Relis-les tranquillement et retente quand tu veux."
+  },
+  "special": null
+}

@@ -102,6 +102,11 @@ export type SessionMemo = {
   a: string;
   /** Le piège */
   p: string;
+  /**
+   * Format v2 : mémo en texte unique verbatim (contenu markdown).
+   * Si présent, l'affichage utilise ce texte et ignore title/e/a/p.
+   */
+  texte?: string;
 };
 
 export type SessionData = {

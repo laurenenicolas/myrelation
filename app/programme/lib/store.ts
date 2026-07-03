@@ -12,9 +12,24 @@ type SessionProgress = {
 type DimensionProgress = {
   level: number; // niveau atteint (1-10)
   sessionsDone: string[]; // ids des sessions terminées
+  /**
+   * Palier d'entrée dans la dimension, déterminé par le score au test
+   * initial (1, 2, 3, 5, 7 ou 9). Les niveaux antérieurs restent
+   * consultables librement. Défaut : 1.
+   */
+  startLevel?: number;
+  /** Niveaux dont le quiz de validation a été réussi */
+  validatedLevels?: number[];
 };
 
 type WeatherChoice = number | null; // 0..5
+
+/**
+ * Réponse durable à un exercice, indexée par identifiant stable
+ * (ex COM.1.S3.E4). Indispensable pour les auto-positionnements
+ * réutilisés dans les niveaux ultérieurs.
+ */
+export type StoredExerciseAnswer = number | number[] | boolean | string;
 
 /**
  * Données du quiz écrites par le bridge (lib/bridge-to-programme.ts du test).
@@ -77,6 +92,30 @@ interface ProgrammeState {
   // Mémos collectés
   memoFavorites: string[];
   toggleFavorite: (tag: string) => void;
+
+  /* ----- Moteur v2 ----- */
+
+  /** Réponses durables aux exercices, clé = identifiant stable (COM.1.S3.E4…) */
+  exerciseAnswers: Record<string, StoredExerciseAnswer>;
+  setExerciseAnswer: (id: string, value: StoredExerciseAnswer) => void;
+
+  /** Historique de la météo relationnelle (une entrée par saisie, avec date ISO) */
+  meteoHistory: Array<{ date: string; value: number }>;
+  addMeteo: (value: number) => void;
+
+  /** Tentatives de quiz par niveau (clé = id de niveau, ex COM.1) */
+  quizAttempts: Record<string, number>;
+  incrementQuizAttempt: (levelId: string) => void;
+
+  /** Valide un niveau (quiz réussi) : débloque le suivant */
+  markLevelValidated: (dim: DimensionKey, niveau: number) => void;
+
+  /** Palier d'entrée dans une dimension (1, 2, 3, 5, 7 ou 9) */
+  setNiveauDepart: (dim: DimensionKey, niveau: number) => void;
+
+  /** Actions du jour cochées "faite" (clé = id session, ex COM.1.S3) */
+  actionsDone: string[];
+  toggleActionDone: (id: string) => void;
 
   reset: () => void;
 }
@@ -143,6 +182,72 @@ export const useProgrammeStore = create<ProgrammeState>()(
             : [...s.memoFavorites, tag],
         })),
 
+      /* ----- Moteur v2 ----- */
+
+      exerciseAnswers: {},
+      setExerciseAnswer: (id, value) =>
+        set((s) => ({ exerciseAnswers: { ...s.exerciseAnswers, [id]: value } })),
+
+      meteoHistory: [],
+      addMeteo: (value) =>
+        set((s) => ({
+          meteoHistory: [
+            ...s.meteoHistory,
+            { date: new Date().toISOString().slice(0, 10), value },
+          ],
+        })),
+
+      quizAttempts: {},
+      incrementQuizAttempt: (levelId) =>
+        set((s) => ({
+          quizAttempts: {
+            ...s.quizAttempts,
+            [levelId]: (s.quizAttempts[levelId] ?? 0) + 1,
+          },
+        })),
+
+      markLevelValidated: (dim, niveau) =>
+        set((s) => {
+          const cur = s.progress[dim];
+          const validated = cur.validatedLevels ?? [];
+          return {
+            progress: {
+              ...s.progress,
+              [dim]: {
+                ...cur,
+                validatedLevels: validated.includes(niveau)
+                  ? validated
+                  : [...validated, niveau],
+                // débloque le niveau suivant
+                level: Math.max(cur.level, Math.min(10, niveau + 1)),
+              },
+            },
+          };
+        }),
+
+      setNiveauDepart: (dim, niveau) =>
+        set((s) => {
+          const cur = s.progress[dim];
+          return {
+            progress: {
+              ...s.progress,
+              [dim]: {
+                ...cur,
+                startLevel: niveau,
+                level: Math.max(cur.level, niveau),
+              },
+            },
+          };
+        }),
+
+      actionsDone: [],
+      toggleActionDone: (id) =>
+        set((s) => ({
+          actionsDone: s.actionsDone.includes(id)
+            ? s.actionsDone.filter((a) => a !== id)
+            : [...s.actionsDone, id],
+        })),
+
       reset: () =>
         set({
           profile: initialProfile,
@@ -152,6 +257,10 @@ export const useProgrammeStore = create<ProgrammeState>()(
           streakDays: 0,
           weather: null,
           memoFavorites: [],
+          exerciseAnswers: {},
+          meteoHistory: [],
+          quizAttempts: {},
+          actionsDone: [],
         }),
     }),
     { name: 'myrelation_programme_state_v1' },

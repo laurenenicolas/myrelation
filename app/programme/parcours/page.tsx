@@ -132,12 +132,19 @@ export default function ParcoursPage() {
                               </span>
                             </div>
                           </div>
-                          {lvl.sessions?.map((s) => {
+                          {lvl.sessions?.map((s, si) => {
                             const done = sessionsDone.includes(s.id);
+                            // Progression séquentielle : la session n+1 se
+                            // débloque quand la n est terminée. La première
+                            // session du niveau est toujours accessible.
+                            const prev = lvl.sessions?.[si - 1];
+                            const locked =
+                              si > 0 && prev !== undefined && !sessionsDone.includes(prev.id) && !done;
                             return (
                               <button
                                 key={s.id}
                                 type="button"
+                                disabled={locked}
                                 onClick={() =>
                                   router.push(`/programme/session/${meta.key}/${s.id}`)
                                 }
@@ -149,7 +156,8 @@ export default function ParcoursPage() {
                                   padding: '9px 0',
                                   borderTop: '1px solid var(--line)',
                                   background: 'transparent',
-                                  cursor: 'pointer',
+                                  cursor: locked ? 'default' : 'pointer',
+                                  opacity: locked ? 0.45 : 1,
                                   textAlign: 'left',
                                   fontFamily: 'inherit',
                                 }}
@@ -184,7 +192,7 @@ export default function ParcoursPage() {
                                     fontWeight: 500,
                                   }}
                                 >
-                                  {done ? 'rejouer' : 'play'}
+                                  {done ? 'rejouer' : locked ? 'verrouillé' : 'play'}
                                 </span>
                               </button>
                             );
