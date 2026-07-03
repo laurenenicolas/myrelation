@@ -92,6 +92,12 @@ export type ExoAutoPositionnement = ExoBase & {
   feedbacksParOption?: string[];
   /** …OU un feedback commun à toutes les options */
   feedbackCommun?: string;
+  /**
+   * Option "Autre" facultative, pour les questions de ressenti où la
+   * personne peut ne se retrouver dans aucune proposition. Stockée
+   * sous la valeur 'autre'. Sans feedback dédié, feedbackCommun s'applique.
+   */
+  autre?: { label: string; feedback?: string };
   /** Toujours true : la réponse est stockée durablement sous l'id stable */
   stocke: true;
 };

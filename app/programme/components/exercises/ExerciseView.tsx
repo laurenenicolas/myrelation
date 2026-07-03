@@ -548,10 +548,11 @@ function AutoPositionnementView({
   g: GFn;
   onAnswered: (r: ExerciseResult) => void;
 }) {
-  const [pick, setPick] = useState<number | null>(null);
+  // pick : index d'option, ou 'autre' pour l'option facultative "Autre"
+  const [pick, setPick] = useState<number | 'autre' | null>(null);
   const [validated, setValidated] = useState(false);
 
-  function choose(i: number) {
+  function choose(i: number | 'autre') {
     if (validated) return;
     setPick(i);
   }
@@ -562,10 +563,11 @@ function AutoPositionnementView({
     onAnswered({ value: pick });
   }
 
-  const feedback =
-    !validated || pick === null
-      ? undefined
-      : exo.feedbacksParOption?.[pick] ?? exo.feedbackCommun;
+  const feedback = (() => {
+    if (!validated || pick === null) return undefined;
+    if (pick === 'autre') return exo.autre?.feedback ?? exo.feedbackCommun;
+    return exo.feedbacksParOption?.[pick] ?? exo.feedbackCommun;
+  })();
 
   return (
     <div>
@@ -586,6 +588,19 @@ function AutoPositionnementView({
           </button>
         );
       })}
+      {exo.autre && (
+        <button
+          type="button"
+          className={`${styles.opt} ${pick === 'autre' ? styles.pick : ''}`}
+          style={{
+            fontStyle: 'italic',
+            ...(validated && pick !== 'autre' ? { opacity: 0.45 } : {}),
+          }}
+          onClick={() => choose('autre')}
+        >
+          {g(exo.autre.label)}
+        </button>
+      )}
       {!validated && <ValidateButton disabled={pick === null} onClick={validate} />}
       {validated && <Feedback texte={feedback} g={g} />}
     </div>

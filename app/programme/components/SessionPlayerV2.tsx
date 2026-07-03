@@ -124,6 +124,9 @@ export function SessionPlayerV2({
   /** L'étape courante a-t-elle reçu une réponse (active "Continuer") ? */
   const [answered, setAnswered] = useState(false);
 
+  /** Choix météo courant, MODIFIABLE jusqu'au "Continuer" (enregistré alors). */
+  const [meteoPick, setMeteoPick] = useState<number | null>(null);
+
   /* ----- Révision des exercices ratés (mode learn) -----
    * Les exercices répondus faux reviennent en fin de session, rejoués
    * jusqu'à réussite avant le mémo. Les auto-positionnements (pas de
@@ -286,6 +289,9 @@ export function SessionPlayerV2({
           setStep({ kind: 'meteo' });
           return;
         case 'meteo':
+          // On n'enregistre la météo qu'en quittant l'étape : le choix
+          // reste modifiable tant qu'on est dessus.
+          if (meteoPick !== null) addMeteo(meteoPick);
           setStep(
             session.rappels.length > 0 ? { kind: 'rappel', i: 0 } : { kind: 'fiche' },
           );
@@ -470,8 +476,9 @@ export function SessionPlayerV2({
               <p className={styles.qKicker}>Météo relationnelle</p>
               <h2 className={styles.q}>Comment ça va entre vous aujourd&apos;hui ?</h2>
               <MeteoPicker
+                pick={meteoPick}
                 onPick={(i) => {
-                  addMeteo(i);
+                  setMeteoPick(i);
                   setAnswered(true);
                 }}
               />
@@ -780,6 +787,9 @@ function FicheView({
   const hasResume = Boolean(fiche.resume);
   const showFull = !hasResume || expanded;
 
+  // Note : les sources scientifiques (fiche.source) restent dans les
+  // données mais ne sont plus affichées ici — une rubrique dédiée du
+  // site les regroupera. La fiche parle avec la voix de MyLoveLab.
   return (
     <div>
       <p className={styles.qKicker}>Fiche de cours</p>
@@ -788,14 +798,7 @@ function FicheView({
         {!showFull && fiche.resume && (
           <>
             <p style={{ margin: 0 }}>{renderBold(g(fiche.resume))}</p>
-            <button
-              type="button"
-              className={styles.link}
-              style={{ marginTop: 12 }}
-              onClick={() => setExpanded(true)}
-            >
-              En savoir plus
-            </button>
+            <ExpandLink label="En savoir plus" down onClick={() => setExpanded(true)} />
           </>
         )}
         {showFull && (
@@ -806,29 +809,62 @@ function FicheView({
               </p>
             ))}
             {hasResume && (
-              <button
-                type="button"
-                className={styles.link}
-                style={{ marginTop: 12 }}
-                onClick={() => setExpanded(false)}
-              >
-                Réduire
-              </button>
+              <ExpandLink label="Réduire" onClick={() => setExpanded(false)} />
             )}
           </>
         )}
-        <p
-          style={{
-            margin: '14px 0 0',
-            fontSize: 12,
-            fontStyle: 'italic',
-            opacity: 0.75,
-          }}
-        >
-          {g(fiche.source)}
-        </p>
       </div>
     </div>
+  );
+}
+
+/** Lien d'expansion bien visible : rose, souligné, avec chevron. */
+function ExpandLink({
+  label,
+  down = false,
+  onClick,
+}: {
+  label: string;
+  down?: boolean;
+  onClick: () => void;
+}) {
+  return (
+    <button
+      type="button"
+      onClick={onClick}
+      style={{
+        display: 'inline-flex',
+        alignItems: 'center',
+        gap: 6,
+        marginTop: 14,
+        padding: 0,
+        background: 'none',
+        border: 'none',
+        cursor: 'pointer',
+        fontFamily: 'inherit',
+        fontSize: 14,
+        fontWeight: 600,
+        color: '#E63E5C',
+        textDecoration: 'underline',
+        textUnderlineOffset: 3,
+      }}
+    >
+      {label}
+      <svg
+        width="13"
+        height="13"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="2.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        style={{ transform: down ? 'none' : 'rotate(180deg)' }}
+        aria-hidden="true"
+      >
+        <path d="M6 9l6 6 6-6" />
+      </svg>
+    </button>
   );
 }
 
@@ -836,8 +872,13 @@ function FicheView({
  * Météo relationnelle — 5 réponses, jamais bloquante
  * -------------------------------------------------------------------------*/
 
-function MeteoPicker({ onPick }: { onPick: (i: number) => void }) {
-  const [pick, setPick] = useState<number | null>(null);
+function MeteoPicker({
+  pick,
+  onPick,
+}: {
+  pick: number | null;
+  onPick: (i: number) => void;
+}) {
   return (
     <div>
       {METEO_OPTIONS.map((opt, i) => (
@@ -845,17 +886,13 @@ function MeteoPicker({ onPick }: { onPick: (i: number) => void }) {
           key={i}
           type="button"
           className={`${styles.opt} ${pick === i ? styles.pick : ''}`}
-          onClick={() => {
-            if (pick !== null) return;
-            setPick(i);
-            onPick(i);
-          }}
+          onClick={() => onPick(i)}
         >
           {opt}
         </button>
       ))}
       <p className={styles.microNote}>
-        Juste pour toi, jamais bloquant. Tu peux aussi passer.
+        Juste pour toi, jamais bloquant. Tu peux changer d&apos;avis ou passer.
       </p>
     </div>
   );

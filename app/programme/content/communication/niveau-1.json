@@ -21,6 +21,7 @@
             "Je dis ce qu'il faut pour que ça s'arrête"
           ],
           "feedbackCommun": "il n'y a pas de bonne réponse ici. Tu viens de repérer ton point de départ, on y revient en session 3.",
+          "autre": { "label": "Autre chose, je ne me reconnais pas là-dedans" },
           "stocke": true
         },
         {
@@ -34,6 +35,7 @@
             "Rassurer, dédramatiser"
           ],
           "feedbackCommun": "note ta réponse quelque part dans un coin de ta tête, la session 4 va t'étonner.",
+          "autre": { "label": "Autre chose" },
           "stocke": true
         },
         {
@@ -47,12 +49,13 @@
             "\"On parlait de tout, sauf des émotions\""
           ],
           "feedbackCommun": "garde ça en tête, la fiche du jour explique pourquoi cette question compte autant.",
+          "autre": { "label": "Aucune de ces phrases ne me ressemble" },
           "stocke": true
         }
       ],
       "fiche": {
         "titre": "ta façon de communiquer n'est pas toi",
-        "resume": "Tu as appris à communiquer en observant les adultes autour de toi : **on reproduit ce qu'on a vu** (Bandura). Bonne nouvelle : **la communication est une compétence, pas un trait de personnalité**. Gottman a montré que les couples solides font des choses précises et apprenables. Cette semaine, on ne change rien : **on cartographie**.",
+        "resume": "Tu as appris à communiquer bien avant de savoir que tu apprenais : en observant les adultes autour de toi, tu as enregistré un modèle. On hausse le ton ou on se tait, on dit les choses ou on les fait deviner : **on reproduit ce qu'on a vu**. La bonne nouvelle tient en une phrase : **la communication est une compétence, pas un trait de personnalité**. Les couples qui vont bien ne sont pas des gens naturellement doués : ils font des choses précises, observables, et surtout apprenables. Ton style actuel est donc **un point de départ, pas une identité**. Cette semaine, on ne change rien : **on cartographie**.",
         "contenu": "Tu as appris à communiquer bien avant de savoir que tu apprenais quelque chose. En observant les adultes autour de toi, tu as **enregistré un modèle** : on hausse le ton ou on se tait, on dit les choses ou on les fait deviner, on répare ou on fait comme si de rien n'était. La recherche sur l'apprentissage social (Bandura) montre que c'est le mécanisme principal : **on reproduit ce qu'on a vu** fonctionner, ou ce qu'on a vu tout court.\n\nLa bonne nouvelle tient en une phrase : **la communication est une compétence, pas un trait de personnalité**. John Gottman a passé des décennies à observer des couples dans son laboratoire, et son constat central est que les couples qui vont bien ne sont pas des gens \"naturellement doués\" : ils font des choses **précises, observables, et surtout apprenables**. Les travaux de Carol Dweck sur l'état d'esprit vont dans le même sens : croire qu'une capacité peut se développer change concrètement les résultats qu'on obtient.\n\nTon style actuel est donc **un point de départ, pas une identité**. Cette semaine, on ne change rien : **on cartographie**. On regarde ce que tu fais déjà, sans jugement, parce qu'on ne peut pas modifier ce qu'on n'a jamais observé.",
         "source": "Sources : Bandura (apprentissage social), Gottman (observation des couples en laboratoire), Dweck (état d'esprit de développement)."
       },
@@ -103,6 +106,7 @@
             "\"Pardon, pardon, désolé\" pour couper court"
           ],
           "feedbackCommun": "aucune de ces réactions n'est une faute. Ce sont 4 réflexes appris, et le simple fait de savoir lequel est le tien te met déjà en avance sur la plupart des gens. On les décortique en session 3.",
+          "autre": { "label": "Autre chose" },
           "stocke": true
         },
         {
@@ -155,7 +159,7 @@
       ],
       "fiche": {
         "titre": "chaque message a un fond et une musique",
-        "resume": "Tout message a deux niveaux (Watzlawick) : **le fond** (l'information) et **la musique** (ce que le ton, le moment et le corps disent du lien). C'est **à la musique que l'autre répond** : les disputes \"pour rien\" sont des disputes de musique. Et **on ne peut pas ne pas communiquer** : même ton silence émet.",
+        "resume": "Tout message circule sur deux niveaux en même temps : **le fond**, l'information brute, et **la musique**, tout ce que le ton, le moment choisi, le regard et le soupir disent du lien. \"Tu as encore oublié le pain\" : le fond parle de pain, la musique peut dire \"je ne peux pas compter sur toi\". Et c'est **à la musique que l'autre répond** : personne ne se fâche vraiment pour du pain. Autre conséquence : **on ne peut pas ne pas communiquer**. Ton silence, ton \"ça va\" plat, ton téléphone consulté pendant que «p» parle : tout émet. Cette semaine, tu apprends à **entendre les deux pistes séparément**.",
         "contenu": "L'école de Palo Alto (Watzlawick et ses collègues, 1967) a posé une idée devenue fondatrice : tout message circule sur **deux niveaux** en même temps. Le niveau du contenu, c'est l'information brute, **le fond**. Le niveau de la relation, c'est tout ce qui accompagne les mots et qui dit quelque chose du lien : le ton, le moment choisi, le regard, le soupir. Appelons ça **la musique**.\n\n\"Tu as encore oublié le pain.\" Le fond : il manque du pain. La musique possible, selon le ton : \"je ne peux pas compter sur toi\". Et c'est **à la musique que l'autre répond**. C'est pour ça que tant de disputes semblent porter \"sur rien\" : personne ne se fâche vraiment pour du pain. On se fâche pour **ce que le pain a l'air de dire du lien**.\n\nAutre conséquence posée par Watzlawick : **on ne peut pas ne pas communiquer**. Ton silence, ton \"ça va\" plat, ton téléphone consulté pendant que «p» parle : tout émet de la musique, que tu le veuilles ou non. Cette semaine, tu apprends juste à **entendre les deux pistes séparément**. D'abord chez les autres, c'est plus facile. Puis chez toi.",
         "source": "Source : Watzlawick, Beavin et Jackson, Une logique de la communication (1967)."
       },
@@ -265,7 +269,7 @@
       ],
       "fiche": {
         "titre": "quand la tension monte, ton corps décide avant toi",
-        "resume": "Quand la tension dépasse un seuil, ton corps passe en mode défense : c'est **la submersion** (Gottman), et comprendre devient impossible. On retombe alors sur l'un de 4 réflexes appris : **l'attaque, la justification, le retrait ou la sur-adaptation**. Ce sont des protections, pas des défauts : la compétence du jour, c'est **les reconnaître pendant qu'ils se produisent**.",
+        "resume": "Au-delà d'un certain seuil de tension, ton rythme cardiaque s'emballe et ton corps bascule en mode protection : c'est **la submersion**. Le cerveau ne cherche plus à comprendre, **il cherche à se défendre**, et personne n'y échappe. On retombe alors presque toujours sur l'un de 4 réflexes : **l'attaque** (on liste les torts), **la justification** (on plaide sa cause), **le retrait** (on se ferme), ou **la sur-adaptation** (on dit oui pour que ça s'arrête). Aucun n'est mauvais en soi : ce sont des protections apprises. Le problème commence quand un réflexe décide à ta place. La compétence du jour : **le reconnaître pendant qu'il se produit**.",
         "contenu": "Gottman a mesuré ce qui se passe physiologiquement pendant les disputes de couple : au-delà d'un certain seuil de tension, le rythme cardiaque s'emballe et le corps bascule en mode protection. Il appelle cet état **la submersion (flooding)**. Sous submersion, le cerveau ne cherche plus à comprendre : **il cherche à se défendre**. C'est un réflexe de survie, pas un défaut de caractère, et personne n'y échappe.\n\nSous submersion, on retombe presque toujours sur l'un de 4 réflexes de protection. **L'attaque** : on liste les torts de l'autre, on monte le ton. **La justification** : on plaide sa cause point par point, comme au tribunal. **Le retrait** : on se ferme, on répond par monosyllabes, on fuit la pièce ou on se réfugie dans son téléphone. **La sur-adaptation** : on dit \"oui, pardon, tu as raison\" uniquement pour que ça s'arrête.\n\nAucun de ces réflexes n'est mauvais en soi : chacun t'a protégé un jour de quelque chose. Le problème commence quand un réflexe décide à ta place, à chaque fois, sans que tu l'aies choisi. La première compétence, celle de cette session, c'est de **le reconnaître pendant qu'il se produit**. On apprendra quoi en faire plus tard, notamment la pause structurée, au niveau 6 de cette dimension et dans la dimension Gestion des conflits.",
         "source": "Sources : Gottman et Levenson (mesures physiologiques pendant les interactions de couple), Gottman (submersion et comportements de protection)."
       },
@@ -322,6 +326,10 @@
             "le retrait protège de la surcharge : trop d'intensité, le système coupe. Ce n'est pas de l'indifférence, mais c'est souvent ce que «p» y lit. On travaillera ce malentendu précis.",
             "la sur-adaptation protège du conflit lui-même : la paix tout de suite, à n'importe quel prix. Le prix, justement, se paie plus tard, en rancune ou en fatigue. Le voir, c'est le début."
           ],
+          "autre": {
+            "label": "Je ne me reconnais dans aucun des quatre",
+            "feedback": "c'est possible : les réflexes se mélangent souvent, ou changent selon les situations. Continue d'observer cette semaine, le tien finira par se montrer."
+          },
           "stocke": true
         },
         {
@@ -364,7 +372,7 @@
       ],
       "fiche": {
         "titre": "on croit écouter, on prépare surtout sa réponse",
-        "resume": "La plupart du temps, écouter consiste à attendre son tour de parler (Rogers). Quatre filtres s'interposent : **solution, jugement, comparaison, minimisation**. Tous partent d'une bonne intention, tous produisent le même effet : **l'autre ne se sent pas entendu**. L'objectif de la semaine : **identifier ton filtre par défaut**.",
+        "resume": "La plupart du temps, ce qu'on appelle écouter consiste à **attendre son tour de parler** : pendant que l'autre s'exprime, un filtre prépare déjà notre réponse. Les 4 plus courants : **le filtre solution** (\"tu n'as qu'à...\"), **le filtre jugement** (\"il ne faut pas t'étonner\"), **le filtre comparaison** (\"moi, il m'est arrivé pire\") et **le filtre minimisation** (\"c'est pas si grave\"). Le piège : ils partent presque toujours d'une bonne intention, et produisent tous le même effet : **l'autre ne se sent pas entendu**. L'objectif de la semaine, modeste et puissant : **identifier ton filtre par défaut**, celui qui sort tout seul.",
         "contenu": "Carl Rogers, le psychologue qui a formalisé l'écoute active avec Richard Farson, partait d'un constat simple : la plupart du temps, ce qu'on appelle écouter consiste à **attendre son tour de parler**. Pendant que l'autre s'exprime, un filtre transforme déjà son message en matière première pour notre réponse.\n\nLes 4 filtres les plus courants. **Le filtre solution** : on coupe pour régler le problème (\"tu n'as qu'à lui dire que...\"). **Le filtre jugement** : on évalue (\"aussi, tu acceptes tout, il ne faut pas t'étonner\"). **Le filtre comparaison** : on ramène à soi (\"ah moi, il m'est arrivé pire\"). **Le filtre minimisation** : on éteint (\"ce n'est pas si grave, ça ira mieux demain\").\n\nLe piège, c'est que ces 4 filtres partent presque toujours d'une bonne intention : aider vite, protéger, créer du lien, rassurer. Mais ils produisent le même effet : la personne **ne se sent pas entendue**, parce que son vécu a été remplacé par autre chose avant même d'avoir existé entre vous. Parfois «p» veut vraiment une solution, et on verra au niveau 2 comment le savoir au lieu de le deviner. Cette semaine, l'objectif est plus modeste et plus puissant : **identifier ton filtre par défaut**, celui qui sort tout seul.",
         "source": "Source : Rogers et Farson, Active Listening (1957)."
       },
@@ -422,6 +430,10 @@
             "le filtre comparaison vient de l'envie de créer du lien : \"moi aussi\" veut dire \"tu n'es pas ⟨seule|seul⟩\". Dit trop tôt, il vole la scène. Le timing sera la clé.",
             "le filtre minimisation vient de l'inconfort face aux émotions : on éteint le feu chez l'autre pour ne pas le sentir chez soi. Le voir, c'est déjà en sortir."
           ],
+          "autre": {
+            "label": "Je ne me reconnais dans aucun des quatre",
+            "feedback": "peut-être que ton filtre varie selon les moments, ou que tu écoutes déjà sans filtrer. Observe-toi cette semaine : le but est juste de le prendre sur le fait s'il existe."
+          },
           "stocke": true
         },
         {
@@ -470,7 +482,7 @@
       ],
       "fiche": {
         "titre": "ton intention ne voyage pas avec ton message",
-        "resume": "Tu surestimes à quel point ce que tu ressens est visible : c'est **l'illusion de transparence** (Gilovich). Ton \"ça va\" fatigué te semble crier, «p» entend \"ça va\". Et \"tu aurais dû le voir\" empoisonne, alors que l'amour **ne rend personne télépathe**. La sortie tient en trois mots : **dire remplace deviner**.",
+        "resume": "Tu sais exactement ce que tu ressens, alors tu supposes que ça se voit. C'est un biais bien connu : **l'illusion de transparence**. Nous nous croyons en verre, **nous sommes opaques**. En couple, ça fabrique un malentendu en boucle : ton \"ça va\" fatigué te semble crier \"j'ai besoin d'aide\", et «p» entend \"ça va\". Puis vient la phrase qui empoisonne : \"tu aurais dû le voir\", alors que l'amour **ne rend personne télépathe**. Ta carte est complète : ton héritage, ta musique, tes réflexes, tes filtres, et maintenant l'angle mort. La conséquence tient en trois mots : **dire remplace deviner**.",
         "contenu": "Tu sais exactement ce que tu ressens. Alors tu supposes, sans même y penser, que ça se voit et que ça s'entend. La recherche a donné un nom à ce biais : **l'illusion de transparence**. Dans les études de Gilovich, Savitsky et Medvec (1998), les gens surestiment systématiquement à quel point leurs états internes, stress, agacement, attentes, sont perceptibles par les autres. Nous nous croyons en verre. **Nous sommes opaques**.\n\nEn couple, ce biais fabrique un malentendu en boucle : ton \"ça va\" fatigué te semble crier \"j'ai besoin d'aide\", et «p» entend \"ça va\". Ta soirée silencieuse te paraît limpide, et «p» y voit une soirée silencieuse. Puis vient la phrase qui empoisonne : \"tu aurais dû le voir\". Elle transforme un simple manque d'information en preuve de désamour, alors que l'amour **ne rend personne télépathe**.\n\nTa carte du niveau 1 est complète : ton héritage (d'où vient ton style), la musique (ce que ton ton raconte), tes réflexes de protection (ce que ton corps fait sous pression), tes filtres (comment tu écoutes), et maintenant l'angle mort : **ce qui est évident dedans est invisible dehors**. La conséquence pratique tient en trois mots, et c'est le pont vers le niveau 2 : **dire remplace deviner**.",
         "source": "Source : Gilovich, Savitsky et Medvec, The illusion of transparency (1998)."
       },
