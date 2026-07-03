@@ -1,0 +1,713 @@
+{
+  "id": "COM.9",
+  "dimension": "communication",
+  "niveau": 9,
+  "titre": "communiquer sous tension",
+  "phase": "co-creer",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "les désaccords qui ne se résolvent jamais",
+      "rappels": [
+        {
+          "id": "COM.9.S1.R1",
+          "type": "qcm",
+          "question": "La double lecture, c'est :",
+          "options": [
+            "Relire ses messages avant d'envoyer",
+            "Entendre le contenu et le message dessous (la musique plus le besoin), en hypothèse à vérifier",
+            "Interpréter chaque phrase de «p»",
+            "Lire entre les lignes des contrats"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.9.S1.R2",
+          "type": "qcm",
+          "question": "D'après Sue Johnson, la colère est le plus souvent :",
+          "options": [
+            "L'émotion la plus profonde",
+            "Une émotion secondaire : le garde du corps d'une émotion plus tendre",
+            "Un trait de caractère",
+            "Une décision consciente"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.9.S1.R3",
+          "type": "qcm",
+          "question": "Le moment où la méta-communication ne fonctionne pas :",
+          "options": [
+            "Le matin",
+            "En pleine submersion : le kit du niveau 6 passe d'abord",
+            "Pendant les repas",
+            "Le weekend"
+          ],
+          "bonneReponse": 1
+        }
+      ],
+      "fiche": {
+        "titre": "69 %, le chiffre qui libère",
+        "resume": "Promesse tenue : voici l'étude. En suivant des couples sur des années, il a été établi que **69 % des conflits de couple sont perpétuels** : ils ne viennent pas d'un malentendu à dissiper, mais de **différences durables de personnalité et de besoins**. La conséquence est vertigineuse, puis libératrice : **choisir un partenaire, c'est choisir un jeu particulier de désaccords insolubles**. Avec quelqu'un d'autre, tu n'aurais pas moins de désaccords perpétuels, tu en aurais d'autres. La différence entre couples heureux et malheureux n'est donc pas le nombre de sujets insolubles, c'est **la manière d'en parler** : les couples solides dialoguent avec leurs perpétuels, comme avec un vieux colocataire dont on connaît les manies ; les couples en détresse s'enlisent. Et sur ces sujets-là, **gagner n'a jamais voulu dire conclure**.",
+        "contenu": "Promesse tenue : voici l'étude. En suivant des couples sur des années, Gottman a établi que **69 % des conflits de couple sont perpétuels**. Ils ne viennent pas d'un malentendu à dissiper, mais de **différences durables de personnalité et de besoins** : ton rapport à l'ordre, au temps, à la solitude, à l'argent, à la famille, face au sien.\n\nLa conséquence est vertigineuse, puis libératrice : **choisir un partenaire, c'est choisir un jeu particulier de désaccords insolubles**. Avec quelqu'un d'autre, tu n'aurais pas moins de désaccords perpétuels. Tu en aurais d'autres.\n\nLa différence entre couples heureux et malheureux n'est donc pas le nombre de sujets insolubles, c'est **la manière d'en parler**. Les couples solides **dialoguent** avec leurs perpétuels : le sujet revient, on le reconnaît, on en parle avec une tendresse un peu amusée, comme d'un vieux colocataire dont on connaît les manies. Les couples en détresse **s'enlisent** : chaque retour du sujet creuse la tranchée un peu plus profond.\n\nCe niveau t'apprend l'art de la conversation en zone sensible : **dialoguer avec l'insoluble sans y laisser le lien**. Et il commence par redéfinir la victoire : sur ces sujets-là, **gagner n'a jamais voulu dire conclure**.",
+        "source": "Source : Gottman (Les couples heureux ont leurs secrets, l'étude des problèmes perpétuels)."
+      },
+      "exercices": [
+        {
+          "id": "COM.9.S1.E1",
+          "type": "qcm",
+          "question": "D'après Gottman, la part des conflits de couple qui sont perpétuels (insolubles par nature) :",
+          "options": ["Environ 10 %", "Environ 30 %", "69 %", "100 %"],
+          "bonneReponse": 2,
+          "feedback": "plus des deux tiers. Ce chiffre change tout : si la majorité des désaccords sont insolubles chez tout le monde, alors avoir des désaccords insolubles ne dit rien de la santé de ton couple. Ce qui en dit long, c'est la façon d'en parler."
+        },
+        {
+          "id": "COM.9.S1.E2",
+          "type": "vrai_faux",
+          "affirmation": "Un couple sain finit par résoudre tous ses grands désaccords.",
+          "bonneReponse": false,
+          "feedback": "c'est le mythe qui fabrique le plus de désespoir inutile. Choisir un partenaire, c'est choisir un jeu de désaccords perpétuels : avec quelqu'un d'autre, tu en aurais d'autres, pas moins. Les couples heureux ne les résolvent pas, ils dialoguent avec."
+        },
+        {
+          "id": "COM.9.S1.E3",
+          "type": "tri",
+          "consigne": "Classe chaque sujet : problème soluble ou perpétuel probable.",
+          "categories": ["soluble", "perpétuel probable"],
+          "items": [
+            { "texte": "Qui appelle le plombier cette semaine", "categorie": 0 },
+            {
+              "texte": "Ton besoin de sortir face au besoin de cocooner de «p»",
+              "categorie": 1
+            },
+            { "texte": "Le choix du restaurant de samedi", "categorie": 0 },
+            { "texte": "Dépensier face à fourmi", "categorie": 1 },
+            { "texte": "L'heure du dîner de ce soir", "categorie": 0 },
+            { "texte": "Ton seuil de désordre face au sien", "categorie": 1 }
+          ],
+          "feedback": "le test tient en une question : est-ce une décision à prendre, ou une différence entre deux personnes ? Les décisions se tranchent. Les différences se dialoguent, parfois pour la vie, et c'est très bien comme ça."
+        },
+        {
+          "id": "COM.9.S1.E4",
+          "type": "qcm",
+          "contexte": "Samedi soir, quarantième édition du grand classique : tu veux sortir, «p» veut cocooner.",
+          "question": "La lecture experte :",
+          "options": [
+            "Ce soir, on tranche une bonne fois pour toutes",
+            "Reconnaître un perpétuel : rien à résoudre ce soir, une différence à gérer avec tendresse (on négocie ce samedi-ci, en souriant du classique)",
+            "Céder sans rien dire et ajouter au stock",
+            "Y voir la preuve que vous n'êtes pas faits l'un pour l'autre"
+          ],
+          "bonneReponse": 1,
+          "feedback": "\"une bonne fois pour toutes\" est la phrase préférée de l'enlisement : elle promet une fin qui n'existe pas et transforme la soirée en tribunal. Et d confond différence et incompatibilité : si les différences condamnaient les couples, avec 69 % de conflits perpétuels, il n'y aurait plus de couples du tout."
+        },
+        {
+          "id": "COM.9.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Ton grand classique, le désaccord perpétuel n°1 de votre couple :",
+          "options": [
+            "L'ordre et le désordre",
+            "Sortir et cocooner (le rythme social)",
+            "Dépenser et économiser",
+            "Le temps famille (fréquence, place de chacune des familles)"
+          ],
+          "feedbacksParOption": [
+            "le classique des classiques, présent dans une immense partie des couples. Garde-le en tête : il traverse tout le niveau, et la session 5 lui donne un rendez-vous important.",
+            "un perpétuel de tempérament, ni tort ni raison des deux côtés. Note-le : il t'accompagne toute la semaine, jusqu'à la session 5.",
+            "derrière l'argent, il y a presque toujours des valeurs et une histoire. Retiens-le : la session 5 va justement t'apprendre à interroger ce qu'il représente.",
+            "un perpétuel qui touche à la loyauté et aux racines, donc sensible et parfaitement normal. Garde-le : rendez-vous en session 5."
+          ],
+          "autre": {
+            "label": "Un autre sujet, ou plusieurs à égalité",
+            "feedback": "les grands classiques ne rentrent pas tous dans quatre cases : le tien compte autant. Choisis celui qui revient le plus souvent et garde-le en tête : il traverse tout le niveau, et la session 5 lui donne un rendez-vous important."
+          },
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "COM.9.F1",
+        "texte": "69 % des conflits de couple sont perpétuels : choisir un partenaire, c'est choisir ses désaccords insolubles. On ne les résout pas, on apprend à dialoguer avec. Sur ces sujets, gagner n'a jamais voulu dire conclure."
+      },
+      "action": {
+        "declencheur": "ce soir, 3 minutes au calme, de quoi noter.",
+        "action": "écris ton grand classique en une phrase, puis sa date de naissance approximative : depuis quand ce sujet existe-t-il chez vous ? Réaliser qu'il a des mois ou des années, et que le couple est toujours là, change déjà son statut : ce n'est pas une bombe, c'est un colocataire.",
+        "variante": "comparez vos grands classiques et leur ancienneté, et levez un verre au plus vieux. Un désaccord qu'on peut dater ensemble est déjà un désaccord qu'on regarde côte à côte."
+      }
+    },
+    {
+      "numero": 2,
+      "titre": "sortir de l'enlisement",
+      "rappels": [
+        {
+          "id": "COM.9.S2.R1",
+          "type": "qcm",
+          "question": "D'après Gottman, les conflits perpétuels représentent :",
+          "options": [
+            "Une minorité des conflits d'un couple",
+            "69 % des conflits, et ils viennent de différences durables, pas de malentendus",
+            "Un signe de couple en danger",
+            "Un problème réservé aux couples récents"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.9.S2.R2",
+          "type": "vrai_faux",
+          "affirmation": "Avec un autre partenaire, je n'aurais pas de désaccords perpétuels.",
+          "bonneReponse": false,
+          "feedback": "tu en aurais d'autres. Le jeu de désaccords change avec la personne, sa présence ne change pas."
+        }
+      ],
+      "fiche": {
+        "titre": "arrêter de convaincre, le premier pas qui rapproche",
+        "resume": "**L'enlisement**, c'est le moment où un perpétuel se fige : les conversations n'avancent plus d'un millimètre, les positions durcissent à chaque tour, l'humour a déserté, chacun se sent rejeté. Signe personnel qui ne trompe pas : **ta phrase-code du niveau 8 sort en rafale** précisément sur ces sujets-là. Le carburant de l'enlisement, parfaitement contre-intuitif : **la persuasion**. Tant que chacun essaie de convaincre, chaque conversation est un tribunal de plus, et le meilleur argument du monde ne fait que creuser. Le premier pas n'est donc pas un argument plus fort : c'est **arrêter d'argumenter**, remplacer \"comment je le fais changer d'avis\" par **\"qu'est-ce que je n'ai pas encore compris\"**. Garde-fou capital : **comprendre n'est pas céder**. Tu peux comprendre à 100 % et rester en désaccord à 100 %, et c'est exactement là que le dialogue redevient possible.",
+        "contenu": "Gottman appelle **enlisement** (gridlock) le moment où un perpétuel se fige. Les signes : les conversations n'avancent plus d'un millimètre, les positions durcissent à chaque tour, l'humour a déserté le sujet, chacun se sent rejeté, et on commence à parler du désaccord comme d'un défaut de l'autre. Signe personnel qui ne trompe pas : **ta phrase-code du niveau 8 sort en rafale** précisément sur ces sujets-là.\n\nEt voici le carburant de l'enlisement, parfaitement contre-intuitif : **la persuasion**. Tant que chacun essaie de convaincre, chaque conversation est un tribunal de plus, et perdre le procès n'est au programme de personne, ni au tien ni à celui de «p». **Le meilleur argument du monde ne fait que creuser.**\n\nLe premier pas hors de l'enlisement n'est donc pas un argument plus fort : c'est **arrêter d'argumenter**. Remplacer \"comment je le fais changer d'avis\" par **\"qu'est-ce que je n'ai pas encore compris\"**. Une conversation entière dont le seul objectif est de comprendre pourquoi ça compte pour «p», avec ta boucle du niveau 2 et ton décodeur du niveau 8, sans plaider ensuite.\n\nGarde-fou capital, et tu le connais depuis longtemps : **comprendre n'est pas céder, valider n'est pas donner raison**. Tu peux comprendre à 100 % et rester en désaccord à 100 %. C'est même exactement là que le dialogue redevient possible.",
+        "source": "Source : Gottman (l'enlisement)."
+      },
+      "exercices": [
+        {
+          "id": "COM.9.S2.E1",
+          "type": "qcm",
+          "question": "Les signes de l'enlisement sur un sujet perpétuel :",
+          "options": [
+            "On en parle avec humour et le sujet avance doucement",
+            "Zéro mouvement, positions de plus en plus extrêmes, humour disparu, chacun se sent rejeté",
+            "On évite le sujet une semaine sur deux",
+            "On en parle uniquement à l'état des lieux"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le perpétuel en dialogue et le perpétuel enlisé portent sur le même sujet : c'est la température autour qui les distingue. L'enlisement se reconnaît à ce que le désaccord est devenu un procès du caractère de l'autre."
+        },
+        {
+          "id": "COM.9.S2.E2",
+          "type": "qcm",
+          "question": "Le carburant principal de l'enlisement :",
+          "options": [
+            "Le manque de temps",
+            "La persuasion : tant que chacun essaie de convaincre, chaque conversation est un tribunal de plus",
+            "La différence d'âge",
+            "Le manque d'arguments"
+          ],
+          "bonneReponse": 1,
+          "feedback": "c'est l'idée contre-intuitive du niveau : le problème n'est pas que vos arguments sont mauvais, c'est qu'il y a des arguments. Sur un perpétuel, la persuasion creuse, la compréhension ouvre."
+        },
+        {
+          "id": "COM.9.S2.E3",
+          "type": "vrai_faux",
+          "affirmation": "Chercher à vraiment comprendre la position de «p», c'est commencer à céder.",
+          "bonneReponse": false,
+          "feedback": "comprendre et céder sont deux gestes indépendants, comme valider et donner raison au niveau 2. Tu peux comprendre à 100 % et rester en désaccord à 100 % : c'est la combinaison qui débloque, parce qu'elle enlève à «p» toute raison de s'armer."
+        },
+        {
+          "id": "COM.9.S2.E4",
+          "type": "qcm",
+          "contexte": "«p» tient à sa soirée en solo du jeudi. Toi, ça te pince à chaque fois, et votre dernière conversation là-dessus a fini en plaidoiries croisées.",
+          "question": "Ce soir, l'approche de sortie d'enlisement :",
+          "options": [
+            "Un nouvel argumentaire, mieux structuré, en 5 points",
+            "Une conversation entière avec un seul objectif : comprendre. \"Qu'est-ce que cette soirée t'apporte que rien d'autre ne t'apporte ?\" Boucle, décodeur, zéro plaidoirie ce soir.",
+            "Supprimer tes propres sorties pour rétablir l'équilibre",
+            "Ne rien dire et bouder chaque jeudi"
+          ],
+          "bonneReponse": 1,
+          "feedback": "b n'est pas une capitulation, c'est une première : la première conversation sur ce sujet où «p» n'aura pas besoin d'armure, donc la première où tu entendras autre chose que de la défense. Ton point de vue aura son tour, et il sera mieux écouté qu'il ne l'a jamais été. a relance le tribunal avec un meilleur avocat : même verdict."
+        },
+        {
+          "id": "COM.9.S2.E5",
+          "type": "association",
+          "consigne": "Traduis chaque réplique de persuasion en question de compréhension.",
+          "gauche": [
+            "\"Tu exagères, une soirée par semaine c'est énorme.\"",
+            "\"Tous les couples passent leurs jeudis ensemble.\"",
+            "\"Si tu m'aimais, tu voudrais être avec moi.\"",
+            "\"Bon, dernier essai pour te convaincre.\""
+          ],
+          "droite": [
+            "\"Qu'est-ce que ce moment t'apporte, exactement ?\"",
+            "\"C'est quoi l'histoire de ce besoin, chez toi ?\"",
+            "\"Et nos soirées à deux, tu les vis comment, toi ?\"",
+            "\"Qu'est-ce que je n'ai pas encore compris ?\""
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "même sujet, autre carburant. Et regarde la troisième persuasion de près : \"si tu m'aimais\" est le mythe de la télépathie du niveau 1, revenu en costume de chantage doux. Il n'a pas pris une ride, et il ne marche toujours pas."
+        }
+      ],
+      "memo": {
+        "id": "COM.9.F2",
+        "texte": "L'enlisement se nourrit de persuasion. Premier pas pour se rapprocher : arrêter de convaincre, chercher à comprendre pourquoi ça compte. Comprendre à 100 % et rester en désaccord à 100 % : c'est permis, et c'est ça qui débloque."
+      },
+      "action": {
+        "declencheur": "le prochain passage de ton grand classique, ou de n'importe quel sujet sensible, aujourd'hui ou cette semaine.",
+        "action": "remplace une seule réplique de persuasion par une seule question de compréhension (\"qu'est-ce qui compte le plus pour toi là-dedans ?\"), puis écoute la réponse avec la boucle, sans plaider derrière. Une seule. Observe ce que ça change à la température.",
+        "variante": "proposez-vous l'échange complet : 10 minutes où chacun, à tour de rôle, ne fait que comprendre la position de l'autre. Zéro plaidoirie, zéro négociation ce soir-là. La négociation viendra une autre fois, et elle sera dix fois plus facile."
+      }
+    },
+    {
+      "numero": 3,
+      "titre": "la conversation sensible en trois temps",
+      "rappels": [
+        {
+          "id": "COM.9.S3.R1",
+          "type": "qcm",
+          "question": "Le carburant de l'enlisement :",
+          "options": ["Le silence", "La persuasion", "L'humour", "Les pauses"],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.9.S3.R2",
+          "type": "vrai_faux",
+          "affirmation": "Comprendre à 100 % la position de «p» oblige à céder au moins un peu.",
+          "bonneReponse": false,
+          "feedback": "comprendre et céder sont indépendants. C'est justement ce découplage qui permet à «p» de baisser l'armure."
+        }
+      ],
+      "fiche": {
+        "titre": "l'avant, le pendant, l'après",
+        "resume": "Une conversation en zone sensible se gagne sur trois temps, et le troisième est celui que tout le monde oublie. **L'avant** : le moment (pas d'embuscade, rendez-vous demandé), l'intention annoncée, un seul sujet, **ta première phrase écrite**, et le kit du niveau 6 à portée. **Le pendant** : démarrage doux, message je, décodeur en service, et validation du besoin **sans \"mais\"**. **L'après** : deux questions de débrief, **\"on est plus proches ou plus loin qu'avant cette conversation ?\"** et **\"qu'est-ce que j'ai compris que je ne comprenais pas ?\"**. Parce que voici la redéfinition experte de la victoire : sur un sujet perpétuel, **une conversation réussie ne conclut rien**. Elle se termine avec plus de compréhension qu'avant, et un lien intact. C'est tout, et c'est immense. Et si ça dérape : pause, retour, re-pause si besoin, **le protocole ne prend pas de vacances en zone rouge**.",
+        "contenu": "Une conversation en zone sensible se gagne sur trois temps, et le troisième est celui que tout le monde oublie.\n\n**L'avant** : le moment (tes règles du niveau 5 : pas d'embuscade, rendez-vous demandé), l'intention annoncée, un seul sujet, et **ta première phrase écrite**. Le kit du niveau 6 à portée : mot code, heure de retour par défaut. Se préparer n'est pas dramatiser : c'est offrir au sujet les conditions qu'il mérite.\n\n**Le pendant** : démarrage doux, message je, et ton décodeur en service : derrière la position de «p», cherche le besoin, **valide-le sans \"mais\"**. Et surveille ta propre bouche : c'est sur ces sujets que ta phrase-code adore sortir.\n\n**L'après** : deux questions de débrief, à chaud ou le lendemain. **\"On est plus proches ou plus loin qu'avant cette conversation ?\"** et **\"qu'est-ce que j'ai compris que je ne comprenais pas ?\"**\n\nParce que voici la redéfinition experte de la victoire : sur un sujet perpétuel, **une conversation réussie ne conclut rien**. Elle se termine avec **plus de compréhension qu'avant, et un lien intact**. C'est tout, et c'est immense. La conclusion viendra peut-être dans dix conversations, peut-être jamais : les deux sont des issues honorables. Viser la conclusion en une soirée, c'est convoquer le tribunal. Et si ça dérape malgré tout : pause, retour, re-pause si besoin. **Le protocole ne prend pas de vacances en zone rouge, au contraire.**",
+        "source": "Source : Gottman, synthèse des niveaux 5, 6 et 8."
+      },
+      "exercices": [
+        {
+          "id": "COM.9.S3.E1",
+          "type": "qcm",
+          "question": "Les trois temps d'une conversation sensible :",
+          "options": [
+            "L'attaque, la défense, la contre-attaque",
+            "L'avant (moment, intention, un sujet, première phrase, kit à portée), le pendant (doux, je, décodeur, validation), l'après (le débrief en deux questions)",
+            "Le matin, le midi, le soir",
+            "L'ouverture, le débat, le verdict"
+          ],
+          "bonneReponse": 1,
+          "feedback": "l'après est le temps que tout le monde saute, et c'est lui qui transforme une conversation en progrès : sans débrief, même une bonne conversation s'évapore."
+        },
+        {
+          "id": "COM.9.S3.E2",
+          "type": "qcm",
+          "question": "Sur un sujet perpétuel, une conversation réussie :",
+          "options": [
+            "Se termine par une décision définitive",
+            "Se termine avec plus de compréhension qu'avant et un lien intact, conclusion ou pas",
+            "Se termine par des excuses mutuelles",
+            "Dure au moins une heure"
+          ],
+          "bonneReponse": 1,
+          "feedback": "c'est la redéfinition qui change tout, y compris ta relation à ce programme : sur l'insoluble, l'outil ne \"règle\" pas le sujet, il protège le lien pendant qu'on en parle. Les sujets perpétuels avancent en couches, jamais en verdicts."
+        },
+        {
+          "id": "COM.9.S3.E3",
+          "type": "qcm",
+          "contexte": "Tu veux ouvrir le sujet sensible de l'épargne : vous ne mettez rien de côté et ça t'angoisse, alors que pour «p», profiter du présent est vital.",
+          "question": "La meilleure préparation :",
+          "options": [
+            "L'attraper au moment où le relevé de compte arrive, preuve en main",
+            "Rendez-vous demandé, intention annoncée (\"pas un procès, une inquiétude que je veux partager\"), une première phrase écrite, le kit à portée",
+            "Un tableau de chiffres envoyé par mail, c'est factuel au moins",
+            "Attendre le prochain achat de «p» pour avoir un exemple tout frais"
+          ],
+          "bonneReponse": 1,
+          "feedback": "a et d sont des embuscades avec pièces à conviction : tribunal garanti dès la première seconde. c délègue la musique à un tableur, et un tableur n'a aucune musique, c'est-à-dire la pire de toutes. L'argent est rarement un sujet de chiffres : c'est un sujet de valeurs, et les valeurs se parlent en rendez-vous."
+        },
+        {
+          "id": "COM.9.S3.E4",
+          "type": "qcm_multi",
+          "contexte": "En pleine conversation épargne, «p» se tend : \"De toute façon, pour toi je suis irresponsable, c'est ça ?\"",
+          "question": "Deux réponses valables se cachent dans la liste. Lesquelles ?",
+          "options": [
+            "\"Je comprends que ma façon d'ouvrir le sujet ait pu sonner comme ça. Ce n'est pas ce que je pense : j'ai peur pour nous, pas contre toi.\"",
+            "\"J'ai l'impression que tu entends un procès. Ce que j'aimerais que tu entendes, c'est mon inquiétude. On la refait ?\"",
+            "\"Si tu le prends comme ça, on arrête là.\"",
+            "Sortir les relevés pour prouver que ta position est sérieuse"
+          ],
+          "bonnesReponses": [0, 1],
+          "feedback": "deux portes, une même clé : le lien d'abord, le dossier ensuite. a valide et réaffirme le camp (\"pour nous, pas contre toi\"), b décode à voix haute et offre un take 2. c est une dérobade punitive, et d répond au contenu alors que la question était de musique : le niveau 1 te salue bien."
+        },
+        {
+          "id": "COM.9.S3.E5",
+          "type": "vrai_faux",
+          "affirmation": "Si la conversation sensible se termine sans décision, elle a échoué.",
+          "bonneReponse": false,
+          "feedback": "réponds plutôt aux deux questions du débrief : plus proches ou plus loin ? Compris quelque chose de neuf ? Deux oui, et cette conversation est une réussite complète, décision ou pas. L'insoluble avance en couches."
+        }
+      ],
+      "memo": {
+        "id": "COM.9.F3",
+        "texte": "Avant : moment, intention, un sujet, première phrase, kit à portée. Pendant : doux, je, décodeur, validation. Après : \"plus proches ou plus loin ?\" et \"qu'est-ce que j'ai compris ?\". Réussir, c'est comprendre plus et garder le lien, pas conclure."
+      },
+      "action": {
+        "declencheur": "la conversation sensible de ta semaine, celle que tu repousses ou celle qui s'impose.",
+        "action": "mène-la en trois temps. Avant : rendez-vous, intention, première phrase écrite, kit à portée. Pendant : un seul sujet. Après : les deux questions de débrief, à chaud ou le lendemain. Si le bon véhicule est votre état des lieux, inscris-la comme point unique de dimanche : c'est exactement à ça qu'il sert.",
+        "variante": "pendant toute semaine où un sujet sensible est ouvert, remettez en service le débrief anti-stress du soir (niveau 7). C'est le sas qui empêche le sujet de coloniser toute la relation : il vous garde alliés sur tout le reste pendant que le dossier suit son cours.",
+        "varianteLabel": "Variante à deux (réactivation)"
+      }
+    },
+    {
+      "numero": 4,
+      "titre": "la tendresse en zone rouge",
+      "rappels": [
+        {
+          "id": "COM.9.S4.R1",
+          "type": "qcm",
+          "question": "Sur un sujet perpétuel, une conversation réussie se reconnaît à :",
+          "options": [
+            "La décision finale obtenue",
+            "Plus de compréhension qu'avant et un lien intact",
+            "L'absence totale de tension",
+            "Sa brièveté"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.9.S4.R2",
+          "type": "qcm",
+          "question": "Le temps de la conversation sensible que tout le monde oublie :",
+          "options": [
+            "L'avant",
+            "Le pendant",
+            "L'après : les deux questions de débrief",
+            "Aucun, tout le monde fait les trois"
+          ],
+          "bonneReponse": 2
+        }
+      ],
+      "fiche": {
+        "titre": "le sourire au milieu du désaccord",
+        "resume": "Ce qui distingue le dialogue de l'enlisement ne se voit pas dans les arguments : ça se voit dans **les à-côtés**. Les couples solides parlent de leurs perpétuels avec des touches d'humour et d'affection : un sourire en coin, une main posée, la private joke. **Rire ensemble de votre désaccord est l'un des signes les plus fiables d'un couple en bonne santé**, et la frontière reste celle du niveau 4 : rire avec «p» du sujet répare, rire de «p» est un cavalier. Deuxième outil : **l'externalisation**. Donnez un nom à votre grand classique (\"le Dossier Dimanche\") : un problème nommé devient un personnage extérieur au couple, **ce n'est plus toi contre «p», c'est vous deux face à lui**. \"Tu recommences\" accuse, \"tiens, revoilà notre grand classique\" rassemble. Garde-fou : **nommer n'est pas minimiser**, c'est sa place qui change, pas son poids.",
+        "contenu": "Dans les enregistrements de Gottman, ce qui distingue le dialogue de l'enlisement ne se voit pas dans les arguments : ça se voit dans **les à-côtés**. Les couples solides parlent de leurs perpétuels avec des touches d'humour et d'affection : un sourire en coin, une main posée, la private joke du niveau 6, un \"on est d'accord qu'on n'est pas d'accord, comme d'habitude\" plein de tendresse. **Rire ensemble de votre désaccord n'est pas de l'évitement tant que le sujet reste ouvrable : c'est l'un des signes les plus fiables d'un couple en bonne santé.** La frontière, tu la connais depuis le niveau 4 : rire avec «p» du sujet répare, rire de «p» est un cavalier.\n\nDeuxième outil, hérité de la thérapie narrative (Michael White) : **l'externalisation**. Donnez un nom à votre grand classique. \"Le match ville-campagne.\" \"Le dossier dimanche.\" Un problème nommé devient **un personnage extérieur au couple** : ce n'est plus toi contre «p», c'est **vous deux face à lui**. Écoute la grammaire changer : \"tu recommences\" accuse, \"tiens, revoilà notre grand classique\" rassemble. Le sujet n'a pas bougé, la géométrie si.\n\nGarde-fou : **nommer n'est pas minimiser**. Le personnage a le droit d'être grave et sérieux. **C'est sa place qui change, pas son poids** : il sort de l'identité de «p» et de la tienne, et s'assoit sur la troisième chaise, où on peut enfin le regarder ensemble.",
+        "source": "Sources : Gottman (humour et affection dans le dialogue avec les perpétuels), White (thérapie narrative, l'externalisation)."
+      },
+      "exercices": [
+        {
+          "id": "COM.9.S4.E1",
+          "type": "qcm",
+          "question": "Dans les observations de Gottman, ce qui distingue un perpétuel en dialogue d'un perpétuel enlisé :",
+          "options": [
+            "Le nombre d'arguments échangés",
+            "Les touches d'humour et d'affection présentes pendant le sujet",
+            "La durée des conversations",
+            "Le volume sonore"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le contenu du désaccord est souvent identique dans les deux couples. C'est la météo autour qui diffère : là où l'affection circule encore, le sujet reste un sujet. Là où elle a déserté, le sujet devient un procès."
+        },
+        {
+          "id": "COM.9.S4.E2",
+          "type": "tri",
+          "consigne": "Zone rouge : classe chaque geste, soigne ou blesse.",
+          "categories": ["soigne", "blesse"],
+          "items": [
+            {
+              "texte": "Ressortir votre private joke sur \"le grand classique\" en plein désaccord",
+              "categorie": 0
+            },
+            { "texte": "Imiter la voix de «p» en plein sujet", "categorie": 1 },
+            {
+              "texte": "\"On est d'accord qu'on n'est pas d'accord, comme d'hab ?\" avec un sourire",
+              "categorie": 0
+            },
+            {
+              "texte": "\"Ah oui, pardon, j'oubliais les grands principes.\"",
+              "categorie": 1
+            },
+            {
+              "texte": "Poser une main sur le genou de «p» au milieu du désaccord",
+              "categorie": 0
+            },
+            {
+              "texte": "Rire au moment précis où «p» dit que ce sujet compte vraiment",
+              "categorie": 1
+            }
+          ],
+          "feedback": "remarque la main posée : l'affection en plein désaccord n'est pas une capitulation, c'est un message de fond : \"je me bats avec le sujet, pas avec toi\". Et le rire au mauvais moment invalide, même sans méchanceté : timing du niveau 2."
+        },
+        {
+          "id": "COM.9.S4.E3",
+          "type": "qcm",
+          "question": "L'externalisation (thérapie narrative), c'est :",
+          "options": [
+            "Parler du problème à des personnes extérieures",
+            "Donner un nom au problème pour le rendre extérieur au couple : nous-contre-lui au lieu de moi-contre-toi",
+            "Écrire le problème et brûler le papier",
+            "Faire semblant que le problème n'existe pas"
+          ],
+          "bonneReponse": 1,
+          "feedback": "la géométrie change tout : tant que le problème habite «p» (\"tu es dépensier\") ou toi (\"tu es rigide\"), chaque conversation attaque quelqu'un. Sur la troisième chaise, il devient observable à deux."
+        },
+        {
+          "id": "COM.9.S4.E4",
+          "type": "qcm",
+          "contexte": "Votre perpétuel de la fréquence des dimanches dans la famille de «p» remonte à table, un mardi soir.",
+          "question": "La version externalisée et tendre :",
+          "options": [
+            "\"Encore ta famille, évidemment.\"",
+            "\"Tiens, revoilà le Dossier Dimanche. Bonjour, Dossier.\" (sourire) \"On lui accorde 10 minutes maintenant, ou on le convoque à l'état des lieux ?\"",
+            "\"Fais ce que tu veux, comme toujours.\"",
+            "Ouvrir le grand débat immédiatement, jusqu'au bout de la nuit"
+          ],
+          "bonneReponse": 1,
+          "feedback": "b enchaîne trois gestes experts en deux phrases : le personnage nommé, la tendresse maintenue, et un rendez-vous offert au lieu d'un tribunal improvisé. a fait l'exact inverse d'externaliser : elle loge le problème dans «p» et dans sa famille. d oublie qu'un mardi soir à table est rarement le moment du niveau 5."
+        },
+        {
+          "id": "COM.9.S4.E5",
+          "type": "vrai_faux",
+          "affirmation": "Donner un surnom amusant à un désaccord sérieux, c'est le minimiser.",
+          "bonneReponse": false,
+          "feedback": "c'est sa place qui change, pas son poids. Le Dossier Dimanche peut rester un sujet grave et important : mais nommé, il cesse d'être un défaut de «p» ou une lubie à toi, et devient un objet que vous regardez du même côté de la table."
+        }
+      ],
+      "memo": {
+        "id": "COM.9.F4",
+        "texte": "Le dialogue se reconnaît aux à-côtés : humour et affection au milieu du désaccord. Externalise : donne un nom à votre grand classique, et le moi-contre-toi devient un nous-contre-lui. Nommer ne minimise pas : ça change la place, pas le poids."
+      },
+      "action": {
+        "declencheur": "aujourd'hui, un moment léger avec «p», ou en solo si le moment ne vient pas.",
+        "action": "baptise ton grand classique de la session 1. Un nom, si possible qui fait sourire. Au prochain passage du sujet, accueille-le par son nom à voix haute : \"tiens, revoilà [le nom]\". Observe la géométrie changer.",
+        "variante": "rédigez ensemble sa carte d'identité en 4 lignes, dans les notes du téléphone, juste à côté du kit du niveau 6 : nom, âge (vous l'avez daté en session 1), signe distinctif, et rendez-vous attitré (l'état des lieux). Un désaccord avec une carte d'identité ne surprend plus jamais personne."
+      }
+    },
+    {
+      "numero": 5,
+      "titre": "les trois lucidités",
+      "rappels": [
+        {
+          "id": "COM.9.S5.R1",
+          "type": "qcm",
+          "question": "La frontière de l'humour en zone rouge :",
+          "options": [
+            "Il est interdit sur les sujets sérieux",
+            "Rire avec «p» du sujet soigne, rire de «p» est un cavalier",
+            "Seules les private jokes sont autorisées",
+            "Il n'y a pas de frontière"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.9.S5.R2",
+          "type": "qcm",
+          "question": "L'externalisation consiste à :",
+          "options": [
+            "Éviter le sujet en public",
+            "Donner un nom au problème pour le sortir de l'identité de chacun : nous-contre-lui",
+            "En parler à sa famille",
+            "Écrire au problème une lettre"
+          ],
+          "bonneReponse": 1
+        }
+      ],
+      "fiche": {
+        "titre": "ouvrir, vérifier, laisser dormir",
+        "resume": "Trois lucidités d'expert pour finir ce niveau. Un : **l'acceptation active**. Certains perpétuels se respectent plus qu'ils ne se discutent : rouvrir le sujet chaque semaine \"jusqu'à résolution\" est du **harcèlement de problème**. **Laisser dormir un sujet ouvert, compris et rangé d'un commun accord n'est pas de l'évitement, c'est de la paix**, avec un droit de réouverture permanent. Deux : quand un perpétuel touche à l'identité (les valeurs, la famille, la vie rêvée), la question experte est **\"qu'est-ce que ça représente pour toi ?\"** : elle n'interroge pas le dossier, elle interroge la personne, et derrière une position immobile, il y a presque toujours une histoire qui bouge. Trois : **l'honnêteté**. La communication ne dissout pas tout : certains désaccords sont **des questions de projet de vie**, et les regarder en face, parfois accompagnés d'un professionnel, est aussi **un acte d'amour**.",
+        "contenu": "Trois lucidités d'expert pour finir ce niveau.\n\nUn : **l'acceptation active**. Certains perpétuels se respectent plus qu'ils ne se discutent. Rouvrir le sujet chaque semaine \"jusqu'à résolution\" n'est pas de la persévérance : c'est **du harcèlement de problème**. Laisser dormir un sujet ouvert, compris et rangé d'un commun accord n'est pas de l'évitement, **c'est de la paix**. La différence avec le stock du niveau 5 est nette : le stock cachait des sujets jamais ouverts ; ici, le sujet a été ouvert, entendu, nommé, et il garde **un droit de réouverture permanent**.\n\nDeux : quand un perpétuel touche à l'identité (les valeurs, la famille, la vie rêvée), la question experte est : **\"qu'est-ce que ça représente pour toi ?\"** Elle n'interroge pas le dossier, **elle interroge la personne**, et derrière une position immobile, il y a presque toujours une histoire qui bouge. La méthode complète pour explorer ce territoire, le rêve derrière le conflit, t'attend dans la dimension Gestion des conflits, niveau 7 : ici tu apprends à ouvrir la porte, là-bas tu apprendras à visiter.\n\nTrois : **l'honnêteté**. La communication ne dissout pas tout. Vouloir des enfants ou non, définir la fidélité autrement, porter deux projets de vie opposés : certains désaccords sont **des questions de projet de vie, pas de communication**, et les regarder en face, parfois accompagnés d'un professionnel, est aussi **un acte d'amour**. Et si parler te fait peur, si tu t'autocensures par crainte des réactions de «p», ce n'est plus un sujet de méthode : c'est un signal qui mérite un avis professionnel.",
+        "source": "Sources : Gottman, synthèse du niveau."
+      },
+      "exercices": [
+        {
+          "id": "COM.9.S5.E1",
+          "type": "qcm",
+          "question": "L'acceptation active, c'est :",
+          "options": [
+            "Faire semblant que le sujet n'existe plus",
+            "Laisser dormir un sujet ouvert, compris et rangé d'un commun accord, avec un droit de réouverture permanent",
+            "Accepter tout ce que dit «p»",
+            "Interdire le sujet définitivement"
+          ],
+          "bonneReponse": 1,
+          "feedback": "trois conditions font toute la différence avec l'évitement : le sujet a été ouvert, il a été compris des deux côtés, et le rangement est un choix à deux. Le stock du niveau 5, lui, ne remplissait aucune des trois."
+        },
+        {
+          "id": "COM.9.S5.E2",
+          "type": "qcm",
+          "contexte": "Depuis le début de ce niveau, tu replanifies \"la conversation épargne\" chaque semaine pour la faire avancer. À la quatrième, «p» soupire avant même de s'asseoir.",
+          "question": "Ton diagnostic d'expert :",
+          "options": [
+            "«p» fuit le sujet, il faut insister davantage",
+            "Sur-traitement : le sujet est ouvert et compris des deux côtés. Le rejouer chaque semaine est du harcèlement de problème. On le range avec un droit de réouverture, et on vit.",
+            "Il faut un médiateur dès maintenant",
+            "Le sujet est désormais tabou"
+          ],
+          "bonneReponse": 1,
+          "feedback": "voici le piège de l'excès du niveau : l'expert sait ouvrir et sait refermer. Un sujet compris qui n'avance plus n'a pas besoin d'une cinquième conversation, il a besoin d'air. Le soupir de «p» n'était pas de la fuite : c'était un compte rendu."
+        },
+        {
+          "id": "COM.9.S5.E3",
+          "type": "qcm",
+          "contexte": "Le sujet ville ou campagne revient, et tu sens que pour «p», c'est plus grand qu'une adresse.",
+          "question": "La question experte :",
+          "options": [
+            "\"Concrètement, c'est quoi ton plan de financement ?\"",
+            "\"Qu'est-ce que ça représente pour toi, la campagne ? Raconte-moi d'où ça vient.\"",
+            "\"On verra dans 5 ans.\"",
+            "\"Moi vivant, jamais.\""
+          ],
+          "bonneReponse": 1,
+          "feedback": "a interroge le dossier, b interroge la personne, et sur un sujet d'identité, la personne est le sujet. Si cette porte s'ouvre en grand, tu sauras qu'un territoire entier existe derrière : la méthode du rêve derrière le conflit t'y attend, dimension Gestion des conflits, niveau 7. Ici, tu viens d'apprendre à ouvrir. Là-bas, tu apprendras à visiter."
+        },
+        {
+          "id": "COM.9.S5.E4",
+          "type": "qcm",
+          "question": "Certains désaccords (avoir des enfants ou non, des définitions opposées de la fidélité, deux projets de vie incompatibles) :",
+          "options": [
+            "Se résolvent toujours avec assez de communication",
+            "Sont des questions de projet de vie que la communication ne dissout pas : les regarder en face, parfois accompagnés, est aussi un acte d'amour",
+            "Doivent être évités pour préserver le couple",
+            "Sont des caprices passagers"
+          ],
+          "bonneReponse": 1,
+          "feedback": "c'est l'honnêteté que ce programme te doit : ses outils protègent le lien et la clarté, ils ne fabriquent pas de compatibilité sur les fondations. Une conversation lucide sur un vrai désaccord de vie vaut mieux que dix ans de brouillard, et demander de l'aide pour la mener est une force."
+        },
+        {
+          "id": "COM.9.S5.E5",
+          "type": "association",
+          "consigne": "Associe chaque session à sa question réflexe.",
+          "gauche": [
+            "les perpétuels",
+            "l'enlisement",
+            "la conversation sensible",
+            "la tendresse en zone rouge",
+            "les trois lucidités"
+          ],
+          "droite": [
+            "\"décision à trancher, ou différence à dialoguer ?\"",
+            "\"je persuade, ou je comprends ?\"",
+            "\"plus proches ou plus loin qu'avant ?\"",
+            "\"où est notre sourire, et comment s'appelle-t-il ?\"",
+            "\"ouvrir, vérifier, ou laisser dormir ?\""
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3], [4, 4]],
+          "feedback": "cinq questions réflexes pour la zone la plus difficile de toute communication de couple. Il ne reste qu'un niveau, le sommet : il ne t'apprendra presque rien de neuf, et c'est exactement ce qui le rend spécial."
+        }
+      ],
+      "memo": {
+        "id": "COM.9.F5",
+        "texte": "Trois lucidités : laisser dormir un sujet compris n'est pas fuir, \"qu'est-ce que ça représente pour toi ?\" ouvre les sujets d'identité, et certains désaccords sont des questions de projet de vie que la communication ne dissout pas. Les regarder en face est aussi un acte d'amour."
+      },
+      "action": {
+        "declencheur": "cette semaine, un moment calme, ⟨seule|seul⟩ d'abord, de quoi écrire.",
+        "action": "pour ton grand classique, écris trois lignes. Ce qu'il représente pour toi (valeurs, histoire). Ce que tu crois qu'il représente pour «p» (une hypothèse, niveau 8 oblige). Et la question à poser cette semaine, au bon moment : \"qu'est-ce que ça représente pour toi ?\" Puis pose-la, et vérifie ton hypothèse à voix haute.",
+        "variante": "si la réponse ouvre une histoire, savourez le moment : vous venez de transformer un tribunal en visite guidée. Et notez ce que vous découvrez quelque part : le niveau 10 en aura besoin."
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "COM.9.Q1",
+        "type": "qcm",
+        "question": "D'après Gottman, la part des conflits de couple qui sont perpétuels :",
+        "options": ["15 %", "40 %", "69 %", "95 %"],
+        "bonneReponse": 2
+      },
+      {
+        "id": "COM.9.Q2",
+        "type": "qcm",
+        "question": "Choisir un partenaire, c'est :",
+        "options": [
+          "Choisir quelqu'un sans désaccords avec soi",
+          "Choisir un jeu particulier de désaccords perpétuels : le but n'est pas de les résoudre mais de dialoguer avec",
+          "Espérer que les désaccords disparaissent avec le temps",
+          "Trouver la personne qui pense pareil"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.9.Q3",
+        "type": "qcm",
+        "question": "Les signes de l'enlisement (gridlock) :",
+        "options": [
+          "Le sujet avance lentement mais sûrement",
+          "Zéro mouvement, positions plus extrêmes, humour disparu, chacun se sent rejeté",
+          "Le sujet revient une fois par an",
+          "On en rit trop souvent"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.9.Q4",
+        "type": "qcm",
+        "question": "Le carburant de l'enlisement, et le premier pas pour en sortir :",
+        "options": [
+          "Le silence ; parler plus fort",
+          "La persuasion ; arrêter de convaincre et chercher à comprendre pourquoi ça compte",
+          "Le manque d'arguments ; mieux se documenter",
+          "La fatigue ; dormir plus"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.9.Q5",
+        "type": "qcm",
+        "question": "Sur un sujet perpétuel, une conversation réussie :",
+        "options": [
+          "Se conclut par une décision définitive",
+          "Se termine avec plus de compréhension qu'avant et un lien intact",
+          "Ne dépasse pas 10 minutes",
+          "Évite soigneusement l'émotion"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.9.Q6",
+        "type": "qcm",
+        "question": "L'humour au milieu d'un désaccord perpétuel :",
+        "options": [
+          "Est toujours de l'évitement",
+          "Est un signe de santé quand on rit avec «p» du sujet ; rire de «p» reste un cavalier",
+          "Est réservé aux petits sujets",
+          "Annule le sérieux du sujet"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.9.Q7",
+        "type": "qcm",
+        "question": "L'externalisation (donner un nom au problème) :",
+        "options": [
+          "Minimise le problème",
+          "Sort le problème de l'identité de chacun : nous-contre-lui au lieu de moi-contre-toi, sans changer son poids",
+          "Sert uniquement à faire rire",
+          "Remplace la conversation"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.9.Q8",
+        "type": "qcm",
+        "question": "L'acceptation active, c'est :",
+        "options": [
+          "Éviter les sujets qui fâchent",
+          "Laisser dormir un sujet ouvert, compris et rangé d'un commun accord, avec droit de réouverture : le rouvrir chaque semaine serait du harcèlement de problème",
+          "Accepter le point de vue de «p» en entier",
+          "Attendre que le sujet disparaisse"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.9.Q9",
+        "type": "qcm",
+        "question": "La pause dure au moins 20 minutes parce que :",
+        "options": [
+          "C'est la tradition du programme",
+          "Les hormones de stress mettent au moins ce temps à être métabolisées par le corps",
+          "C'est la durée d'un épisode",
+          "Il faut mériter le retour"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.9.Q10",
+        "type": "qcm",
+        "question": "Le premier temps de l'état des lieux hebdomadaire, toujours :",
+        "options": [
+          "Le point qui fâche",
+          "Les appréciations, 3 chacun, précises",
+          "Le bilan des dépenses",
+          "Le tirage au sort du sujet"
+        ],
+        "bonneReponse": 1
+      }
+    ],
+    "messageValidation": "Niveau 9 validé. Tu sais maintenant parler avec l'insoluble sans y laisser le lien : c'est la compétence que même beaucoup de couples anciens n'acquièrent jamais. Au niveau 10, le sommet de la dimension : presque rien de neuf à apprendre, tout à transformer. Neuf niveaux deviennent votre langue à vous, et vous écrirez la page qui reste.",
+    "messageEchec": "Pas encore, et c'est normal : ce niveau touche aux sujets les plus délicats qui existent. Tes 5 fiches mémo en résument toute la méthode. Relis-les tranquillement, et retente quand tu veux."
+  },
+  "special": null
+}
