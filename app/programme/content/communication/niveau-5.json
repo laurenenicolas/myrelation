@@ -1,0 +1,722 @@
+{
+  "id": "COM.5",
+  "dimension": "communication",
+  "niveau": 5,
+  "titre": "le démarrage en douceur",
+  "phase": "pratiquer",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "tout se joue en 3 minutes",
+      "rappels": [
+        {
+          "id": "COM.5.S1.R1",
+          "type": "qcm",
+          "question": "La différence entre une critique et une plainte :",
+          "options": [
+            "Le volume",
+            "La critique attaque la personne, la plainte vise un comportement précis",
+            "La plainte est interdite dans un couple sain",
+            "Aucune"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.5.S1.R2",
+          "type": "qcm",
+          "question": "L'antidote de la défensive :",
+          "options": [
+            "Contre-argumenter plus vite",
+            "Nommer sa part de responsabilité, même 2 %, avant toute explication",
+            "Quitter la pièce",
+            "Faire de l'humour"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.5.S1.R3",
+          "type": "qcm",
+          "question": "Ce qui transforme une fuite en pause :",
+          "options": [
+            "La discrétion",
+            "Le retour annoncé (l'heure où l'on reprend)",
+            "La durée",
+            "Les excuses préalables"
+          ],
+          "bonneReponse": 1
+        }
+      ],
+      "fiche": {
+        "titre": "l'issue d'une conversation se lit dans ses 3 premières minutes",
+        "resume": "Des chercheurs ont filmé des couples en train de discuter d'un sujet de désaccord pendant 15 minutes : en analysant uniquement **les 3 premières minutes**, ils pouvaient prédire comment la conversation allait finir, et même la trajectoire du couple sur les années suivantes. La conclusion tient en une phrase : **les conversations finissent presque toujours sur la note où elles commencent**. Un **démarrage brutal**, c'est une ouverture qui contient déjà un cavalier : critique, sarcasme, ton accusateur. Une fois la première note jouée, chacun passe le reste du temps à réagir à l'ouverture, plus au sujet. L'idée contre-intuitive du jour : **ce n'est pas le sujet qui est explosif, c'est l'ouverture**. Et c'est une excellente nouvelle : un sujet ne se choisit pas toujours, une première phrase, si. Trois minutes, ça se prépare.",
+        "contenu": "Promesse tenue : voici l'étude annoncée à la fin du niveau 4. Carrère et Gottman (1999) ont filmé des couples en train de discuter d'un sujet de désaccord pendant 15 minutes. En analysant uniquement **les 3 premières minutes**, les chercheurs pouvaient prédire comment la conversation allait finir, et même la trajectoire du couple sur les années suivantes. La conclusion tient en une phrase : **les conversations finissent presque toujours sur la note où elles commencent**.\n\nGottman appelle **démarrage brutal** (harsh startup) une ouverture qui contient déjà un cavalier : critique, sarcasme, ton accusateur. Une fois la première note jouée, la meilleure volonté du monde ne rattrape presque jamais la suite : chacun passe le reste du temps à **réagir à l'ouverture, plus au sujet**.\n\nL'idée contre-intuitive du jour : **ce n'est pas le sujet qui est explosif, c'est l'ouverture**. Les mêmes 15 minutes, sur exactement le même sujet, peuvent finir en travail d'équipe ou en champ de bataille selon les 180 premières secondes. Ce qui est une excellente nouvelle, méchamment pratique : un sujet ne se choisit pas toujours, **une première phrase, si**. Trois minutes, ça se prépare. Ce niveau entier t'apprend à les préparer.",
+        "source": "Source : Carrère et Gottman (1999), Gottman, Les couples heureux ont leurs secrets."
+      },
+      "exercices": [
+        {
+          "id": "COM.5.S1.E1",
+          "type": "qcm",
+          "question": "Que montre l'étude de Carrère et Gottman ?",
+          "options": [
+            "Les couples heureux ne se disputent jamais plus de 3 minutes",
+            "L'issue d'une conversation de 15 minutes se lit dans ses 3 premières minutes",
+            "Il faut limiter les conversations à 3 minutes",
+            "Les disputes durent en moyenne 15 minutes"
+          ],
+          "bonneReponse": 1,
+          "feedback": "3 minutes sur 15, et le film est déjà écrit. C'est vertigineux, et c'est le meilleur investissement de tout ce programme : apprendre à jouer la première note."
+        },
+        {
+          "id": "COM.5.S1.E2",
+          "type": "vrai_faux",
+          "affirmation": "Si mon fond est légitime, la manière de commencer importe peu.",
+          "bonneReponse": false,
+          "feedback": "un fond légitime mal ouvert perd son procès d'avance, parce que «p» répondra à l'ouverture, pas au fond. La légitimité mérite mieux qu'un mauvais avocat."
+        },
+        {
+          "id": "COM.5.S1.E3",
+          "type": "qcm",
+          "contexte": "«p» a encore organisé une soirée avec ses amis sans vérifier avec toi, alors que vous aviez évoqué ce soir-là ensemble. Tu veux en parler.",
+          "question": "La meilleure ouverture :",
+          "options": [
+            "\"Il faut qu'on parle de ton égoïsme avec tes potes.\"",
+            "\"Je peux te parler de l'organisation de nos soirées ? Pas pour t'accuser, pour qu'on trouve un système.\"",
+            "\"De toute façon je passe après tout le monde, mais bon.\"",
+            "\"Amuse-toi bien.\" (ton glacial)"
+          ],
+          "bonneReponse": 1,
+          "feedback": "b annonce le sujet et l'intention en une phrase, sans cavalier. a ouvre par une critique (procès du caractère), c par une généralisation victimaire, d par une musique de guerre froide. Souviens-toi : la suite entière est déjà en train de s'écrire."
+        },
+        {
+          "id": "COM.5.S1.E4",
+          "type": "association",
+          "consigne": "Associe chaque ouverture à la suite la plus probable de la conversation.",
+          "gauche": [
+            "\"Encore en train de jouer ?\" (ton sec)",
+            "\"J'aimerais qu'on parle de nos soirées, c'est un bon moment ?\"",
+            "\"De toute façon tu t'en fous, mais bon...\"",
+            "\"J'ai un truc qui me pèse, tu as 10 minutes ?\""
+          ],
+          "droite": [
+            "défense et escalade",
+            "coopération",
+            "contre-attaque ou retrait",
+            "écoute"
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "chaque ouverture est une prophétie qui s'auto-réalise. La bonne nouvelle : la prophétie, c'est toi qui l'écris."
+        },
+        {
+          "id": "COM.5.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Quand un sujet te pèse, ton style de démarrage naturel, honnêtement :",
+          "options": [
+            "Direct et brut : je balance à chaud, tant pis pour l'emballage",
+            "Je stocke, je stocke... puis j'explose sur un détail",
+            "Je tourne autour du sujet sans jamais vraiment atterrir",
+            "Je n'ouvre pas : j'attends que ça passe (ou que «p» devine)"
+          ],
+          "feedbacksParOption": [
+            "ton courage d'ouvrir est un vrai atout, il ne manque que les 10 secondes de préparation de la première phrase. Garde ce style en tête : la session 5 te donne une consigne sur mesure.",
+            "la session 4 s'appelle \"vide ton stock\" et elle a été écrite pour toi. Retiens ton choix : ta consigne personnalisée arrive en session 5.",
+            "tourner autour protège du conflit, mais «p» sent qu'il y a un sujet sans savoir lequel, et c'est anxiogène pour tout le monde. Ta consigne sur mesure t'attend en session 5.",
+            "tu connais l'illusion de transparence depuis le niveau 1 : attendre que «p» devine est une loterie perdante. Ce niveau va rendre l'ouverture beaucoup moins coûteuse. Consigne personnalisée en session 5."
+          ],
+          "autre": {
+            "label": "Un mélange, selon les jours et les sujets",
+            "feedback": "beaucoup de monde mixe plusieurs styles. Repère celui qui revient le plus souvent quand le sujet compte vraiment : en session 5, une consigne par style t'attend, prends celle qui te ressemble le plus ce jour-là."
+          },
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "COM.5.F1",
+        "texte": "Les conversations finissent presque toujours sur la note où elles commencent. Ce n'est pas le sujet qui est explosif, c'est l'ouverture. Et une ouverture, ça se prépare."
+      },
+      "action": {
+        "declencheur": "aujourd'hui, juste avant chaque conversation un peu chargée, même mineure, avec «p» ou n'importe qui.",
+        "action": "prends 10 secondes pour choisir ta première phrase avant d'ouvrir la bouche, comme un musicien choisit sa première note. Juste la première phrase, pas tout le discours.",
+        "variante": "raconte à «p» l'étude des 3 minutes. C'est le genre de fait qui devient une référence commune : le jour où une conversation part mal, \"on les refait, nos 3 minutes ?\" sera déjà dans votre langue."
+      }
+    },
+    {
+      "numero": 2,
+      "titre": "pas d'embuscade",
+      "rappels": [
+        {
+          "id": "COM.5.S2.R1",
+          "type": "qcm",
+          "question": "D'après Carrère et Gottman, les conversations finissent :",
+          "options": [
+            "Toujours bien si on s'aime",
+            "Presque toujours sur la note où elles commencent",
+            "Mieux quand elles sont longues",
+            "Au hasard"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.5.S2.R2",
+          "type": "vrai_faux",
+          "affirmation": "Le sujet d'une conversation détermine plus son issue que sa première minute.",
+          "bonneReponse": false,
+          "feedback": "même sujet, ouvertures différentes, destins opposés. L'ouverture pèse plus lourd que le dossier."
+        }
+      ],
+      "fiche": {
+        "titre": "le meilleur démarrage du monde échoue au mauvais moment",
+        "resume": "Avant la première phrase, il y a le choix du terrain, et trois règles simples. Un : **pas d'embuscade**, pas en public, pas entre deux portes, pas quand l'un des deux a faim ou tombe de fatigue : le corps de «p» n'a pas eu le temps de s'installer en mode conversation. Deux : **demande le moment** (\"c'est un bon moment, ou on se cale ça après le dîner ?\") : une conversation acceptée n'est pas subie, «p» y entre en participant volontaire, et un participant coopère là où un otage se défend. Trois : si la réponse est \"pas maintenant\", **fixez le moment ensemble, tout de suite**, car sans retour annoncé, un report est un enterrement. D'où l'idée contre-intuitive du jour : **reporter une conversation n'est pas la fuir**, c'est parfois la seule façon de la réussir.",
+        "contenu": "Avant la première phrase, il y a le choix du terrain. Trois règles de terrain, simples et non négociables.\n\nUn : **pas d'embuscade**. Pas en public, pas entre deux portes, pas au moment d'éteindre la lumière, pas quand l'un des deux a faim, tombe de fatigue ou a la tête dans un mail urgent. Un sujet lancé en embuscade est **reçu comme une attaque, quel que soit son emballage** : le corps de «p» n'a pas eu le temps de s'installer en mode conversation.\n\nDeux : **demande le moment**. \"J'aimerais te parler de l'organisation des weekends, c'est un bon moment, ou on se cale ça après le dîner ?\" Ça paraît formel la première fois, et ça change tout : **une conversation acceptée n'est pas subie**. «p» y entre en participant volontaire, pas en accusé pris en otage, et **un participant coopère là où un otage se défend**.\n\nTrois : si la réponse est \"pas maintenant\", **fixez le moment ensemble, tout de suite**. Tu reconnais le principe du niveau 4 : **sans retour annoncé, un report est un enterrement ; avec, c'est une protection**. D'où l'idée contre-intuitive du jour : **reporter une conversation n'est pas la fuir**, c'est parfois la seule façon de la réussir. Et l'annonce d'intention du niveau 3 reste ton sésame : \"pas pour t'accuser, pour qu'on trouve une solution\".",
+        "source": "Source : Gottman, Les couples heureux ont leurs secrets."
+      },
+      "exercices": [
+        {
+          "id": "COM.5.S2.E1",
+          "type": "tri",
+          "consigne": "Classe chaque situation : bon moment ou embuscade.",
+          "categories": ["bon moment", "embuscade"],
+          "items": [
+            { "texte": "Au dîner chez tes parents, devant tout le monde", "categorie": 1 },
+            {
+              "texte": "Dimanche matin, café tranquille, après avoir demandé",
+              "categorie": 0
+            },
+            { "texte": "À 23 h 47, lumière éteinte", "categorie": 1 },
+            { "texte": "Dans l'entrée, manteau à moitié enfilé", "categorie": 1 },
+            {
+              "texte": "Après un \"tu as 15 minutes ce soir ?\" accepté",
+              "categorie": 0
+            },
+            { "texte": "Pendant que «p» répond à un mail urgent", "categorie": 1 }
+          ],
+          "feedback": "le point commun des embuscades : «p» est occupé à autre chose (dormir, partir, travailler, sauver la face en public). Un sujet important mérite un adversaire disponible... pardon, un partenaire disponible. Et le lapsus est justement ce qu'on évite."
+        },
+        {
+          "id": "COM.5.S2.E2",
+          "type": "qcm",
+          "question": "Pourquoi demander \"c'est un bon moment ?\" change-t-il toute la conversation ?",
+          "options": [
+            "C'est plus poli, donc plus joli",
+            "«p» y entre en participant volontaire au lieu d'accusé surpris, et un participant coopère",
+            "Ça laisse le temps de fuir",
+            "Ça impressionne"
+          ],
+          "bonneReponse": 1,
+          "feedback": "c'est le consentement appliqué à la conversation. Personne ne coopère sous embuscade, tout le monde peut coopérer sur rendez-vous."
+        },
+        {
+          "id": "COM.5.S2.E3",
+          "type": "qcm",
+          "contexte": "Tu veux parler du chauffage que «p» pousse à fond (la facture pique). «p» rentre du sport, trempé et affamé.",
+          "question": "La meilleure option :",
+          "options": [
+            "Maintenant, pendant que c'est frais dans ta tête",
+            "\"Quand tu auras mangé, j'aimerais qu'on prenne 10 minutes sur un truc logistique, ça marche ?\"",
+            "Baisser le thermostat en douce tous les soirs",
+            "Un post-it passif-agressif sur le radiateur"
+          ],
+          "bonneReponse": 1,
+          "feedback": "a est une embuscade sur estomac vide, la pire combinaison physiologique possible. c et d sont des conversations évitées déguisées en solutions : elles reviennent toujours, avec intérêts et avec post-it froissé comme pièce à conviction."
+        },
+        {
+          "id": "COM.5.S2.E4",
+          "type": "vrai_faux",
+          "affirmation": "Reporter une conversation difficile, c'est de la lâcheté.",
+          "bonneReponse": false,
+          "feedback": "reporter avec un moment fixé, c'est protéger la conversation. Reporter sans moment, c'est l'enterrer. Toute la différence tient dans l'heure de retour, exactement comme pour la pause du niveau 4."
+        },
+        {
+          "id": "COM.5.S2.E5",
+          "type": "qcm",
+          "question": "Tu demandes le moment, «p» répond \"pas maintenant\". La suite saine :",
+          "options": [
+            "Insister, c'est important",
+            "\"Ok. Ce soir après manger, ou demain matin ?\" : fixer le moment ensemble, tout de suite",
+            "Laisser tomber définitivement",
+            "Bouder jusqu'à ce que «p» revienne"
+          ],
+          "bonneReponse": 1,
+          "feedback": "\"pas maintenant\" est un non sur le créneau, pas sur toi ni sur le sujet (tu as appris ça au niveau 3). Le transformer en rendez-vous, c'est gagner la conversation avant même de l'avoir eue."
+        }
+      ],
+      "memo": {
+        "id": "COM.5.F2",
+        "texte": "Pas d'embuscade. Demande le moment (\"c'est un bon moment ?\") et si c'est non, fixez-le ensemble tout de suite. Une conversation acceptée vaut deux conversations imposées."
+      },
+      "action": {
+        "declencheur": "la prochaine fois, aujourd'hui ou demain, où tu t'apprêtes à lancer un sujet sensible à la volée.",
+        "action": "arrête-toi, et demande d'abord le moment en annonçant l'intention en une phrase : \"j'aimerais qu'on parle de X, pas pour t'accuser, c'est un bon moment ?\" Puis respecte la réponse, rendez-vous compris.",
+        "variante": "inventez ensemble votre formule maison pour demander le moment. Plus elle est à vous (une private joke fait très bien l'affaire), plus elle sera utilisée."
+      }
+    },
+    {
+      "numero": 3,
+      "titre": "la recette du démarrage en douceur",
+      "rappels": [
+        {
+          "id": "COM.5.S3.R1",
+          "type": "qcm",
+          "question": "Les trois règles du terrain avant d'ouvrir un sujet sensible :",
+          "options": [
+            "Vitesse, surprise, fermeté",
+            "Pas d'embuscade, demander le moment, fixer le report ensemble",
+            "Préparer des preuves, un témoin, un dossier",
+            "Attendre le weekend, le soir, le calme absolu"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.5.S3.R2",
+          "type": "vrai_faux",
+          "affirmation": "Un report de conversation sans moment fixé équivaut à un enterrement du sujet.",
+          "bonneReponse": true
+        }
+      ],
+      "fiche": {
+        "titre": "doux sur la forme, ferme sur le fond",
+        "resume": "La recette du **démarrage en douceur** va te sembler étrangement familière : commencer par \"je\" plutôt que par \"tu\", décrire les faits sans juger, dire ce que tu ressens et ce dont tu as besoin, formuler une demande polie et concrète, et, quand c'est sincère, ouvrir par une reconnaissance. Oui : c'est **ton message je du niveau 3, servi au bon moment, avec une première note soignée**. Rien de neuf à apprendre, tout à assembler. Deux précisions : **doux ne veut pas dire mou**, la douceur porte sur la forme, jamais sur le fond, et demander fermement avec une ouverture douce est **la combinaison la plus puissante qui existe**. Enfin, la politesse compte littéralement : les \"s'il te plaît\" et les \"merci\" pèsent dans le couple autant qu'avec des inconnus. Le paradoxe du jour : **on est souvent plus poli avec le livreur qu'avec la personne qu'on aime**.",
+        "contenu": "Voici la recette du **démarrage en douceur** selon Gottman, et elle va te sembler étrangement familière : commencer par \"je\" plutôt que par \"tu\", décrire les faits sans juger (ta caméra du niveau 3), dire ce que tu ressens et ce dont tu as besoin, formuler une demande polie et concrète, et, quand c'est sincère, ouvrir par une reconnaissance (\"je sais que ta semaine est énorme, et justement...\"). Oui : le démarrage en douceur, **c'est ton message je du niveau 3, servi au bon moment de la session 2, avec une première note soignée**. Rien de neuf à apprendre. Tout à assembler.\n\nDeux précisions qui changent tout. D'abord, **doux ne veut pas dire mou** : la douceur porte sur **la forme, jamais sur le fond**. Tu peux demander fermement un vrai changement avec une ouverture douce, et c'est même **la combinaison la plus puissante qui existe**, parce qu'elle est inattaquable des deux côtés.\n\nEnsuite, **la politesse compte, littéralement**. Gottman observe que les \"s'il te plaît\" et les \"merci\" pèsent dans les conversations de couple autant qu'avec des inconnus. Or voici le paradoxe du jour : **on est souvent plus poli avec le livreur qu'avec la personne qu'on aime**. Remettre la politesse dans le couple n'est pas de la distance, c'est **du respect qui s'entend**, et il s'entend dès les 3 premières minutes.",
+        "source": "Source : Gottman, Les couples heureux ont leurs secrets."
+      },
+      "exercices": [
+        {
+          "id": "COM.5.S3.E1",
+          "type": "association",
+          "contexte": "«p» travaille tous les weekends depuis un mois.",
+          "consigne": "Associe chaque ingrédient de la recette au morceau d'ouverture correspondant.",
+          "gauche": [
+            "la reconnaissance sincère",
+            "le je plus fait caméra",
+            "le sentiment",
+            "le besoin",
+            "la demande polie"
+          ],
+          "droite": [
+            "\"Je sais que tu jongles avec énormément en ce moment.\"",
+            "\"Le travail a pris nos trois derniers weekends.\"",
+            "\"Je me sens ⟨seule|seul⟩ dans nos weekends.\"",
+            "\"J'ai besoin de vrais moments à deux.\"",
+            "\"Est-ce qu'on peut sanctuariser le dimanche, s'il te plaît ?\""
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3], [4, 4]],
+          "feedback": "cinq phrases, trente secondes, et tout ton niveau 3 est dedans. Remarque la reconnaissance en ouverture : elle n'est pas de la flatterie tactique, elle est vraie, et c'est pour ça qu'elle marche."
+        },
+        {
+          "id": "COM.5.S3.E2",
+          "type": "tri",
+          "consigne": "Classe chaque phrase : \"ferme sur le fond, doux sur la forme\" ou \"mou (le fond a disparu)\".",
+          "categories": ["ferme sur le fond, doux sur la forme", "mou (le fond a disparu)"],
+          "items": [
+            {
+              "texte": "\"J'aimerais qu'on décide ce soir d'une règle pour le travail du weekend.\"",
+              "categorie": 0
+            },
+            { "texte": "\"Bon, c'est pas important, oublie.\"", "categorie": 1 },
+            { "texte": "\"Fais comme tu veux, de toute façon.\"", "categorie": 1 },
+            {
+              "texte": "\"Je tiens vraiment à ce qu'on règle ça cette semaine, et je le demande gentiment.\"",
+              "categorie": 0
+            }
+          ],
+          "feedback": "note que \"fais comme tu veux, de toute façon\" n'est même pas doux : sa musique est glaciale. La mollesse abandonne le fond ET rate la forme. La douceur, elle, garde les deux."
+        },
+        {
+          "id": "COM.5.S3.E3",
+          "type": "qcm",
+          "contexte": "Sujet du matin : la salle de bain reste en chantier après le passage de «p», et ça te met en retard.",
+          "question": "La meilleure ouverture :",
+          "options": [
+            "\"Tu laisses toujours tout traîner, c'est un manque de respect.\"",
+            "\"Je sais qu'on est pressés le matin. La salle de bain reste en chantier après ton passage, et ça me met en retard et de mauvaise humeur. Tu peux prendre 2 minutes pour remettre en état avant de sortir, s'il te plaît ?\"",
+            "\"Il faut qu'on parle.\" (puis silence)",
+            "Ranger toi-même en soupirant, tous les matins"
+          ],
+          "bonneReponse": 1,
+          "feedback": "compte les ingrédients de b : reconnaissance, caméra, sentiment, demande polie et concrète. a est un démarrage brutal complet (toujours, jugement, procès du respect). c est une annonce sans intention, autrement dit une menace en costume. d, c'est du stockage : rendez-vous demain, session 4."
+        },
+        {
+          "id": "COM.5.S3.E4",
+          "type": "qcm",
+          "question": "D'après Gottman, la politesse (\"s'il te plaît\", \"merci\") dans le couple :",
+          "options": [
+            "Est inutile entre intimes, c'est même un signe de distance",
+            "Pèse autant qu'avec des inconnus, et on l'oublie précisément avec la personne qui compte le plus",
+            "Ne sert que pendant les disputes",
+            "Est une technique de manipulation"
+          ],
+          "bonneReponse": 1,
+          "feedback": "c'est le paradoxe du livreur : lui a droit à ton meilleur \"merci beaucoup, bonne journée\", et «p» récupère la version brute. La politesse n'est pas de la cérémonie, c'est du respect audible."
+        },
+        {
+          "id": "COM.5.S3.E5",
+          "type": "vrai_faux",
+          "affirmation": "Adoucir mon démarrage m'oblige à réduire mes exigences sur le fond.",
+          "bonneReponse": false,
+          "feedback": "la douceur est une propriété de la forme. Le fond peut rester exactement aussi ferme, et il est même mieux défendu : une demande douce et ferme ne donne aucune prise aux cavaliers, ni aux tiens ni à ceux de «p»."
+        }
+      ],
+      "memo": {
+        "id": "COM.5.F3",
+        "texte": "Le démarrage en douceur, c'est ton message je servi au bon moment avec une première note polie. Doux sur la forme, ferme sur le fond : la combinaison la plus puissante qui existe."
+      },
+      "action": {
+        "declencheur": "ta prochaine vraie demande à «p» aujourd'hui, même minuscule (passer le sel compte).",
+        "action": "mets-y la politesse complète, \"s'il te plaît\" et \"merci\", exactement comme tu le ferais avec quelqu'un que tu veux impressionner. Observe deux choses : l'effet sur «p», et ta propre petite résistance intérieure si elle existe. Elle est intéressante, cette résistance.",
+        "variante": "raconte à «p» le paradoxe du livreur et riez-en. Puis décidez ensemble d'un \"s'il te plaît\" non négociable sur les demandes, dans les deux sens."
+      }
+    },
+    {
+      "numero": 4,
+      "titre": "vide ton stock",
+      "rappels": [
+        {
+          "id": "COM.5.S4.R1",
+          "type": "qcm",
+          "question": "Les ingrédients du démarrage en douceur :",
+          "options": [
+            "Humour, surprise, rapidité",
+            "Reconnaissance sincère, je plus fait caméra, sentiment, besoin, demande polie",
+            "Preuves, chronologie, conclusion",
+            "Compliment, critique, compliment"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.5.S4.R2",
+          "type": "vrai_faux",
+          "affirmation": "Doux sur la forme implique mou sur le fond.",
+          "bonneReponse": false,
+          "feedback": "la douceur porte sur la forme. Le fond reste aussi ferme que nécessaire, et il est mieux défendu ainsi."
+        }
+      ],
+      "fiche": {
+        "titre": "on n'ouvre pas doucement une cocotte-minute",
+        "resume": "L'ennemi silencieux du démarrage en douceur s'appelle **le stock** : on se tait pour préserver la paix, on encaisse, et trois semaines plus tard, un tube de dentifrice mal rebouché ouvre les hostilités sur quatorze dossiers accumulés. Raison physique : **un stock plein rend la douceur impossible**, la pression accumulée sort avec la pression accumulée. Son cousin, **l'évier de cuisine** : tout déverser d'un coup, si bien que face à six sujets, «p» ne peut répondre à aucun, donc se défend contre tous. La règle tient en deux temps : **un sujet par conversation, et des conversations plus courtes, plus souvent**. Attendre le moment parfait pendant des semaines fabrique mécaniquement le pire démarrage possible. **La conversation de 5 minutes cette semaine bat la conversation parfaite jamais tenue.**",
+        "contenu": "L'ennemi silencieux du démarrage en douceur s'appelle **le stock**. On se tait pour préserver la paix, on encaisse, on note mentalement... et trois semaines plus tard, un tube de dentifrice mal rebouché ouvre les hostilités sur quatorze dossiers accumulés. Gottman inclut \"ne pas stocker\" dans sa recette officielle, pour une raison physique : **un stock plein rend la douceur impossible**. La pression accumulée sort avec la pression accumulée.\n\nLe cousin du stock s'appelle **l'évier de cuisine** : tout déverser d'un coup. \"Et puis il y a aussi tes soirées, et le compte commun, et ta façon de me couper la parole devant les gens, et la fois l'an dernier où...\". Résultat garanti : face à six sujets, «p» ne peut répondre à aucun, donc **se défend contre tous**. La table renversée n'est pas une table mise.\n\nLa règle tient en deux temps : **un sujet par conversation**, et des conversations **plus courtes, plus souvent**. D'où l'idée contre-intuitive du jour, en deux volets : attendre le moment parfait pendant des semaines fabrique mécaniquement **le pire démarrage possible**, et un sujet récurrent se règle en **plusieurs petites conversations, jamais en une grande**. La conversation de 5 minutes cette semaine bat la conversation parfaite jamais tenue. Et le rituel qui institutionnalise tout ça, l'état des lieux hebdomadaire du couple, t'attend au niveau 7.",
+        "source": "Source : Gottman, Les couples heureux ont leurs secrets."
+      },
+      "exercices": [
+        {
+          "id": "COM.5.S4.E1",
+          "type": "qcm",
+          "question": "Pourquoi le stockage sabote-t-il le démarrage en douceur ?",
+          "options": [
+            "Parce qu'on oublie les détails avec le temps",
+            "Parce que la pression accumulée rend la douceur physiquement impossible, et le déclencheur final est toujours disproportionné",
+            "Parce que c'est impoli d'attendre",
+            "Il ne le sabote pas : attendre est prudent"
+          ],
+          "bonneReponse": 1,
+          "feedback": "personne n'a jamais ouvert doucement une cocotte-minute. Et vu de l'extérieur, exploser sur un dentifrice fait passer trois semaines de patience pour de la folie : le stock te vole même la légitimité."
+        },
+        {
+          "id": "COM.5.S4.E2",
+          "type": "qcm",
+          "contexte": "Tu ouvres, plutôt bien, sur le compte commun. Mais en 30 secondes, tu ajoutes les soirées de «p», le désordre, et un souvenir de l'an dernier. «p» se fige et ne répond plus rien.",
+          "question": "Que s'est-il passé, et que faire là, tout de suite ?",
+          "options": [
+            "Continuer, tout est vrai après tout",
+            "Reconnaître l'évier : \"pardon, je mélange tout. On garde le compte commun pour ce soir, le reste je le note pour d'autres moments.\"",
+            "Conclure que «p» s'en fiche, vu le silence",
+            "Partir en claquant la porte"
+          ],
+          "bonneReponse": 1,
+          "feedback": "b est une réparation rapide du niveau 4 appliquée en direct : on trie, on garde un sujet, on sauve la conversation. Et le silence de «p» face à six dossiers n'est pas de l'indifférence : c'est de la saturation, tu sais désormais lire ça."
+        },
+        {
+          "id": "COM.5.S4.E3",
+          "type": "vrai_faux",
+          "affirmation": "Tout dire d'un coup est plus efficace : au moins, tout est sur la table.",
+          "bonneReponse": false,
+          "feedback": "face à six sujets, «p» ne peut en traiter aucun, donc se défend contre l'ensemble. Une table où l'on renverse tout n'est pas une table mise, c'est une table à débarrasser avant de pouvoir manger."
+        },
+        {
+          "id": "COM.5.S4.E4",
+          "type": "tri",
+          "consigne": "Classe chaque réaction : stocker ou traiter court.",
+          "categories": ["stocker", "traiter court"],
+          "items": [
+            {
+              "texte": "\"Je le note, et j'en parle dimanche matin au calme.\"",
+              "categorie": 1
+            },
+            {
+              "texte": "\"Je ne dis rien, ça finira bien par passer.\"",
+              "categorie": 0
+            },
+            { "texte": "\"5 minutes ce soir, sur un seul point.\"", "categorie": 1 },
+            {
+              "texte": "\"Je garde ça pour la prochaine dispute, ça fera des munitions.\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"Je lui envoie : on peut se garder 10 minutes demain ?\"",
+              "categorie": 1
+            }
+          ],
+          "feedback": "remarque \"ça fera des munitions\" : des munitions, c'est pour la guerre. Si tu armes tes silences, tu prépares une bataille, pas une conversation. Les couples solides désarment leurs stocks chaque semaine."
+        },
+        {
+          "id": "COM.5.S4.E5",
+          "type": "qcm",
+          "question": "La bonne unité de conversation difficile :",
+          "options": [
+            "Une grande mise au point trimestrielle, complète",
+            "Un sujet, un moment choisi, un format court, et les sujets récurrents reviennent en plusieurs petites fois",
+            "Le plus tard possible",
+            "Par messages écrits uniquement"
+          ],
+          "bonneReponse": 1,
+          "feedback": "court, ciblé, souvent. C'est moins spectaculaire qu'une grande explication, et c'est exactement pour ça que ça marche : personne n'a besoin d'armure pour 5 minutes sur un seul sujet."
+        }
+      ],
+      "memo": {
+        "id": "COM.5.F4",
+        "texte": "On n'ouvre pas doucement une cocotte-minute. Ne stocke pas, ne déverse pas tout : un sujet par conversation, court et souvent. Les munitions, c'est pour la guerre."
+      },
+      "action": {
+        "declencheur": "ce soir, 5 minutes ⟨seule|seul⟩, de quoi noter.",
+        "action": "fais l'inventaire honnête de ton stock actuel : tout ce que tu retiens \"pour ne pas faire d'histoires\". Liste-le. Puis choisis un seul sujet, et un moment cette semaine pour lui (règles de la session 2). Le reste attend son tour sur la liste : il ne pourrit plus à la cave.",
+        "variante": "dites-vous mutuellement juste le nombre d'éléments de vos stocks respectifs, sans le contenu, et souriez du chiffre. Puis chacun en choisit un, un seul, pour la semaine."
+      }
+    },
+    {
+      "numero": 5,
+      "titre": "quand c'est «p» qui démarre fort",
+      "rappels": [
+        {
+          "id": "COM.5.S5.R1",
+          "type": "qcm",
+          "question": "L'évier de cuisine (kitchen-sinking), c'est :",
+          "options": [
+            "Une technique de rangement",
+            "Déverser tous les sujets d'un coup, si bien que l'autre ne peut répondre à aucun",
+            "Une dispute dans la cuisine",
+            "Un rituel de réconciliation"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.5.S5.R2",
+          "type": "vrai_faux",
+          "affirmation": "Un sujet récurrent se règle en une seule grande conversation bien préparée.",
+          "bonneReponse": false,
+          "feedback": "il se règle en plusieurs petites conversations courtes et régulières. La grande explication unique est un mythe qui fabrique surtout du stockage."
+        }
+      ],
+      "fiche": {
+        "titre": "tu as autant de pouvoir quand tu reçois les 3 minutes",
+        "resume": "Tu ne choisis pas toujours le démarrage : parfois, c'est «p» qui ouvre brutalement. Premier outil : te souvenir qu'**un reproche est un besoin mal habillé**, et ça vaut aussi quand c'est toi qui le reçois. **Répondre au besoin plutôt qu'à l'emballage** désarme presque tout, parce que c'est la réponse que l'attaque n'attendait pas. Deuxième outil : **le redémarrage**, \"attends, on la refait ?\", et dans l'autre sens, \"pardon, je recommence\". Dans les couples solides, n'importe lequel des deux peut demander un take 2, et il est presque toujours accordé : on garde le fond, on refait la prise. L'idée contre-intuitive du jour : **celui qui reçoit les 3 premières minutes a autant de pouvoir sur elles que celui qui les lance**. Un seul des deux suffit à changer la note.",
+        "contenu": "Dernière pièce, la plus injuste et la plus puissante : tu ne choisis pas toujours le démarrage. Parfois, c'est «p» qui ouvre brutalement. Deux réflexes te tendent alors les bras, tu les connais depuis le niveau 1 : la défense et le retrait. Il existe **une troisième voie**, et elle change la donne.\n\nPremier outil : te souvenir du niveau 3. **Un reproche est un besoin mal habillé**, et ça vaut aussi quand c'est toi qui le reçois. \"Tu ne penses qu'à ton boulot !\" peut s'entendre \"tu me manques\". **Répondre au besoin plutôt qu'à l'emballage** désarme presque tout, parce que c'est la réponse que l'attaque n'attendait pas.\n\nDeuxième outil : **le redémarrage**. C'est une tentative de réparation appliquée à l'ouverture : \"attends, on la refait ? Redis-le-moi, je veux vraiment l'entendre.\" Et dans l'autre sens, si c'est toi qui as raté ta première note : \"pardon, je recommence.\" Gottman observe que dans les couples solides, n'importe lequel des deux peut demander un take 2, et qu'il est presque toujours accordé. Redémarrer n'est pas de la comédie : c'est du montage. **On garde le fond, on refait la prise.**\n\nL'idée contre-intuitive du jour : **celui qui reçoit les 3 premières minutes a autant de pouvoir sur elles que celui qui les lance**. Un seul des deux suffit à changer la note. Et quand même le redémarrage ne suffit plus, il reste la pause complète et les tentatives de réparation en plein vol : c'est le cœur du niveau 6, **la promesse la plus ancienne du programme**, tenue la semaine prochaine.",
+        "source": "Sources : Gottman, avec le niveau 3 (Rosenberg) en appui."
+      },
+      "exercices": [
+        {
+          "id": "COM.5.S5.E1",
+          "type": "qcm",
+          "question": "«p» ouvre brutalement. La lecture la plus utile de ce démarrage :",
+          "options": [
+            "Une déclaration de guerre à prendre au mot",
+            "Un besoin mal habillé : répondre au besoin, pas à l'emballage",
+            "Une preuve que la soirée est fichue",
+            "Un test de patience"
+          ],
+          "bonneReponse": 1,
+          "feedback": "c'est ton niveau 3, retourné comme un gant. Ce que tu as appris à traduire chez toi, tu peux maintenant le traduire chez «p», en direct. C'est la même grammaire, dans l'autre sens."
+        },
+        {
+          "id": "COM.5.S5.E2",
+          "type": "qcm_multi",
+          "contexte": "«p» lance sèchement : \"Super, encore une soirée console. Je compte pour du beurre, c'est noté.\"",
+          "question": "Deux réponses valables se cachent dans la liste. Lesquelles ?",
+          "options": [
+            "\"J'ai bien le droit de décompresser, toi et tes séries, on en parle ?\"",
+            "\"Ok. Sous le ton, j'entends que tu voulais qu'on passe la soirée ensemble, c'est ça ? Je finis cette partie et je suis à toi. Ou on se garde demain soir rien qu'à nous.\"",
+            "Poser la manette, silence glacial jusqu'au coucher",
+            "\"On la refait ? Demande-le-moi autrement, et il y a de grandes chances que je dise oui.\""
+          ],
+          "bonnesReponses": [1, 3],
+          "feedback": "b traduit l'emballage en besoin, reformule, valide et propose : tes niveaux 2 et 3 en une réplique. d offre le take 2 avec une pointe d'humour, sans capituler ni contre-attaquer. a mord à l'hameçon (contre-attaque plus évier), c le double au retrait glacial. Un seul des deux suffit à changer la note, et ce soir-là, ce sera toi."
+        },
+        {
+          "id": "COM.5.S5.E3",
+          "type": "vrai_faux",
+          "affirmation": "Si «p» démarre mal, la conversation est fichue, autant répondre sur le même ton.",
+          "bonneReponse": false,
+          "feedback": "l'étude des 3 minutes dit que les conversations finissent sur la note où elles commencent, mais la note d'ouverture se joue à deux. Le récepteur peut la transposer : besoin sous l'emballage, ou take 2. Fichue seulement si les deux le décident."
+        },
+        {
+          "id": "COM.5.S5.E4",
+          "type": "association",
+          "consigne": "Associe chaque raté d'ouverture à sa réparation.",
+          "gauche": [
+            "Tu as ouvert en critique, tu t'en rends compte à la deuxième phrase",
+            "«p» a ouvert brutalement",
+            "Vous êtes déjà à deux cavaliers en 20 secondes",
+            "Le moment est impossible (les invités sonnent à la porte)"
+          ],
+          "droite": [
+            "\"Pardon, je recommence : ...\"",
+            "\"On la refait ? Redis-le, je t'écoute pour de vrai.\"",
+            "\"Stop, mauvaises 3 minutes pour nous deux. On se refait un vrai départ après le dîner ?\"",
+            "\"Sujet important, pas maintenant : ce soir 21 h ?\""
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "quatre situations, une même logique : on ne sauve pas une mauvaise prise en la continuant, on la coupe et on en refait une. Le fond n'a rien perdu, la forme a tout gagné."
+        },
+        {
+          "id": "COM.5.S5.E5",
+          "type": "association",
+          "consigne": "Associe chaque session à sa question réflexe.",
+          "gauche": [
+            "les 3 minutes",
+            "le moment",
+            "la recette",
+            "le stock",
+            "le démarrage reçu"
+          ],
+          "droite": [
+            "\"c'est quoi ma première note ?\"",
+            "\"embuscade ou rendez-vous ?\"",
+            "\"doux sur la forme, ferme sur le fond ?\"",
+            "\"un sujet, ou l'évier ?\"",
+            "\"je réponds au besoin ou à l'emballage ?\""
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3], [4, 4]],
+          "feedback": "cinq questions réflexes de plus. Avec elles, tu ne subis plus jamais une ouverture de conversation : tu la joues, que tu sois côté archet ou côté cordes."
+        }
+      ],
+      "memo": {
+        "id": "COM.5.F5",
+        "texte": "Tu as autant de pouvoir sur les 3 premières minutes quand tu les reçois que quand tu les lances. Entends le besoin sous l'emballage, et n'aie jamais honte de demander un take 2."
+      },
+      "action": {
+        "declencheur": "choisis le moment cette semaine, avec les règles de la session 2.",
+        "action": "déroule le démarrage en douceur complet sur ton sujet récurrent, celui qui te suit depuis le niveau 3 et que tu as transformé en plainte au niveau 4 : reconnaissance si elle est sincère, je plus caméra, sentiment, besoin, demande polie. Si tu l'as déjà abordé, c'est exactement normal : les sujets récurrents se règlent en plusieurs petites conversations, celle-ci est la suivante. Et ta consigne bonus, selon ton style de démarrage de la session 1 : style direct et brut, écris ta première phrase avant ; style stockeur, un seul sujet, pas un de plus ; style contourneur, annonce le sujet dans ta toute première phrase ; style évitant, fixer le moment aujourd'hui, c'est déjà la moitié du travail.",
+        "variante": "après la conversation, demandez-vous mutuellement une note sur 10 pour vos 3 premières minutes. Pour rire, et pour de vrai."
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "COM.5.Q1",
+        "type": "qcm",
+        "question": "L'étude de Carrère et Gottman montre que :",
+        "options": [
+          "Les disputes doivent durer moins de 3 minutes",
+          "L'issue d'une conversation de 15 minutes se lit dans ses 3 premières minutes",
+          "Il faut préparer ses conversations 3 jours à l'avance",
+          "Les couples heureux parlent moins"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.5.Q2",
+        "type": "vrai_faux",
+        "affirmation": "Les conversations finissent presque toujours sur la note où elles commencent.",
+        "bonneReponse": true
+      },
+      {
+        "id": "COM.5.Q3",
+        "type": "qcm",
+        "question": "Demander \"c'est un bon moment pour parler de X ?\" :",
+        "options": [
+          "Rend la conversation trop solennelle",
+          "Transforme «p» en participant volontaire plutôt qu'en accusé surpris",
+          "Donne à «p» le pouvoir d'éviter le sujet pour toujours",
+          "Est réservé aux sujets graves"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.5.Q4",
+        "type": "qcm",
+        "question": "Reporter une conversation difficile :",
+        "options": [
+          "Est toujours de la lâcheté",
+          "La protège si un moment de reprise est fixé ensemble, l'enterre sinon",
+          "Est la meilleure stratégie par défaut",
+          "N'a aucun effet"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.5.Q5",
+        "type": "qcm",
+        "question": "La recette du démarrage en douceur :",
+        "options": [
+          "Compliment, critique, compliment",
+          "Reconnaissance sincère, je plus fait caméra, sentiment, besoin, demande polie",
+          "Preuves, arguments, conclusion",
+          "Humour, surprise, ultimatum"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.5.Q6",
+        "type": "qcm",
+        "question": "\"Doux sur la forme, ferme sur le fond\" signifie :",
+        "options": [
+          "Qu'il faut réduire ses exigences pour être gentil",
+          "Que la douceur porte sur la manière, et que la demande de fond peut rester entière",
+          "Qu'il faut alterner douceur et fermeté",
+          "Que le fond n'a plus d'importance"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.5.Q7",
+        "type": "qcm",
+        "question": "Le stock et l'évier de cuisine :",
+        "options": [
+          "Sont des signes de patience admirable",
+          "Rendent la douceur impossible et empêchent «p» de répondre à quoi que ce soit : un sujet par conversation, court et souvent",
+          "Sont efficaces pour les grands bilans",
+          "Ne concernent que les couples récents"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.5.Q8",
+        "type": "qcm",
+        "question": "«p» ouvre la conversation brutalement. Les deux outils de ce niveau :",
+        "options": [
+          "Se défendre, puis se retirer",
+          "Entendre le besoin sous l'emballage, ou proposer un redémarrage (\"on la refait ?\")",
+          "Répondre sur le même ton pour équilibrer",
+          "Noter le grief pour plus tard"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.5.Q9",
+        "type": "qcm",
+        "question": "Dans la boucle d'écoute, quelle étape vient juste après la reformulation ?",
+        "options": [
+          "Donner son avis",
+          "Valider l'émotion",
+          "Poser une question fermée",
+          "Conclure"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.5.Q10",
+        "type": "qcm",
+        "question": "Chez les couples stables observés par Gottman, le ratio pendant les désaccords est d'environ :",
+        "options": [
+          "1 interaction positive pour 1 négative",
+          "5 interactions positives pour 1 négative",
+          "2 négatives pour 1 positive",
+          "10 négatives pour 1 positive"
+        ],
+        "bonneReponse": 1
+      }
+    ],
+    "messageValidation": "Niveau 5 validé. Tu sais maintenant ouvrir une conversation sensible, et même rattraper celles qui s'ouvrent mal. Au niveau 6, la promesse la plus ancienne du programme est enfin tenue : le protocole complet de la pause, et les tentatives de réparation en pleine conversation.",
+    "messageEchec": "Pas encore, et c'est normal : ce niveau assemble beaucoup de pièces des niveaux précédents. Tes 5 fiches mémo résument l'essentiel. Relis-les tranquillement, et retente quand tu veux."
+  },
+  "special": null
+}
