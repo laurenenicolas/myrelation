@@ -23,6 +23,7 @@ import attachementNiveau10 from '../content/attachement/niveau-10.json';
 import langagesNiveau1 from '../content/langages/niveau-1.json';
 import langagesNiveau2 from '../content/langages/niveau-2.json';
 import langagesNiveau3 from '../content/langages/niveau-3.json';
+import langagesNiveau4 from '../content/langages/niveau-4.json';
 
 /**
  * Registre des niveaux disponibles au format v2 (contenu JSON).
@@ -61,6 +62,7 @@ const V2_LEVELS: Partial<Record<DimensionKey, Record<number, LevelV2>>> = {
     1: langagesNiveau1 as unknown as LevelV2,
     2: langagesNiveau2 as unknown as LevelV2,
     3: langagesNiveau3 as unknown as LevelV2,
+    4: langagesNiveau4 as unknown as LevelV2,
   },
 };
 

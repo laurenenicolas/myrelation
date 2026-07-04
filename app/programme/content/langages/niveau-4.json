@@ -1,0 +1,771 @@
+{
+  "id": "LAM.4",
+  "dimension": "langages_amour",
+  "niveau": 4,
+  "titre": "parler une langue étrangère",
+  "phase": "pratiquer",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "le passeport",
+      "rappels": [
+        {
+          "id": "LAM.4.S1.R1",
+          "type": "qcm",
+          "question": "Le réflexe du miroir dit que chacun donne spontanément :",
+          "options": [
+            "Ce que l'autre attend",
+            "Dans sa propre langue",
+            "Au hasard",
+            "Le moins possible"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Et c'est tout le sujet de la semaine : ton élan naturel connaît une seule direction, tu vas lui en apprendre une deuxième."
+        },
+        {
+          "id": "LAM.4.S1.R2",
+          "type": "qcm",
+          "question": "Ce qui nourrit le plus un couple, d'après la recherche vue au niveau 1 :",
+          "options": [
+            "Être assortis sur la même langue",
+            "Bien se répondre au besoin exprimé",
+            "Multiplier les grands gestes",
+            "Tout deviner sans parler"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Voilà la raison d'être de ce niveau : on ne change pas vos langues, on apprend à se répondre. Le bilinguisme est le chemin le plus court entre vos 2 profils."
+        },
+        {
+          "id": "LAM.4.S1.R3",
+          "type": "qcm",
+          "question": "Dire ta langue à «p», d'après le niveau 2, c'est :",
+          "options": [
+            "Passer commande",
+            "Une information, jamais une exigence",
+            "Une preuve de faiblesse",
+            "Inutile"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Et la règle vaut dans les 2 sens : t'entraîner à la langue de «p» n'oblige «p» à rien non plus. Ton entraînement est un cadeau sans facture."
+        },
+        {
+          "id": "LAM.4.S1.R4",
+          "type": "qcm",
+          "question": "Les gestes de «p» envers ses proches valent de l'or comme indices parce que :",
+          "options": [
+            "Ils sont plus grands",
+            "Ils échappent à votre dynamique de couple : l'élan à l'état brut",
+            "Ils sont plus fréquents",
+            "Ils coûtent plus cher"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Ressors ton carnet du niveau 3 : il change de métier aujourd'hui. Les gestes que tu y as notés deviennent tes premiers modèles de conversation."
+        },
+        {
+          "id": "LAM.4.S1.R5",
+          "type": "qcm",
+          "question": "La meilleure fenêtre pour lire la joie de «p» :",
+          "options": [
+            "La seconde du geste",
+            "Les jours d'après : ce qui revient sans y être invité",
+            "Les grandes occasions",
+            "Il n'y en a pas"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Garde cette fenêtre précieusement : cette semaine, elle servira à évaluer TES gestes. Règle d'or à venir : ne jamais conclure le soir même."
+        },
+        {
+          "id": "LAM.4.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Vérification de ta prédiction",
+          "rappelStockage": {
+            "exerciceId": "LAM.3.S5.PRED",
+            "etiquette": "Ta prédiction du niveau 3",
+            "repli": "Repense au pari que tu avais posé en fin de niveau 3 sur ton premier geste dans la langue de «p»."
+          },
+          "question": "Alors, cet intervalle : qu'est-ce qui s'est réellement passé ?",
+          "options": [
+            "J'ai tenté au moins 1 geste, et il a touché",
+            "J'ai tenté, mais c'était maladroit, ou bien le geste n'a pas semblé lu",
+            "Je n'ai pas tenté"
+          ],
+          "feedbacksParOption": [
+            "Réussite : l'entraînement a commencé tout seul, et le premier essai a porté. Note ce geste quelque part : il devient ton geste de référence, celui qu'on répète les jours de doute.",
+            "La matière première idéale, sincèrement : ce niveau enseigne précisément l'art du geste maladroit qui progresse, et la lecture en différé qui sauve les gestes crus \"non lus\". Tu as un tour d'avance, pas un échec de retard.",
+            "Aucun retard : certains passeports attendent un peu avant le premier voyage. Ce niveau est exactement construit pour débloquer ce passage, et tu vas découvrir que la première marche fait 2 minutes, pas un discours."
+          ],
+          "stocke": true
+        }
+      ],
+      "fiche": {
+        "titre": "le passeport, et la première phrase",
+        "resume": "Bienvenue dans la phase **Pratiquer**. Trois niveaux durant, tu as appris à lire : ta langue et son origine, puis la langue de «p». Ce savoir est ton **passeport** : il ouvre la frontière, mais il ne parle pas à ta place. Car voici la loi de toutes les langues du monde : **on n'apprend pas une langue en lisant sa grammaire, on l'apprend en la parlant mal d'abord**. Ce niveau est donc un entraînement, pas un cours : des **gestes minuscules**, dans une langue qui n'est pas la tienne, avec le droit plein et entier d'être ⟨débutante|débutant⟩. Le programme : sonner juste dans une langue apprise (session 2), la méthode des gestes minuscules (session 3), l'art de la maladresse (session 4), ton premier bilan de bilingue (session 5). Et un mythe à abattre dès demain : **\"si ce n'est pas spontané, ça ne compte pas.\"** Prépare tes objections : elles sont attendues.",
+        "contenu": "Promesse tenue : Tu sais lire la langue de «p», il est temps d'apprendre à la parler. Au niveau 4, tu deviens bilingue : un entraînement par gestes minuscules aux langues qui ne te sont pas naturelles, sans jouer un rôle ni te trahir, avec la langue de «p» comme première langue étrangère.\n\nPourquoi cette session compte 5 rappels au lieu de 3 : on vérifie le passeport avant le voyage. Tout ce que tu emportes tient en 4 lignes : ton profil (pour choisir la langue cible), ton carnet d'observation (pour tes premiers modèles), la fenêtre des jours d'après (pour évaluer tes essais), et \"informer n'est pas exiger\" (pour répondre si «p» questionne). Rien de neuf à apprendre là-dedans : tout change simplement de métier, de la lecture vers la pratique.\n\nLe statut du débutant, maintenant. Personne ne juge un adulte qui apprend l'italien de mal rouler les r la première semaine : accorde-toi exactement la même grâce. La maladresse des débuts n'est pas un défaut de sincérité, c'est un stade de l'apprentissage, et il passe."
+      },
+      "exercices": [
+        {
+          "id": "LAM.4.S1.E1",
+          "type": "qcm",
+          "question": "Comment s'apprend une langue, pour de vrai ?",
+          "options": [
+            "En lisant sa grammaire jusqu'à la connaître par cœur",
+            "En la parlant mal d'abord, puis un peu moins mal, puis bien",
+            "En attendant de se sentir ⟨prête|prêt⟩",
+            "En regardant les autres la parler"
+          ],
+          "bonneReponse": 1,
+          "feedback": "3 niveaux durant, tu as étudié la grammaire, et c'était indispensable. Mais aucune grammaire n'a jamais fait parler personne : la phase Pratiquer commence ici, et elle commence par le droit à l'erreur."
+        },
+        {
+          "id": "LAM.4.S1.E2",
+          "type": "association",
+          "consigne": "Ton passeport : associe chaque acquis à son nouveau métier d'entraînement.",
+          "gauche": [
+            "Ton profil des langages (niveaux 2 et 3)",
+            "Ton carnet d'observation des proches (niveau 3)",
+            "La fenêtre des jours d'après (niveau 3)",
+            "\"Informer n'est pas exiger\" (niveau 2)"
+          ],
+          "droite": [
+            "Choisir ta langue d'entraînement",
+            "Fournir tes premiers modèles de gestes",
+            "Évaluer tes propres essais sans conclure trop tôt",
+            "Répondre si «p» questionne, sans passer commande ni t'excuser"
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "Rien de neuf dans ce tableau, et c'est voulu : tout ton matériel existe déjà. La seule nouveauté de la semaine, c'est l'usage : chaque outil de lecture devient un outil de pratique."
+        },
+        {
+          "id": "LAM.4.S1.E3",
+          "type": "qcm",
+          "contexte": "Une amie connaît la langue de son compagnon depuis des mois (\"le concret, clairement\") mais n'a encore rien tenté : \"J'attends que ça vienne naturellement, sinon ce sera artificiel.\"",
+          "question": "Qu'en dit ce niveau ?",
+          "options": [
+            "Elle a raison : seul le spontané compte",
+            "Le naturel viendra APRÈS la pratique, jamais avant : attendre la spontanéité pour commencer, c'est attendre de savoir nager pour entrer dans l'eau",
+            "Elle devrait renoncer : ce n'est pas sa langue",
+            "Elle doit d'abord tout annoncer en grande pompe"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Dans toutes les langues du monde, l'aisance suit la pratique. Son \"artificiel\" d'aujourd'hui est le \"naturel\" de dans 2 mois, à une condition : commencer. Le mythe complet tombe demain, preuves à l'appui."
+        },
+        {
+          "id": "LAM.4.S1.E4",
+          "type": "vrai_faux",
+          "affirmation": "Un geste que tu dois choisir consciemment compte moins qu'un geste qui te vient tout seul.",
+          "bonneReponse": false,
+          "feedback": "L'effort ne retire rien au geste, il y ajoute une information : sortir de sa langue maternelle ne se fait que pour quelqu'un qui compte. La démonstration complète arrive demain."
+        },
+        {
+          "id": "LAM.4.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Au seuil de l'entraînement, qu'est-ce qui te retient le plus ?",
+          "options": [
+            "La peur de sonner faux",
+            "La peur d'être ⟨maladroite|maladroit⟩",
+            "Ne pas savoir quoi faire, concrètement",
+            "La peur que «p» remarque le changement et le questionne"
+          ],
+          "feedbackCommun": "Enregistré, et bonne nouvelle : chaque frein a sa session cette semaine. Le faux (session 2), le concret (session 3), la maladresse et les questions de «p» (session 4). La session 5 te reposera exactement la même question : on mesurera le chemin.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "LAM.4.F1",
+        "texte": "Ton savoir des 3 premiers niveaux est un passeport : il ouvre la frontière, il ne parle pas à ta place. Une langue s'apprend en la parlant mal d'abord : la phase Pratiquer commence par le droit d'être ⟨débutante|débutant⟩."
+      },
+      "action": {
+        "declencheur": "ce soir, au calme.",
+        "action": "rouvre mentalement ton carnet du niveau 3 et choisis 1 geste observé chez «p» (envers toi ou envers un proche) qui pourrait devenir ton premier geste témoin. Ne le fais pas encore : choisis-le, c'est tout.",
+        "variante": "si «p» demande sur quoi tu travailles cette semaine, la réponse honnête tient en une phrase : \"j'apprends à parler ta langue.\" Elle n'exige rien et dit tout.",
+        "varianteBis": "si le carnet te semble maigre, repêche 1 geste dans tes souvenirs, même ancien : les modèles ne périment pas.",
+        "varianteBisLabel": "Variante solo"
+      },
+      "aDemain": "Demain, on abat le mythe le plus coriace de la dimension : \"si ce n'est pas spontané, ça ne compte pas.\" Prépare tes objections, elles sont attendues."
+    },
+    {
+      "numero": 2,
+      "titre": "sonner juste dans une langue apprise",
+      "rappels": [
+        {
+          "id": "LAM.4.S2.R1",
+          "type": "qcm",
+          "question": "D'après la session 1, une langue s'apprend :",
+          "options": [
+            "En attendant l'inspiration",
+            "En la parlant mal d'abord",
+            "En théorie seulement",
+            "En une seule fois"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Le droit à l'erreur est posé. Reste l'objection classique : \"oui, mais si je me force, ce n'est pas sincère.\" C'est le programme du jour."
+        },
+        {
+          "id": "LAM.4.S2.R2",
+          "type": "vrai_faux",
+          "affirmation": "Ton passeport (profil, carnet, fenêtre des jours d'après) suffit : il parlera à ta place.",
+          "bonneReponse": false,
+          "feedback": "Il ouvre la frontière, rien de plus. La parole, c'est le geste, et le premier arrive dans 2 jours : aujourd'hui on règle la question de la voix."
+        }
+      ],
+      "fiche": {
+        "titre": "l'accent, pas le costume",
+        "resume": "Le mythe : \"si je dois y penser, ce n'est pas sincère.\" Renverse-le une bonne fois : **l'effort ne falsifie pas un geste, il le signe**. Un geste facile dit \"ça ne m'a rien coûté\" ; un geste choisi dans la langue de «p» dit \"j'ai pensé à toi assez longtemps pour sortir de ma langue maternelle\". Lequel des 2 en dit le plus ? Ensuite, la distinction qui protège tout : **jouer un rôle** et **parler une langue**, ce n'est pas pareil. Le rôle imite quelqu'un d'autre ; la langue exprime **toi**, dans un autre canal. D'où la règle de l'**accent** : tu parleras la langue de «p» avec ton accent, et c'est exactement ce qu'il faut. Si ta langue maternelle est l'humour, ton premier geste services arrivera avec une blague collée dessus : parfait. On ne te demande pas de devenir «p». On te demande de te faire comprendre.",
+        "contenu": "Le vrai visage du \"je ne veux pas me forcer\" : parfois une sagesse (protéger ta voix), souvent le piège de l'excuse du niveau 1 en costume neuf. Le test honnête tient en une question : est-ce que je refuse de me trahir, ou est-ce que je refuse l'inconfort d'apprendre ? La première réponse protège quelque chose de précieux, la seconde protège seulement le canapé.\n\nEt ce que «p» perçoit vraiment, pour finir : la recherche est claire, ce qui touche, c'est de se sentir vu et compris. Un geste un peu raide qui vise juste bat, de loin, un geste fluide qui vise à côté. Ton accent n'est pas un obstacle entre «p» et toi : il est la preuve que c'est bien toi qui parles."
+      },
+      "exercices": [
+        {
+          "id": "LAM.4.S2.E1",
+          "type": "vrai_faux",
+          "affirmation": "L'effort falsifie un geste d'amour.",
+          "bonneReponse": false,
+          "feedback": "Il le signe. Sortir de sa langue maternelle ne se fait que pour quelqu'un qui compte : l'effort est une information, pas une trahison."
+        },
+        {
+          "id": "LAM.4.S2.E2",
+          "type": "qcm",
+          "contexte": "Un ami t'explique, convaincu : \"Ma copine adore les petits mots. Mais moi, écrire des trucs doux, c'est pas moi. Si je me force, c'est du théâtre.\"",
+          "question": "La réponse la plus juste ?",
+          "options": [
+            "Il a raison : qu'il n'écrive jamais rien",
+            "Le théâtre, ce serait imiter quelqu'un d'autre. Un mot à SA manière (bref, factuel, drôle s'il est drôle) reste sa voix, dans un autre canal : c'est une langue, pas un rôle",
+            "Il n'a qu'à recopier des citations trouvées en ligne",
+            "C'est à sa copine de changer de langue"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Personne ne lui demande d'écrire comme un poète : on lui demande d'écrire comme LUI. Trois mots factuels de sa main toucheront plus qu'une page empruntée, précisément parce qu'ils sont reconnaissables."
+        },
+        {
+          "id": "LAM.4.S2.E3",
+          "type": "qcm",
+          "question": "La différence entre jouer un rôle et parler une langue étrangère :",
+          "options": [
+            "Aucune, c'est pareil",
+            "Le rôle imite quelqu'un d'autre ; la langue exprime toi, dans un autre canal",
+            "Le rôle est plus honnête",
+            "La langue demande moins d'effort"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Garde cette boussole toute la semaine : si un geste te fait dire \"ce n'est pas moi qui parle\", ajuste l'accent. S'il te fait dire \"c'est moi, dans une langue nouvelle\", tu es exactement au bon endroit."
+        },
+        {
+          "id": "LAM.4.S2.E4",
+          "type": "tri",
+          "consigne": "Classe chaque geste : accent (toi, dans sa langue) ou costume (quelqu'un d'autre).",
+          "categories": ["Accent (toi, dans sa langue)", "Costume (quelqu'un d'autre)"],
+          "items": [
+            { "texte": "Glisser une blague dans ton premier mot doux, parce que l'humour, c'est toi", "categorie": 0 },
+            { "texte": "Copier mot pour mot une déclaration vue en ligne", "categorie": 1 },
+            { "texte": "Offrir un service avec un simple \"voilà, une épine de moins\"", "categorie": 0 },
+            { "texte": "Réciter un compliment appris par cœur, sur un ton solennel qui ne te ressemble pas", "categorie": 1 },
+            { "texte": "Prendre la main de «p» 5 secondes, même si ton geste manque encore de naturel", "categorie": 0 },
+            { "texte": "Imiter la façon de faire d'un couple d'amis parce que \"ça a l'air de marcher chez eux\"", "categorie": 1 }
+          ],
+          "feedback": "L'accent garde ta voix, jusque dans la raideur des débuts ; le costume emprunte celle d'un autre. «p» connaît ta voix mieux que personne : c'est elle qui rend le geste crédible."
+        },
+        {
+          "id": "LAM.4.S2.E5",
+          "type": "qcm_multi",
+          "question": "Coche ce que l'authenticité permet vraiment.",
+          "options": [
+            "Adapter chaque geste à ta manière",
+            "Refuser tout inconfort au nom du \"je ne me force pas\"",
+            "Garder ton humour, même dans une langue sérieuse",
+            "Renoncer parce que le premier essai sonnait bizarre",
+            "Avancer par gestes qui te ressemblent, même imparfaits"
+          ],
+          "bonnesReponses": [0, 2, 4],
+          "feedback": "\"Je ne veux pas me trahir\" protège ta voix ; \"je ne veux pas me forcer\" protège ton confort. Le premier est une boussole, le second est le piège de l'excuse du niveau 1, en costume neuf."
+        }
+      ],
+      "memo": {
+        "id": "LAM.4.F2",
+        "texte": "L'effort ne falsifie pas un geste, il le signe : sortir de ta langue maternelle pour «p» en dit plus long qu'un geste facile. Parle la langue de «p» avec ton accent : on ne te demande pas de devenir «p»."
+      },
+      "action": {
+        "declencheur": "la prochaine fois que tu te dis \"ça ne me ressemble pas\".",
+        "action": "au lieu de renoncer, traduis le geste dans ton accent : ajoute ta touche (ton humour, ta brièveté, ta sobriété) et garde-le au programme.",
+        "variante": "demande à «p», par pure curiosité, quel geste venant de toi semblerait \"très toi\" même dans une langue nouvelle. La réponse est souvent un cadeau.",
+        "varianteBis": "écris ton premier geste en 2 versions : la version costume (pas toi) et la version accent (toi). Garde la seconde, jette la première.",
+        "varianteBisLabel": "Variante solo"
+      },
+      "aDemain": "Demain, place au concret : la méthode des gestes minuscules, ton répertoire de premiers pas à 2 minutes, et le choix de ta langue d'entraînement."
+    },
+    {
+      "numero": 3,
+      "titre": "la méthode des gestes minuscules",
+      "rappels": [
+        {
+          "id": "LAM.4.S3.R1",
+          "type": "qcm",
+          "question": "D'après la session 2, l'effort mis dans un geste :",
+          "options": [
+            "Le falsifie",
+            "Le signe : sortir de sa langue ne se fait que pour quelqu'un qui compte",
+            "Le rend pathétique",
+            "N'a aucun effet"
+          ],
+          "bonneReponse": 1,
+          "feedback": "La question de la voix est réglée. Reste la question des mains : quoi faire, exactement, et à quelle taille. C'est aujourd'hui."
+        },
+        {
+          "id": "LAM.4.S3.R2",
+          "type": "vrai_faux",
+          "affirmation": "Parler la langue de «p» avec ton accent est un défaut à corriger.",
+          "bonneReponse": false,
+          "feedback": "Ton accent est la preuve que c'est toi qui parles, et «p» reconnaît ta voix entre mille. Le costume trompe, l'accent signe."
+        }
+      ],
+      "fiche": {
+        "titre": "la méthode des gestes minuscules",
+        "resume": "La règle d'or de tout entraînement : **commence ridiculement petit**. Un geste de **2 minutes maximum**, à faible enjeu, renouvelable. Pourquoi pas un grand geste inaugural ? Parce qu'un grand geste dans une langue étrangère cumule tous les risques : maladresse probable, coût élevé, découragement garanti si l'accueil déçoit. Le micro-geste, lui, s'entraîne sans danger : raté, il ne coûte rien ; réussi, il t'apprend. La progression s'appelle **l'échelle du bilinguisme** : 1. **le geste témoin** : repêche dans ton carnet du niveau 3 un geste que «p» fait à ses proches, et rejoue-le pour «p», tel quel. 2. **le geste adapté** : le même, avec ton accent. 3. **le geste inventé** : le tien, dans sa langue. Et le contre-intuitif du jour : si ton premier geste te semble presque trop petit pour compter, **c'est exactement la bonne taille**.",
+        "contenu": "Le répertoire des premiers pas, 2 minutes chrono, un par langue. **Paroles** : nomme 1 acte précis de la journée (\"la façon dont tu as géré la voisine, chapeau\") : pas d'adjectif pompeux, l'acte suffit. **Moments** : \"je me pose avec toi 10 minutes\", téléphones dans l'autre pièce, sans cérémonie. **Services** : enlève 1 épine du pied de «p» sans l'annoncer (le rendez-vous repoussé depuis des semaines, l'objet à recoller). **Cadeaux** : rapporte 1 petite chose vue qui t'a fait penser à «p» (le carnet exact, la revue feuilletée en caisse), avec un simple \"j'ai vu ça, j'ai pensé à toi\". **Toucher** : change de place, assieds-toi côté «p», épaule contre épaule, sans commentaire. Remarque le fil commun : la **précision**. C'est ton niveau 1 appliqué.\n\nQuelle langue d'abord ? Par défaut, la langue observée de «p» : c'est ta première langue étrangère promise. Si vous partagez la même langue de tête, prends le canal secondaire de «p», ou ta langue la plus lointaine : l'entraînement vaut pour toutes, et un profil bilingue large finit toujours par servir.\n\nDernier principe : **la fréquence bat l'intensité**. Trois micro-gestes répartis dans la semaine pèsent plus lourd qu'un geste moyen concentré sur un seul soir : les langues s'installent par répétition, jamais par exploit."
+      },
+      "exercices": [
+        {
+          "id": "LAM.4.S3.E1",
+          "type": "qcm",
+          "question": "La bonne taille pour ton premier geste dans une langue étrangère :",
+          "options": [
+            "Un grand geste inaugural, pour marquer le coup",
+            "Un geste de 2 minutes maximum, à faible enjeu, renouvelable",
+            "Un geste énorme mais unique",
+            "Aucun geste avant d'être ⟨sûre|sûr⟩ de toi"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Le grand geste inaugural cumule tous les risques : maladresse probable, coût élevé, découragement si l'accueil déçoit. Le micro-geste s'entraîne sans danger : raté, il ne coûte rien ; réussi, il t'apprend."
+        },
+        {
+          "id": "LAM.4.S3.E2",
+          "type": "remise_en_ordre",
+          "consigne": "Remets l'échelle du bilinguisme dans l'ordre.",
+          "items": [
+            "Tu inventes ton propre geste dans sa langue",
+            "Tu repêches dans ton carnet un geste que «p» fait à ses proches",
+            "Tu rejoues ce geste pour «p», tel quel : le geste témoin",
+            "Tu le refais à ta manière : le geste adapté, avec ton accent"
+          ],
+          "ordreCorrect": [1, 2, 3, 0],
+          "feedback": "Du recopiage à la création, comme dans toutes les langues : on répète des phrases entendues avant d'écrire les siennes. Ton carnet du niveau 3 vient officiellement de devenir un manuel de conversation."
+        },
+        {
+          "id": "LAM.4.S3.E3",
+          "type": "association",
+          "consigne": "Associe chaque premier pas de 2 minutes à sa langue.",
+          "gauche": [
+            "Nommer 1 acte précis de la journée : \"la façon dont tu as géré la voisine, chapeau\"",
+            "\"Je me pose avec toi 10 minutes\", téléphones dans l'autre pièce",
+            "Régler sans l'annoncer le rendez-vous que «p» repousse depuis des semaines",
+            "Rapporter la revue que «p» feuillette toujours en caisse : \"j'ai vu ça, j'ai pensé à toi\"",
+            "T'asseoir côté «p» sur le canapé, épaule contre épaule, sans commentaire"
+          ],
+          "droite": ["Paroles", "Moments", "Services", "Cadeaux", "Toucher"],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3], [4, 4]],
+          "feedback": "5 gestes, aucun au-dessus de 2 minutes ni de quelques euros, et chacun parle distinctement sa langue. Le fil commun, c'est la précision : l'acte nommé, la revue exacte, l'épine identifiée. La précision, c'est ce qui fait mouche."
+        },
+        {
+          "id": "LAM.4.S3.E4",
+          "type": "qcm",
+          "contexte": "Pour son premier geste en paroles, un collègue prévoit une lettre de 3 pages, \"pour bien faire les choses\".",
+          "question": "Ton conseil de la semaine ?",
+          "options": [
+            "Parfait : plus c'est long, plus c'est sincère",
+            "Redimensionner : une phrase précise ce soir vaut mieux que 3 pages en fin de semaine. La lettre viendra peut-être un jour, au stade du geste inventé, quand la langue sera rodée",
+            "Renoncer aux paroles, trop risqué",
+            "Faire écrire la lettre par une IA"
+          ],
+          "bonneReponse": 1,
+          "feedback": "La lettre de 3 pages, c'est le grand geste inaugural : coût maximal, maladresse probable, découragement garanti si l'accueil déçoit. Une phrase précise, elle, s'entraîne. Et de phrase en phrase, la lettre s'écrira presque toute seule."
+        },
+        {
+          "id": "LAM.4.S3.E5",
+          "type": "auto_positionnement",
+          "rappelStockage": {
+            "exerciceId": "LAM.3.S5.E5",
+            "etiquette": "La langue observée de «p» (profil version 2)",
+            "repli": "Repense à la langue de tête que tu avais observée chez «p» au niveau 3."
+          },
+          "question": "Choisis ta langue d'entraînement. Par défaut : la langue observée de «p». Si vous partagez la même langue de tête, prends le canal secondaire de «p», ou ta langue la plus lointaine.",
+          "options": [
+            "Les paroles",
+            "Les moments",
+            "Les services",
+            "Les cadeaux",
+            "Le toucher"
+          ],
+          "feedbackCommun": "Enregistré, et noté au profil. Un seul front à la fois : la semaine appartient à cette langue, les autres attendront leur tour. Ton geste témoin de ce soir se joue dedans, 2 minutes, pas plus.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "LAM.4.F3",
+        "texte": "Commence ridiculement petit : 2 minutes maximum, à faible enjeu, renouvelable. L'échelle du bilinguisme : le geste témoin, le geste adapté, le geste inventé. Trop petit pour compter, c'est la bonne taille."
+      },
+      "action": {
+        "declencheur": "aujourd'hui, avant la fin de la journée.",
+        "action": "exécute ton geste témoin (2 minutes maximum) dans ta langue d'entraînement. Sans annonce, sans cérémonie, sans guetter la réaction.",
+        "variante": "rien à signaler à «p» : le geste EST l'action à deux.",
+        "varianteBis": "si «p» n'est pas là, presque toutes les langues ont leur version à distance (un message qui nomme un acte précis, une épine réglée de loin, la petite chose commandée). Le toucher attendra le retour, et c'est très bien.",
+        "varianteBisLabel": "Variante solo"
+      },
+      "aDemain": "Demain, l'art de la maladresse : les 3 réceptions possibles de tes premiers gestes, et la phrase qui répond à \"qu'est-ce qui te prend ?\" sans tout déballer."
+    },
+    {
+      "numero": 4,
+      "titre": "l'art de la maladresse",
+      "rappels": [
+        {
+          "id": "LAM.4.S4.R1",
+          "type": "qcm",
+          "question": "D'après la session 3, le premier geste idéal :",
+          "options": [
+            "Grand et mémorable",
+            "Si petit qu'il semble presque ne pas compter : 2 minutes, faible enjeu, renouvelable",
+            "Coûteux, pour prouver",
+            "Annoncé à l'avance"
+          ],
+          "bonneReponse": 1,
+          "feedback": "La taille est réglée. Aujourd'hui, on regarde ce qui se passe APRÈS le geste : les 3 réceptions possibles, et quoi faire de chacune."
+        },
+        {
+          "id": "LAM.4.S4.R2",
+          "type": "qcm",
+          "question": "L'échelle du bilinguisme, dans l'ordre :",
+          "options": [
+            "Inventé, adapté, témoin",
+            "Témoin (rejouer un geste observé), adapté (avec ton accent), inventé (le tien)",
+            "Adapté, témoin, inventé",
+            "Il n'y a pas d'ordre"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Du recopiage vers la création, comme toutes les langues. Et à chaque barreau, la même protection : le droit d'être ⟨maladroite|maladroit⟩. Justement, parlons-en."
+        }
+      ],
+      "fiche": {
+        "titre": "l'art de la maladresse",
+        "resume": "Sois ⟨rassurée|rassuré⟩ une fois pour toutes : **la maladresse est la preuve que tu t'entraînes vraiment**. Personne n'est maladroit dans sa zone de confort. Tes premiers gestes connaîtront 3 réceptions possibles. 1. **Ça touche** : note le geste et le moment, et renouvelle. 2. **Ça passe inaperçu** : normal, et tu sais déjà pourquoi : la joie se lit dans les jours d'après, pas dans la minute. Cette fenêtre du niveau 3 s'applique désormais à TES gestes : **ne conclus jamais le soir même**. 3. **Ça surprend** : \"qu'est-ce qui te prend, en ce moment ?\" Réponds par la **transparence simple** : \"j'essaie de faire plus attention à ce qui te fait du bien.\" Une phrase, aucune théorie, aucune leçon. Et le garde-fou du niveau, non négociable : **le geste réclamé s'annule**. \"Tu as vu ce que j'ai fait ?\" transforme un cadeau en facture : la caisse du marchandage, encore elle, reste fermée.",
+        "contenu": "Le journal d'entraînement, ton outil de la semaine : 3 colonnes. Le geste (quoi, quand), la réception à chaud (un mot suffit), et ce qui revient dans les jours d'après. Les 2 premières colonnes se remplissent le soir même ; la troisième est la seule qui autorise une conclusion.\n\nPourquoi le \"plat\" n'existe presque pas : un geste apparemment tombé à plat livre toujours une donnée (le canal ? le moment ? l'accent ?), et souvent il n'est pas tombé du tout : il travaille en silence. Le merci sec non plus n'est pas un rejet : certaines personnes reçoivent en sourdine, tu le sais depuis le niveau 3, et le niveau 5 t'apprendra à entendre leurs plus petits retours.\n\nUn mot sur la répétition, pour finir : répéter le même micro-geste ne l'use pas. Dans une langue apprise, la constance est précisément ce qui rend le geste crédible : on se méfie d'un unique grand geste, on se fie à ceux qui reviennent."
+      },
+      "exercices": [
+        {
+          "id": "LAM.4.S4.E1",
+          "type": "vrai_faux",
+          "affirmation": "Être ⟨maladroite|maladroit⟩ dans tes premiers gestes est un mauvais signe.",
+          "bonneReponse": false,
+          "feedback": "C'est le signe que tu t'entraînes vraiment : personne n'est maladroit dans sa zone de confort. La maladresse des débuts prouve le déplacement, et elle fond avec la répétition."
+        },
+        {
+          "id": "LAM.4.S4.E2",
+          "type": "qcm",
+          "contexte": "Tu as réglé le rendez-vous chez le coiffeur que «p» repousse depuis 3 semaines : ton geste témoin d'hier, peut-être. Le soir, «p» te regarde, sourire en coin : \"Attends... qu'est-ce qui te prend, en ce moment ? Tu as quelque chose à te faire pardonner ?\"",
+          "question": "La réponse la plus juste ?",
+          "options": [
+            "\"Rien du tout, laisse tomber\"",
+            "Nier : \"je n'ai rien fait de spécial\"",
+            "La transparence simple : \"j'essaie de faire plus attention à ce qui te fait du bien\"",
+            "Dérouler la théorie des 5 langues et ton plan d'entraînement complet"
+          ],
+          "bonneReponse": 2,
+          "feedback": "La transparence simple répond à la question sans transformer la soirée en conférence. Ni secret coupable (a, b), ni exposé (d) : une phrase vraie, et la vie continue. Note le détail : cette phrase informe sans rien promettre ni rien exiger. Tu connais la musique depuis le niveau 2."
+        },
+        {
+          "id": "LAM.4.S4.E3",
+          "type": "qcm_multi",
+          "question": "Coche les bonnes suites après un premier geste.",
+          "options": [
+            "Ça a touché : noter le geste et le moment, puis renouveler",
+            "Aucune réaction à chaud : conclure que le canal est faux",
+            "Aucune réaction à chaud : attendre les jours d'après avant toute conclusion",
+            "«p» questionne : offrir la transparence simple",
+            "Réclamer un retour : \"tu as remarqué, au moins ?\""
+          ],
+          "bonnesReponses": [0, 2, 3],
+          "feedback": "La b oublie le différé (tes gestes aussi se lisent dans les jours d'après), la e ouvre la caisse : un geste réclamé s'annule. Le reste est ta routine d'entraînement : noter, attendre, répondre simplement."
+        },
+        {
+          "id": "LAM.4.S4.E4",
+          "type": "qcm",
+          "question": "Pourquoi \"tu as vu ce que j'ai fait ?\" annule-t-il le geste ?",
+          "options": [
+            "Parce que c'est impoli",
+            "Parce que le geste devient une facture : il réclame son paiement en reconnaissance, et l'affection ne tient pas de caisse",
+            "Parce qu'il ne faut jamais reparler de ses gestes",
+            "Il ne l'annule pas"
+          ],
+          "bonneReponse": 1,
+          "feedback": "La nuance qui sauve tout : en reparler pour partager (\"ça m'a fait plaisir de faire ça pour toi\") reste ouvert ; le réclamer pour encaisser ferme tout. La différence tient dans ce que la phrase attend en retour."
+        },
+        {
+          "id": "LAM.4.S4.E5",
+          "type": "tri",
+          "consigne": "Après un geste sans réaction visible, classe ces pensées : donnée d'entraînement ou verdict d'échec.",
+          "categories": ["Donnée d'entraînement", "Verdict d'échec"],
+          "items": [
+            { "texte": "\"Le moment était mal choisi, «p» sortait à peine du travail : à retenter plus tôt dans la soirée\"", "categorie": 0 },
+            { "texte": "\"Décidément, ce n'est pas fait pour moi\"", "categorie": 1 },
+            { "texte": "\"Trop discret, peut-être : la prochaine fois, je le dis simplement au lieu de le laisser deviner\"", "categorie": 0 },
+            { "texte": "\"Ça n'a servi à rien\"", "categorie": 1 },
+            { "texte": "\"C'était peut-être le canal secondaire : à retester sur la langue de tête\"", "categorie": 0 },
+            { "texte": "\"Une semaine d'efforts pour rien\"", "categorie": 1 }
+          ],
+          "feedback": "Mêmes soirées, 2 lectures. Les données préparent l'essai suivant ; les verdicts ferment la salle d'entraînement. Et rappelle-toi : la moitié des \"pour rien\" sont des \"pas encore\". Le différé travaille pour toi."
+        }
+      ],
+      "memo": {
+        "id": "LAM.4.F4",
+        "texte": "La maladresse prouve que tu t'entraînes vraiment. Tes gestes s'évaluent dans les jours d'après, jamais le soir même, et le geste réclamé s'annule : la caisse reste fermée."
+      },
+      "action": {
+        "declencheur": "le soir de ton prochain geste.",
+        "action": "remplis les 2 premières colonnes du journal (le geste, la réception à chaud) et interdis-toi la conclusion : la troisième colonne se remplit dans les jours d'après.",
+        "variante": "si «p» a remarqué et questionne, offre la transparence simple : \"j'essaie de faire plus attention à ce qui te fait du bien.\" Une phrase, puis la vie continue.",
+        "varianteBis": "si aucun geste n'a encore eu lieu, remplis la première ligne du journal avec le geste PRÉVU et son créneau : un geste daté a 2 fois plus de chances d'exister qu'un geste flottant.",
+        "varianteBisLabel": "Variante solo"
+      },
+      "aDemain": "Demain, ton premier bilan de bilingue : le frein d'ouverture repasse au contrôle, et tu repars avec un cadre de 10 minutes qui entretient la langue pour de bon."
+    },
+    {
+      "numero": 5,
+      "titre": "ton premier bilan de bilingue",
+      "rappels": [
+        {
+          "id": "LAM.4.S5.R1",
+          "type": "qcm",
+          "question": "Un de tes gestes ne déclenche aucune réaction le soir même. La lecture d'entraînement :",
+          "options": [
+            "Le canal est faux, changer de langue immédiatement",
+            "Attendre les jours d'après : tes gestes aussi se lisent en différé",
+            "Réclamer un retour pour en avoir le cœur net",
+            "Abandonner la semaine"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Le différé protège tes essais, et la caisse reste fermée. Dernier jour : on fait les comptes, mais pas ceux-là : le bilan d'entraînement."
+        },
+        {
+          "id": "LAM.4.S5.R2",
+          "type": "vrai_faux",
+          "affirmation": "Un geste choisi avec effort en dit plus long qu'un geste facile.",
+          "bonneReponse": true,
+          "feedback": "Rappel semé en session 2, volontairement à distance : l'effort signe le geste. Si cette idée t'est restée, le mythe du \"spontané ou rien\" ne reviendra plus."
+        }
+      ],
+      "fiche": {
+        "titre": "ton premier bilan de bilingue",
+        "resume": "Une semaine d'entraînement : l'heure du bilan. D'abord ton **frein d'ouverture** : a-t-il fondu, changé de nom, ou tient-il encore ? Les 4 réponses se valent, tu vas le voir. Ensuite, le contre-intuitif final du niveau : **le but n'est pas que parler la langue de «p» devienne automatique**. Un automatisme s'endort : tu sais depuis le niveau 1 que les canaux réguliers deviennent invisibles. **Une attention choisie, elle, se renouvelle** : ton centième geste conscient dira encore \"j'ai pensé à toi aujourd'hui\". Bilingue ⟨débutante|débutant⟩ n'est donc pas un statut provisoire honteux : c'est le **statut de croisière**. Pour entretenir la langue, un cadre suffit : le **débrief à 2**, 10 minutes, 3 questions : qu'est-ce qui t'a fait du bien cette semaine ? qu'est-ce qui t'a manqué ? on essaie quoi, la semaine prochaine ? (Si tu as exploré la dimension Communication et écoute, tu reconnais l'état des lieux hebdomadaire : ce débrief s'y glisse tel quel.) La suite du programme : ta nouvelle langue va rencontrer le monde réel : les signaux discrets de «p» (niveau 5), le quotidien qui use (niveau 6), le stress qui brouille (niveau 7).",
+        "contenu": "Comment mener le débrief sans en faire un examen : 2 règles. Chacun répond pour soi (jamais \"toi, ce qui t'a manqué, c'est...\"), et aucune réponse ne se discute : on remercie, on note, on ajuste la semaine suivante. Dix minutes, pas une de plus : c'est la brièveté qui rend le rituel durable.\n\nLa version solo du débrief existe : les 3 mêmes questions, par écrit, en répondant pour toi et en notant ton hypothèse pour «p», à vérifier ensuite par l'observation. Un débrief solo vaut mieux qu'aucun débrief.\n\nTon profil, enfin : il gagne aujourd'hui une ligne d'entraînement (ta langue travaillée, ton geste le plus réussi). Et un mot sur l'asymétrie, parce qu'elle traverse l'esprit de tout le monde : oui, tu t'entraînes peut-être ⟨seule|seul⟩ pour l'instant, et c'est courant en début de parcours. Les gestes justes ont tendance à s'appeler les uns les autres, et le niveau 5 t'apprendra à voir les réponses de «p», même discrètes. Mais si l'asymétrie te pèse durablement, ce n'est plus un sujet d'entraînement : c'est un sujet à poser avec des mots, et la dimension Communication et écoute est le bon terrain pour ça.\n\nPromesse pour le niveau 5 : Tu parles tes premiers mots dans la langue de «p», il est temps d'entendre les siens. Au niveau 5, tu apprends à repérer les tentatives de connexion : ces micro-signaux que «p» envoie plusieurs fois par jour sans les nommer, faciles à rater, et qui pèsent lourd dans la température d'un couple."
+      },
+      "exercices": [
+        {
+          "id": "LAM.4.S5.E1",
+          "type": "vrai_faux",
+          "affirmation": "Répéter le même micro-geste chaque semaine en use la valeur.",
+          "bonneReponse": false,
+          "feedback": "Dans une langue apprise, la constance est précisément ce qui rend le geste crédible : c'est l'accumulation qui parle. On se méfie d'un unique grand geste ; on se fie à ceux qui reviennent."
+        },
+        {
+          "id": "LAM.4.S5.E2",
+          "type": "qcm",
+          "question": "Le but final de cet entraînement :",
+          "options": [
+            "Que la langue de «p» devienne un automatisme total",
+            "Une attention choisie qui se renouvelle : l'automatisme s'endort, le choix reste vivant",
+            "Ne plus jamais parler ta propre langue",
+            "Prouver quelque chose à «p»"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Tu connais le danger depuis le niveau 1 : les canaux réguliers deviennent invisibles. Un geste choisi, même le centième, garde son adresse : il continue de dire \"j'ai pensé à toi aujourd'hui\". C'est toute la différence entre une habitude et une attention."
+        },
+        {
+          "id": "LAM.4.S5.E3",
+          "type": "qcm",
+          "contexte": "Fin de semaine d'entraînement. Tu proposes à «p» 10 minutes : \"Qu'est-ce qui t'a fait du bien cette semaine ? Qu'est-ce qui t'a manqué ? On essaie quoi, la semaine prochaine ?\" «p» joue le jeu, répond, puis te retourne les questions.",
+          "question": "Qu'est-ce que ce moment vient de faire ?",
+          "options": [
+            "Un examen déguisé",
+            "Un débrief d'équipe : 10 minutes qui entretiennent la langue, corrigent le tir, et donnent à chacun l'occasion de demander sans drame. Si tu as exploré la dimension Communication et écoute, tu reconnais l'état des lieux hebdomadaire : ce débrief s'y glisse tel quel",
+            "Une dispute évitée de justesse",
+            "Une formalité inutile"
+          ],
+          "bonneReponse": 1,
+          "feedback": "3 questions, aucune ne juge, chacune oriente. C'est le cadre qui transforme un entraînement solitaire en projet d'équipe, et il tient dans n'importe quelle fin de semaine. Retiens la troisième question : c'est elle qui fabrique la semaine suivante."
+        },
+        {
+          "id": "LAM.4.S5.E4",
+          "type": "association",
+          "consigne": "Associe chaque frein du départ à l'antidote appris cette semaine.",
+          "gauche": [
+            "La peur de sonner faux",
+            "Ne pas savoir quoi faire, concrètement",
+            "La peur d'être ⟨maladroite|maladroit⟩",
+            "La peur que «p» remarque et questionne"
+          ],
+          "droite": [
+            "L'accent : ta voix dans sa langue (session 2)",
+            "Le geste témoin et le répertoire des 2 minutes (session 3)",
+            "La maladresse comme preuve d'entraînement, le journal, le différé (session 4)",
+            "La transparence simple : une phrase, et la vie continue (session 4)"
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "Quel que soit ton frein d'ouverture, son antidote est passé cette semaine. Le niveau ne te demande pas d'être ⟨guérie|guéri⟩ de toute peur : il te demande de savoir où ranger chacune quand elle revient."
+        },
+        {
+          "id": "LAM.4.S5.E5",
+          "type": "auto_positionnement",
+          "rappelStockage": {
+            "exerciceId": "LAM.4.S1.E5",
+            "etiquette": "Ton frein d'ouverture (session 1)",
+            "repli": "Repense à ce qui te retenait le plus au seuil de l'entraînement, en session 1."
+          },
+          "question": "Le bilan se pose. Ton frein d'ouverture, aujourd'hui :",
+          "options": [
+            "Il a fondu : j'ai fait mes premiers gestes",
+            "Il a changé de nom : c'en est un autre qui a pris la place",
+            "Il tient encore, mais je sais maintenant quoi faire de lui",
+            "Je n'ai pas encore tenté : le frein a gagné cette semaine"
+          ],
+          "feedbacksParOption": [
+            "La preuve par le geste : rien ne dissout un frein comme un essai survécu. Note ton geste le plus réussi, il entre au profil : c'est ton geste de référence, celui qu'on répète les jours de doute.",
+            "Progression classique et bon signe : un frein qui change de nom est un frein qui recule. Le nouveau venu a très probablement déjà son antidote dans l'une des 4 sessions : retrouve-le, il t'attend.",
+            "Peut-être la meilleure réponse du lot : un frein identifié, antidote en main, n'est plus un mur : c'est une marche. La semaine qui vient appartient au geste témoin : 2 minutes, pas plus.",
+            "Aucune honte, aucun retard : certains passeports attendent avant le premier voyage. Reprends la plus petite marche du répertoire (celle qui semble trop petite pour compter : c'est la bonne), et laisse venir le niveau 5 : tu y découvriras que «p» tend aussi des perches, et qu'y répondre est souvent le premier geste le plus facile de tous."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "LAM.4.F5",
+        "texte": "Le but n'est pas l'automatisme : une attention choisie se renouvelle, un automatisme s'endort. Bilingue ⟨débutante|débutant⟩ est un statut de croisière, et le débrief à 2 (10 minutes, 3 questions) entretient la langue."
+      },
+      "action": {
+        "declencheur": "maintenant, en clôture de cette session.",
+        "action": "pose ta prédiction : \"Je prédis que d'ici le début du niveau 5, au moins 1 de mes gestes dans la langue de «p» déclenchera une réaction visible (un merci appuyé, un retour spontané, un sourire qui s'attarde).\" a) Oui, au moins un, b) Mes gestes passeront inaperçus sur le moment, c) Je n'aurai pas trouvé l'occasion d'en faire.",
+        "variante": "propose à «p» le débrief de 10 minutes d'ici la fin de la semaine : 3 questions, chacun répond pour soi, aucune réponse ne se discute.",
+        "varianteBis": "fais la version écrite du débrief : les 3 questions, tes réponses, et ton hypothèse pour «p» à vérifier par l'observation.",
+        "varianteBisLabel": "Variante solo",
+        "saisie": {
+          "id": "LAM.4.S5.PRED",
+          "etiquette": "Ta prédiction pour le niveau 5",
+          "placeholder": "Je prédis que d'ici le niveau 5, un de mes gestes déclenchera une réaction visible (oui au moins un / inaperçus sur le moment / pas trouvé l'occasion)"
+        }
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "LAM.4.Q1",
+        "type": "qcm",
+        "question": "Comment s'apprend une langue, d'après ce niveau ?",
+        "options": [
+          "En lisant sa grammaire jusqu'au bout",
+          "En la parlant mal d'abord, puis un peu moins mal",
+          "En attendant la spontanéité",
+          "En observant seulement"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.4.Q2",
+        "type": "vrai_faux",
+        "affirmation": "Un geste qui demande un effort conscient est moins sincère qu'un geste spontané.",
+        "bonneReponse": false
+      },
+      {
+        "id": "LAM.4.Q3",
+        "type": "qcm",
+        "question": "La différence entre jouer un rôle et parler une langue étrangère :",
+        "options": [
+          "Aucune",
+          "Le rôle imite quelqu'un d'autre ; la langue exprime toi, dans un autre canal",
+          "Le rôle demande plus d'effort",
+          "La langue impose de changer de personnalité"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.4.Q4",
+        "type": "qcm",
+        "question": "La bonne taille du premier geste :",
+        "options": [
+          "Grand, pour marquer le coup",
+          "2 minutes maximum, à faible enjeu, renouvelable : presque trop petit pour compter",
+          "Un geste par heure",
+          "Peu importe la taille"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.4.Q5",
+        "type": "qcm",
+        "question": "Nommer un acte précis de la journée (\"ce que tu as fait pour la voisine, franchement, chapeau\") est un premier pas dans la langue :",
+        "options": [
+          "Des paroles",
+          "Des cadeaux",
+          "Des moments",
+          "Des services"
+        ],
+        "bonneReponse": 0
+      },
+      {
+        "id": "LAM.4.Q6",
+        "type": "vrai_faux",
+        "affirmation": "Un geste passé inaperçu le soir même est un geste raté.",
+        "bonneReponse": false
+      },
+      {
+        "id": "LAM.4.Q7",
+        "type": "qcm",
+        "contexte": "«p» remarque tes gestes récents et demande, sourire en coin : \"Qu'est-ce qui te prend, en ce moment ?\"",
+        "question": "La meilleure réponse :",
+        "options": [
+          "\"Rien du tout\"",
+          "La transparence simple : \"j'essaie de faire plus attention à ce qui te fait du bien\"",
+          "Dérouler la théorie complète des 5 langues",
+          "Changer de sujet"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.4.Q8",
+        "type": "qcm",
+        "question": "Qu'est-ce qui abîme l'entraînement ?",
+        "options": [
+          "Réclamer un reçu (\"tu as vu ce que j'ai fait ?\"), attendre un geste en retour immédiat, et conclure le soir même qu'un geste est raté",
+          "Répéter le même micro-geste chaque semaine",
+          "Garder ton accent dans la langue de «p»",
+          "Commencer par des gestes de 2 minutes"
+        ],
+        "bonneReponse": 0
+      },
+      {
+        "id": "LAM.4.Q9",
+        "type": "qcm",
+        "question": "Les gestes de «p» envers ses proches valent de l'or pour repérer sa langue parce que :",
+        "options": [
+          "Ils sont plus visibles",
+          "Ils échappent à votre dynamique de couple : personne n'a rien demandé, rien ne l'imposait",
+          "Ils sont plus nombreux",
+          "Ils coûtent plus cher"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.4.Q10",
+        "type": "vrai_faux",
+        "affirmation": "Ton profil des langages est un verdict définitif sur qui tu es.",
+        "bonneReponse": false
+      }
+    ],
+    "messageValidation": "Niveau 4 validé. Tu quittes le rang des lecteurs pour celui des locuteurs : tu sais pourquoi l'effort signe un geste au lieu de le falsifier, comment parler la langue de «p» avec ton accent, par quelle taille commencer (celle qui semble trop petite pour compter), comment lire tes essais en différé, répondre aux questions sans tout déballer, et entretenir la langue avec un débrief de 10 minutes. Ton bilan est au profil, ta langue d'entraînement est choisie. Tu parles tes premiers mots dans la langue de «p», il est temps d'entendre les siens. Au niveau 5, tu apprends à repérer les tentatives de connexion : ces micro-signaux que «p» envoie plusieurs fois par jour sans les nommer, faciles à rater, et qui pèsent lourd dans la température d'un couple.",
+    "messageEchec": "Pas encore, et c'est le premier niveau de pratique : le corps apprend moins vite que la tête, c'est bien normal. Reprends la session 3 (la méthode des gestes minuscules) et la session 4 (la réception et le différé), qui portent l'essentiel du quiz, puis retente : la salle d'entraînement reste ouverte, et ton passeport n'expire pas."
+  },
+  "sources": [
+    "Chapman, G. (The 5 Love Languages) : le cœur du modèle appliqué, apprendre à parler la langue de l'autre même quand elle n'est pas naturelle, par des actes délibérés. Cadre d'origine du niveau entier, retravaillé (échelle d'apprentissage, taille des gestes, accent personnel).",
+    "Reis, H. T. (réactivité perçue du partenaire, avec Shaver puis Clark) : ce qui nourrit la relation est de se sentir vu, compris et soigné ; un geste qui vise le besoin réel touche plus qu'un geste fluide qui vise à côté. Fondement de la session 2 (l'accent bat le costume, la justesse bat la fluidité).",
+    "Impett, E. A. (motivations d'approche dans le don au partenaire) : donner par élan vers l'autre plutôt que par évitement du conflit préserve l'effet du geste ; l'effort consenti n'abîme pas le don. Appui de la session 2 (l'effort signe le geste) et du garde-fou sur le geste réclamé.",
+    "Fogg, B. J. (Tiny Habits) : commencer par des comportements minuscules, ancrés à faible enjeu, comme voie royale du changement durable. Fondement de la session 3 (commencer ridiculement petit, le répertoire des 2 minutes).",
+    "Lally, P. et al. (2010, European Journal of Social Psychology) : la formation des habitudes passe par la répétition de petits actes en contexte stable, avec une montée progressive de l'aisance. Fondement de \"la fréquence bat l'intensité\" (session 3) et de la constance qui crédibilise (sessions 4 et 5)."
+  ],
+  "special": null
+}
