@@ -140,7 +140,12 @@ export type FicheCours = {
   resume?: string;
   /** Paragraphes séparés par \n\n */
   contenu: string;
-  source: string;
+  /**
+   * Ligne de source de la fiche. Absente à partir d'ATT.6 (règle
+   * éditoriale : aucun nom d'auteur dans le contenu utilisateur,
+   * références regroupées dans LevelV2.sources). Jamais affichée.
+   */
+  source?: string;
 };
 
 export type MemoV2 = {
@@ -239,6 +244,12 @@ export type LevelV2 = {
   phase: 'comprendre' | 'pratiquer' | 'co-creer';
   sessions: SessionV2[];
   quiz: QuizV2;
+  /**
+   * Références complètes du niveau (rubrique "Sources et références"
+   * du markdown source). Destinées à la future page sources de l'app,
+   * jamais affichées dans les sessions.
+   */
+  sources?: string[];
   /** Section spéciale éventuelle (écran de fin de dimension au niveau 10) */
   special: FinDimensionSpec | null;
 };

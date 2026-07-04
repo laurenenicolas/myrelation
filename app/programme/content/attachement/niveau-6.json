@@ -1,0 +1,755 @@
+{
+  "id": "ATT.6",
+  "dimension": "attachement_securite",
+  "niveau": 6,
+  "titre": "apaiser tes tempêtes",
+  "phase": "pratiquer",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "quand le corps prend le volant",
+      "rappels": [
+        {
+          "id": "ATT.6.S1.R1",
+          "type": "qcm",
+          "question": "La sécurité d'un couple se construit surtout :",
+          "options": [
+            "Dans les grandes conversations de fond",
+            "Dans des réponses de quelques secondes, tissées au quotidien : accessibilité, réactivité, engagement",
+            "Pendant les vacances",
+            "Par écrit"
+          ],
+          "bonneReponse": 1,
+          "feedback": "et aujourd'hui commence le chapitre des jours où ce tissu ne suffit plus : les tempêtes."
+        },
+        {
+          "id": "ATT.6.S1.R2",
+          "type": "qcm",
+          "question": "\"Là je ne peux pas, mais à 20h je suis tout à toi\" est :",
+          "options": [
+            "Un rejet déguisé",
+            "Un geste de sécurité complet : net et daté, la sonnette fonctionne",
+            "Une promesse en l'air",
+            "Un signe de désengagement"
+          ],
+          "bonneReponse": 1,
+          "feedback": "retiens le principe du rendez-vous net : il va revenir en force dans ce niveau, au moment des pauses."
+        },
+        {
+          "id": "ATT.6.S1.R3",
+          "type": "vrai_faux",
+          "affirmation": "Face à une contrariété de «p», la priorité est de proposer une solution le plus vite possible.",
+          "bonneReponse": false,
+          "feedback": "la preuve d'impact d'abord, la solution ensuite, et seulement si elle est demandée. Ce réflexe va devenir vital cette semaine : face à une tempête, la solution arrive toujours trop tôt."
+        },
+        {
+          "id": "ATT.6.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Vérification de ta prédiction",
+          "rappelStockage": {
+            "exerciceId": "ATT.5.S5.PRED",
+            "etiquette": "Ta prédiction du niveau 5",
+            "repli": "Repense au pari que tu avais fait en fin de niveau 5 sur ta prochaine grosse vague intérieure."
+          },
+          "question": "Alors, s'il y a eu une vraie vague depuis : qu'est-ce qui a le mieux marché ?",
+          "options": [
+            "Me réguler de mon côté, comme prédit ou non",
+            "La présence de «p», comme prédit ou non",
+            "Les 2, l'un après l'autre",
+            "Rien n'a vraiment marché, ou pas de vague cette semaine"
+          ],
+          "feedbacksParOption": [
+            "tu tiens ton canal principal, et ce niveau va l'outiller sérieusement dès la session 2. La session 3 t'ouvrira le deuxième canal : il complète le tien, il ne le remplace pas.",
+            "tu viens de découvrir la corégulation par l'expérience, avant même la théorie. La session 3 va te montrer ce qui s'est passé exactement dans ton corps à ce moment-là, et c'est fascinant.",
+            "c'est la configuration la plus solide qui existe : 2 canaux valent toujours mieux qu'un. Ce niveau va affiner chacun des 2, puis les assembler dans votre protocole.",
+            "réponse précieuse dans les 2 cas : si rien n'a marché, c'est précisément que la tempête dépasse les gestes ordinaires, et c'est tout l'objet de ce niveau ; s'il n'y a pas eu de vague, le protocole que tu vas écrire attendra la prochaine au sec."
+          ],
+          "stocke": true
+        }
+      ],
+      "fiche": {
+        "titre": "quand le corps prend le volant",
+        "resume": "Promesse tenue : il restera les jours de tempête, et tu vas apprendre à revenir au calme, seul et à deux. D'abord, comprendre ce qui se passe ces jours-là. Ton alarme, tu la connais depuis le niveau 2 ; mais au-delà d'un certain seuil, elle change de registre : **le corps bascule en mode urgence**. Le cœur s'emballe, les muscles se tendent, et surtout, **les capacités fines s'éteignent une par une** : écouter vraiment, nuancer, trouver ses mots, se mettre à la place de «p». Ce n'est ni un défaut de volonté ni un manque d'amour : **c'est de la mécanique**. D'où l'idée contre-intuitive qui va changer ces soirées : **continuer à parler en pleine tempête n'est pas un effort louable, c'est le contraire d'un effort utile**. Passé le seuil, personne n'entend plus rien : **la conversation est déjà finie, il n'y a que les mots qui continuent**. La bonne nouvelle tient en une phrase : **la tempête se pilote**.",
+        "contenu": "Promesse tenue : il restera les jours de tempête, ceux où l'alarme sonne trop fort pour les gestes ordinaires, et tu vas apprendre à revenir au calme, seul et à deux, et découvrir ce que la science a mesuré sur le pouvoir d'une main tenue.\n\nD'abord, comprendre ce qui se passe ces jours-là. Ton alarme, tu la connais depuis le niveau 2. Mais au-delà d'un certain seuil, elle change de registre : **le corps bascule en mode urgence**. Le cœur s'emballe, les muscles se tendent, le souffle raccourcit. Et surtout, **les capacités fines s'éteignent une par une** : écouter vraiment, nuancer, trouver ses mots, se mettre à la place de «p». Ce n'est ni un défaut de volonté ni un manque d'amour : **c'est de la mécanique**. Un corps en état d'urgence est équipé pour fuir ou se battre, pas pour mener une conversation subtile sur le lien.\n\nD'où l'idée contre-intuitive qui va changer ces soirées : **continuer à parler en pleine tempête n'est pas un effort louable, c'est le contraire d'un effort utile**. Passé le seuil, chaque phrase est produite par un cerveau en mode urgence et reçue par un autre cerveau en mode urgence. Personne n'entend plus rien. **La conversation est déjà finie : il n'y a que les mots qui continuent.**\n\nLa bonne nouvelle tient en une phrase : **la tempête se pilote**. Reconnaître la tienne (aujourd'hui), en sortir seul (session 2), à deux (sessions 3 et 4), puis écrire votre protocole (session 5)."
+      },
+      "exercices": [
+        {
+          "id": "ATT.6.S1.E1",
+          "type": "qcm",
+          "question": "Une tempête, au sens de ce niveau, c'est :",
+          "options": [
+            "Une grosse colère qu'on pourrait retenir avec plus de volonté",
+            "Une bascule physiologique : au-delà d'un seuil, le corps passe en mode urgence et les capacités fines s'éteignent",
+            "Un caprice",
+            "Une preuve que le couple va mal"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le mot important est physiologique. Ce n'est pas toi qui abandonnes la conversation, c'est ton corps qui la ferme pour te protéger. Le comprendre change tout : on ne se bat pas contre une marée, on apprend ses horaires."
+        },
+        {
+          "id": "ATT.6.S1.E2",
+          "type": "vrai_faux",
+          "affirmation": "Continuer à discuter coûte que coûte en pleine tempête est une preuve de bonne volonté qui finit par payer.",
+          "bonneReponse": false,
+          "feedback": "passé le seuil, chaque phrase part d'un cerveau en urgence vers un cerveau en urgence : plus personne ne traite la nuance. Les couples qui s'en sortent ne sont pas ceux qui tiennent le plus longtemps sous l'orage, ce sont ceux qui savent s'abriter et revenir."
+        },
+        {
+          "id": "ATT.6.S1.E3",
+          "type": "association",
+          "consigne": "Associe chaque signe de tempête à la capacité qui vient de s'éteindre.",
+          "gauche": [
+            "Tu coupes la parole avant la fin de chaque phrase",
+            "Tu ne trouves plus tes mots, tout sort de travers",
+            "Les arguments de «p» te semblent tous absurdes, sans exception",
+            "Tu ne vois plus du tout pourquoi «p» réagit comme ça"
+          ],
+          "droite": [
+            "La nuance : un cerveau en urgence trie en tout noir ou tout blanc",
+            "L'écoute : le corps est en défense, plus en réception",
+            "La formulation : les zones fines du langage passent en veilleuse",
+            "L'empathie : se mettre à la place de l'autre est un luxe que l'urgence coupe en premier"
+          ],
+          "paires": [[0, 1], [1, 2], [2, 0], [3, 3]],
+          "feedback": "remarque que les 4 extinctions arrivent ensemble, et des 2 côtés en même temps. C'est pour ça qu'une conversation de tempête tourne en rond : il ne reste que 2 systèmes d'urgence qui se renvoient des signaux d'alerte."
+        },
+        {
+          "id": "ATT.6.S1.E4",
+          "type": "qcm",
+          "contexte": "Veille de départ en vacances, 22h30, les valises traînent. Une remarque sur ce qui n'est pas prêt, une réponse sèche, et en 3 minutes le ton a doublé. Tu sens ton cœur cogner, tes mots qui sortent plus vite et plus fort que prévu, et l'envie furieuse d'avoir le dernier mot.",
+          "question": "Que se passe-t-il, et que vaut la suite de cette conversation ?",
+          "options": [
+            "Rien de spécial : les départs sont stressants, il faut crever l'abcès ce soir",
+            "Tempête des 2 côtés : les corps ont pris le volant, et chaque minute de plus produit des phrases que personne ne traite et que tout le monde retiendra ; la suite utile n'est pas dans cette conversation, elle est après le retour au calme",
+            "Tu dois gagner : céder maintenant créerait un précédent",
+            "«p» doit céder : c'est son tour"
+          ],
+          "bonneReponse": 1,
+          "feedback": "note le piège cruel des tempêtes : elles donnent une énorme envie de continuer précisément au moment où continuer ne produit plus rien. Le cœur qui cogne et le débit qui accélère sont tes signaux \"on y est\". Les valises, elles, se finiront très bien demain matin à 2 cerveaux revenus."
+        },
+        {
+          "id": "ATT.6.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Honnêtement, aujourd'hui, qu'est-ce qui te ramène au calme le plus vite quand une grosse vague te traverse ?",
+          "options": [
+            "Bouger : marcher, sortir, m'activer, dépenser la tension",
+            "Le silence et le souffle : m'isoler, respirer, laisser retomber",
+            "Le contact : une présence, des bras, quelqu'un près de moi",
+            "Je ne sais pas vraiment : je subis la vague jusqu'à ce qu'elle passe"
+          ],
+          "feedbacksParOption": [
+            "le mouvement est un des apaisements les plus fiables qui existent : le corps consomme l'urgence qu'il a fabriquée. La session 2 va t'expliquer pourquoi ça marche si bien, et comment le rendre encore plus efficace.",
+            "le souffle est la seule commande directe du système d'urgence, et tu vas découvrir en session 2 son mode d'emploi précis : ce n'est pas l'inspiration qui compte.",
+            "ton canal principal est la corégulation, et la session 3 va te montrer que ce n'est ni une faiblesse ni une dépendance : c'est un câblage humain fondamental, mesuré jusque dans le cerveau.",
+            "réponse honnête et très répandue. Subir la vague n'est pas une fatalité : ce niveau existe exactement pour toi, et tu repartiras avec 2 canaux là où il n'y en avait aucun."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "ATT.6.F1",
+        "texte": "La tempête est une bascule physiologique : le corps passe en urgence et éteint l'écoute, la nuance et l'empathie, des 2 côtés en même temps. Continuer à parler à ce moment-là est le contraire d'un effort utile."
+      },
+      "action": {
+        "declencheur": "la prochaine montée de tension avec «p», même modérée.",
+        "action": "cherche tes signaux de tempête dans ton corps, en observateur : le cœur, le débit de parole, la chaleur, les mâchoires. Note mentalement ton signal le plus précoce : c'est lui qui donnera le top départ de ton protocole.",
+        "variante": "ce soir au calme, décrivez-vous mutuellement votre tempête vue de l'intérieur (\"moi ça commence par...\"). Connaître les signaux de l'autre transforme la lecture des prochains orages : on y verra un corps en urgence, plus une attaque personnelle."
+      },
+      "aDemain": "Demain, la découverte la plus utile du niveau : ton corps a une pédale de frein intégrée, et elle ne se trouve pas où tu crois."
+    },
+    {
+      "numero": 2,
+      "titre": "la pédale de frein",
+      "rappels": [
+        {
+          "id": "ATT.6.S2.R1",
+          "type": "qcm",
+          "question": "En pleine tempête, les capacités qui s'éteignent en premier sont :",
+          "options": [
+            "La marche et l'équilibre",
+            "L'écoute, la nuance, la formulation et l'empathie",
+            "La mémoire des prénoms",
+            "Aucune : tout fonctionne normalement"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.6.S2.R2",
+          "type": "vrai_faux",
+          "affirmation": "L'envie furieuse de continuer la conversation est un bon indicateur qu'il faut la continuer.",
+          "bonneReponse": false,
+          "feedback": "c'est même souvent l'inverse : la tempête fabrique l'envie de continuer au moment exact où continuer ne produit plus rien. L'envie est un signal, pas une boussole."
+        }
+      ],
+      "fiche": {
+        "titre": "la pédale de frein",
+        "resume": "Ton corps a un accélérateur ; il a aussi **une pédale de frein intégrée**, et elle se commande par le souffle, plus précisément par **l'expiration** : inspirer accélère légèrement le système, expirer le freine. D'où la technique la plus simple et la plus solide qui existe : **allonger l'expiration**, souffler lentement, nettement plus longtemps qu'on inspire, pendant quelques minutes. Ce n'est pas de la magie : c'est de la mécanique. Deuxième outil : **le mouvement**, qui consomme la charge d'urgence au lieu de la laisser tourner en boucle. Et le piège qui ruine tout : **la rumination**. Tu peux faire la plus belle pause du monde, si tu la passes à te repasser le film et à préparer ta réplique, ton corps revit la dispute en boucle : **une pause passée à ruminer est une pause annulée**. La pause qui marche occupe l'esprit ailleurs. Une dernière chose, essentielle : **se calmer n'est pas capituler**. Revenir au calme ne donne raison à personne : ça rend juste la suite possible.",
+        "contenu": "Ton corps a un accélérateur, tu l'as senti hier. Il a aussi **une pédale de frein intégrée**, et elle a une particularité étonnante : elle se commande par le souffle, et plus précisément par **l'expiration**. Inspirer accélère légèrement le système, expirer le freine. D'où la technique la plus simple et la plus solide qui existe : **allonger l'expiration**. Souffler lentement, nettement plus longtemps qu'on inspire, pendant quelques minutes. Ce n'est pas de la magie ni de la méditation : c'est de la mécanique, **la seule commande manuelle directe dont tu disposes sur ton système d'urgence**.\n\nDeuxième outil, que ton corps connaît déjà : **le mouvement**. Marcher, monter des escaliers, ranger énergiquement. L'urgence a chargé le corps pour l'action : bouger consomme cette charge au lieu de la laisser tourner en boucle.\n\nEt maintenant, le piège qui ruine tout, et presque personne ne le voit : **la rumination**. Tu peux faire la plus belle pause du monde, si tu la passes à te repasser le film et à préparer ta réplique, ton corps revit la dispute en boucle : **la tête relance exactement ce que le souffle freine**. Une pause passée à ruminer est une pause annulée. La pause qui marche **occupe l'esprit ailleurs** : compter ses expirations, un podcast, la playlist, le mouvement qui demande de l'attention. Si tu as suivi la dimension Communication, tu connais la pause du niveau 6 : tu sais désormais exactement pourquoi elle demande du temps, et ce qui doit se passer dedans.\n\nUne dernière chose, essentielle : **se calmer n'est pas capituler**. Revenir au calme ne donne raison à personne. Ça rend juste la suite possible."
+      },
+      "exercices": [
+        {
+          "id": "ATT.6.S2.E1",
+          "type": "qcm",
+          "question": "La commande manuelle la plus directe de ton système d'urgence :",
+          "options": [
+            "L'inspiration profonde et rapide",
+            "L'expiration allongée : souffler lentement, plus longtemps qu'on inspire",
+            "Serrer les poings",
+            "Fermer les yeux très fort"
+          ],
+          "bonneReponse": 1,
+          "feedback": "retiens le sens : l'inspiration accélère légèrement, l'expiration freine. La plupart des gens qui \"respirent un grand coup\" font l'inverse de ce qu'il faudrait : ils inspirent fort et relâchent vite. La pédale de frein, c'est le souffle qui sort, long et tranquille."
+        },
+        {
+          "id": "ATT.6.S2.E2",
+          "type": "tri",
+          "consigne": "Classe chaque pause : \"pause qui freine\" ou \"pause annulée\".",
+          "categories": ["pause qui freine", "pause annulée"],
+          "items": [
+            { "texte": "Marcher 20 minutes en comptant ses expirations", "categorie": 0 },
+            {
+              "texte": "S'asseoir dans la voiture et se repasser la dispute phrase par phrase",
+              "categorie": 1
+            },
+            {
+              "texte": "Ranger la cuisine à fond avec un podcast dans les oreilles",
+              "categorie": 0
+            },
+            {
+              "texte": "Rédiger mentalement le message parfait qui remettra «p» à sa place",
+              "categorie": 1
+            },
+            {
+              "texte": "Monter et descendre les escaliers 3 fois, lentement sur le souffle",
+              "categorie": 0
+            },
+            {
+              "texte": "Scroller les vieux messages pour vérifier qui avait raison",
+              "categorie": 1
+            }
+          ],
+          "feedback": "le critère tient en une question : pendant cette pause, mon corps reçoit-il du calme ou une rediffusion de la dispute ? La tête qui rumine envoie au corps exactement les mêmes signaux que la scène d'origine. Occuper l'esprit n'est pas de la fuite : c'est la condition technique du freinage."
+        },
+        {
+          "id": "ATT.6.S2.E3",
+          "type": "vrai_faux",
+          "affirmation": "Prendre une pause au milieu d'une conversation tendue, c'est capituler et donner raison à «p».",
+          "bonneReponse": false,
+          "feedback": "la pause ne tranche rien sur le fond : le sujet garde sa conversation entière, à froid, où tes arguments auront enfin un cerveau en face pour les recevoir. Se calmer d'abord, c'est même le contraire de capituler : c'est refuser de laisser la tempête décider à ta place."
+        },
+        {
+          "id": "ATT.6.S2.E4",
+          "type": "qcm",
+          "contexte": "Fin de journée, une pique de «p» au téléphone te laisse en surchauffe. Tu pars marcher, bonne idée. Mais 20 minutes plus tard, tu rentres encore plus ⟨remontée|remonté⟩ qu'au départ : tout le trajet, tu as rejoué la scène et peaufiné 3 répliques assassines.",
+          "question": "Que s'est-il passé ?",
+          "options": [
+            "La marche ne fonctionne pas pour toi",
+            "La pause a été annulée par la rumination : le corps marchait, la tête rediffusait la dispute en boucle, et le système d'urgence a été réalimenté à chaque pas",
+            "20 minutes, c'est trop long",
+            "Il fallait courir au lieu de marcher"
+          ],
+          "bonneReponse": 1,
+          "feedback": "c'est le raté le plus fréquent du monde, et il ne condamne ni la marche ni toi. La prochaine version gagnante : même trajet, mais l'esprit occupé (les expirations comptées, un épisode de podcast, les détails de la rue). Le corps freine dès que la tête cesse de rediffuser."
+        },
+        {
+          "id": "ATT.6.S2.E5",
+          "type": "qcm_multi",
+          "question": "Qu'est-ce qui fait une pause efficace (2 réponses) ?",
+          "options": [
+            "Le souffle ou le mouvement pour freiner le corps",
+            "Rejouer mentalement la dispute pour préparer la suite",
+            "L'esprit occupé ailleurs, pour couper la rediffusion",
+            "Vérifier son téléphone toutes les 2 minutes au cas où «p» aurait écrit"
+          ],
+          "bonnesReponses": [0, 2],
+          "feedback": "les 2 vont ensemble : freiner le corps ET couper la rediffusion. L'option d mérite un mot : guetter le téléphone pendant la pause, c'est ton alarme qui continue de surveiller le lien. Compréhensible, et contre-productif : la pause sert justement à la laisser redescendre."
+        }
+      ],
+      "memo": {
+        "id": "ATT.6.F2",
+        "texte": "La pédale de frein du corps, c'est l'expiration longue ; le mouvement consomme l'urgence. Mais une pause passée à ruminer est une pause annulée : la tête relance ce que le souffle freine. Et se calmer n'est jamais capituler."
+      },
+      "action": {
+        "declencheur": "aujourd'hui, un moment sans tension particulière (c'est important : on apprend le frein au sec, pas sous l'orage).",
+        "action": "fais un essai à blanc de 2 minutes : expire lentement, nettement plus longtemps que tu n'inspires, une dizaine de fois. Mémorise la sensation : c'est elle que tu iras chercher au prochain vrai coup de chaud. Un frein testé au calme répond 10 fois mieux en urgence.",
+        "variante": "montrez-vous mutuellement votre technique de retour au calme préférée (souffle, marche, musique, douche), sur le ton de l'échange de recettes. Connaître le frein de l'autre évitera bien des malentendus au prochain orage : on reconnaîtra une pause au lieu d'une fuite."
+      },
+      "aDemain": "Demain, la promesse du niveau : ce que la science a vu dans le cerveau quand la main de la bonne personne se pose sur la tienne."
+    },
+    {
+      "numero": 3,
+      "titre": "le pouvoir d'une main tenue",
+      "rappels": [
+        {
+          "id": "ATT.6.S3.R1",
+          "type": "qcm",
+          "question": "La pédale de frein du système d'urgence, c'est :",
+          "options": [
+            "L'inspiration rapide et profonde",
+            "L'expiration allongée",
+            "Le café",
+            "Le silence total obligatoire"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.6.S3.R2",
+          "type": "vrai_faux",
+          "affirmation": "Une pause passée à préparer mentalement sa réplique reste une pause utile.",
+          "bonneReponse": false,
+          "feedback": "la tête qui rediffuse la dispute envoie au corps les mêmes signaux que la dispute elle-même. Pause annulée."
+        }
+      ],
+      "fiche": {
+        "titre": "le pouvoir d'une main tenue",
+        "resume": "Voici l'étude promise, une des plus belles jamais menées sur le couple : des personnes sous imagerie cérébrale, l'annonce de légers chocs électriques, et trois conditions : affronter ça seul, en tenant la main d'une personne inconnue, ou en tenant **la main de son ou sa partenaire**. Le résultat est devenu célèbre : **la main du partenaire apaise visiblement la réponse du cerveau à la menace**, mieux que celle d'un inconnu, et d'autant plus fort que la relation est solide. **La présence de la personne qui compte change ce que ton cerveau fait du danger.** C'est ça, **la corégulation** : nos systèmes nerveux ne sont pas des îles, ils se règlent les uns sur les autres. Concrètement, elle passe par **3 portes** : le contact, la voix posée, et la présence silencieuse. Et l'idée contre-intuitive de la session : **on peut apaiser sans parler et sans rien résoudre**. La corégulation ne règle pas le sujet, elle éteint l'incendie pour que le sujet redevienne abordable. **Le corps d'abord, la conversation ensuite.**",
+        "contenu": "Voici l'étude promise, une des plus belles jamais menées sur le couple. Des chercheurs ont placé des personnes sous imagerie cérébrale et leur ont annoncé de légers chocs électriques : de quoi allumer, à l'écran, les zones du cerveau qui gèrent la menace. Trois conditions : affronter ça seul, en tenant la main d'une personne inconnue, ou en tenant la main de son ou sa partenaire. Le résultat est devenu célèbre : **la main du partenaire apaise visiblement la réponse du cerveau à la menace**, mieux que celle d'un inconnu, et d'autant plus fort que la relation est solide. Ce n'est pas une image poétique : **la présence de la personne qui compte change ce que ton cerveau fait du danger**.\n\nC'est ça, **la corégulation**, et c'est le deuxième canal du niveau : nos systèmes nerveux ne sont pas des îles, **ils se règlent les uns sur les autres**. Un bébé ne sait pas se calmer seul : il emprunte le calme d'un adulte, littéralement. En grandissant, on apprend à faire seul, mais on garde à vie ce deuxième canal, et le couple en est le lieu principal.\n\nConcrètement, la corégulation passe par **3 portes** : **le contact** (une main, une épaule, un dos contre un dos), **la voix posée** (le ton apaise avant les mots), et **la présence silencieuse** (être là, simplement, sans agenda). Et voici l'idée contre-intuitive de la session : **on peut apaiser sans parler et sans rien résoudre**. La corégulation ne règle pas le sujet. Elle éteint l'incendie pour que le sujet redevienne abordable. Dans l'ordre : **le corps d'abord, la conversation ensuite**."
+      },
+      "exercices": [
+        {
+          "id": "ATT.6.S3.E1",
+          "type": "qcm",
+          "question": "Dans l'étude de la main tenue, le résultat central est :",
+          "options": [
+            "Tenir une main ne change rien à ce que vit le cerveau",
+            "La main du ou de la partenaire apaise visiblement la réponse du cerveau à la menace, d'autant plus que la relation est solide",
+            "Seuls les mots peuvent apaiser",
+            "La main d'un inconnu fonctionne mieux"
+          ],
+          "bonneReponse": 1,
+          "feedback": "garde cette image pour les mauvais soirs : ce que vous construisez depuis le niveau 1 se mesure jusque dans la réponse d'un cerveau au danger. La sécurité n'est pas un concept : c'est un effet physique."
+        },
+        {
+          "id": "ATT.6.S3.E2",
+          "type": "qcm",
+          "question": "La corégulation, c'est :",
+          "options": [
+            "Une dépendance affective à corriger",
+            "Le fait que nos systèmes nerveux se règlent les uns sur les autres : emprunter du calme à la présence de l'autre",
+            "Une technique de négociation",
+            "Un synonyme de réconciliation"
+          ],
+          "bonneReponse": 1,
+          "feedback": "c'est un câblage humain de base, présent depuis le premier jour de la vie, pas une faiblesse d'adulte. La question n'est jamais \"est-ce que j'ai le droit d'en avoir besoin\" mais \"est-ce que je sais m'en servir\" : réponse en session 4."
+        },
+        {
+          "id": "ATT.6.S3.E3",
+          "type": "association",
+          "consigne": "Associe chaque porte de la corégulation à son exemple.",
+          "gauche": ["Le contact", "La voix posée", "La présence silencieuse"],
+          "droite": [
+            "S'asseoir à côté, épaule contre épaule, sans un mot ni un agenda",
+            "Une main sur le dos, tenue là, tranquille",
+            "\"Je suis là, prends ton temps\", dit lentement, une octave plus bas que la tempête"
+          ],
+          "paires": [[0, 1], [1, 2], [2, 0]],
+          "feedback": "remarque ce que les 3 portes ont en commun : aucune n'argumente, aucune ne résout, aucune ne demande quoi que ce soit. Elles transmettent une seule information, et c'est la bonne : le lien est là, intact, pendant que ça tangue."
+        },
+        {
+          "id": "ATT.6.S3.E4",
+          "type": "qcm",
+          "contexte": "«p» rentre le visage fermé : le projet sur lequel «p» travaillait depuis des mois vient d'être annulé, du jour au lendemain. Le récit sort par bribes, la voix se casse. Tu n'as aucune solution, et il n'y en a probablement pas.",
+          "question": "Que peut faire ta présence, au sens de cette session ?",
+          "options": [
+            "Rien : sans solution, tu ne sers à rien",
+            "Beaucoup : une main sur l'épaule, un \"viens là\", une présence qui reste, et le système de «p» emprunte du calme au tien ; l'incendie baisse, le sujet redeviendra abordable plus tard",
+            "Lister immédiatement les options de rebond professionnel",
+            "Relativiser : \"ce n'est qu'un projet\""
+          ],
+          "bonneReponse": 1,
+          "feedback": "les options c et d parlent au problème ; or ce soir, c'est le corps de «p» qui déborde, pas son agenda. Tu connais l'ordre depuis le niveau 5 : l'impact d'abord, et ce soir l'impact ne passe même pas par les mots. Ta présence calme est littéralement un régulateur : l'étude de la main tenue, en vrai, dans ton salon."
+        },
+        {
+          "id": "ATT.6.S3.E5",
+          "type": "vrai_faux",
+          "affirmation": "Coréguler «p», c'est forcément trouver les bons mots.",
+          "bonneReponse": false,
+          "feedback": "le ton compte avant les mots, et le contact avant le ton. Les phrases les plus corégulantes du monde sont souvent minuscules (\"je suis là\", \"viens\", \"on n'est pas pressés\") ou absentes. Si tu ne sais pas quoi dire, tu sais déjà quoi faire : rester, respirer calmement, toucher si c'est accueilli."
+        }
+      ],
+      "memo": {
+        "id": "ATT.6.F3",
+        "texte": "La main de la personne qui compte apaise, mesurablement, la réponse du cerveau à la menace : nos systèmes nerveux se règlent l'un sur l'autre. On peut apaiser sans parler et sans rien résoudre : le corps d'abord, la conversation ensuite."
+      },
+      "action": {
+        "declencheur": "le prochain moment où «p» semble sous pression (soupir, épaules hautes, débit accéléré), même légèrement.",
+        "action": "offre une corégulation minuscule sans annonce ni discours : une main posée, un ton une octave plus bas, ou juste ta présence tranquille dans la même pièce. Observe ce que ça fait, sans rien attendre en retour.",
+        "variante": "si l'occasion ne se présente pas, note pour toi les 2 gestes de «p» qui te calment le plus vite (une voix, une main, une façon d'être là). Tu viens d'écrire la moitié d'une future demande : elle servira dès demain.",
+        "varianteLabel": "Variante solo"
+      },
+      "aDemain": "Demain, le mode d'emploi complet : comment demander ce réconfort sans détour, l'offrir sans raisonner, et quoi faire quand «p» refuse le contact en pleine tempête."
+    },
+    {
+      "numero": 4,
+      "titre": "demander, offrir, respecter",
+      "rappels": [
+        {
+          "id": "ATT.6.S4.R1",
+          "type": "qcm",
+          "question": "Les 3 portes de la corégulation :",
+          "options": [
+            "L'argument, la preuve, la conclusion",
+            "Le contact, la voix posée, la présence silencieuse",
+            "Le cadeau, la surprise, le voyage",
+            "Le message, l'appel, la visio"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.6.S4.R2",
+          "type": "vrai_faux",
+          "affirmation": "La corégulation sert à résoudre le sujet du conflit.",
+          "bonneReponse": false,
+          "feedback": "elle éteint l'incendie pour que le sujet redevienne abordable. Le corps d'abord, la conversation ensuite : l'ordre ne s'inverse jamais."
+        }
+      ],
+      "fiche": {
+        "titre": "demander, offrir, respecter",
+        "resume": "Le deuxième canal est puissant. Son mode d'emploi, en 3 gestes. **Demander** : le réconfort précis bat l'espoir muet, à tous les coups. \"J'ai besoin de 2 minutes dans tes bras, pas de solutions\" est une demande complète : **le geste, la durée, le mode d'emploi**. Demander du réconfort n'est pas de la faiblesse : c'est donner à «p» une occasion en or de réussir. **Offrir** : à une personne en tempête, on n'apporte pas des arguments, on apporte du calme. Raisonner quelqu'un en submersion revient à discuter avec une alarme incendie. **Ton calme est le message.** **Respecter**, enfin, et c'est le geste le plus fin des 3 : les systèmes qui coupent ont souvent besoin d'espace avant le contact. **Offrir l'espace en restant joignable** (\"je suis là, je ne bouge pas, fais-moi signe\") est alors une corégulation à part entière : **le contact refusé n'est pas un rejet de toi**. Deux garde-fous : **coréguler n'est jamais donner raison**, et le deuxième canal ne remplace pas le premier : **les 2 canaux, chez les 2, toujours**.",
+        "contenu": "Le deuxième canal est puissant. Voici son mode d'emploi, en 3 gestes.\n\n**Demander.** Le réconfort précis bat l'espoir muet, à tous les coups. \"J'ai besoin de 2 minutes dans tes bras, pas de solutions\" est une demande complète : **le geste, la durée, le mode d'emploi**. Espérer que «p» devine, c'est poser un test, et tu sais depuis le niveau 2 comment finissent les tests que l'autre ignore passer. **Demander du réconfort n'est pas de la faiblesse : c'est donner à «p» une occasion en or de réussir**, au moment où ça compte le plus.\n\n**Offrir.** À une personne en tempête, on n'apporte pas des arguments, on apporte du calme : une présence, un ton posé, un contact si c'est accueilli. Raisonner quelqu'un en submersion revient à discuter avec une alarme incendie : le contenu est peut-être excellent, le destinataire n'existe plus. **Ton calme est le message.**\n\n**Respecter**, enfin, et c'est le geste le plus fin des 3 : tous les systèmes ne se calment pas pareil. Les systèmes qui coupent ont souvent besoin **d'espace avant le contact** : chez eux, le câlin imposé en pleine tempête ajoute de la pression au lieu d'en retirer. **Offrir l'espace en restant joignable** (\"je suis là, je ne bouge pas, fais-moi signe\") est alors une corégulation à part entière. **Le contact refusé n'est pas un rejet de toi** : c'est un système qui gère l'urgence comme il a appris.\n\nDeux garde-fous pour finir. **Coréguler n'est jamais donner raison** : on apaise le corps, le sujet garde sa conversation à froid. Et le deuxième canal ne remplace pas le premier : si une seule personne porte tout le calme du couple, elle s'épuise. **Les 2 canaux, chez les 2, toujours.**"
+      },
+      "exercices": [
+        {
+          "id": "ATT.6.S4.E1",
+          "type": "qcm",
+          "question": "Une demande de réconfort complète contient :",
+          "options": [
+            "Un reproche pour commencer",
+            "Le geste, la durée, le mode d'emploi (\"2 minutes dans tes bras, pas de solutions\")",
+            "Un test : si «p» m'aime, «p» devinera",
+            "Une menace douce"
+          ],
+          "bonneReponse": 1,
+          "feedback": "la précision n'enlève rien à la tendresse, elle la rend possible. Et remarque le mode d'emploi (\"pas de solutions\") : il protège «p» de l'erreur la plus courante, celle de réparer au lieu d'apaiser. Tu offres une occasion de réussir : c'est un cadeau des 2 côtés."
+        },
+        {
+          "id": "ATT.6.S4.E2",
+          "type": "tri",
+          "consigne": "«p» traverse une tempête. Classe chaque réaction : \"corégulation\" ou \"contre-productif\".",
+          "categories": ["corégulation", "contre-productif"],
+          "items": [
+            {
+              "texte": "Baisser le ton d'une octave et ralentir ton propre débit",
+              "categorie": 0
+            },
+            {
+              "texte": "\"Calme-toi, ça ne sert à rien de te mettre dans des états pareils\"",
+              "categorie": 1
+            },
+            {
+              "texte": "S'asseoir à côté, sans agenda, et laisser le silence être confortable",
+              "categorie": 0
+            },
+            { "texte": "\"Bon, on va lister les solutions une par une\"", "categorie": 1 },
+            {
+              "texte": "\"Je suis là, je ne bouge pas, fais-moi signe quand tu veux\"",
+              "categorie": 0
+            },
+            {
+              "texte": "Argumenter point par point pour montrer que la situation est moins grave",
+              "categorie": 1
+            }
+          ],
+          "feedback": "note la 2, la plus traîtresse : \"calme-toi\" est un ordre adressé à un système qui ne reçoit plus les ordres, et il est presque toujours entendu comme \"tu exagères\". Le calme ne se commande pas : il se transmet. C'est exactement ce que font la 1, la 3 et la 5."
+        },
+        {
+          "id": "ATT.6.S4.E3",
+          "type": "qcm",
+          "contexte": "Samedi matin, un mail professionnel conflictuel te met en surchauffe : cœur qui cogne, envie de répondre du tac au tac. Tu sens la tempête.",
+          "question": "Version pilotée, au sens de ce niveau ?",
+          "options": [
+            "Répondre au mail immédiatement, à chaud, pour ne pas ruminer",
+            "T'isoler toute la journée sans un mot à «p»",
+            "Freiner d'abord (souffle, mouvement), puis demander une corégulation précise : \"j'ai reçu un mail qui me met en vrac, tu peux me prendre dans tes bras 2 minutes ? pas besoin de solutions\"",
+            "Faire lire le mail à «p» pour qu'il confirme que l'autre a tort"
+          ],
+          "bonneReponse": 2,
+          "feedback": "remarque l'ordre : ton frein d'abord (canal 1), la demande ensuite (canal 2). Et remarque la demande : geste, durée, mode d'emploi. Le mail, lui, attendra sagement 2 heures, et la réponse écrite par un cerveau revenu sera 2 fois meilleure : c'est le seul vrai tac au tac qui gagne."
+        },
+        {
+          "id": "ATT.6.S4.E4",
+          "type": "qcm",
+          "contexte": "Grosse tension en fin de soirée. Tu t'approches pour prendre «p» dans tes bras, et «p» recule d'un pas, mâchoires serrées, puis va s'isoler dans la chambre.",
+          "question": "Lecture et geste justes, au sens de cette session ?",
+          "options": [
+            "C'est un rejet de toi : le noter et le ressortir plus tard",
+            "Insister : le câlin finira par marcher si tu tiens bon",
+            "Un système qui coupe a besoin d'espace avant le contact : tu offres l'espace en restant joignable (\"je suis là, je ne bouge pas, fais-moi signe\"), et c'est déjà de la corégulation",
+            "Partir aussi, chacun chez soi émotionnellement"
+          ],
+          "bonneReponse": 2,
+          "feedback": "le recul de «p» parle de son système en urgence, pas de ta valeur (tu connais cette phrase depuis le niveau 3, la voici dans sa version la plus difficile à vivre). L'espace joignable est un art : ni pression, ni abandon. Et 9 fois sur 10, c'est de cette porte laissée ouverte que «p» finit par revenir."
+        },
+        {
+          "id": "ATT.6.S4.E5",
+          "type": "qcm_multi",
+          "question": "Pourquoi la corégulation ne doit-elle jamais devenir le canal unique du couple (2 réponses) ?",
+          "options": [
+            "Parce que si une seule personne porte tout le calme, elle s'épuise",
+            "Parce que la corégulation est réservée aux débuts de relation",
+            "Parce que chacun a aussi besoin de son propre frein : les 2 canaux se renforcent, ils ne se remplacent pas",
+            "Parce que le contact physique perd son effet avec les années"
+          ],
+          "bonnesReponses": [0, 2],
+          "feedback": "l'image juste est celle des 2 pédales : chacun la sienne, plus une commune. Un couple où chacun sait freiner seul ET emprunter du calme à l'autre traverse à peu près tout. C'est exactement ce que votre protocole de demain va organiser."
+        }
+      ],
+      "memo": {
+        "id": "ATT.6.F4",
+        "texte": "Demander précis (le geste, la durée, le mode d'emploi), offrir du calme plutôt que des arguments, et respecter les systèmes qui ont besoin d'espace avant le contact : l'espace joignable est une corégulation à part entière. Et coréguler n'est jamais donner raison."
+      },
+      "action": {
+        "declencheur": "ce soir, un moment tranquille avec «p», ou pour toi ⟨seule|seul⟩.",
+        "action": "écris ta demande de réconfort type, mot pour mot, celle qui te correspond vraiment : \"[le geste précis] pendant [durée], [mode d'emploi]\". Une phrase prête à l'avance sort 10 fois plus facilement en pleine vague.",
+        "variante": "échangez vos demandes types, et chacun précise son ordre à lui : plutôt contact tout de suite, ou espace d'abord puis contact ? Cette seule information évitera la moitié des malentendus de tempête : on saura ce que le recul de l'autre veut dire."
+      },
+      "aDemain": "Demain, tout s'assemble : votre protocole de tempête, écrit noir sur blanc, la ligne qui manquait à votre carte."
+    },
+    {
+      "numero": 5,
+      "titre": "votre protocole de tempête",
+      "rappels": [
+        {
+          "id": "ATT.6.S5.R1",
+          "type": "qcm",
+          "question": "«p» recule quand tu proposes un câlin en pleine tempête. La lecture juste :",
+          "options": [
+            "Un rejet de toi, à noter",
+            "Un système qui a besoin d'espace avant le contact : l'espace joignable (\"je suis là, fais-moi signe\") est déjà de la corégulation",
+            "La preuve que le contact ne marche jamais avec «p»",
+            "Une provocation"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.6.S5.R2",
+          "type": "vrai_faux",
+          "affirmation": "Si la corégulation fonctionne bien chez nous, je n'ai plus besoin de savoir me calmer seul.",
+          "bonneReponse": false,
+          "feedback": "les 2 canaux se renforcent, ils ne se remplacent pas. Un seul porteur de calme finit par s'épuiser, et certains orages se traversent en solo."
+        }
+      ],
+      "fiche": {
+        "titre": "votre protocole de tempête",
+        "resume": "Tout y est : les signaux, ton frein, le calme emprunté, le mode d'emploi à deux. Il ne reste qu'à l'écrire, parce qu'**un protocole rédigé à froid bat n'importe quelle improvisation à chaud** : en pleine tempête, on ne réfléchit plus, on exécute ce qui est prêt. Le protocole tient en 5 lignes : **mon signal de départ**, **mon frein solo**, **notre demande de pause**, et la ligne la plus importante de toutes : **l'heure de retour**. Pour l'alarme de la personne qui reste, une pause sans heure ressemble exactement à un abandon : **c'est le retour annoncé qui transforme une fuite en trajet**. Dernière ligne : le retour lui-même, et son premier geste (un mot doux, un contact, un thé), avant même de rouvrir le sujet, à froid. Une chose encore, et c'est peut-être la plus belle du niveau : **une tempête bien traversée construit plus de sécurité qu'une semaine sans nuage**. Ça tangue, et ça tient : ces traversées-là méritent leur ligne dans ton carnet des réponses reçues.",
+        "contenu": "Tout y est : les signaux (session 1), ton frein (session 2), le calme emprunté (session 3), le mode d'emploi à deux (session 4). Il ne reste qu'à l'écrire, parce qu'**un protocole rédigé à froid bat n'importe quelle improvisation à chaud** : en pleine tempête, on ne réfléchit plus, on exécute ce qui est prêt.\n\nLe protocole tient en 5 lignes. **Mon signal de départ** : le premier signe corporel qui dit \"on y est\". **Mon frein solo** : souffle, mouvement, et de quoi occuper la tête (la rediffusion interdite). **Notre demande de pause** : la phrase courte, sans accusation, qui suspend la conversation. Et la ligne la plus importante de toutes : **l'heure de retour**. Parce que pour l'alarme de la personne qui reste, une pause sans heure ressemble exactement à un abandon : **c'est le retour annoncé qui transforme une fuite en trajet**. \"Je prends 30 minutes et je reviens, promis\" protège les 2 systèmes à la fois. Dernière ligne : **le retour lui-même, et son premier geste** (un mot doux, un contact, un thé), avant même de rouvrir le sujet, à froid, plus tard ou demain.\n\nUne chose encore, et c'est peut-être la plus belle du niveau : **une tempête bien traversée construit plus de sécurité qu'une semaine sans nuage**. Chaque orage où le lien a tenu (pause annoncée, retour honoré, calme retrouvé ensemble) apprend aux 2 systèmes quelque chose qu'aucun jour tranquille ne peut leur apprendre : **ça tangue, et ça tient**. Ces traversées-là méritent leur ligne dans ton carnet des réponses reçues.\n\nLa suite du chemin, maintenant : il existe un format de conversation, court et guidé, qui fait en une soirée ce que des mois de discussions ordinaires ne font pas : mettre les 2 dessous face à face, et les faire se répondre. Au niveau 7, tu l'apprends pas à pas."
+      },
+      "exercices": [
+        {
+          "id": "ATT.6.S5.E1",
+          "type": "qcm",
+          "question": "Pourquoi écrire le protocole à froid plutôt que compter sur l'inspiration du moment ?",
+          "options": [
+            "Parce que c'est plus joli",
+            "Parce qu'en pleine tempête, les capacités fines sont éteintes : on ne réfléchit plus, on exécute ce qui est prêt",
+            "Parce que «p» l'exige",
+            "Aucune raison : l'improvisation vaut autant"
+          ],
+          "bonneReponse": 1,
+          "feedback": "c'est la conclusion logique de toute la semaine : le moment où on a besoin du plan est exactement le moment où on ne peut plus le concevoir. On écrit les consignes d'évacuation avant l'incendie, jamais pendant."
+        },
+        {
+          "id": "ATT.6.S5.E2",
+          "type": "qcm",
+          "question": "La ligne la plus importante du protocole, c'est :",
+          "options": [
+            "Le signal de départ",
+            "L'heure de retour : pour l'alarme de la personne qui reste, une pause sans heure ressemble à un abandon, et le retour annoncé transforme la fuite en trajet",
+            "Le choix de la pièce où s'isoler",
+            "La durée exacte de l'expiration"
+          ],
+          "bonneReponse": 1,
+          "feedback": "c'est le point de rencontre des 2 systèmes : celui qui part a besoin d'espace, celui qui reste a besoin de savoir que le lien revient. L'heure de retour donne les 2 en une phrase. Et la tenir, même à 5 minutes près, vaut toutes les déclarations."
+        },
+        {
+          "id": "ATT.6.S5.E3",
+          "type": "remise_en_ordre",
+          "consigne": "Remets dans l'ordre une tempête bien traversée.",
+          "items": [
+            "Le retour à l'heure dite, premier geste doux avant tout sujet",
+            "Le signal corporel : \"on y est\"",
+            "La conversation de fond, à froid, plus tard ou demain",
+            "La demande de pause avec heure de retour",
+            "Le frein solo : souffle ou mouvement, tête occupée ailleurs"
+          ],
+          "ordreCorrect": [1, 3, 4, 0, 2],
+          "feedback": "remarque la place de la conversation de fond : dernière, toujours. C'est le contre-ordre exact de l'instinct de tempête, qui veut régler le sujet immédiatement. Le sujet attend très bien ; ce qui n'attend pas, ce sont les 2 corps."
+        },
+        {
+          "id": "ATT.6.S5.E4",
+          "type": "qcm",
+          "contexte": "Soirée jeu de société qui dérape : une règle contestée, 2 mauvaises fois qui s'empilent, et te voilà avec le cœur qui cogne et une réplique bien sentie au bord des lèvres. Ton protocole existe depuis ce matin.",
+          "question": "Version pilotée ?",
+          "options": [
+            "La réplique d'abord, le protocole après",
+            "Signal reconnu (\"on y est\"), demande de pause avec heure (\"je fais un tour de 15 minutes et je reviens finir la partie\"), frein en marchant, retour avec un geste léger, et la règle contestée se tranche à tête reposée, voire en riant",
+            "Renverser le plateau avec dignité",
+            "Continuer la partie en silence glacial jusqu'à la victoire"
+          ],
+          "bonneReponse": 1,
+          "feedback": "oui, le protocole marche aussi pour les petites tempêtes, et c'est même là qu'on l'entraîne le mieux : chaque exécution à faible enjeu le rend plus disponible pour les gros soirs. Et remarque le retour \"finir la partie\" : le lien d'abord, le score ensuite."
+        },
+        {
+          "id": "ATT.6.S5.E5",
+          "type": "qcm_multi",
+          "question": "Pourquoi une tempête bien traversée construit-elle plus de sécurité qu'une semaine sans nuage (2 réponses) ?",
+          "options": [
+            "Parce qu'elle apprend aux 2 systèmes que ça peut tanguer ET tenir : une preuve qu'aucun jour calme ne peut fournir",
+            "Parce que les disputes sont bonnes en soi",
+            "Parce qu'une pause annoncée, un retour honoré et un calme retrouvé ensemble sont des réponses reçues de premier ordre : exactement le matériau de la sécurité qui se gagne",
+            "Parce qu'il faut provoquer des tempêtes pour progresser"
+          ],
+          "bonnesReponses": [0, 2],
+          "feedback": "b et d confondent la tempête et sa traversée : personne ne cherche l'orage, on apprend à le passer. Et quand il est bien passé, note-le quelque part : ces lignes-là, dans ton carnet, pèseront lourd le moment venu."
+        }
+      ],
+      "memo": {
+        "id": "ATT.6.F5",
+        "texte": "Le protocole s'écrit à froid : signal, frein, demande de pause, heure de retour, premier geste du retour. L'heure de retour transforme une fuite en trajet. Et une tempête bien traversée construit plus de sécurité qu'une semaine sans nuage."
+      },
+      "action": {
+        "declencheur": "ce soir, 10 minutes au calme.",
+        "action": "écris ton protocole de tempête, 5 lignes, et ajoute-le en ligne 7 de votre carte du cycle (ou garde-le seul si la carte attend encore) : 1. Mon signal de départ : [ton signal, session 1]. 2. Mon frein solo : [souffle / mouvement + de quoi occuper la tête]. 3. Ma demande de pause : \"[phrase courte, sans accusation]\". 4. Mon heure de retour type : [15 / 30 / 60 minutes, réaliste]. 5. Mon premier geste de retour : [un mot, un contact, un thé]. Puis ta prédiction pour le niveau 7 : \"à la prochaine vraie tension, je prédis que notre protocole tiendra jusqu'à l'étape [la pause demandée / le retour à l'heure / la conversation à froid / on verra]\".",
+        "variante": "écrivez vos 2 protocoles côte à côte et lisez-les à voix haute une fois, au sec. Vos heures de retour peuvent différer, vos freins aussi : c'est prévu, et c'est même le but. Deux protocoles qui se connaissent valent un armistice permanent.",
+        "rappelStockage": {
+          "exerciceId": "ATT.6.S1.E5",
+          "etiquette": "Ton apaisement le plus rapide (session 1)"
+        },
+        "saisie": {
+          "id": "ATT.6.S5.PRED",
+          "etiquette": "Ta prédiction",
+          "placeholder": "À la prochaine vraie tension, je prédis que notre protocole tiendra jusqu'à l'étape..."
+        }
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "ATT.6.Q1",
+        "type": "qcm",
+        "question": "Une tempête, c'est :",
+        "options": [
+          "Un défaut de volonté",
+          "Une bascule physiologique : le corps passe en mode urgence et les capacités fines (écoute, nuance, empathie) s'éteignent",
+          "Un caprice réservé aux personnes anxieuses",
+          "Une preuve d'incompatibilité"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.6.Q2",
+        "type": "qcm",
+        "question": "Continuer à discuter en pleine tempête :",
+        "options": [
+          "Finit toujours par payer",
+          "Est le contraire d'un effort utile : chaque phrase part d'un cerveau en urgence vers un cerveau en urgence",
+          "Est un signe d'engagement",
+          "Accélère le retour au calme"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.6.Q3",
+        "type": "qcm",
+        "question": "La pédale de frein du système d'urgence :",
+        "options": [
+          "L'inspiration profonde et rapide",
+          "L'expiration allongée : souffler lentement, plus longtemps qu'on inspire",
+          "Le café serré",
+          "Les yeux fermés"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.6.Q4",
+        "type": "vrai_faux",
+        "affirmation": "Une pause de 20 minutes passée à se repasser la dispute et préparer sa réplique reste une pause efficace.",
+        "bonneReponse": false
+      },
+      {
+        "id": "ATT.6.Q5",
+        "type": "qcm",
+        "question": "Dans l'étude de la main tenue :",
+        "options": [
+          "Tenir une main ne change rien à la réponse du cerveau",
+          "La main du ou de la partenaire apaise visiblement la réponse du cerveau à la menace, d'autant plus que la relation est solide",
+          "Seule la main d'un inconnu fonctionne",
+          "L'effet n'existe que chez les femmes"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.6.Q6",
+        "type": "qcm",
+        "question": "Les 3 portes de la corégulation :",
+        "options": [
+          "L'argument, la preuve, la conclusion",
+          "Le contact, la voix posée, la présence silencieuse",
+          "Le message, l'appel, le mail",
+          "Le cadeau, le repas, la surprise"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.6.Q7",
+        "type": "qcm",
+        "question": "«p» refuse le contact en pleine tempête et va s'isoler. Le geste juste :",
+        "options": [
+          "Insister jusqu'à ce que le câlin passe",
+          "Offrir l'espace en restant joignable (\"je suis là, fais-moi signe\") : pour un système qui coupe, c'est une corégulation à part entière",
+          "Prendre ça pour un rejet personnel",
+          "S'isoler aussi, définitivement"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.6.Q8",
+        "type": "qcm",
+        "question": "La ligne la plus importante du protocole de tempête :",
+        "options": [
+          "Le choix de la pièce",
+          "L'heure de retour : elle transforme une fuite en trajet, et protège l'alarme de la personne qui reste",
+          "La marque du thé",
+          "Le nombre d'expirations"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.6.Q9",
+        "type": "qcm",
+        "question": "La fenêtre entre l'alarme et le volant s'ouvre par :",
+        "options": [
+          "La volonté pure, du premier coup",
+          "La répétition : sentir son premier signal, nommer, choisir, y compris après coup",
+          "La disparition définitive de l'alarme",
+          "L'évitement de toute situation tendue"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.6.Q10",
+        "type": "qcm",
+        "question": "Pour faire caler un cycle négatif :",
+        "options": [
+          "Il faut obligatoirement que les 2 changent de pas en même temps",
+          "Un seul danseur qui change de pas suffit : le cycle a besoin des 2 mouvements pour tourner",
+          "Il faut gagner la dispute",
+          "Il faut éviter tout désaccord"
+        ],
+        "bonneReponse": 1
+      }
+    ],
+    "messageValidation": "Niveau 6 validé : tu sais désormais reconnaître ta tempête, la freiner seul, emprunter du calme à deux, et votre protocole est écrit noir sur blanc. Au niveau 7, promesse : il existe un format de conversation, court et guidé, qui fait en une soirée ce que des mois de discussions ordinaires ne font pas : mettre les 2 dessous face à face, et les faire se répondre. Tu vas l'apprendre pas à pas. Ta prédiction t'y attend.",
+    "messageEchec": "Pas encore, et aucun souci : ce niveau mélange du corps et du cœur, et ce mélange se dépose en plusieurs passages. Tes 5 fiches mémo tiennent tout, du premier signal à l'heure de retour. Relis-les tranquillement, puis retente quand tu veux : les questions t'attendront dans un ordre différent."
+  },
+  "sources": [
+    "La bascule physiologique en conflit (submersion, dégradation des capacités d'écoute et de traitement) : John Gottman (travaux d'observation des couples, notion de flooding)",
+    "La régulation par le souffle et le frein physiologique (rôle apaisant de l'expiration, système d'apaisement du corps) : Stephen Porges (théorie polyvagale, vulgarisée prudemment et sans terminologie technique)",
+    "L'étude de la main tenue (imagerie cérébrale, atténuation de la réponse à la menace par la main du ou de la partenaire, effet modulé par la qualité de la relation) : James Coan et al. (2006, \"Lending a hand\")",
+    "La corégulation dans le lien d'attachement (l'emprunt de calme, du bébé au couple adulte) : Sue Johnson (thérapie centrée sur les émotions), John Bowlby (fonction de havre de sécurité)",
+    "Le piège de la rumination pendant les pauses (l'entretien mental de l'activation) : John Gottman (les pensées qui maintiennent la détresse pendant le time-out)",
+    "La demande de réconfort et le réconfort efficace en couple : Sue Johnson (Serre-moi fort)"
+  ],
+  "special": null
+}
