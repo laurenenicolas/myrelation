@@ -1,0 +1,721 @@
+{
+  "id": "LAM.2",
+  "dimension": "langages_amour",
+  "niveau": 2,
+  "titre": "ton langage et son origine",
+  "phase": "comprendre",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "les indices qui ne trichent pas",
+      "rappels": [
+        {
+          "id": "LAM.2.S1.R1",
+          "type": "qcm",
+          "question": "Ton geste sincère ne touche pas «p». Le premier suspect à interroger, d'après le niveau 1 :",
+          "options": [
+            "La quantité d'efforts",
+            "Le canal emprunté",
+            "La sincérité du geste",
+            "L'usure du couple"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Le réflexe du niveau 1 est en place. Aujourd'hui, on retourne la question : quel est TON canal à toi, prouvé par autre chose qu'une impression."
+        },
+        {
+          "id": "LAM.2.S1.R2",
+          "type": "qcm",
+          "question": "Le réflexe du miroir, vu au niveau 1, dit que ta générosité spontanée décrit d'abord :",
+          "options": [
+            "Les besoins de «p»",
+            "Tes propres besoins",
+            "Ta politesse",
+            "Ton humeur du jour"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Garde cet indice sous la main : il devient aujourd'hui l'un des 4 piliers de ton diagnostic."
+        },
+        {
+          "id": "LAM.2.S1.R3",
+          "type": "qcm",
+          "question": "D'après la recherche vue au niveau 1, ce qui nourrit le plus un couple :",
+          "options": [
+            "Avoir les mêmes langages",
+            "Bien se répondre au besoin exprimé",
+            "Tout deviner sans parler",
+            "Ne jamais avoir de décalage"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Et pour bien demander, encore faut-il savoir quoi demander. C'est exactement le travail de ce niveau."
+        },
+        {
+          "id": "LAM.2.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Vérification de ta prédiction",
+          "rappelStockage": {
+            "exerciceId": "LAM.1.S5.PRED",
+            "etiquette": "Ton pari du niveau 1",
+            "repli": "Repense au pari que tu avais posé en fin de niveau 1 sur l'issue de ce niveau."
+          },
+          "question": "Ton pari est sur la table. Ce niveau est précisément celui qui va le trancher : le verdict tombe en session 5, preuves à l'appui. D'ici là, une question rapide : ce matin, ton pari tient-il toujours ?",
+          "options": [
+            "Je le maintiens",
+            "J'hésiterais davantage aujourd'hui",
+            "Je ne sais plus du tout"
+          ],
+          "feedbacksParOption": [
+            "Parfait, un pari assumé rend le verdict plus savoureux. Rendez-vous en session 5.",
+            "Très bon signe : tu as observé pendant la semaine, et l'observation fait déjà bouger les certitudes. C'est exactement la posture de ce niveau.",
+            "Position idéale pour la suite : tu abordes les indices sans rien défendre. Le verdict de la session 5 n'en sera que plus net."
+          ],
+          "stocke": true
+        }
+      ],
+      "fiche": {
+        "titre": "les indices qui ne trichent pas",
+        "resume": "Si on te demande ta langue, tu répondras quelque chose... et ce sera peut-être faux. Pas par mensonge : par **angle mort**. Ce qu'on déclare préférer est filtré par l'image qu'on veut donner, par ce qui sonne bien, par l'habitude. La recherche sur l'introspection est nette : nous expliquons très mal nos propres préférences. La bonne nouvelle : tes **réactions**, elles, ne posent pas pour la galerie. Ce niveau croise **4 indices comportementaux** : **ce qui te blesse** de façon disproportionnée, **ce que tu réclames** en boucle, **ce qui te remplit** de façon démesurée, **ce que tu donnes** spontanément (ton réflexe d'émission du niveau 1). Et un secret de détective : **le manque crie plus fort que le plaisir ne chante**. C'est du côté des blessures que les traces sont les plus nettes. Quand 3 indices sur 4 pointent le même canal, tu tiens ta langue de tête.",
+        "contenu": "Promesse tenue : Ton instinct est posé, il est temps de le mettre à l'épreuve. Au niveau 2, tu identifies ton vrai langage à partir d'indices qui ne trichent pas (tes réactions, tes manques, ta façon de donner) et tu remontes à son origine : tu comprendras pourquoi c'est celui-là et pas un autre.\n\nPourquoi la blessure détecte-t-elle mieux ? Parce que le négatif pèse plus lourd que le positif dans la mémoire et l'attention : une soirée réussie s'estompe, un rendez-vous manqué reste. Ce biais, pénible au quotidien, devient ici un **instrument de mesure** : tes piques les plus vives balisent tes canaux les plus vitaux.\n\nLa méthode de la semaine change aussi de direction : on ne s'interroge plus (\"qu'est-ce que j'aime ?\"), on **scanne sa mémoire** (\"quand ai-je réagi fort, réclamé, fondu, donné ?\"). Tu ne vas rien deviner : tu vas relire des faits datés, et les faits datés ne savent pas mentir.\n\nLe parcours : les traces du manque (session 2), les traces du plein (session 3), l'origine de ta langue (session 4), le verdict et ton profil (session 5). Ton pari du niveau 1 sera tranché par un dossier, plus par une impression."
+      },
+      "exercices": [
+        {
+          "id": "LAM.2.S1.E1",
+          "type": "vrai_faux",
+          "affirmation": "Pour connaître ton langage, la méthode la plus fiable est de te demander directement ce que tu préfères.",
+          "bonneReponse": false,
+          "feedback": "L'introspection directe est brouillée par l'image de soi et par les réponses qui sonnent bien. Tes réactions passées, elles, sont déjà là, datées, impossibles à maquiller : ce sont elles qu'on va apprendre à relire."
+        },
+        {
+          "id": "LAM.2.S1.E2",
+          "type": "tri",
+          "consigne": "Classe chaque élément : indice fiable ou indice brouillé.",
+          "categories": ["Indice fiable", "Indice brouillé"],
+          "items": [
+            { "texte": "Ta réponse à un test en ligne un dimanche soir", "categorie": 1 },
+            { "texte": "La remarque qui t'a occupé l'esprit toute une soirée", "categorie": 0 },
+            { "texte": "Ce que tu redemandes malgré les oublis", "categorie": 0 },
+            { "texte": "Ce que tu réponds devant des amis quand la conversation tombe sur le couple", "categorie": 1 },
+            { "texte": "Le petit geste qui t'a fait sourire toute la matinée", "categorie": 0 },
+            { "texte": "Ce que tu penses \"devoir\" préférer", "categorie": 1 }
+          ],
+          "feedback": "Le point commun des indices fiables : ce sont des comportements datés, pas des opinions. Tu n'apprendras pas à mieux t'interroger cette semaine, tu apprendras à mieux te relire."
+        },
+        {
+          "id": "LAM.2.S1.E3",
+          "type": "qcm",
+          "contexte": "À la pause déjeuner, une collègue montre son résultat de test en riant : \"Langage cadeaux, n'importe quoi, je déteste recevoir des cadeaux.\" Dix minutes plus tard, elle raconte qu'elle garde depuis des années le marque-page que sa grand-mère lui avait rapporté d'un voyage.",
+          "question": "Que retenir ?",
+          "options": [
+            "Le test a raison, elle se ment",
+            "Elle a raison, les tests ne valent rien",
+            "Sa déclaration et son comportement racontent 2 histoires différentes, et le comportement (le marque-page précieux) est l'indice le plus solide",
+            "Il faut qu'elle refasse le test"
+          ],
+          "bonneReponse": 2,
+          "feedback": "Ni le test ni la déclaration ne tranchent : le marque-page, lui, ne pose pas pour la galerie. Nuance de détective : un objet gardé peut aussi parler du lien à la grand-mère. C'est la convergence de plusieurs indices qui fera verdict, jamais un indice seul. Exactement le regard que tu vas porter sur toi."
+        },
+        {
+          "id": "LAM.2.S1.E4",
+          "type": "association",
+          "consigne": "Associe chaque indice à ce qu'il révèle.",
+          "gauche": [
+            "Ce qui te blesse de façon disproportionnée",
+            "Ce que tu réclames en boucle",
+            "Le micro-geste qui t'a rempli",
+            "Ta façon spontanée de donner"
+          ],
+          "droite": [
+            "Le canal vital qui vient d'être touché",
+            "La langue qui insiste malgré les oublis",
+            "Le canal qui te nourrit le plus vite",
+            "Le miroir de tes besoins (souvenir du niveau 1)"
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "Ta grille de lecture est posée. Les sessions 2 et 3 remplissent chaque case avec ta propre matière : d'ici 4 jours, ce tableau parlera de toi avec une précision qu'aucun test ne t'aurait donnée."
+        },
+        {
+          "id": "LAM.2.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Repense à la dernière période où tu t'es ⟨sentie|senti⟩ loin de «p». Qu'est-ce qui manquait le plus cruellement ?",
+          "options": [
+            "Des mots (entendre que tu comptes)",
+            "Du temps plein (être ensemble pour de vrai, sans distraction)",
+            "Du concret (te sentir ⟨épaulée|épaulé⟩ dans le quotidien)",
+            "Des attentions matérielles (voir que «p» pense à toi de loin)",
+            "Du contact (être ⟨touchée|touché⟩, ⟨prise|pris⟩ dans les bras)"
+          ],
+          "feedbackCommun": "Enregistré. Premier indice au dossier, et pas n'importe lequel : le manque est le détecteur le plus net des 4. La session 5 le posera à côté des autres pièces avant de rendre son verdict.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "LAM.2.F1",
+        "texte": "Ce que tu déclares aimer est brouillé par l'image de toi ; tes réactions, elles, ne trichent pas. Quatre indices : ce qui te blesse, ce que tu réclames, ce qui te remplit, ce que tu donnes."
+      },
+      "action": {
+        "declencheur": "ce soir, avant de dormir.",
+        "action": "repère la dernière fois où une remarque ou un oubli t'a occupé l'esprit plus longtemps que l'événement ne le méritait, et note en 1 mot le canal touché. C'est ta matière brute pour demain.",
+        "variante": "raconte à «p» le principe des 4 indices et dites chacun celui qui vous intrigue le plus chez vous-même. Curiosité partagée, aucun diagnostic.",
+        "varianteBis": "si rien ne remonte ce soir, garde la question en poche : la prochaine pique se signalera d'elle-même, et cette fois tu sauras quoi en faire.",
+        "varianteBisLabel": "Variante solo"
+      },
+      "aDemain": "Demain, tu apprends à lire tes réactions disproportionnées : ce que tu prenais pour tes pires défauts sont en réalité tes indices les plus fiables."
+    },
+    {
+      "numero": 2,
+      "titre": "les traces du manque",
+      "rappels": [
+        {
+          "id": "LAM.2.S2.R1",
+          "type": "qcm",
+          "question": "L'indice le plus solide pour trouver sa langue :",
+          "options": [
+            "Ce qu'on déclare spontanément",
+            "Ce qu'on pense devoir aimer",
+            "Ses comportements datés (réactions, demandes, élans)",
+            "L'avis de ses proches"
+          ],
+          "bonneReponse": 2,
+          "feedback": "Les faits datés ne posent pas pour la galerie. Aujourd'hui, on ouvre la première colonne du dossier : les traces du manque."
+        },
+        {
+          "id": "LAM.2.S2.R2",
+          "type": "vrai_faux",
+          "affirmation": "Le manque laisse des traces plus nettes que le plaisir.",
+          "bonneReponse": true,
+          "feedback": "Le négatif pèse plus lourd dans la mémoire. Pénible au quotidien, précieux pour l'enquête : tes piques balisent tes canaux vitaux."
+        }
+      ],
+      "fiche": {
+        "titre": "les traces du manque",
+        "resume": "Deux détecteurs aujourd'hui. Le premier : **la disproportion**. Quand ta réaction dépasse l'événement (une remarque anodine qui gâche la soirée, un oubli minuscule qui te serre la gorge), ce n'est pas un bug de ton caractère : **un canal vital vient d'être touché**. L'événement est petit, le canal est grand, et c'est l'écart entre les 2 qui fait signal. Le second : **la demande en boucle**. Ce que tu redemandes malgré les oublis, les années, la gêne de redemander (\"écris-moi quand tu arrives\", \"raconte-moi ta journée\", \"viens t'asseoir 5 minutes\") n'est pas un caprice : **c'est une langue qui insiste**. Les caprices se lassent, les langues insistent. Règle de collecte absolue : on note, on ne rejuge pas. Tu cherches des **canaux**, pas des coupables.",
+        "contenu": "Le geste à chaud, la prochaine fois que ça pique trop fort : une seule question, \"**quel canal vient d'être touché ?**\", à la place de \"qui a tort ?\". Le mot posé, la charge redescend d'un cran et l'indice est rangé au dossier. Tu transformes une soirée gâchée en donnée utile : personne ne t'enlèvera ce retournement.\n\nDeux précautions de détective. D'abord, la disproportion **informe**, elle ne justifie rien et n'accuse personne : ni toi (\"je suis trop\"), ni «p» (\"c'est de sa faute\"). Ensuite, on relit des scènes **refroidies**, jamais des braises : l'enquête se fait à froid, sinon elle devient une collection de griefs, et ce n'est pas du tout le même objet.\n\nDernier point : si presque toutes tes disproportions pointent déjà le même canal, tu tiens probablement ta langue avant même la session 5. Note-le, et laisse quand même les autres indices voter : un dossier se gagne à la convergence."
+      },
+      "exercices": [
+        {
+          "id": "LAM.2.S2.E1",
+          "type": "qcm",
+          "question": "Une réaction disproportionnée signale le plus souvent :",
+          "options": [
+            "Un manque de maturité",
+            "Un canal vital qui vient d'être touché",
+            "De la fatigue, rien d'autre",
+            "Un problème de couple grave"
+          ],
+          "bonneReponse": 1,
+          "feedback": "La fatigue amplifie le volume, c'est vrai, mais la direction de la pique (ce qu'elle vise exactement) reste le meilleur indicateur du canal. Tu viens de gagner le droit d'arrêter de te juger sur tes réactions : elles travaillent pour toi."
+        },
+        {
+          "id": "LAM.2.S2.E2",
+          "type": "qcm",
+          "contexte": "Depuis des années, tu demandes à «p» un petit message quand «p» quitte le bureau tard. «p» oublie une fois sur 2, tu redemandes, et ça t'agace d'avoir encore à le redemander.",
+          "question": "La lecture la plus utile ?",
+          "options": [
+            "Tu es trop ⟨exigeante|exigeant⟩, il faut lâcher",
+            "«p» s'en moque, voilà tout",
+            "Une demande qui survit aux oublis, aux années et à la gêne est une langue qui insiste : reste à identifier laquelle",
+            "Il faut arrêter de demander pour tester «p»"
+          ],
+          "bonneReponse": 2,
+          "feedback": "Et remarque la finesse : ce message peut tenir des paroles (un mot pour toi), du concret (savoir pour t'organiser) ou du lien (te savoir dans les pensées de «p»). Ce que la demande vise chez toi, toi ⟨seule|seul⟩ peux le dire : la session t'apprend à poser la question, pas à répondre à ta place."
+        },
+        {
+          "id": "LAM.2.S2.E3",
+          "type": "remise_en_ordre",
+          "consigne": "Remets le protocole de la pique dans l'ordre.",
+          "items": [
+            "Tu poses le mot du canal et tu ranges l'indice au dossier",
+            "Un petit événement déclenche une grande réaction",
+            "Tu te demandes \"quel canal vient d'être touché ?\" au lieu de \"qui a tort ?\"",
+            "Tu remarques l'écart entre la taille de l'événement et la taille de ta réaction"
+          ],
+          "ordreCorrect": [1, 3, 2, 0],
+          "feedback": "4 temps, 10 secondes en vrai. La bascule décisive est en c : changer de question à chaud, c'est toute la compétence. Les premières fois se font de mémoire, à froid ; le direct viendra tout seul."
+        },
+        {
+          "id": "LAM.2.S2.E4",
+          "type": "vrai_faux",
+          "affirmation": "Une demande répétée depuis des années est probablement un caprice qu'il faudrait dépasser.",
+          "bonneReponse": false,
+          "feedback": "Ce qui survit aux refus, aux oublis et au temps est rarement un caprice. Les caprices se lassent, les langues insistent : ta persistance est une donnée, pas une faiblesse."
+        },
+        {
+          "id": "LAM.2.S2.E5",
+          "type": "qcm_multi",
+          "question": "Parmi ces pensées intérieures, lesquelles pointent vers le canal des moments de qualité ?",
+          "options": [
+            "\"On est dans la même pièce, mais on n'est pas ensemble.\"",
+            "\"Personne ne remarque tout ce que je fais ici.\"",
+            "\"Encore une soirée chacun sur son écran.\"",
+            "\"J'aimerais qu'on se garde un vrai dimanche, juste nous.\"",
+            "\"Il n'y a que moi qui pense aux courses, aux papiers, aux rendez-vous.\""
+          ],
+          "bonnesReponses": [0, 2, 3],
+          "feedback": "Les 2 autres pointent ailleurs : la reconnaissance en mots (b), le concret partagé (e). Même exercice, autres langues. La compétence que tu viens d'acquérir : entendre le canal derrière la plainte intérieure. Tu la retourneras un jour vers «p», mais chaque chose en son temps."
+        }
+      ],
+      "memo": {
+        "id": "LAM.2.F2",
+        "texte": "Quand ta réaction dépasse l'événement, un canal vital vient d'être touché : la disproportion est une donnée, pas un défaut. Une demande qui revient malgré tout est une langue qui insiste."
+      },
+      "action": {
+        "declencheur": "la prochaine fois qu'une petite chose te pique plus que de raison.",
+        "action": "au lieu de ruminer le tort, pose-toi la question à chaud : \"quel canal vient d'être touché ?\" et note le mot, rien d'autre. L'enquête d'abord, le reste attendra.",
+        "variante": "raconte à «p» UNE disproportion ancienne et refroidie (jamais celle du jour) et ce qu'elle t'apprend sur ton canal. Ton archéologue, pas ton procureur.",
+        "varianteBis": "liste de mémoire 3 réactions disproportionnées des derniers mois et cherche le canal commun. S'il y en a un, ton dossier vient de s'épaissir sérieusement.",
+        "varianteBisLabel": "Variante solo"
+      },
+      "aDemain": "Demain, on retourne la médaille : après ce qui manque, ce qui remplit. Prépare-toi à réhabiliter un tout petit geste que tu n'as jamais oublié."
+    },
+    {
+      "numero": 3,
+      "titre": "les traces du plein",
+      "rappels": [
+        {
+          "id": "LAM.2.S3.R1",
+          "type": "qcm",
+          "question": "Quand ta réaction dépasse largement l'événement, c'est le signe que :",
+          "options": [
+            "Tu manques de sommeil, point",
+            "Un canal vital vient d'être touché",
+            "La relation est en danger",
+            "Tu dois t'excuser d'abord"
+          ],
+          "bonneReponse": 1,
+          "feedback": "L'écart entre la taille de l'événement et la taille de la réaction, voilà le signal. Aujourd'hui, le même écart va servir... dans l'autre sens."
+        },
+        {
+          "id": "LAM.2.S3.R2",
+          "type": "vrai_faux",
+          "affirmation": "Ce qui survit aux oublis et au temps est rarement un caprice.",
+          "bonneReponse": true,
+          "feedback": "Les caprices se lassent, les langues insistent. Deuxième colonne du dossier aujourd'hui : ce qui te remplit."
+        }
+      ],
+      "fiche": {
+        "titre": "les traces du plein",
+        "resume": "Le manque détecte, le plein confirme. Troisième indice : **la joie disproportionnée**. Le geste minuscule qui t'a fait un effet démesuré : le thé posé sans un mot à côté de ton ordinateur, le \"pense à ton rendez-vous de 9h\" reçu du lit, la main sur l'épaule pile au bon moment. Retiens la règle : **ce n'est pas la taille du geste, c'est le canal**. Une grande soirée sur le mauvais canal glisse sans laisser de trace ; un post-it sur le bon canal te porte une semaine. Cherche tes **écarts** : petit geste, grand effet. Quatrième indice, déjà dans ton dossier depuis le niveau 1 : **ta façon de donner**, qui vote en général pour sa propre langue. Puis vient **la convergence** : 4 indices posés côte à côte. S'ils pointent le même canal, tu tiens ta langue de tête. S'ils divergent, ce n'est pas un échec : c'est un profil riche, et c'est une information tout aussi précieuse.",
+        "contenu": "Pourquoi faut-il aller chercher le plein activement ? Parce que la mémoire du positif est plus discrète : les bonnes traces s'estompent plus vite que les mauvaises. D'où l'exercice du soir : sans effort volontaire de collecte, ton dossier serait déséquilibré, tout en blessures. L'enquête complète regarde les 2 colonnes.\n\nL'assemblage concret : mets côte à côte ton manque prioritaire (session 1), tes disproportions (session 2), ta plus belle joie démesurée et ton réflexe d'émission du niveau 1. Trois voix sur 4 pour le même canal : verdict quasi acquis. Deux contre 2 : tu fais probablement partie des profils à 2 langues de tête, et c'est courant. Recevoir et donner ne passent pas toujours par la même porte, tu l'as peut-être déjà découvert en clôture du niveau 1 : certains manquent surtout de moments et fondent surtout aux paroles. Deux portes d'entrée au lieu d'une : personne ne s'en est jamais plaint.\n\nEt le provisoire reste assumé : tout ce que tu poses cette semaine est une photo du moment, jamais une gravure."
+      },
+      "exercices": [
+        {
+          "id": "LAM.2.S3.E1",
+          "type": "association",
+          "consigne": "Associe chaque micro-geste au canal sur lequel il voyage.",
+          "gauche": [
+            "\"Tu as géré ce coup de fil difficile, franchement\" glissé le soir",
+            "Le thé posé sans un mot à côté de ton ordinateur en pleine visio",
+            "Le massage de nuque de 30 secondes pendant le générique",
+            "\"Viens, on sort marcher 10 minutes\" en pleine après-midi grise",
+            "La barre de chocolat de ta marque préférée glissée dans ton sac"
+          ],
+          "droite": ["Paroles", "Services", "Toucher", "Moments", "Cadeaux"],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3], [4, 4]],
+          "feedback": "Aucun de ces gestes ne dépasse 2 minutes, et chacun peut porter quelqu'un une journée entière... si le canal est le bon. Voilà pourquoi l'enquête vaut la peine : elle rend les petits gestes chirurgicaux."
+        },
+        {
+          "id": "LAM.2.S3.E2",
+          "type": "vrai_faux",
+          "affirmation": "Plus un geste est grand, plus il est un indice fiable de ta langue.",
+          "bonneReponse": false,
+          "feedback": "L'indice, c'est l'écart entre la taille du geste et la taille de l'effet. Un post-it qui te porte une semaine bat une grande soirée vite oubliée. Cherche tes écarts, pas tes grandeurs."
+        },
+        {
+          "id": "LAM.2.S3.E3",
+          "type": "qcm",
+          "contexte": "Pour ton anniversaire, «p» avait organisé une belle soirée au restaurant : réussie, chaleureuse, rien à redire. Le dimanche suivant, «p» te tend une playlist compilée en secret : tes chansons de lycée, celles de vos débuts, des heures de tri. Des mois plus tard, c'est la playlist qui te revient sans arrêt, pas le restaurant.",
+          "question": "Qu'est-ce que ça t'apprend ?",
+          "options": [
+            "Que tu manques de gratitude pour la soirée",
+            "Que la playlist a voyagé sur un canal qui te nourrit davantage : une trace matérielle d'heures de pensée",
+            "Que les restaurants ne servent à rien",
+            "Que «p» devrait arrêter d'organiser des soirées"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Les 2 gestes étaient de l'amour, tu peux chérir les 2. Mais l'écart de rémanence est une donnée en or : ce qui reste des mois indique le canal qui te nourrit. Note-le au dossier, sans rien retirer à la soirée."
+        },
+        {
+          "id": "LAM.2.S3.E4",
+          "type": "tri",
+          "consigne": "Classe chaque souvenir dans la bonne colonne du dossier : trace du manque ou trace du plein.",
+          "categories": ["Trace du manque", "Trace du plein"],
+          "items": [
+            { "texte": "La remarque qui t'a occupé l'esprit toute la soirée", "categorie": 0 },
+            { "texte": "Le fou rire en rangeant les courses qui t'a porté 2 jours", "categorie": 1 },
+            { "texte": "La demande que tu refais depuis 3 ans", "categorie": 0 },
+            { "texte": "La photo de vous 2 que tu as remise en fond d'écran", "categorie": 1 },
+            { "texte": "L'oubli minuscule qui t'a serré la gorge", "categorie": 0 },
+            { "texte": "Le \"j'ai récupéré ton pull préféré au pressing\" qui t'a fait sourire jusqu'au soir", "categorie": 1 }
+          ],
+          "feedback": "Ton dossier a maintenant ses 2 colonnes, et c'est leur croisement qui rend le diagnostic solide : le manque montre où ça fait mal, le plein montre où ça fait du bien, et ta langue habite en général aux 2 adresses."
+        },
+        {
+          "id": "LAM.2.S3.E5",
+          "type": "auto_positionnement",
+          "question": "Tes 4 indices croisés (le manque, les disproportions, les joies, ta façon de donner) : quelle langue se détache en tête pour l'instant ?",
+          "options": [
+            "Les paroles",
+            "Les moments",
+            "Les services",
+            "Les cadeaux",
+            "Le toucher"
+          ],
+          "feedbackCommun": "Enregistré. C'est ta synthèse provisoire, pas encore le verdict : demain tu remontes à l'origine de cette langue (tu risques d'être ⟨surprise|surpris⟩), et le verdict officiel tombe en session 5, face à ton pari du niveau 1.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "LAM.2.F3",
+        "texte": "Le micro-geste qui t'a rempli de façon démesurée pèse plus lourd qu'une grande occasion réussie : l'indice, c'est le canal, pas la taille. Trois indices qui convergent valent un verdict provisoire."
+      },
+      "action": {
+        "declencheur": "ce soir, au calme.",
+        "action": "retrouve le geste minuscule qui t'a fait un bien fou récemment (un mot, un thé apporté, une main posée) et vérifie son canal contre ta synthèse du jour : elle se confirme ou elle vacille ?",
+        "variante": "échangez chacun votre \"petit geste qui a tout changé\" du mois. Tu récoltes au passage un indice de première main sur la langue de «p», sans poser une seule question.",
+        "varianteBis": "si rien ne vient du couple, cherche dans n'importe quelle relation : le canal d'un petit geste qui t'a marqué reste un indice sur toi.",
+        "varianteBisLabel": "Variante solo"
+      },
+      "aDemain": "Demain, tu remontes à la source : pourquoi cette langue-là est la tienne, et pas une autre. La réponse se cache dans le dialecte de la maison où tu as grandi."
+    },
+    {
+      "numero": 4,
+      "titre": "le dialecte de ta première maison",
+      "rappels": [
+        {
+          "id": "LAM.2.S4.R1",
+          "type": "qcm",
+          "question": "L'indice le plus parlant du côté du plein :",
+          "options": [
+            "La taille du geste",
+            "L'écart entre la taille du geste et la taille de l'effet",
+            "Le prix du geste",
+            "La fréquence des sorties"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Petit geste, grand effet : voilà la signature d'un canal qui nourrit. Aujourd'hui, on cherche d'où vient ce canal."
+        },
+        {
+          "id": "LAM.2.S4.R2",
+          "type": "vrai_faux",
+          "affirmation": "Ta façon spontanée de donner vote en général pour sa propre langue.",
+          "bonneReponse": true,
+          "feedback": "Le miroir du niveau 1, devenu 4e pièce du dossier. Il ne manque plus que l'origine, et le tableau sera complet."
+        }
+      ],
+      "fiche": {
+        "titre": "le dialecte de ta première maison",
+        "resume": "Aucune langue ne tombe du ciel. Chacun grandit dans une maison où l'affection avait **son dialecte** : quelque part elle se disait, ailleurs elle se cuisinait, se réparait, s'offrait, se serrait dans les bras. Deux chemins mènent de ce dialecte à ta langue d'aujourd'hui. **L'héritage** : tu parles la langue qu'on t'a parlée, elle est ton évidence silencieuse. **Le creux** : tu chéris la langue qui a manqué, elle est ton trésor. Souvent, les 2 à la fois, sur des canaux différents. D'où l'idée contre-intuitive du jour : **2 enfances identiques peuvent produire 2 langues opposées**, l'une héritée, l'autre creusée par le manque. Comprendre ton origine ne fige rien : ça règle **l'intensité** (tu sais enfin pourquoi ça pèse si lourd) et ça t'autorise à élargir. Une langue apprise n'est pas une fatalité : c'est un point de départ.",
+        "contenu": "Ce que dit la recherche sur l'expressivité familiale : chacun apprend très tôt, par imprégnation, comment l'affection \"se montre normalement\". Et ce \"normalement\" varie énormément d'une maison à l'autre : nul besoin de drame pour hériter d'un dialecte particulier, la simple répétition suffit.\n\nTrois précautions, non négociables. Un : tout ce que tu formules ici est une **hypothèse**, jamais un verdict. Deux : on cherche une carte, pas un procès : **aucune famille à juger, aucun parent à blâmer**, des adultes qui parlaient la langue qu'ils avaient eux-mêmes reçue. Trois : la frontière. Si cette exploration remue des blessures profondes plutôt que des habitudes, ce n'est plus le terrain de ce niveau : la dimension Attachement et sécurité creuse ce versant (si tu l'as suivie, tu reconnais l'esprit : comprendre éclaire, n'excuse ni ne condamne), et un professionnel reste le bon relais si le sujet déborde le cadre d'une app.\n\nEt n'oublie pas l'usage joyeux : ton dialecte d'origine est aussi un **patrimoine**. Certains gestes hérités méritent d'être gardés fièrement, et transmis."
+      },
+      "exercices": [
+        {
+          "id": "LAM.2.S4.E1",
+          "type": "qcm",
+          "question": "Ta langue d'aujourd'hui vient le plus souvent :",
+          "options": [
+            "De ton signe astrologique",
+            "D'un apprentissage précoce : le dialecte affectif de ta première maison",
+            "Du pur hasard",
+            "D'un choix conscient et volontaire"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Apprise, donc jamais fatale : ce qui s'est appris peut s'élargir. C'est exactement le fondement du niveau 4, qui t'entraînera aux langues qui ne te sont pas naturelles."
+        },
+        {
+          "id": "LAM.2.S4.E2",
+          "type": "qcm",
+          "contexte": "En triant de vieilles photos, tu réalises que chez toi, on ne disait presque jamais les choses, mais il y avait toujours quelqu'un pour recoudre un ourlet, regonfler un pneu, préparer une gamelle pour la route. Aujourd'hui, ta langue de tête ressort côté services... et tu fonds aussi pour les mots doux, presque douloureusement.",
+          "question": "La lecture la plus fine ?",
+          "options": [
+            "C'est contradictoire, l'un des 2 résultats est faux",
+            "Héritage et creux cohabitent : les services sont ta langue maternelle, les mots sont la langue qui a manqué. Deux origines, 2 canaux, aucun mensonge",
+            "Il faut choisir l'un des 2",
+            "C'est la preuve d'un problème familial"
+          ],
+          "bonneReponse": 1,
+          "feedback": "C'est le cas de figure le plus courant et le plus mal compris. Tes 2 canaux ont chacun leur histoire, et les connaître t'évite un piège précis : croire que \"fondre pour les mots\" est une faiblesse. Non : c'est une origine."
+        },
+        {
+          "id": "LAM.2.S4.E3",
+          "type": "vrai_faux",
+          "affirmation": "Deux personnes ayant grandi dans la même maison développent forcément la même langue.",
+          "bonneReponse": false,
+          "feedback": "L'une hérite, l'autre chérit le creux : mêmes murs, langues opposées. Voilà pourquoi comparer les fratries produit tant de malentendus, et pourquoi ton origine n'appartient qu'à toi."
+        },
+        {
+          "id": "LAM.2.S4.E4",
+          "type": "qcm_multi",
+          "question": "Coche les usages sains de la découverte de ton origine.",
+          "options": [
+            "Comprendre pourquoi certaines réactions pèsent si lourd",
+            "T'excuser de ne plus faire d'efforts (\"je suis comme ça, c'est mon enfance\")",
+            "Éclairer «p» sur ton mode d'emploi",
+            "Instruire le procès de ta famille",
+            "Repérer les gestes hérités que tu veux garder fièrement"
+          ],
+          "bonnesReponses": [0, 2, 4],
+          "feedback": "L'origine explique l'intensité, jamais l'immobilité. Tu reconnais le piège de l'excuse du niveau 1 : il rôde aussi de ce côté-ci, en version \"c'est mon enfance\". Même antidote : commencer ridiculement petit."
+        },
+        {
+          "id": "LAM.2.S4.E5",
+          "type": "remise_en_ordre",
+          "consigne": "Remets la boucle de transmission dans l'ordre.",
+          "items": [
+            "Cette langue devient ton évidence silencieuse",
+            "Dans ta première maison, l'affection se montre d'une certaine façon",
+            "Tu la parles à ton tour, sans y penser",
+            "En face, on la reçoit comme TA langue, sans voir la maison derrière"
+          ],
+          "ordreCorrect": [1, 0, 2, 3],
+          "feedback": "Et la boucle continue : la langue que tu parles aujourd'hui deviendra l'évidence de quelqu'un. Raison de plus pour la choisir en conscience, au moins en partie."
+        }
+      ],
+      "memo": {
+        "id": "LAM.2.F4",
+        "texte": "Ta langue vient d'un apprentissage : héritée d'une langue reçue, ou chérie parce qu'elle a manqué. Comprendre d'où elle vient règle l'intensité, sans te juger ni juger personne."
+      },
+      "action": {
+        "declencheur": "au prochain moment calme (un trajet, une douche, une marche).",
+        "action": "repense à comment l'affection circulait autour de toi quand tu étais ⟨petite|petit⟩ : elle se disait, se faisait, s'offrait, se touchait, se vivait ? Formule UNE hypothèse d'origine (héritage ou creux) pour ta langue de tête, sans t'y enfermer.",
+        "variante": "si c'est confortable pour vous 2, racontez-vous chacun votre \"dialecte familial\". Curiosité d'archéologue, pas séance de thérapie : on décrit, on ne juge pas.",
+        "varianteBis": "écris 3 souvenirs d'affection reçue dans ton enfance et le canal de chacun. Le motif qui s'en dégage complète ton dossier.",
+        "varianteBisLabel": "Variante solo"
+      },
+      "aDemain": "Demain, verdict : ton pari du niveau 1 se résout, ton profil s'écrit noir sur blanc, et tu découvres le vrai pouvoir d'une langue identifiée."
+    },
+    {
+      "numero": 5,
+      "titre": "le verdict et le profil",
+      "rappels": [
+        {
+          "id": "LAM.2.S5.R1",
+          "type": "qcm",
+          "question": "Deux chemins mènent du dialecte de ta première maison à ta langue d'aujourd'hui :",
+          "options": [
+            "Le hasard et la chance",
+            "L'héritage (la langue reçue) et le creux (la langue manquée)",
+            "L'école et les amis",
+            "Les tests et les questionnaires"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Et souvent les 2 à la fois, sur des canaux différents. Le tableau est complet : place au verdict."
+        },
+        {
+          "id": "LAM.2.S5.R2",
+          "type": "vrai_faux",
+          "affirmation": "La disproportion d'une réaction est une donnée, pas un défaut.",
+          "bonneReponse": true,
+          "feedback": "Rappel semé en session 2, volontairement à distance. Si tu l'as encore, ton dossier n'a pas seulement une conclusion : il a une méthode que tu garderas toute la vie."
+        }
+      ],
+      "fiche": {
+        "titre": "un profil qui parle",
+        "resume": "À quoi sert de connaître sa langue ? D'abord à **mieux demander**. Une langue identifiée transforme un flou douloureux (\"je me sens ⟨seule|seul⟩\") en demande précise (\"un vrai créneau à 2 cette semaine, sans écrans\"). Ce que tu nommes, tu peux le demander ; ce que tu tais, tu ne peux que l'espérer. Ensuite, à **te faire connaître** : dire ta langue à «p», c'est une **information, pas une commande**. Tu ouvres ton mode d'emploi, tu ne passes pas commande, et tu ne tiens aucune caisse : le marchandage du niveau 1 reste banni. Enfin, ce profil est une **photo du moment** : les préférences bougent, tu l'as appris au niveau 1, et ton profil se mettra à jour au fil des niveaux. Il t'éclaire, il ne te grave pas. Maintenant, le verdict : ton pari du niveau 1 attend depuis 6 jours.",
+        "contenu": "La phrase d'information type, à adapter dans tes mots : \"J'ai découvert que ce qui me nourrit le plus en ce moment, c'est X. Je te le dis pour que tu me connaisses mieux, pas pour te donner du travail.\" Tout y est : le présent (pas d'étiquette), l'information (pas de commande), la porte ouverte (pas de pression). Pourquoi informer bat espérer ? Parce que personne ne lit dans les pensées, et qu'une personne informée vise juste bien plus souvent qu'une personne qui devine.\n\nTon profil version 1 devient un objet consultable dans l'app : ta langue de tête, ton manque prioritaire, ton réflexe d'émission, ton hypothèse d'origine. Le niveau 3 l'enrichira du versant de «p», et le niveau 8 le dépassera avec le dictionnaire de votre dialecte à 2.\n\nEt si le verdict te surprend dans quelques minutes : tant mieux. Une surprise est une découverte, pas une erreur, et les découvertes sur soi sont exactement ce que tu es venu chercher ici.\n\nPromesse pour le niveau 3 : Tu sais lire en toi, il est temps de retourner la loupe. Au niveau 3, tu apprends à repérer la langue de «p» par pure observation : sans test, sans interrogatoire, juste des indices que «p» sème déjà sous tes yeux tous les jours."
+      },
+      "exercices": [
+        {
+          "id": "LAM.2.S5.E1",
+          "type": "qcm",
+          "question": "La toute première utilité d'une langue identifiée :",
+          "options": [
+            "Exiger qu'on te la parle",
+            "Transformer un flou douloureux en demande précise",
+            "Gagner les discussions",
+            "Te classer une bonne fois pour toutes"
+          ],
+          "bonneReponse": 1,
+          "feedback": "\"Je me sens ⟨seule|seul⟩\" laisse «p» démuni ; \"un vrai créneau à 2 cette semaine\" donne une prise concrète. Même besoin, 2 destins : la précision est le premier cadeau que tu fais à ton couple."
+        },
+        {
+          "id": "LAM.2.S5.E2",
+          "type": "vrai_faux",
+          "affirmation": "Dire ta langue à «p», c'est lui imposer une obligation.",
+          "bonneReponse": false,
+          "feedback": "Informer n'est pas exiger : tu ouvres ton mode d'emploi, «p» garde l'entière liberté du geste. Et paradoxalement, moins l'information s'accompagne de pression, plus elle a de chances d'être utilisée."
+        },
+        {
+          "id": "LAM.2.S5.E3",
+          "type": "qcm",
+          "contexte": "Sur la route du marché, samedi, tu te lances : \"J'ai compris un truc sur moi : ce qui me nourrit le plus, c'est le concret, les coups de main.\" «p» rit jaune : \"Donc maintenant, j'ai une mission de plus ?\"",
+          "question": "La suite la plus juste ?",
+          "options": [
+            "\"Laisse tomber, oublie\"",
+            "\"Oui, exactement, il faudrait t'y mettre\"",
+            "\"Non, aucune mission : je te donne mon mode d'emploi, pas une liste. Ce que tu fais déjà compte, je voulais juste que tu saches ce qui me touche le plus\"",
+            "Ne plus jamais aborder le sujet"
+          ],
+          "bonneReponse": 2,
+          "feedback": "La défensive de la première seconde est normale : beaucoup entendent \"demande\" là où il y a \"information\". Ta reformulation désarme sans reculer : l'info est passée, la liberté est restée, et \"ce que tu fais déjà compte\" protège la suite de la conversation."
+        },
+        {
+          "id": "LAM.2.S5.E4",
+          "type": "qcm_multi",
+          "question": "Coche ce que ton profil version 1 est vraiment.",
+          "options": [
+            "Une photo du moment",
+            "Un verdict définitif sur qui tu es",
+            "Un outil pour demander avec précision",
+            "Une liste d'exigences à remettre à «p»",
+            "Une donnée qui se mettra à jour au fil des niveaux"
+          ],
+          "bonnesReponses": [0, 2, 4],
+          "feedback": "La photo éclaire, le verdict enferme ; l'outil sert, la liste empoisonne. Tu tiens la posture complète : un profil qui parle pour toi, jamais contre «p»."
+        },
+        {
+          "id": "LAM.2.S5.E5",
+          "type": "auto_positionnement",
+          "rappelStockage": {
+            "exerciceId": "LAM.2.S3.E5",
+            "etiquette": "Ta synthèse provisoire (session 3)",
+            "repli": "Repense à la langue qui se détachait en tête au fil de tes indices cette semaine."
+          },
+          "question": "Le dossier est sous tes yeux. Confirme ta langue de tête : elle devient la première pierre de ton profil des langages.",
+          "options": [
+            "Les paroles",
+            "Les moments",
+            "Les services",
+            "Les cadeaux",
+            "Le toucher"
+          ],
+          "feedbackCommun": "Verdict rendu, et il compte. Si ton pari est confirmé : gagné de la plus belle des manières, ce n'est plus une impression, c'est un dossier, ton instinct et tes indices racontent la même histoire. S'il te surprend : pari perdu, découverte gagnée, tu vivais peut-être sur une idée reçue de toi-même et tes demandes viseront enfin la bonne cible. Si rien ne se détache nettement : tu fais partie des profils à 2 langues de tête, courant et avantageux, 2 portes d'entrée au lieu d'une. Dans tous les cas, c'est la première pierre de ton profil des langages.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "LAM.2.F5",
+        "texte": "Ton profil sert d'abord à mieux demander, jamais à exiger : informer «p» n'est pas passer commande. C'est une photo du moment, elle se mettra à jour."
+      },
+      "action": {
+        "declencheur": "maintenant, en clôture de cette session.",
+        "action": "pose ton hypothèse sur la langue de «p» (donnée stockée : elle ouvrira le niveau 3) parmi les 5 canaux, puis ta prédiction : \"Je prédis que d'ici le début du niveau 3, je surprendrai au moins 1 geste de «p» dans la langue de mon hypothèse.\" a) Oui, au moins un, b) Je verrai des gestes, mais sur un autre canal, c) Je ne remarquerai rien de net.",
+        "variante": "dis à «p» ta langue fraîchement identifiée en une phrase d'information (le modèle est dans la fiche), sans rien demander en retour, et observe simplement ce que ça ouvre.",
+        "varianteBis": "écris la phrase d'information que tu dirais, mot pour mot. L'écrire aujourd'hui, c'est la moitié du chemin pour la dire un jour.",
+        "varianteBisLabel": "Variante solo",
+        "saisie": {
+          "id": "LAM.2.S5.PRED",
+          "etiquette": "Ton hypothèse sur la langue de «p» et ta prédiction",
+          "placeholder": "Mon hypothèse : la langue de «p» est... / Je prédis que d'ici le niveau 3 (au moins un geste dans cette langue / des gestes sur un autre canal / rien de net)"
+        }
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "LAM.2.Q1",
+        "type": "qcm",
+        "question": "La méthode la plus fiable pour identifier ta langue :",
+        "options": [
+          "Répondre à un questionnaire un soir de fatigue",
+          "Demander à tes proches",
+          "Relire tes comportements datés : réactions, demandes, élans, dons",
+          "Choisir la langue qui sonne le mieux"
+        ],
+        "bonneReponse": 2
+      },
+      {
+        "id": "LAM.2.Q2",
+        "type": "vrai_faux",
+        "affirmation": "Une réaction disproportionnée est avant tout un défaut de caractère à corriger.",
+        "bonneReponse": false
+      },
+      {
+        "id": "LAM.2.Q3",
+        "type": "qcm",
+        "question": "Une demande que tu refais depuis des années, malgré les oublis et la gêne, est le plus probablement :",
+        "options": [
+          "Un caprice qui devrait passer",
+          "Une langue qui insiste",
+          "Un signe d'immaturité",
+          "Une habitude sans signification"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.2.Q4",
+        "type": "qcm",
+        "question": "Une pique qui dépasse largement l'événement révèle surtout :",
+        "options": [
+          "Un canal vital qui vient d'être touché",
+          "Une langue qui insiste malgré les oublis",
+          "Le canal qui te nourrit le plus vite",
+          "Le miroir de tes propres besoins"
+        ],
+        "bonneReponse": 0
+      },
+      {
+        "id": "LAM.2.Q5",
+        "type": "qcm",
+        "question": "Du côté des joies, le meilleur indice de ta langue :",
+        "options": [
+          "La taille du geste reçu",
+          "Le prix du geste reçu",
+          "L'écart entre la taille du geste et la taille de son effet sur toi",
+          "Le nombre de gestes reçus"
+        ],
+        "bonneReponse": 2
+      },
+      {
+        "id": "LAM.2.Q6",
+        "type": "vrai_faux",
+        "affirmation": "Deux personnes ayant grandi dans la même maison développent forcément la même langue.",
+        "bonneReponse": false
+      },
+      {
+        "id": "LAM.2.Q7",
+        "type": "qcm",
+        "contexte": "Tu annonces à «p» : \"J'ai compris que ma langue, c'est les moments.\" «p» répond, un peu sur la défensive : \"Donc je m'y prends mal depuis le début ?\"",
+        "question": "La meilleure suite ?",
+        "options": [
+          "\"Un peu, oui\"",
+          "\"Non : rien de ce que tu fais n'est effacé. Je te donne mon mode d'emploi pour la suite, pas un bulletin de notes sur le passé\"",
+          "Changer de sujet",
+          "Lister ce qui aurait pu être mieux fait"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.2.Q8",
+        "type": "qcm",
+        "question": "Parmi ces descriptions de ton profil des langages, laquelle est juste ?",
+        "options": [
+          "Une photo du moment, qui se met à jour et sert à formuler des demandes précises",
+          "Un verdict gravé sur qui tu es",
+          "Une liste d'exigences à remettre à «p»",
+          "Un test de compatibilité définitif"
+        ],
+        "bonneReponse": 0
+      },
+      {
+        "id": "LAM.2.Q9",
+        "type": "qcm",
+        "question": "D'après la recherche, ce qui nourrit le plus la satisfaction d'un couple :",
+        "options": [
+          "Avoir les mêmes langages",
+          "La qualité de la réponse au besoin exprimé",
+          "L'absence totale de décalages",
+          "La quantité de gestes par semaine"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.2.Q10",
+        "type": "vrai_faux",
+        "affirmation": "Le vocabulaire des langages sert à classer chacun une fois pour toutes.",
+        "bonneReponse": false
+      }
+    ],
+    "messageValidation": "Niveau 2 validé. Tu repars avec une méthode que peu de gens possèdent : lire ta langue dans tes comportements plutôt que dans tes déclarations, comprendre d'où elle vient sans juger personne, et t'en servir pour demander avec précision au lieu d'espérer en silence. Ton profil version 1 est posé, ton hypothèse sur «p» aussi. Tu sais lire en toi, il est temps de retourner la loupe. Au niveau 3, tu apprends à repérer la langue de «p» par pure observation : sans test, sans interrogatoire, juste des indices que «p» sème déjà sous tes yeux tous les jours.",
+    "messageEchec": "Pas encore, et rien de grave : ce niveau contient une vraie méthode d'enquête, elle mérite un second passage. Reprends en priorité la session 2 (les traces du manque) et la session 3 (les traces du plein), qui portent l'essentiel du quiz, et reviens quand tu veux : ton dossier ne s'efface pas, il t'attend."
+  },
+  "sources": [
+    "Chapman, G. (The 5 Love Languages) : le modèle des 5 langages et l'idée que le langage se forme tôt, avec des dialectes propres à chaque personne et chaque famille. Cadre d'origine des sessions 1 et 4.",
+    "Nisbett, R. E. et Wilson, T. D. (1977, Psychological Review, \"Telling more than we can know\") : les limites de l'introspection directe, les personnes rendent mal compte des causes de leurs propres préférences et comportements. Fondement de la session 1 (les déclarations comme mauvais détecteur, les comportements datés comme indice fiable).",
+    "Paulhus, D. L. (désirabilité sociale) : les réponses déclaratives sont biaisées vers l'image de soi favorable. Appui complémentaire de la session 1.",
+    "Baumeister, R. F., Bratslavsky, E., Finkenauer, C. et Vohs, K. D. (2001, Review of General Psychology, \"Bad is stronger than good\") : le négatif pèse plus lourd que le positif dans l'attention et la mémoire. Fondement du \"le manque crie plus fort que le plaisir ne chante\" (sessions 1 et 2) et de la nécessité d'aller chercher activement les traces du plein (session 3).",
+    "Halberstadt, A. G. (expressivité familiale, dont le Family Expressiveness Questionnaire) : l'expression de l'affection s'apprend par imprégnation dans le climat expressif de la famille d'origine, avec de grandes variations entre familles. Fondement de la session 4 (le dialecte de la première maison), sans réduire la personne à cette origine.",
+    "Impett, E. A., Park, H. G. et Muise, A. (2024, revue critique) : les préférences d'expression d'amour sont un profil vivant, non une typologie figée. Appui du \"photo du moment\" en session 5, en continuité avec le niveau 1."
+  ],
+  "special": null
+}

@@ -21,6 +21,7 @@ import attachementNiveau8 from '../content/attachement/niveau-8.json';
 import attachementNiveau9 from '../content/attachement/niveau-9.json';
 import attachementNiveau10 from '../content/attachement/niveau-10.json';
 import langagesNiveau1 from '../content/langages/niveau-1.json';
+import langagesNiveau2 from '../content/langages/niveau-2.json';
 
 /**
  * Registre des niveaux disponibles au format v2 (contenu JSON).
@@ -57,6 +58,7 @@ const V2_LEVELS: Partial<Record<DimensionKey, Record<number, LevelV2>>> = {
   },
   langages_amour: {
     1: langagesNiveau1 as unknown as LevelV2,
+    2: langagesNiveau2 as unknown as LevelV2,
   },
 };
 
