@@ -1,0 +1,746 @@
+{
+  "id": "ATT.8",
+  "dimension": "attachement_securite",
+  "niveau": 8,
+  "titre": "la sécurité gagnée",
+  "phase": "co-creer",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "ton point de départ n'est pas ton destin",
+      "rappels": [
+        {
+          "id": "ATT.8.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Vérification de ta prédiction",
+          "rappelStockage": {
+            "exerciceId": "ATT.7.S5.PRED",
+            "etiquette": "Ta prédiction du niveau 7",
+            "repli": "Repense au pari que tu avais fait en fin de niveau 7 sur le passage le plus dur de votre première conversation."
+          },
+          "question": "Alors, cette première conversation : où en êtes-vous ?",
+          "options": [
+            "Faite, et mon pari était juste : c'est bien là que ça a tiré",
+            "Faite, et le plus dur était ailleurs que prévu",
+            "Pas encore : elle est planifiée, ou la vie est passée devant",
+            "J'ai pratiqué la version solo : le plongeon écrit, ou une réception hors format"
+          ],
+          "feedbacksParOption": [
+            "Te connaître à ce point est déjà un signe de la phase qui s'ouvre : tu sais où ton système force, donc où l'entraîner. Et note ce que cette conversation vient de produire : des preuves. Ce niveau va t'apprendre à les encaisser.",
+            "C'est la meilleure des surprises : le pari faux signifie que la carte que tu avais de toi-même vient de se mettre à jour. Retiens l'endroit réel du tirage : c'est une information en or, et ce niveau est précisément celui des cartes qu'on met à jour.",
+            "Aucune urgence : une conversation datée a déjà commencé, et ce niveau se pratique avec ou sans elle. Ce que tu vas construire cette semaine rendra d'ailleurs le plongeon plus facile le jour venu.",
+            "La version solo est un travail complet, et tu vas voir qu'elle a produit exactement ce dont ce niveau a besoin : des expériences enregistrées. Un seul danseur suffit, tu le sais depuis longtemps."
+          ],
+          "stocke": true
+        },
+        {
+          "id": "ATT.8.S1.R1",
+          "type": "qcm",
+          "question": "Une conversation des dessous réussie se reconnaît à ceci :",
+          "options": [
+            "Elle a tranché le sujet du désaccord",
+            "Elle a réglé le lien : les 2 dessous se sont montrés et se sont répondus, le sujet gardant sa négociation pour plus tard",
+            "Elle a duré au moins 2 heures",
+            "Elle a établi qui avait raison"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Garde cette conversation en tête toute la semaine : chacune de ses réussites, même partielle, est exactement ce qu'on appellera ici une preuve."
+        },
+        {
+          "id": "ATT.8.S1.R2",
+          "type": "qcm",
+          "question": "Quand «p» montre son dessous, on reformule :",
+          "options": [
+            "Les faits, pour vérifier la version",
+            "La peur et le besoin entendus, jamais les faits",
+            "Ses propres arguments",
+            "Rien du tout"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.8.S1.R3",
+          "type": "qcm",
+          "question": "La ligne la plus importante du protocole de tempête :",
+          "options": [
+            "Le choix de la pièce",
+            "L'heure de retour : elle transforme une fuite en trajet et protège l'alarme de la personne qui reste",
+            "La marque du thé",
+            "Le silence définitif"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.8.S1.R4",
+          "type": "qcm",
+          "question": "La sécurité d'un couple se construit surtout :",
+          "options": [
+            "Dans les grandes conversations de fond",
+            "Dans des réponses de quelques secondes, tissées au quotidien : accessibilité, réactivité, engagement",
+            "Pendant les vacances",
+            "Une fois pour toutes, au début"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Et souviens-toi de la conséquence, posée au niveau 5 : chaque réponse remarquée est une brique de sécurité gagnée. Cette semaine, on assemble le mur."
+        },
+        {
+          "id": "ATT.8.S1.R5",
+          "type": "qcm",
+          "question": "Sous tous ses signaux, ton système d'attachement pose sans relâche une seule question :",
+          "options": [
+            "\"Qui a raison ?\"",
+            "\"Es-tu là pour moi ?\"",
+            "\"Quand sont les prochaines vacances ?\"",
+            "\"Pourquoi moi ?\""
+          ],
+          "bonneReponse": 1,
+          "feedback": "Toute la phase Pratiquer aura servi à faire répondre oui à cette question, encore et encore. Ce niveau s'occupe de ce que ces oui accumulés changent en profondeur : le récit."
+        }
+      ],
+      "fiche": {
+        "titre": "ton point de départ n'est pas ton destin",
+        "resume": "La phase experte s'ouvre sur la plus belle promesse du programme : **la sécurité gagnée**. La recherche a observé des adultes au départ difficile qui construisent des liens pleinement sécures, et leur signature n'est ni l'oubli ni la chance : c'est **un récit cohérent**, une histoire qu'on peut raconter en entier, calmement, avec du sens. Bonne nouvelle : ta phase Pratiquer a déjà fabriqué les preuves qu'il te faut, une par une, dans ton quotidien. Cette semaine, tu comprends ton ancien récit, tu rouvres ton carnet et tu écris la mise à jour. Ton point de départ n'a jamais été ton destin, et tu vas le vérifier toi-même.",
+        "contenu": "Promesse tenue : la phase experte s'ouvre sur la plus belle promesse du programme : la sécurité gagnée. Ton point de départ n'a jamais été ton destin, et tu vas le vérifier avec tes propres preuves : celles que ton carnet accumule depuis le niveau 5. Il est temps de réécrire le récit.\n\nRegarde d'abord le chemin, parce qu'il est la moitié de ce niveau. Depuis le niveau 5, tu tisses les 3 réponses du quotidien. Depuis le niveau 6, vous savez traverser une tempête et en revenir. Depuis le niveau 7, vous savez mettre 2 dessous face à face. Cet atelier n'a pas seulement amélioré vos semaines : il a fabriqué, une par une, des expériences d'un type précis, celles où le lien a répondu. Des preuves.\n\nVoici maintenant pourquoi elles valent de l'or. En interrogeant des centaines d'adultes sur leur histoire, la recherche a découvert un groupe qui a bouleversé ce qu'on croyait savoir : des personnes à l'enfance difficile, parfois très difficile, dont le lien adulte présentait toutes les marques de la sécurité. On leur a donné un nom : la sécurité gagnée. Et le plus précieux est ce qui les distinguait. Ce n'était ni l'oubli, ni la chance, ni un passé secrètement plus doux. C'était leur manière de raconter leur histoire : en entier, calmement, avec du sens, les douleurs comprises. Le récit cohérent est la signature de la sécurité gagnée.\n\nAutrement dit : on ne gagne pas sa sécurité en effaçant le début de l'histoire. On la gagne en devenant capable de la raconter autrement, preuves à l'appui. Cette semaine : comprendre ton ancien récit (session 2), rouvrir ton carnet (session 3), écrire la mise à jour (session 4), et l'entretenir (session 5)."
+      },
+      "exercices": [
+        {
+          "id": "ATT.8.S1.E1",
+          "type": "association",
+          "consigne": "Chaque outil de la phase Pratiquer fabrique un type de preuve. Associe.",
+          "gauche": [
+            "La conversation des dessous (niveau 7)",
+            "Le protocole de tempête (niveau 6)",
+            "Le tissu ARE (niveau 5)",
+            "Le pas de côté (niveau 4)"
+          ],
+          "droite": [
+            "La preuve que ça peut tanguer et tenir",
+            "La preuve qu'un seul danseur suffit à changer la danse",
+            "La preuve qu'on peut se montrer en entier et être reçu",
+            "La preuve que le lien répond, en gestes de 10 secondes, jour après jour"
+          ],
+          "paires": [[0, 2], [1, 0], [2, 3], [3, 1]],
+          "feedback": "Relis la colonne de droite : c'est déjà le brouillon d'un nouveau récit. Aucune de ces phrases n'existait pour toi au niveau 1 ; toutes sont désormais vérifiables dans ta propre histoire récente. C'est exactement ça, une preuve."
+        },
+        {
+          "id": "ATT.8.S1.E2",
+          "type": "qcm",
+          "question": "La sécurité gagnée, c'est :",
+          "options": [
+            "Un mythe motivant sans base réelle",
+            "Un fait observé : des adultes au départ difficile construisent des liens pleinement sécures",
+            "Un privilège réservé à ceux qui ont eu de la chance",
+            "Le résultat d'un effacement du passé"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Retiens le mot observé : ce groupe n'a pas été imaginé pour faire joli, il a été découvert, puis retrouvé étude après étude. La sécurité n'est pas une loterie de naissance : c'est aussi, et c'est prouvé, une construction."
+        },
+        {
+          "id": "ATT.8.S1.E3",
+          "type": "qcm",
+          "question": "Ce qui distingue les personnes à sécurité gagnée, c'est :",
+          "options": [
+            "Elles ont oublié leur passé",
+            "Elles racontent leur histoire en entier, calmement, avec du sens : le récit cohérent",
+            "Elles n'ont jamais d'alarme",
+            "Elles évitent les sujets douloureux"
+          ],
+          "bonneReponse": 1,
+          "feedback": "C'est la découverte la plus contre-intuitive du niveau : la sécurité ne se mesure pas à la douceur du passé, mais à la manière dont on peut le raconter aujourd'hui. Et une manière de raconter, ça se travaille : c'est tout le programme de la semaine."
+        },
+        {
+          "id": "ATT.8.S1.E4",
+          "type": "vrai_faux",
+          "affirmation": "Pour gagner sa sécurité, il faut d'abord réussir à oublier ou à excuser ce qui a manqué.",
+          "bonneReponse": false,
+          "feedback": "Ni oubli ni excuse : le récit cohérent inclut les manques, il ne les nie pas. La différence est ailleurs : ils cessent d'être la conclusion de l'histoire pour devenir son point de départ. Nuance immense, et c'est la tienne à écrire dès la session 4."
+        },
+        {
+          "id": "ATT.8.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Chacun porte une vieille phrase sur soi en amour. La tienne ressemble le plus à :",
+          "options": [
+            "\"Je suis trop\" (trop sensible, ⟨trop demandeuse|trop demandeur⟩, trop intense)",
+            "\"On finit toujours par me quitter\" (ou par se lasser de moi)",
+            "\"Je ne sais pas aimer\" (ou : je suis mieux ⟨seule|seul⟩, je finis par tout abîmer)",
+            "Autre chose, ou je ne l'ai pas encore entendue clairement"
+          ],
+          "feedbacksParOption": [
+            "Phrase très répandue chez les systèmes qui montent le volume, et tu verras d'où elle vient : d'un calcul d'enfant parfaitement logique. Elle t'attend en session 4, et ton carnet a probablement déjà de quoi lui répondre.",
+            "Cette phrase a la particularité de se déguiser en prudence. La session 2 va montrer comment elle filtre tes données, et la session 4 comment on la met à jour sans se mentir.",
+            "C'est la phrase la plus dure des 3, et si elle pèse lourd au quotidien, sache 2 choses : ce niveau va l'alléger avec des preuves, et un professionnel est un allié précieux pour ce genre de chantier, en parallèle et sans aucune contre-indication. Les 2 chemins se renforcent.",
+            "Très bien : la semaine va te la faire entendre. Souvent, elle se montre au moment précis où un compliment glisse sur toi sans accrocher : garde l'oreille ouverte à cet endroit-là."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "ATT.8.F1",
+        "texte": "La sécurité gagnée est un fait observé : le point de départ n'est pas le destin. Sa signature n'est ni l'oubli ni la chance : c'est un récit qu'on peut raconter en entier, calmement. Et ta phase Pratiquer a déjà fabriqué les preuves."
+      },
+      "action": {
+        "declencheur": "ce soir, 5 minutes au calme.",
+        "action": "retrouve ton carnet des réponses reçues (ou l'endroit où vivent tes notes) et pose-le en évidence pour la semaine. Ne le relis pas encore : la session 3 a une méthode pour ça, et elle vaut la petite attente.",
+        "variante": "raconte à «p» la découverte du jour (\"des chercheurs ont trouvé des gens partis de loin et arrivés à la sécurité, et leur secret c'est la façon de raconter leur histoire\"). Demande-lui ce qu'il en pense : c'est une belle conversation de dîner, et elle prépare le terrain de la semaine."
+      },
+      "aDemain": "Demain, on rencontre l'adversaire le plus discret du programme : la vieille phrase qui trie tes données à ton insu."
+    },
+    {
+      "numero": 2,
+      "titre": "le récit qui filtre",
+      "rappels": [
+        {
+          "id": "ATT.8.S2.R1",
+          "type": "qcm",
+          "question": "La signature des personnes à sécurité gagnée :",
+          "options": [
+            "L'oubli du passé",
+            "Le récit cohérent : raconter en entier, calmement, avec du sens",
+            "L'absence totale d'alarme",
+            "Une enfance secrètement facile"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.8.S2.R2",
+          "type": "vrai_faux",
+          "affirmation": "La sécurité d'attachement est fixée une fois pour toutes dans l'enfance.",
+          "bonneReponse": false,
+          "feedback": "C'est précisément ce que la sécurité gagnée réfute, preuves à l'appui. Ta position sur les curseurs bouge : tu es en train de le vivre."
+        }
+      ],
+      "fiche": {
+        "titre": "le récit qui filtre",
+        "resume": "Ta vieille phrase n'est ni un mensonge ni un défaut : c'est **une conclusion d'enfant**, tirée avec des données d'enfant, qui protégeait en rendant le monde prévisible. Le problème, aujourd'hui, c'est son deuxième métier : **le filtre**. Un récit installé surligne tout ce qui le confirme et jette tout ce qui le contredit : le compliment devient de la gentillesse, la réponse tendre un hasard. D'où la règle contre-intuitive du niveau : **on ne combat pas un récit**, se répéter qu'il est faux le renforce. Un récit ne cède qu'à la mise à jour par les données, et les données, tu les as.",
+        "contenu": "Ta vieille phrase (celle d'hier soir) mérite qu'on comprenne d'où elle vient, parce que sa naissance explique tout, y compris comment la faire bouger.\n\nUn enfant qui reçoit des réponses irrégulières, froides ou débordées ne peut pas conclure \"mes parents traversent quelque chose\". Ce raisonnement-là demande un recul qu'aucun enfant ne possède. Un enfant conclut avec les données d'un enfant, et elles pointent toujours au même endroit : lui-même. \"Je dois être trop.\" \"Je ne dois pas être assez.\" Ce n'était pas une erreur de logique : c'était la meilleure théorie disponible à 6 ans, et elle protégeait, car elle rendait le monde prévisible. Ton ancien récit n'est pas un mensonge ni un défaut : c'est une conclusion d'enfant, honorable, qui a juste oublié de démissionner.\n\nLe problème, aujourd'hui, c'est son deuxième métier : le filtre. Un récit installé trie les données pour se confirmer, c'est sa nature. Il surligne tout ce qui va dans son sens (le message sec, la soirée ratée) et jette tout ce qui le contredit (le compliment devient \"de la gentillesse\", la réponse tendre devient \"un hasard\"). Tu connais ce mécanisme depuis le niveau 5 : l'alarme est câblée pour les manques. Le récit est l'étage au-dessus : il transforme ce câblage en conclusion permanente sur toi.\n\nD'où la règle stratégique du niveau, contre-intuitive : on ne combat pas un récit. Se répéter \"c'est faux, arrête de penser ça\" le renforce (on ne débat qu'avec ce qu'on prend au sérieux). Un récit ne cède qu'à une chose : la mise à jour par les données. Et les données, tu les as. C'est demain.\n\nUn mot de sérieux pour finir : si ta phrase s'enracine dans des blessures lourdes, ce niveau reste utile, et un professionnel est le bon compagnon pour ce chantier-là. Les 2 se renforcent, sans aucune contre-indication."
+      },
+      "exercices": [
+        {
+          "id": "ATT.8.S2.E1",
+          "type": "qcm",
+          "question": "Ton ancien récit (\"je suis trop\", \"on finit par me quitter\") est, à l'origine :",
+          "options": [
+            "La preuve que quelque chose cloche chez toi",
+            "Une conclusion d'enfant, tirée avec des données d'enfant : la meilleure théorie disponible à l'époque, et une protection",
+            "Un mensonge inventé à l'âge adulte",
+            "Une vérité définitive sur ta personne"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Note le respect que mérite cette phrase : elle a rendu ton monde d'enfant prévisible, c'était son travail et elle l'a fait. Le but de la semaine n'est pas de la haïr, c'est de la remercier pour ses services et de lui présenter des données plus récentes."
+        },
+        {
+          "id": "ATT.8.S2.E2",
+          "type": "tri",
+          "consigne": "Le filtre du récit \"je ne compte pas vraiment\" est au travail. Classe ce qu'il fait de chaque donnée : \"surlignée\" ou \"jetée\".",
+          "categories": ["Surlignée", "Jetée"],
+          "items": [
+            { "texte": "Le message resté sans réponse pendant 4 heures", "categorie": 0 },
+            { "texte": "Le \"appelle-moi en sortant, je veux savoir\" avant ton rendez-vous stressant", "categorie": 1 },
+            { "texte": "Le soupir de «p» pendant que tu racontais ta journée", "categorie": 0 },
+            { "texte": "La main posée sur ton épaule pendant le film triste", "categorie": 1 },
+            { "texte": "La soirée où «p» a semblé ailleurs", "categorie": 0 },
+            { "texte": "Le thé apporté sans demande un soir de charrette", "categorie": 1 }
+          ],
+          "feedback": "Regarde le bilan : 6 données, 3 dans chaque sens, et pourtant la conclusion du filtre sera \"la preuve est faite\". C'est ça, un filtre : il ne ment pas sur les données qu'il garde, il ment par omission sur celles qu'il jette. Le carnet a été inventé exactement contre cette omission."
+        },
+        {
+          "id": "ATT.8.S2.E3",
+          "type": "vrai_faux",
+          "affirmation": "Pour se débarrasser d'un vieux récit, la méthode efficace est de se répéter fermement qu'il est faux.",
+          "bonneReponse": false,
+          "feedback": "Le combat frontal le renforce : on ne débat qu'avec ce qu'on prend au sérieux, et le récit ressort du débat plus central que jamais. La seule chose qui fait bouger un récit, c'est la mise à jour par des données réelles : moins spectaculaire, infiniment plus solide."
+        },
+        {
+          "id": "ATT.8.S2.E4",
+          "type": "qcm",
+          "contexte": "Tu as organisé un week-end surprise qui s'est magnifiquement passé. Dimanche soir, «p» te dit, sincèrement : \"c'était parfait, tu me connais par cœur\". Et tu t'entends penser : \"il dit ça pour être gentil\".",
+          "question": "Que vient-il de se passer, au sens de cette session ?",
+          "options": [
+            "Ton intuition a raison : les compliments sont toujours de la politesse",
+            "Le filtre vient de jeter une donnée en direct : un compliment sincère, contredisant l'ancien récit, a été requalifié en gentillesse pour que le récit survive intact",
+            "«p» exagère forcément",
+            "Rien d'important"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Tu viens d'assister à l'opération la plus discrète du psychisme : la requalification. La donnée n'a pas été niée, elle a été dévaluée, et le récit n'a même pas eu à se défendre. La parade n'est pas de te forcer à y croire : c'est de noter la donnée telle quelle, au carnet, et de laisser les données s'accumuler. Elles gagnent toujours à la fin."
+        },
+        {
+          "id": "ATT.8.S2.E5",
+          "type": "qcm_multi",
+          "question": "Pourquoi le récit filtre-t-il les données (2 réponses) ?",
+          "options": [
+            "Parce que c'est la nature d'un récit installé : il trie pour se confirmer, comme toute théorie qu'on ne remet pas à jour",
+            "Parce que tu manques de volonté",
+            "Parce qu'il s'appuie sur un câblage réel : l'alarme repère les manques mieux que les réponses, et le récit transforme ce penchant en conclusion permanente",
+            "Parce que les données positives n'existent pas"
+          ],
+          "bonnesReponses": [0, 2],
+          "feedback": "b et d sont exactement les 2 conclusions que le filtre adore produire : la faute sur toi, ou la réalité vidée de ses réponses. Ni l'une ni l'autre ne tient devant un carnet ouvert, et c'est très précisément le programme de demain."
+        }
+      ],
+      "memo": {
+        "id": "ATT.8.F2",
+        "texte": "L'ancien récit est une conclusion d'enfant, honorable et protectrice, devenue un filtre : il surligne ce qui le confirme et jette ce qui le contredit. On ne le combat pas : on le met à jour avec des données."
+      },
+      "action": {
+        "declencheur": "la prochaine fois qu'une donnée positive glisse sur toi (un compliment requalifié, un geste minimisé), aujourd'hui ou demain.",
+        "action": "attrape-la avant qu'elle tombe : note-la au carnet, telle quelle, sans te forcer à y croire (\"«p» a dit que le week-end était parfait\", point). Y croire n'est pas requis : l'enregistrer suffit, le reste est le travail des données.",
+        "variante": "racontez-vous chacun votre vieille phrase, si vous vous sentez de le faire, et le tour de filtre le plus fréquent qu'elle vous joue. Connaître le filtre de l'autre transforme la lecture de ses réactions : derrière \"il ne croit pas mes compliments\", il y a un récit qui trie, pas un manque d'amour."
+      },
+      "aDemain": "Demain, la promesse du niveau 5 arrive à échéance : ton carnet s'ouvre, et tu vas découvrir ce que tes propres lignes disent de toi."
+    },
+    {
+      "numero": 3,
+      "titre": "l'heure du carnet",
+      "rappels": [
+        {
+          "id": "ATT.8.S3.R1",
+          "type": "qcm",
+          "question": "Face à un vieux récit, la seule méthode qui le fait vraiment bouger :",
+          "options": [
+            "Le combattre frontalement (\"c'est faux, arrête\")",
+            "La mise à jour par des données réelles",
+            "L'ignorer en espérant qu'il parte",
+            "Le répéter plus fort"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.8.S3.R2",
+          "type": "vrai_faux",
+          "affirmation": "Quand je note une réponse reçue au carnet, je dois d'abord réussir à y croire pleinement.",
+          "bonneReponse": false,
+          "feedback": "Y croire n'est pas requis, enregistrer suffit. La conviction est le travail des données accumulées, pas un préalable."
+        }
+      ],
+      "fiche": {
+        "titre": "l'heure du carnet",
+        "resume": "Promesse du niveau 5 tenue : ton carnet s'ouvre. Une expérience vécue mais jamais relue s'évapore : **la relecture transforme des lignes éparses en motif, et un motif en preuve**. La méthode tient en 3 questions : qu'est-ce qui revient, qu'est-ce que ça prouve sur le lien, et la question que tout le monde oublie, **qu'est-ce que ça prouve sur toi**. Car chaque ligne a 2 auteurs : «p» qui a répondu, et toi qui as su demander, recevoir ou remarquer. Carnet maigre ou vide ? Aucune culpabilité : l'inventaire de ta semaine suffit, le motif attendait juste d'être relevé.",
+        "contenu": "Promesse du niveau 5 tenue : \"le niveau 8 en aura besoin, et tu comprendras alors pourquoi il valait chaque ligne\". C'est maintenant.\n\nD'abord, comprendre pourquoi la relecture est un travail à part entière, et pas un luxe. Une expérience vécue mais jamais relue s'évapore : c'est le sort normal des bonnes réponses dans un système câblé pour les manques, tu le sais. Le carnet a fait la moitié du chemin en les enregistrant. La relecture fait l'autre moitié, et c'est elle qui transforme le plomb en or : des lignes éparses deviennent un motif, et un motif devient une preuve. Une preuve, c'est une ligne de carnet qui a trouvé ses sœurs.\n\nLa méthode tient en 3 questions, à poser à tes lignes dans l'ordre. Un : qu'est-ce qui revient ? Cherche les canaux (les gestes, les mots, la présence, les attentions à distance), les moments (les soirs de charge, les veilles de rendez-vous), les gestes signatures de «p». Deux : qu'est-ce que ça prouve sur le lien ? Formule-le en une phrase factuelle (\"quand je flanche, ça répond\", \"la présence arrive même sans demande\"). Trois, la question que tout le monde oublie : qu'est-ce que ça prouve sur toi ? Car chaque ligne a 2 auteurs : «p» qui a répondu, et toi qui as su demander, recevoir, ou simplement remarquer. La sécurité gagnée est aussi une compétence à toi, et ton carnet en est le relevé de notes.\n\nSi ton carnet est maigre ou vide : aucune importance, et surtout aucune culpabilité. Un carnet maigre ne dit rien de ton couple : il dit que la vie est passée par là. Les preuves, elles, sont récupérables : fais l'inventaire de ta seule semaine passée (tu as appris l'exercice au niveau 5 : le café, le \"bien ⟨rentrée|rentré⟩ ?\", la place gardée), écris 3 lignes maintenant, et la méthode s'applique pareil. Le motif est déjà dans ta semaine : il attendait juste d'être relevé."
+      },
+      "exercices": [
+        {
+          "id": "ATT.8.S3.E1",
+          "type": "qcm",
+          "question": "Pourquoi la relecture du carnet est-elle un travail à part entière ?",
+          "options": [
+            "Parce qu'il faut vérifier l'orthographe",
+            "Parce qu'une expérience jamais relue s'évapore : la relecture transforme des lignes éparses en motif, et un motif en preuve",
+            "Parce que le carnet doit être recopié au propre",
+            "Elle ne sert à rien si on a bonne mémoire"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Retiens la formule : une preuve, c'est une ligne qui a trouvé ses sœurs. Isolée, une réponse reçue reste une anecdote que le filtre peut requalifier ; en famille, elle devient un fait sur ton lien, et les faits sont beaucoup plus durs à jeter."
+        },
+        {
+          "id": "ATT.8.S3.E2",
+          "type": "remise_en_ordre",
+          "consigne": "Remets la méthode de relecture dans l'ordre.",
+          "items": [
+            "Formuler ce que ça prouve sur le lien, en une phrase factuelle",
+            "Chercher ce qui revient : canaux, moments, gestes signatures",
+            "Formuler ce que ça prouve sur toi : demander, recevoir, remarquer"
+          ],
+          "ordreCorrect": [1, 0, 2],
+          "feedback": "L'ordre va du plus visible au plus oublié. La troisième question est celle qui change la phase : jusqu'ici tu observais le lien, te voilà en train de t'observer en train de savoir faire. C'est le regard de la sécurité gagnée sur elle-même."
+        },
+        {
+          "id": "ATT.8.S3.E3",
+          "type": "qcm",
+          "contexte": "Tu relis tes lignes : le thé apporté un soir de charrette, la main pendant le film triste, le \"appelle-moi en sortant\", l'épaule dans la cuisine, le trajet écourté pour rentrer plus tôt. Et tu réalises : presque tout passe par les gestes, presque rien par les mots. Ton ancien récit, lui, n'a toujours compté que les mots.",
+          "question": "Que viens-tu de découvrir ?",
+          "options": [
+            "Que «p» ne t'aime pas assez pour le dire",
+            "Un canal entier de réponses que ton filtre ne comptabilisait pas : «p» répond, abondamment, dans une langue que ton récit refusait de compter",
+            "Que les gestes ne comptent pas vraiment",
+            "Rien d'utile"
+          ],
+          "bonneReponse": 1,
+          "feedback": "C'est la découverte type d'une relecture, et elle est immense : le manque n'était pas dans les réponses, il était dans la comptabilité. Ce qui n'interdit pas, si les mots te nourrissent particulièrement, de le demander en signal simple : les 2 vérités coexistent très bien, et c'est exactement le genre de nuance dont cette phase est faite."
+        },
+        {
+          "id": "ATT.8.S3.E4",
+          "type": "vrai_faux",
+          "affirmation": "Si mon carnet est presque vide, c'est le signe que mon couple manque de réponses ou que j'ai échoué à la pratique.",
+          "bonneReponse": false,
+          "feedback": "Un carnet maigre dit une seule chose : la vie est passée par là. Ni verdict sur le lien, ni faute sur toi : les preuves sont récupérables en un inventaire de la semaine, ce soir, en 3 lignes. La pratique n'a pas de retard, elle a juste un présent."
+        },
+        {
+          "id": "ATT.8.S3.E5",
+          "type": "qcm_multi",
+          "question": "Pourquoi la question \"qu'est-ce que ça prouve sur moi ?\" est-elle décisive (2 réponses) ?",
+          "options": [
+            "Parce que chaque ligne a 2 auteurs : la réponse de «p», et ta capacité à demander, recevoir ou remarquer",
+            "Parce qu'il faut bien se féliciter de tout",
+            "Parce que la sécurité gagnée est une compétence à soi, transportable, et pas seulement une météo du couple",
+            "Parce que «p» ne mérite aucun crédit"
+          ],
+          "bonnesReponses": [0, 2],
+          "feedback": "b confond preuve et flatterie, d oublie le deuxième auteur. La nuance juste : ton carnet documente un duo, et ta moitié du duo est une compétence que tu gardes en toutes circonstances. C'est elle que l'ancien récit niait ; c'est elle que la session 4 va inscrire noir sur blanc."
+        }
+      ],
+      "memo": {
+        "id": "ATT.8.F3",
+        "texte": "La relecture transforme des lignes en motif et un motif en preuve : une preuve est une ligne qui a trouvé ses sœurs. Trois questions : qu'est-ce qui revient, qu'est-ce que ça prouve sur le lien, qu'est-ce que ça prouve sur toi. Carnet maigre : inventaire de la semaine, sans culpabilité."
+      },
+      "action": {
+        "declencheur": "ce soir, 15 minutes au calme, carnet en main (ou inventaire de la semaine en 3 lignes si le carnet attend).",
+        "action": "fais la relecture complète avec les 3 questions, et écris tes 2 phrases de sortie : une preuve sur le lien, une preuve sur toi. Formulations factuelles, datées, sans emphase : les preuves solides sont sobres.",
+        "variante": "si «p» tient aussi un carnet depuis le niveau 5, offrez-vous la soirée d'échange prévue à l'époque : chacun lit à l'autre une ligne qui l'a marqué. Une réponse reçue, racontée à celui qui l'a donnée, compte double : elle est enregistrée des 2 côtés."
+      },
+      "aDemain": "Demain, le geste central du niveau : ta vieille phrase rencontre tes preuves, et tu écris la mise à jour."
+    },
+    {
+      "numero": 4,
+      "titre": "la mise à jour du récit",
+      "rappels": [
+        {
+          "id": "ATT.8.S4.R1",
+          "type": "qcm",
+          "question": "Une preuve, au sens de ce niveau, c'est :",
+          "options": [
+            "Un grand geste spectaculaire",
+            "Une ligne de carnet qui a trouvé ses sœurs : un motif relu et formulé",
+            "Une promesse de «p»",
+            "Un sentiment passager"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.8.S4.R2",
+          "type": "vrai_faux",
+          "affirmation": "La relecture du carnet ne renseigne que sur «p», pas sur moi.",
+          "bonneReponse": false,
+          "feedback": "Chaque ligne a 2 auteurs, et ta moitié (demander, recevoir, remarquer) est une compétence à toi. C'est même elle qu'on inscrit aujourd'hui."
+        }
+      ],
+      "fiche": {
+        "titre": "la mise à jour du récit",
+        "resume": "Le geste central du niveau, et d'abord ce qu'il n'est pas : remplacer ta phrase par son contraire enthousiaste. Ça, c'est la pensée positive, une greffe qui ne prend pas, parce qu'elle nie les données au lieu de les intégrer. La mise à jour s'écrit en **3 temps** : l'avant nommé sans hostilité, le pont qui le rend intelligible, le maintenant appuyé sur tes preuves. Et l'idée contre-intuitive qui fait sa solidité : **garder \"j'ai longtemps cru que\" rend la phrase plus forte**, car un récit qui inclut son passé n'a pas de talon d'Achille. Elle se rédige à froid et se relit aux moments choisis.",
+        "contenu": "Voici le geste central du niveau, et d'abord ce qu'il n'est pas : on ne remplace pas \"je suis trop\" par \"⟨je suis parfaite comme je suis|je suis parfait comme je suis⟩\". Ça, c'est la pensée positive, et la pensée positive est une greffe qui ne prend pas : au premier stress, elle s'effondre, parce qu'elle nie les données au lieu de les intégrer. La recherche a observé exactement l'inverse chez les personnes à sécurité gagnée : elles ne racontent pas une enfance embellie. Elles racontent l'histoire vraie, manques compris, avec du recul. Le récit cohérent n'efface rien : il englobe.\n\nD'où le format : la mise à jour en 3 temps. Temps 1, l'avant, nommé sans hostilité : \"pendant longtemps, j'ai cru que [ta phrase]\". Temps 2, le pont, qui rend l'avant intelligible : \"c'était la conclusion d'un enfant qui faisait de son mieux avec ce qu'il avait\" (ou d'une histoire, d'une époque : à toi de le dire juste). Temps 3, le maintenant, appuyé sur tes preuves de la session 3 : \"aujourd'hui, mes preuves disent autre chose : [preuve sur le lien], [preuve sur toi]\".\n\nEt voici l'idée contre-intuitive qui fait toute la solidité du format : garder \"j'ai longtemps cru que\" dans la phrase la rend plus forte, pas plus faible. Une phrase qui inclut son passé n'a pas de talon d'Achille : le jour où l'ancien récit remonte, il est déjà dans la phrase, à sa place, au passé. Une phrase qui le supprime, elle, se fait renverser à la première vague. Les récits cohérents sont indéboulonnables précisément parce qu'ils n'ont rien laissé dehors.\n\nUn dernier réglage d'expert : la mise à jour se rédige à froid et se relit aux moments choisis. Elle n'est ni un mantra à réciter en boucle, ni un bouclier à brandir en pleine vague : demain, on règle précisément ce dosage."
+      },
+      "exercices": [
+        {
+          "id": "ATT.8.S4.E1",
+          "type": "qcm",
+          "question": "La mise à jour du récit consiste à :",
+          "options": [
+            "Remplacer l'ancienne phrase par son contraire enthousiaste",
+            "Écrire un récit en 3 temps qui inclut l'avant, son origine, et le maintenant appuyé sur des preuves",
+            "Interdire à l'ancienne phrase de revenir",
+            "Demander à «p» de valider la nouvelle version"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Le mot clé est inclut. La version a, c'est la pensée positive : brillante par beau temps, renversée à la première vague. La version b n'a pas de talon d'Achille : l'ancien récit y figure déjà, à sa place, au passé."
+        },
+        {
+          "id": "ATT.8.S4.E2",
+          "type": "remise_en_ordre",
+          "consigne": "Remets la mise à jour dans l'ordre.",
+          "items": [
+            "Le maintenant : \"aujourd'hui, mes preuves disent autre chose : [preuve sur le lien], [preuve sur toi]\"",
+            "L'avant, sans hostilité : \"pendant longtemps, j'ai cru que [la phrase]\"",
+            "Le pont : \"c'était la conclusion d'un enfant qui faisait de son mieux avec ce qu'il avait\""
+          ],
+          "ordreCorrect": [1, 2, 0],
+          "feedback": "Remarque le travail du pont : sans lui, l'avant reste une bizarrerie honteuse ; avec lui, l'avant devient compréhensible, donc racontable calmement. C'est très exactement la cohérence que la recherche a repérée : pas un passé plus doux, un passé rendu intelligible."
+        },
+        {
+          "id": "ATT.8.S4.E3",
+          "type": "vrai_faux",
+          "affirmation": "Supprimer toute trace de l'ancienne phrase rend la nouvelle version plus solide.",
+          "bonneReponse": false,
+          "feedback": "C'est l'inverse : la phrase qui inclut son passé n'offre aucune prise au retour de l'ancien récit, il y a déjà son siège, au passé. La phrase qui l'efface se fait renverser à la première fatigue. En matière de récit, l'intégration bat l'amputation, toujours."
+        },
+        {
+          "id": "ATT.8.S4.E4",
+          "type": "qcm_multi",
+          "contexte": "Cette semaine, «p» a oublié de te demander comment s'était passé ton rendez-vous médical de contrôle, celui que tu appréhendais. Ton ancienne phrase murmure aussitôt : \"tu vois, tu ne comptes pas vraiment\".",
+          "question": "Deux gestes se défendent. Lesquels ?",
+          "options": [
+            "Le signal simple : nommer le manque à «p», sans procès (\"mon contrôle, c'était hier, et j'aurais eu besoin que tu me le demandes\"), et lui donner l'occasion de répondre",
+            "L'inventaire d'abord : vérifier ce que la semaine a aussi contenu avant de conclure, parce qu'un filtre en train de surligner un manque isolé, ça se vérifie",
+            "Conclure en silence que la phrase avait raison depuis le début",
+            "Rompre le dialogue jusqu'à des excuses spontanées"
+          ],
+          "bonnesReponses": [0, 1],
+          "feedback": "L'arbitrage : si le manque est important, frais, ou déjà répété, le signal (a) passe devant : un manque réel mérite sa demande, et le carnet n'a jamais eu vocation à faire taire les besoins. Si le manque est isolé dans une semaine par ailleurs répondante, l'inventaire (b) passe devant : tu vérifies le filtre avant de le suivre, et le signal reste disponible ensuite si le besoin demeure. Les 2 gestes se combinent d'ailleurs très bien, dans cet ordre. Ce qui ne se défend pas : c (le filtre gagne sans match) et d (le test silencieux, tu sais depuis le niveau 2 comment ils finissent)."
+        },
+        {
+          "id": "ATT.8.S4.E5",
+          "type": "qcm_multi",
+          "question": "Pourquoi la pensée positive s'effondre-t-elle là où la mise à jour tient (2 réponses) ?",
+          "options": [
+            "Parce qu'elle nie les données au lieu de les intégrer : son optimisme n'a pas de fondations",
+            "Parce qu'elle est interdite par la recherche",
+            "Parce qu'un récit sans son passé a un talon d'Achille : au premier retour de l'ancienne phrase, tout l'édifice est contredit",
+            "Parce qu'elle est trop longue à réciter"
+          ],
+          "bonnesReponses": [0, 2],
+          "feedback": "La différence tient en une image : la pensée positive repeint la façade, la mise à jour reprend les fondations en gardant les pierres d'origine. L'une craint la pluie, l'autre est faite avec."
+        }
+      ],
+      "memo": {
+        "id": "ATT.8.F4",
+        "texte": "La mise à jour en 3 temps : l'avant sans hostilité, le pont qui le rend intelligible, le maintenant appuyé sur les preuves. Garder \"j'ai longtemps cru que\" rend la phrase plus solide : un récit cohérent inclut son passé, la pensée positive s'effondre en le niant."
+      },
+      "action": {
+        "declencheur": "ce soir, 15 minutes au calme, tes 2 phrases de preuve (session 3) sous les yeux.",
+        "action": "écris ta mise à jour complète, en 3 temps, avec ta phrase de la session 1 en ouverture. À la main si tu peux : ce texte-là mérite une écriture. Puis range-le quelque part de retrouvable : il a des rendez-vous, la session 5 te dira lesquels.",
+        "rappelStockage": {
+          "exerciceId": "ATT.8.S1.E5",
+          "etiquette": "La phrase de ton ancien récit (session 1)"
+        },
+        "varianteLabel": "Variante solo appuyée",
+        "variante": "cette action est déjà intégralement solo, et c'est voulu : la mise à jour n'a besoin ni de témoin ni de validation. La partager avec «p» est possible, plus tard, si tu en as envie : c'est un cadeau, pas une étape."
+      },
+      "aDemain": "Demain, la dernière pièce : comment cette sécurité s'entretient, ce que veut dire son retour d'accent les mauvais jours, et le piège qui guette les meilleurs élèves."
+    },
+    {
+      "numero": 5,
+      "titre": "un jardin, pas un diplôme",
+      "rappels": [
+        {
+          "id": "ATT.8.S5.R1",
+          "type": "qcm",
+          "question": "Le format de la mise à jour du récit :",
+          "options": [
+            "Une affirmation enthousiaste répétée matin et soir",
+            "Trois temps : l'avant sans hostilité, le pont, le maintenant appuyé sur les preuves",
+            "Une lettre d'excuses à soi-même",
+            "Un contrat signé avec «p»"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.8.S5.R2",
+          "type": "vrai_faux",
+          "affirmation": "Face à un manque réel et répété de «p», la mise à jour du récit remplace le signal simple.",
+          "bonneReponse": false,
+          "feedback": "Le carnet et la mise à jour n'ont jamais eu vocation à faire taire les besoins : un manque réel garde sa demande. L'arbitrage d'hier tient toujours : signal pour le manque qui compte, inventaire pour le filtre qui surligne."
+        }
+      ],
+      "fiche": {
+        "titre": "un jardin, pas un diplôme",
+        "resume": "La sécurité gagnée n'est pas un diplôme qu'on accroche au mur : **c'est un jardin**, vivant et sensible aux saisons. Sous grosse fatigue, ta vieille phrase reviendra, et la lecture juste change tout : c'est **un accent d'origine, pas une rechute**, le cerveau sous charge reprend ses chemins anciens. L'entretien tient en 3 gestes sobres : la minute hebdomadaire des réponses reçues, la relecture aux moments choisis, le regard sur le chemin parcouru. Et le réglage le plus expert : **la relecture a ses rendez-vous, pas ses urgences**, en pleine vague on n'ouvre pas le carnet. Tes 2 curseurs du niveau 1 ont bougé : tu en détiens désormais la preuve écrite.",
+        "contenu": "Dernière pièce, et elle t'évitera la seule vraie déception possible de ce niveau. La sécurité gagnée n'est pas un diplôme qu'on accroche au mur : c'est un jardin. Vivante, robuste, et sensible aux saisons.\n\nVoici la saison qu'il faut connaître d'avance : sous grosse fatigue, maladie, ou stress qui déborde, ton ancienne phrase reviendra. Fort, parfois. Et voici la lecture juste, qui change tout : c'est un accent d'origine, pas une rechute. Comme un accent régional qui ressort quand on est épuisé, le cerveau sous charge reprend ses chemins les plus anciens : c'est de la mécanique, pas un verdict. La personne qui sait ça pense \"tiens, mon accent ressort, je dois être à plat\" et va dormir. La personne qui l'ignore pense \"tout ça n'a servi à rien\" et jette le jardin avec la mauvaise nuit.\n\nL'entretien, maintenant, en 3 gestes sobres. La minute hebdomadaire des réponses reçues : une fois par semaine, 1 à 3 lignes au carnet, qui continue en pratique libre. Si tu as suivi la dimension Communication, ton état des lieux hebdomadaire du niveau 7 est l'endroit parfait pour la loger ; sinon, n'importe quel rendez-vous fixe de 10 minutes fait l'affaire. La relecture aux moments choisis : ta mise à jour se relit aux rendez-vous qui comptent (après une épreuve traversée, avant un cap, à l'anniversaire du niveau), pas en boucle. Et le regard sur le chemin : tes 2 curseurs du niveau 1 ont bougé, tu en détiens la preuve écrite : tu es toi-même la démonstration que le point de départ n'est pas le destin.\n\nUn mot sur le dosage, parce que c'est ici que les meilleurs élèves trébuchent : la relecture a ses rendez-vous, pas ses urgences. L'exercice 3 t'attend là-dessus.\n\nLa suite du chemin, enfin : il reste à préparer le lien à ce que la vie envoie de plus dur : la distance, les crises, les tempêtes qui viennent du dehors. Au niveau 9, tu découvres pourquoi certains couples sortent des épreuves plus soudés qu'avant, et comment devenir de ceux-là."
+      },
+      "exercices": [
+        {
+          "id": "ATT.8.S5.E1",
+          "type": "qcm",
+          "question": "Ta vieille phrase revient en force au bout d'une semaine épuisante. La lecture juste :",
+          "options": [
+            "Une rechute : le travail du niveau n'a servi à rien",
+            "Un accent d'origine qui ressort sous fatigue : le cerveau sous charge reprend ses chemins anciens, c'est mécanique, pas un verdict",
+            "La preuve que la phrase était vraie",
+            "Un signe qu'il faut tout recommencer à zéro"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Grave cette image quelque part : l'accent. Elle transforme le pire moment du parcours (le retour de la phrase) en simple bulletin de fatigue. \"Tiens, mon accent ressort, je dois être à plat\" est la phrase la plus rentable de tout ce niveau."
+        },
+        {
+          "id": "ATT.8.S5.E2",
+          "type": "tri",
+          "consigne": "Classe chaque pratique : \"entretien du jardin\" ou \"excès qui l'abîme\".",
+          "categories": ["Entretien du jardin", "Excès qui l'abîme"],
+          "items": [
+            { "texte": "La minute hebdomadaire : 1 à 3 lignes au carnet, à jour fixe", "categorie": 0 },
+            { "texte": "Relire sa mise à jour 6 fois par jour pour vérifier qu'on y croit encore", "categorie": 1 },
+            { "texte": "Relire sa mise à jour après une épreuve traversée, posément", "categorie": 0 },
+            { "texte": "Ouvrir le carnet à chaque montée d'angoisse pour se calmer", "categorie": 1 },
+            { "texte": "Ajouter une ligne quand une réponse marquante arrive, même hors rendez-vous", "categorie": 0 },
+            { "texte": "Réciter la nouvelle phrase à «p» pour qu'il confirme qu'elle est vraie", "categorie": 1 }
+          ],
+          "feedback": "Regarde ce que les 3 excès ont en commun : ils demandent à l'outil de fournir une réassurance immédiate, encore et encore. Or tu connais ce mécanisme depuis le niveau 2 : la réassurance en boucle nourrit l'alarme au lieu de la calmer. L'entretien a des rendez-vous ; l'excès a des urgences."
+        },
+        {
+          "id": "ATT.8.S5.E3",
+          "type": "qcm",
+          "contexte": "Mardi soir, grosse vague d'angoisse sur le lien : la vieille phrase cogne, et ta main se tend vers le carnet pour la 4e fois de la journée, histoire de te prouver encore une fois que tout va bien.",
+          "question": "Au sens de ce niveau, le geste juste :",
+          "options": [
+            "Ouvrir le carnet une 4e fois : plus on relit, mieux c'est",
+            "Ne pas ouvrir le carnet : utilisé en pleine vague et en boucle, il devient un extincteur, et tu sais ce que les extincteurs font à l'alarme ; ce soir relève des outils de tempête (souffle, mouvement, corégulation), le carnet retrouvera son rendez-vous hebdomadaire",
+            "Relire aussi la mise à jour, 2 fois, pour faire bonne mesure",
+            "Demander à «p» de te relire le carnet à voix haute"
+          ],
+          "bonneReponse": 1,
+          "feedback": "C'est le réglage le plus expert du niveau : savoir quand ne pas se servir d'un excellent outil. Le carnet consulté en urgence compulsive change de nature : il cesse d'être une mémoire et devient une vérification, et toute vérification répétée dit à l'alarme qu'il y a bien quelque chose à vérifier. La vague se traite en tempête (niveau 6) ; les preuves se relisent en temps de paix. Chaque outil à son heure : c'est ça, la phase experte."
+        },
+        {
+          "id": "ATT.8.S5.E4",
+          "type": "qcm",
+          "contexte": "Semaine de charge maximale, et jeudi, un message inhabituellement sec de «p» (\"ok.\"). Ta vieille phrase surgit tout armée : \"voilà, ça commence\".",
+          "question": "Avec tout le niveau en main, la lecture experte de la scène :",
+          "options": [
+            "La phrase a raison : un \"ok.\" sec est un début de fin",
+            "Deux fatigues se croisent : la tienne fait ressortir ton accent, et le message sec de «p» est probablement le sien ; ni verdict ni urgence : une lecture d'alarme (la tienne), une hypothèse douce pour «p», et le sujet à demain si besoin, à 2 cerveaux reposés",
+            "Il faut exiger une explication dans l'heure",
+            "Il faut relire le carnet immédiatement, plusieurs fois"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Admire le nombre d'outils que tu viens d'empiler sans effort : l'accent (aujourd'hui), la lentille et l'hypothèse douce (niveau 3), le message sec comme surface probable d'une fatigue (niveau 4), et le report à froid (niveau 6). C'est exactement à ça que ressemble la sécurité gagnée en action : pas une absence d'alarme, une lecture plus juste de tout."
+        },
+        {
+          "id": "ATT.8.S5.E5",
+          "type": "qcm_multi",
+          "question": "L'entretien du jardin tient en quoi (2 réponses) ?",
+          "options": [
+            "La minute hebdomadaire des réponses reçues, logée dans un rendez-vous fixe",
+            "La vérification quotidienne que la nouvelle phrase est toujours vraie",
+            "La relecture de la mise à jour aux moments choisis : après une épreuve, avant un cap",
+            "L'interdiction définitive de l'ancienne phrase"
+          ],
+          "bonnesReponses": [0, 2],
+          "feedback": "b transforme l'entretien en surveillance (et la surveillance nourrit l'alarme), d relève de l'amputation (et tu sais qu'un récit cohérent n'ampute rien : l'ancienne phrase a son siège, au passé). Le jardin demande peu : un rendez-vous par semaine, une relecture aux grands moments. Sa robustesse vient de là."
+        }
+      ],
+      "memo": {
+        "id": "ATT.8.F5",
+        "texte": "La sécurité gagnée est un jardin : la vieille phrase qui ressort sous fatigue est un accent, pas une rechute. Entretien sobre : la minute hebdomadaire, la relecture aux moments choisis. Et en pleine vague, on n'ouvre pas le carnet : chaque outil à son heure."
+      },
+      "action": {
+        "declencheur": "ce soir, 10 minutes au calme.",
+        "action": "en 3 temps courts : cale ta minute hebdomadaire (jour fixe, si possible dans ton état des lieux existant). Choisis les 2 rendez-vous de relecture de ta mise à jour (par exemple : après la prochaine épreuve traversée, et dans 3 mois jour pour jour). Puis ta prédiction pour le niveau 9 : \"à la prochaine vraie épreuve venue du dehors (surcharge, imprévu, coup dur), je prédis que notre lien sera plutôt [un refuge / une victime collatérale / les 2 selon les jours / je ne sais pas encore]\".",
+        "variante": "proposez-vous la minute hebdomadaire en duo : chacun sa ligne, lue ou gardée pour soi, au même rendez-vous. Deux jardins côte à côte s'arrosent mieux, et vous venez d'installer le rituel le plus discret et le plus rentable du programme.",
+        "saisie": {
+          "id": "ATT.8.S5.PRED",
+          "etiquette": "Ta prédiction",
+          "placeholder": "À la prochaine vraie épreuve venue du dehors, je prédis que notre lien sera plutôt..."
+        }
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "ATT.8.Q1",
+        "type": "qcm",
+        "question": "La sécurité gagnée est :",
+        "options": [
+          "Une croyance motivante sans preuve",
+          "Un fait observé : des adultes au départ difficile construisent des liens pleinement sécures",
+          "Réservée aux enfances heureuses",
+          "Un effacement du passé"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.8.Q2",
+        "type": "qcm",
+        "question": "La signature des personnes à sécurité gagnée :",
+        "options": [
+          "L'oubli",
+          "Le récit cohérent : raconter son histoire en entier, calmement, avec du sens",
+          "L'absence d'alarme",
+          "L'évitement des sujets douloureux"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.8.Q3",
+        "type": "qcm",
+        "question": "L'ancien récit (\"je suis trop\", \"on finit par me quitter\") est à l'origine :",
+        "options": [
+          "Une vérité sur ta personne",
+          "Une conclusion d'enfant, tirée avec des données d'enfant, qui protégeait en rendant le monde prévisible",
+          "Un mensonge d'adulte",
+          "Un trait génétique"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.8.Q4",
+        "type": "qcm",
+        "question": "Aujourd'hui, ce récit agit surtout comme :",
+        "options": [
+          "Un souvenir neutre",
+          "Un filtre : il surligne ce qui le confirme et jette (ou requalifie) ce qui le contredit",
+          "Un guide fiable",
+          "Rien du tout"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.8.Q5",
+        "type": "vrai_faux",
+        "affirmation": "Une expérience positive vécue mais jamais relue pèse autant qu'une expérience relue.",
+        "bonneReponse": false
+      },
+      {
+        "id": "ATT.8.Q6",
+        "type": "qcm",
+        "question": "La mise à jour du récit s'écrit :",
+        "options": [
+          "En remplaçant l'ancienne phrase par son contraire enthousiaste",
+          "En 3 temps : l'avant sans hostilité, le pont qui le rend intelligible, le maintenant appuyé sur les preuves",
+          "En supprimant toute trace du passé",
+          "En demandant validation à «p»"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.8.Q7",
+        "type": "qcm",
+        "question": "La vieille phrase qui ressort après une semaine épuisante signifie :",
+        "options": [
+          "Que rien n'a servi",
+          "Que ton accent d'origine ressort sous fatigue : mécanique, pas verdict",
+          "Que la phrase était vraie",
+          "Qu'il faut tout recommencer"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.8.Q8",
+        "type": "qcm",
+        "question": "En pleine vague d'angoisse, tendre la main vers le carnet pour la 4e fois de la journée :",
+        "options": [
+          "Est la meilleure chose à faire",
+          "Est le piège de l'excès : le carnet devient un extincteur, et la vague relève des outils de tempête ; les preuves se relisent en temps de paix",
+          "Prouve la motivation",
+          "Remplace le sommeil"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.8.Q9",
+        "type": "qcm",
+        "question": "Les comportements de protestation (multiplier les messages, piquer pour obtenir une réaction, tester) sont :",
+        "options": [
+          "De la manipulation pure",
+          "La question \"es-tu là pour moi ?\" criée au lieu d'être posée : la demande est légitime, le canal la rend inaudible",
+          "Une preuve d'amour à encourager",
+          "Réservés aux débuts de relation"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.8.Q10",
+        "type": "qcm",
+        "question": "Ton profil d'attachement se lit comme :",
+        "options": [
+          "4 cases étanches et définitives",
+          "Une position sur 2 curseurs, et cette position bouge : tu en es désormais la preuve",
+          "Un diagnostic médical",
+          "Un trait de caractère immuable"
+        ],
+        "bonneReponse": 1
+      }
+    ],
+    "messageValidation": "Niveau 8 validé, et pas n'importe lequel : tu détiens désormais, écrite de ta main, la preuve que ton point de départ n'était pas ton destin. Ton récit est à jour, ton jardin a ses rendez-vous. Au niveau 9, promesse : il reste à préparer le lien à ce que la vie envoie de plus dur : la distance, les crises, les tempêtes qui viennent du dehors. Tu découvriras pourquoi certains couples sortent des épreuves plus soudés qu'avant, et comment devenir de ceux-là. Ta prédiction t'y attend.",
+    "messageEchec": "Pas encore, et c'est dans l'ordre des choses : ce niveau touche au plus profond du programme, et le profond se dépose lentement. Tes 5 fiches mémo tiennent l'essentiel, du récit cohérent à l'accent qui ressort. Relis-les sans te presser, ta mise à jour écrite reste valable quoi qu'il arrive, et retente quand tu veux : les questions t'attendront dans un ordre différent."
+  },
+  "sources": [
+    "La sécurité gagnée (earned security) : catégorie identifiée dans les entretiens d'attachement adulte : Mary Main et Ruth Goldwyn (Adult Attachment Interview, classification earned-secure)",
+    "Les adultes à sécurité gagnée fonctionnent en couple et en parentalité au niveau des sécures continus : Pearson, Cohn, Cowan et Cowan (1994) ; Roisman, Padrón, Sroufe et Egeland (2002)",
+    "La cohérence narrative comme marqueur central de la sécurité adulte (raconter son histoire en entier, calmement, avec du sens) : Mary Main (AAI), vulgarisation notamment par Daniel Siegel (la narration cohérente et l'intégration)",
+    "Le biais de confirmation et la requalification des données contraires au schéma de soi : littérature classique en psychologie cognitive et sociale (schémas et traitement de l'information), formulée qualitativement",
+    "Le poids du négatif sur le positif (le filtre s'appuie sur un câblage réel) : Baumeister et al., en continuité du niveau 5",
+    "La réassurance compulsive qui entretient l'anxiété (le piège de l'excès, le carnet-extincteur) : littérature sur la recherche de réassurance excessive, formulée qualitativement et en continuité du niveau 2",
+    "Les expériences correctrices dans le lien adulte et la révision des modèles internes : Sue Johnson (thérapie centrée sur les émotions), John Bowlby (les modèles internes opérants et leur mise à jour)"
+  ],
+  "special": null
+}
