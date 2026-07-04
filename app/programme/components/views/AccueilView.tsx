@@ -624,7 +624,7 @@ export function AccueilView() {
           className={styles.betaActions}
         >
           <a
-            href="https://docs.google.com/forms/d/e/1FAIpQLSfqXXAj87UlxTObWnGf01gQInKBiTzZFSwdQoomm-PEFKTqVw/viewform"
+            href="https://docs.google.com/forms/d/e/1FAIpQLSf4o8riFAcXMrFq8-rhCqSqaMVZAZk2hPsWXhh8o8kpkAXRAQ/viewform"
             target="_blank"
             rel="noopener noreferrer"
             style={{
