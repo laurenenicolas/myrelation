@@ -1,0 +1,740 @@
+{
+  "id": "ATT.7",
+  "dimension": "attachement_securite",
+  "niveau": 7,
+  "titre": "les conversations qui rapprochent",
+  "phase": "pratiquer",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "la conversation qui n'arrive jamais toute seule",
+      "rappels": [
+        {
+          "id": "ATT.7.S1.R1",
+          "type": "qcm",
+          "question": "Une tempête, c'est :",
+          "options": [
+            "Un manque de volonté",
+            "Une bascule physiologique : le corps passe en urgence et les capacités fines s'éteignent",
+            "Un trait de caractère",
+            "Une fatalité sans issue"
+          ],
+          "bonneReponse": 1,
+          "feedback": "garde-la en tête : la conversation de ce niveau exige exactement l'inverse, 2 corps calmes."
+        },
+        {
+          "id": "ATT.7.S1.R2",
+          "type": "qcm",
+          "question": "La ligne la plus importante du protocole de tempête :",
+          "options": [
+            "Le choix de la pièce",
+            "L'heure de retour : elle transforme une fuite en trajet",
+            "La température du thé",
+            "Le silence définitif"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le rendez-vous net va resservir dès aujourd'hui, sous une nouvelle forme : celle d'une invitation."
+        },
+        {
+          "id": "ATT.7.S1.R3",
+          "type": "vrai_faux",
+          "affirmation": "Pour apaiser «p» en pleine vague, il faut trouver les bons arguments.",
+          "bonneReponse": false,
+          "feedback": "le calme se transmet, il ne s'argumente pas : contact, voix posée, présence. Ce niveau ajoute l'étage d'après : ce qu'on se dit une fois les 2 corps revenus au calme."
+        },
+        {
+          "id": "ATT.7.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Vérification de ta prédiction",
+          "rappelStockage": {
+            "exerciceId": "ATT.6.S5.PRED",
+            "etiquette": "Ta prédiction du niveau 6",
+            "repli": "Repense au pari que tu avais fait en fin de niveau 6 sur la tenue de votre protocole."
+          },
+          "question": "Alors, à la première vraie tension : jusqu'où le protocole a-t-il tenu ?",
+          "options": [
+            "Jusqu'à mon pari, voire au-delà : pause, retour, et même la conversation à froid",
+            "Moins loin que prévu : la tempête a été plus rapide que le protocole",
+            "Pas de vraie tension cette semaine, ou je n'ai pas pensé au protocole sur le moment"
+          ],
+          "feedbacksParOption": [
+            "la mécanique tient, et tu vas adorer ce niveau : la conversation à froid que ton protocole promet, on va maintenant lui donner sa plus belle forme.",
+            "c'est la trajectoire normale : un protocole s'installe en plusieurs orages, et chaque étape atteinte compte déjà. Ce niveau va d'ailleurs renforcer le maillon final : quand la conversation à froid a un format, on y arrive plus souvent.",
+            "très bien dans les 2 cas. Semaine calme : ce niveau se pratique justement par temps calme. Protocole oublié : normal aussi, il est jeune ; la relecture d'avant-orage viendra avec l'habitude."
+          ],
+          "stocke": true
+        }
+      ],
+      "fiche": {
+        "titre": "la conversation qui n'arrive jamais toute seule",
+        "resume": "Promesse tenue : il existe un format de conversation, court et guidé, qui met les 2 dessous face à face. D'abord, une question honnête : si cette conversation est si précieuse, pourquoi n'arrive-t-elle presque jamais toute seule ? Tu connais la réponse depuis le niveau 4 : **le cycle rend la vulnérabilité de plus en plus nécessaire et de moins en moins probable, en même temps**. Le moment où vos 2 dessous auraient le plus besoin de se parler est exactement celui où les surfaces occupent tout le terrain. D'où le format : **des rails, posés à froid** : un moment choisi, une durée bornée, des rôles clairs, des règles connues des 2 côtés. Et balayons l'objection classique : **la structure ne tue pas l'authenticité, c'est l'inverse** : un cadre sûr est précisément ce qui permet de dire les choses les plus vraies. Une seule condition d'entrée, non négociable : **cette conversation se tient à 2 corps calmes**. Jamais en tempête, jamais juste après.",
+        "contenu": "Promesse tenue : il existe un format de conversation, court et guidé, qui fait en une soirée ce que des mois de discussions ordinaires ne font pas : mettre les 2 dessous face à face, et les faire se répondre. Tu vas l'apprendre pas à pas.\n\nD'abord, une question honnête : si cette conversation est si précieuse, pourquoi n'arrive-t-elle presque jamais toute seule ? Tu connais déjà la réponse, elle date du niveau 4 : **le cycle rend la vulnérabilité de plus en plus nécessaire et de moins en moins probable, en même temps**. Le moment où vos 2 dessous auraient le plus besoin de se parler est exactement celui où les surfaces occupent tout le terrain. **Compter sur la spontanéité, c'est attendre un miracle à l'endroit précis où il ne peut pas se produire.**\n\nD'où le format. **Des rails, posés à froid**, qui rendent possible ce que l'improvisation rate : un moment choisi, une durée bornée, des rôles clairs, des règles connues des 2 côtés. Et balayons tout de suite l'objection classique : non, **la structure ne tue pas l'authenticité. C'est l'inverse.** Un cadre sûr est précisément ce qui permet de dire les choses les plus vraies : les couples qui se parlent le mieux ne sont pas plus spontanés que les autres, **ils sont mieux outillés**.\n\nUne seule condition d'entrée, non négociable : **cette conversation se tient à 2 corps calmes**. Jamais en tempête, jamais juste après. Votre protocole du niveau 6 garde la porte : d'abord le calme, ensuite les dessous.\n\nCette semaine : le cadre (session 2), plonger (session 3), recevoir (session 4), et votre première conversation complète (session 5)."
+      },
+      "exercices": [
+        {
+          "id": "ATT.7.S1.E1",
+          "type": "qcm",
+          "question": "Pourquoi la conversation des dessous n'arrive-t-elle presque jamais spontanément ?",
+          "options": [
+            "Parce que les couples manquent d'amour",
+            "Parce que le moment où on en a le plus besoin est celui où les surfaces occupent tout le terrain : la vulnérabilité y est nécessaire et improbable en même temps",
+            "Parce que personne ne sait parler",
+            "Parce qu'il faut un thérapeute pour ça"
+          ],
+          "bonneReponse": 1,
+          "feedback": "ce n'est la faute de personne, c'est la mécanique du cycle. Et une mécanique se contourne avec une autre mécanique : des rails posés à froid. C'est exactement ce que ce niveau installe."
+        },
+        {
+          "id": "ATT.7.S1.E2",
+          "type": "vrai_faux",
+          "affirmation": "Suivre un format guidé pour se parler rend la conversation artificielle.",
+          "bonneReponse": false,
+          "feedback": "c'est l'objection que tout le monde a, et l'expérience la dément : le cadre sûr est ce qui permet de dire les choses les plus vraies. La spontanéité produit surtout des surfaces ; les dessous, eux, ont besoin de savoir où ils mettent les pieds."
+        },
+        {
+          "id": "ATT.7.S1.E3",
+          "type": "association",
+          "consigne": "Associe chaque acquis des niveaux passés à son rôle dans la conversation qui vient.",
+          "gauche": [
+            "Les surfaces et les dessous (niveau 4)",
+            "La preuve d'impact avant la solution (niveau 5)",
+            "Les 2 corps calmes (niveau 6)"
+          ],
+          "droite": [
+            "La condition d'entrée : jamais de plongeon en tempête",
+            "La matière première : c'est le dessous qu'on vient dire, pas la surface",
+            "Le cœur de la réception : montrer que ça touche avant de vouloir régler"
+          ],
+          "paires": [[0, 1], [1, 2], [2, 0]],
+          "feedback": "tu remarques que ce niveau n'invente presque rien : il assemble. C'est le propre d'une fin de phase : les pièces existaient, voici la machine complète, et cette fois c'est une machine qui rapproche."
+        },
+        {
+          "id": "ATT.7.S1.E4",
+          "type": "qcm",
+          "contexte": "Dimanche, longue balade à 2, et «p» semble à mille lieues : réponses courtes, regard ailleurs. Rien de grave, mais ça te reste. Le soir même, vous êtes calmes tous les 2.",
+          "question": "Au sens de ce niveau, qu'est-ce qui se joue là ?",
+          "options": [
+            "Rien : une balade silencieuse est un drame",
+            "Une fenêtre idéale : un moment précis qui te reste, 2 corps calmes, aucun conflit en cours : exactement les conditions où la conversation des dessous fait des merveilles",
+            "Il faut exiger des explications immédiatement, pendant la balade",
+            "Mieux vaut ne jamais en parler"
+          ],
+          "bonneReponse": 1,
+          "feedback": "note la nuance décisive : on ne convoque pas cette conversation pour les catastrophes uniquement. Les petits moments qui restent accrochés sont même son meilleur terrain d'entraînement : enjeu doux, apprentissage maximal. La session 2 t'apprend à ouvrir cette fenêtre proprement."
+        },
+        {
+          "id": "ATT.7.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Honnêtement, qu'est-ce qui te retient le plus de montrer ton dessous à «p» ?",
+          "options": [
+            "La peur de passer pour quelqu'un de faible ou de dramatique",
+            "La peur que ça dégénère en dispute",
+            "La peur que ça tombe à plat : que «p» ne sache pas quoi en faire",
+            "On n'a jamais vraiment essayé : je ne sais pas encore"
+          ],
+          "feedbacksParOption": [
+            "c'est le frein le plus répandu, et le plus injuste : tu verras en session 3 que le plongeon bien fait est un geste de force, pas de faiblesse, et qu'il désarme au lieu d'exposer.",
+            "frein très rationnel si vos conversations passées ont dérapé. C'est exactement ce que le cadre de la session 2 neutralise : durée bornée, un seul moment, des règles qui interdisent le procès.",
+            "la peur du vide est la plus discrète des 3, et la session 4 la traite en direct : quand «p» saura recevoir (et toi aussi), plus rien ne tombe à plat. En attendant, la version solo de la session 5 te donnera un terrain sans risque.",
+            "réponse parfaite pour commencer : pas de cicatrices, pas de mauvaises habitudes. Tu apprends le format sur terrain vierge, et c'est souvent là qu'il prend le mieux."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "ATT.7.F1",
+        "texte": "La conversation qui rapproche n'arrive jamais toute seule : le moment où on en a besoin est celui où elle est impossible sans rails. La structure ne tue pas l'authenticité, elle la protège. Condition d'entrée : 2 corps calmes."
+      },
+      "action": {
+        "declencheur": "aujourd'hui ou demain, un moment où quelque chose de petit te reste accroché (une phrase, un silence, un moment un peu à côté).",
+        "action": "au lieu de le ruminer ou de le lâcher en surface, note-le en une ligne, avec sa date : \"moment candidat pour une conversation des dessous\". Tu viens de créer ta liste d'attente, et elle servira dès la session 5.",
+        "variante": "annonce simplement à «p» qu'un nouveau format arrive cette semaine (\"l'app nous prépare une conversation guidée de 20 minutes, tu me diras si tu veux tester\"). Pas de pression, pas de sujet : juste ouvrir la porte à l'avance, pour que l'invitation de samedi ne tombe pas de nulle part."
+      },
+      "aDemain": "Demain, le cadre : les 4 réglages qui font qu'on ose plonger, et pourquoi borner la durée fait aller plus profond."
+    },
+    {
+      "numero": 2,
+      "titre": "le cadre, des rails pour plonger",
+      "rappels": [
+        {
+          "id": "ATT.7.S2.R1",
+          "type": "qcm",
+          "question": "La condition d'entrée non négociable de la conversation des dessous :",
+          "options": [
+            "Un dîner aux chandelles",
+            "2 corps calmes : jamais en tempête, jamais juste après",
+            "Un désaccord en cours à régler",
+            "Un minimum de 2 heures devant soi"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.7.S2.R2",
+          "type": "vrai_faux",
+          "affirmation": "Cette conversation est réservée aux grandes crises du couple.",
+          "bonneReponse": false,
+          "feedback": "les petits moments accrochés sont son meilleur terrain d'entraînement : enjeu doux, apprentissage maximal. On muscle le format au calme pour qu'il tienne dans les vraies profondeurs."
+        }
+      ],
+      "fiche": {
+        "titre": "le cadre, des rails pour plonger",
+        "resume": "Le cadre tient en **4 réglages**, et chacun répond à une peur précise. **Le moment** : à froid, choisi, annoncé : une invitation datée, refusable, reportable, jamais d'embuscade ni de \"il faut qu'on parle\" qui glace le sang. **La durée** : bornée, 20 minutes maximum, et c'est le réglage le plus contre-intuitif du niveau : une conversation sans fin annoncée fait peur, on n'ose pas ouvrir ce qu'on ne saura pas refermer. **Borner la durée, c'est promettre une sortie, et une sortie promise fait plonger plus profond.** **Le sujet** : un seul moment, précis et récent. Pas \"nous\", pas \"toujours\", pas \"depuis 3 ans\" : **une conversation qui convoque les archives est un procès, pas un plongeon**. **Les 2 règles d'or**, connues des 2 côtés avant de commencer : la personne qui plonge parle de son dessous, jamais du comportement de l'autre ; la personne qui reçoit reçoit, elle ne plaide pas.",
+        "contenu": "Le cadre tient en **4 réglages**, et chacun répond à une peur précise.\n\n**Le moment** : à froid, choisi, annoncé. L'invitation reprend ton rendez-vous net du niveau 5 : \"j'aimerais qu'on prenne 20 minutes ce soir ou demain, version calme, pour un truc qui me reste\". Pas d'embuscade au milieu du dîner, pas de \"il faut qu'on parle\" qui glace le sang : **une invitation datée, refusable, reportable**.\n\n**La durée** : bornée, 20 minutes maximum, et c'est le réglage le plus contre-intuitif du niveau. On croit que les vraies conversations demandent des heures ; c'est l'inverse. Une conversation sans fin annoncée fait peur : **on n'ose pas ouvrir ce qu'on ne saura pas refermer**. Borner la durée, c'est promettre une sortie, et **une sortie promise fait plonger plus profond**. Les 20 minutes finies, on remonte, même si tout n'est pas dit : il y aura d'autres plongeons.\n\n**Le sujet** : un seul moment, précis et récent. Pas \"nous\", pas \"toujours\", pas \"depuis 3 ans\". **Une conversation qui convoque les archives est un procès, pas un plongeon** : au premier \"et d'ailleurs, la dernière fois aussi\", la défense arrive, et le dessous repart se cacher.\n\n**Les 2 règles d'or**, connues des 2 côtés avant de commencer : **la personne qui plonge parle de son dessous, jamais du comportement de l'autre** ; **la personne qui reçoit reçoit, elle ne plaide pas**. Les faits contestables auront leur propre conversation, plus tard : ce soir, on ne juge pas des faits, on écoute une peur."
+      },
+      "exercices": [
+        {
+          "id": "ATT.7.S2.E1",
+          "type": "qcm",
+          "question": "Pourquoi borner la conversation à 20 minutes la rend-elle plus profonde, et non moins ?",
+          "options": [
+            "Parce que tout le monde est pressé",
+            "Parce qu'une sortie promise donne le courage d'ouvrir : on n'ose pas plonger dans ce qu'on ne saura pas refermer",
+            "Parce qu'au-delà, on s'ennuie",
+            "Ce n'est pas vrai : plus c'est long, mieux c'est"
+          ],
+          "bonneReponse": 1,
+          "feedback": "c'est le paradoxe du cadre, et il se vérifie à chaque fois : la borne rassure les 2 systèmes d'alarme à la fois. Celui qui plonge sait qu'il remontera ; celui qui reçoit sait que ça ne durera pas toute la nuit. Résultat : les 2 vont plus loin."
+        },
+        {
+          "id": "ATT.7.S2.E2",
+          "type": "tri",
+          "consigne": "Classe chaque élément : \"cadre qui fait plonger\" ou \"cadre qui fait fuir\".",
+          "categories": ["cadre qui fait plonger", "cadre qui fait fuir"],
+          "items": [
+            {
+              "texte": "\"J'aimerais qu'on prenne 20 minutes demain soir, version calme, pour un truc qui me reste\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"Il faut qu'on parle.\" (lâché à 23h10, sans plus de précision)",
+              "categorie": 1
+            },
+            { "texte": "Un seul moment précis : la balade de dimanche", "categorie": 0 },
+            {
+              "texte": "\"Et d'ailleurs, ça me rappelle ce que tu as fait à Noël il y a 2 ans\"",
+              "categorie": 1
+            },
+            {
+              "texte": "Les 2 règles d'or annoncées avant de commencer",
+              "categorie": 0
+            },
+            {
+              "texte": "Une conversation ouverte \"jusqu'à ce qu'on ait tout réglé\"",
+              "categorie": 1
+            }
+          ],
+          "feedback": "regarde la 2 : six mots, et l'alarme d'en face est déjà au plafond, parce qu'il manque tout ce qui rassure : le sujet, la durée, le ton. La même demande, formulée comme la 1, obtient un oui la plupart du temps. Le fond est identique ; le cadre fait toute la différence."
+        },
+        {
+          "id": "ATT.7.S2.E3",
+          "type": "vrai_faux",
+          "affirmation": "Si le sujet est important, il est légitime d'y ajouter les exemples des mois précédents pour que «p» comprenne l'ampleur.",
+          "bonneReponse": false,
+          "feedback": "chaque exemple ajouté transforme un peu plus le plongeon en procès, et un procès appelle une défense, pas une écoute. Un seul moment précis suffit toujours : si le motif est récurrent, il sera là aussi dans le moment choisi, et «p» le reconnaîtra sans qu'on déroule les archives."
+        },
+        {
+          "id": "ATT.7.S2.E4",
+          "type": "qcm",
+          "contexte": "La balade de dimanche te reste accrochée («p» à mille lieues, réponses courtes). Nous sommes mardi, tout est calme.",
+          "question": "Quelle est la meilleure ouverture, au sens de cette session ?",
+          "options": [
+            "\"Il faut qu'on parle de dimanche.\" (au moment où «p» enlève son manteau)",
+            "\"Tu étais bizarre dimanche, c'était quoi ton problème ?\"",
+            "\"J'aimerais qu'on prenne 20 minutes ce soir ou demain, tranquilles, pour un moment de dimanche qui me reste. Rien de grave, et tu choisis le moment.\"",
+            "Rien : ça finira bien par sortir tout seul un jour de dispute"
+          ],
+          "bonneReponse": 2,
+          "feedback": "décompose la c : la durée (20 minutes), le calme annoncé, un moment précis, la gravité désamorcée (\"rien de grave\") et le contrôle partagé (\"tu choisis le moment\"). Cinq signaux de sécurité en 2 phrases : voilà une invitation à laquelle un système d'alarme peut dire oui. La d mérite un mot : ce qui sort \"tout seul un jour de dispute\" sort toujours en surface, jamais en dessous."
+        },
+        {
+          "id": "ATT.7.S2.E5",
+          "type": "qcm_multi",
+          "question": "Que garantissent les 2 règles d'or (2 réponses) ?",
+          "options": [
+            "Que la personne qui plonge parle de son dessous, jamais du comportement de l'autre : personne n'est mis en accusation",
+            "Que tout le monde sera d'accord sur les faits à la fin",
+            "Que la personne qui reçoit ne plaide pas : les faits auront leur conversation, ce soir on écoute une peur",
+            "Que la conversation résoudra le sujet du jour"
+          ],
+          "bonnesReponses": [0, 2],
+          "feedback": "b et d confondent cette conversation avec une négociation. Elle ne tranche rien et ne juge rien : elle met 2 dessous face à face. Et tu verras en session 5 pourquoi c'est exactement ce qui rend les négociations suivantes 2 fois plus simples."
+        }
+      ],
+      "memo": {
+        "id": "ATT.7.F2",
+        "texte": "Le cadre : une invitation datée et refusable, 20 minutes maximum, un seul moment précis, et 2 règles d'or : on dit son dessous sans accuser, on reçoit sans plaider. Une sortie promise fait plonger plus profond."
+      },
+      "action": {
+        "declencheur": "ce soir, un moment tranquille.",
+        "action": "écris ton invitation type, avec tes mots, en une ou deux phrases, sur le modèle des 5 signaux de sécurité (durée, calme, moment précis, gravité désamorcée, choix du moment laissé à «p»). Garde-la prête : une invitation écrite à froid sort dix fois mieux le jour venu.",
+        "variante": "montrez-vous vos invitations types et ajustez-les ensemble (\"moi, dis-le plutôt comme ça\"). Connaître la formulation qui rassure l'autre, c'est déjà la moitié du cadre."
+      },
+      "aDemain": "Demain, le grand saut : dire son dessous en 3 étages, et pourquoi avouer sa propre surface d'abord désarme tout."
+    },
+    {
+      "numero": 3,
+      "titre": "plonger, dire son dessous en 3 étages",
+      "rappels": [
+        {
+          "id": "ATT.7.S3.R1",
+          "type": "qcm",
+          "question": "Le sujet d'une conversation des dessous, c'est :",
+          "options": [
+            "\"Nous\", en général",
+            "Un seul moment, précis et récent",
+            "Tout ce qui s'est accumulé depuis des années",
+            "Les défauts de l'autre"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.7.S3.R2",
+          "type": "vrai_faux",
+          "affirmation": "Borner la conversation à 20 minutes la rend superficielle.",
+          "bonneReponse": false,
+          "feedback": "la sortie promise donne le courage d'ouvrir. On plonge plus profond quand on sait qu'on remontera."
+        }
+      ],
+      "fiche": {
+        "titre": "plonger, dire son dessous en 3 étages",
+        "resume": "Ton réflexe du niveau 4, le voilà qui revient : le pas de côté, ce geste qui montrait un morceau du dessous au lieu de la surface suivante. Voici sa version complète, posée, à froid : **le plongeon en 3 étages**. **Étage 1, le moment** : nommer la scène précise, en une phrase neutre. **Étage 2, ta surface, avouée** : ce que toi tu as montré. C'est l'étage que tout le monde saute, et c'est le plus puissant du format : «p» s'attendait à un reproche, il n'y a rien à plaider, **la défense n'a plus de travail**. Tu n'accuses pas, tu te décris : personne ne peut contester ta propre surface. **Étage 3, ton dessous** : la peur, et le besoin, en je. Ta carte du cycle, ligne 4, contient déjà cette matière. Et la règle de longueur, contre-intuitive : **un dessous se dit en 30 secondes**. Trois phrases, une par étage. **Plus c'est court, plus ça touche** : le monologue noie la peur sous les explications, la phrase nue la fait entendre. Tu n'es pas là pour convaincre, tu es là pour montrer.",
+        "contenu": "Ton réflexe du niveau 4, le voilà qui revient : le pas de côté, ce geste qui montrait un morceau du dessous au lieu de la surface suivante. Il calait la machine en pleine danse. Voici sa version complète, posée, à froid : **le plongeon en 3 étages**.\n\n**Étage 1, le moment** : nommer la scène précise, en une phrase neutre. \"Dimanche, pendant la balade.\"\n\n**Étage 2, ta surface, avouée** : ce que toi tu as montré. \"J'ai fait comme si de rien n'était, et je suis ⟨devenue silencieuse|devenu silencieux⟩ à mon tour.\" C'est l'étage que tout le monde saute, et **c'est le plus puissant du format**. Avouer sa propre surface avant de dire sa peur change tout : «p» s'attendait à un reproche, il n'y a rien à plaider, **la défense n'a plus de travail**. Tu n'accuses pas, tu te décris. Personne ne peut contester ta propre surface : c'est la seule chose au monde sur laquelle tu es l'unique ⟨experte|expert⟩.\n\n**Étage 3, ton dessous** : la peur, et le besoin, en je. \"Dessous, il y avait la peur de compter moins en ce moment. Et le besoin, je crois, c'est juste de savoir que tu me reviens.\" Ta carte du cycle, ligne 4, contient déjà cette matière : c'est le moment de t'en servir.\n\nEt la règle de longueur, contre-intuitive : **un dessous se dit en 30 secondes**. Trois phrases, une par étage. **Plus c'est court, plus ça touche** : le monologue noie la peur sous les explications, la phrase nue la fait entendre. Tu n'es pas là pour convaincre, tu es là pour montrer. Ensuite, tu te tais, et c'est le tour de l'autre : demain."
+      },
+      "exercices": [
+        {
+          "id": "ATT.7.S3.E1",
+          "type": "remise_en_ordre",
+          "consigne": "Remets dans l'ordre le plongeon en 3 étages.",
+          "items": [
+            "Le dessous : la peur et le besoin, en je",
+            "Le moment : la scène précise, en une phrase neutre",
+            "Ta surface, avouée : ce que toi tu as montré"
+          ],
+          "ordreCorrect": [1, 2, 0],
+          "feedback": "l'ordre n'est pas décoratif : le moment pose le décor, la surface avouée désarme, et le dessous arrive sur un terrain déjà pacifié. Inverse les étages et tout se grippe : une peur lancée d'entrée, sans décor ni aveu, ressemble à un reproche déguisé."
+        },
+        {
+          "id": "ATT.7.S3.E2",
+          "type": "qcm",
+          "question": "Pourquoi avouer sa propre surface avant de dire sa peur est-il si puissant ?",
+          "options": [
+            "Parce que ça prouve qu'on a tort sur toute la ligne",
+            "Parce que «p» s'attendait à un reproche, et qu'il n'y a soudain rien à plaider : la défense n'a plus de travail, l'écoute a la place",
+            "Parce que ça oblige «p» à s'excuser",
+            "Ce n'est pas puissant, c'est humiliant"
+          ],
+          "bonneReponse": 1,
+          "feedback": "et note la nuance de l'option d, que ton frein de la session 1 murmure peut-être : décrire sa surface n'est ni un aveu de faute ni une humiliation, c'est une information que ⟨toi seule|toi seul⟩ possèdes. Le geste dit \"je me connais et je te fais confiance\" : c'est une démonstration de force tranquille, pas de faiblesse."
+        },
+        {
+          "id": "ATT.7.S3.E3",
+          "type": "association",
+          "consigne": "Associe chaque phrase de surface à son plongeon (les 3 étages condensés).",
+          "gauche": [
+            "\"Laisse tomber, je m'occupe de tout, comme d'habitude\" (lâché sur l'organisation du réveillon)",
+            "\"Très bien, fais comme tu veux\" (suivi d'une soirée de silence)",
+            "\"De toute façon tu ne m'écoutes jamais\" (lancé pendant un récit de journée)"
+          ],
+          "droite": [
+            "\"Mardi soir, pendant que je racontais ma journée, j'ai attaqué au lieu de demander. Dessous, la peur de t'ennuyer, et le besoin de sentir que mes journées t'intéressent encore.\"",
+            "\"Sur le réveillon, j'ai joué ⟨la martyre|le martyr⟩ au lieu de dire les choses. Dessous, la peur de porter ⟨seule|seul⟩ ce qui devrait se porter à 2, et le besoin qu'on décide ensemble.\"",
+            "\"Hier, j'ai dit 'fais comme tu veux' et je me suis ⟨enfermée|enfermé⟩ dans le silence. Dessous, la peur de ne pas peser dans nos choix, et le besoin que mon avis compte vraiment.\""
+          ],
+          "paires": [[0, 1], [1, 2], [2, 0]],
+          "feedback": "relis les 3 plongeons : chacun tient en 3 phrases, avoue sa propre surface sans s'accabler, et ne contient pas un seul \"tu\" accusateur. C'est exactement la gymnastique : la traduction surface vers dessous, que tu pratiques intérieurement depuis le niveau 4, dite à voix haute pour la première fois."
+        },
+        {
+          "id": "ATT.7.S3.E4",
+          "type": "qcm",
+          "contexte": "C'est ta première conversation des dessous, sur la balade de dimanche. Tu as posé le moment (étage 1), avoué ta surface (étage 2). Arrive l'étage 3, et tu t'entends partir dans une explication de 4 minutes sur ton enfance, ta semaine, le contexte.",
+          "question": "Que se passe-t-il, et que faire ?",
+          "options": [
+            "Continuer : plus il y a de contexte, mieux c'est",
+            "Le monologue est en train de noyer la peur sous les explications : reviens à la phrase nue (\"dessous, il y avait la peur de... et le besoin de...\"), puis tais-toi et laisse la place",
+            "Abandonner la conversation : c'est raté",
+            "Demander à «p» de deviner la fin"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le monologue est le réflexe le plus naturel du monde : on habille la peur parce qu'elle est nue. Mais c'est sa nudité qui touche. La phrase courte fait toujours plus d'effet que le plaidoyer, et le silence qui suit n'est pas un vide : c'est l'espace offert à «p» pour recevoir. Rien n'est raté : tu recadres en une phrase et le plongeon reprend."
+        },
+        {
+          "id": "ATT.7.S3.E5",
+          "type": "vrai_faux",
+          "affirmation": "Si je ne trouve pas le nom exact de ma peur, mieux vaut annuler la conversation.",
+          "bonneReponse": false,
+          "feedback": "l'à-peu-près sincère vaut largement l'exactitude : \"dessous, il y a un truc qui ressemble à la peur de compter moins, je cherche encore le mot juste\" est un plongeon complet et même touchant. La précision viendra avec la pratique ; ce soir, la direction suffit."
+        }
+      ],
+      "memo": {
+        "id": "ATT.7.F3",
+        "texte": "Le plongeon en 3 étages : le moment précis, ta surface avouée, ton dessous (la peur et le besoin, en je). Avouer sa surface d'abord désarme tout, et un dessous se dit en 30 secondes : plus c'est court, plus ça touche."
+      },
+      "action": {
+        "declencheur": "ce soir, 10 minutes au calme, avec ta liste de moments candidats (session 1) sous les yeux.",
+        "action": "écris ton premier plongeon complet, 3 phrases, une par étage, sur le moment le plus doux de ta liste. À l'écrit d'abord : le plongeon rédigé à froid sortira naturellement le jour venu. Relis-le en chassant les \"tu\" accusateurs : il ne doit en rester aucun.",
+        "variante": "si la conversation à 2 n'est pas possible en ce moment, ton plongeon écrit est déjà un travail complet : le relire à voix basse, pour toi, entraîne exactement le même muscle. Beaucoup de plongeons commencent leur vie sur une page.",
+        "varianteLabel": "Variante solo appuyée"
+      },
+      "aDemain": "Demain, le rôle le plus difficile et le plus beau du format : recevoir le dessous de «p» sans plaider, et la phrase à ne jamais dire."
+    },
+    {
+      "numero": 4,
+      "titre": "recevoir, le tour le plus difficile",
+      "rappels": [
+        {
+          "id": "ATT.7.S4.R1",
+          "type": "qcm",
+          "question": "L'étage le plus souvent sauté du plongeon, et le plus puissant :",
+          "options": [
+            "Le moment précis",
+            "Sa propre surface, avouée avant de dire sa peur",
+            "La conclusion",
+            "Les exemples des années passées"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.7.S4.R2",
+          "type": "vrai_faux",
+          "affirmation": "Un bon plongeon dure au moins 5 minutes d'explications.",
+          "bonneReponse": false,
+          "feedback": "3 phrases, 30 secondes. Le monologue noie la peur, la phrase nue la fait entendre."
+        }
+      ],
+      "fiche": {
+        "titre": "recevoir, le tour le plus difficile",
+        "resume": "Voici le secret des couples qui pratiquent ce format : **le rôle difficile n'est pas de plonger, c'est de recevoir**. Pendant que «p» dit son dessous, tout en toi voudra faire autre chose : corriger les faits, te justifier, régler, relativiser. Recevoir demande **3 gestes**, dans l'ordre. **Reformuler le dessous** : redire avec tes mots la peur et le besoin entendus, et vérifier. **On ne reformule pas les faits : on reformule la peur.** **Ne pas plaider** : même si les faits te semblent contestables. **Recevoir un dessous n'est pas admettre des faits** : les faits auront leur conversation, plus tard, à froid. Et bannis à jamais la pire réponse du répertoire : **\"mais tu ne devrais pas avoir peur de ça\"** : elle part d'une bonne intention et fait l'exact contraire, elle conteste le dessous au lieu de l'accueillir. **On ne discute jamais la légitimité d'une peur : on y répond.** **Répondre à la question cachée**, enfin : \"es-tu là pour moi ?\". La réponse tient en peu de mots (\"je suis là\", \"tu comptes\", \"merci de me l'avoir dit\") ou en aucun : une main posée, un regard qui reste.",
+        "contenu": "Voici le secret des couples qui pratiquent ce format : **le rôle difficile n'est pas de plonger, c'est de recevoir**. Parce que pendant que «p» dit son dessous, tout en toi voudra faire autre chose que recevoir : corriger les faits, te justifier, régler, relativiser. Recevoir demande **3 gestes**, dans l'ordre.\n\n**Reformuler le dessous.** Redire avec tes mots la peur et le besoin que tu viens d'entendre, et vérifier : \"si je comprends, dessous il y avait la peur de compter moins, et le besoin de savoir que je te reviens, c'est ça ?\". Si tu as suivi la dimension Communication, tu connais la reformulation depuis son niveau 2 : la voici dans son rôle le plus important. **On ne reformule pas les faits : on reformule la peur.**\n\n**Ne pas plaider.** Même si les faits te semblent contestables, même si tu as une excellente explication. **Recevoir un dessous n'est pas admettre des faits** : les faits auront leur conversation, plus tard, à froid. Et bannis à jamais la pire réponse du répertoire : **\"mais tu ne devrais pas avoir peur de ça\"**. Elle part d'une bonne intention et elle fait l'exact contraire : elle conteste le dessous au lieu de l'accueillir. **On ne discute jamais la légitimité d'une peur : on y répond.**\n\n**Répondre à la question cachée.** Tu la connais depuis le niveau 2 : \"es-tu là pour moi ?\". La réponse tient en peu de mots (\"je suis là\", \"tu comptes\", \"merci de me l'avoir dit\") ou en aucun : une main posée, un regard qui reste, le silence chaleureux reçoivent parfois mieux que les phrases. Tu sais ça depuis le niveau 6 : le calme et la présence se transmettent."
+      },
+      "exercices": [
+        {
+          "id": "ATT.7.S4.E1",
+          "type": "qcm",
+          "question": "Reformuler, dans la conversation des dessous, consiste à :",
+          "options": [
+            "Répéter mot pour mot ce que «p» a dit",
+            "Redire avec tes mots la peur et le besoin entendus, puis vérifier (\"c'est ça ?\")",
+            "Corriger la version des faits de «p»",
+            "Résumer en concluant qui a raison"
+          ],
+          "bonneReponse": 1,
+          "feedback": "et note la cible : on reformule la peur, jamais les faits. \"Tu as eu peur de compter moins\" reçoit ; \"donc selon toi je t'ai ignoré toute la balade\" plaide déjà. La reformulation du dessous est peut-être le geste le plus apaisant de tout le programme : la peur, entendue et redite, perd la moitié de son poids."
+        },
+        {
+          "id": "ATT.7.S4.E2",
+          "type": "tri",
+          "consigne": "«p» vient de plonger : \"quand tu regardes ton téléphone pendant que je raconte mes journées, dessous j'ai peur de t'ennuyer\". Classe chaque réponse : \"reçoit\" ou \"plaide\".",
+          "categories": ["reçoit", "plaide"],
+          "items": [
+            {
+              "texte": "\"Attends... la peur de m'ennuyer ? Toi ? Merci de me le dire. Je suis là, et tes journées m'intéressent.\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"Mais non, je t'écoute très bien, je peux faire 2 choses à la fois\"",
+              "categorie": 1
+            },
+            {
+              "texte": "\"Si je comprends, dessous il y a la peur que tes journées ne m'intéressent plus, c'est ça ?\"",
+              "categorie": 0
+            },
+            { "texte": "\"Tu ne devrais pas avoir peur de ça, enfin\"", "categorie": 1 },
+            {
+              "texte": "Une main posée, le téléphone retourné, un \"raconte-moi la suite\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"Et moi alors, quand tu regardes le tien pendant le dîner ?\"",
+              "categorie": 1
+            }
+          ],
+          "feedback": "les 3 réponses qui plaident ont chacune leur déguisement : la 2 conteste les faits, la 4 conteste la peur, la 6 contre-attaque. Aucune n'est méchante, et les 3 laissent le dessous de «p» seul au milieu de la pièce. Les 3 qui reçoivent font une seule chose : elles répondent à la question cachée."
+        },
+        {
+          "id": "ATT.7.S4.E3",
+          "type": "qcm",
+          "contexte": "Pendant le plongeon de «p», un détail factuel est inexact : ce n'était pas mardi mais mercredi, et tu avais prévenu de ton retard. Tout en toi veut rectifier.",
+          "question": "Au sens de cette session, que fais-tu ?",
+          "options": [
+            "Tu rectifies immédiatement : la vérité d'abord",
+            "Tu laisses passer : recevoir un dessous n'est pas valider un procès-verbal ; la peur de «p» est réelle même si le calendrier est flou, et les faits auront leur conversation plus tard si nécessaire",
+            "Tu prends des notes pour la contre-argumentation",
+            "Tu interromps pour demander des preuves"
+          ],
+          "bonneReponse": 1,
+          "feedback": "c'est le moment précis où la plupart des conversations déraillent : on plaide sur le mardi et on perd le dessous. Retiens la hiérarchie : ce soir, la peur ; les faits, un autre jour, et tu constateras souvent qu'une fois la peur reçue, les faits n'ont même plus besoin de leur conversation."
+        },
+        {
+          "id": "ATT.7.S4.E4",
+          "type": "vrai_faux",
+          "affirmation": "Recevoir le dessous de «p» sans me défendre revient à admettre que j'ai mal agi.",
+          "bonneReponse": false,
+          "feedback": "tu connais ce principe depuis le niveau 3, le voici en miroir : comprendre n'oblige pas à accepter, et recevoir n'équivaut pas à avouer. Tu accueilles une peur, tu ne signes pas un constat. C'est même cette distinction qui rend le format praticable : personne n'a besoin de se sacrifier pour que l'autre soit entendu."
+        },
+        {
+          "id": "ATT.7.S4.E5",
+          "type": "qcm_multi",
+          "question": "Pourquoi \"tu ne devrais pas avoir peur de ça\" est-elle la pire réponse du répertoire (2 réponses) ?",
+          "options": [
+            "Parce qu'elle conteste le dessous au lieu de l'accueillir : la peur, en plus d'exister, devient illégitime",
+            "Parce qu'elle est grammaticalement incorrecte",
+            "Parce qu'elle renvoie «p» seul avec sa peur, avec en prime le sentiment d'avoir eu tort de la montrer : exactement l'inverse de la question cachée",
+            "Parce qu'il faudrait dire \"tu n'aurais pas dû avoir peur\""
+          ],
+          "bonnesReponses": [0, 2],
+          "feedback": "la phrase part toujours d'une bonne intention : rassurer. Mais on ne rassure pas une peur en la déclarant infondée, on la rassure en y répondant : \"je suis là, et merci de me l'avoir montrée\". La légitimité d'une peur ne se discute jamais ; sa réponse, toujours."
+        }
+      ],
+      "memo": {
+        "id": "ATT.7.F4",
+        "texte": "Recevoir en 3 gestes : reformuler la peur (jamais les faits), ne pas plaider (recevoir n'est pas avouer), répondre à la question cachée (\"je suis là\"). Et bannir à jamais \"tu ne devrais pas avoir peur\" : une peur ne se conteste pas, elle se répond."
+      },
+      "action": {
+        "declencheur": "la prochaine fois que «p» te confie quelque chose de chargé, même hors format (une inquiétude, un doute, une fierté fragile).",
+        "action": "entraîne le tour de réception en conditions réelles : reformule ce que tu entends dessous (\"si je comprends, il y a un peu la peur de..., c'est ça ?\"), puis réponds à la question cachée, sans un mot de plaidoirie ni de solution. Tu viens de faire une réception complète, sans que personne n'ait eu besoin d'un cadre.",
+        "variante": "montrez-vous la liste des 3 gestes et la phrase bannie, et riez-en ensemble (\"laquelle on se dit le plus souvent ?\"). Une phrase bannie à 2 disparaît 2 fois plus vite."
+      },
+      "aDemain": "Demain, tout s'assemble : la conversation complète, du cadre à l'atterrissage, et pourquoi ne rien résoudre est souvent le signe qu'elle a marché."
+    },
+    {
+      "numero": 5,
+      "titre": "la conversation complète",
+      "rappels": [
+        {
+          "id": "ATT.7.S5.R1",
+          "type": "qcm",
+          "question": "Dans la réception, on reformule :",
+          "options": [
+            "Les faits, pour vérifier la version de «p»",
+            "La peur et le besoin entendus, jamais les faits",
+            "Ses propres arguments",
+            "Rien : on attend son tour"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.7.S5.R2",
+          "type": "vrai_faux",
+          "affirmation": "Recevoir le dessous de «p» sans me défendre revient à admettre que j'ai mal agi.",
+          "bonneReponse": false,
+          "feedback": "on accueille une peur, on ne signe pas un constat. Les faits gardent leur conversation, plus tard, et elle sera d'ailleurs souvent devenue inutile."
+        }
+      ],
+      "fiche": {
+        "titre": "la conversation complète",
+        "resume": "Assemblons, du début à la fin : **l'invitation**, datée et refusable, avec tes 5 signaux de sécurité ; **le plongeon du premier** : 3 étages, 30 secondes, puis le silence ; **la réception** : la peur reformulée, aucune plaidoirie, la question cachée qui reçoit sa réponse ; puis **l'échange des rôles**, et tu vas découvrir un phénomène magnifique : **le dessous appelle le dessous**, la vulnérabilité accueillie donne le courage de la sienne ; enfin **l'atterrissage** : un geste de clôture, et on ne rouvre pas le sujet ce soir. Car voici l'idée qui referme le niveau, et la phase : **une conversation réussie ne résout souvent rien sur le fond, et c'est précisément le signe qu'elle a marché**. Cette conversation ne règle pas les sujets : **elle règle le lien**, et les négociations suivantes deviennent 2 fois plus simples : un sujet délesté de ses dessous redevient une simple question de logistique. Le rythme : **1 fois par semaine maximum**, et **l'installation bat l'exploit** : une conversation moyenne chaque semaine construit plus qu'une parfaite restée unique.",
+        "contenu": "Assemblons, du début à la fin. **L'invitation** d'abord, datée et refusable, avec tes 5 signaux de sécurité. **Le plongeon du premier** ensuite : 3 étages, 30 secondes, puis le silence. **La réception** : la peur reformulée, aucune plaidoirie, la question cachée qui reçoit sa réponse. Puis **l'échange des rôles**, et tu vas découvrir un phénomène magnifique : **le dessous appelle le dessous**. Après avoir été reçu, «p» plonge presque toujours à son tour, sur le même moment ou sur le sien, et sans qu'on le lui demande : la vulnérabilité accueillie donne le courage de la sienne. Enfin, **l'atterrissage** : un geste de clôture (un merci, un contact, un thé), et surtout, **on ne rouvre pas le sujet ce soir**. Pas de \"bon, du coup, on fait quoi ?\" : ce qui vient de se déposer a besoin de la nuit.\n\nCar voici l'idée qui referme le niveau, et la phase : **une conversation réussie ne résout souvent rien sur le fond, et c'est précisément le signe qu'elle a marché**. Cette conversation ne règle pas les sujets : **elle règle le lien**. Et c'est là que la promesse de la session 2 se tient : les négociations suivantes deviennent 2 fois plus simples, parce qu'**un sujet délesté de ses dessous redevient une simple question de logistique**. Ce qui rendait un désaccord explosif n'a jamais été le calendrier ou la vaisselle : c'étaient les peurs qui vivaient dessous. Peurs reçues, sujet dégonflé.\n\nLe rythme, pour finir : **1 fois par semaine maximum**. C'est une conversation de profondeur, pas un bulletin météo, et vouloir tout y faire passer l'userait. **L'installation bat l'exploit** : une conversation moyenne chaque semaine ou chaque quinzaine construit plus qu'une parfaite restée unique. Et en solo, tout reste praticable : ton plongeon écrit est un travail complet, et offrir une réception entière hors format, tu sais déjà le faire : un seul danseur suffit.\n\nLa suite du chemin, maintenant, et c'est un cap : **la phase Pratiquer se referme ici**. Au niveau 8, la phase experte s'ouvre sur la plus belle promesse du programme : la sécurité gagnée. Ton point de départ n'a jamais été ton destin, et tu vas le vérifier avec tes propres preuves : celles que ton carnet accumule depuis le niveau 5. Il est temps de réécrire le récit."
+      },
+      "exercices": [
+        {
+          "id": "ATT.7.S5.E1",
+          "type": "qcm",
+          "question": "Ce qu'une conversation des dessous réussie règle en priorité :",
+          "options": [
+            "Le sujet du désaccord, définitivement",
+            "Le lien : les sujets gardent leur négociation, qui devient ensuite bien plus simple",
+            "Les torts de chacun",
+            "Le programme du week-end"
+          ],
+          "bonneReponse": 1,
+          "feedback": "c'est le renversement final de la phase : on croyait que régler les sujets rapprocherait ; c'est se rapprocher qui règle les sujets. Un désaccord délesté de ses dessous redevient de la logistique, et la logistique, vous savez faire."
+        },
+        {
+          "id": "ATT.7.S5.E2",
+          "type": "remise_en_ordre",
+          "consigne": "Remets la conversation complète dans l'ordre.",
+          "items": [
+            "L'échange des rôles : reçu, «p» plonge à son tour",
+            "L'invitation : datée, refusable, un moment précis",
+            "L'atterrissage : un geste de clôture, et le sujet reste fermé ce soir",
+            "Le plongeon du premier : 3 étages, 30 secondes, puis le silence",
+            "La réception : la peur reformulée, la question cachée qui reçoit sa réponse"
+          ],
+          "ordreCorrect": [1, 3, 4, 0, 2],
+          "feedback": "5 temps, 20 minutes, et remarque la symétrie : chacun plonge, chacun reçoit. C'est ce qui distingue cette conversation d'une confession ou d'une réclamation : personne n'y est l'accusé de personne, et les 2 dessous repartent moins seuls qu'ils sont arrivés."
+        },
+        {
+          "id": "ATT.7.S5.E3",
+          "type": "qcm_multi",
+          "question": "Pourquoi ne surtout pas rouvrir le sujet juste après l'atterrissage (2 réponses) ?",
+          "options": [
+            "Parce que la conversation vient de régler le lien : relancer le débat à chaud remettrait les surfaces au pouvoir sur une soirée qui vient de les désarmer",
+            "Parce que le sujet est devenu interdit pour toujours",
+            "Parce que la sécurité créée a besoin de se déposer, et que le sujet se négociera d'autant mieux dans un jour ou deux, délesté",
+            "Parce qu'il ne reste jamais rien à décider"
+          ],
+          "bonnesReponses": [0, 2],
+          "feedback": "b et d ratent la nuance : le sujet n'est ni enterré ni dissous, il est reporté à son meilleur moment. \"On en reparle demain ou après-demain, au calme\" est d'ailleurs une très belle dernière phrase d'atterrissage : elle promet la suite sans la précipiter."
+        },
+        {
+          "id": "ATT.7.S5.E4",
+          "type": "qcm",
+          "contexte": "Les fêtes de fin d'année approchent : chez qui aller, combien de temps. La discussion a tourné court il y a 3 semaines (\"on verra\"), et depuis, le sujet flotte dans l'appartement. Vous décidez d'une conversation des dessous.",
+          "question": "À quoi ressemble la version juste ?",
+          "options": [
+            "L'utiliser pour trancher enfin : 20 minutes, une décision à la sortie, sinon c'est raté",
+            "Chacun plonge sur son moment (le soir où la discussion s'est refermée sur \"on verra\"), les 2 dessous se répondent (la peur de décevoir sa famille, la peur de passer après la belle-famille), on atterrit sans trancher, et la négociation, 2 jours plus tard, se boucle sans bataille : le sujet ne pesait que par ses dessous",
+            "Éviter le sujet jusqu'à mi-décembre",
+            "Trancher au tirage au sort pour ne pas avoir à se parler"
+          ],
+          "bonneReponse": 1,
+          "feedback": "relis le déroulé de la b : à aucun moment la conversation ne cherche la décision, et c'est pour ça que la décision arrive. C'est le paradoxe le plus rentable du format : viser le lien fait gagner du temps sur tout le reste. Trois semaines de flottement, 20 minutes de dessous, 10 minutes de logistique."
+        },
+        {
+          "id": "ATT.7.S5.E5",
+          "type": "vrai_faux",
+          "affirmation": "Plus la première conversation a fait du bien, plus il faut en refaire, idéalement tous les 2 soirs.",
+          "bonneReponse": false,
+          "feedback": "1 fois par semaine maximum : c'est une conversation de profondeur, pas un bulletin météo, et la banaliser l'userait. Garde la règle de la phase experte en tête dès maintenant : l'installation bat l'exploit. Une conversation régulière et moyenne construit plus qu'une parfaite restée unique."
+        }
+      ],
+      "memo": {
+        "id": "ATT.7.F5",
+        "texte": "Le déroulé : inviter, plonger, recevoir, échanger les rôles, atterrir sur un geste, sans rouvrir le sujet ce soir. Une conversation réussie ne résout souvent rien sur le fond : elle règle le lien, et les sujets, délestés de leurs dessous, se règlent ensuite 2 fois plus vite. 1 fois par semaine maximum."
+      },
+      "action": {
+        "declencheur": "ce soir, 10 minutes au calme.",
+        "action": "en 3 temps courts : d'abord, retourne à ton frein de la session 1 (passer pour quelqu'un de faible, la peur de la dispute, la peur du plat, ou le jamais essayé) et écris-lui ta réponse en une phrase, avec ce que la semaine t'a appris. Ensuite, planifie ta première conversation complète : envoie ton invitation type pour le moment le plus doux de ta liste de candidats ; en version solo, choisis à la place d'offrir à «p» une réception complète à la prochaine confidence, hors format. Enfin, si un moment de la semaine l'a mérité, une ligne au carnet des réponses reçues. Puis ta prédiction pour le niveau 8 : \"à notre première conversation complète, je prédis que le plus dur pour moi sera [lancer l'invitation / plonger / recevoir sans plaider / ne pas rouvrir le sujet après]\".",
+        "variante": "fixez la date maintenant, ensemble : le jour, l'heure, les 20 minutes. Une conversation datée a déjà commencé.",
+        "rappelStockage": {
+          "exerciceId": "ATT.7.S1.E5",
+          "etiquette": "Ton frein au plongeon (session 1)"
+        },
+        "saisie": {
+          "id": "ATT.7.S5.PRED",
+          "etiquette": "Ta prédiction",
+          "placeholder": "À notre première conversation complète, je prédis que le plus dur pour moi sera..."
+        }
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "ATT.7.Q1",
+        "type": "qcm",
+        "question": "La conversation des dessous n'arrive presque jamais spontanément parce que :",
+        "options": [
+          "Les couples manquent de volonté",
+          "Le moment où on en a le plus besoin est celui où les surfaces occupent tout le terrain",
+          "Elle demande un vocabulaire d'expert",
+          "Elle est réservée aux thérapeutes"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.7.Q2",
+        "type": "qcm",
+        "question": "Le format guidé (moment choisi, durée bornée, règles connues) :",
+        "options": [
+          "Rend la conversation artificielle",
+          "Protège l'authenticité : le cadre sûr est ce qui permet de dire les choses les plus vraies",
+          "Sert uniquement aux débutants",
+          "Remplace l'amour"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.7.Q3",
+        "type": "qcm",
+        "question": "La condition d'entrée non négociable :",
+        "options": [
+          "Un restaurant",
+          "2 corps calmes : jamais en tempête, jamais juste après",
+          "Un désaccord en cours",
+          "Au moins 2 heures devant soi"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.7.Q4",
+        "type": "qcm",
+        "question": "Borner la conversation à 20 minutes :",
+        "options": [
+          "La rend superficielle",
+          "Fait plonger plus profond : une sortie promise donne le courage d'ouvrir",
+          "Sert à regarder la télévision ensuite",
+          "Est impossible à tenir"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.7.Q5",
+        "type": "qcm",
+        "question": "Les 3 étages du plongeon, dans l'ordre :",
+        "options": [
+          "La peur, les exemples, la conclusion",
+          "Le moment précis, sa propre surface avouée, le dessous (la peur et le besoin, en je)",
+          "Le reproche, la preuve, la demande",
+          "L'enfance, la semaine, le contexte"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.7.Q6",
+        "type": "qcm",
+        "question": "Dans la réception, on reformule :",
+        "options": [
+          "Les faits, pour rétablir la vérité",
+          "La peur et le besoin entendus, jamais les faits",
+          "Ses contre-arguments",
+          "Le règlement intérieur"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.7.Q7",
+        "type": "vrai_faux",
+        "affirmation": "Si la conversation ne débouche sur aucune décision concrète, c'est qu'elle a échoué.",
+        "bonneReponse": false
+      },
+      {
+        "id": "ATT.7.Q8",
+        "type": "qcm",
+        "question": "La pire réponse du répertoire face au dessous de «p» :",
+        "options": [
+          "\"Merci de me le dire\"",
+          "\"Tu ne devrais pas avoir peur de ça\" : elle conteste la peur au lieu d'y répondre",
+          "\"Viens là\"",
+          "\"Si je comprends, il y a la peur de..., c'est ça ?\""
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.7.Q9",
+        "type": "qcm",
+        "question": "Le carburant exact d'un cycle négatif :",
+        "options": [
+          "Les sujets d'argent",
+          "Le fait que chacun ne voit que la surface de l'autre : un mur au lieu d'une peur, une attaque au lieu d'une peur",
+          "Le manque de vacances",
+          "La météo"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.7.Q10",
+        "type": "qcm",
+        "question": "Ce que l'alarme de «p» attend d'abord d'une réponse :",
+        "options": [
+          "Une solution efficace",
+          "Une preuve d'impact : voir que ce que «p» vit te touche et compte pour toi",
+          "Une analyse neutre des faits",
+          "Un délai de réflexion"
+        ],
+        "bonneReponse": 1
+      }
+    ],
+    "messageValidation": "Niveau 7 validé, et avec lui toute la phase Pratiquer : tu sais lire les signaux, faire caler un cycle, tisser la sécurité au quotidien, traverser les tempêtes, et maintenant mener la conversation qui rapproche. L'atelier est complet. Au niveau 8, la phase experte s'ouvre sur la plus belle promesse du programme : la sécurité gagnée. Ton point de départ n'a jamais été ton destin, et tu vas le vérifier avec tes propres preuves : celles que ton carnet accumule depuis le niveau 5. Il est temps de réécrire le récit. Ta prédiction t'y attend.",
+    "messageEchec": "Pas encore, et c'est très normal : ce niveau assemble tout ce que la phase a construit, et un assemblage se reprend pièce par pièce. Tes 5 fiches mémo tiennent le déroulé complet, de l'invitation à l'atterrissage. Relis-les tranquillement, puis retente quand tu veux : les questions t'attendront dans un ordre différent."
+  },
+  "sources": [
+    "Le format de conversation guidée qui met les besoins d'attachement face à face, adapté ici en micro-format quotidien (20 minutes, un moment précis) : Sue Johnson (Serre-moi fort / Hold Me Tight, les conversations de reconnexion, notamment la conversation \"Serre-moi fort\" ; thérapie centrée sur les émotions)",
+    "La distinction entre ce qui est montré et ce qui est vécu (surfaces et dessous, émotions réactives et émotions profondes) : Sue Johnson (EFT), en continuité du niveau 4",
+    "La reformulation et la vérification de compréhension, mobilisées via le pont avec la dimension Communication niveau 2 : Carl Rogers et Richard Farson (l'écoute active)",
+    "La réponse au besoin plutôt que la contestation de sa légitimité (accueillir la peur au lieu de la rassurer par le déni) : Sue Johnson (Serre-moi fort), John Bowlby (la fonction de havre de sécurité)",
+    "Le principe du cadre sécurisant qui permet la vulnérabilité (structure et sécurité émotionnelle) : Sue Johnson (le déroulé des conversations EFT), en cohérence avec les travaux sur la sécurité psychologique"
+  ],
+  "special": null
+}
