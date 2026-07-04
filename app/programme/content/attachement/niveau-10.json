@@ -1,0 +1,737 @@
+{
+  "id": "ATT.10",
+  "dimension": "attachement_securite",
+  "niveau": 10,
+  "titre": "devenir une base sécure",
+  "phase": "co-creer",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "le port d'attache",
+      "rappels": [
+        {
+          "id": "ATT.10.S1.R1",
+          "type": "qcm",
+          "question": "\"L'épreuve est un amplificateur, pas un juge\" signifie :",
+          "options": [
+            "L'épreuve révèle qui était défectueux",
+            "L'épreuve amplifie la façon de traverser : en équipe elle soude, en silos elle use",
+            "L'épreuve n'a aucun effet sur un couple",
+            "Il faut chercher les épreuves"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Garde le principe en tête : ce dernier niveau parle des beaux jours, et les beaux jours aussi sont des amplificateurs."
+        },
+        {
+          "id": "ATT.10.S1.R2",
+          "type": "qcm",
+          "question": "L'annonce de stress complète contient :",
+          "options": [
+            "Un soupir et de l'espoir",
+            "La météo, la traduction (\"ce n'est pas contre toi\"), un besoin précis",
+            "Une liste de reproches",
+            "Un silence digne"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.10.S1.R3",
+          "type": "vrai_faux",
+          "affirmation": "À distance, mieux vaut de grandes conversations intenses de temps en temps que des petits signaux réguliers.",
+          "bonneReponse": false,
+          "feedback": "La régularité bat l'intensité : l'alarme aime le prévisible. Retiens-le : ce principe va servir une dernière fois aujourd'hui, dans un tout autre contexte."
+        },
+        {
+          "id": "ATT.10.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Vérification de ta prédiction",
+          "rappelStockage": {
+            "exerciceId": "ATT.9.S5.PRED",
+            "etiquette": "Ta prédiction du niveau 9",
+            "repli": "Repense au geste du programme qui, à ton avis, vous restera le plus."
+          },
+          "question": "Alors, à l'heure du dernier niveau : quel geste a vraiment pris racine chez vous ?",
+          "options": [
+            "Celui que j'avais prédit : il est devenu un réflexe",
+            "Un autre que prévu : un geste s'est imposé sans prévenir",
+            "Plusieurs se disputent la place, impossible de choisir",
+            "Aucun ne s'est encore vraiment installé"
+          ],
+          "feedbacksParOption": [
+            "Te connaître à ce point, toi et votre couple, est exactement la compétence que 10 niveaux construisent. Note-le quelque part : ce geste vient de gagner sa place en tête de votre charte.",
+            "C'est la plus belle des surprises : les gestes qui s'imposent tout seuls sont ceux qui répondaient à un vrai besoin. Celui-là a été choisi par votre quotidien, pas par ta tête : il ouvrira la charte avec une légitimité parfaite.",
+            "Excellent problème : la charte de la session 5 a justement une dizaine de places. Garde ta courte liste au chaud, elle est déjà à moitié écrite.",
+            "Réponse honnête, et plus répandue qu'on croit : les gestes s'installent en mois, pas en semaines. La charte de la session 5 est précisément l'outil qui transforme \"appris\" en \"installé\" : tu verras, c'est sa seule fonction."
+          ],
+          "stocke": true
+        }
+      ],
+      "fiche": {
+        "titre": "le port d'attache",
+        "resume": "Promesse tenue : après avoir appris à recevoir la sécurité puis à la construire, tu vas apprendre à **la donner**, devenir une base sécure. Presque tout ce que tu as construit depuis le niveau 1 regarde vers le **havre**, l'endroit où revenir quand ça tangue. Mais un lien joue un double rôle : il est le havre où l'on revient, et **la base d'où l'on part**. Et voici le paradoxe qui couronne le programme : **plus on peut dépendre sereinement de quelqu'un, plus on devient autonome et audacieux**. La dépendance bien placée ne rend pas faible, elle libère. Le couple le plus solide n'est pas celui qui se tient le plus serré : c'est celui d'où l'on part le plus loin, et où l'on revient le plus volontiers.",
+        "contenu": "Promesse tenue : après avoir appris à recevoir la sécurité puis à la construire, tu vas apprendre à la donner : devenir une base sécure, le port d'attache d'où l'on part explorer et où l'on revient. Et vous écrirez la charte de votre attachement : une page, la vôtre, qui rassemble tout le chemin.\n\nRegarde le chemin parcouru : depuis le niveau 1, presque tout ce que tu as construit regarde dans la même direction, le havre. L'endroit où revenir quand ça tangue : les réponses du quotidien, le calme des tempêtes, la conversation des dessous, l'équipe des épreuves. C'est la moitié du travail, la plus urgente. Mais un lien d'attachement joue un double rôle, et la recherche l'a établi dès l'origine : il est le havre où l'on revient, et la base d'où l'on part. Un port d'attache ne sert pas qu'aux tempêtes. Il sert d'abord aux départs.\n\nEt voici le paradoxe qui couronne le programme, l'un des résultats les plus contre-intuitifs de toute la recherche sur le couple : plus on peut dépendre sereinement de quelqu'un, plus on devient autonome, audacieux, entreprenant. La dépendance bien placée ne rend pas faible : elle libère. Les personnes sûres de leur port partent plus loin, osent plus, tentent plus, précisément parce qu'elles n'ont pas besoin de garder un œil sur le rivage. Le couple le plus solide n'est pas celui qui se tient le plus serré : c'est celui d'où l'on part le plus loin, et où l'on revient le plus volontiers.\n\nCe dernier niveau inverse donc la perspective une bonne fois : encourager les départs (session 2), rester disponible sans t'accrocher (session 3), éviter les pièges du rôle (session 4), puis écrire votre charte et prendre le large (session 5)."
+      },
+      "exercices": [
+        {
+          "id": "ATT.10.S1.E1",
+          "type": "qcm",
+          "question": "Le double rôle d'un lien d'attachement solide :",
+          "options": [
+            "Aimer et être aimé",
+            "Le havre où l'on revient quand ça tangue, et la base d'où l'on part explorer quand ça va",
+            "Surveiller et rassurer",
+            "Fusionner et durer"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Et remarque lequel des 2 rôles tout le monde oublie : la base. On juge un couple à sa façon de traverser les crises ; la recherche le juge aussi à sa façon de lancer les élans. Ce niveau complète exactement la moitié manquante."
+        },
+        {
+          "id": "ATT.10.S1.E2",
+          "type": "qcm",
+          "question": "Le paradoxe de la dépendance, établi par la recherche :",
+          "options": [
+            "Dépendre de quelqu'un rend forcément fragile et passif",
+            "Plus on peut dépendre sereinement de quelqu'un, plus on devient autonome et audacieux : la dépendance bien placée libère",
+            "Il faut n'avoir besoin de personne pour être fort",
+            "L'autonomie et le couple sont incompatibles"
+          ],
+          "bonneReponse": 1,
+          "feedback": "C'est la réhabilitation finale du besoin, entamée au niveau 1 : avoir un port n'empêche pas de naviguer, c'est ce qui permet de naviguer loin. L'indépendance totale n'existe pas ; la dépendance sereine, si, et elle a meilleure allure que tous les \"je n'ai besoin de personne\"."
+        },
+        {
+          "id": "ATT.10.S1.E3",
+          "type": "association",
+          "consigne": "Associe chaque situation au rôle du lien qui s'y joue.",
+          "gauche": [
+            "«p» rentre après une journée noire et cherche tes bras",
+            "«p» hésite à accepter une mission passionnante qui demandera de l'énergie",
+            "Tu traverses une vague d'angoisse un mardi soir",
+            "Tu rêves de reprendre la course et de préparer un premier dossard"
+          ],
+          "droite": [
+            "La base : ton élan a besoin d'un port qui dise \"vas-y\"",
+            "Le havre : son système vient emprunter du calme au tien",
+            "La base : son élan a besoin d'un port qui dise \"fonce, je suis là\"",
+            "Le havre : ton système vient chercher la corégulation"
+          ],
+          "paires": [[0, 1], [1, 2], [2, 3], [3, 0]],
+          "feedback": "Tu remarques la symétrie parfaite : chacun est tour à tour port et navire, dans les 2 rôles. C'est la définition d'un couple sécure arrivé au bout du programme : personne n'est le gardien de l'autre, chacun est le port de l'autre."
+        },
+        {
+          "id": "ATT.10.S1.E4",
+          "type": "vrai_faux",
+          "affirmation": "Un couple vraiment solide se reconnaît à ce que chacun a de moins en moins d'envies et de projets en dehors du lien.",
+          "bonneReponse": false,
+          "feedback": "C'est même l'inverse qui se mesure : la sécurité nourrit l'exploration. Un lien où les élans individuels s'éteignent n'est pas un lien apaisé, c'est souvent un lien qui serre. La suite du niveau t'apprend à faire exactement le contraire : desserrer pour rapprocher."
+        },
+        {
+          "id": "ATT.10.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Honnêtement, quand «p» annonce un élan (un nouveau projet, une passion, une sortie, un défi), ton tout premier réflexe intérieur ressemble à :",
+          "options": [
+            "L'encouragement franc : je pousse la porte, sincèrement content pour «p»",
+            "Une pointe d'alarme discrète : \"et si ça l'éloignait de moi, de nous\"",
+            "Une neutralité polie : je dis \"super\" et je passe à autre chose",
+            "Ça dépend des élans : certains me réjouissent, d'autres m'inquiètent"
+          ],
+          "feedbacksParOption": [
+            "Tu tiens déjà le geste central du niveau, et les sessions qui viennent vont l'affiner : le \"vas-y\" a des versions plus ou moins nourrissantes, et un piège que même les plus généreux ratent.",
+            "Merci pour l'honnêteté : cette pointe est un réflexe d'alarme parfaitement normal, et tu vas voir qu'elle repose sur une confusion précise, démontable en une session. Ton \"vas-y\" sincère est à une lecture de distance.",
+            "La neutralité polie est le réflexe le plus discret et le plus coûteux : l'élan de «p» repart sans port. La session 2 va te montrer ce qu'un vrai accueil change, et il coûte 20 secondes.",
+            "Réponse très fine, et la variable cachée mérite d'être nommée : ce ne sont pas les élans qui changent, c'est ce que ton alarme croit qu'ils menacent. La session 2 démonte ça pièce par pièce."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "ATT.10.F1",
+        "texte": "Un lien d'attachement joue 2 rôles : le havre où revenir, la base d'où partir. Le paradoxe couronné par la recherche : plus on peut dépendre sereinement, plus on devient autonome et audacieux. Le couple solide est celui d'où l'on part loin et où l'on revient volontiers."
+      },
+      "action": {
+        "declencheur": "aujourd'hui, un moment calme.",
+        "action": "fais l'inventaire des élans, en 2 colonnes mentales : un élan de «p» en ce moment (projet, envie, passion, même petit) et un élan à toi. Ne fais rien de plus : les repérer suffit, la semaine leur est consacrée.",
+        "variante": "posez-vous la question du niveau, ce soir, mutuellement : \"c'est quoi ton envie du moment, celle qui te tire ?\". Écoutez la réponse sans la commenter ni la gérer : juste l'accueillir. Vous venez d'ouvrir le dernier chapitre ensemble."
+      },
+      "aDemain": "Demain, le geste qui distingue un port d'une ancre : pourquoi le \"vas-y\" sincère rapproche plus que le \"reste\"."
+    },
+    {
+      "numero": 2,
+      "titre": "le vas-y qui rapproche",
+      "rappels": [
+        {
+          "id": "ATT.10.S2.R1",
+          "type": "qcm",
+          "question": "Le paradoxe de la dépendance :",
+          "options": [
+            "Dépendre rend passif",
+            "Plus on peut dépendre sereinement, plus on devient autonome et audacieux",
+            "Il faut n'avoir besoin de personne",
+            "La dépendance est une faiblesse à cacher"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.10.S2.R2",
+          "type": "vrai_faux",
+          "affirmation": "Le rôle de base sécure ne concerne que les moments où «p» va mal.",
+          "bonneReponse": false,
+          "feedback": "Le havre sert aux tempêtes, la base sert aux départs. Les élans de «p» ont autant besoin d'un port que ses détresses, et c'est le programme du jour."
+        }
+      ],
+      "fiche": {
+        "titre": "le vas-y qui rapproche",
+        "resume": "Quand «p» annonce un élan (une passion, un projet dévorant), une alarme peut s'allumer : \"et si ça l'éloignait de moi ?\". Cette lecture repose sur une confusion précise : **l'élan de «p» parle de sa vitalité, pas du lien**. Un désir de large n'est pas un désir d'ailleurs. Et le paradoxe est cruel : **l'alarme qui freine serre, et ce qui serre étouffe**, freiner par peur de perdre est exactement le geste qui fait perdre. Le \"vas-y\" complet tient en 3 temps, 20 secondes : **l'accueil franc, l'intérêt réel, et ton besoin nommé à part**, sans le coller au départ. Soutenir l'élan et nommer ton besoin sont compatibles ; c'est les fusionner en condition (\"vas-y si...\") qui abîme.",
+        "contenu": "Commençons par le piège, parce qu'il est câblé en chacun de nous. Quand «p» annonce un élan (une passion qui prend de la place, un cercle d'amis qui s'anime, un projet dévorant), une alarme peut s'allumer : \"et si ça l'éloignait de moi ?\". Cette lecture repose sur une confusion précise, et tu as tout pour la démonter depuis le niveau 3 : l'élan de «p» parle de sa vitalité, pas du lien. Un désir de large n'est pas un désir d'ailleurs. Confondre les 2, c'est lire une menace dans une preuve de vie.\n\nEt voici pourquoi la confusion coûte si cher : l'alarme qui freine serre, et ce qui serre étouffe. Le \"reste\" inquiet, les soupirs au moment du départ, les mille conditions posées transforment chaque élan de «p» en négociation, puis en culpabilité, puis en secret. Le paradoxe est cruel : freiner par peur de perdre est exactement le geste qui fait perdre. À l'inverse, le \"vas-y\" sincère produit l'effet contraire au fantasme : il rapproche. Un élan accueilli revient se raconter au port ; un élan négocié apprend à naviguer sans le dire.\n\nLe \"vas-y\" complet tient en 3 temps, 20 secondes : l'accueil franc (\"quelle bonne nouvelle, fonce\"), l'intérêt réel (une vraie question sur l'élan lui-même, pas sur ses conséquences pour toi), et, si besoin, ton besoin nommé à part, sans le coller au départ (\"et garde-nous un soir dans la semaine, j'y tiens\"). Soutenir l'élan et nommer ton besoin sont 2 gestes compatibles : c'est les fusionner en condition (\"vas-y si...\") qui abîme.\n\nUn mot de frontière : l'art de répondre aux bonnes nouvelles de «p», dans le détail, est un territoire entier que la dimension Confiance et soutien explorera. Ici, on installe le geste de base : la porte du port, grande ouverte, dans le bon sens."
+      },
+      "exercices": [
+        {
+          "id": "ATT.10.S2.E1",
+          "type": "qcm",
+          "question": "L'élan de «p» (passion, projet, cercle d'amis) parle d'abord :",
+          "options": [
+            "De ce qui manque dans votre couple",
+            "De sa vitalité : un désir de large n'est pas un désir d'ailleurs",
+            "D'un éloignement programmé",
+            "D'un reproche déguisé"
+          ],
+          "bonneReponse": 1,
+          "feedback": "C'est la dernière grande traduction du programme, cousine de celle du niveau 3 : sa distance parlait de son alarme, son élan parle de sa vie. Les deux lectures sauvent des couples, et la deuxième sauve en plus des passions."
+        },
+        {
+          "id": "ATT.10.S2.E2",
+          "type": "tri",
+          "consigne": "«p» annonce s'inscrire à un cours de théâtre le jeudi soir, votre soirée tranquille habituelle. Classe chaque réaction : \"port\" ou \"ancre\".",
+          "categories": ["Port", "Ancre"],
+          "items": [
+            { "texte": "\"Quelle bonne idée, fonce. Raconte-moi : tu jouerais quoi, toi ?\"", "categorie": 0 },
+            { "texte": "\"Encore un truc en plus ? On ne se voit déjà pas beaucoup.\"", "categorie": 1 },
+            { "texte": "\"Vas-y... si tu penses vraiment que c'est le moment.\"", "categorie": 1 },
+            { "texte": "\"Super. Et moi j'aimerais qu'on se garde le mardi soir, du coup : ça marche ?\"", "categorie": 0 },
+            { "texte": "Un \"génial\" du bout des lèvres, puis la tête ailleurs toute la soirée", "categorie": 1 },
+            { "texte": "\"Prends la place avant qu'il n'y en ait plus. Jeudi je me ferai mon ciné.\"", "categorie": 0 }
+          ],
+          "feedback": "Observe la 4 : elle contient un besoin, et elle reste un port, parce que le besoin est nommé à part, en demande claire, pas collé au départ en condition. Compare avec la 3 : un \"vas-y\" avec une arrière-pensée cousue dedans est une ancre déguisée, et l'alarme de «p» la détecte à tous les coups."
+        },
+        {
+          "id": "ATT.10.S2.E3",
+          "type": "vrai_faux",
+          "affirmation": "Soutenir l'élan de «p» oblige à taire ses propres besoins pour ne pas gâcher son enthousiasme.",
+          "bonneReponse": false,
+          "feedback": "Le port a des quais et des horaires : soutenir n'est pas s'effacer. \"Fonce\" et \"garde-nous le mardi\" tiennent dans la même phrase, et c'est même cette phrase complète qui rend le soutien durable : un soutien qui s'oublie lui-même finit en rancœur, et la rancœur en ancre."
+        },
+        {
+          "id": "ATT.10.S2.E4",
+          "type": "qcm",
+          "contexte": "«p» rentre avec des étoiles : une mission passionnante se présente au travail, prenante pendant 2 mois, avec des horaires plus lourds. Ton alarme émet sa petite note (\"et nous, alors ?\").",
+          "question": "La version port, au sens de cette session ?",
+          "options": [
+            "\"Tu es sûr que c'est raisonnable ? On ne va plus se voir.\"",
+            "L'accueil franc (\"c'est une super nouvelle, tu vas te régaler\"), une vraie question sur la mission elle-même, et ton besoin nommé à part, plus tard ou après : \"pendant ces 2 mois, j'aimerais qu'on sanctuarise un vrai moment par semaine\"",
+            "\"Fais comme tu veux\", ton neutre, sujet suivant",
+            "Accepter en surface et accumuler du ressentiment pour novembre"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Note l'ordre, il fait tout : l'élan d'abord, le besoin ensuite, jamais soudés. Et note ce que ton alarme obtient dans cette version : un moment sanctuarisé, négocié à ciel ouvert, c'est-à-dire exactement ce qu'elle voulait, sans avoir eu à freiner personne. Tout le monde gagne, y compris elle."
+        },
+        {
+          "id": "ATT.10.S2.E5",
+          "type": "qcm_multi",
+          "question": "Pourquoi le \"vas-y\" sincère rapproche-t-il plus que le \"reste\" (2 réponses) ?",
+          "options": [
+            "Parce qu'un élan accueilli revient se raconter au port, quand un élan négocié apprend le secret",
+            "Parce que dire \"vas-y\" évite toutes les conversations",
+            "Parce que freiner par peur de perdre transforme les départs en culpabilité, et la culpabilité éloigne bien plus sûrement que n'importe quel cours du jeudi",
+            "Parce que l'indifférence est une preuve d'amour"
+          ],
+          "bonnesReponses": [0, 2],
+          "feedback": "b et d confondent le port avec le désintérêt : le \"vas-y\" du niveau est tout sauf neutre, il est curieux, chaleureux, et il connaît ses propres besoins. C'est un geste actif : tu n'ouvres pas juste la porte, tu la tiens ouverte avec le sourire, et ça, ça se sent."
+        }
+      ],
+      "memo": {
+        "id": "ATT.10.F2",
+        "texte": "L'élan de «p» parle de sa vitalité, pas du lien : un désir de large n'est pas un désir d'ailleurs. Freiner par peur de perdre est le geste qui fait perdre. Le vas-y complet : accueil franc, vraie question, et ton besoin nommé à part, jamais en condition."
+      },
+      "action": {
+        "declencheur": "le prochain élan de «p», même minuscule (une envie, une idée, une sortie évoquée).",
+        "action": "offre le vas-y complet en 20 secondes : l'accueil franc, une vraie question sur l'élan lui-même. Si un besoin à toi existe, nomme-le à part, plus tard, en demande claire, jamais cousu au départ.",
+        "varianteLabel": "Variante solo",
+        "variante": "repère la prochaine fois que ta propre alarme émet sa note face à un élan de «p», et fais la traduction en silence : \"sa vitalité, pas notre lien\". La note baisse presque toujours d'un ton dès qu'elle est traduite : c'est ton niveau 2 qui travaille pour ton niveau 10."
+      },
+      "aDemain": "Demain, l'art le plus fin du rôle : rester disponible pendant que «p» explore, sans surveiller ni t'accrocher, et oser enfin tes propres départs."
+    },
+    {
+      "numero": 3,
+      "titre": "la disponibilité tranquille",
+      "rappels": [
+        {
+          "id": "ATT.10.S3.R1",
+          "type": "qcm",
+          "question": "\"Vas-y... si tu penses vraiment que c'est le moment\" est :",
+          "options": [
+            "Un port : le départ est autorisé",
+            "Une ancre déguisée : le besoin est cousu au départ en condition, et l'alarme de «p» la détecte",
+            "Une preuve de sagesse",
+            "La meilleure formulation possible"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.10.S3.R2",
+          "type": "vrai_faux",
+          "affirmation": "Nommer son besoin ('garde-nous le mardi soir') abîme le soutien à l'élan de «p».",
+          "bonneReponse": false,
+          "feedback": "Nommé à part, en demande claire, le besoin rend le soutien durable. C'est la condition cousue au départ qui abîme, jamais la demande posée à côté."
+        }
+      ],
+      "fiche": {
+        "titre": "la disponibilité tranquille",
+        "resume": "«p» explore : le cours, la mission, le projet. Que fait le port pendant ce temps ? L'art le plus fin du rôle tient en une distinction : **s'intéresser n'est pas contrôler**. S'intéresser demande le récit (\"raconte-moi\") ; contrôler demande des comptes (\"tu étais où, avec qui ?\"). Le premier dit \"ta vie m'enchante\", le second \"ta vie m'inquiète\", et l'alarme de «p» ne confond jamais les 2. La disponibilité tranquille : joignable sans guetter, curieux au retour sans interroger pendant. Et le miroir, sans lequel le niveau serait incomplet : **la base sécure, c'est aussi celle dont toi tu te sers**. Oser tes propres départs n'est pas un luxe de fin de programme, c'est la preuve que le programme a marché.",
+        "contenu": "«p» explore, donc : le cours, la mission, la soirée, le projet. Que fait le port pendant ce temps ? Voici l'art le plus fin du rôle, et il tient en une distinction : s'intéresser n'est pas contrôler. S'intéresser demande le récit (\"raconte-moi, c'était comment ?\") ; contrôler demande des comptes (\"tu étais où, avec qui, jusqu'à quelle heure ?\"). Les 2 posent des questions, et les 2 mondes sont opposés : le premier dit \"ta vie m'enchante\", le second dit \"ta vie m'inquiète\". L'alarme de «p» ne confond jamais les 2.\n\nLa disponibilité tranquille, concrètement : tu es joignable sans être ⟨suspendue|suspendu⟩ au téléphone, présent sans guetter, curieux au retour sans interroger pendant. Le message qui accompagne sans tirer (\"éclate-toi, tu me racontes ce soir\") vaut mieux que 6 messages pendant la soirée : tu connais le principe depuis la distance du niveau 9, le voici appliqué aux beaux jours. Un signal qui accompagne libère ; une rafale qui vérifie surveille.\n\nEt maintenant, le miroir, parce que ce niveau serait incomplet sans lui : la base sécure, c'est aussi celle dont toi tu te sers. Le paradoxe de la dépendance travaille dans les 2 sens : toute la sécurité construite en 10 niveaux est un capital, et un capital s'investit. Ton envie de reprendre la course, le projet qui te trotte, la formation repoussée depuis 2 ans : le port existe, il est solide, tu as aidé à le construire. Oser tes propres départs n'est pas un luxe de fin de programme : c'est la preuve que le programme a marché. Les couples sécures se reconnaissent à ceci : les 2 navires naviguent, et le port n'est jamais vide longtemps."
+      },
+      "exercices": [
+        {
+          "id": "ATT.10.S3.E1",
+          "type": "qcm",
+          "question": "La différence entre s'intéresser et contrôler :",
+          "options": [
+            "Le nombre de questions posées",
+            "La direction : s'intéresser demande le récit (\"raconte\"), contrôler demande des comptes (\"où, avec qui, jusqu'à quand\")",
+            "Il n'y en a pas",
+            "Le ton de voix uniquement"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Retiens le test en une phrase : ta question dit-elle \"ta vie m'enchante\" ou \"ta vie m'inquiète\" ? La même curiosité, orientée récit, devient un cadeau ; orientée vérification, elle devient une laisse. Et «p» sent la différence avant même de répondre."
+        },
+        {
+          "id": "ATT.10.S3.E2",
+          "type": "tri",
+          "consigne": "«p» est à sa soirée concert avec ses amis. Classe chaque geste : \"disponibilité tranquille\" ou \"surveillance qui s'accroche\".",
+          "categories": ["Disponibilité tranquille", "Surveillance qui s'accroche"],
+          "items": [
+            { "texte": "\"Éclate-toi ! Tu me raconteras le meilleur moment demain matin.\"", "categorie": 0 },
+            { "texte": "Six messages au fil de la soirée pour \"prendre des nouvelles\"", "categorie": 1 },
+            { "texte": "Ton téléphone à portée, ta soirée à toi (série, bouquin, tes amis), réponse tranquille si «p» écrit", "categorie": 0 },
+            { "texte": "Vérifier l'heure de sa dernière connexion, 2 fois", "categorie": 1 },
+            { "texte": "Au retour : \"alors, c'était comment ? Raconte-moi tout.\"", "categorie": 0 },
+            { "texte": "Au retour : \"il y avait qui, exactement ? Et vous êtes rentrés comment ?\"", "categorie": 1 }
+          ],
+          "feedback": "Regarde la 3, la plus sous-estimée : avoir sa propre soirée est un geste de base sécure. Le port qui vit sa vie pendant que le navire navigue envoie le message le plus rassurant qui existe : tout va bien des 2 côtés. La surveillance, elle, dit l'inverse, même enrobée de sollicitude."
+        },
+        {
+          "id": "ATT.10.S3.E3",
+          "type": "vrai_faux",
+          "affirmation": "Profiter de la sécurité construite pour oser ses propres élans (sport, projet, formation) est un peu égoïste vis-à-vis du couple.",
+          "bonneReponse": false,
+          "feedback": "C'est même le but du programme : la sécurité est un capital, et un capital dort ou s'investit. Tes départs nourrissent le lien autant que tes présences : ils ramènent au port de l'énergie, des récits, de la vie. Un couple où les 2 navires naviguent n'est pas un couple qui se délaisse, c'est un couple qui respire."
+        },
+        {
+          "id": "ATT.10.S3.E4",
+          "type": "qcm_multi",
+          "contexte": "«p» part 3 jours à un événement entre amis. Tu t'en réjouis sincèrement, et une petite part de ton alarme s'active quand même.",
+          "question": "Deux gestes se défendent. Lesquels ?",
+          "options": [
+            "L'honnêteté vulnérable avant le départ, en demande précise et légère : \"je suis vraiment ⟨contente|content⟩ que tu y ailles. Une petite part de moi s'active un peu, rien de grave : un message le soir me fera du bien\"",
+            "L'autorégulation discrète : traiter ta vague avec tes outils (souffle, ta propre soirée, la traduction \"sa vitalité, pas notre lien\") et offrir un départ propre, sans charger «p» de ton alarme",
+            "Multiplier les messages pendant les 3 jours \"pour garder le contact\"",
+            "Bouder les 2 jours précédant le départ pour que le message passe tout seul"
+          ],
+          "bonnesReponses": [0, 1],
+          "feedback": "L'arbitrage : si ton alarme est légère et que tes outils la traitent bien, la version b est un beau cadeau : un départ sans bagage supplémentaire. Si l'alarme est réelle, ou si l'expérience montre qu'elle grossit en silence, la version a passe devant : une demande précise avant le départ vaut infiniment mieux que des reproches après le retour, et elle coûte à «p» 30 secondes par soir. Le critère : l'intensité, et l'historique. Ce qui ne se défend jamais : c (la rafale qui surveille en se déguisant en tendresse) et d (le test silencieux, dont tu connais l'issue depuis le niveau 2). Et note la beauté de la version a : elle utilise en une phrase le signal simple, la demande précise et le pas maintenant daté inversé. Dix niveaux dans 2 lignes."
+        },
+        {
+          "id": "ATT.10.S3.E5",
+          "type": "qcm",
+          "contexte": "Ton propre élan, maintenant : cette formation du samedi matin que tu repousses depuis 2 ans \"parce que c'est votre matinée tranquille\".",
+          "question": "Avec tout le niveau en main, la lecture juste ?",
+          "options": [
+            "Continuer de repousser : le couple d'abord, toujours",
+            "Le port existe, tu as aidé à le construire : oser l'élan, en nommant le réaménagement à ciel ouvert (\"je m'inscris pour le trimestre, et je nous protège le dimanche matin en échange\"), c'est le paradoxe de la dépendance appliqué à toi",
+            "T'inscrire en secret pour éviter la conversation",
+            "Attendre que «p» le propose de lui-même"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Remarque que tu viens de recevoir ton propre \"vas-y\" : le programme entier était aussi fait pour ça. Et remarque l'option d, la plus tentante : attendre que l'autre devine ton élan est le dernier avatar du test silencieux. Ton port est solide ; les élans, eux, se déclarent. À toi de larguer les amarres."
+        }
+      ],
+      "memo": {
+        "id": "ATT.10.F3",
+        "texte": "S'intéresser demande le récit, contrôler demande des comptes : l'alarme de «p» ne confond jamais les 2. La disponibilité tranquille accompagne sans tirer, et le port qui vit sa vie rassure plus que la surveillance. Et ta sécurité est un capital : investis-le dans tes propres départs."
+      },
+      "action": {
+        "declencheur": "la prochaine exploration de «p» (soirée, activité, journée à lui), ou dès aujourd'hui pour ton propre élan.",
+        "action": "côté port, offre la version tranquille complète : le message qui accompagne sans tirer, ta propre soirée, et le \"raconte-moi\" du retour. Côté navire, fais un pas concret vers ton élan repéré en session 1 : une inscription, un message, une date posée.",
+        "variante": "échangez vos élans respectifs et offrez-vous mutuellement le vas-y complet, à tour de rôle. Deux ports qui se donnent la permission en même temps : c'est exactement à ça que ressemble la fin du programme."
+      },
+      "aDemain": "Demain, les pièges du rôle : pourquoi trop de zèle transforme la plus belle base en pression, et comment votre sécurité déborde déjà sur le reste de votre vie."
+    },
+    {
+      "numero": 4,
+      "titre": "une base, pas un moteur",
+      "rappels": [
+        {
+          "id": "ATT.10.S4.R1",
+          "type": "qcm",
+          "question": "La question du retour qui fait un port :",
+          "options": [
+            "\"Il y avait qui, exactement ?\"",
+            "\"Raconte-moi, c'était comment ?\" : le récit, pas les comptes",
+            "\"Tu es rentré à quelle heure ?\"",
+            "\"Tu as pensé à moi au moins ?\""
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.10.S4.R2",
+          "type": "vrai_faux",
+          "affirmation": "Quand mon alarme s'active avant un départ de «p», la seule bonne option est de la cacher complètement.",
+          "bonneReponse": false,
+          "feedback": "L'autorégulation discrète et l'honnêteté vulnérable se défendent toutes les 2 : le critère est l'intensité et l'historique. Une alarme réelle mérite sa demande précise avant le départ, jamais ses reproches après."
+        }
+      ],
+      "fiche": {
+        "titre": "une base, pas un moteur",
+        "resume": "Dernier réglage du rôle, et il vise les meilleurs élèves : **le zèle**. Devenir le moteur des élans de «p» (pousser aux inscriptions, organiser son épanouissement) part d'une intention superbe et s'inverse : l'encouragement devenu injonction redevient une pression, et une exploration prescrite n'est plus une exploration. **Une base sécure rend les départs possibles, elle ne les organise pas.** Le port n'affrète pas les navires : il est là, fiable, éclairé, et ça suffit. Et pendant que tu ajustes ce dosage, regarde autour de toi : **la sécurité déborde**. Les gestes du programme fonctionnent avec un parent, un ami, un collègue. Tu n'es le thérapeute de personne : simplement, ce que vous avez construit à 2 fait de vous un endroit où il fait bon accoster.",
+        "contenu": "Dernier réglage du rôle, et il vise les meilleurs élèves : le zèle. Quand on découvre le pouvoir du \"vas-y\", une tentation apparaît : devenir le moteur des élans de «p». Pousser aux inscriptions, suggérer des sorties, organiser l'épanouissement de l'autre (\"tu devrais reprendre le dessin, tu devrais voir plus tes amis, tu devrais oser demander cette augmentation\"). L'intention est superbe, et l'effet s'inverse : l'encouragement devenu injonction redevient une pression, et une exploration prescrite n'est plus une exploration, c'est un devoir de plus. La vérité du rôle tient en une phrase : une base sécure rend les départs possibles, elle ne les organise pas. Le port n'affrète pas les navires ; il est là, fiable, éclairé, et ça suffit.\n\nMême logique pour le sur-soutien : demander des nouvelles de l'élan de «p» tous les jours, s'enthousiasmer plus fort que l'intéressé, transformer sa passion en projet commun. L'élan de «p» lui appartient : ton rôle est la porte ouverte, pas la co-gestion.\n\nEt pendant que tu ajustes ce dosage, regarde ce qui se passe autour de toi : la sécurité déborde. C'est documenté et tu l'as peut-être déjà remarqué : une personne qui a un port solide devient elle-même plus solide ailleurs. Plus posée avec ses proches, plus généreuse en amitié, plus stable au travail : les gestes du programme (accueillir sans réparer, encourager sans pousser, l'espace joignable, la preuve d'impact) fonctionnent avec un parent vieillissant, un ami en vrac, un collègue sous l'eau. Tu n'es le thérapeute de personne, et ce n'est pas le sujet : simplement, ce que vous avez construit à 2 fait de vous, chacun, un endroit où il fait bon accoster. La sécurité gagnée ne se range pas dans le couple : elle rayonne."
+      },
+      "exercices": [
+        {
+          "id": "ATT.10.S4.E1",
+          "type": "qcm",
+          "question": "\"Une base sécure rend les départs possibles, elle ne les organise pas\" signifie :",
+          "options": [
+            "Il ne faut jamais rien proposer à «p»",
+            "Le port est fiable et ouvert, mais l'élan appartient à «p» : encourager n'est jamais pousser, l'exploration ne se prescrit pas",
+            "Il faut pousser «p» à sortir plus, pour son bien",
+            "L'épanouissement de «p» est ta responsabilité"
+          ],
+          "bonneReponse": 1,
+          "feedback": "La nuance protège des 2 côtés : «p» garde la propriété de ses élans, et toi tu es déchargé d'un poste qui n'existe pas (directeur de l'épanouissement d'autrui). Proposer une fois, avec légèreté, reste permis ; c'est l'insistance qui change la nature du geste."
+        },
+        {
+          "id": "ATT.10.S4.E2",
+          "type": "association",
+          "consigne": "Associe chaque geste de la dimension à sa version hors couple.",
+          "gauche": [
+            "La preuve d'impact avant la solution (niveau 5)",
+            "L'espace joignable (niveau 6)",
+            "Le vas-y sans condition (niveau 10)",
+            "Accueillir sans juger la peur (niveau 7)"
+          ],
+          "droite": [
+            "Ton ami en pleine rupture qui s'isole : \"je suis là, je ne bouge pas, fais-moi signe\"",
+            "Ta sœur qui hésite à changer de région : \"fonce si c'est ton envie, et tu me manqueras, les 2 sont vrais\"",
+            "Ton père qui raconte ses soucis de santé : \"ça me touche ce que tu me dis\", avant tout conseil",
+            "Ton collègue qui avoue son angoisse d'une présentation : \"merci de me le dire, ça arrive aux meilleurs\", jamais \"tu ne devrais pas stresser\""
+          ],
+          "paires": [[0, 2], [1, 0], [2, 1], [3, 3]],
+          "feedback": "Relis la colonne de droite : tu sais déjà tout faire. La dimension t'a donné un alphabet, et il écrit dans toutes les relations. C'est exactement ce que veut dire rayonner : pas un rôle de plus, juste toi, avec de meilleurs réflexes, partout."
+        },
+        {
+          "id": "ATT.10.S4.E3",
+          "type": "qcm",
+          "contexte": "Depuis 3 semaines, tu encourages «p» à reprendre la guitare : tu as envoyé 2 annonces de cours, évoqué le sujet 4 fois, repéré un modèle d'occasion. «p» répond \"oui, oui, un jour\" avec de moins en moins d'entrain. Ce soir, tu t'apprêtes à réattaquer, annonce à l'appui.",
+          "question": "Au sens de ce niveau, le geste juste :",
+          "options": [
+            "Réattaquer : la persévérance finit toujours par payer",
+            "Ne pas réattaquer : l'encouragement répété est devenu une pression, et l'élan, s'il existe, appartient à «p» ; la porte est connue, ouverte, éclairée, et la meilleure chose à faire est de ne plus rien faire, en accueillant ce qui viendra, guitare ou pas",
+            "Acheter la guitare pour forcer le destin",
+            "Exiger une réponse définitive ce soir"
+          ],
+          "bonneReponse": 1,
+          "feedback": "C'est le piège des ports généreux : à force de tenir la porte, on finit par tirer les gens à travers. Le \"oui, oui, un jour\" qui s'éteint est un signal limpide : l'élan n'est pas mûr, ou il n'est pas à lui, ou pas maintenant, et les 3 réponses se respectent. Savoir ne plus encourager est le dernier raffinement du rôle : la base la plus sécure du monde est celle qui sait aussi se taire."
+        },
+        {
+          "id": "ATT.10.S4.E4",
+          "type": "qcm",
+          "contexte": "Ton ami proche traverse une mauvaise passe et t'appelle, en vrac, un dimanche soir. Avant le programme, tu aurais enchaîné les conseils.",
+          "question": "Avec l'alphabet de la dimension, ta version d'aujourd'hui ?",
+          "options": [
+            "La liste des 5 choses qu'il devrait faire dès lundi",
+            "La preuve d'impact d'abord (\"ça me touche que tu m'appelles, ça a l'air lourd\"), l'aiguillage (\"tu veux mon avis, ou juste vider ton sac ?\"), et l'espace joignable en raccrochant (\"je suis là cette semaine, à n'importe quelle heure\")",
+            "\"Tu ne devrais pas te mettre dans des états pareils\"",
+            "Changer de sujet pour lui changer les idées"
+          ],
+          "bonneReponse": 1,
+          "feedback": "3 gestes, tous appris pour ton couple, tous parfaitement à leur place un dimanche soir au téléphone. C'est le rayonnement en direct : la même personne, les mêmes outils, un ami qui raccroche moins seul. Et remarque ce que tu n'as pas fait : le réparer. Tu n'es le thérapeute de personne ; tu es devenu un bon port, et ça change déjà tout."
+        },
+        {
+          "id": "ATT.10.S4.E5",
+          "type": "qcm_multi",
+          "question": "Qu'est-ce qui distingue une base d'un moteur (2 réponses) ?",
+          "options": [
+            "La base rend possible, le moteur prescrit : l'élan reste la propriété de «p»",
+            "La base est indifférente aux élans de «p»",
+            "La base sait aussi se taire : proposer une fois avec légèreté, puis laisser l'élan mûrir ou pas, sans relance",
+            "Le moteur est toujours préférable : il fait avancer plus vite"
+          ],
+          "bonnesReponses": [0, 2],
+          "feedback": "b confond le tact et le désintérêt (le port du niveau est chaleureux, curieux, présent), et d oublie une loi simple : on ne fait pas naviguer un bateau en le poussant depuis le quai, on le fait naviguer en étant un port qui donne envie de revenir. La patience du port est une forme d'amour que peu de gens savent donner : toi, maintenant, si."
+        }
+      ],
+      "memo": {
+        "id": "ATT.10.F4",
+        "texte": "Encourager n'est jamais pousser : une base rend les départs possibles, elle ne les organise pas, et elle sait se taire. Et la sécurité rayonne : preuve d'impact, espace joignable, vas-y sans condition fonctionnent avec tous ceux que tu aimes."
+      },
+      "action": {
+        "declencheur": "aujourd'hui, une relation hors couple (un parent, un ami, un collègue).",
+        "action": "offre un geste de l'alphabet à quelqu'un d'autre que «p» : la preuve d'impact avant le conseil, ou l'aiguillage (\"mon avis, ou juste une oreille ?\"), ou l'espace joignable. Observe l'effet : c'est ta sécurité qui rayonne, en direct.",
+        "variante": "demandez-vous mutuellement, avec le sourire : \"sur quel élan est-ce que je pousse un peu trop, en ce moment ?\". La réponse pique 5 secondes et vaut de l'or : c'est le seul piège du rôle qu'on ne voit jamais soi-même."
+      },
+      "aDemain": "Demain, la dernière session du programme : votre charte, une page qui rassemble 10 niveaux, et le large qui vous attend."
+    },
+    {
+      "numero": 5,
+      "titre": "votre charte, et le large",
+      "rappels": [
+        {
+          "id": "ATT.10.S5.R1",
+          "type": "qcm",
+          "question": "Tu encourages «p» vers un élan depuis des semaines, les \"oui, oui, un jour\" s'éteignent. Le geste juste :",
+          "options": [
+            "Insister davantage, annonce à l'appui",
+            "Ne plus rien faire : la porte est connue et ouverte, l'élan appartient à «p», et la base la plus sécure sait aussi se taire",
+            "Acheter le matériel pour forcer le destin",
+            "Poser un ultimatum"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.10.S5.R2",
+          "type": "vrai_faux",
+          "affirmation": "Les gestes de la dimension (preuve d'impact, espace joignable, vas-y) ne fonctionnent qu'en couple.",
+          "bonneReponse": false,
+          "feedback": "La sécurité rayonne : le même alphabet écrit avec un parent, un ami, un collègue. Tu n'es le thérapeute de personne : tu es devenu un bon port, partout."
+        }
+      ],
+      "fiche": {
+        "titre": "votre charte, et le large",
+        "resume": "Une vérité d'expérience pour lancer la dernière session : **les couples n'oublient pas ce qu'ils ont appris, ils oublient de s'en servir**. Dans 6 mois, sans support, il restera 3 gestes choisis au hasard par la mémoire. La charte existe contre ça : une page, qui rassemble vos mots, vos gestes et vos rendez-vous. La méthode en 3 temps : **la moisson** (le geste élu, les mémos et la carte relus), **le tri** (une dizaine d'éléments maximum, critère \"est-ce qu'on s'en est vraiment servi ?\"), **la mise en mots** dans la langue du couple. Le format : un titre à vous, puis 3 rubriques, nos mots, nos gestes, nos rendez-vous. Et puis c'est tout, et c'est immense : le large vous attend. Vous avez un port, désormais : naviguez.",
+        "contenu": "Dernière session, et une vérité d'expérience pour la lancer : les couples n'oublient pas ce qu'ils ont appris, ils oublient de s'en servir. Dix niveaux, des dizaines de gestes, et dans 6 mois, sans support, il en restera 3, choisis au hasard par la mémoire. La charte existe contre ça : une page, une seule, qui rassemble vos mots, vos gestes et vos rendez-vous, affichable, relisible, vivante. Une page tient mieux que tous les souvenirs.\n\nLa méthode, en 3 temps. D'abord la moisson : votre geste élu (celui de ta prédiction, il ouvre la charte de droit), puis la relecture rapide des mémos de la dimension et de votre carte à 8 lignes, chacun notant ses indispensables. Ensuite le tri, et c'est la règle d'or : une dizaine d'éléments maximum. Une charte de 30 lignes est un règlement, personne ne relit un règlement ; une charte de 10 lignes est un serment de poche. Chaque élément gagne sa place en répondant à une question : \"est-ce qu'on s'en est vraiment servi ?\". Enfin la mise en mots, avec vos formulations à vous : \"le pas de côté\" peut s'appeler chez vous \"changer de danse\", votre phrase d'armistice est déjà la vôtre. Une charte se rédige dans la langue du couple, pas dans celle du programme.\n\nLe format qui marche : un titre à vous, puis 3 rubriques. Nos mots (le vocabulaire qui traduit : l'alarme, les dessous, l'accent, batterie ou lien). Nos gestes (les réflexes : le pas maintenant daté, l'heure de retour, le vas-y complet, votre armistice). Nos rendez-vous (ce qui est calé : la minute hebdomadaire, la conversation des dessous à la demande, le point de situation en période de charge). Si vous avez suivi la dimension Communication, votre charte du langage partagé a désormais une sœur : elles s'affichent bien côte à côte.\n\nEt puis c'est tout, et c'est immense : le quiz t'attend, l'écran d'après aussi. Le large, surtout. Vous avez un port, désormais : naviguez."
+      },
+      "exercices": [
+        {
+          "id": "ATT.10.S5.E1",
+          "type": "qcm",
+          "question": "La fonction exacte de la charte :",
+          "options": [
+            "Prouver qu'on a fini le programme",
+            "Lutter contre le vrai ennemi de fin de parcours : on n'oublie pas ce qu'on a appris, on oublie de s'en servir ; une page relisible transforme l'appris en installé",
+            "Remplacer les conversations",
+            "Faire joli sur le frigo"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Et note qu'elle peut très bien finir sur le frigo, c'est même recommandé : une charte visible travaille toute seule. Ce qui compte est ailleurs : dans 6 mois, un soir de friction, une ligne de cette page vous reviendra au bon moment. C'est tout ce qu'on lui demande, et c'est énorme."
+        },
+        {
+          "id": "ATT.10.S5.E2",
+          "type": "qcm",
+          "question": "La règle d'or du tri :",
+          "options": [
+            "Tout mettre : 10 niveaux méritent 40 lignes",
+            "Une dizaine d'éléments maximum, chacun validé par une question : \"est-ce qu'on s'en est vraiment servi ?\"",
+            "Ne garder que les gestes du niveau 10",
+            "Laisser l'app choisir à votre place"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Le critère \"vraiment servi\" est la meilleure protection de la charte : il élimine les bonnes intentions théoriques et ne garde que le vécu. Une charte de survivants, pas de souvenirs : c'est elle qu'on relit, parce que chaque ligne a déjà prouvé qu'elle marche chez vous."
+        },
+        {
+          "id": "ATT.10.S5.E3",
+          "type": "remise_en_ordre",
+          "consigne": "Remets la construction de la charte dans l'ordre.",
+          "items": [
+            "La mise en mots : chaque élément reformulé dans la langue du couple",
+            "La moisson : le geste élu, les mémos relus, la carte à 8 lignes, chacun note ses indispensables",
+            "L'affichage : la page posée quelque part où elle vivra",
+            "Le tri : une dizaine d'éléments maximum, validés par \"est-ce qu'on s'en est vraiment servi ?\""
+          ],
+          "ordreCorrect": [1, 3, 0, 2],
+          "feedback": "Remarque la place de la mise en mots : après le tri, jamais avant. On ne peaufine pas 30 formulations pour en jeter 20 : on choisit d'abord les survivants, on les habille ensuite. Et l'affichage n'est pas un détail : une charte rangée dans un tiroir est une charte à moitié écrite."
+        },
+        {
+          "id": "ATT.10.S5.E4",
+          "type": "qcm",
+          "contexte": "Dimanche matin, café, vous écrivez la charte. Sur \"nos rendez-vous\", désaccord souriant : tu veux caler la conversation des dessous chaque semaine, «p» la préfère à la demande (\"sinon ça fait contrôle technique\").",
+          "question": "Au sens du programme entier, l'issue juste ?",
+          "options": [
+            "Imposer ta version : c'est toi qui as suivi les niveaux le plus sérieusement",
+            "La charte tranche dans la langue du couple : vous écrivez votre compromis réel (\"à la demande, et jamais plus de 3 semaines sans\"), parce qu'une ligne qui ressemble aux 2 sera suivie, et qu'une ligne imposée sera de la déco",
+            "Renoncer à la rubrique",
+            "Écrire les 2 versions et laisser le flou décider"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Tu viens de faire vivre la charte avant même de l'afficher : un désaccord accueilli, 2 dessous entendus (\"j'ai besoin de régularité\" contre \"j'ai besoin que ça reste vivant\"), un compromis formulé à votre façon. C'est exactement la différence entre suivre un programme et posséder ses outils. Vous y êtes."
+        },
+        {
+          "id": "ATT.10.S5.E5",
+          "type": "qcm_multi",
+          "question": "Que devient la dimension après l'écran de fin (2 réponses) ?",
+          "options": [
+            "Elle s'archive : tout est acquis pour toujours",
+            "Elle vit dans 3 supports : la charte affichée, la minute hebdomadaire au carnet, et la carte du couple qui reste consultable",
+            "Elle disparaît si on ne refait pas le quiz chaque mois",
+            "Elle continue en pratique libre : les gestes s'entretiennent en servant, l'accent ressortira certains soirs de fatigue, et c'est prévu"
+          ],
+          "bonnesReponses": [1, 3],
+          "feedback": "a et c sont les 2 erreurs symétriques : le diplôme éternel et l'examen permanent. La vérité est un jardin, tu le sais depuis le niveau 8 : des rendez-vous sobres, des outils qui servent, de l'indulgence les soirs d'accent. Vous avez tout ce qu'il faut, et le port ne ferme jamais."
+        }
+      ],
+      "memo": {
+        "id": "ATT.10.F5",
+        "texte": "La charte : une page, une dizaine d'éléments qui ont vraiment servi, dans la langue du couple (nos mots, nos gestes, nos rendez-vous), affichée. Les couples n'oublient pas ce qu'ils apprennent : ils oublient de s'en servir, et la charte est l'antidote."
+      },
+      "action": {
+        "declencheur": "cette semaine, un moment calme de 30 minutes à 2 (ou en solo, version ci-dessous).",
+        "action": "écrivez votre charte, en 3 temps : la moisson (le geste élu de ta prédiction en tête, les mémos et la carte relus, chacun ses indispensables), le tri (une dizaine maximum, critère \"vraiment servi\"), la mise en mots à votre façon, sous 3 rubriques : nos mots, nos gestes, nos rendez-vous. Puis affichez-la : frigo, entrée, fond d'écran partagé. Elle est à vous.",
+        "rappelStockage": {
+          "exerciceId": "ATT.9.S5.PRED",
+          "etiquette": "Le geste du programme que vous aviez prédit",
+          "repli": "Le geste du programme qui vous reste le plus : il ouvre votre charte."
+        },
+        "varianteLabel": "Variante solo",
+        "variante": "la charte personnelle vaut pleinement : tes mots, tes gestes, tes rendez-vous avec toi-même (la minute hebdomadaire, ta mise à jour, ton frein). Un seul danseur suffit, c'était vrai au niveau 4, c'est vrai jusqu'au bout : ta charte t'appartient, et elle rayonnera d'elle-même."
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "ATT.10.Q1",
+        "type": "qcm",
+        "question": "Le double rôle d'un lien d'attachement :",
+        "options": [
+          "Aimer et durer",
+          "Le havre où l'on revient, la base d'où l'on part explorer",
+          "Surveiller et rassurer",
+          "Fusionner et protéger"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.10.Q2",
+        "type": "qcm",
+        "question": "Le paradoxe de la dépendance :",
+        "options": [
+          "Dépendre rend passif et fragile",
+          "Plus on peut dépendre sereinement de quelqu'un, plus on devient autonome et audacieux",
+          "L'autonomie exige de n'avoir besoin de personne",
+          "La dépendance est toujours excessive"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.10.Q3",
+        "type": "qcm",
+        "question": "L'élan de «p» (passion, projet, cercle d'amis) parle d'abord :",
+        "options": [
+          "D'un manque dans le couple",
+          "De sa vitalité : un désir de large n'est pas un désir d'ailleurs",
+          "D'un éloignement programmé",
+          "D'une vengeance"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.10.Q4",
+        "type": "qcm",
+        "question": "Le vas-y complet :",
+        "options": [
+          "\"Vas-y si tu penses que c'est le moment\"",
+          "L'accueil franc, une vraie question sur l'élan, et ton besoin nommé à part, jamais en condition",
+          "Un \"génial\" du bout des lèvres",
+          "L'accord contre un service"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.10.Q5",
+        "type": "qcm",
+        "question": "La différence entre s'intéresser et contrôler :",
+        "options": [
+          "Le nombre de mots",
+          "La direction : le récit (\"raconte\") contre les comptes (\"où, avec qui, jusqu'à quand\")",
+          "Aucune",
+          "L'heure de la question"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.10.Q6",
+        "type": "vrai_faux",
+        "affirmation": "Encourager fort et souvent un élan que «p» laisse s'éteindre finit par le faire naître.",
+        "bonneReponse": false
+      },
+      {
+        "id": "ATT.10.Q7",
+        "type": "qcm",
+        "question": "La sécurité construite dans le couple :",
+        "options": [
+          "Reste dans le couple",
+          "Rayonne : les mêmes gestes (preuve d'impact, espace joignable, vas-y) fonctionnent avec les proches, les amis, les collègues",
+          "Rend dépendant des autres",
+          "S'use quand on la partage"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.10.Q8",
+        "type": "qcm",
+        "question": "La charte de l'attachement :",
+        "options": [
+          "Un règlement de 30 lignes exhaustif",
+          "Une page, une dizaine d'éléments qui ont vraiment servi, dans la langue du couple, affichée",
+          "Un document juridique",
+          "Un résumé théorique du programme"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.10.Q9",
+        "type": "qcm",
+        "question": "Ton portrait d'attachement, découvert au tout début du chemin, était :",
+        "options": [
+          "Un tampon : une étiquette définitive sur ta personne",
+          "Une loupe : un outil pour te lire, jamais un verdict, et ta position a bougé, tu en es la preuve",
+          "Un diagnostic médical",
+          "Une excuse toute prête"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.10.Q10",
+        "type": "qcm",
+        "question": "Sous tous ses signaux, ton système d'attachement pose depuis toujours une seule question :",
+        "options": [
+          "\"Qui a raison ?\"",
+          "\"Es-tu là pour moi ?\", et vous savez désormais y répondre, dans les 2 sens",
+          "\"Quand partons-nous en vacances ?\"",
+          "\"Pourquoi moi ?\""
+        ],
+        "bonneReponse": 1
+      }
+    ],
+    "messageValidation": "Niveau 10 validé. Regarde le chemin : tu es ⟨partie|parti⟩ d'un portrait et d'une question, et tu arrives avec un port. Tu sais lire ton système et celui de «p», faire caler un cycle, tisser la sécurité au quotidien, traverser les tempêtes et les épreuves, mener la conversation qui rapproche, réécrire ton récit, et maintenant donner ce que tu as construit. Votre charte est écrite, le large vous attend. Une dernière chose t'attend juste après : elle se fête.",
+    "messageEchec": "Pas encore, et quel dommage ce serait de s'arrêter si près du port. Ce dernier niveau tient en une idée (le havre et la base) et une page (votre charte) : tes 5 fiches mémo les gardent au chaud. Relis-les tranquillement, puis reviens : les questions t'attendront dans un ordre différent, et l'écran d'après vaut le détour."
+  },
+  "sources": [
+    "La base sécure et le double rôle du personnage d'attachement (havre de sécurité et base d'exploration) : John Bowlby (le concept de secure base), Mary Ainsworth (l'exploration depuis la base dans la situation étrange)",
+    "Le paradoxe de la dépendance (accepter la dépendance rend plus autonome, plus audacieux et plus entreprenant) et le soutien de base sécure dans le couple adulte (soutenir les buts et explorations du ou de la partenaire sans intrusion) : Brooke Feeney (travaux sur le dependency paradox et le secure base support)",
+    "Le couple adulte comme relation d'attachement à part entière : Cindy Hazan et Phillip Shaver",
+    "La distinction entre soutien à l'exploration et contrôle (l'intrusion qui mine l'autonomie) : Brooke Feeney et collaborateurs, littérature sur le soutien à l'autonomie",
+    "Le rayonnement de la sécurité au-delà de la relation (la sécurité d'attachement associée à de meilleures relations sociales et à plus de disponibilité pour autrui) : Mario Mikulincer et Phillip Shaver (travaux sur la sécurité comme ressource)",
+    "La consolidation par support externe (l'écrit et l'affichage au service de l'installation des acquis) : principe général des sciences de l'apprentissage, formulé qualitativement",
+    "La frontière annoncée sur les réponses aux bonnes nouvelles (capitalisation) : Shelly Gable et collaborateurs, réservée à la dimension Confiance et soutien"
+  ],
+  "special": {
+    "type": "fin_dimension",
+    "sousTitre": "10 niveaux, 60 sessions, et un port qui n'existait pas il y a quelques semaines.",
+    "dimensionTitre": "Attachement et sécurité",
+    "titreDiplome": "⟨Experte|Expert⟩ en attachement et sécurité",
+    "statsDiplome": "60 sessions · 10 quiz validés · 1 port d'attache",
+    "pont": {
+      "texte": "Ton port est construit, et un port sert d'abord aux départs. Le voyage continue, et tout ce que tu viens d'apprendre va servir dès la première session de la suite.",
+      "derniereLigne": "Votre charte de l'attachement rejoint votre charte du couple : chaque dimension terminée y ajoute sa page."
+    }
+  }
+}
