@@ -1,0 +1,741 @@
+{
+  "id": "ATT.5",
+  "dimension": "attachement_securite",
+  "niveau": 5,
+  "titre": "créer la sécurité",
+  "phase": "pratiquer",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "les 3 réponses à la question unique",
+      "rappels": [
+        {
+          "id": "ATT.5.S1.R1",
+          "type": "qcm",
+          "question": "Dans un couple pris dans un cycle négatif, le véritable adversaire est :",
+          "options": [
+            "La personne qui poursuit",
+            "La personne qui se retire",
+            "Le cycle lui-même, cette boucle qui se nourrit des 2 alarmes",
+            "Le calendrier"
+          ],
+          "bonneReponse": 2,
+          "feedback": "et aujourd'hui commence le travail qui l'affame pour de bon : lui couper les vivres au quotidien."
+        },
+        {
+          "id": "ATT.5.S1.R2",
+          "type": "qcm",
+          "question": "Le carburant exact du cycle, c'est :",
+          "options": [
+            "Les sujets d'argent",
+            "Le fait que chacun ne voit que la surface de l'autre : un mur au lieu d'une peur, une attaque au lieu d'une peur",
+            "Le manque de temps",
+            "La différence d'âge"
+          ],
+          "bonneReponse": 1,
+          "feedback": "garde cette mécanique en tête : les 3 gestes de ce niveau sont précisément ce qui rend les surfaces inutiles."
+        },
+        {
+          "id": "ATT.5.S1.R3",
+          "type": "vrai_faux",
+          "affirmation": "Pour arrêter un cycle, il faut obligatoirement que les 2 personnes changent de pas en même temps.",
+          "bonneReponse": false,
+          "feedback": "il faut être 2 pour que le cycle tourne, un seul suffit pour qu'il cale. Ce niveau repose sur la même asymétrie : ta moitié du tissu suffit à changer le climat."
+        },
+        {
+          "id": "ATT.5.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Vérification de ta prédiction",
+          "rappelStockage": {
+            "exerciceId": "ATT.4.S5.PRED",
+            "etiquette": "Ta prédiction du niveau 4",
+            "repli": "Repense au pari que tu avais fait en fin de niveau 4 sur ta prochaine sortie de cycle."
+          },
+          "question": "Alors, au premier vrai démarrage : jusqu'où es-tu ⟨allée|allé⟩ ?",
+          "options": [
+            "Jusqu'à mon pari, voire plus loin : repéré, nommé, ou même le pas de côté",
+            "Moins loin que prévu : la danse est partie plus vite que moi",
+            "Le cycle n'a pas démarré cette semaine, ou je n'ai rien vu"
+          ],
+          "feedbacksParOption": [
+            "tu viens de vivre ce que Sue Johnson appelle le tournant : le moment où le couple devient plus rapide que sa machine. Ce niveau va rendre ces victoires moins nécessaires : un cycle bien nourri de sécurité démarre de moins en moins.",
+            "c'est la norme absolue des premières semaines : la machine a des années d'entraînement, toi quelques jours. L'après-coup compte déjà (tu le sais), et ce niveau attaque le problème par l'autre bout : rendre les démarrages plus rares.",
+            "une semaine sans démarrage est peut-être déjà une victoire du niveau 4, ou une semaine calme. Dans les 2 cas, parfait : ce niveau travaille précisément le temps calme, là où la sécurité se construit."
+          ],
+          "stocke": true
+        }
+      ],
+      "fiche": {
+        "titre": "les 3 réponses à la question unique",
+        "resume": "Promesse tenue : arrêter le cycle est une victoire, l'empêcher de démarrer en est une plus grande. Depuis le niveau 2, tu sais que ton système pose sans relâche une question unique. Elle attend exactement **3 réponses**, et le clin d'œil est magnifique : en anglais, leurs initiales forment la question elle-même. **A.R.E. : \"are you there for me ?\"**. **Accessibilité** : peux-tu être atteint quand j'en ai besoin ? **Réactivité** : ce que je vis a-t-il un impact sur toi ? **Engagement** : est-ce que je compte, suis-je une priorité que l'on peut percevoir ? Et voici l'idée qui change la semaine : on imagine la sécurité bâtie dans de grandes conversations. Elle se tisse ailleurs : **dans des réponses de 10 secondes, des dizaines de fois par jour**. Chaque micro-réponse dit oui à la question unique, et une alarme qui entend oui plusieurs fois par jour sonne de moins en moins fort : **le cycle du niveau 4 meurt de faim avant d'avoir démarré**.",
+        "contenu": "Promesse tenue : arrêter le cycle est une victoire, l'empêcher de démarrer en est une plus grande, et tu vas découvrir les 3 gestes qui construisent cette sécurité au quotidien, l'accessibilité, la réactivité, l'engagement, si simples qu'ils tiennent en une question, es-tu là pour moi, et si puissants que Sue Johnson en a fait le cœur de sa méthode.\n\nDepuis le niveau 2, tu sais que ton système pose sans relâche une question unique. Johnson a découvert que cette question attend exactement **3 réponses**, et le clin d'œil est magnifique : en anglais, leurs initiales forment la question elle-même. **A.R.E. : \"are you there for me ?\"**.\n\n**Accessibilité** : peux-tu être atteint quand j'en ai besoin ? **Réactivité** : ce que je vis a-t-il un impact sur toi ? **Engagement** : est-ce que je compte, suis-je une priorité que l'on peut percevoir ?\n\nEt voici l'idée qui change la semaine : on imagine la sécurité bâtie dans de grandes conversations, des déclarations, des mises au point. Elle se tisse ailleurs : **dans des réponses de 10 secondes, des dizaines de fois par jour**. Un \"je t'écoute\" au bon moment. Un \"là je suis sous l'eau, à 20h je suis à toi\". Un téléphone retourné quand «p» commence une phrase. Chaque micro-réponse dit oui à la question unique, et **une alarme qui entend oui plusieurs fois par jour sonne de moins en moins fort, de moins en moins souvent**. Le cycle du niveau 4 meurt de faim avant d'avoir démarré.\n\nCette semaine : un pilier par session, leurs pièges, puis le tissu complet.",
+        "source": "Source : Sue Johnson (Serre-moi fort, le modèle A.R.E.)."
+      },
+      "exercices": [
+        {
+          "id": "ATT.5.S1.E1",
+          "type": "qcm",
+          "question": "Les 3 piliers de la sécurité selon Sue Johnson :",
+          "options": [
+            "L'amour, la confiance, le respect",
+            "L'accessibilité, la réactivité, l'engagement",
+            "La patience, le silence, le compromis",
+            "L'humour, les cadeaux, les voyages"
+          ],
+          "bonneReponse": 1,
+          "feedback": "et retiens le clin d'œil : leurs initiales anglaises forment A.R.E., la question même qu'elles viennent apaiser. 3 réponses pour une seule question : celle que ton alarme et celle de «p» posent depuis le premier jour."
+        },
+        {
+          "id": "ATT.5.S1.E2",
+          "type": "vrai_faux",
+          "affirmation": "La sécurité d'un couple se construit principalement dans les grandes conversations de fond.",
+          "bonneReponse": false,
+          "feedback": "elle se tisse dans des réponses de quelques secondes, répétées chaque jour. Les grandes conversations comptent, mais elles reposent sur ce tissu : sans lui, elles se transforment d'ailleurs souvent en cycle."
+        },
+        {
+          "id": "ATT.5.S1.E3",
+          "type": "association",
+          "consigne": "Associe chaque geste de 10 secondes au pilier qu'il nourrit.",
+          "gauche": [
+            "Répondre \"là je suis sous l'eau, mais à 20h je suis tout à toi\"",
+            "Poser sa fourchette et dire \"attends, redis-moi ça, ça a l'air important\"",
+            "Envoyer en pleine journée \"j'ai pensé à ta présentation, tu vas assurer\""
+          ],
+          "droite": [
+            "La réactivité : le signal de «p» vient d'avoir un impact visible",
+            "L'engagement : «p» compte, même à distance, et ça se voit",
+            "L'accessibilité : la porte n'est pas ouverte maintenant, mais la sonnette fonctionne et l'heure est donnée"
+          ],
+          "paires": [[0, 2], [1, 0], [2, 1]],
+          "feedback": "3 gestes, moins de 30 secondes au total, et les 3 réponses à la question unique viennent d'être données dans la même journée. C'est exactement ça, le tissu : rien de spectaculaire, tout de régulier."
+        },
+        {
+          "id": "ATT.5.S1.E4",
+          "type": "qcm",
+          "contexte": "Milieu d'après-midi, «p» t'envoie un message anodin : \"grosse journée, vivement ce soir\". Tu es en pleine tâche.",
+          "question": "Au sens de ce niveau, que vaut ta réponse dans les minutes qui viennent ?",
+          "options": [
+            "Rien : c'est un message banal, sans enjeu",
+            "Beaucoup : c'est un petit signal vers le lien, et une réponse courte (\"courage, à ce soir, je nous prépare un vrai dîner\") dit oui à la question unique en 10 secondes",
+            "Il faut appeler immédiatement pendant 20 minutes",
+            "Mieux vaut attendre ce soir pour répondre en personne, longuement"
+          ],
+          "bonneReponse": 1,
+          "feedback": "note le piège des options c et d : elles confondent répondre et répondre en grand. Le système d'alarme ne demande pas du grandiose, il demande un accusé de réception du lien. 10 secondes maintenant valent mieux que 20 minutes plus tard, tu verras pourquoi en session 3."
+        },
+        {
+          "id": "ATT.5.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Des 3 piliers, lequel te coûte le plus, honnêtement ?",
+          "options": [
+            "L'accessibilité : être joignable quand je suis ⟨prise|pris⟩ ailleurs, à plat ou contrarié dans mon coin",
+            "La réactivité : montrer que ça me touche, laisser les signaux de «p» avoir un impact visible sur moi",
+            "L'engagement : donner une priorité perceptible, être vraiment là quand je suis là",
+            "Je ne sais pas encore : j'ai besoin de la semaine pour le découvrir"
+          ],
+          "feedbacksParOption": [
+            "l'accessibilité est le pilier qui tombe en premier sous stress, et le plus souvent chez les systèmes qui coupent. Bonne nouvelle : la session 2 va te montrer qu'être joignable ne veut pas dire être disponible, et ça change tout.",
+            "montrer l'impact demande d'entrouvrir sa surface, et tu sais depuis le niveau 4 combien elle protège. La session 3 t'offrira une version de la réactivité qui ne demande pas de tout ouvrir : juste d'accuser réception.",
+            "l'engagement est le pilier le plus attaqué par nos vies : écrans, charge, fatigue. La session 4 propose une bascule libératrice : viser des minutes complètes plutôt que des heures partielles.",
+            "réponse honnête, et la semaine est faite pour ça. Reviens ajuster après la session 4 : les 3 pièges auront défilé, le tien se sera probablement reconnu."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "ATT.5.F1",
+        "texte": "La question unique attend 3 réponses : accessibilité (peux-tu être atteint), réactivité (ai-je un impact sur toi), engagement (est-ce que je compte). Elles se donnent en gestes de 10 secondes, des dizaines de fois par jour : c'est ce tissu qui affame le cycle."
+      },
+      "action": {
+        "declencheur": "le prochain petit signal de «p» vers le lien, aujourd'hui (un message anodin, une phrase lancée, un regard qui cherche).",
+        "action": "offre une réponse de 10 secondes qui dit oui à la question unique : un accusé de réception du lien, avec tes mots. Puis note intérieurement : \"une maille de plus au tissu\".",
+        "variante": "ce soir, racontez-vous le modèle A.R.E. et jouez à retrouver ensemble, dans votre journée d'aujourd'hui, un geste de chacun des 3 piliers, donné ou reçu. 5 minutes, et vous saurez à quoi ressemble votre tissu actuel."
+      },
+      "aDemain": "Demain, le premier pilier et son malentendu : pourquoi \"pas maintenant\" peut être l'une des phrases les plus sécurisantes de ton vocabulaire."
+    },
+    {
+      "numero": 2,
+      "titre": "une porte avec une sonnette",
+      "rappels": [
+        {
+          "id": "ATT.5.S2.R1",
+          "type": "qcm",
+          "question": "La sécurité d'attachement se construit surtout :",
+          "options": [
+            "Dans les grandes conversations de fond",
+            "Dans des réponses de quelques secondes, répétées au quotidien",
+            "Pendant les vacances",
+            "Au début de la relation, puis c'est figé"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.5.S2.R2",
+          "type": "vrai_faux",
+          "affirmation": "Répondre à un petit signal de «p» par un message court vaut moins qu'attendre le soir pour une vraie conversation.",
+          "bonneReponse": false,
+          "feedback": "l'alarme demande un accusé de réception, pas du grandiose. Le court et maintenant bat le long et plus tard."
+        }
+      ],
+      "fiche": {
+        "titre": "une porte avec une sonnette",
+        "resume": "Premier pilier : **l'accessibilité**. Le grand malentendu à dissoudre : **accessible ne veut pas dire disponible**. Personne ne peut être disponible en permanence, et le promettre fabrique des dettes impossibles. Ce que le système de «p» a besoin de savoir, c'est autre chose : **que la porte a une sonnette qui fonctionne**. D'où l'idée contre-intuitive du jour : **\"pas maintenant\" peut être un geste de sécurité complet**, à une condition, qu'il vienne avec un rendez-vous. \"Là je ne peux pas, mais à 20h je suis tout à toi\" répond oui à la question unique. Compare avec ses cousins toxiques : le \"hmm\" des écrans, le \"on verra\" sans heure, le silence. **La différence ne tient pas à la disponibilité, elle tient à la netteté de la réponse.** Et plus ta période est chargée, plus tes rendez-vous doivent être nets : **c'est précisément quand tu es le moins disponible que ta sonnette doit être la plus visible**.",
+        "contenu": "Premier pilier : **l'accessibilité**. Peux-tu être atteint quand j'en ai besoin ? Et d'abord, le grand malentendu à dissoudre : **accessible ne veut pas dire disponible**. Personne ne peut être disponible en permanence, et le promettre fabrique des dettes impossibles. Ce que le système de «p» a besoin de savoir, c'est autre chose : **que la porte a une sonnette qui fonctionne**. Qu'on peut te joindre, te toucher, t'atteindre, même quand tu es ⟨occupée|occupé⟩, même quand tu es à plat.\n\nD'où l'idée contre-intuitive du jour : **\"pas maintenant\" peut être un geste de sécurité complet**, à une condition, qu'il vienne avec un rendez-vous. \"Là je ne peux pas, mais à 20h je suis tout à toi\" répond oui à la question unique : oui, tu m'atteins, voici l'heure. Compare avec ses cousins toxiques : le \"hmm\" des écrans (le corps est là, la sonnette est débranchée), le \"on verra\" sans heure (la porte devient un mur flou), le silence (plus de porte du tout). **La différence ne tient pas à la disponibilité, elle tient à la netteté de la réponse.**\n\nDernier point, que tu connais déjà par le niveau 2 : **l'accessibilité est le premier pilier qui tombe sous stress**, surtout chez les systèmes qui coupent. Le savoir permet de le compenser à peu de frais : plus ta période est chargée, plus tes rendez-vous doivent être nets. **C'est précisément quand tu es le moins disponible que ta sonnette doit être la plus visible.**",
+        "source": "Source : Sue Johnson (Serre-moi fort, l'accessibilité)."
+      },
+      "exercices": [
+        {
+          "id": "ATT.5.S2.E1",
+          "type": "qcm",
+          "question": "L'accessibilité, au sens de ce niveau, c'est :",
+          "options": [
+            "Être disponible en permanence, quoi qu'il arrive",
+            "Pouvoir être atteint : la porte n'est pas toujours ouverte, mais la sonnette fonctionne",
+            "Répondre dans la seconde à tous les messages",
+            "Ne jamais avoir besoin de solitude"
+          ],
+          "bonneReponse": 1,
+          "feedback": "la nuance libère tout le monde : «p» n'a pas besoin de ta disponibilité infinie, «p» a besoin de savoir que le lien peut t'atteindre. Une sonnette qui marche vaut mieux qu'une porte ouverte à contrecœur."
+        },
+        {
+          "id": "ATT.5.S2.E2",
+          "type": "tri",
+          "consigne": "Classe chaque réponse : \"sonnette qui fonctionne\" ou \"sonnette débranchée\".",
+          "categories": ["sonnette qui fonctionne", "sonnette débranchée"],
+          "items": [
+            {
+              "texte": "\"Là je suis sous l'eau, mais à 20h je suis tout à toi\"",
+              "categorie": 0
+            },
+            { "texte": "\"Hmm\" sans lever les yeux de l'écran", "categorie": 1 },
+            {
+              "texte": "\"Donne-moi 10 minutes pour finir ça et j'arrive vraiment\"",
+              "categorie": 0
+            },
+            { "texte": "\"On verra\", sans heure ni suite", "categorie": 1 },
+            {
+              "texte": "\"Ce soir je suis à plat : demain matin au café, promis ?\"",
+              "categorie": 0
+            },
+            { "texte": "Le silence, en espérant que ça passe", "categorie": 1 }
+          ],
+          "feedback": "regarde la 5 : elle dit non pour ce soir et elle reste un geste de sécurité complet, parce qu'elle est nette et datée. La netteté est le vrai critère : un non précis nourrit plus le lien qu'un oui flou."
+        },
+        {
+          "id": "ATT.5.S2.E3",
+          "type": "vrai_faux",
+          "affirmation": "Dire 'pas maintenant' à «p» abîme forcément la sécurité du lien.",
+          "bonneReponse": false,
+          "feedback": "avec un rendez-vous, c'est même l'inverse : \"pas maintenant, mais à telle heure\" prouve que la demande a été entendue et que le lien a une place réservée. Ce qui abîme, ce n'est pas le délai, c'est le flou."
+        },
+        {
+          "id": "ATT.5.S2.E4",
+          "type": "qcm",
+          "contexte": "Tu rentres avec un poids : un souci de santé d'un parent, tu as besoin d'en parler. «p» est en pleine partie en ligne avec des amis, casque sur les oreilles. Tu lances \"je peux te parler ?\", et «p» répond \"ouais ouais, 2 secondes\" sans quitter l'écran, puis la partie continue.",
+          "question": "Au sens de cette session, que s'est-il passé, et à quoi aurait ressemblé la version sonnette ?",
+          "options": [
+            "Rien de grave : «p» a répondu, techniquement",
+            "La sonnette a sonné dans le vide : \"ouais ouais\" sans suite est un flou qui laisse l'alarme seule avec son poids ; la version sonnette aurait tenu en une phrase : \"je finis cette manche, 10 minutes, et je suis tout à toi, ça tient ?\"",
+            "Tu n'aurais pas dû déranger la partie",
+            "Il fallait exiger l'arrêt immédiat du jeu"
+          ],
+          "bonneReponse": 1,
+          "feedback": "note que la version sonnette ne sacrifie même pas la manche : elle donne une heure et une netteté. Et de ton côté, il existe une version sonnette de la demande : \"j'ai besoin de 15 vraies minutes ce soir, c'est important\". Tu la connais depuis le niveau 2 : c'est un signal simple, et il aide l'accessibilité de «p» à trouver sa réponse."
+        },
+        {
+          "id": "ATT.5.S2.E5",
+          "type": "qcm_multi",
+          "question": "Pourquoi les périodes chargées demandent-elles des rendez-vous plus nets, et non moins (2 réponses) ?",
+          "options": [
+            "Parce que l'accessibilité est le premier pilier qui tombe sous stress : le compenser demande de la netteté",
+            "Parce qu'il faut travailler moins, toujours",
+            "Parce que moins il y a de disponibilité réelle, plus chaque signe de joignabilité doit être visible pour que l'alarme de «p» ne conclue pas à la porte murée",
+            "Parce que les rendez-vous remplacent l'affection"
+          ],
+          "bonnesReponses": [0, 2],
+          "feedback": "c'est le paradoxe utile de la session : la sonnette compte le plus exactement quand la porte peut le moins s'ouvrir. Un \"jeudi soir, quoi qu'il arrive\" au milieu d'une semaine de folie construit plus de sécurité qu'une semaine entière de demi-présence."
+        }
+      ],
+      "memo": {
+        "id": "ATT.5.F2",
+        "texte": "Accessible ne veut pas dire disponible : ce que le lien doit savoir, c'est que ta sonnette fonctionne. \"Pas maintenant, mais à telle heure\" est un geste de sécurité complet : ce qui abîme n'est jamais le délai, c'est le flou."
+      },
+      "action": {
+        "declencheur": "la prochaine fois qu'un signal de «p» arrive au mauvais moment (tu es ⟨occupée|occupé⟩, à plat, ou ailleurs dans ta tête).",
+        "action": "remplace le \"hmm\" ou le \"on verra\" par un rendez-vous net, en une phrase : \"là je ne peux pas vraiment, mais à [heure précise] je suis tout à toi\". Et tiens l'heure : c'est elle qui transforme la phrase en preuve.",
+        "variante": "offrez-vous mutuellement le droit au \"pas maintenant daté\" : convenez que cette phrase, chez vous, est un geste d'amour et non un rejet, et qu'elle appelle un \"merci\" plutôt qu'une déception. Vous venez de débrancher un malentendu vieux comme les couples."
+      },
+      "aDemain": "Demain, le deuxième pilier, et la découverte qui désarme le plus de disputes : ce que l'alarme attend d'une réponse, ce n'est presque jamais une solution."
+    },
+    {
+      "numero": 3,
+      "titre": "répondre à l'émotion, pas au problème",
+      "rappels": [
+        {
+          "id": "ATT.5.S3.R1",
+          "type": "qcm",
+          "question": "\"Ce soir je suis à plat : demain matin au café, promis ?\" est :",
+          "options": [
+            "Un rejet déguisé",
+            "Un geste de sécurité complet : net, daté, la sonnette fonctionne",
+            "Une excuse",
+            "Un manque d'amour évident"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.5.S3.R2",
+          "type": "vrai_faux",
+          "affirmation": "Plus une période est chargée, moins il est utile de donner des rendez-vous précis.",
+          "bonneReponse": false,
+          "feedback": "c'est l'inverse : la sonnette compte le plus quand la porte peut le moins s'ouvrir. La netteté compense la rareté."
+        }
+      ],
+      "fiche": {
+        "titre": "répondre à l'émotion, pas au problème",
+        "resume": "Deuxième pilier : **la réactivité**. La découverte qui désarme le plus de soirées : **ce que l'alarme attend d'une réponse, ce n'est presque jamais une solution. C'est une preuve d'impact.** La preuve que ce que vit «p» t'atteint, te déplace, compte. \"Ça a l'air lourd, viens là\" apaise une alarme que le meilleur plan d'action du monde laisse froide, parce que le plan répond au problème et que l'alarme pose une question sur le lien. L'outil roi de ce pilier : la question **\"tu veux des solutions, ou juste que je t'écoute ?\"**. Deuxième découverte, plus contre-intuitive encore : **le système d'alarme mesure d'abord si ça répond, ensuite quoi**. Une réponse imparfaite mais présente (\"je ne sais pas quoi dire, mais je suis là\") **bat une réponse parfaite mais tardive ou absente**. Attendre d'avoir les bons mots est le piège classique des systèmes qui coupent : pendant qu'ils cherchent la réponse idéale, l'alarme d'en face n'entend que le silence.",
+        "contenu": "Deuxième pilier : **la réactivité**. Ce que je vis a-t-il un impact sur toi ? Et voici la découverte de Johnson qui désarme le plus de soirées : **ce que l'alarme attend d'une réponse, ce n'est presque jamais une solution. C'est une preuve d'impact.** La preuve que ce que vit «p» t'atteint, te déplace, compte. \"Ça a l'air lourd, viens là\" apaise une alarme que le meilleur plan d'action du monde laisse froide, parce que le plan répond au problème et que l'alarme, elle, pose une question sur le lien.\n\nSi tu as suivi la dimension Communication, tu connais déjà l'outil roi de ce pilier : la question du niveau 2, **\"tu veux des solutions, ou juste que je t'écoute ?\"**. La voici dans son vrai rôle : un instrument de réactivité pur, qui garantit que ta réponse atterrit là où la question se posait.\n\nDeuxième découverte, plus contre-intuitive encore : **le système d'alarme mesure d'abord si ça répond, ensuite quoi**. Une réponse imparfaite mais présente (\"je ne sais pas quoi dire, mais je suis là\") **bat une réponse parfaite mais tardive ou absente**. Attendre d'avoir les bons mots est le piège classique des systèmes qui coupent : pendant qu'ils cherchent la réponse idéale, l'alarme d'en face n'entend que le silence.\n\nUn mot de frontière pour finir : remarquer les petites tentatives de connexion de «p» au quotidien est un art à part entière, et la dimension Langages d'amour y consacre un niveau. Ici, on travaille **la réponse** : ce qui se passe une fois le signal reçu.",
+        "source": "Sources : Sue Johnson (Serre-moi fort, la réactivité), en écho à la dimension Communication niveau 2 pour la question d'écoute."
+      },
+      "exercices": [
+        {
+          "id": "ATT.5.S3.E1",
+          "type": "qcm",
+          "question": "Ce que l'alarme de «p» attend d'abord d'une réponse :",
+          "options": [
+            "Une solution efficace au problème",
+            "Une preuve d'impact : voir que ce que «p» vit t'atteint et compte pour toi",
+            "Une analyse objective de la situation",
+            "Un contre-exemple tiré de ta propre journée"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le plan d'action répond au problème ; l'alarme pose une question sur le lien. Les deux réponses ont leur moment, mais l'ordre est fixe : l'impact d'abord, la solution ensuite, et seulement si elle est demandée."
+        },
+        {
+          "id": "ATT.5.S3.E2",
+          "type": "tri",
+          "consigne": "«p» vient de raconter une contrariété. Classe chaque réponse : \"preuve d'impact\" ou \"réponse à côté\".",
+          "categories": ["preuve d'impact", "réponse à côté"],
+          "items": [
+            { "texte": "\"Ça a l'air vraiment lourd, viens là\"", "categorie": 0 },
+            {
+              "texte": "\"Tu sais ce que tu devrais faire ? Lui envoyer un mail dès ce soir\"",
+              "categorie": 1
+            },
+            {
+              "texte": "\"Attends, ça m'a retourné ce que tu viens de dire : redis-moi la fin\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"Bah c'est pas si grave, ça sera oublié dans une semaine\"",
+              "categorie": 1
+            },
+            {
+              "texte": "\"Je ne sais pas quoi dire, mais je suis là et je t'écoute\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"Ah moi aussi ma journée a été horrible, écoute un peu ça\"",
+              "categorie": 1
+            }
+          ],
+          "feedback": "remarque que les 3 réponses à côté ne sont pas méchantes : la solution (2), la minimisation (4) et le partage (6) veulent toutes aider. Elles répondent juste à une question qui n'était pas posée. La 5 est la plus précieuse à retenir : l'aveu d'impuissance plus la présence est une réactivité complète."
+        },
+        {
+          "id": "ATT.5.S3.E3",
+          "type": "qcm",
+          "contexte": "«p» rentre le soir, encore sous le coup d'une remarque injuste de son chef devant toute l'équipe. Le récit démarre, tendu.",
+          "question": "Quelle ouverture est la plus réactive, au sens de ce niveau ?",
+          "options": [
+            "\"Il faut que tu ailles voir les ressources humaines dès demain\"",
+            "\"Attends, je coupe ça\" (le téléphone se retourne), \"vas-y, raconte : tu veux mon avis, ou juste que je t'écoute ?\"",
+            "\"Bon, tu connais mon avis sur ton chef depuis longtemps\"",
+            "\"Les chefs sont tous pareils, oublie\""
+          ],
+          "bonneReponse": 1,
+          "feedback": "la réponse b enchaîne 3 gestes en 10 secondes : l'impact (je coupe ce qui me distrait), la place (raconte), et la question d'aiguillage. Si tu as suivi la dimension Communication, tu reconnais la question du niveau 2 : la voilà au service de l'attachement, dans son meilleur rôle. Sinon, adopte-la ce soir : c'est l'une des phrases les plus rentables du programme entier."
+        },
+        {
+          "id": "ATT.5.S3.E4",
+          "type": "vrai_faux",
+          "affirmation": "Mieux vaut ne rien répondre que de répondre imparfaitement à une émotion de «p».",
+          "bonneReponse": false,
+          "feedback": "l'alarme mesure d'abord si ça répond, ensuite quoi. Le silence en attendant les mots parfaits est lu comme une absence de réponse, c'est-à-dire comme un non. \"Je ne sais pas quoi dire, mais je suis là\" bat le silence à tous les coups."
+        },
+        {
+          "id": "ATT.5.S3.E5",
+          "type": "qcm_multi",
+          "question": "Pourquoi la réactivité est-elle si difficile pour les systèmes qui coupent (2 réponses) ?",
+          "options": [
+            "Parce que montrer l'impact demande d'entrouvrir la surface, celle-là même qui protège depuis toujours",
+            "Parce qu'ils ne ressentent rien",
+            "Parce que chercher la réponse parfaite prend du temps, et pendant ce temps l'alarme d'en face n'entend qu'un silence",
+            "Parce que la réactivité est réservée aux personnes expansives"
+          ],
+          "bonnesReponses": [0, 2],
+          "feedback": "b est faux depuis le niveau 2 (le corps reste activé sous la façade), et d confond réactivité et exubérance : un regard qui se lève, un \"viens là\" murmuré, une main posée suffisent amplement. La réactivité se joue en présence, pas en volume."
+        }
+      ],
+      "memo": {
+        "id": "ATT.5.F3",
+        "texte": "L'alarme attend une preuve d'impact, presque jamais une solution : l'impact d'abord, le plan ensuite, et seulement s'il est demandé. Et elle mesure d'abord si ça répond, ensuite quoi : l'imparfait présent bat le parfait absent."
+      },
+      "action": {
+        "declencheur": "la prochaine fois que «p» te raconte quelque chose de chargé (contrariété, fatigue, fierté aussi).",
+        "action": "donne la preuve d'impact avant toute autre chose, en une phrase avec tes mots (\"ça me fait quelque chose ce que tu me dis\", \"viens là\", \"raconte, je suis là\"). La solution attendra d'être demandée.",
+        "variante": "si l'occasion à deux ne se présente pas, entraîne le muscle sur toi-même : la prochaine émotion qui te traverse, accuse-en réception avec la même phrase intérieure (\"ok, ça me touche, c'est noté\") au lieu de la balayer. La réactivité envers soi prépare étonnamment bien celle envers «p».",
+        "varianteLabel": "Variante solo"
+      },
+      "aDemain": "Demain, le troisième pilier, et une bascule qui va te libérer du temps : pourquoi 10 minutes complètes valent plus que 2 heures partielles."
+    },
+    {
+      "numero": 4,
+      "titre": "l'attention est la monnaie du lien",
+      "rappels": [
+        {
+          "id": "ATT.5.S4.R1",
+          "type": "qcm",
+          "question": "Ce que l'alarme mesure en premier dans une réponse :",
+          "options": [
+            "La qualité de la solution proposée",
+            "Si ça répond : la présence d'abord, le contenu ensuite",
+            "Le vocabulaire employé",
+            "La longueur de la réponse"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.5.S4.R2",
+          "type": "vrai_faux",
+          "affirmation": "'Je ne sais pas quoi dire, mais je suis là' est une réponse insuffisante.",
+          "bonneReponse": false,
+          "feedback": "c'est une réactivité complète : l'impact est avoué, la présence est offerte. L'alarme n'en demande pas plus."
+        }
+      ],
+      "fiche": {
+        "titre": "l'attention est la monnaie du lien",
+        "resume": "Troisième pilier : **l'engagement**. Le mot décisif est **perceptible** : on peut aimer énormément et le rendre invisible. L'engagement, c'est **l'amour rendu observable**, et sa monnaie n'est ni le temps ni les cadeaux : **c'est l'attention**. D'où la bascule contre-intuitive de la session : **10 minutes de présence complète construisent plus de sécurité que 2 heures de présence partielle**. Beaucoup de couples croient manquer de temps ; ils manquent de **minutes complètes**, et c'est une excellente nouvelle, parce que des minutes complètes, tout le monde peut en trouver. Deuxième visage, souvent oublié : l'engagement **se montre aussi à distance** : le détail retenu, le message au bon moment, le rappel promis qui arrive à l'heure. Le garde-fou, enfin : **engagement ne veut pas dire fusion**. Garder tes territoires n'est pas un défaut d'engagement : la question de «p» n'est pas \"es-tu tout le temps là ?\", c'est \"est-ce que je compte ?\". **On peut répondre oui en allant courir.**",
+        "contenu": "Troisième pilier : **l'engagement**. Est-ce que je compte, suis-je une priorité que l'on peut percevoir ? Le mot décisif est **perceptible** : on peut aimer énormément et le rendre invisible. L'engagement, c'est **l'amour rendu observable**, et sa monnaie n'est ni le temps ni les cadeaux : **c'est l'attention**.\n\nD'où la bascule contre-intuitive de la session : **10 minutes de présence complète construisent plus de sécurité que 2 heures de présence partielle**. Le système d'alarme de «p» fait parfaitement la différence entre un corps présent et une attention présente : le téléphone posé écran contre la table, le regard qui reste, la question qui relance. À l'inverse, la présence partielle (le \"oui oui\" des écrans, l'oreille à moitié) envoie un message corrosif : tu passes après ce que je regarde. Beaucoup de couples croient manquer de temps ; ils manquent de **minutes complètes**, et c'est une excellente nouvelle, parce que des minutes complètes, tout le monde peut en trouver.\n\nDeuxième visage de l'engagement, souvent oublié : **il se montre aussi à distance**. Le message qui prouve qu'on a pensé à la présentation de «p», le rappel promis qui arrive à l'heure, le détail retenu d'une conversation d'il y a 10 jours. L'engagement à distance dit : **tu existes dans ma tête même quand tu n'es pas dans la pièce**.\n\nLe garde-fou, enfin : **engagement ne veut pas dire fusion**. Garder tes territoires (ton sport, tes amis, ton silence du matin) n'est pas un défaut d'engagement, c'est même ce qui rend ta présence choisie plutôt que subie. La question de «p» n'est pas \"es-tu tout le temps là ?\", c'est \"est-ce que je compte ?\". **On peut répondre oui en allant courir.**",
+        "source": "Source : Sue Johnson (Serre-moi fort, l'engagement)."
+      },
+      "exercices": [
+        {
+          "id": "ATT.5.S4.E1",
+          "type": "qcm",
+          "question": "L'engagement, au sens de ce niveau, c'est :",
+          "options": [
+            "Passer un maximum d'heures ensemble, quoi qu'il arrive",
+            "Une priorité perceptible : de l'attention complète, et des preuves qu'on existe dans la tête de l'autre même à distance",
+            "Renoncer à ses activités personnelles",
+            "Des grandes déclarations régulières"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le mot clé est perceptible. L'amour invisible ne nourrit aucune alarme : ce niveau ne te demande pas d'aimer plus, il te demande de rendre l'existant observable."
+        },
+        {
+          "id": "ATT.5.S4.E2",
+          "type": "association",
+          "consigne": "Associe chaque geste à ce qu'il dit au système de «p».",
+          "gauche": [
+            "Le téléphone retourné, écran contre la table, quand la conversation commence",
+            "\"J'ai pensé à ta présentation ce matin, tu vas assurer\", envoyé du bureau",
+            "Le \"oui oui\" pendant que les yeux restent sur l'écran",
+            "Se souvenir du prénom du collègue dont «p» a parlé il y a 10 jours"
+          ],
+          "droite": [
+            "\"Tu existes dans ma tête même quand tu n'es pas là\"",
+            "\"Tu passes après ce que je regarde\"",
+            "\"Ce que tu racontes mérite toute la place\"",
+            "\"Ce que tu me confies reste en moi\""
+          ],
+          "paires": [[0, 2], [1, 0], [2, 1], [3, 3]],
+          "feedback": "remarque la violence silencieuse de la 3 : personne ne la décide, tout le monde la commet, et l'alarme d'en face l'enregistre à chaque fois. La bonne nouvelle : son antidote (la 1) coûte exactement un geste."
+        },
+        {
+          "id": "ATT.5.S4.E3",
+          "type": "qcm",
+          "contexte": "Soirée à deux prévue depuis mardi. Un dossier chaud traîne au travail, et tu gardes le téléphone à portée \"au cas où\", avec un œil dessus toutes les 10 minutes.",
+          "question": "Au sens de cette session, que vaut cette soirée, et quelle serait la version engagement ?",
+          "options": [
+            "Elle vaut 2 heures de couple : le temps passé compte, point",
+            "Elle vaut moins que 30 minutes complètes : la présence partielle dit \"tu passes après\", et la version engagement tient en une phrase à 20h (\"je coupe jusqu'à 22h, si le bureau brûle ils appelleront\") plus un téléphone hors de vue",
+            "Il fallait annuler la soirée",
+            "«p» n'a qu'à comprendre, c'est le travail"
+          ],
+          "bonneReponse": 1,
+          "feedback": "note que la version engagement inclut la réalité (le dossier existe, la limite est posée à 22h) : ce n'est pas de l'héroïsme, c'est de la netteté, exactement comme la sonnette de la session 2. L'engagement n'exige pas de faire semblant que le monde n'existe pas : il exige que, pendant la fenêtre choisie, «p» passe devant."
+        },
+        {
+          "id": "ATT.5.S4.E4",
+          "type": "vrai_faux",
+          "affirmation": "Partir courir 3 fois par semaine pendant que «p» reste au salon est un signe d'engagement insuffisant.",
+          "bonneReponse": false,
+          "feedback": "l'engagement n'est pas la fusion. Tes territoires rendent ta présence choisie, et la question de «p» n'a jamais été \"es-tu tout le temps là ?\" mais \"est-ce que je compte ?\". Un \"je pense à toi en courant, garde-moi une place sur le canapé\" y répond même en baskets."
+        },
+        {
+          "id": "ATT.5.S4.E5",
+          "type": "qcm_multi",
+          "question": "Qu'est-ce qui nourrit réellement le pilier engagement (2 réponses) ?",
+          "options": [
+            "Des fenêtres d'attention complète, même courtes, où «p» passe clairement devant tout le reste",
+            "Un maximum d'heures côte à côte, écrans compris",
+            "Des preuves d'existence à distance : le détail retenu, le message qui tombe au bon moment, la promesse de rappel tenue",
+            "L'abandon de toute activité personnelle"
+          ],
+          "bonnesReponses": [0, 2],
+          "feedback": "b confond volume et valeur (l'alarme ne compte pas les heures, elle pèse l'attention), et d fabrique du ressentiment, pas de la sécurité. La formule du pilier tient en peu de mots : des minutes complètes, et une place dans ta tête qui se voit."
+        }
+      ],
+      "memo": {
+        "id": "ATT.5.F4",
+        "texte": "L'engagement est une priorité perceptible, et sa monnaie est l'attention : 10 minutes complètes valent plus que 2 heures partielles. Il se montre aussi à distance, et garder ses territoires n'est pas un défaut : on peut répondre \"tu comptes\" en allant courir."
+      },
+      "action": {
+        "declencheur": "ce soir, au premier moment partagé avec «p» (repas, canapé, trajet).",
+        "action": "offre une fenêtre complète, même de 10 minutes : téléphone hors de vue, et une vraie question pour l'ouvrir. Si un dossier ou une contrainte existe, pose la limite à voix haute (\"je suis tout à toi jusqu'à 21h30\") : la netteté fait partie du cadeau.",
+        "variante": "si la soirée ne s'y prête pas, place un geste d'engagement à distance demain : le détail retenu, le message au bon moment. Une place dans ta tête qui se voit, c'est déjà le pilier au travail.",
+        "varianteLabel": "Variante solo"
+      },
+      "aDemain": "Demain, tout se tisse : les 3 piliers en un seul mouvement, ta carte du cycle qui gagne sa ligne d'antidotes, et une découverte sur ce que ton alarme rate depuis toujours."
+    },
+    {
+      "numero": 5,
+      "titre": "le tissu quotidien",
+      "rappels": [
+        {
+          "id": "ATT.5.S5.R1",
+          "type": "qcm",
+          "question": "La monnaie de l'engagement, c'est :",
+          "options": [
+            "Le temps passé côte à côte, quoi qu'on y fasse",
+            "L'attention : des fenêtres complètes, et une place dans ta tête qui se voit",
+            "Les cadeaux",
+            "Les projets de vacances"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.5.S5.R2",
+          "type": "vrai_faux",
+          "affirmation": "Poser une limite claire ('je suis tout à toi jusqu'à 21h30') affaiblit le geste d'engagement.",
+          "bonneReponse": false,
+          "feedback": "la netteté fait partie du cadeau. Une fenêtre bornée et complète bat une soirée entière à moitié là."
+        }
+      ],
+      "fiche": {
+        "titre": "le tissu, et ce que ton alarme rate depuis toujours",
+        "resume": "Les 3 piliers ne sont pas 3 compétences séparées : c'est **un seul mouvement**, la réponse complète à la question unique. **Joignable (la sonnette), touché (la preuve d'impact), présent (l'attention).** Ta carte du cycle mérite sa mise à jour : pour chaque allumette de la ligne 3, il existe désormais **un antidote ARE**, ce sera la ligne 6. Mais voici la découverte qui referme le niveau, et elle est troublante : ton alarme est câblée pour repérer les manques, et **le négatif pèse structurellement plus lourd que le positif dans nos perceptions**. Conséquence directe : ton système enregistre chaque réponse manquée et **rate une bonne partie des réponses reçues**. Il peut rester affamé au milieu du banquet. D'où la pratique qui ouvre le plus long chantier de cette dimension : **remarquer les réponses reçues compte autant que les donner**. Chaque réponse remarquée est **une brique de sécurité gagnée**, au sens exact du niveau 1. Le carnet des réponses reçues, lancé ce soir, sera ton chantier discret : **le niveau 8 en aura besoin**.",
+        "contenu": "Assemblons. Les 3 piliers ne sont pas 3 compétences séparées : c'est **un seul mouvement**, la réponse complète à la question unique. **Joignable (la sonnette), touché (la preuve d'impact), présent (l'attention).** Certains jours tu donneras les 3 en 30 secondes, et c'est exactement ainsi que le tissu se fait : maille par maille, jour après jour. Ta carte du cycle mérite d'ailleurs sa mise à jour : pour chaque allumette de la ligne 3, il existe désormais **un antidote ARE**, la réponse qui la désamorce avant l'étincelle. Ce sera la ligne 6, et l'action du jour t'y attend.\n\nMais voici la découverte qui referme le niveau, et elle est troublante. Ton alarme, tu le sais depuis le niveau 2, est câblée pour repérer les manques : elle préfère 100 fausses alertes à une menace ratée. La recherche a montré le revers de ce câblage : **le négatif pèse structurellement plus lourd que le positif dans nos perceptions** (Baumeister). Conséquence directe : ton système enregistre chaque réponse manquée et **rate une bonne partie des réponses reçues**. Il peut rester affamé au milieu du banquet.\n\nD'où la pratique qui ouvre le plus long chantier de cette dimension : **remarquer les réponses reçues compte autant que les donner**. Chaque réponse ARE que tu remarques consciemment est **une brique de sécurité gagnée**, au sens exact du niveau 1 : une expérience où le lien a répondu, enregistrée au lieu de perdue. Le carnet des réponses reçues, lancé ce soir, sera ton chantier discret des prochaines semaines : **le niveau 8 en aura besoin**, et tu comprendras alors pourquoi il valait chaque ligne.\n\nLa suite du chemin, maintenant : il restera les jours de tempête, ceux où l'alarme sonne trop fort pour les gestes ordinaires. Au niveau 6, tu apprends à revenir au calme, seul et à deux, et tu découvriras ce que la science a mesuré sur le pouvoir d'une main tenue.",
+        "source": "Sources : Sue Johnson (Serre-moi fort), Baumeister et al. (le poids du négatif sur le positif)."
+      },
+      "exercices": [
+        {
+          "id": "ATT.5.S5.E1",
+          "type": "qcm",
+          "question": "Les 3 piliers forment en réalité :",
+          "options": [
+            "3 compétences indépendantes à travailler séparément toute sa vie",
+            "Un seul mouvement : la réponse complète à la question unique (joignable, touché, présent)",
+            "Une checklist à réciter à «p»",
+            "Un contrat à faire signer"
+          ],
+          "bonneReponse": 1,
+          "feedback": "et c'est ce qui les rend praticables : tu n'as pas 3 chantiers, tu as un réflexe de réponse à installer. Les 3 piliers sont ses 3 visages, et ton pilier de travail (session 1) est simplement le visage qui demande le plus d'entraînement chez toi."
+        },
+        {
+          "id": "ATT.5.S5.E2",
+          "type": "association",
+          "consigne": "Associe chaque allumette classique du cycle à son antidote ARE.",
+          "gauche": [
+            "Le message resté sans réponse toute la journée",
+            "Le \"on verra\" flou qui repousse sans date",
+            "Le récit du soir accueilli d'une oreille, les yeux sur l'écran",
+            "Le sentiment de passer après tout le reste depuis des semaines"
+          ],
+          "droite": [
+            "Une fenêtre d'attention complète, téléphone hors de vue",
+            "Un accusé de réception de 10 secondes, même en pleine journée",
+            "Une preuve d'existence à distance et une priorité rendue perceptible",
+            "Un rendez-vous net : \"pas maintenant, mais à telle heure, promis\""
+          ],
+          "paires": [[0, 1], [1, 3], [2, 0], [3, 2]],
+          "feedback": "tu viens d'écrire le brouillon de ta ligne 6. Chaque allumette de votre carte a son antidote, et le connaître à l'avance change tout : on n'improvise pas un geste de sécurité en pleine étincelle, on le prépare en temps de paix."
+        },
+        {
+          "id": "ATT.5.S5.E3",
+          "type": "qcm",
+          "contexte": "Exercice d'inventaire : repense à ta journée d'hier, une journée banale. En cherchant bien : un café préparé sans demande, un \"bien ⟨rentrée|rentré⟩ ?\" en fin d'après-midi, une place gardée sur le canapé.",
+          "question": "Au sens de cette session, qu'est-ce que cet inventaire révèle ?",
+          "options": [
+            "Rien : ces gestes sont trop petits pour compter",
+            "Que des réponses ARE ont probablement traversé ta journée sans être enregistrées : ton alarme, câblée pour les manques, les a laissées passer, et les remarquer après coup les remet au crédit du lien",
+            "Que «p» devrait en faire plus",
+            "Que tout va parfaitement bien, toujours"
+          ],
+          "bonneReponse": 1,
+          "feedback": "c'est l'exercice le plus discret et le plus puissant du niveau : rien n'a changé dans ta journée d'hier, et pourtant ton système vient d'enregistrer 3 réponses qu'il avait ratées. La sécurité gagnée se construit exactement là : dans ce qui est remarqué, pas seulement dans ce qui est donné."
+        },
+        {
+          "id": "ATT.5.S5.E4",
+          "type": "vrai_faux",
+          "affirmation": "Si je ne ressens pas plus de sécurité alors que «p» fait des gestes, c'est forcément que les gestes sont insuffisants.",
+          "bonneReponse": false,
+          "feedback": "c'est parfois vrai, mais il existe une autre explication, documentée : le négatif pèse plus lourd que le positif dans nos perceptions, et un système affamé peut rater le banquet. Avant de conclure au manque, fais l'inventaire : le carnet des réponses reçues est précisément l'outil de ce tri."
+        },
+        {
+          "id": "ATT.5.S5.E5",
+          "type": "qcm_multi",
+          "question": "Pourquoi remarquer les réponses reçues est-il un vrai travail, et pas de la pensée positive (2 réponses) ?",
+          "options": [
+            "Parce que l'alarme est structurellement câblée pour les manques : sans effort conscient, les réponses passent sous le radar",
+            "Parce qu'il faut faire semblant que tout va bien",
+            "Parce que chaque réponse remarquée est une expérience de sécurité enregistrée, la brique exacte dont la sécurité gagnée est faite depuis le niveau 1",
+            "Parce que ça évite d'avoir des conversations difficiles"
+          ],
+          "bonnesReponses": [0, 2],
+          "feedback": "la différence avec la pensée positive tient en un mot : on n'invente rien, on enregistre ce qui a réellement eu lieu. Les manques réels gardent le droit d'être nommés (signal simple, tu sais faire) : le carnet ne remplace aucune conversation, il répare une balance truquée."
+        }
+      ],
+      "memo": {
+        "id": "ATT.5.F5",
+        "texte": "Les 3 piliers sont un seul mouvement : joignable, touché, présent. Et ton alarme, câblée pour les manques, rate des réponses reçues : les remarquer est un travail, et chaque réponse remarquée est une brique de sécurité gagnée."
+      },
+      "action": {
+        "declencheur": "ce soir, au moment de fermer l'app.",
+        "action": "en 3 temps courts : ajoute la ligne 6 à ta carte du cycle (\"notre antidote principal : [l'antidote ARE de votre allumette la plus fréquente]\", ou note-la seule si la carte attend encore). Puis ouvre ton carnet des réponses reçues : écris la première entrée, une réponse ARE reçue aujourd'hui ou hier, même minuscule (\"1 ligne, datée\"). Objectif : 3 lignes par semaine, pas plus, jusqu'à nouvel ordre : le niveau 8 viendra les chercher. Enfin, ta prédiction pour le niveau 6 : \"à ma prochaine vraie tempête intérieure, je prédis que ce qui m'aidera le plus sera [me réguler seul / la présence de «p» / les 2 / je n'en sais rien]\".",
+        "variante": "lancez le carnet ensemble, chacun le sien, avec une règle d'or : on n'y écrit que ce qu'on a reçu, jamais ce qu'on a donné. Le comparer est interdit, le partager un soir par mois est un cadeau.",
+        "rappelStockage": {
+          "exerciceId": "ATT.5.S1.E5",
+          "etiquette": "Ton pilier de travail (session 1)"
+        },
+        "saisie": {
+          "id": "ATT.5.S5.PRED",
+          "etiquette": "Ta prédiction",
+          "placeholder": "À ma prochaine vraie tempête intérieure, je prédis que ce qui m'aidera le plus sera..."
+        }
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "ATT.5.Q1",
+        "type": "qcm",
+        "question": "Les 3 piliers ARE de Sue Johnson :",
+        "options": [
+          "Amour, respect, écoute",
+          "Accessibilité, réactivité, engagement",
+          "Attention, retenue, effort",
+          "Action, réflexion, émotion"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.5.Q2",
+        "type": "qcm",
+        "question": "La sécurité d'un couple se construit principalement :",
+        "options": [
+          "Dans les grandes conversations de fond",
+          "Dans des réponses de quelques secondes, tissées au quotidien",
+          "Pendant les crises, uniquement",
+          "Au tout début de la relation"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.5.Q3",
+        "type": "qcm",
+        "question": "\"Là je ne peux pas, mais à 20h je suis tout à toi\" est :",
+        "options": [
+          "Un rejet poli",
+          "Un geste de sécurité complet : la sonnette fonctionne et l'heure est donnée",
+          "Une promesse en l'air",
+          "Un signe de désengagement"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.5.Q4",
+        "type": "qcm",
+        "question": "Ce que l'alarme de «p» attend d'abord d'une réponse :",
+        "options": [
+          "Une solution au problème",
+          "Une preuve d'impact : voir que ce que «p» vit compte pour toi",
+          "Une analyse neutre",
+          "Un conseil d'expert"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.5.Q5",
+        "type": "vrai_faux",
+        "affirmation": "Une réponse imparfaite mais présente vaut mieux qu'une réponse parfaite mais absente.",
+        "bonneReponse": true
+      },
+      {
+        "id": "ATT.5.Q6",
+        "type": "qcm",
+        "question": "La monnaie de l'engagement :",
+        "options": [
+          "Le temps, en volume",
+          "L'attention : des fenêtres complètes et une place perceptible dans ta tête",
+          "L'argent",
+          "Les concessions"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.5.Q7",
+        "type": "qcm",
+        "question": "Garder ses territoires (sport, amis, silence du matin) :",
+        "options": [
+          "Est un défaut d'engagement",
+          "N'en est pas un : la question de «p» est \"est-ce que je compte ?\", pas \"es-tu tout le temps là ?\"",
+          "Doit être négocié à chaque fois",
+          "Prouve un attachement évitant"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.5.Q8",
+        "type": "qcm",
+        "question": "Le carnet des réponses reçues sert à :",
+        "options": [
+          "Compter les points pour les prochaines disputes",
+          "Compenser un câblage réel : l'alarme repère les manques et rate des réponses, et chaque réponse remarquée devient une brique de sécurité gagnée",
+          "Faire semblant que tout va bien",
+          "Remplacer les conversations difficiles"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.5.Q9",
+        "type": "qcm",
+        "question": "Un doute sur la relation qui surgit juste après un moment de grande intimité et se dissout 2 jours plus tard est probablement :",
+        "options": [
+          "Un doute de fond à traiter d'urgence",
+          "Un extincteur : le calendrier (après un rapprochement, dissous avec la distance) est le détecteur",
+          "Une preuve d'incompatibilité",
+          "Sans aucune cause"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.5.Q10",
+        "type": "qcm",
+        "question": "La sécurité d'attachement, c'est :",
+        "options": [
+          "L'absence de besoin de l'autre",
+          "La confiance que le besoin peut être montré et recevra une réponse",
+          "Un badge acquis une fois pour toutes",
+          "Ne plus jamais ressentir d'alarme"
+        ],
+        "bonneReponse": 1
+      }
+    ],
+    "messageValidation": "Niveau 5 validé : tu sais désormais donner les 3 réponses que toute alarme attend, et remarquer celles que tu reçois. Ton tissu est en route, ta carte a ses antidotes, ton carnet est ouvert. Au niveau 6, promesse : il restera les jours de tempête, ceux où l'alarme sonne trop fort pour les gestes ordinaires, et tu vas apprendre à revenir au calme, seul et à deux, et découvrir ce que la science a mesuré sur le pouvoir d'une main tenue. Ta prédiction t'y attend.",
+    "messageEchec": "Pas encore, et rien de grave : ce niveau tisse 3 fils à la fois, et un tissage se reprend maille par maille. Tes 5 fiches mémo tiennent les 3 piliers et leurs pièges. Relis-les tranquillement, puis retente quand tu veux : les questions t'attendront dans un ordre différent."
+  },
+  "special": null
+}

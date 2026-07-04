@@ -14,6 +14,7 @@ import attachementNiveau1 from '../content/attachement/niveau-1.json';
 import attachementNiveau2 from '../content/attachement/niveau-2.json';
 import attachementNiveau3 from '../content/attachement/niveau-3.json';
 import attachementNiveau4 from '../content/attachement/niveau-4.json';
+import attachementNiveau5 from '../content/attachement/niveau-5.json';
 
 /**
  * Registre des niveaux disponibles au format v2 (contenu JSON).
@@ -41,6 +42,7 @@ const V2_LEVELS: Partial<Record<DimensionKey, Record<number, LevelV2>>> = {
     2: attachementNiveau2 as unknown as LevelV2,
     3: attachementNiveau3 as unknown as LevelV2,
     4: attachementNiveau4 as unknown as LevelV2,
+    5: attachementNiveau5 as unknown as LevelV2,
   },
 };
 
