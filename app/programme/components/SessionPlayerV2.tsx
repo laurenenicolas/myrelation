@@ -633,13 +633,19 @@ export function SessionPlayerV2({
                 <div className={styles.adTxt}>
                   <b>Déclencheur :</b> {capitalizeFirst(g(session.action.declencheur))}
                 </div>
-                <div className={styles.adTxt}>
+                <div className={styles.adTxt} style={{ whiteSpace: 'pre-line' }}>
                   <b>Action :</b> {capitalizeFirst(g(session.action.action))}
                 </div>
                 <div className={styles.adTxt}>
                   <b>{session.action.varianteLabel ?? 'Variante à deux'} :</b>{' '}
                   {capitalizeFirst(g(session.action.variante))}
                 </div>
+                {session.action.varianteBis && (
+                  <div className={styles.adTxt}>
+                    <b>{session.action.varianteBisLabel ?? 'Variante solo'} :</b>{' '}
+                    {capitalizeFirst(g(session.action.varianteBis))}
+                  </div>
+                )}
               </div>
               {session.action.rappelStockage && (
                 <StoredAnswerRecall

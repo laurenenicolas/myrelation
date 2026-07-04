@@ -171,6 +171,12 @@ export type ActionDuJour = {
    * vérifiée en ouverture du suivant). Optionnelle, jamais bloquante.
    */
   saisie?: { id: string; etiquette: string; placeholder?: string };
+  /**
+   * Seconde variante éventuelle (ex : les actions-artefacts proposent
+   * une "Variante à deux" ET une "Variante solo" complète).
+   */
+  varianteBis?: string;
+  varianteBisLabel?: string;
 };
 
 export type SessionV2 = {

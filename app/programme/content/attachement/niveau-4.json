@@ -1,0 +1,796 @@
+{
+  "id": "ATT.4",
+  "dimension": "attachement_securite",
+  "niveau": 4,
+  "titre": "les cycles négatifs",
+  "phase": "pratiquer",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "les pièces s'assemblent",
+      "rappels": [
+        {
+          "id": "ATT.4.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Vérification de ta prédiction",
+          "rappelStockage": {
+            "exerciceId": "ATT.3.S5.PRED",
+            "etiquette": "Ta prédiction du niveau 3",
+            "repli": "Repense à la prédiction que tu avais formulée en fin de niveau 3 : voir vos 2 mouvements se déclencher l'un l'autre."
+          },
+          "question": "Alors : as-tu vu la machine tourner ?",
+          "options": [
+            "Oui, et c'était troublant : mon mouvement et celui de «p» se répondaient exactement comme prédit",
+            "J'ai vu mon mouvement, mais pas encore le lien avec celui de «p»",
+            "L'occasion ne s'est pas présentée, ou je n'ai rien vu passer"
+          ],
+          "feedbacksParOption": [
+            "tu viens de voir en vrai ce que Sue Johnson considère comme le tournant de toute thérapie de couple : la boucle. Ce niveau va te donner son mode d'emploi complet, et tu pars avec une longueur d'avance.",
+            "c'est l'ordre normal des choses : on voit d'abord son propre engrenage, l'autre moitié de la machine se révèle ensuite. Ce niveau est exactement l'outil qui manque : il va relier les 2 moitiés sous tes yeux.",
+            "aucune importance : une semaine calme est une bonne nouvelle, et ce niveau installe le projecteur. À la prochaine tension, tu ne verras plus jamais la scène comme avant."
+          ],
+          "stocke": true
+        },
+        {
+          "id": "ATT.4.S1.R1",
+          "type": "qcm",
+          "question": "Quand le lien devient incertain, ton système déclenche avant toute réflexion :",
+          "options": [
+            "Une analyse rationnelle de la situation",
+            "Ton premier mouvement : te rapprocher, t'éloigner, ou les 2 qui se disputent",
+            "Une pause déjeuner",
+            "Rien du tout chez les gens équilibrés"
+          ],
+          "bonneReponse": 1,
+          "feedback": "garde ce mouvement en tête tout au long de la session : il est sur le point de rencontrer officiellement celui de «p»."
+        },
+        {
+          "id": "ATT.4.S1.R2",
+          "type": "qcm",
+          "question": "Ton alarme d'attachement se déclenche :",
+          "options": [
+            "Uniquement pour de vraies menaces",
+            "Plus vite que ta pensée, et elle préfère 100 fausses alertes à une vraie menace ratée",
+            "Seulement le soir",
+            "Après mûre réflexion"
+          ],
+          "bonneReponse": 1,
+          "feedback": "retiens la vitesse : c'est elle qui explique pourquoi un cycle démarre avant que quiconque ait décidé quoi que ce soit."
+        },
+        {
+          "id": "ATT.4.S1.R3",
+          "type": "qcm",
+          "question": "Les 2 boutons automatiques de l'alarme sont :",
+          "options": [
+            "L'attaque et la défense",
+            "La protestation (monter le volume) et la désactivation (couper le volume)",
+            "Le silence et la parole",
+            "La raison et l'émotion"
+          ],
+          "bonneReponse": 1,
+          "feedback": "ces 2 boutons sont les 2 pas de base de la danse que ce niveau va te montrer."
+        },
+        {
+          "id": "ATT.4.S1.R4",
+          "type": "qcm",
+          "question": "La distance de «p» parle avant tout :",
+          "options": [
+            "De ta valeur",
+            "De l'état de son système, probablement une alarme gérée par extinction",
+            "De la fin du couple",
+            "Du hasard"
+          ],
+          "bonneReponse": 1,
+          "feedback": "cette phrase va prendre une dimension nouvelle aujourd'hui : dans un cycle, la distance de «p» est souvent une réponse à ton propre mouvement, et réciproquement."
+        },
+        {
+          "id": "ATT.4.S1.R5",
+          "type": "vrai_faux",
+          "affirmation": "Après 3 niveaux, je peux maintenant annoncer à «p» son style d'attachement avec certitude.",
+          "bonneReponse": false,
+          "feedback": "toujours pas, et toujours pour la même raison : on lit des sorties, jamais l'intérieur. Bonne nouvelle : ce niveau n'a pas besoin de certitudes sur «p», il n'a besoin que de ta position à toi et d'une hypothèse. Tu as les 2."
+        }
+      ],
+      "fiche": {
+        "titre": "la machine à 2",
+        "resume": "Promesse tenue : ton premier mouvement et celui de «p» s'emboîtent comme 2 engrenages. Depuis 3 niveaux, tu collectionnes des pièces détachées : ton premier mouvement, ton alarme et ses 2 boutons, la lecture du système de «p». Voici la machine qu'elles composent, et c'est la découverte centrale de ce niveau : **ton mouvement est un déclencheur pour l'alarme de «p», et le mouvement de «p» est un déclencheur pour la tienne**. Tu te rapproches avec insistance, l'alarme de «p» sonne, «p» recule d'un pas ; ce pas de recul fait sonner ta propre alarme, tu avances de 2 pas ; «p» recule de 3. **Personne n'a décidé de danser.** D'où la conclusion qui change tout : dans un couple pris dans un cycle, **le problème n'est ni l'une ni l'autre des 2 personnes. Le problème, c'est la boucle**, cette troisième présence qui se nourrit des 2 alarmes et qui est **plus forte que les 2 volontés tant qu'elle reste invisible**. Vous n'avez pas un problème de caractère : vous avez une machine, et une machine, ça se démonte.",
+        "contenu": "Promesse tenue : ton premier mouvement et celui de «p» s'emboîtent comme 2 engrenages, ensemble ils forment un cycle qui a sa propre vie, et tu vas apprendre à le voir tourner en direct, à lui donner un nom, et à en faire votre ennemi commun plutôt que de rester chacun celui de l'autre.\n\nAssemblons. Depuis 3 niveaux, tu collectionnes des pièces détachées : ton premier mouvement (niveau 1), ton alarme et ses 2 boutons (niveau 2), la lecture du système de «p» (niveau 3). Voici la machine qu'elles composent, et c'est la découverte centrale de Sue Johnson : **ton mouvement est un déclencheur pour l'alarme de «p», et le mouvement de «p» est un déclencheur pour la tienne**. Tu te rapproches avec insistance, l'alarme de «p» sonne, «p» recule d'un pas ; ce pas de recul fait sonner ta propre alarme, tu avances de 2 pas ; «p» recule de 3. **Personne n'a décidé de danser.** La danse a commencé toute seule, plus vite que 2 pensées réunies.\n\nD'où la conclusion qui change tout, et que Johnson pose au cœur de sa méthode : dans un couple pris dans un cycle, **le problème n'est ni l'une ni l'autre des 2 personnes. Le problème, c'est la boucle**, cette troisième présence qui se nourrit des 2 alarmes et qui est **plus forte que les 2 volontés tant qu'elle reste invisible**. Vous n'avez pas un problème de caractère. Vous n'avez même pas d'abord un problème de communication. **Vous avez une machine, et une machine, ça se démonte** : ses formes (session 2), son moteur caché (session 3), son nom (session 4), sa sortie (session 5).",
+        "source": "Source : Sue Johnson (Serre-moi fort, les dialogues du démon et le cycle comme véritable adversaire)."
+      },
+      "exercices": [
+        {
+          "id": "ATT.4.S1.E1",
+          "type": "remise_en_ordre",
+          "consigne": "Remets dans l'ordre un tour complet de la machine.",
+          "items": [
+            "Ce recul fait sonner ta propre alarme",
+            "Ton alarme sonne sur une incertitude",
+            "L'alarme de «p» sonne à son tour et «p» recule",
+            "Ton premier mouvement part : tu te rapproches avec insistance",
+            "Tu avances plus fort : le tour suivant commence"
+          ],
+          "ordreCorrect": [1, 3, 2, 0, 4],
+          "feedback": "relis la boucle : chaque geste de l'un est le déclencheur de l'autre. C'est pour ça qu'on cherche en vain \"qui a commencé\" : la machine n'a pas de premier maillon, elle n'a que des tours."
+        },
+        {
+          "id": "ATT.4.S1.E2",
+          "type": "qcm",
+          "question": "Selon Sue Johnson, dans un couple pris dans un cycle négatif, le problème est :",
+          "options": [
+            "La personne qui poursuit",
+            "La personne qui se retire",
+            "Le cycle lui-même : une boucle qui se nourrit des 2 alarmes et qui est plus forte que les 2 volontés tant qu'elle reste invisible",
+            "Le manque d'amour"
+          ],
+          "bonneReponse": 2,
+          "feedback": "c'est le renversement le plus important de toute la dimension. Tant que l'ennemi est l'autre, chacun se défend et la machine accélère. Dès que l'ennemi est la boucle, les 2 peuvent se battre du même côté."
+        },
+        {
+          "id": "ATT.4.S1.E3",
+          "type": "association",
+          "consigne": "Associe chaque pièce collectée dans les niveaux précédents à son rôle dans la machine.",
+          "gauche": [
+            "Ton premier mouvement (niveau 1)",
+            "La vitesse de ton alarme (niveau 2)",
+            "Ta carte des déclencheurs (niveau 2)",
+            "Ton hypothèse sur le mouvement de «p» (niveau 3)"
+          ],
+          "droite": [
+            "Elle explique pourquoi la danse démarre avant toute décision",
+            "C'est ton pas de base dans la danse",
+            "Ce sont les allumettes qui lancent le premier tour",
+            "C'est l'autre moitié de la machine, à garder en hypothèse"
+          ],
+          "paires": [[0, 1], [1, 0], [2, 2], [3, 3]],
+          "feedback": "rien de ce que tu as appris n'était décoratif : chaque niveau posait une pièce de cette machine. C'est exactement pour ce moment que la donnée du niveau 1 t'a suivi jusqu'ici."
+        },
+        {
+          "id": "ATT.4.S1.E4",
+          "type": "qcm",
+          "contexte": "Tu abordes le budget du mois un mardi soir. «p» répond \"on verra plus tard\" sans lever les yeux. Tu insistes, un peu plus fort. «p» prend son téléphone et quitte la pièce. Tu lances une phrase sèche vers le couloir.",
+          "question": "Au sens de cette session, que vient-il de se passer ?",
+          "options": [
+            "«p» fuit ses responsabilités, point final",
+            "Tu es trop ⟨insistante|insistant⟩, point final",
+            "3 tours de machine en 40 secondes : insistance, recul, insistance plus forte, recul plus loin ; les 2 alarmes se sont déclenchées l'une l'autre",
+            "Une conversation normale sur l'argent"
+          ],
+          "bonneReponse": 2,
+          "feedback": "remarque que a et b sont les lectures que chacun fait de l'intérieur de la danse : chacun voit le pas de l'autre, jamais la chorégraphie. La lecture c est celle du balcon, et c'est la seule d'où on peut agir. Le sujet budget, lui, reste entier : on y reviendra, mais pas pendant que la machine tourne."
+        },
+        {
+          "id": "ATT.4.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Dans votre boucle la plus fréquente, quand la tension monte, ta position dominante est :",
+          "options": [
+            "La poursuite : je relance, j'insiste, je veux régler maintenant, je hausse le ton s'il le faut",
+            "Le retrait : je me ferme, j'écourte, je m'éloigne, je remets à plus tard",
+            "L'alternance : je poursuis sur certains sujets, je me retire sur d'autres",
+            "Je ne sais pas encore : j'ai besoin d'observer avec les lunettes de ce niveau"
+          ],
+          "feedbacksParOption": [
+            "la poursuite est le pôle qui se voit le plus et se comprend le moins : on y lit de l'agressivité là où il y a surtout une alarme qui hurle \"réponds-moi\". La session 3 te montrera ce que ta poursuite protège, et la session 5 le pas de côté qui change tout.",
+            "le retrait est le pôle le plus mal jugé de la danse : on y lit de l'indifférence là où il y a le plus souvent une protection. La session 3 remettra les choses à leur place, et la session 5 te donnera un pas de côté sur mesure.",
+            "l'alternance est plus courante qu'on ne croit : la position dépend souvent du sujet et de qui a le plus à perdre dessus. Note mentalement un sujet où tu poursuis et un sujet où tu te retires : la carte de la session 4 leur fera de la place.",
+            "réponse honnête et parfaitement valable : la position se voit mieux avec le vocabulaire qu'avant lui. Reviens modifier ta réponse après la session 2 si la lumière se fait : la carte attendra."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "ATT.4.F1",
+        "texte": "Ton mouvement déclenche l'alarme de «p», le mouvement de «p» déclenche la tienne : le cycle est une machine sans premier maillon. Le problème n'est ni toi ni «p» : c'est la boucle, et elle ne survit pas à sa propre visibilité."
+      },
+      "action": {
+        "declencheur": "la prochaine micro-tension avec «p», même minuscule (un ton, un soupir, une porte).",
+        "action": "monte au balcon 10 secondes : au lieu de regarder ce que «p» vient de faire, cherche le tour d'avant : \"quel geste de qui a précédé ce geste ?\". Tu ne cherches pas un coupable, tu cherches l'engrenage.",
+        "variante": "ce soir, hors tension, racontez-vous une dispute ancienne et sans enjeu, et essayez ensemble de la redérouler en tours de machine (\"j'ai fait ça, ton alarme a fait ça, alors la mienne a fait ça\"). Interdiction de chercher qui a commencé : cette question n'a pas de réponse, c'est même la leçon du jour."
+      },
+      "aDemain": "Demain, les 3 visages de la machine : il y a 3 danses possibles, et la plus dangereuse est celle qui ne fait aucun bruit."
+    },
+    {
+      "numero": 2,
+      "titre": "les 3 danses",
+      "rappels": [
+        {
+          "id": "ATT.4.S2.R1",
+          "type": "qcm",
+          "question": "Chercher \"qui a commencé\" dans un cycle est vain parce que :",
+          "options": [
+            "C'est toujours la même personne",
+            "La machine n'a pas de premier maillon : chaque geste répond au geste d'avant, en boucle",
+            "Personne ne s'en souvient jamais",
+            "Ça n'a aucune importance de comprendre"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.4.S2.R2",
+          "type": "vrai_faux",
+          "affirmation": "Dans un couple pris dans un cycle, le vrai problème est la personne dont l'alarme sonne le plus fort.",
+          "bonneReponse": false,
+          "feedback": "le problème est la boucle elle-même, qui se nourrit des 2 alarmes. C'est elle qu'on va apprendre à reconnaître sous ses 3 déguisements, aujourd'hui."
+        }
+      ],
+      "fiche": {
+        "titre": "la danse la plus dangereuse ne fait aucun bruit",
+        "resume": "3 danses, toujours les mêmes. **Chercher le coupable** : attaque contre attaque, les reproches se répondent en escalade et le sujet initial disparaît sous le procès mutuel : la plus bruyante, souvent une phase d'entrée. **La polka de la protestation** : poursuite contre retrait, la plus répandue : une personne monte le volume (relances, reproches, questions), l'autre le coupe (silence, écrans, fuite de la pièce), et chaque pas nourrit le pas adverse. Point capital : **la position ne dit rien de la force des sentiments**, la personne en retrait n'aime pas moins, elle protège autrement. **Figer et fuir** : retrait contre retrait, plus personne ne poursuit, les soirées sont calmes, polies, parallèles. Vu de l'extérieur, on dirait la paix ; c'est en réalité **la danse la plus avancée**. **Un couple qui ne se dispute plus jamais n'est pas forcément apaisé : parfois, il a juste cessé de protester.** Bonne nouvelle : les 3 danses se démontent avec les mêmes outils.",
+        "contenu": "Sue Johnson a passé sa carrière à filmer des couples en tension, et elle retrouve partout les 3 mêmes danses, qu'elle appelle **les dialogues du démon**.\n\n**Chercher le coupable** : attaque contre attaque. Chacun poursuit, les reproches se répondent en escalade (\"tu ne fais jamais rien\" contre \"et toi alors\"), et le sujet initial disparaît sous le procès mutuel. C'est la danse la plus bruyante, souvent une phase d'entrée.\n\n**La polka de la protestation** : poursuite contre retrait. C'est la plus répandue, et la machine de la session 1 en est le mécanisme exact : une personne monte le volume (relances, reproches, questions), l'autre le coupe (silence, écrans, fuite de la pièce), et chaque pas nourrit le pas adverse. Point capital : **la position ne dit rien de la force des sentiments**. La personne en retrait n'aime pas moins, elle protège autrement, tu le sais depuis le niveau 3.\n\n**Figer et fuir** : retrait contre retrait. Plus personne ne poursuit. Les soirées sont calmes, polies, parallèles. Vu de l'extérieur, on dirait la paix. C'est en réalité **la danse la plus avancée** : elle apparaît souvent quand la personne qui poursuivait a fini par renoncer, et que les 2 alarmes ont choisi l'extinction. **Un couple qui ne se dispute plus jamais n'est pas forcément apaisé : parfois, il a juste cessé de protester.**\n\nBonne nouvelle pour finir : **les 3 danses se démontent avec les mêmes outils**, et le calme véritable, celui qui n'est pas un renoncement, s'apprend. C'est tout l'objet de la suite.",
+        "source": "Source : Sue Johnson (Serre-moi fort, les 3 dialogues du démon)."
+      },
+      "exercices": [
+        {
+          "id": "ATT.4.S2.E1",
+          "type": "association",
+          "consigne": "Associe chaque danse à sa signature.",
+          "gauche": [
+            "Chercher le coupable",
+            "La polka de la protestation",
+            "Figer et fuir"
+          ],
+          "droite": [
+            "Poursuite contre retrait : un volume qui monte face à un volume qui se coupe",
+            "Retrait contre retrait : un calme poli qui ressemble à la paix sans en être",
+            "Attaque contre attaque : les reproches en escalade, le sujet initial disparaît"
+          ],
+          "paires": [[0, 2], [1, 0], [2, 1]],
+          "feedback": "retiens surtout la 3 : c'est celle que personne ne repère, précisément parce qu'elle ne fait aucun bruit. Le silence confortable et le silence de renoncement se ressemblent de l'extérieur ; la différence est à l'intérieur, et la session 3 t'apprendra à la sentir."
+        },
+        {
+          "id": "ATT.4.S2.E2",
+          "type": "qcm",
+          "contexte": "Depuis 2 semaines, vos soirées sont calmes. Chacun sur son écran, les échanges sont polis et pratiques (\"il reste du riz ?\"), et plus personne n'aborde le sujet qui fâchait le mois dernier. Ni dispute, ni tension visible.",
+          "question": "Identifie la danse :",
+          "options": [
+            "Le couple va mieux : la preuve, plus de disputes",
+            "Chercher le coupable",
+            "La polka de la protestation",
+            "Figer et fuir, probablement : les 2 volumes sont coupés, et le calme ressemble plus à un renoncement qu'à une paix"
+          ],
+          "bonneReponse": 3,
+          "feedback": "le mot \"probablement\" reste de rigueur (un calme peut aussi être un vrai repos). L'indice qui penche vers figer et fuir : le sujet qui fâchait n'a pas été résolu, il a été abandonné. La paix règle ou range les sujets ; le renoncement les enterre vivants."
+        },
+        {
+          "id": "ATT.4.S2.E3",
+          "type": "qcm",
+          "contexte": "Vous organisez le week-end chez tes parents. Tu relances «p» pour la troisième fois sur l'heure de départ ; les réponses de «p» raccourcissent à chaque relance, jusqu'au \"comme tu veux\" final, lâché en quittant la cuisine.",
+          "question": "Quelle danse, et quels pas ?",
+          "options": [
+            "Chercher le coupable : vous vous attaquez mutuellement",
+            "La polka : tu es au pôle poursuite (le volume monte), «p» au pôle retrait (le volume se coupe), et chaque pas nourrit l'autre",
+            "Figer et fuir : plus personne ne parle",
+            "Aucune danse : c'est juste de la logistique"
+          ],
+          "bonneReponse": 1,
+          "feedback": "note le détail cruel de la polka : le \"comme tu veux\" final ressemble à une réponse, c'est en réalité le volume qui finit de se couper. Et ta relance suivante, parfaitement compréhensible, sera pour l'alarme de «p» la confirmation qu'il faut couper encore plus. Voilà pourquoi on ne sort pas d'une polka en dansant mieux : on en sort en changeant de pas, session 5."
+        },
+        {
+          "id": "ATT.4.S2.E4",
+          "type": "vrai_faux",
+          "affirmation": "Dans la polka, la personne en retrait tient moins à la relation que la personne en poursuite.",
+          "bonneReponse": false,
+          "feedback": "la position ne mesure pas l'attachement, elle révèle la stratégie de protection (tu le sais depuis les niveaux 1 et 3). Beaucoup de personnes en retrait tiennent énormément au lien : c'est précisément pour ça qu'elles fuient les moments où elles se sentent en échec devant lui."
+        },
+        {
+          "id": "ATT.4.S2.E5",
+          "type": "tri",
+          "consigne": "Classe chaque indice : \"polka de la protestation\" ou \"figer et fuir\".",
+          "categories": ["polka de la protestation", "figer et fuir"],
+          "items": [
+            {
+              "texte": "Des relances qui montent en volume face à des réponses qui raccourcissent",
+              "categorie": 0
+            },
+            {
+              "texte": "Deux agendas pleins qui ne se croisent plus, sans que personne ne s'en plaigne",
+              "categorie": 1
+            },
+            {
+              "texte": "\"Tu ne m'écoutes jamais\" face à un casque qui se remet sur les oreilles",
+              "categorie": 0
+            },
+            {
+              "texte": "Les sujets sensibles ont tous discrètement disparu des conversations",
+              "categorie": 1
+            },
+            {
+              "texte": "Une porte qui claque après une rafale de questions",
+              "categorie": 0
+            },
+            {
+              "texte": "Des soirées polies, pratiques, parallèles, depuis des semaines",
+              "categorie": 1
+            }
+          ],
+          "feedback": "le critère est simple : tant qu'une personne monte encore le volume, c'est la polka ; quand plus personne ne le monte, on a changé de danse. Et paradoxalement, la polka est meilleur signe : quelqu'un proteste encore, donc quelqu'un se bat encore pour le lien."
+        }
+      ],
+      "memo": {
+        "id": "ATT.4.F2",
+        "texte": "3 danses : chercher le coupable (attaque-attaque), la polka (poursuite-retrait, la plus répandue), figer et fuir (retrait-retrait, la plus silencieuse et souvent la plus avancée). La position dans la danse ne dit jamais la force des sentiments."
+      },
+      "action": {
+        "declencheur": "ce soir, un moment calme.",
+        "action": "diagnostique votre danse dominante des 3 derniers mois, en une phrase : \"chez nous, c'est plutôt [chercher le coupable / la polka / figer et fuir / un mélange], surtout quand [contexte]\". Garde-la : c'est la deuxième ligne de ta carte de la session 4.",
+        "variante": "montrez-vous les 3 danses de la fiche et demandez-vous, avec légèreté : \"on danse laquelle, nous, en ce moment ?\". Si vous tombez d'accord en souriant, vous venez déjà de monter au balcon ensemble : c'est exactement le geste que le niveau construit."
+      },
+      "aDemain": "Demain, l'ouverture du capot : ce que chacun cache sous son pas de danse, et pourquoi le mur et les reproches sont faits exactement de la même matière."
+    },
+    {
+      "numero": 3,
+      "titre": "le moteur caché du cycle",
+      "rappels": [
+        {
+          "id": "ATT.4.S3.R1",
+          "type": "qcm",
+          "question": "La danse la plus silencieuse et souvent la plus avancée :",
+          "options": [
+            "Chercher le coupable",
+            "La polka de la protestation",
+            "Figer et fuir : plus personne ne monte le volume",
+            "Le tango"
+          ],
+          "bonneReponse": 2
+        },
+        {
+          "id": "ATT.4.S3.R2",
+          "type": "vrai_faux",
+          "affirmation": "La personne au pôle poursuite tient forcément plus à la relation.",
+          "bonneReponse": false,
+          "feedback": "la position révèle une stratégie de protection, jamais une quantité d'amour. Et tu vas voir aujourd'hui que sous les 2 positions, on trouve exactement la même chose."
+        }
+      ],
+      "fiche": {
+        "titre": "le mur et les reproches sont faits de la même matière",
+        "resume": "Ouvrons le capot. Chaque position a **une surface et un dessous**. La personne en poursuite montre le reproche, la critique, l'insistance ; dessous, presque toujours la même peur primaire : **\"est-ce que je compte encore ? est-ce que je suis en train de te perdre ?\"**. La personne en retrait montre le mur, le calme plat, le \"tout va bien\" ; dessous, une peur tout aussi primaire : **\"je n'y arrive jamais, je déçois, alors je préfère me taire plutôt que d'empirer\"**. Deux peurs symétriques : perdre l'autre, décevoir l'autre. Le carburant exact du cycle : **chacun ne voit que la surface de l'autre**. La personne en poursuite voit un mur (jamais la peur de décevoir qui le construit) et poursuit plus fort ; la personne en retrait voit une attaque (jamais la peur de perdre qui la lance) et s'éloigne davantage. **Le cycle carbure aux émotions secondaires et affame les primaires.** D'où l'idée la plus contre-intuitive du niveau : **dans un cycle, les 2 ont peur**, y compris la personne qui semble ne rien ressentir. **Le mur est fait de la même matière que les reproches : de la protection.**",
+        "contenu": "Ouvrons le capot de la machine. Si tu as suivi la dimension Communication, son niveau 8 t'a appris à entendre l'émotion primaire sous les mots ; voici son rôle exact dans le cycle, la pièce que ce moteur attendait.\n\nChaque position a **une surface et un dessous**. La personne en poursuite montre le reproche, la critique, l'insistance ; dessous, presque toujours la même peur primaire : **\"est-ce que je compte encore ? est-ce que je suis en train de te perdre ?\"**. La personne en retrait montre le mur, le calme plat, le \"tout va bien\" ; dessous, une peur tout aussi primaire : **\"je n'y arrive jamais, je déçois, alors je préfère me taire plutôt que d'empirer\"**. Deux peurs symétriques : **perdre l'autre, décevoir l'autre**.\n\nVoici maintenant le carburant exact du cycle : **chacun ne voit que la surface de l'autre**. La personne en poursuite voit un mur (jamais la peur de décevoir qui le construit) et poursuit plus fort. La personne en retrait voit une attaque (jamais la peur de perdre qui la lance) et s'éloigne davantage. **Le cycle carbure aux émotions secondaires et affame les primaires** : plus la machine tourne, moins les 2 peurs ont une chance de se rencontrer, alors qu'elles se comprendraient au premier regard.\n\nD'où l'idée la plus contre-intuitive du niveau : **dans un cycle, les 2 ont peur, y compris la personne qui semble ne rien ressentir**. Le mur est fait de la même matière que les reproches : **de la protection**. Le jour où l'une des 2 peurs se montre à découvert, la machine cale. C'est exactement le pas de côté de la session 5.",
+        "source": "Sources : Sue Johnson (Serre-moi fort, les émotions primaires sous les positions), en prolongement des acquis de Communication niveau 8."
+      },
+      "exercices": [
+        {
+          "id": "ATT.4.S3.E1",
+          "type": "association",
+          "consigne": "Associe chaque surface à son dessous le plus probable.",
+          "gauche": [
+            "\"De toute façon, je ne peux jamais compter sur toi\" (pôle poursuite)",
+            "Le silence, les yeux sur le téléphone, pendant la tempête (pôle retrait)",
+            "\"Laisse tomber, il n'y a pas de problème\" (pôle retrait)",
+            "La troisième relance en une heure, plus sèche que les 2 premières (pôle poursuite)"
+          ],
+          "droite": [
+            "\"Je suis en train de te perdre et personne ne répond\"",
+            "\"Quoi que je dise, j'empire les choses : je préfère ne rien casser de plus\"",
+            "\"Si je montre que ça me touche, je vais couler avec\"",
+            "\"Est-ce que je compte encore assez pour que tu répondes ?\""
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "relis les 4 dessous : pas un seul ne parle contre l'autre. Les 4 parlent de peur pour le lien. C'est ce que les surfaces réussissent tragiquement à cacher, et c'est pour ça que la traduction que tu viens de faire est la compétence la plus précieuse de ce niveau."
+        },
+        {
+          "id": "ATT.4.S3.E2",
+          "type": "qcm",
+          "question": "Le carburant exact du cycle, c'est :",
+          "options": [
+            "Le manque d'amour",
+            "Le fait que chacun ne voit que la surface de l'autre : un mur au lieu d'une peur de décevoir, une attaque au lieu d'une peur de perdre",
+            "Les sujets d'argent",
+            "La fatigue uniquement"
+          ],
+          "bonneReponse": 1,
+          "feedback": "et c'est une excellente nouvelle : le carburant n'est pas un défaut des personnes, c'est un défaut de visibilité. On ne change pas un caractère, mais on peut rendre visible une peur. La machine, elle, ne survit pas à cette visibilité."
+        },
+        {
+          "id": "ATT.4.S3.E3",
+          "type": "qcm",
+          "contexte": "Des invités arrivent demain. Tu demandes de l'aide pour préparer, «p» répond \"oui oui\" sans bouger du canapé. Vingt minutes plus tard, tu exploses (\"je fais tout, comme d'habitude\") et «p» met son casque.",
+          "question": "Double lecture : que voit chacun, et que vit chacun ?",
+          "options": [
+            "Tu vois de la paresse, «p» voit de l'agressivité, et ces 2 lectures sont les bonnes",
+            "Tu vois un mur (\"oui oui\" puis le casque) sans voir ce qu'il protège ; «p» voit une attaque (\"je fais tout\") sans voir la peur de ne pas compter qui la lance : chacun réagit à une surface",
+            "Il n'y a rien à lire, c'est juste une soirée ratée",
+            "La double lecture prouve que vous êtes incompatibles"
+          ],
+          "bonneReponse": 1,
+          "feedback": "remarque que la scène entière tient dans 2 surfaces qui se répondent. Et note pour plus tard : \"je fais tout, comme d'habitude\" est une phrase de peur déguisée en phrase de comptabilité. La session 5 te donnera sa version à découvert, celle qui cale la machine au lieu de l'alimenter."
+        },
+        {
+          "id": "ATT.4.S3.E4",
+          "type": "vrai_faux",
+          "affirmation": "La personne en retrait, derrière son calme apparent, ressent souvent aussi peu que ce qu'elle montre.",
+          "bonneReponse": false,
+          "feedback": "tu connais la réponse depuis le niveau 2 : la désactivation n'est pas du calme, c'est une alarme éteinte de force, et le corps reste activé sous la façade. Dans le cycle, cette vérité devient décisive : le mur n'est pas vide, il est plein, et c'est exactement pour ça qu'il tient si fort."
+        },
+        {
+          "id": "ATT.4.S3.E5",
+          "type": "qcm_multi",
+          "question": "Pourquoi les 2 peurs primaires ne se rencontrent-elles presque jamais dans un cycle actif (2 réponses) ?",
+          "options": [
+            "Parce que chacun ne montre que sa surface : reproche ou mur, jamais la peur",
+            "Parce que les peurs n'existent pas vraiment",
+            "Parce que plus la machine tourne, plus montrer sa peur semble dangereux : le pire moment pour se découvrir est justement celui où on en aurait le plus besoin",
+            "Parce que les 2 peurs sont incompatibles"
+          ],
+          "bonnesReponses": [0, 2],
+          "feedback": "a décrit le mécanisme, c décrit le piège temporel : le cycle rend la vulnérabilité de plus en plus nécessaire et de moins en moins probable, en même temps. C'est pour ça qu'on ne compte pas sur le courage spontané en pleine tempête : on prépare la sortie à froid, avec une carte. Justement, demain."
+        }
+      ],
+      "memo": {
+        "id": "ATT.4.F3",
+        "texte": "Sous la poursuite : \"est-ce que je compte encore ?\". Sous le retrait : \"je préfère me taire que d'empirer\". Deux peurs symétriques que le cycle empêche de se rencontrer : il carbure aux surfaces et affame les dessous."
+      },
+      "action": {
+        "declencheur": "la prochaine fois que tu vois la surface de «p» (un mur, un reproche, un \"c'est rien\").",
+        "action": "fais la traduction du capot, intérieurement : \"quelle peur, probablement, sous cette surface ?\". Toujours avec le mot \"probablement\", toujours pour toi : c'est une lecture de compréhension, pas une annonce.",
+        "variante": "fais aussi la traduction dans l'autre sens, sur toi : \"quelle peur, sous MA dernière surface ?\". C'est la moitié du travail que tu contrôles à 100 %, et c'est celle qui prépare le mieux la session 5.",
+        "varianteLabel": "Variante solo appuyée"
+      },
+      "aDemain": "Demain, le geste qui change le rapport de force : donner un nom à la machine, et construire la carte que vous garderez."
+    },
+    {
+      "numero": 4,
+      "titre": "nommer l'ennemi commun",
+      "rappels": [
+        {
+          "id": "ATT.4.S4.R1",
+          "type": "qcm",
+          "question": "Sous le mur de la personne en retrait, on trouve le plus souvent :",
+          "options": [
+            "De l'indifférence véritable",
+            "Une peur primaire : \"je déçois, je préfère me taire plutôt que d'empirer\"",
+            "Du calcul froid",
+            "Rien du tout"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.4.S4.R2",
+          "type": "vrai_faux",
+          "affirmation": "Le cycle carbure aux émotions primaires.",
+          "bonneReponse": false,
+          "feedback": "il carbure aux surfaces (les secondaires : reproches, murs) et affame les primaires (les peurs). Le jour où une peur se montre à découvert, la machine cale."
+        }
+      ],
+      "fiche": {
+        "titre": "un ennemi nommé est un ennemi qui a une taille",
+        "resume": "Voici le geste qui change le rapport de force : **l'externalisation**. Le principe tient en une phrase : **le problème est le problème, la personne n'est pas le problème**. Concrètement : **donnez un nom à votre machine**, un vrai nom, concret, à vous, de préférence avec une pointe d'humour : \"la spirale\", \"le manège\", \"la polka du mardi soir\". Ce n'est pas un gadget : nommer transforme la boucle en tiers, on passe de **\"toi contre moi\" à \"nous contre lui\"**. Et l'idée contre-intuitive du jour : **donner un nom presque drôle à ce qui vous fait souffrir ne le minimise pas, ça le rétrécit**. Un ennemi nommé a une taille, des habitudes, des heures de pointe : il devient prévisible, donc battable. Un garde-fou, sérieux : **\"c'est le cycle\" ne doit jamais servir à balayer le sujet réel**. Le cycle est la manière dont vous vous perdez en route, pas la preuve que la route ne compte pas. Utiliser le nom du cycle pour clore un débat, c'est la lecture-arme du niveau 3 en costume neuf, et elle est tout aussi interdite.",
+        "contenu": "Tu sais maintenant ce qu'est la machine, ses 3 formes, son moteur. Voici le geste qui change le rapport de force, emprunté à la thérapie narrative de Michael White : **l'externalisation**. Le principe tient en une phrase : **le problème est le problème, la personne n'est pas le problème**. Si tu as suivi la dimension Communication, tu as pratiqué ce geste au niveau 9 en baptisant votre désaccord perpétuel ; le voici appliqué à votre boucle, et Sue Johnson en a fait un pilier de sa méthode : **les couples qui s'en sortent parlent du cycle, pas seulement dans le cycle**.\n\nConcrètement : **donnez un nom à votre machine**. Un vrai nom, concret, à vous, de préférence avec une pointe d'humour : \"la spirale\", \"le manège\", \"la polka du mardi soir\", \"l'aspirateur\". Ce n'est pas un gadget. Nommer transforme la boucle en tiers : on passe de **\"toi contre moi\" à \"nous contre lui\"**. Et l'idée contre-intuitive du jour : **donner un nom presque drôle à ce qui vous fait souffrir ne le minimise pas, ça le rétrécit**. Un ennemi nommé a une taille, des habitudes, des heures de pointe : il devient prévisible, donc battable. L'humour est une prise de distance qui laisse le lien intact.\n\nUn garde-fou, sérieux : **\"c'est le cycle\" ne doit jamais servir à balayer le sujet réel**. Le cycle est la manière dont vous vous perdez en route, pas la preuve que la route ne compte pas. Le budget, les invités, la charge des soirées : ces sujets restent vrais et méritent leurs conversations, une fois la machine à l'arrêt. Utiliser le nom du cycle pour clore un débat, c'est **la lecture-arme du niveau 3 en costume neuf**, et elle est tout aussi interdite.",
+        "source": "Sources : Michael White (l'externalisation, thérapie narrative), Sue Johnson (parler du cycle plutôt que dans le cycle)."
+      },
+      "exercices": [
+        {
+          "id": "ATT.4.S4.E1",
+          "type": "qcm",
+          "question": "L'externalisation consiste à :",
+          "options": [
+            "Parler de ses problèmes à l'extérieur du couple",
+            "Traiter le problème comme un tiers séparé des personnes : le problème est le problème, la personne n'est pas le problème",
+            "Trouver un coupable extérieur",
+            "Éviter les sujets qui fâchent"
+          ],
+          "bonneReponse": 1,
+          "feedback": "c'est le même geste que tu utilises depuis le niveau 1 sans le savoir : \"mon système s'allume\" (au lieu de \"je suis pénible\") était déjà de l'externalisation. Aujourd'hui, il passe à l'échelle du couple."
+        },
+        {
+          "id": "ATT.4.S4.E2",
+          "type": "tri",
+          "consigne": "Classe chaque usage du nom du cycle : \"usage qui allie\" ou \"usage qui disqualifie\".",
+          "categories": ["usage qui allie", "usage qui disqualifie"],
+          "items": [
+            {
+              "texte": "\"Le manège est en train de démarrer, on fait pause 10 minutes ?\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"C'est encore ton cycle qui parle, ce que tu dis ne compte pas\"",
+              "categorie": 1
+            },
+            {
+              "texte": "\"Je crois qu'on a dansé la polka hier soir : on rejoue la scène à froid ?\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"Inutile de parler du budget, c'est juste la spirale\"",
+              "categorie": 1
+            },
+            {
+              "texte": "\"L'aspirateur nous a eus 2 fois cette semaine : il est fort en ce moment\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"Tu vois, tu recommences, c'est exactement ce que l'app appelle la poursuite\"",
+              "categorie": 1
+            }
+          ],
+          "feedback": "la frontière est nette : le nom qui allie parle de \"nous contre lui\" et laisse les sujets réels ouverts ; le nom qui disqualifie parle de \"toi\" et ferme les sujets. Note la 4 : balayer le budget au nom de la spirale, c'est offrir au cycle une victoire par forfait."
+        },
+        {
+          "id": "ATT.4.S4.E3",
+          "type": "qcm",
+          "contexte": "«p» te dit, calmement, que tes annulations répétées de vos soirées pour le travail deviennent un vrai problème. Tu sens la tension monter et tu réponds : \"attention, on est en train de rentrer dans notre cycle, là\".",
+          "question": "Pourquoi cette réponse est-elle piégeuse, alors qu'elle utilise le bon vocabulaire ?",
+          "options": [
+            "Parce qu'il fallait dire \"polka\" et pas \"cycle\"",
+            "Parce qu'il n'y a aucun cycle en vue : «p» soulève calmement un sujet réel, et invoquer le cycle sert ici à esquiver le sujet, pas à protéger le lien",
+            "Parce qu'on ne doit jamais parler du cycle devant «p»",
+            "Parce que «p» n'a pas le droit de critiquer ton travail"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le test est simple : y a-t-il une machine qui tourne (2 alarmes, escalade, surfaces qui se répondent), ou une personne qui pose calmement un sujet ? Ici, c'est un sujet. La bonne réponse ressemble à : \"tu as raison de le poser, et ça me remue un peu : je t'écoute\". Le vocabulaire du programme protège le lien ; il ne doit jamais protéger ton confort."
+        },
+        {
+          "id": "ATT.4.S4.E4",
+          "type": "vrai_faux",
+          "affirmation": "Donner un nom un peu drôle à notre cycle risque de minimiser notre souffrance.",
+          "bonneReponse": false,
+          "feedback": "c'est l'inverse qui se produit : le nom rétrécit l'ennemi, pas la souffrance. Un adversaire sans nom est partout et infini ; \"le manège du dimanche soir\" a des contours, des horaires, des points faibles. Et le sourire qu'il arrache est déjà un pas de côté hors de la danse."
+        },
+        {
+          "id": "ATT.4.S4.E5",
+          "type": "qcm_multi",
+          "question": "Que doit contenir une bonne carte du cycle (2 réponses) ?",
+          "options": [
+            "Les positions et déclencheurs des 2 danseurs, ceux de «p» restant des hypothèses",
+            "La liste des torts de «p», datée et signée",
+            "Le nom du cycle et la phrase d'armistice qui l'invoque",
+            "Un verdict définitif sur le style d'attachement de chacun"
+          ],
+          "bonnesReponses": [0, 2],
+          "feedback": "une carte sert à s'orienter, jamais à instruire un procès (b) ni à graver des étiquettes (d, tu connais la chanson depuis le niveau 1 : loupe, pas tampon). Positions, allumettes, peurs probables, nom, armistice : 5 lignes, et vous voilà équipés. Justement, c'est l'action du jour."
+        }
+      ],
+      "memo": {
+        "id": "ATT.4.F4",
+        "texte": "Nommer le cycle le transforme en tiers : on passe de \"toi contre moi\" à \"nous contre lui\", et un ennemi nommé a une taille. Mais \"c'est le cycle\" ne balaie jamais un sujet réel : la machine est le comment on se perd, pas la preuve que la route ne compte pas."
+      },
+      "action": {
+        "declencheur": "ce soir, 10 minutes au calme.",
+        "action": "écris la carte de votre cycle, 5 lignes, à garder dans vos notes comme un objet précieux :\n1. Notre cycle s'appelle : [un nom à vous, concret, avec une pointe d'humour si possible]\n2. Nos positions quand il tourne : moi, plutôt [ta position, session 1] ; «p», probablement [ton hypothèse du niveau 3]\n3. Nos allumettes préférées : [ton déclencheur principal, repris de ta carte du niveau 2] / [celui de «p», en hypothèse]\n4. Ce que chacun protège, probablement : [ta peur primaire] / [celle de «p», hypothèse douce]\n5. Notre phrase d'armistice : \"[la phrase courte qui nomme le cycle et appelle la trêve, par exemple : le manège est là, on descend ?]\"",
+        "variante": "construisez la carte ensemble, chacun ne remplissant que SES propres lignes (position, allumette, peur) ; les cases de l'autre restent son territoire. Inscrivez la relecture de la carte à votre état des lieux hebdomadaire si vous en avez un, ou à un moment calme choisi ensemble.",
+        "varianteBis": "remplis toute la carte, en marquant les lignes de «p» d'un \"hypothèse\" honnête. Une carte à moitié confirmée oriente déjà infiniment mieux que pas de carte du tout, et tes lignes à toi suffisent pour le pas de côté de demain.",
+        "varianteBisLabel": "Variante solo (complète et pleinement valable)"
+      },
+      "aDemain": "Demain, le grand final du niveau : sortir de la danse pendant qu'elle joue, et découvrir pourquoi un seul danseur suffit à changer toute la danse."
+    },
+    {
+      "numero": 5,
+      "titre": "changer de pas en pleine danse",
+      "rappels": [
+        {
+          "id": "ATT.4.S5.R1",
+          "type": "qcm",
+          "question": "\"Inutile de parler du budget, c'est juste la spirale.\" Cette phrase est :",
+          "options": [
+            "Un bon usage du nom du cycle",
+            "Un usage qui disqualifie : le nom du cycle sert ici à balayer un sujet réel",
+            "La phrase d'armistice idéale",
+            "Une preuve de maîtrise du programme"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.4.S5.R2",
+          "type": "vrai_faux",
+          "affirmation": "Sur la carte du cycle, les lignes concernant «p» sont des faits établis.",
+          "bonneReponse": false,
+          "feedback": "ce sont des hypothèses, marquées comme telles, et elles le restent tant que «p» ne les a pas confirmées. La carte oriente, elle ne juge pas."
+        }
+      ],
+      "fiche": {
+        "titre": "un seul danseur suffit à changer la danse",
+        "resume": "Dernière pièce, la plus belle : **la sortie en direct**, en 3 temps que tu possèdes déjà. **Repérer \"on y est\"** : ton premier signal du niveau 2 est ton détecteur de cycle ; ton réflexe du niveau 1, le voilà qui revient, version couple : \"notre cycle vient de s'allumer\". **Nommer**, à voix haute si possible : c'est la phrase d'armistice de votre carte (\"le manège est là, on descend ?\"). **Faire un pas de côté** : un seul geste hors de ta position. Pour la poursuite : **dire le dessous au lieu de la surface** (\"j'insiste parce que j'ai peur de ne plus compter\"). Pour le retrait : **donner un signe de vie au lieu du mur** (\"je suis là, je ne fuis pas, j'ai besoin de 10 minutes et je reviens\"). Un seul pas suffit, et c'est l'idée la plus puissante du niveau : **le cycle a besoin des 2 mouvements pour tourner. Il ne survit pas à un seul danseur.** Et la victoire, redéfinissons-la une fois pour toutes : **réussir, ce soir, c'est avoir vu le cycle et gardé le lien**, pas résoudre le sujet du soir. Nommer après coup vaut presque autant : **une machine vue est une machine qui cale de plus en plus tôt**.",
+        "contenu": "Dernière pièce, la plus belle : **la sortie en direct**. Elle tient en 3 temps, et tu possèdes déjà chacun d'eux.\n\n**Repérer \"on y est\".** Ton premier signal du niveau 2 (le corps, les pensées, les gestes) est ton détecteur de cycle : quand il s'allume face à «p» et que les surfaces commencent à se répondre, la machine démarre. Ton réflexe du niveau 1, le voilà qui revient, version couple : **\"notre cycle vient de s'allumer\"**.\n\n**Nommer**, à voix haute si possible : c'est la phrase d'armistice de votre carte (\"le manège est là, on descend ?\"). À voix basse sinon : nommer pour soi cale déjà ton propre engrenage.\n\n**Faire un pas de côté** : un seul geste hors de ta position. Pour la poursuite : **dire le dessous au lieu de la surface** (\"j'insiste parce que j'ai peur de ne plus compter\", au lieu du reproche suivant). Pour le retrait : **donner un signe de vie au lieu du mur** (\"je suis là, je ne fuis pas, j'ai besoin de 10 minutes et je reviens\"). Un seul pas suffit, et voici pourquoi, et c'est l'idée la plus puissante du niveau : **le cycle a besoin des 2 mouvements pour tourner. Il ne survit pas à un seul danseur.** Si ta relance ne vient pas, le retrait n'a plus rien à fuir ; si le mur s'entrouvre, la poursuite n'a plus rien à enfoncer. Tu ne contrôles pas la danse, mais tu contrôles ton pas, et **ton pas est la moitié de la danse**.\n\nEt la victoire, redéfinissons-la une fois pour toutes : **réussir, ce soir, c'est avoir vu le cycle et gardé le lien**. Pas résoudre le budget, pas trancher les invités : ces sujets auront leur conversation, à froid. Rater la sortie et nommer après coup (\"hier, c'était le manège, et je crois que ma peur disait...\") vaut presque autant : chaque cycle nommé, même en retard, apprend à la machine qu'elle est vue. **Une machine vue est une machine qui cale de plus en plus tôt.**",
+        "source": "Sources : Sue Johnson (Serre-moi fort, sortir du cycle par la vulnérabilité), en écho aux fenêtres du niveau 2."
+      },
+      "exercices": [
+        {
+          "id": "ATT.4.S5.E1",
+          "type": "qcm",
+          "question": "Les 3 temps de la sortie en direct :",
+          "options": [
+            "Attaquer, se défendre, gagner",
+            "Repérer \"on y est\", nommer (l'armistice), faire un pas de côté hors de sa position",
+            "Se taire, attendre, oublier",
+            "Analyser, diagnostiquer, annoncer"
+          ],
+          "bonneReponse": 1,
+          "feedback": "remarque la parenté avec sentir-nommer-choisir du niveau 2 : c'est la même fenêtre, à l'échelle du couple. Tu n'apprends pas un nouveau geste, tu élargis un geste que tu possèdes déjà."
+        },
+        {
+          "id": "ATT.4.S5.E2",
+          "type": "association",
+          "consigne": "Associe chaque position à son pas de côté.",
+          "gauche": [
+            "La poursuite (le volume qui monte)",
+            "Le retrait (le volume qui se coupe)"
+          ],
+          "droite": [
+            "Donner un signe de vie au lieu du mur : \"je suis là, je ne fuis pas, j'ai besoin de 10 minutes et je reviens\"",
+            "Dire le dessous au lieu de la surface : \"j'insiste parce que j'ai peur de ne plus compter pour toi\""
+          ],
+          "paires": [[0, 1], [1, 0]],
+          "feedback": "les 2 pas de côté ont le même principe : montrer un morceau du dessous (niveau 3 de la machine) au lieu de la surface suivante. C'est contre-intuitif et c'est exactement pour ça que ça marche : la machine ne sait danser qu'avec des surfaces."
+        },
+        {
+          "id": "ATT.4.S5.E3",
+          "type": "qcm",
+          "contexte": "Samedi, montage d'un meuble en kit. La notice résiste, le ton monte sur la bonne façon de faire, tu sens ta gorge se serrer (ton signal) et ta troisième remarque sèche se préparer.",
+          "question": "Fenêtre ouverte : la version pilotée ?",
+          "options": [
+            "Lâcher la troisième remarque, elle est prête",
+            "Repérer (\"le manège démarre\"), nommer à voix haute avec votre phrase d'armistice, et faire ton pas de côté : \"je m'énerve sur la notice mais je crois que j'ai surtout besoin qu'on y arrive ensemble\"",
+            "Quitter la pièce sans un mot pour ne pas envenimer",
+            "Prouver que ta méthode de montage est la bonne, chiffres à l'appui"
+          ],
+          "bonneReponse": 1,
+          "feedback": "note que le pas de côté ne règle pas la notice : il arrête la machine, et le meuble se monte ensuite beaucoup mieux à deux qu'à un contre un. Et si la phrase d'armistice arrache un sourire au passage, c'est le cycle qui vient de perdre gros : il ne danse pas sur de l'humour partagé."
+        },
+        {
+          "id": "ATT.4.S5.E4",
+          "type": "vrai_faux",
+          "affirmation": "Si «p» ne participe pas au programme, travailler sur le cycle ne sert à rien : il faut être 2 pour arrêter une danse à 2.",
+          "bonneReponse": false,
+          "feedback": "c'est l'inverse, et c'est la meilleure nouvelle du niveau : il faut être 2 pour que le cycle tourne, mais un seul suffit pour qu'il cale. Si ton pas change (une relance qui devient un dessous, un mur qui s'entrouvre), la machine perd la moitié de son carburant, et le pas de «p» change presque toujours en réponse, sans avoir lu une seule ligne du programme."
+        },
+        {
+          "id": "ATT.4.S5.E5",
+          "type": "qcm_multi",
+          "question": "Qu'est-ce qui compte comme une victoire contre le cycle (2 réponses) ?",
+          "options": [
+            "Avoir vu la machine et gardé le lien, même si le sujet du soir n'est pas résolu",
+            "Avoir prouvé que «p» avait tort",
+            "Avoir nommé le cycle après coup, le lendemain, et remis le sujet à une conversation à froid",
+            "Ne plus jamais avoir de tension, dès cette semaine"
+          ],
+          "bonnesReponses": [0, 2],
+          "feedback": "b est une victoire DANS le cycle, donc une victoire du cycle. d est un mirage qui fabrique de la déception. a et c sont les vraies : visibles, répétables, et cumulables. Chaque cycle vu cale plus tôt que le précédent : c'est comme ça, tour après tour, que la machine meurt."
+        }
+      ],
+      "memo": {
+        "id": "ATT.4.F5",
+        "texte": "Repérer, nommer, un pas de côté : montrer un morceau du dessous au lieu de la surface suivante. Le cycle a besoin de 2 mouvements pour tourner : un seul danseur qui change de pas suffit à le faire caler. Réussir, c'est voir la machine et garder le lien."
+      },
+      "action": {
+        "declencheur": "ce soir, au moment de fermer l'app.",
+        "action": "prépare ton pas de côté sur mesure, une phrase, écrite à l'avance parce qu'en pleine danse rien ne s'improvise : si ta position est la poursuite, ta phrase de dessous (\"j'insiste parce que...\" ) ; si c'est le retrait, ta phrase de signe de vie (\"je suis là, j'ai besoin de... et je reviens\"). Puis ta prédiction pour le niveau 5 : \"au prochain démarrage de [nom de votre cycle], je prédis que j'arriverai à [repérer / nommer / faire mon pas de côté / le voir après coup]\". Le niveau 5 ouvrira en la vérifiant.",
+        "variante": "lisez-vous vos 2 pas de côté, à froid, une fois. Les entendre une fois en temps de paix multiplie leurs chances de sortir en temps de guerre : le cerveau reconnaît les phrases qu'il a déjà croisées.",
+        "rappelStockage": {
+          "exerciceId": "ATT.4.S1.E5",
+          "etiquette": "Ta position dans le cycle (session 1)"
+        },
+        "saisie": {
+          "id": "ATT.4.S5.PRED",
+          "etiquette": "Ton pas de côté et ta prédiction",
+          "placeholder": "Mon pas de côté : ... Et au prochain démarrage de notre cycle, je prédis que j'arriverai à..."
+        }
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "ATT.4.Q1",
+        "type": "qcm",
+        "question": "Selon Sue Johnson, dans un couple pris dans un cycle négatif, le véritable adversaire est :",
+        "options": [
+          "La personne qui poursuit",
+          "La personne qui se retire",
+          "Le cycle lui-même : une boucle qui se nourrit des 2 alarmes",
+          "La belle-famille"
+        ],
+        "bonneReponse": 2
+      },
+      {
+        "id": "ATT.4.Q2",
+        "type": "qcm",
+        "question": "Chercher \"qui a commencé\" est vain parce que :",
+        "options": [
+          "Les 2 mentent",
+          "La machine n'a pas de premier maillon : chaque geste répond au geste d'avant",
+          "C'est toujours la faute du pôle retrait",
+          "C'est toujours la faute du pôle poursuite"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.4.Q3",
+        "type": "qcm",
+        "question": "Les 3 danses de Sue Johnson :",
+        "options": [
+          "Le tango, la valse, le rock",
+          "Chercher le coupable, la polka de la protestation, figer et fuir",
+          "L'attaque, la défense, la fuite",
+          "Le déni, la colère, l'acceptation"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.4.Q4",
+        "type": "qcm",
+        "question": "Un couple qui ne se dispute plus jamais depuis des mois, où les sujets sensibles ont disparu des conversations :",
+        "options": [
+          "Est forcément apaisé",
+          "Danse peut-être figer et fuir : le calme de renoncement ressemble à la paix sans en être",
+          "A résolu tous ses problèmes",
+          "N'a jamais eu de cycle"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.4.Q5",
+        "type": "qcm",
+        "question": "Sous la surface de la personne en retrait (le mur, le \"c'est rien\"), on trouve le plus souvent :",
+        "options": [
+          "De l'indifférence réelle",
+          "Une peur primaire : décevoir, empirer les choses en parlant",
+          "Du mépris",
+          "De la fatigue uniquement"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.4.Q6",
+        "type": "qcm",
+        "question": "Le cycle carbure :",
+        "options": [
+          "Aux émotions primaires, qu'il adore",
+          "Aux surfaces (reproches, murs) et il affame les peurs primaires, qui ne se rencontrent jamais",
+          "Aux sujets d'argent exclusivement",
+          "Au manque d'amour"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.4.Q7",
+        "type": "qcm",
+        "question": "Nommer son cycle (\"le manège\", \"la spirale\") sert à :",
+        "options": [
+          "Minimiser la souffrance",
+          "Le transformer en tiers : passer de \"toi contre moi\" à \"nous contre lui\", et lui donner une taille",
+          "Clore les débats gênants",
+          "Impressionner «p»"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.4.Q8",
+        "type": "qcm",
+        "question": "«p» soulève calmement un sujet réel qui te concerne, et tu réponds \"on rentre dans notre cycle, là\". Le problème :",
+        "options": [
+          "Il n'y en a pas, c'est le bon réflexe",
+          "Aucune machine ne tourne : invoquer le cycle sert ici à esquiver le sujet, c'est la version couple de la lecture-arme",
+          "Il fallait employer le mot \"polka\"",
+          "Il fallait le dire plus fort"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.4.Q9",
+        "type": "qcm",
+        "question": "L'hypothèse douce se formule :",
+        "options": [
+          "\"Tu es en pleine désactivation, c'est évident\"",
+          "\"J'ai l'impression que [moment précis + impression], je me trompe ?\", à froid et sans vocabulaire technique",
+          "\"On doit parler, maintenant\"",
+          "Uniquement par écrit"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.4.Q10",
+        "type": "qcm",
+        "question": "La fenêtre entre l'alarme et le volant s'ouvre par :",
+        "options": [
+          "La volonté pure, du premier coup",
+          "La répétition : sentir son premier signal, nommer, choisir, y compris après coup",
+          "L'absence définitive d'alarme",
+          "L'interdiction faite à «p» de tout déclencheur"
+        ],
+        "bonneReponse": 1
+      }
+    ],
+    "messageValidation": "Niveau 4 validé, et c'est le sommet de la dimension : la donnée que tu portes depuis le niveau 1, ton premier mouvement, a trouvé sa place dans la machine, la machine a un nom, et vous avez une carte et des pas de côté. Au niveau 5, promesse : arrêter le cycle est une victoire, l'empêcher de démarrer en est une plus grande, et tu vas découvrir les 3 gestes qui construisent cette sécurité au quotidien, l'accessibilité, la réactivité, l'engagement, si simples qu'ils tiennent en une question, es-tu là pour moi, et si puissants que Sue Johnson en a fait le cœur de sa méthode. Ta prédiction t'y attend.",
+    "messageEchec": "Pas encore, et c'est le niveau le plus dense de la dimension, celui où tout s'assemble : rien d'étonnant à ce qu'il demande 2 passages. Tes 5 fiches mémo racontent toute la machine, du premier engrenage au pas de côté. Relis-les tranquillement, puis retente quand tu veux : les questions t'attendront dans un ordre différent."
+  },
+  "special": null
+}
