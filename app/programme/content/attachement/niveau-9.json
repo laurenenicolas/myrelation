@@ -1,0 +1,732 @@
+{
+  "id": "ATT.9",
+  "dimension": "attachement_securite",
+  "niveau": 9,
+  "titre": "l'attachement dans les épreuves",
+  "phase": "co-creer",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "l'ennemi vient du dehors",
+      "rappels": [
+        {
+          "id": "ATT.9.S1.R1",
+          "type": "qcm",
+          "question": "La signature des personnes à sécurité gagnée :",
+          "options": [
+            "L'oubli du passé",
+            "Le récit cohérent : raconter son histoire en entier, calmement, avec du sens",
+            "L'absence d'alarme",
+            "La chance"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Garde ce récit sous la main : les épreuves de ce niveau vont lui donner ses plus beaux chapitres."
+        },
+        {
+          "id": "ATT.9.S1.R2",
+          "type": "qcm",
+          "question": "Ta vieille phrase qui ressort après une semaine épuisante, c'est :",
+          "options": [
+            "Une rechute qui annule tout",
+            "Un accent d'origine qui ressort sous fatigue : mécanique, pas verdict",
+            "La preuve qu'elle était vraie",
+            "Un signe qu'il faut tout recommencer"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Retiens bien cette lecture : les épreuves sont exactement les périodes où les accents ressortent, chez toi comme chez «p». Ce niveau va te montrer quoi en faire."
+        },
+        {
+          "id": "ATT.9.S1.R3",
+          "type": "vrai_faux",
+          "affirmation": "Face à un manque réel et important de «p», relire son carnet remplace le signal simple.",
+          "bonneReponse": false,
+          "feedback": "Un manque réel garde sa demande, l'inventaire vérifie le filtre : chaque outil à son heure. Ce réflexe d'arbitrage va servir toute la semaine."
+        },
+        {
+          "id": "ATT.9.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Vérification de ta prédiction",
+          "rappelStockage": {
+            "exerciceId": "ATT.8.S5.PRED",
+            "etiquette": "Ta prédiction du niveau 8",
+            "repli": "Repense au pari que tu avais fait en fin de niveau 8 sur ce que devient votre lien sous pression extérieure."
+          },
+          "question": "Alors, si la vie a envoyé quelque chose depuis : qu'a fait votre lien ?",
+          "options": [
+            "Plutôt un refuge : on s'est rapprochés, comme prédit ou non",
+            "Plutôt une victime collatérale : la pression est retombée sur nous",
+            "Les 2 : refuge certains jours, dégâts d'autres jours",
+            "Rien de notable cette semaine, ou je n'ai pas su lire"
+          ],
+          "feedbacksParOption": [
+            "Vous avez déjà le réflexe le plus précieux du niveau, et cette semaine va l'outiller pour les épreuves plus longues, celles qui usent dans la durée.",
+            "C'est la configuration la plus répandue, et voici la bonne nouvelle en avance : ce n'est presque jamais le lien qui est en cause, ce sont les ressources. La session d'aujourd'hui explique tout.",
+            "Réponse très lucide : la plupart des couples alternent, et la différence entre les bons et les mauvais jours a des causes précises. Ce niveau les met en lumière une par une.",
+            "Très bien : ce niveau se prépare par temps calme, exactement comme un exercice d'évacuation. Quand la vraie pression viendra, vous aurez le plan."
+          ],
+          "stocke": true
+        }
+      ],
+      "fiche": {
+        "titre": "l'ennemi vient du dehors",
+        "resume": "Promesse tenue : voici pourquoi certains couples sortent des épreuves plus soudés. La recherche a établi quelque chose de troublant : **la plupart des couples ne se cassent pas sur leurs problèmes internes**, mais sur des pressions externes mal attribuées. La crise vide les batteries de régulation, les alarmes sont à vif, les disputes montent, et le couple conclut à tort \"on va mal\" : on attribue au lien ce qui vient du contexte. D'où la phrase qui cadre tout le niveau : **l'épreuve est un amplificateur, pas un juge**. Elle ne révèle pas la vérité cachée de votre couple, elle amplifie votre façon de traverser, et une façon de traverser, ça s'apprend. Une distinction qui compte : si la souffrance vient de l'intérieur du lien (la peur, le contrôle, la violence), ce n'est pas une épreuve à traverser à deux, c'est une situation qui appelle de l'aide extérieure.",
+        "contenu": "Promesse tenue : il reste à préparer le lien à ce que la vie envoie de plus dur : la distance, les crises, les tempêtes qui viennent du dehors. Tu découvriras pourquoi certains couples sortent des épreuves plus soudés qu'avant, et comment devenir de ceux-là.\n\nCommençons par la découverte qui protège tout le reste. La recherche sur les couples sous pression a établi quelque chose de troublant : la plupart des couples ne se cassent pas sur leurs problèmes internes. Ils se cassent sur des pressions externes mal attribuées. Le mécanisme tient en 2 étapes. D'abord, l'épuisement : la patience, l'écoute, l'accessibilité, tout ce que tu as appris à donner coûte de l'énergie, et une période de crise vide précisément cette batterie-là. Ensuite, l'erreur d'attribution, que tu connais en version individuelle depuis le niveau 3 : la voici en version couple. Les disputes se multiplient, et le couple conclut \"on va mal\", alors que la vérité est ailleurs : \"on est sous pression, nos 2 alarmes sont à vif et nos batteries sont vides\". On attribue au lien ce qui vient du contexte, et cette erreur de diagnostic fait plus de dégâts que la pression elle-même.\n\nD'où la phrase qui cadre tout le niveau : l'épreuve est un amplificateur, pas un juge. Elle ne révèle pas la vérité cachée de votre couple, elle amplifie votre façon de traverser. Et une façon de traverser, ça s'apprend : c'est le programme de la semaine.\n\nUne distinction importante avant de commencer : ce niveau parle des épreuves qui viennent du dehors. Si la souffrance vient de l'intérieur du lien lui-même (la peur de l'autre, le contrôle, la violence), ce n'est pas une épreuve à traverser à deux : c'est une situation qui appelle de l'aide extérieure, et la demander est un acte de lucidité, jamais un échec."
+      },
+      "exercices": [
+        {
+          "id": "ATT.9.S1.E1",
+          "type": "qcm",
+          "question": "Sur quoi la plupart des couples se cassent-ils, d'après la recherche ?",
+          "options": [
+            "Sur leurs problèmes internes profonds",
+            "Sur des pressions externes mal attribuées : les ressources s'épuisent, les disputes montent, et le couple conclut à tort \"on va mal\"",
+            "Sur les belles saisons",
+            "Sur le choix des vacances"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Relis la mécanique : ce n'est pas la pression qui tue, c'est le mauvais diagnostic posé sur la pression. Un couple qui sait dire \"c'est le contexte, pas nous\" vient de désamorcer la moitié du danger. C'est littéralement une phrase qui sauve."
+        },
+        {
+          "id": "ATT.9.S1.E2",
+          "type": "qcm",
+          "question": "\"L'épreuve est un amplificateur, pas un juge\" signifie :",
+          "options": [
+            "L'épreuve révèle la vérité cachée du couple : s'il souffre, c'est qu'il était mauvais",
+            "L'épreuve amplifie la façon de traverser : en équipe, elle soude ; en silos, elle use ; et la façon de traverser s'apprend",
+            "L'épreuve ne change rien",
+            "Il faut chercher les épreuves pour progresser"
+          ],
+          "bonneReponse": 1,
+          "feedback": "La nuance libère de la pire conclusion : un couple qui souffre pendant une crise n'est pas un couple défectueux, c'est un couple qui traverse sans plan. Le plan, c'est exactement ce que tu repars avec à la fin de la semaine."
+        },
+        {
+          "id": "ATT.9.S1.E3",
+          "type": "association",
+          "consigne": "Associe chaque signe de période sous pression à sa vraie cause.",
+          "gauche": [
+            "La patience qui raccourcit des 2 côtés",
+            "Les micro-disputes qui se multiplient sur des riens",
+            "Le sentiment que «p» est moins là pour toi ces temps-ci",
+            "L'impression que \"le couple va mal\""
+          ],
+          "droite": [
+            "Des alarmes à vif : 2 systèmes sous stress se déclenchent plus vite, l'un contre l'autre par ricochet",
+            "L'erreur d'attribution : le contexte lu comme un problème de lien",
+            "Une batterie de régulation vide : la patience est la première dépense coupée",
+            "Des ressources d'attention aspirées par la crise, pas un désinvestissement du lien"
+          ],
+          "paires": [[0, 2], [1, 0], [2, 3], [3, 1]],
+          "feedback": "Remarque le motif : les 4 signes pointent vers le contexte, aucun vers un défaut du couple. C'est le regard que ce niveau installe : avant de juger le lien, vérifier la charge. 9 fois sur 10, c'est elle."
+        },
+        {
+          "id": "ATT.9.S1.E4",
+          "type": "qcm",
+          "contexte": "Le mois où tout tombe en même temps : une surcharge au travail pour toi, la voiture en panne, un dossier administratif qui traîne. Résultat : 3 accrochages en une semaine avec «p», sur le lave-vaisselle, sur un retard, sur rien. Une petite voix conclut : \"on n'arrête pas de se disputer, quelque chose ne va plus entre nous\".",
+          "question": "Lecture juste, au sens de cette session ?",
+          "options": [
+            "La petite voix a raison : 3 disputes, c'est un signal de fond",
+            "Erreur d'attribution classique : 2 batteries vides et 2 alarmes à vif se cognent sur des étincelles de contexte ; le diagnostic juste est \"on est sous pression\", et il change toute la suite",
+            "Il faut trancher les 3 sujets ce soir, un par un",
+            "Mieux vaut s'éloigner en attendant que ça passe"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Compare les 2 diagnostics : \"on va mal\" appelle des remises en question qui épuisent encore plus ; \"on est sous pression\" appelle de l'indulgence, des batteries à recharger et un ennemi commun. Même semaine, 2 histoires opposées. Le diagnostic est déjà un geste d'équipe."
+        },
+        {
+          "id": "ATT.9.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Honnêtement, quand la pression extérieure monte, votre configuration la plus fréquente aujourd'hui :",
+          "options": [
+            "On se rapproche : le stress nous met en mode équipe",
+            "On s'éloigne : chacun gère dans son coin, le lien passe en veille",
+            "On se frotte : les alarmes se cognent, les étincelles se multiplient",
+            "Ça dépend des épreuves : parfois équipe, parfois silos"
+          ],
+          "feedbacksParOption": [
+            "Vous partez avec le bon réflexe, et ce niveau va le rendre robuste : le mode équipe spontané tient sur les crises courtes, c'est sur les longues qu'il se travaille.",
+            "Le repli en silos est la configuration la plus silencieuse et la plus répandue : personne ne se dispute, et le lien s'use quand même. La session 3 lui est presque entièrement dédiée.",
+            "Les étincelles sous pression sont le symptôme le plus visible, et paradoxalement le plus simple à traiter : la session 2 t'offre la phrase qui en désamorce la moitié dès cette semaine.",
+            "Réponse très fine : la variable cachée est souvent le type d'épreuve (courte contre longue, la tienne contre la sienne contre la vôtre). La semaine va te donner de quoi lire chaque cas."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "ATT.9.F1",
+        "texte": "La plupart des couples se cassent sur des pressions externes mal attribuées : batteries vides, alarmes à vif, et le contexte lu comme un problème de lien. L'épreuve est un amplificateur, pas un juge : c'est la traversée qui décide."
+      },
+      "action": {
+        "declencheur": "la prochaine friction sur un rien, en période chargée (aujourd'hui ou cette semaine).",
+        "action": "avant toute autre réaction, pose-toi la question du diagnostic : \"batterie ou lien ?\". Si la semaine est lourde, dis-le à voix haute, pour vous 2 : \"je crois qu'on est surtout sous pression, là\". Regarde ce que cette seule phrase change à la suite.",
+        "variante": "ce soir, faites ensemble le relevé des pressions du moment (travail, argent, famille, santé, administratif), chacun sa liste, en 3 minutes. Voir la charge noir sur blanc remet presque toujours le lien hors de cause, et c'est le premier geste d'équipe du niveau."
+      },
+      "aDemain": "Demain, la phrase la plus rentable du niveau : comment annoncer ton stress avant qu'il parle à ta place."
+    },
+    {
+      "numero": 2,
+      "titre": "le stress annoncé",
+      "rappels": [
+        {
+          "id": "ATT.9.S2.R1",
+          "type": "qcm",
+          "question": "En période chargée, la multiplication des micro-disputes signale d'abord :",
+          "options": [
+            "Un couple qui va mal",
+            "Des batteries de régulation vides et des alarmes à vif : le contexte, pas le lien",
+            "Un manque d'amour",
+            "Une incompatibilité de fond"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.9.S2.R2",
+          "type": "vrai_faux",
+          "affirmation": "L'épreuve révèle la vérité cachée d'un couple : s'il souffre pendant, c'est qu'il était défectueux avant.",
+          "bonneReponse": false,
+          "feedback": "L'épreuve amplifie la façon de traverser, elle ne juge pas le fond. Un couple qui souffre en crise est un couple sans plan, pas un couple défectueux."
+        }
+      ],
+      "fiche": {
+        "titre": "le stress annoncé",
+        "resume": "Le stress non annoncé **parle à ta place** : ton plus sec, patience plus courte, regard ailleurs. «p» ne voit pas ton dossier ni ta deadline : ne lui parvient que la traduction, et son alarme la prend personnellement. Un stress muet devient un problème de couple en 3 jours. L'antidote est peut-être la phrase la plus rentable du niveau : **\"je traverse une période sous pression, et ce n'est pas contre toi\"**. Annoncer n'est pas se plaindre : la plainte cherche un coupable, l'annonce donne une carte. Et **\"ce n'est pas contre toi\" dit à l'avance vaut 10 excuses après** : l'excuse répare un dégât, l'annonce l'empêche.",
+        "contenu": "Voici le mécanisme le plus sournois des périodes chargées : le stress non annoncé parle à ta place. Il parle par ton ton plus sec, ta patience plus courte, tes réponses plus rares, ton regard ailleurs. Et comme «p» ne voit pas ton dossier, ta deadline ou ton inquiétude, «p» ne reçoit que la traduction : de la distance, de la froideur, de l'agacement. Son alarme fait alors ce qu'elle sait faire : elle prend ça personnellement. Un stress muet devient un problème de couple en 3 jours.\n\nL'antidote tient en une phrase, et c'est peut-être la plus rentable du niveau : \"je traverse une période sous pression en ce moment, et ce n'est pas contre toi\". Annoncer son stress n'est pas se plaindre : la plainte cherche un coupable ou un sauveur, l'annonce donne une carte. Elle change la lecture de toute une semaine : le ton sec de mercredi sera lu comme de la charge, pas comme du rejet. Et l'idée contre-intuitive qui va avec : \"ce n'est pas contre toi\" dit à l'avance vaut 10 excuses après. L'excuse répare un dégât ; l'annonce l'empêche.\n\nL'annonce complète a 3 étages, tous facultatifs sauf le premier : la météo (\"grosse pression jusqu'à vendredi\"), la traduction (\"si je suis ⟨sèche|sec⟩ ou ailleurs, c'est ça\"), et le besoin, en précis, comme tu sais faire depuis le niveau 6 (\"ce qui m'aiderait : des soirées simples, et le point administratif remis à la semaine prochaine\").\n\nEt dans l'autre sens : quand «p» annonce sa pression, la réception est la même qu'au niveau 5 : la preuve d'impact avant tout (\"merci de me le dire, je m'adapte\"), sans le prendre pour soi, sans le résoudre d'office. Un stress annoncé et bien reçu, c'est une épreuve qui vient de perdre son pouvoir de division."
+      },
+      "exercices": [
+        {
+          "id": "ATT.9.S2.E1",
+          "type": "qcm",
+          "question": "Un stress non annoncé :",
+          "options": [
+            "Reste invisible et sans effet sur le couple",
+            "Parle à ta place (ton sec, patience courte, distance) et «p» reçoit la traduction comme personnelle",
+            "Se règle tout seul",
+            "Est plus poli qu'un stress annoncé"
+          ],
+          "bonneReponse": 1,
+          "feedback": "C'est le trajet exact d'un stress muet : charge invisible, traduction visible, alarme d'en face qui personnalise. Trois jours suffisent pour qu'un dossier de travail devienne \"un problème entre nous\". L'annonce coupe le trajet à la source."
+        },
+        {
+          "id": "ATT.9.S2.E2",
+          "type": "tri",
+          "consigne": "Classe chaque phrase : \"annonce qui protège\" ou \"plainte qui divise\".",
+          "categories": ["Annonce qui protège", "Plainte qui divise"],
+          "items": [
+            { "texte": "\"Grosse pression jusqu'à vendredi : si je suis ailleurs, c'est ça, pas toi\"", "categorie": 0 },
+            { "texte": "\"De toute façon je porte tout dans cette maison\"", "categorie": 1 },
+            { "texte": "\"Ce qui m'aiderait cette semaine : des soirées simples, sans grandes discussions\"", "categorie": 0 },
+            { "texte": "\"Tu ne te rends même pas compte de ce que je vis\"", "categorie": 1 },
+            { "texte": "\"Je suis à cran à cause du boulot, préviens-moi si ça déborde sur toi\"", "categorie": 0 },
+            { "texte": "Soupirer fort en espérant que «p» demande", "categorie": 1 }
+          ],
+          "feedback": "Regarde la différence de construction : les annonces donnent une carte (la source, la traduction, le besoin), les plaintes cherchent un coupable, et la 6 est un test, tu sais depuis le niveau 2 comment ils finissent. Même stress, 2 destins de semaine complètement différents."
+        },
+        {
+          "id": "ATT.9.S2.E3",
+          "type": "vrai_faux",
+          "affirmation": "Dire 'ce n'est pas contre toi' à l'avance est moins utile que s'excuser après coup.",
+          "bonneReponse": false,
+          "feedback": "L'excuse répare un dégât déjà fait ; l'annonce empêche le dégât. Et il y a un bonus : l'alarme de «p», prévenue, ne s'allume même pas, alors que l'excuse arrive toujours après l'incendie. En période de charge, l'annonce est ton meilleur investissement."
+        },
+        {
+          "id": "ATT.9.S2.E4",
+          "type": "qcm",
+          "contexte": "Tu entres dans 2 semaines de rush : un dossier à rendre, des journées à rallonge. Mercredi soir, «p» te raconte sa journée et tu t'entends répondre par monosyllabes, l'œil sur tes notes.",
+          "question": "Version pilotée de la situation, au sens de cette session ?",
+          "options": [
+            "Continuer : «p» finira bien par comprendre tout seul",
+            "L'annonce, faite dès le début du rush (ou réparée maintenant, mieux vaut tard) : \"je suis en plein rush jusqu'au 15, si je suis ailleurs le soir c'est ça, pas toi ; ce qui m'aiderait : qu'on garde 10 vraies minutes après le dîner, et le reste en mode simple\"",
+            "T'excuser chaque soir sans rien expliquer",
+            "Annuler toute vie de couple jusqu'au 15"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Remarque tout ce que cette annonce contient : la source, la date de fin (ton vieux réflexe du rendez-vous net), la traduction, et un besoin précis qui préserve 10 minutes complètes, l'équipement de survie dont on reparle demain. Deux phrases, et les 2 semaines changent de nature : «p» devient ⟨alliée|allié⟩ du rush au lieu d'en être la victime."
+        },
+        {
+          "id": "ATT.9.S2.E5",
+          "type": "qcm_multi",
+          "question": "Quand «p» t'annonce sa période de pression, la bonne réception (2 réponses) :",
+          "options": [
+            "La preuve d'impact d'abord : \"merci de me le dire, je m'adapte\"",
+            "Le prendre un peu pour toi quand même, au cas où",
+            "Ne pas le prendre pour toi et ne pas résoudre d'office : la carte est donnée, c'est déjà l'essentiel",
+            "Profiter de l'annonce pour ressortir tes propres griefs"
+          ],
+          "bonnesReponses": [0, 2],
+          "feedback": "b et d transforment un cadeau en munition : une annonce est un acte de confiance, elle expose une fragilité pour protéger le lien. La recevoir proprement (merci, adaptation, zéro procès) donne à «p» toutes les raisons de recommencer, et un couple où le stress s'annonce des 2 côtés est presque impossible à diviser."
+        }
+      ],
+      "memo": {
+        "id": "ATT.9.F2",
+        "texte": "Le stress muet parle à ta place et «p» le prend personnellement. L'annonce donne une carte : la météo, la traduction (\"ce n'est pas contre toi\"), le besoin précis. Dit à l'avance, ça vaut 10 excuses après."
+      },
+      "action": {
+        "declencheur": "ta prochaine période de charge, même modeste (ou celle en cours).",
+        "action": "fais l'annonce complète à «p», en 2 phrases : la météo avec sa date de fin si tu la connais, la traduction, et 1 besoin précis. Si le stress a déjà parlé à ta place cette semaine, l'annonce rétroactive marche aussi : \"ces derniers jours, c'était la pression, pas toi\".",
+        "variante": "convenez d'un code météo de charge à 3 niveaux (vert, orange, rouge) que chacun peut poser en un mot, même par message. \"Semaine orange\" deviendra chez vous une phrase complète : préviens, adapte, ne personnalise pas."
+      },
+      "aDemain": "Demain, le cœur du niveau : la différence exacte entre les couples que les crises soudent et ceux qu'elles usent."
+    },
+    {
+      "numero": 3,
+      "titre": "l'équipe contre l'épreuve",
+      "rappels": [
+        {
+          "id": "ATT.9.S3.R1",
+          "type": "qcm",
+          "question": "\"Je suis sous pression en ce moment, ce n'est pas contre toi\" est :",
+          "options": [
+            "Une plainte",
+            "Une annonce : elle donne une carte et change la lecture de toute la semaine",
+            "Une excuse tardive",
+            "Un aveu de faiblesse"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.9.S3.R2",
+          "type": "vrai_faux",
+          "affirmation": "Quand «p» annonce sa période de pression, la priorité est de proposer des solutions pour la faire cesser.",
+          "bonneReponse": false,
+          "feedback": "La preuve d'impact d'abord (\"merci, je m'adapte\"), sans personnaliser ni résoudre d'office. La carte est donnée : c'est déjà l'essentiel."
+        }
+      ],
+      "fiche": {
+        "titre": "l'équipe contre l'épreuve",
+        "resume": "Face à une vraie crise, il n'existe que 2 configurations. **Les silos** : chacun gère sa part dans son coin, personne ne se dispute, et le lien s'use en silence ; c'est la configuration la plus trompeuse, parce qu'elle ressemble à de la force. **L'équipe** : le problème est sorti du couple et posé en face, nous contre ça, avec 3 gestes : le point de situation court et borné, la répartition dite à voix haute, et les micro-moments de lien préservés. Car c'est l'idée contre-intuitive du jour : **reporter le couple à après la crise est la stratégie qui perd**, les 10 minutes complètes sont un équipement de survie. Une épreuve traversée en équipe fabrique des preuves qu'aucun quotidien ne peut produire : \"on a traversé ça, ensemble, et ça a tenu\".",
+        "contenu": "Face à une vraie crise (un coup dur financier, la santé d'un proche, une période noire au travail), il n'existe que 2 configurations, et tout ce niveau tient dans leur différence.\n\nLes silos : chacun gère sa part dans son coin, par courage, par pudeur, ou pour \"ne pas rajouter\". Personne ne se dispute, et le lien s'use en silence : au bout de quelques semaines, on partage un logement et une crise, plus une vie. C'est la configuration la plus répandue, et la plus trompeuse, parce qu'elle ressemble à de la force.\n\nL'équipe : le problème est sorti du couple et posé en face, comme vous avez appris à le faire avec votre cycle au niveau 4. Nous contre ça. Trois gestes la font tenir. Le point de situation : court, régulier, à heure à peu près fixe (\"5 minutes ce soir : où on en est, qui fait quoi demain\"), qui remplace les mises à jour anxieuses en continu. La répartition dite à voix haute : les charges invisibles nourrissent les rancœurs, les charges nommées font des coéquipiers. Et les micro-moments de lien préservés, et c'est l'idée contre-intuitive du jour : en crise, les 10 minutes complètes ne sont pas un luxe qu'on s'autorisera \"quand ça ira mieux\", elles sont l'équipement de survie. Reporter le couple à après la crise est précisément la stratégie qui perd : c'est maintenant que les 2 systèmes ont besoin de preuves.\n\nVoici alors la promesse du niveau, honorée : pourquoi certains couples sortent plus soudés. Parce qu'une épreuve traversée en équipe fabrique des preuves d'un calibre qu'aucun quotidien ne peut produire : \"on a traversé ça, ensemble, et ça a tenu\". Ces preuves-là pèsent des années. L'épreuve amplifie, tu le sais : en équipe, elle amplifie le lien. Ces traversées méritent leur ligne dans ton carnet.\n\nEt si l'épreuve dépasse ce qu'un couple peut porter (un deuil, une maladie grave), un professionnel n'est pas un aveu d'échec : c'est un renfort que l'équipe recrute."
+      },
+      "exercices": [
+        {
+          "id": "ATT.9.S3.E1",
+          "type": "qcm",
+          "question": "La configuration en silos, c'est :",
+          "options": [
+            "Une dispute permanente",
+            "Chacun gère sa part dans son coin, sans conflit : le lien s'use en silence, et au bout de quelques semaines on partage une crise, plus une vie",
+            "La meilleure façon de protéger l'autre",
+            "Une configuration rare"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Retiens son déguisement : les silos ressemblent à de la force et à de la délicatesse (\"je ne veux pas rajouter\"). C'est ce qui les rend si répandus. Mais l'alarme de «p» ne lit pas \"courage\", elle lit \"distance\", et la tienne aussi. La pudeur bien intentionnée fabrique de la solitude à 2."
+        },
+        {
+          "id": "ATT.9.S3.E2",
+          "type": "association",
+          "consigne": "Associe chaque geste d'équipe à ce qu'il remplace.",
+          "gauche": [
+            "Le point de situation : 5 minutes, à heure à peu près fixe",
+            "La répartition des charges dite à voix haute",
+            "Les 10 minutes complètes préservées, même en pleine crise",
+            "\"Nous contre ça\" : le problème posé en face, hors du couple"
+          ],
+          "droite": [
+            "Le sentiment diffus que l'autre \"ne fait pas sa part\", qui fermente en rancœur",
+            "La recherche d'un coupable à l'intérieur du couple",
+            "Les mises à jour anxieuses en continu, qui gardent la crise allumée toute la journée",
+            "Le couple mis en pause \"jusqu'à ce que ça aille mieux\""
+          ],
+          "paires": [[0, 2], [1, 0], [2, 3], [3, 1]],
+          "feedback": "Remarque que les 4 gestes coûtent, en tout, moins de 20 minutes par jour. L'équipe n'est pas une affaire d'héroïsme ni de temps : c'est une affaire de structure. Vingt minutes structurées battent des journées entières de bonne volonté diffuse."
+        },
+        {
+          "id": "ATT.9.S3.E3",
+          "type": "qcm",
+          "contexte": "Le mois noir : une grosse réparation imprévue dans le logement, et le même mois, un contrat important qui tombe à l'eau côté finances. Version silos : tu enchaînes les devis en silence, «p» refait les comptes de son côté, les soirées deviennent fonctionnelles, chacun protège l'autre en se taisant.",
+          "question": "Au sens de cette session, que manque-t-il, et par quoi commencer ce soir ?",
+          "options": [
+            "Rien : chacun fait sa part, c'est l'essentiel",
+            "Il manque l'équipe : ce soir, sortir le problème du couple (\"ok, on a un mois noir en face de nous\"), faire le point de 5 minutes (où on en est, qui fait quoi), nommer la répartition, et protéger 10 vraies minutes qui ne parlent ni de devis ni de comptes",
+            "Il faut en parler toute la soirée, tous les soirs",
+            "Il faut décider qui est responsable de la situation"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Compare les 2 ambiances au bout de 3 semaines : en silos, 2 personnes épuisées qui s'aiment de loin ; en équipe, 2 personnes épuisées qui se tiennent. La fatigue est la même, le lien non. Et note l'option c : la crise en continu use autant que le silence, le point de situation existe précisément pour borner le sujet."
+        },
+        {
+          "id": "ATT.9.S3.E4",
+          "type": "vrai_faux",
+          "affirmation": "En pleine crise, prendre 10 minutes de légèreté à 2 (rire, marcher, une série) est une perte de temps qu'on rattrapera après.",
+          "bonneReponse": false,
+          "feedback": "C'est l'équipement de survie, pas la récompense : ces minutes rechargent exactement la batterie que la crise vide, et elles rappellent aux 2 systèmes pourquoi l'équipe existe. Les couples qui sortent soudés ne sont pas ceux qui ont le moins souffert : ce sont ceux qui n'ont jamais mis le lien en pause."
+        },
+        {
+          "id": "ATT.9.S3.E5",
+          "type": "qcm_multi",
+          "question": "Pourquoi une épreuve traversée en équipe soude-t-elle durablement (2 réponses) ?",
+          "options": [
+            "Parce qu'elle fabrique des preuves d'un calibre qu'aucun quotidien ne produit : \"ça a tangué fort, et ça a tenu\"",
+            "Parce que la souffrance est bonne en soi",
+            "Parce que l'épreuve amplifie la façon de traverser : en équipe, elle amplifie le lien",
+            "Parce qu'après une crise, on n'a plus le droit de se disputer"
+          ],
+          "bonnesReponses": [0, 2],
+          "feedback": "b et d rateraient tout le propos : personne ne cherche l'épreuve, et l'après-crise reste une vie normale. Ce qui change, c'est le socle : un couple qui détient la preuve \"on a traversé ça\" aborde tous les orages suivants avec une longueur d'avance. C'est de la sécurité gagnée en accéléré."
+        }
+      ],
+      "memo": {
+        "id": "ATT.9.F3",
+        "texte": "Deux configurations : les silos (chacun gère, le lien s'use en silence) ou l'équipe (nous contre ça, point de situation, charges nommées, 10 minutes préservées). Reporter le couple à après la crise est la stratégie qui perd : l'équipe se soude pendant."
+      },
+      "action": {
+        "declencheur": "ce soir, que vous soyez en période calme ou chargée.",
+        "action": "si une charge est en cours, propose le premier point de situation de 5 minutes (\"où on en est, qui fait quoi, et on n'en parle plus après\"). Si tout est calme, fais l'exercice à blanc : demande à «p» \"si un gros truc nous tombait dessus, tu voudrais qu'on s'organise comment ?\". Les équipes se forment au sec.",
+        "varianteLabel": "Variante solo",
+        "variante": "si la charge est la tienne seule, applique le format à ton propre chantier : un point avec toi-même, la charge écrite noir sur blanc, et 10 minutes de lien préservées quand même. Un seul coéquipier structuré change déjà la configuration."
+      },
+      "aDemain": "Demain, l'épreuve la plus discrète du programme : la distance, et pourquoi la demi-heure bizarre des retrouvailles est en réalité une excellente nouvelle."
+    },
+    {
+      "numero": 4,
+      "titre": "la distance et les retrouvailles",
+      "rappels": [
+        {
+          "id": "ATT.9.S4.R1",
+          "type": "qcm",
+          "question": "La configuration qui use un couple en silence pendant une crise :",
+          "options": [
+            "L'équipe",
+            "Les silos : chacun gère sa part dans son coin, et le lien passe en veille",
+            "Le point de situation",
+            "Les 10 minutes préservées"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.9.S4.R2",
+          "type": "vrai_faux",
+          "affirmation": "Les micro-moments de lien pendant une crise sont un luxe à remettre à après.",
+          "bonneReponse": false,
+          "feedback": "C'est l'équipement de survie : ils rechargent la batterie exacte que la crise vide. Le couple mis en pause pendant l'épreuve est la stratégie qui perd."
+        }
+      ],
+      "fiche": {
+        "titre": "la distance et les retrouvailles",
+        "resume": "L'épreuve la plus discrète : la séparation physique. Bonne nouvelle fondamentale : ton système n'a pas besoin de présence constante, il a besoin de **continuité**, la certitude que le lien existe même quand le corps est ailleurs. L'idée contre-intuitive du jour : **à distance, la régularité bat l'intensité**. L'alarme ne mesure pas la profondeur des échanges, elle mesure leur prévisibilité : ce qui arrive à heure à peu près fixe la laisse dormir. Et la fameuse demi-heure bizarre des retrouvailles n'est pas un signal d'alarme : c'est **du réaccordage**, mécanique et prévisible, que le sas de retrouvailles (vrai bonjour bref, transition annoncée, moment complet) transforme en atterrissage en douceur.",
+        "contenu": "L'épreuve la plus discrète, maintenant : la séparation physique. Les déplacements, les semaines à rallonge, les périodes où l'on vit sous le même toit sans s'y croiser. Bonne nouvelle fondamentale : ton système d'attachement n'a pas besoin de présence constante. Il a besoin de continuité : la certitude que le lien existe même quand le corps est ailleurs. Et la continuité se fabrique.\n\nVoici comment, et c'est l'idée contre-intuitive du jour : à distance, la régularité bat l'intensité. Un petit signal fiable chaque jour (le message signature du matin, l'appel court mais complet du soir) construit plus de sécurité que de grandes conversations irrégulières. L'alarme ne mesure pas la profondeur des échanges, elle mesure leur prévisibilité : ce qui arrive à heure à peu près fixe la laisse dormir, ce qui arrive au hasard la garde en veille. Dix minutes complètes au téléphone valent mieux qu'une heure distraite, tu connais la règle depuis le niveau 5 : elle est encore plus vraie à distance.\n\nEt puis il y a le moment que presque tout le monde rate faute de le connaître : les retrouvailles. Après une séparation, les 2 systèmes ne se resynchronisent pas instantanément. L'un arrive souvent en manque de contact, l'autre a besoin d'un temps de transition entre ses 2 mondes. Résultat : la fameuse demi-heure bizarre du retour, faite de maladresse, de silences, parfois d'un accrochage sur rien. La lecture juste change tout : ce n'est pas un signal d'alarme, c'est du réaccordage. Deux instruments qui ont joué séparés se raccordent avant de rejouer ensemble : c'est mécanique, prévisible, et ça se prépare. Le sas de retrouvailles (un vrai bonjour de 30 secondes, puis un temps de transition annoncé, puis le moment complet) transforme la demi-heure bizarre en atterrissage en douceur."
+      },
+      "exercices": [
+        {
+          "id": "ATT.9.S4.E1",
+          "type": "qcm",
+          "question": "Ce dont ton système d'attachement a besoin pendant une séparation physique :",
+          "options": [
+            "Une présence constante, sinon rien",
+            "De la continuité : des signaux fiables et prévisibles qui disent que le lien existe, même de loin",
+            "De longues conversations quotidiennes obligatoires",
+            "De silence complet pour tester le lien"
+          ],
+          "bonneReponse": 1,
+          "feedback": "La nuance libère les 2 côtés : personne n'a besoin d'être disponible en continu, tout le monde a besoin de prévisible. C'est la sonnette du niveau 5, version longue distance : la porte est loin, mais elle sonne à heure fixe."
+        },
+        {
+          "id": "ATT.9.S4.E2",
+          "type": "tri",
+          "consigne": "Distance de 10 jours. Classe chaque pratique : \"continuité qui rassure\" ou \"irrégularité qui use\".",
+          "categories": ["Continuité qui rassure", "Irrégularité qui use"],
+          "items": [
+            { "texte": "Le message signature de 8h, tous les matins, même court", "categorie": 0 },
+            { "texte": "Trois appels d'une heure la première semaine, puis plus rien pendant 4 jours", "categorie": 1 },
+            { "texte": "L'appel du soir de 10 minutes, complet, à heure à peu près fixe", "categorie": 0 },
+            { "texte": "Répondre aux messages au hasard des disponibilités, parfois à 23h, parfois jamais", "categorie": 1 },
+            { "texte": "\"Journée chargée demain, je t'appelle à 21h\" (et l'appel arrive à 21h)", "categorie": 0 },
+            { "texte": "Une grande conversation profonde improvisée, puis le silence pour \"se laisser vivre\"", "categorie": 1 }
+          ],
+          "feedback": "Regarde les items 2 et 6 : l'intensité y est réelle, et l'alarme d'en face reste pourtant en veille permanente, parce qu'elle ne sait jamais quand le prochain signal arrive. La 5 est la championne : elle prévient, elle date, elle tient. Prévisible bat profond, à distance plus que partout."
+        },
+        {
+          "id": "ATT.9.S4.E3",
+          "type": "vrai_faux",
+          "affirmation": "La demi-heure de maladresse ou de friction au retour d'une séparation est le signe que la distance a abîmé le lien.",
+          "bonneReponse": false,
+          "feedback": "C'est du réaccordage : 2 systèmes qui ont vécu séparés se resynchronisent, et ça prend un moment, mécaniquement. La connaître à l'avance la désamorce presque entièrement : \"on est en train de se réaccorder\" est une bien meilleure lecture que \"quelque chose a changé\"."
+        },
+        {
+          "id": "ATT.9.S4.E4",
+          "type": "qcm_multi",
+          "contexte": "Retour de la mission de 10 jours de «p» à l'étranger. Toi, tu attends ce moment depuis ce matin : besoin de contact, tout de suite. «p» pose son sac, embrasse rapidement, et demande \"je prends 20 minutes de douche et je me pose, ok ?\".",
+          "question": "Deux gestes se défendent. Lesquels ?",
+          "options": [
+            "Offrir le sas : \"prends ton temps, je suis là\" et laisser «p» faire sa transition, retrouvailles complètes à 20h30",
+            "Demander un micro-contact d'abord : \"30 secondes de vrai bonjour dans les bras, et après je te laisse toute ta douche\"",
+            "Prendre le besoin de sas comme un rejet et le faire sentir toute la soirée",
+            "Suivre «p» dans toute la maison pour raconter les 10 jours immédiatement"
+          ],
+          "bonnesReponses": [0, 1],
+          "feedback": "L'arbitrage : si le système de «p» a clairement besoin d'espace pour changer de monde (tu le sais depuis le niveau 6 : l'espace joignable est une vraie réponse), le sas pur (a) est le cadeau juste, surtout si l'heure des retrouvailles est posée. Si ton propre système arrive en manque aigu, le micro-contact (b) est légitime et il coûte 30 secondes à «p» : c'est une demande précise, pas une invasion. Le grand classique des couples rodés est d'ailleurs la combinaison des 2, dans cet ordre : le vrai bonjour bref, puis le sas annoncé, puis le moment complet. Ce qui ne se défend pas : c (le test silencieux qui gâche la soirée) et d (le sas piétiné, qui garantit la friction qu'on voulait éviter)."
+        },
+        {
+          "id": "ATT.9.S4.E5",
+          "type": "qcm",
+          "contexte": "Avant le prochain départ de «p», vous avez 5 minutes pour poser votre protocole de distance.",
+          "question": "Lequel de ces plans est le plus solide, au sens de cette session ?",
+          "options": [
+            "\"On s'appelle quand on peut, on verra bien\"",
+            "\"Message le matin, appel de 10 vraies minutes vers 21h, et si une journée déborde, on prévient avec une nouvelle heure ; au retour : vrai bonjour, puis ton sas, puis la soirée à nous\"",
+            "\"Appel obligatoire d'une heure minimum chaque soir, sinon c'est mauvais signe\"",
+            "\"Pas de contact : ça fera de belles retrouvailles\""
+          ],
+          "bonneReponse": 1,
+          "feedback": "Décompose sa force : de la régularité (pas du volume), une clause de report qui garde la prévisibilité même les mauvais jours (le rendez-vous net, toujours lui), et les retrouvailles déjà chorégraphiées. L'option c mérite un mot : l'obligation lourde transforme le rituel en corvée, et une corvée finit toujours par se voir. Dix minutes désirées battent une heure due."
+        }
+      ],
+      "memo": {
+        "id": "ATT.9.F4",
+        "texte": "À distance, la régularité bat l'intensité : des signaux courts, fiables, prévisibles. Et la demi-heure bizarre du retour est du réaccordage, pas un signal d'alarme : vrai bonjour bref, sas annoncé, puis le moment complet."
+      },
+      "action": {
+        "declencheur": "la prochaine séparation de plus de 24h (déplacement, week-end séparés), ou dès ce soir en préparation.",
+        "action": "proposez votre protocole de distance en 3 lignes : le signal du matin, l'appel court à heure à peu près fixe avec sa clause de report, et le déroulé des retrouvailles (bonjour bref, sas si besoin, moment complet). Écris-le quelque part : il resservira à chaque départ.",
+        "varianteLabel": "Variante solo",
+        "variante": "si aucune séparation ne se profile, identifie le sas dont toi tu as besoin dans les retours ordinaires (le soir, après le travail) : transition d'abord ou contact d'abord ? Le dire à «p» en une phrase évitera des dizaines de demi-heures bizarres."
+      },
+      "aDemain": "Demain, la dernière pièce du niveau : réparer les ratés de crise, savoir lesquels laisser passer, et le plan d'équipe qui rassemble tout."
+    },
+    {
+      "numero": 5,
+      "titre": "réparer, alléger, durer",
+      "rappels": [
+        {
+          "id": "ATT.9.S5.R1",
+          "type": "qcm",
+          "question": "À distance, ce qui construit le plus de sécurité :",
+          "options": [
+            "De grandes conversations profondes mais irrégulières",
+            "Des signaux courts, fiables et prévisibles : la régularité bat l'intensité",
+            "Le silence pour tester le manque",
+            "Des appels obligatoires d'une heure"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.9.S5.R2",
+          "type": "vrai_faux",
+          "affirmation": "Au retour d'une séparation, demander un temps de transition avant le moment à deux est un signe de désamour.",
+          "bonneReponse": false,
+          "feedback": "C'est un système qui change de monde, et le sas annoncé est précisément ce qui rend les vraies retrouvailles possibles. Vrai bonjour bref, sas, moment complet : l'ordre gagnant."
+        }
+      ],
+      "fiche": {
+        "titre": "réparer, alléger, durer",
+        "resume": "Même les bonnes équipes se ratent en crise, c'est statistiquement inévitable. Ce qui n'est pas inévitable, c'est ce que ces ratés deviennent : non réparé, un raté de crise s'incruste ; réparé, il se transforme en preuve d'un genre précieux, **\"même nos ratés, on sait les réparer\"**. La réparation tient en 3 gestes : **nommer le moment précis, reconnaître l'impact sans plaidoirie, et le geste qui répond enfin** à la question restée sans réponse. Mais le réglage d'expert est à contre-courant : **toutes les frictions d'épreuve ne méritent pas une réparation**, les étincelles de fatigue se laissent mourir, et la légèreté répare souvent mieux qu'une conversation. Reste à tout ranger dans votre plan d'équipe : la ligne 8 de votre carte.",
+        "contenu": "Dernière vérité du niveau, et elle libère : même les bonnes équipes se ratent en crise. Une phrase sèche au pire moment, une absence le mauvais jour, un besoin pas vu. C'est statistiquement inévitable : des batteries vides ratent des signaux. Ce qui n'est pas inévitable, c'est ce que ces ratés deviennent. Car un raté en pleine détresse pèse plus lourd qu'un raté ordinaire : c'est le moment où la question unique se posait le plus fort, et où la réponse a manqué. Non réparé, il s'incruste et empoisonne de loin. Réparé, il se transforme en preuve d'un genre précieux : \"même nos ratés, on sait les réparer\".\n\nLa réparation d'après-crise tient en 3 gestes que tu connais déjà par morceaux : nommer le moment précis (jamais le procès des semaines), reconnaître l'impact sans plaidoirie (\"ce soir-là, tu avais besoin de moi et j'étais ailleurs : ça a dû peser\"), et le geste qui répond enfin à la question restée sans réponse. Si vous avez suivi la dimension Conflits et réparation, vous reconnaissez le terrain : elle consacre des niveaux entiers à cet art, et il s'applique ici mot pour mot. Sinon, ces 3 gestes suffisent déjà largement.\n\nMais voici le réglage d'expert, à contre-courant : toutes les frictions d'épreuve ne méritent pas une réparation. La plupart sont des étincelles de fatigue, et les traiter toutes transforme le couple en cellule de débriefing permanent : chaque soirée devient un point de situation, chaque accroc une conversation, et l'équipe s'épuise à s'auditer. Le tri est simple : ce qui a touché un dessous se répare ; ce qui n'était que de la fatigue se laisse mourir de sa belle mort, et un peu de légèreté (rire, futilité, une série) répare souvent mieux qu'une conversation. L'équipe a besoin d'entretien, pas de surveillance.\n\nReste à tout ranger dans votre plan d'équipe, ligne 8 de la carte, et à regarder la suite : le dernier niveau t'attend, et il inverse la perspective une dernière fois. Après avoir appris à recevoir la sécurité puis à la construire, tu vas apprendre à la donner : devenir une base sécure, le port d'attache d'où l'on part explorer et où l'on revient. Et vous écrirez la charte de votre attachement : une page, la vôtre, qui rassemble tout le chemin."
+      },
+      "exercices": [
+        {
+          "id": "ATT.9.S5.E1",
+          "type": "qcm",
+          "question": "Un raté en pleine crise (une absence le mauvais jour, une phrase sèche au pire moment) :",
+          "options": [
+            "Pèse comme n'importe quel raté ordinaire",
+            "Pèse plus lourd, car la question unique se posait au plus fort : non réparé il s'incruste, réparé il devient une preuve (\"même nos ratés, on sait les réparer\")",
+            "Doit être oublié au plus vite",
+            "Prouve que le couple n'est pas fait pour les crises"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Retiens le double destin : le même raté peut devenir un poison de longue durée ou une des preuves les plus solides du couple. La différence ne tient pas au raté, elle tient aux 3 gestes qui suivent. C'est une des asymétries les plus rentables du programme."
+        },
+        {
+          "id": "ATT.9.S5.E2",
+          "type": "remise_en_ordre",
+          "consigne": "Remets la réparation d'après-crise dans l'ordre.",
+          "items": [
+            "Le geste qui répond enfin à la question restée sans réponse",
+            "Nommer le moment précis, jamais le procès des semaines",
+            "Reconnaître l'impact, sans plaidoirie"
+          ],
+          "ordreCorrect": [1, 2, 0],
+          "feedback": "Tu reconnais la grammaire du niveau 7 : le moment, jamais les archives ; l'impact, jamais la défense. La réparation est une conversation des dessous en format express, et sa dernière marche est la seule vraiment nouvelle : le geste qui donne, avec retard mais pour de vrai, la réponse qui avait manqué."
+        },
+        {
+          "id": "ATT.9.S5.E3",
+          "type": "qcm",
+          "contexte": "La crise est passée depuis 10 jours. Hier soir, «p» a soupiré un peu fort en rangeant la cuisine, et tu te surprends à préparer un mini-débrief (\"il faut qu'on parle de ce soupir, qu'on vérifie que tout va bien entre nous\"), le 4e de la semaine.",
+          "question": "Au sens de ce niveau, le geste juste :",
+          "options": [
+            "Faire le débrief : aucune friction ne doit passer sans conversation",
+            "Ne pas faire le débrief : un soupir de fatigue n'a touché aucun dessous, le traiter en dossier transforme l'équipe en cellule d'audit permanent ; ce soir appelle de la légèreté (rire, une série, rien), et la conversation reste disponible si un vrai dessous se montre",
+            "Programmer un débrief quotidien fixe, par prudence",
+            "Noter le soupir dans un registre des incidents"
+          ],
+          "bonneReponse": 1,
+          "feedback": "C'est le piège des bons élèves : l'outil de réparation utilisé en boucle devient de la surveillance, et un couple surveillé se crispe exactement comme une alarme trop vérifiée (le niveau 8 t'a appris ce mécanisme). Le tri en une question : \"est-ce qu'un dessous a été touché ?\". Non : la légèreté répare mieux. Oui : la réparation complète, et sans attendre. Savoir ne pas ouvrir un dossier est une compétence d'expert au même titre que savoir l'ouvrir."
+        },
+        {
+          "id": "ATT.9.S5.E4",
+          "type": "qcm",
+          "contexte": "Pendant le mois noir des finances, il y a eu ce mardi : tu rentrais d'un rendez-vous difficile, tu avais besoin d'être ⟨accueillie|accueilli⟩, et «p», enseveli sous les comptes, t'a à peine ⟨regardée|regardé⟩ en lâchant \"on verra ça plus tard\". Dix jours ont passé, ça pèse encore.",
+          "question": "Version pilotée, au sens de cette session ?",
+          "options": [
+            "Laisser filer : c'était la crise, ça ne compte pas",
+            "Le procès complet du mois noir, avec toutes les pièces",
+            "La réparation ciblée, à froid : nommer le mardi précis, et si c'est toi qui reçois la réparation de «p», accueillir l'impact reconnu sans exiger de plaidoirie ; si c'est toi qui la lances, une invitation courte (\"j'aimerais qu'on répare un moment du mois dernier, 10 minutes, rien de grave\")",
+            "Attendre que «p» devine que ça pèse encore"
+          ],
+          "bonneReponse": 2,
+          "feedback": "L'option a mérite l'attention : \"c'était la crise\" explique le raté, et n'efface pas son poids : un dessous a été touché, il passe le tri, il mérite ses 10 minutes. Et note le double rôle : savoir demander une réparation est aussi précieux que savoir l'offrir. Un moment réparé à froid pèse ensuite dans le bon plateau de la balance, pour les années."
+        },
+        {
+          "id": "ATT.9.S5.E5",
+          "type": "qcm_multi",
+          "question": "Le plan d'équipe du couple contient quoi (2 réponses) ?",
+          "options": [
+            "Le signal d'annonce du stress et le point de situation borné",
+            "La liste des fautes de chacun lors des crises passées",
+            "Les 10 minutes préservées, le protocole de distance et le sas de retrouvailles",
+            "L'interdiction de toute friction pendant les épreuves"
+          ],
+          "bonnesReponses": [0, 2],
+          "feedback": "b et d décrivent un tribunal, pas une équipe : le plan ne juge personne et n'interdit rien, il structure. Cinq lignes écrites au calme, et la prochaine épreuve trouvera en face d'elle non pas 2 personnes de bonne volonté, mais une équipe équipée. La différence, tu la connais maintenant : c'est elle qui décide de ce qu'on devient."
+        }
+      ],
+      "memo": {
+        "id": "ATT.9.F5",
+        "texte": "Les ratés de crise réparés (le moment, l'impact, le geste) deviennent des preuves ; les étincelles de fatigue se laissent mourir, la légèreté répare aussi. Et le plan d'équipe s'écrit au calme : annonce, point borné, minutes préservées, distance, retrouvailles."
+      },
+      "action": {
+        "declencheur": "ce soir, 10 minutes au calme.",
+        "action": "en 3 temps courts : écris votre plan d'équipe en 5 lignes et ajoute-le en ligne 8 de votre carte (ou garde-le seul) : 1. Mon annonce de stress type : \"[ta phrase]\". 2. Notre point de situation : [durée, moment]. 3. Nos minutes préservées : [le rituel qui ne saute jamais]. 4. Notre protocole de distance : [signal du matin, appel court, clause de report]. 5. Nos retrouvailles : [bonjour bref, sas, moment complet]. S'il reste un raté de crise non réparé quelque part, choisis son moment de réparation. Puis ta prédiction pour le niveau 10 : \"au moment d'écrire notre charte, je prédis que le geste du programme qui nous restera le plus sera [le pas de côté / le pas maintenant daté / la conversation des dessous / l'heure de retour / un autre]\".",
+        "rappelStockage": {
+          "exerciceId": "ATT.9.S1.E5",
+          "etiquette": "Votre configuration sous pression (session 1)"
+        },
+        "variante": "écrivez le plan ensemble, une ligne chacun à tour de rôle, et terminez par la question du niveau : \"la dernière épreuve qu'on a traversée, on l'a passée en silos ou en équipe ?\". La réponse, quelle qu'elle soit, est le point de départ parfait pour la suite.",
+        "saisie": {
+          "id": "ATT.9.S5.PRED",
+          "etiquette": "Ta prédiction",
+          "placeholder": "Au moment d'écrire notre charte, je prédis que le geste du programme qui nous restera le plus sera..."
+        }
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "ATT.9.Q1",
+        "type": "qcm",
+        "question": "La plupart des couples se cassent :",
+        "options": [
+          "Sur leurs problèmes internes profonds",
+          "Sur des pressions externes mal attribuées : batteries vides, alarmes à vif, et le contexte lu comme un problème de lien",
+          "Sur le choix des films",
+          "Sur les belles périodes"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.9.Q2",
+        "type": "qcm",
+        "question": "\"L'épreuve est un amplificateur, pas un juge\" veut dire :",
+        "options": [
+          "L'épreuve révèle qui était défectueux",
+          "L'épreuve amplifie la façon de traverser : en équipe elle soude, en silos elle use, et la traversée s'apprend",
+          "L'épreuve n'a aucun effet",
+          "Il faut provoquer des épreuves"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.9.Q3",
+        "type": "qcm",
+        "question": "Un stress non annoncé :",
+        "options": [
+          "Reste sans effet",
+          "Parle à ta place (ton sec, distance) et «p» reçoit la traduction comme personnelle",
+          "Est une preuve de force",
+          "Protège le couple"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.9.Q4",
+        "type": "qcm",
+        "question": "L'annonce de stress complète :",
+        "options": [
+          "Un soupir appuyé",
+          "La météo, la traduction (\"ce n'est pas contre toi\"), et un besoin précis",
+          "Une liste de reproches",
+          "Un silence digne"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.9.Q5",
+        "type": "qcm",
+        "question": "La configuration en silos pendant une crise :",
+        "options": [
+          "Est bruyante et pleine de disputes",
+          "Est silencieuse : chacun gère dans son coin, et le lien s'use sans conflit",
+          "Est la meilleure protection du couple",
+          "N'existe pas"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.9.Q6",
+        "type": "vrai_faux",
+        "affirmation": "Pendant une crise, les 10 minutes de lien préservées sont un luxe à remettre à après.",
+        "bonneReponse": false
+      },
+      {
+        "id": "ATT.9.Q7",
+        "type": "qcm",
+        "question": "À distance, ce qui construit le plus de sécurité :",
+        "options": [
+          "L'intensité : de grandes conversations, quand on peut",
+          "La régularité : des signaux courts, fiables, prévisibles, avec clause de report annoncée",
+          "Le silence",
+          "Les appels obligatoires d'une heure"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.9.Q8",
+        "type": "qcm",
+        "question": "Un raté en pleine crise, réparé à froid (le moment, l'impact, le geste) :",
+        "options": [
+          "Rouvre inutilement le passé",
+          "Devient une preuve d'un genre précieux : \"même nos ratés, on sait les réparer\"",
+          "N'a aucun effet",
+          "Doit attendre au moins un an"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.9.Q9",
+        "type": "qcm",
+        "question": "Face à «p» en pleine tempête qui refuse le contact et s'isole :",
+        "options": [
+          "Insister jusqu'au câlin",
+          "Offrir l'espace en restant joignable (\"je suis là, fais-moi signe\") : pour un système qui coupe, c'est une corégulation à part entière",
+          "Le prendre comme un rejet définitif",
+          "S'isoler aussi, par principe"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.9.Q10",
+        "type": "qcm",
+        "question": "L'invitation qui ouvre une conversation des dessous :",
+        "options": [
+          "\"Il faut qu'on parle\", lâché à 23h",
+          "Datée et refusable : durée bornée, un moment précis, gravité désamorcée, le choix du moment laissé à «p»",
+          "Une convocation ferme",
+          "Une embuscade au dîner"
+        ],
+        "bonneReponse": 1
+      }
+    ],
+    "messageValidation": "Niveau 9 validé : votre lien sait désormais ce que le dehors peut envoyer, et comment on le traverse : le bon diagnostic, le stress annoncé, l'équipe contre l'épreuve, la distance apprivoisée, les ratés réparés. Le plan est écrit. Il reste le dernier niveau, et il inverse la perspective une dernière fois : après avoir appris à recevoir la sécurité puis à la construire, tu vas apprendre à la donner : devenir une base sécure, le port d'attache d'où l'on part explorer et où l'on revient. Et vous écrirez la charte de votre attachement : une page, la vôtre, qui rassemble tout le chemin. Ta prédiction t'y attend.",
+    "messageEchec": "Pas encore, et rien d'étonnant : ce niveau couvre beaucoup de terrain, du stress quotidien aux grandes traversées. Tes 5 fiches mémo tiennent tout, du diagnostic 'batterie ou lien' au plan d'équipe. Relis-les tranquillement, puis retente quand tu veux : les questions t'attendront dans un ordre différent."
+  },
+  "sources": [
+    "Le stress externe qui déborde dans le couple et l'épuisement des ressources de régulation (stress spillover) : Lisa Neff et Benjamin Karney (travaux sur le stress extérieur et la satisfaction conjugale)",
+    "Le coping dyadique (la gestion du stress à deux, la communication du stress, le soutien dyadique commun) : Guy Bodenmann (modèle du coping dyadique)",
+    "L'attribution au partenaire ou au lien de tensions causées par le contexte : littérature sur les attributions dans le couple (Fincham et Bradbury), en continuité de l'erreur d'attribution du niveau 3",
+    "La croissance après l'épreuve (certaines relations rapportent un approfondissement après une crise traversée ensemble, non automatique) : Richard Tedeschi et Lawrence Calhoun (croissance post-traumatique), formulée qualitativement et sans promesse",
+    "Les blessures d'attachement (les absences en moment de détresse aiguë, leur poids spécifique et leur réparation) : Sue Johnson (thérapie centrée sur les émotions, attachment injuries)",
+    "La séparation physique, la continuité du lien et la phase de réintégration au retour (le réaccordage) : travaux sur les couples à distance et sur la réintégration après séparation prolongée (notamment les recherches sur les couples militaires), formulés qualitativement",
+    "Le maintien du lien par des signaux réguliers et prévisibles : John Bowlby (la disponibilité du personnage d'attachement et la sécurité ressentie), Sue Johnson (l'accessibilité, en continuité du niveau 5)"
+  ],
+  "special": null
+}
