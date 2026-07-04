@@ -1,0 +1,739 @@
+{
+  "id": "ATT.2",
+  "dimension": "attachement_securite",
+  "niveau": 2,
+  "titre": "ton système d'alarme",
+  "phase": "comprendre",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "le moteur sous le capot",
+      "rappels": [
+        {
+          "id": "ATT.2.S1.R1",
+          "type": "qcm",
+          "question": "Au niveau 1, tu as appris que ton style d'attachement est avant tout :",
+          "options": [
+            "Un trait de caractère visible en toutes circonstances",
+            "L'état d'un système de sécurité, qui se montre surtout quand un lien qui compte semble incertain",
+            "Une préférence qu'on choisit",
+            "Une prédiction sur l'avenir du couple"
+          ],
+          "bonneReponse": 1,
+          "feedback": "et c'est précisément ce système qu'on ouvre aujourd'hui."
+        },
+        {
+          "id": "ATT.2.S1.R2",
+          "type": "qcm",
+          "question": "La carte de l'attachement adulte a 2 dimensions :",
+          "options": [
+            "Le passé et le présent",
+            "L'anxiété d'abandon et l'évitement de l'intimité",
+            "L'amour et l'amitié",
+            "Le corps et l'esprit"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.2.S1.R3",
+          "type": "vrai_faux",
+          "affirmation": "Un seul geste, par exemple un message resté sans réponse, suffit à identifier le style d'attachement de quelqu'un.",
+          "bonneReponse": false,
+          "feedback": "un geste isolé ouvre des hypothèses, jamais des conclusions. Garde ce réflexe précieusement : il va beaucoup servir au niveau 3."
+        },
+        {
+          "id": "ATT.2.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Vérification de ta prédiction",
+          "rappelStockage": {
+            "exerciceId": "ATT.1.S5.PRED",
+            "etiquette": "Ta prédiction du niveau 1",
+            "repli": "Repense à la prédiction que tu avais formulée en fin de niveau 1."
+          },
+          "question": "Alors, depuis : qu'a fait ton système en vrai ?",
+          "options": [
+            "Exactement ce que j'avais prédit",
+            "Autre chose que ce que j'avais prédit",
+            "L'occasion ne s'est pas présentée, ou je n'ai rien remarqué"
+          ],
+          "feedbacksParOption": [
+            "tu commences à connaître ta mécanique, et c'est exactement la compétence que ce niveau va affûter : la voir fonctionner en direct, pas seulement de mémoire.",
+            "information en or. Un système est souvent moins prévisible que son propriétaire le croit, et l'écart entre ta prédiction et le réel est le meilleur professeur de la semaine. Ce niveau va te montrer d'où vient cet écart.",
+            "parfait aussi : ce niveau installe précisément le radar qui manquait. À la fin de la semaine, ces occasions ne passeront plus inaperçues."
+          ],
+          "stocke": true
+        }
+      ],
+      "fiche": {
+        "titre": "le moteur sous le capot",
+        "resume": "Promesse tenue : ton premier mouvement révèle son moteur. Ton système d'attachement est **un dispositif de surveillance qui tourne en permanence**, en arrière-plan, et ne vérifie qu'une seule chose : **est-ce que la personne qui compte est disponible si j'en ai besoin ?** Tant que la réponse est oui, silence complet. Dès qu'elle devient incertaine, l'alarme se déclenche. Le point capital : **ce déclenchement ne se décide pas**, il est plus rapide que ta pensée, comme une alarme incendie, réglée pour sonner au moindre doute parce qu'**une fausse alerte coûte moins cher qu'un vrai feu raté**. Ton système préfère se tromper 100 fois en sonnant pour rien plutôt que de rater une seule vraie menace sur le lien. La conséquence qui change tout : **tu ne choisiras jamais si l'alarme sonne**, tu peux seulement apprendre à l'entendre plus tôt. **Sentir, nommer, choisir : c'est le programme de la semaine.**",
+        "contenu": "Promesse tenue : ton premier mouvement révèle son moteur, un système d'alarme avec ses déclencheurs et ses boutons, et tu vas apprendre à le voir s'allumer en direct, avant qu'il ne prenne le volant.\n\nCommençons par le moteur. Bowlby décrit le système d'attachement comme **un dispositif de surveillance qui tourne en permanence**, en arrière-plan, et ne vérifie qu'une seule chose : **est-ce que la personne qui compte est disponible si j'en ai besoin ?** Tant que la réponse est oui, silence complet (tu le sais du niveau 1 : les jours calmes, il dort). Dès que la réponse devient incertaine, l'alarme se déclenche.\n\nLe point capital, souligné par Levine et Heller : **ce déclenchement ne se décide pas**. Il est plus rapide que ta pensée, comme une alarme incendie, réglée pour sonner au moindre doute parce qu'**une fausse alerte coûte moins cher qu'un vrai feu raté**. Ton système préfère se tromper 100 fois en sonnant pour rien plutôt que de rater une seule vraie menace sur le lien. C'est une prouesse de conception, et la source de la plupart de tes emballements.\n\nLa conséquence qui change tout : **tu ne choisiras jamais si l'alarme sonne**. Tu peux seulement apprendre à l'entendre plus tôt, avant qu'elle n'envoie tes mains écrire le troisième message ou ta soirée se remplir de silence. **Sentir, nommer, choisir : c'est le programme de la semaine.**",
+        "source": "Sources : Bowlby (le système de surveillance), Levine et Heller (Attached, l'activation du système)."
+      },
+      "exercices": [
+        {
+          "id": "ATT.2.S1.E1",
+          "type": "qcm",
+          "question": "La question unique que ton système surveille en permanence :",
+          "options": [
+            "\"Est-ce que j'ai raison ?\"",
+            "\"Est-ce que la personne qui compte est disponible si j'en ai besoin ?\"",
+            "\"Est-ce que je suis assez bien ?\"",
+            "\"Est-ce que tout est sous contrôle ?\""
+          ],
+          "bonneReponse": 1,
+          "feedback": "une seule question, des milliers de vérifications par jour, presque toutes silencieuses. Tout ce que tu vas voir cette semaine (déclencheurs, protestation, extincteur) découle de cette question unique."
+        },
+        {
+          "id": "ATT.2.S1.E2",
+          "type": "vrai_faux",
+          "affirmation": "Avec suffisamment d'entraînement, on peut empêcher son alarme d'attachement de se déclencher.",
+          "bonneReponse": false,
+          "feedback": "le déclenchement ne se choisit pas, il est câblé plus vite que la pensée. Ce qui se travaille, c'est la suite : la fenêtre entre l'alarme et l'action. Et bonne nouvelle, cette fenêtre s'agrandit à chaque niveau de cette dimension."
+        },
+        {
+          "id": "ATT.2.S1.E3",
+          "type": "association",
+          "consigne": "Associe chaque caractéristique de l'alarme à sa raison d'être.",
+          "gauche": [
+            "Elle sonne au moindre doute",
+            "Elle est plus rapide que la pensée",
+            "Elle se calme quand la disponibilité est confirmée"
+          ],
+          "droite": [
+            "Un système de survie ne peut pas se permettre d'attendre la réflexion",
+            "Une fausse alerte coûte moins cher qu'une vraie menace ratée",
+            "Sa question unique a reçu sa réponse"
+          ],
+          "paires": [[0, 1], [1, 0], [2, 2]],
+          "feedback": "retiens surtout la première paire : ton alarme est conçue pour se tromper souvent. Ce n'est pas un défaut de fabrication, c'est le cahier des charges. Le savoir change la façon dont tu accueilleras la prochaine fausse alerte."
+        },
+        {
+          "id": "ATT.2.S1.E4",
+          "type": "qcm",
+          "contexte": "«p» est à une soirée d'équipe. Vous n'aviez rien prévu de spécial, mais à 23h30, toujours aucun signe, et tu te surprends à vérifier ton téléphone toutes les 5 minutes, alors que tu sais très bien que ce genre de soirée finit tard.",
+          "question": "Que se passe-t-il ?",
+          "options": [
+            "Tu es d'une jalousie maladive",
+            "Ton alarme a sonné sur une incertitude (aucun signe) et elle enquête, même contre l'avis de ta raison",
+            "Rien : vérifier son téléphone toutes les 5 minutes est un comportement neutre",
+            "C'est la preuve que «p» te cache quelque chose"
+          ],
+          "bonneReponse": 1,
+          "feedback": "remarque le détail qui compte : tu sais que la soirée finit tard, et l'alarme sonne quand même. Preuve qu'elle ne consulte pas ta raison avant de se déclencher : elle est plus rapide. La raison peut reprendre la main juste après, et c'est exactement la fenêtre que ce niveau t'apprend à ouvrir."
+        },
+        {
+          "id": "ATT.2.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Quand ton alarme sonne, où l'entends-tu en premier ?",
+          "options": [
+            "Dans le corps : estomac noué, gorge serrée, chaleur, cœur qui accélère",
+            "Dans les pensées : scénarios, relectures, films qui tournent en boucle",
+            "Dans les gestes : téléphone en main, occupation soudaine, rangement, sport",
+            "Nulle part sur le moment : je ne la remarque qu'après coup, une fois la réaction passée"
+          ],
+          "feedbacksParOption": [
+            "le corps est le capteur le plus rapide et le plus fiable, tu pars avec une longueur d'avance. Ta mission cette semaine : le remarquer de plus en plus tôt.",
+            "les pensées qui tournent sont une alarme déjà bien lancée. Cette semaine, tu vas apprendre à remonter le fil : souvent, le corps avait sonné quelques secondes avant le premier scénario.",
+            "tes mains savent avant toi. C'est très courant, et très exploitable : le geste devient ton détecteur (téléphone saisi = alarme en cours). On s'en sert dès l'action du jour.",
+            "c'est le point de départ le plus fréquent chez les systèmes qui coupent le signal, et il n'a rien de bloquant : l'après-coup est un excellent terrain d'entraînement, et le radar se construit exactement comme ça. La session 5 t'y aidera précisément."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "ATT.2.F1",
+        "texte": "Ton alarme d'attachement sonne plus vite que ta pensée et préfère 100 fausses alertes à une vraie menace ratée. Tu ne choisis pas quand elle sonne : tu choisis ce qui se passe après."
+      },
+      "action": {
+        "declencheur": "la prochaine fois que tu remarques un des signes de ta réponse d'aujourd'hui (le corps, les pensées ou les gestes).",
+        "action": "joue au chronomètre : demande-toi \"depuis combien de temps mon alarme sonnait avant que je la remarque ?\". Juste la question, sans correction ni jugement. Tu viens de faire ta première mesure de fenêtre.",
+        "variante": "raconte à «p» l'image de l'alarme incendie (elle préfère les fausses alertes, c'est son cahier des charges) et demandez-vous mutuellement : la tienne sonne plutôt fort, ou plutôt en sourdine ?"
+      },
+      "aDemain": "Demain, tu dessines la carte de tes déclencheurs, et tu vas découvrir que les plus puissants sont des choses qui n'arrivent pas."
+    },
+    {
+      "numero": 2,
+      "titre": "la carte de tes déclencheurs",
+      "rappels": [
+        {
+          "id": "ATT.2.S2.R1",
+          "type": "qcm",
+          "question": "Pourquoi ton alarme préfère-t-elle les fausses alertes ?",
+          "options": [
+            "Parce qu'elle est mal réglée",
+            "Parce qu'une fausse alerte coûte moins cher au système qu'une vraie menace ratée",
+            "Parce qu'elle aime le drame",
+            "Parce qu'elle ne préfère rien du tout"
+          ],
+          "bonneReponse": 1,
+          "feedback": "c'est le cahier des charges d'un système de survie. L'accepter, c'est déjà moins lui en vouloir."
+        },
+        {
+          "id": "ATT.2.S2.R2",
+          "type": "vrai_faux",
+          "affirmation": "L'objectif de ce niveau est d'empêcher l'alarme de sonner.",
+          "bonneReponse": false,
+          "feedback": "l'objectif est d'ouvrir la fenêtre entre l'alarme et l'action. L'alarme, elle, sonnera toute ta vie, et c'est très bien ainsi : c'est elle qui garde tes liens."
+        }
+      ],
+      "fiche": {
+        "titre": "tes déclencheurs préférés sont des choses qui n'arrivent pas",
+        "resume": "Chaque alarme a ses capteurs, et les tiens sont réglés sur mesure, par ton histoire et par ta relation actuelle : **un déclencheur repéré à l'avance perd la moitié de son pouvoir de surprise**. Il y a les déclencheurs visibles : un ton plus sec, un retard, un changement de programme. Mais voici ce que la carte révèle presque toujours : **tes déclencheurs les plus puissants sont des non-événements**. Le message qui ne vient pas, la question qui n'est pas posée, le geste habituel qui saute : l'alarme d'attachement est une des rares au monde à **sonner pour des absences**, et c'est logique, rien ne dit \"indisponible\" comme le vide. Dernier réglage, presque toujours ignoré : **les déclencheurs internes**. La fatigue, le stress, la faim n'allument rien tout seuls, mais ils **abaissent le seuil** de ton alarme : le même silence de «p» qui glisse sur toi un samedi reposé peut te transpercer un mardi soir de semaine chargée. Ce n'est pas de l'inconstance : c'est **un seuil qui bouge**.",
+        "contenu": "Chaque alarme a ses capteurs, et les tiens sont réglés sur mesure, par ton histoire (niveau 1) et par ta relation actuelle. Levine et Heller recommandent d'en dresser la carte, parce qu'**un déclencheur repéré à l'avance perd la moitié de son pouvoir de surprise**.\n\nIl y a les déclencheurs visibles : un ton plus sec, un retard, un changement de programme, une distance physique, la mention d'une personne inconnue. Mais voici ce que la carte révèle presque toujours : **tes déclencheurs les plus puissants sont des non-événements**. Le message qui ne vient pas. La question qui n'est pas posée (\"alors, ton entretien ?\"). Le geste habituel qui saute. L'alarme d'attachement est une des rares au monde à **sonner pour des absences**, et c'est logique : sa question porte sur la disponibilité, et rien ne dit \"indisponible\" comme le vide.\n\nDernier réglage, presque toujours ignoré : **les déclencheurs internes**. La fatigue, le stress, la faim, une mauvaise passe n'allument rien tout seuls, mais ils **abaissent le seuil de ton alarme**. Le même silence de «p» qui glisse sur toi un samedi reposé peut te transpercer un mardi soir de semaine chargée. Ce n'est pas de l'inconstance : c'est **un seuil qui bouge**. Le savoir t'évitera de chercher un coupable là où il n'y a qu'un réservoir vide.",
+        "source": "Source : Levine et Heller (Attached, la connaissance de ses déclencheurs)."
+      },
+      "exercices": [
+        {
+          "id": "ATT.2.S2.E1",
+          "type": "tri",
+          "consigne": "Classe chaque élément : \"déclencheur externe\" ou \"déclencheur interne\".",
+          "categories": ["déclencheur externe", "déclencheur interne"],
+          "items": [
+            { "texte": "Un ton plus sec que d'habitude", "categorie": 0 },
+            { "texte": "Une semaine à dormir 5 heures par nuit", "categorie": 1 },
+            { "texte": "Un plan modifié à la dernière minute", "categorie": 0 },
+            { "texte": "Une période de doute professionnel", "categorie": 1 },
+            {
+              "texte": "La mention d'une personne que tu ne connais pas",
+              "categorie": 0
+            },
+            { "texte": "Sauter le déjeuner et enchaîner les réunions", "categorie": 1 }
+          ],
+          "feedback": "les internes ne déclenchent rien tout seuls : ils abaissent le seuil. Les grosses alertes sont presque toujours un duo : un externe, même minuscule, qui tombe sur un interne bien installé."
+        },
+        {
+          "id": "ATT.2.S2.E2",
+          "type": "qcm",
+          "question": "Un non-événement, c'est :",
+          "options": [
+            "Un événement sans importance",
+            "Quelque chose d'attendu qui n'arrive pas (un message, une question, un geste habituel) et qui déclenche l'alarme par le vide qu'il laisse",
+            "Un événement annulé d'un commun accord",
+            "Une invention des thérapeutes"
+          ],
+          "bonneReponse": 1,
+          "feedback": "et c'est le déclencheur le plus difficile à repérer, précisément parce qu'il n'y a rien à montrer du doigt. Personne n'a rien fait : il a juste manqué quelque chose. Le nommer est la seule sortie propre."
+        },
+        {
+          "id": "ATT.2.S2.E3",
+          "type": "vrai_faux",
+          "affirmation": "Si je réagis différemment au même comportement de «p» selon les jours, c'est que je suis quelqu'un d'instable.",
+          "bonneReponse": false,
+          "feedback": "ton seuil bouge avec ton état interne, c'est mécanique. Et cette phrase, offerte à «p» au bon moment (\"mon seuil est bas ce soir, je suis à plat\"), désamorce plus de soirées qu'on ne l'imagine : elle remplace une accusation par une information."
+        },
+        {
+          "id": "ATT.2.S2.E4",
+          "type": "qcm",
+          "contexte": "Le matin d'un entretien important pour toi, «p» part travailler en lançant simplement \"à ce soir\", sans un mot pour ton entretien. Toute la matinée, une petite déception te colle à la peau.",
+          "question": "Sur quoi ton alarme a-t-elle sonné ?",
+          "options": [
+            "Sur rien : tu inventes",
+            "Sur un non-événement : le mot d'encouragement attendu n'est pas venu, et le vide a été lu comme un signal sur le lien",
+            "Sur une trahison caractérisée",
+            "Sur ton entretien lui-même"
+          ],
+          "bonneReponse": 1,
+          "feedback": "note bien : «p» n'a rien fait. C'est exactement ce qui rend les non-événements si faciles à ruminer et si difficiles à dire : il n'y a rien à reprocher, juste un manque à ressentir. La formule propre existe pourtant : \"il m'a manqué un mot ce matin\". Une information, pas un procès."
+        },
+        {
+          "id": "ATT.2.S2.E5",
+          "type": "remise_en_ordre",
+          "consigne": "Remets dans l'ordre la chaîne d'une alerte, du monde extérieur jusqu'à toi.",
+          "items": [
+            "La fenêtre s'ouvre : tu as le choix de la suite",
+            "Un événement ou un vide se produit",
+            "L'alarme sonne : ton premier signal apparaît",
+            "Ton système le traduit en question sur le lien (\"est-ce que je compte ?\")",
+            "Une envie d'agir monte : vérifier, relancer, se fermer"
+          ],
+          "ordreCorrect": [1, 3, 2, 4, 0],
+          "feedback": "l'étape décisive est la deuxième, la traduction. Ce n'est jamais l'événement brut qui sonne, c'est ce qu'il semble dire du lien. Deux personnes, même événement, deux traductions, deux alarmes complètement différentes : voilà pourquoi «p» ne réagit pas comme toi, et réciproquement."
+        }
+      ],
+      "memo": {
+        "id": "ATT.2.F2",
+        "texte": "Tes déclencheurs les plus puissants sont souvent des non-événements : l'alarme d'attachement sonne pour des absences. Et ton seuil bouge avec ton état interne : la même situation sonne 2 fois plus fort un jour de fatigue."
+      },
+      "action": {
+        "declencheur": "ce soir, un moment calme.",
+        "action": "écris ta carte express en 5 lignes : tes 3 déclencheurs externes les plus fiables, ton non-événement le plus sensible, et ton déclencheur interne principal (fatigue, stress, faim...). Garde-la précieusement : elle resservira au niveau 4, pour une construction plus grande.",
+        "variante": "échangez chacun 1 seul déclencheur de votre carte, le moins accusateur, formulé comme une information technique (\"mon alarme sonne vite quand un plan change à la dernière minute\"), jamais comme un reproche."
+      },
+      "aDemain": "Demain, la pièce la plus spectaculaire du moteur : pourquoi ton système, pour rapprocher «p», choisit parfois des gestes qui font exactement l'inverse."
+    },
+    {
+      "numero": 3,
+      "titre": "la protestation, une question d'amour mal posée",
+      "rappels": [
+        {
+          "id": "ATT.2.S3.R1",
+          "type": "qcm",
+          "question": "Un non-événement, c'est :",
+          "options": [
+            "Un événement raté",
+            "Quelque chose d'attendu qui n'arrive pas, et que l'alarme lit comme un signal sur le lien",
+            "Une soirée annulée d'un commun accord",
+            "Un jour sans dispute"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.2.S3.R2",
+          "type": "vrai_faux",
+          "affirmation": "La fatigue ou le stress peuvent déclencher une alerte à eux seuls, sans aucun événement extérieur.",
+          "bonneReponse": false,
+          "feedback": "ils abaissent le seuil, ils ne sonnent pas tout seuls. C'est le duo interne + externe (même minuscule) qui fait les grosses alertes."
+        }
+      ],
+      "fiche": {
+        "titre": "la protestation, une question d'amour mal posée",
+        "resume": "Que fait le système quand l'alarme sonne et que rien ne la calme ? Il monte le volume : c'est **la protestation**, la deuxième vitesse du système d'attachement. Son catalogue chez l'adulte : relancer en rafale, guetter, punir par la distance ou le silence, tenir les comptes, faire réagir. Sous chacun de ces gestes, toujours la même question : **es-tu là pour moi ?** Et sous la question, l'émotion primaire, presque toujours identique : **la peur de perdre le lien**. La colère, le reproche, la froideur ne sont que ses costumes de scène. Voici le paradoxe au cœur du niveau : **la protestation veut rapprocher, et elle éloigne**. Le système continue pourtant, pour une raison précise : pour une alarme en alerte, **une réponse négative vaut mieux que pas de réponse du tout**. C'est déchirant de logique. Une frontière claire pour finir : la protestation cherche à rétablir un lien, **jamais à surveiller ni contrôler** : fouiller, exiger des comptes, isoler, c'est du contrôle, un tout autre sujet.",
+        "contenu": "Que fait le système quand l'alarme sonne et que rien ne la calme ? Il monte le volume. Bowlby a nommé ça **la protestation** : la deuxième vitesse du système d'attachement. Levine et Heller en dressent le catalogue chez l'adulte : relancer en rafale, guetter (le téléphone, l'heure de connexion), punir par la distance ou le silence, tenir les comptes (\"c'est toujours moi qui...\"), faire réagir (se rendre moins disponible exprès, mentionner quelqu'un), menacer de partir sans le penser.\n\nSous chacun de ces gestes, toujours la même question : **es-tu là pour moi ?** Si tu as suivi la dimension Communication, tu as appris au niveau 8 à entendre cette question sous les mots ; voici le moteur qui la fabrique. Et sous la question, l'émotion primaire, presque toujours identique : **la peur de perdre le lien**. La colère, le reproche, la froideur ne sont que ses costumes de scène.\n\nVoici maintenant le paradoxe au cœur du niveau : **la protestation veut rapprocher, et elle éloigne**. Le système continue pourtant, pour une raison précise : une dispute, un reproche, même une froideur qui blesse prouvent que le lien répond encore. Pour une alarme en alerte, **une réponse négative vaut mieux que pas de réponse du tout**. C'est déchirant de logique.\n\nUne frontière claire pour finir : la protestation cherche à rétablir un lien, **jamais à surveiller ni contrôler l'autre**. Fouiller un téléphone, exiger des comptes, isoler : ce n'est plus de l'attachement, c'est du contrôle, et la dimension Confiance et soutien y consacre un niveau entier.",
+        "source": "Sources : Bowlby (la protestation), Levine et Heller (Attached, les comportements de protestation)."
+      },
+      "exercices": [
+        {
+          "id": "ATT.2.S3.E1",
+          "type": "qcm",
+          "question": "La question cachée sous tout comportement de protestation :",
+          "options": [
+            "\"Qui a raison ?\"",
+            "\"Es-tu là pour moi ?\"",
+            "\"Pourquoi tu me fais ça ?\"",
+            "\"Qu'est-ce que j'ai fait ?\""
+          ],
+          "bonneReponse": 1,
+          "feedback": "4 mots, toujours les mêmes, sous des déguisements infinis. À partir d'aujourd'hui, tu possèdes le décodeur, et il fonctionne d'abord sur toi."
+        },
+        {
+          "id": "ATT.2.S3.E2",
+          "type": "tri",
+          "consigne": "Classe chaque réaction : \"protestation\" ou \"signal simple\".",
+          "categories": ["protestation", "signal simple"],
+          "items": [
+            { "texte": "Envoyer un quatrième message avec juste \"?\"", "categorie": 0 },
+            {
+              "texte": "Dire \"ta soirée sans nouvelles m'a ⟨inquiétée|inquiété⟩, tu peux me prévenir la prochaine fois ?\"",
+              "categorie": 1
+            },
+            {
+              "texte": "Répondre par monosyllabes toute la soirée pour marquer le coup",
+              "categorie": 0
+            },
+            {
+              "texte": "Regarder plusieurs fois l'heure de dernière connexion de «p»",
+              "categorie": 0
+            },
+            {
+              "texte": "Demander \"j'aurais besoin de 10 minutes de vraie conversation ce soir, c'est possible ?\"",
+              "categorie": 1
+            },
+            {
+              "texte": "Glisser exprès dans la discussion le prénom d'une personne qui te trouve du charme",
+              "categorie": 0
+            }
+          ],
+          "feedback": "le signal simple donne les 2 informations qui comptent : ce qui se passe en toi, et ce que tu demandes. La protestation cache les deux et attend que «p» devine. Or personne ne réussit un test dont il ignore l'existence."
+        },
+        {
+          "id": "ATT.2.S3.E3",
+          "type": "association",
+          "consigne": "Associe chaque costume de protestation à l'émotion primaire qu'il déguise.",
+          "gauche": [
+            "Le reproche qui tombe à 23h (\"de toute façon, je passe après tout le reste\")",
+            "La froideur appliquée (\"non non, tout va bien\")",
+            "Le compte d'apothicaire (\"ça fait 3 fois que c'est moi qui appelle\")"
+          ],
+          "droite": [
+            "La peur de montrer que ça a touché",
+            "La peur que le lien ne tienne plus que par un seul bout",
+            "La peur de ne pas compter"
+          ],
+          "paires": [[0, 2], [1, 0], [2, 1]],
+          "feedback": "traduis le costume en peur, et la protestation devient lisible. Chez toi d'abord : c'est le travail de ce niveau. Chez «p», ce sera celui du niveau 3, avec des pincettes et sans étiquette."
+        },
+        {
+          "id": "ATT.2.S3.E4",
+          "type": "qcm",
+          "contexte": "«p» rentre de son cours de sport avec 1 heure de retard, sans message. À l'arrivée de «p», tu réponds à peine bonjour et tu attaques la vaisselle dans un silence appuyé.",
+          "question": "Qu'est-ce que ton système vient de faire ?",
+          "options": [
+            "Une pause bien méritée",
+            "Une protestation par la distance : punir le silence par le silence, en espérant secrètement que «p» vienne chercher le contact",
+            "Une communication claire de tes besoins",
+            "Rien : la vaisselle devait être faite"
+          ],
+          "bonneReponse": 1,
+          "feedback": "relis la fin de l'option b : \"en espérant que «p» vienne chercher le contact\". C'est le nœud : la protestation est un test dont l'autre ignore qu'il le passe. Le signal simple aurait tenu en une phrase : \"1 heure sans message, mon alarme a sonné : un texto la prochaine fois ?\". Même information, zéro épreuve à deviner."
+        },
+        {
+          "id": "ATT.2.S3.E5",
+          "type": "qcm_multi",
+          "question": "Pourquoi le système préfère-t-il parfois une dispute au silence (2 réponses) ?",
+          "options": [
+            "Parce qu'une réponse, même négative, prouve que le lien répond encore",
+            "Parce que les disputes sont agréables",
+            "Parce que pour une alarme en alerte, l'absence de réponse est pire que le conflit",
+            "Parce que la colère règle les problèmes de fond"
+          ],
+          "bonnesReponses": [0, 2],
+          "feedback": "a et c disent la même chose sous 2 angles, et c'est le paradoxe à retenir : la protestation achète une preuve de lien au prix du lien lui-même. Il existe une façon moins chère d'obtenir la même preuve : le signal simple. Tu viens de le voir à l'exercice précédent, il tient en une phrase."
+        }
+      ],
+      "memo": {
+        "id": "ATT.2.F3",
+        "texte": "La protestation pose toujours la même question en la cachant : es-tu là pour moi ? Elle veut rapprocher et elle éloigne, parce qu'une réponse négative rassure plus l'alarme que pas de réponse du tout."
+      },
+      "action": {
+        "declencheur": "la prochaine fois que tu te surprends en pleine protestation (relance en rafale, silence appuyé, pique), ou juste après.",
+        "action": "traduis-la à voix basse en sa question d'origine : \"je suis en train de demander : es-tu là pour moi ?\". Rien d'autre. La traduction seule change déjà la suite, et souvent le ton.",
+        "variante": "hors de toute tension, racontez-vous chacun votre protestation signature (la forme qu'elle prend chez vous), sur le ton de la fiche technique, avec un peu d'humour si possible. Nommée à froid, elle devient repérable à chaud."
+      },
+      "aDemain": "Demain, l'autre bouton du moteur : celui qui éteint tout de force, et pourquoi les défauts de «p» apparaissent pile quand vous vous rapprochez."
+    },
+    {
+      "numero": 4,
+      "titre": "l'extincteur",
+      "rappels": [
+        {
+          "id": "ATT.2.S4.R1",
+          "type": "qcm",
+          "question": "Sous un comportement de protestation, la question cachée est :",
+          "options": [
+            "\"Es-tu là pour moi ?\"",
+            "\"Qui commande ici ?\"",
+            "\"Pourquoi moi ?\"",
+            "\"Tu m'aimes plus que ton travail ?\""
+          ],
+          "bonneReponse": 0
+        },
+        {
+          "id": "ATT.2.S4.R2",
+          "type": "vrai_faux",
+          "affirmation": "Fouiller le téléphone de «p» est une forme normale de protestation d'attachement.",
+          "bonneReponse": false,
+          "feedback": "la protestation cherche à rétablir un lien, jamais à surveiller. Fouiller, exiger des comptes, isoler relèvent du contrôle : la frontière est nette, et la dimension Confiance et soutien y consacre un niveau entier."
+        }
+      ],
+      "fiche": {
+        "titre": "les défauts qui apparaissent pile au mauvais moment",
+        "resume": "L'alarme a un deuxième bouton, tout aussi automatique : **l'extinction forcée**. La trousse à outils des systèmes qui coupent : dévaloriser le lien, repenser à un ex, recenser les défauts de «p», plonger dans le travail ou les écrans, garder un pied dehors. Première chose à savoir, et elle est contre-intuitive : **la désactivation n'est pas du calme**, c'est une alarme gérée par étouffement, et masquer ce qu'on ressent maintient, voire augmente, l'activation du corps. **La personne détachée en apparence est souvent la plus activée de la pièce.** Deuxième chose, plus troublante : observe **le calendrier**. Les défauts qui surgissent d'un coup, l'envie brutale d'espace apparaissent avec une régularité étonnante **pile quand l'intimité monte**. Ce timing est la signature de l'extincteur : le système éteint **ce qui commence à compter trop**, parce que ce qui compte peut faire mal. Le garde-fou, essentiel : un doute de fond persiste à froid ; un doute-extincteur surgit à chaud, juste après un rapprochement, et se dissout quand la distance revient.",
+        "contenu": "L'alarme a un deuxième bouton, tout aussi automatique : **l'extinction forcée**. Levine et Heller décrivent les stratégies de désactivation, la trousse à outils des systèmes qui coupent : dévaloriser le lien (\"on n'est peut-être pas si compatibles\"), repenser à un ex ou à une personne idéale imaginaire, recenser les défauts de «p», plonger dans le travail ou les écrans, garder un pied dehors (\"je préfère ne pas trop me projeter\").\n\nPremière chose à savoir, et elle est contre-intuitive : **la désactivation n'est pas du calme**. C'est une alarme gérée par étouffement. Les travaux sur la suppression émotionnelle (Gross et Levenson) montrent que masquer ce qu'on ressent maintient, voire augmente, l'activation du corps. **La personne détachée en apparence est souvent la plus activée de la pièce**, exactement comme les bébés \"indifférents\" du niveau 1.\n\nDeuxième chose, plus troublante : observe **le calendrier**. Les défauts de «p» qui surgissent d'un coup, l'ex qui revient en tête, l'envie brutale d'espace apparaissent avec une régularité étonnante **pile quand l'intimité monte** : après un très bon week-end, une conversation profonde, un projet qui engage. Ce timing est la signature de l'extincteur : le système éteint **ce qui commence à compter trop**, parce que ce qui compte peut faire mal.\n\nLe garde-fou, essentiel : tout doute n'est pas un extincteur. **Un doute de fond persiste à froid**, loin des moments d'intimité ; **un doute-extincteur surgit à chaud**, juste après un rapprochement, et se dissout quand la distance revient. Le calendrier est ton meilleur détecteur, et il ne sert à condamner personne : ni «p», ni toi.",
+        "source": "Sources : Levine et Heller (Attached, les stratégies de désactivation), Gross et Levenson (la suppression émotionnelle et l'activation physiologique)."
+      },
+      "exercices": [
+        {
+          "id": "ATT.2.S4.E1",
+          "type": "qcm",
+          "question": "La désactivation, c'est :",
+          "options": [
+            "L'absence naturelle d'alarme chez certaines personnes",
+            "Une gestion de l'alarme par extinction forcée : couper, distancer, dévaloriser pour ne pas sentir",
+            "Une preuve de désamour définitif",
+            "Une technique de méditation"
+          ],
+          "bonneReponse": 1,
+          "feedback": "c'est le deuxième bouton automatique du moteur, le miroir exact de la protestation. Les deux gèrent la même alarme : l'une monte le volume, l'autre arrache les piles. Aucune des deux n'éteint la question de fond."
+        },
+        {
+          "id": "ATT.2.S4.E2",
+          "type": "association",
+          "consigne": "Associe chaque stratégie de désactivation à ce qu'elle cherche à éteindre.",
+          "gauche": [
+            "Recenser les défauts de «p»",
+            "Repenser à un ex ou à une personne idéale imaginaire",
+            "Plonger dans le travail juste après une conversation intime",
+            "Garder un pied dehors, ne jamais trop se projeter"
+          ],
+          "droite": [
+            "L'écho de ce qui vient d'être partagé",
+            "L'élan qui grandit trop vite",
+            "La douleur possible d'une vraie perte",
+            "Le risque de miser pour de bon sur le présent"
+          ],
+          "paires": [[0, 1], [1, 3], [2, 0], [3, 2]],
+          "feedback": "chaque outil éteint quelque chose de précis, et toujours pour la même raison : ce qui compte peut faire mal. La désactivation est une protection, pas une absence d'amour. Cette phrase te resservira au niveau 3, quand il s'agira de lire «p» sans te tromper."
+        },
+        {
+          "id": "ATT.2.S4.E3",
+          "type": "vrai_faux",
+          "affirmation": "Une personne en pleine désactivation ressent moins de stress qu'une personne en pleine protestation.",
+          "bonneReponse": false,
+          "feedback": "la suppression maintient, voire augmente, l'activation du corps. La différence est dans l'affichage, pas dans l'intensité. C'est la version adulte des bébés \"indifférents\" d'Ainsworth : la façade ment, la physiologie non."
+        },
+        {
+          "id": "ATT.2.S4.E4",
+          "type": "qcm",
+          "contexte": "Vous venez de passer votre meilleur week-end à deux depuis des mois. Lundi matin, dans le train, tu te surprends à dresser mentalement la liste des défauts de «p», avec une netteté inhabituelle.",
+          "question": "Quelle lecture ?",
+          "options": [
+            "Le week-end t'a ouvert les yeux : ces défauts sont une découverte",
+            "Le calendrier trahit un extincteur : l'intimité vient de monter d'un cran, et le système éteint ce qui commence à compter trop",
+            "Il faut en parler à «p» immédiatement, liste à l'appui",
+            "C'est le signe qu'il faut rompre"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le test tient en une question : ces \"défauts\" existaient-ils vendredi ? Oui, et ils ne te dérangeaient pas. C'est le week-end qui a changé la donne, pas «p». Note-le sans te juger : tu viens de voir l'extincteur fonctionner en direct, et c'est exactement la compétence promise par ce niveau."
+        },
+        {
+          "id": "ATT.2.S4.E5",
+          "type": "qcm_multi",
+          "question": "Comment distinguer un doute de fond d'un doute-extincteur (2 réponses) ?",
+          "options": [
+            "Le doute de fond persiste à froid, loin des moments d'intimité",
+            "Le doute-extincteur surgit juste après un rapprochement et se dissout quand la distance revient",
+            "Un vrai doute est toujours définitif",
+            "Tous les doutes signifient qu'il faut rompre"
+          ],
+          "bonnesReponses": [0, 1],
+          "feedback": "a et b forment ensemble le détecteur de calendrier. Et si le détecteur indique \"doute de fond\", ce n'est pas une condamnation non plus : c'est une information qui mérite un espace à elle (une conversation posée, un accompagnement si besoin). Le détecteur éclaire, il ne juge pas."
+        }
+      ],
+      "memo": {
+        "id": "ATT.2.F4",
+        "texte": "La désactivation n'est pas du calme : c'est une alarme éteinte de force, et le corps reste activé. Les doutes qui surgissent pile après un rapprochement sont souvent des extincteurs : regarde le calendrier avant de les croire."
+      },
+      "action": {
+        "declencheur": "la prochaine fois qu'un doute, une envie de distance ou une liste de défauts surgit à propos de «p».",
+        "action": "le réflexe calendrier : demande-toi \"que s'est-il passé entre nous dans les 48 dernières heures ?\". Si la réponse est \"on s'est rapprochés\", tu tiens probablement un extincteur : note-le, et laisse passer 2 jours avant de lui accorder du crédit.",
+        "variante": "partage l'idée du calendrier avec «p», et convenez d'une règle : chacun ne l'applique qu'à lui-même. \"Je crois que mon extincteur tourne\" est une confidence ; \"c'est ton extincteur\" est un tampon, et tu sais depuis le niveau 1 ce qu'on en fait (loupe, pas tampon)."
+      },
+      "aDemain": "Demain, tout s'assemble : sentir, nommer, choisir, la fenêtre qui empêche l'alarme de prendre le volant."
+    },
+    {
+      "numero": 5,
+      "titre": "la fenêtre entre l'alarme et le volant",
+      "rappels": [
+        {
+          "id": "ATT.2.S5.R1",
+          "type": "qcm",
+          "question": "Le détecteur de calendrier sert à :",
+          "options": [
+            "Planifier les vacances",
+            "Repérer les doutes-extincteurs, qui surgissent juste après un rapprochement et se dissolvent avec la distance",
+            "Compter les disputes",
+            "Prouver que «p» a tort"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.2.S5.R2",
+          "type": "vrai_faux",
+          "affirmation": "Sous une façade parfaitement détachée, le corps peut être aussi activé que sous une crise de larmes.",
+          "bonneReponse": true,
+          "feedback": "la suppression maintient l'activation. L'affichage peut mentir, la physiologie non."
+        }
+      ],
+      "fiche": {
+        "titre": "la fenêtre entre l'alarme et le volant",
+        "resume": "Tu connais maintenant le moteur : l'alarme, ses capteurs, ses 2 boutons automatiques. Reste la compétence qui referme la promesse du niveau : le voir s'allumer en direct. La méthode tient en 3 temps. **Sentir** : ton premier signal, identifié en session 1, est ton détecteur de fumée personnel ; plus tu le connais, plus tu gagnes de secondes. **Nommer** : mets des mots dessus (\"mon alarme sonne\", \"protestation en approche\"). Ce n'est pas un gadget : **nommer une émotion en réduit l'intensité mesurable, le mot est un frein**. **Choisir**, enfin : 3 routes s'ouvrent, le signal simple (l'information plus la demande), l'attente choisie, ou rien du tout si l'alerte était fausse. Sois honnête sur l'objectif : la fenêtre s'ouvrira d'abord 1 fois sur 10, puis 1 sur 5, puis 1 sur 2. Chaque ouverture compte double : pour la situation, et pour ton système, qui enregistre qu'**une alarme peut sonner sans conduire**. C'est, très exactement, **de la sécurité en train de se gagner**.",
+        "contenu": "Tu connais maintenant le moteur : l'alarme (session 1), ses capteurs (session 2), ses 2 boutons automatiques (sessions 3 et 4). Reste la compétence qui referme la promesse du niveau : **le voir s'allumer en direct, avant qu'il ne prenne le volant**.\n\nLa méthode tient en 3 temps. **Sentir** : ton premier signal, identifié en session 1 (le corps, les pensées ou les gestes), est ton détecteur de fumée personnel ; plus tu le connais, plus tu gagnes de secondes. **Nommer** : mets des mots dessus, à voix basse ou dans ta tête (\"mon alarme sonne\", \"protestation en approche\", \"extincteur en marche\"). Ce n'est pas un gadget : les travaux de Lieberman sur l'affect labeling montrent que **nommer une émotion en réduit l'intensité mesurable. Le mot est un frein.** **Choisir**, enfin : alarme nommée, 3 routes s'ouvrent : le signal simple (l'information plus la demande), l'attente choisie (\"je laisse passer 20 minutes et je revois\"), ou rien du tout si l'alerte était fausse.\n\nSois honnête sur l'objectif : **la fenêtre s'ouvrira d'abord 1 fois sur 10, puis 1 sur 5, puis 1 sur 2**. Chaque ouverture compte double : pour la situation, et pour ton système, qui enregistre qu'**une alarme peut sonner sans conduire**. C'est, très exactement, de la sécurité en train de se gagner, expérience par expérience.\n\nEt voici la suite du voyage : ton alarme n'existe pas en vase clos, celle de «p» sonne aussi. Au niveau 3, tu retournes la loupe : l'alarme de «p» existe aussi, avec d'autres capteurs et d'autres boutons, et tu vas apprendre à lire ce que ses réactions protègent, sans jamais coller d'étiquette.",
+        "source": "Sources : Lieberman et al. (2007, l'affect labeling), Levine et Heller (Attached)."
+      },
+      "exercices": [
+        {
+          "id": "ATT.2.S5.E1",
+          "type": "qcm",
+          "question": "Les 3 temps de la fenêtre :",
+          "options": [
+            "Analyser, accuser, conclure",
+            "Sentir, nommer, choisir",
+            "Attendre, espérer, exploser",
+            "Fuir, revenir, recommencer"
+          ],
+          "bonneReponse": 1,
+          "feedback": "dans cet ordre, et l'ordre compte : on ne peut pas nommer ce qu'on n'a pas senti, ni choisir ce qu'on n'a pas nommé. Ton premier signal (session 1) est la porte d'entrée de tout le reste."
+        },
+        {
+          "id": "ATT.2.S5.E2",
+          "type": "remise_en_ordre",
+          "consigne": "Remets dans l'ordre une alerte bien pilotée.",
+          "items": [
+            "L'enregistrement : 3 secondes pour remarquer \"je viens de le faire\"",
+            "Le signal : gorge serrée devant le téléphone muet",
+            "Le tri express : vraie incertitude, ou seuil bas ce soir ?",
+            "Le nom : \"mon alarme sonne\"",
+            "La route choisie : signal simple, attente, ou rien"
+          ],
+          "ordreCorrect": [1, 3, 2, 4, 0],
+          "feedback": "l'étape la plus oubliée est la dernière. Prendre 3 secondes pour remarquer \"je viens de le faire\" est ce qui transforme un coup de chance en compétence : ton système a besoin qu'on lui montre ses propres victoires pour les refaire."
+        },
+        {
+          "id": "ATT.2.S5.E3",
+          "type": "qcm",
+          "contexte": "Vous êtes côte à côte sur le canapé. «p» lit un message, sourit, repose le téléphone sans un mot. Tu sens une chaleur monter dans ta poitrine et une question pointue se former.",
+          "question": "Fenêtre ouverte : à quoi ressemble la version pilotée ?",
+          "options": [
+            "Poser la question pointue immédiatement, tant qu'elle est chaude",
+            "Sentir (la chaleur), nommer (\"alarme, probablement une fausse alerte\"), puis choisir : rien du tout, ou un signal léger (\"il te fait sourire, ce message ?\") sur le ton de la curiosité, pas de l'enquête",
+            "Prendre ton propre téléphone et sourire à ton tour, pour équilibrer",
+            "Quitter la pièce dignement"
+          ],
+          "bonneReponse": 1,
+          "feedback": "remarque que le signal simple peut être minuscule, et même joueur. La fenêtre ne débouche pas toujours sur une grande conversation : le plus souvent, elle mène à 3 mots posés au bon ton, ou à rien du tout. C'est ça, une alarme qui sonne sans conduire."
+        },
+        {
+          "id": "ATT.2.S5.E4",
+          "type": "vrai_faux",
+          "affirmation": "Si ma protestation part avant que j'aie rien vu venir, le travail de ce niveau a échoué.",
+          "bonneReponse": false,
+          "feedback": "la fenêtre se rate souvent, surtout au début, et l'après-coup compte autant : nommer après (\"c'était ma protestation, la vraie question était : es-tu là pour moi ?\") répare la situation et entraîne ton système pour la prochaine fois. Rater puis nommer vaut infiniment mieux que ne jamais rater parce qu'on ne regarde pas."
+        },
+        {
+          "id": "ATT.2.S5.E5",
+          "type": "qcm_multi",
+          "question": "Qu'est-ce qui agrandit réellement la fenêtre avec le temps (2 réponses) ?",
+          "options": [
+            "Connaître son premier signal par cœur",
+            "Attendre le jour où l'alarme ne sonnera plus jamais",
+            "Chaque alerte nommée, même après coup",
+            "Exiger de «p» de ne plus jamais rien déclencher"
+          ],
+          "bonnesReponses": [0, 2],
+          "feedback": "la matière première, c'est la répétition, pas la perfection. Et méfie-toi de l'option d, le piège classique : sous-traiter sa fenêtre à l'autre, c'est demander au monde de ne plus jamais sonner. Ce que «p» peut réellement offrir (et toi à «p»), c'est de la sécurité, pas du silence : le niveau 5 de cette dimension y est entièrement consacré."
+        }
+      ],
+      "memo": {
+        "id": "ATT.2.F5",
+        "texte": "Sentir, nommer, choisir : la fenêtre entre l'alarme et le volant s'ouvre par la répétition, pas par la perfection. Chaque alerte nommée, même après coup, apprend à ton système qu'une alarme peut sonner sans conduire."
+      },
+      "action": {
+        "declencheur": "ce soir, au moment de fermer l'app.",
+        "action": "reprends ton premier signal (session 1, l'app te le remontre) et écris ta prédiction du niveau : \"à la prochaine alerte, je parie que je remarquerai [mon signal] et que j'irai jusqu'à l'étape [nommer / choisir / après coup seulement]\". Vise une prédiction honnête plutôt qu'ambitieuse : elle sert à te connaître, pas à te noter. Le niveau 3 ouvrira en la vérifiant : c'est un rendez-vous.",
+        "variante": "partagez vos prédictions, chacun la sienne, et accordez-vous le droit de dire \"alarme\" à voix haute cette semaine, chacun pour soi uniquement. C'est un mot d'information, jamais un mot d'accusation.",
+        "rappelStockage": {
+          "exerciceId": "ATT.2.S1.E5",
+          "etiquette": "Ton premier signal (session 1)"
+        },
+        "saisie": {
+          "id": "ATT.2.S5.PRED",
+          "etiquette": "Ta prédiction",
+          "placeholder": "À la prochaine alerte, je parie que je remarquerai... et que j'irai jusqu'à l'étape..."
+        }
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "ATT.2.Q1",
+        "type": "qcm",
+        "question": "La question unique que ton système d'attachement surveille en permanence :",
+        "options": [
+          "\"Est-ce que j'ai raison ?\"",
+          "\"Est-ce que la personne qui compte est disponible si j'en ai besoin ?\"",
+          "\"Est-ce que je suis performant ?\"",
+          "\"Est-ce que tout est parfait ?\""
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.2.Q2",
+        "type": "qcm",
+        "question": "Ton alarme préfère les fausses alertes parce que :",
+        "options": [
+          "Elle est défectueuse",
+          "Une fausse alerte coûte moins cher au système qu'une vraie menace ratée",
+          "Elle aime avoir raison",
+          "Elle ne préfère rien"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.2.Q3",
+        "type": "qcm",
+        "question": "Un non-événement, c'est :",
+        "options": [
+          "Un événement ennuyeux",
+          "Quelque chose d'attendu qui n'arrive pas, et qui déclenche l'alarme par le vide qu'il laisse",
+          "Un rendez-vous annulé d'un commun accord",
+          "Une journée sans conflit"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.2.Q4",
+        "type": "vrai_faux",
+        "affirmation": "Le seuil de mon alarme est fixe : le même événement produit la même réaction, quel que soit mon état interne.",
+        "bonneReponse": false
+      },
+      {
+        "id": "ATT.2.Q5",
+        "type": "qcm",
+        "question": "La question cachée sous tout comportement de protestation :",
+        "options": [
+          "\"Qui a commencé ?\"",
+          "\"Es-tu là pour moi ?\"",
+          "\"Pourquoi tu ne changes pas ?\"",
+          "\"Qu'est-ce que je vaux ?\""
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.2.Q6",
+        "type": "qcm",
+        "question": "Le paradoxe de la protestation :",
+        "options": [
+          "Elle est toujours efficace",
+          "Elle veut rapprocher et elle éloigne, parce qu'une réponse négative rassure plus l'alarme que pas de réponse du tout",
+          "Elle n'existe que chez les personnes anxieuses",
+          "Elle disparaît avec l'âge"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.2.Q7",
+        "type": "qcm",
+        "question": "La désactivation, c'est :",
+        "options": [
+          "Un calme authentique et durable",
+          "Une extinction forcée de l'alarme : la façade se détache, le corps reste activé",
+          "L'absence de système d'attachement",
+          "Une preuve de maturité supérieure"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.2.Q8",
+        "type": "qcm",
+        "question": "Un doute sur ta relation surgit le lendemain d'un moment de grande complicité, puis se dissout de lui-même 2 jours plus tard. La lecture la plus probable :",
+        "options": [
+          "C'était un doute de fond à traiter d'urgence",
+          "C'était un signe qu'il faut rompre",
+          "C'était probablement un extincteur : le calendrier (juste après un rapprochement, dissous avec la distance) est le détecteur",
+          "Les doutes n'ont jamais de cause"
+        ],
+        "bonneReponse": 2
+      },
+      {
+        "id": "ATT.2.Q9",
+        "type": "qcm",
+        "question": "Dans la situation étrange d'Ainsworth, le bébé qui ne montre rien au départ de sa figure d'attachement :",
+        "options": [
+          "Est le plus serein du groupe",
+          "Applique une stratégie (couper le signal) : son stress, mesuré physiologiquement, est bien réel",
+          "N'a pas de système d'attachement",
+          "Prouve que l'attachement dépend du tempérament"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.2.Q10",
+        "type": "qcm",
+        "question": "\"Être sécure\", au sens de la carte à 2 dimensions, c'est :",
+        "options": [
+          "Un badge obtenu une fois pour toutes",
+          "Une région où l'on se trouve en ce moment : les coordonnées bougent avec les relations et les périodes",
+          "N'avoir plus jamais besoin de personne",
+          "Un trait de naissance"
+        ],
+        "bonneReponse": 1
+      }
+    ],
+    "messageValidation": "Niveau 2 validé : tu sais désormais entendre ton alarme, lire ses capteurs et reconnaître ses 2 boutons, la protestation et l'extincteur. Au niveau 3, tu retournes la loupe : l'alarme de «p» existe aussi, avec d'autres capteurs et d'autres boutons, et tu vas apprendre à lire ce que ses réactions protègent, sans jamais coller d'étiquette. Ta prédiction de la session 5 t'y attend.",
+    "messageEchec": "Pas encore, et c'est normal : ce niveau démonte une mécanique fine, et une mécanique se comprend en plusieurs passages. Tes 5 fiches mémo tiennent tout le moteur en 10 phrases. Relis-les tranquillement, puis retente quand tu veux : les questions t'attendront dans un ordre différent."
+  },
+  "special": null
+}

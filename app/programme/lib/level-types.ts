@@ -21,11 +21,26 @@
  * Exercices
  * -------------------------------------------------------------------------*/
 
+/**
+ * Rappel d'une donnée stockée ("l'app te le remontre") : `exerciceId`
+ * est la clé dans exerciseAnswers (réponse d'exercice ou saisie libre).
+ * `repli` s'affiche si la donnée est absente (repli gracieux).
+ */
+export type RappelStockage = {
+  exerciceId: string;
+  etiquette: string;
+  repli?: string;
+};
+
 export type ExoBase = {
   /** Identifiant stable du markdown (ex : COM.1.S1.E1) */
   id: string;
   /** Petit scénario de mise en situation affiché avant la question */
   contexte?: string;
+  /** Surcharge du bandeau d'étape (ex : "Vérification de ta prédiction") */
+  kicker?: string;
+  /** Donnée stockée remontrée au-dessus de l'énoncé (composant prédiction) */
+  rappelStockage?: RappelStockage;
 };
 
 export type ExoQcm = ExoBase & {
@@ -147,9 +162,9 @@ export type ActionDuJour = {
   /**
    * Rappel d'une réponse stockée, affiché dans l'action ("l'app te le
    * remontre") : l'app retrouve l'exercice par son identifiant stable
-   * et affiche l'option choisie. Repli gracieux : rien si pas de réponse.
+   * et affiche l'option choisie (ou le texte libre). Repli gracieux.
    */
-  rappelStockage?: { exerciceId: string; etiquette: string };
+  rappelStockage?: RappelStockage;
   /**
    * Saisie libre courte, stockée durablement sous `id` dans
    * exerciseAnswers (composant prédiction : formulée en fin de niveau,
@@ -171,6 +186,11 @@ export type SessionV2 = {
   exercices: Exercice[];
   memo: MemoV2;
   action: ActionDuJour;
+  /**
+   * Composant "À demain" : 1 ligne de teasing affichée sur l'écran de
+   * fin de session, pour créer le rendez-vous du lendemain.
+   */
+  aDemain?: string;
 };
 
 /** Question de quiz : mêmes types que les exercices (qcm / vrai_faux). */

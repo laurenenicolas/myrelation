@@ -1,7 +1,13 @@
 'use client';
 import { useMemo, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
-import type { FicheCours, LevelV2, QuizQuestion, SessionV2 } from '../lib/level-types';
+import type {
+  FicheCours,
+  LevelV2,
+  QuizQuestion,
+  RappelStockage,
+  SessionV2,
+} from '../lib/level-types';
 import { finDimensionOf } from '../lib/level-types';
 import type { DimensionKey, UserProfile } from '../lib/types';
 import { useProgrammeStore } from '../lib/store';
@@ -497,8 +503,18 @@ export function SessionPlayerV2({
           {session && step.kind === 'rappel' && (
             <div>
               <p className={styles.qKicker}>
-                {session.rappelsTitre ?? 'Rappel express'}
+                {session.rappels[step.i].kicker ??
+                  session.rappelsTitre ??
+                  'Rappel express'}
               </p>
+              {session.rappels[step.i].rappelStockage && (
+                <StoredAnswerRecall
+                  level={level}
+                  spec={session.rappels[step.i].rappelStockage!}
+                  g={g}
+                  boxStyle={{ marginTop: 0, marginBottom: 16 }}
+                />
+              )}
               <ExerciseView
                 exercice={session.rappels[step.i]}
                 profile={profile}
@@ -516,8 +532,17 @@ export function SessionPlayerV2({
           {session && step.kind === 'exo' && (
             <div>
               <p className={styles.qKicker}>
-                Exercice {step.i + 1} sur {session.exercices.length}
+                {session.exercices[step.i].kicker ??
+                  `Exercice ${step.i + 1} sur ${session.exercices.length}`}
               </p>
+              {session.exercices[step.i].rappelStockage && (
+                <StoredAnswerRecall
+                  level={level}
+                  spec={session.exercices[step.i].rappelStockage!}
+                  g={g}
+                  boxStyle={{ marginTop: 0, marginBottom: 16 }}
+                />
+              )}
               <ExerciseView
                 exercice={session.exercices[step.i]}
                 profile={profile}
@@ -650,6 +675,35 @@ export function SessionPlayerV2({
                 </svg>
                 Série de {streakDays} jours
               </div>
+              {session.aDemain && (
+                <div
+                  style={{
+                    marginTop: 20,
+                    padding: '14px 18px',
+                    background: '#fff',
+                    border: '1px solid rgba(42,36,34,0.09)',
+                    borderRadius: 14,
+                    maxWidth: 420,
+                    textAlign: 'left',
+                  }}
+                >
+                  <p
+                    style={{
+                      fontSize: 10.5,
+                      textTransform: 'uppercase',
+                      letterSpacing: '0.14em',
+                      fontWeight: 700,
+                      color: 'var(--d1, #E63E5C)',
+                      margin: '0 0 6px',
+                    }}
+                  >
+                    À demain
+                  </p>
+                  <p style={{ fontSize: 14, lineHeight: 1.55, margin: 0 }}>
+                    {g(session.aDemain)}
+                  </p>
+                </div>
+              )}
             </div>
           )}
 
@@ -974,32 +1028,44 @@ function StoredAnswerRecall({
   level,
   spec,
   g,
+  boxStyle,
 }: {
   level: LevelV2;
-  spec: { exerciceId: string; etiquette: string };
+  spec: RappelStockage;
   g: (t: string | undefined) => string;
+  boxStyle?: React.CSSProperties;
 }) {
   const exerciseAnswers = useProgrammeStore((s) => s.exerciseAnswers);
   const stored = exerciseAnswers[spec.exerciceId];
 
   let label: string | null = null;
-  for (const s of level.sessions) {
-    for (const e of [...s.rappels, ...s.exercices]) {
-      if (e.id !== spec.exerciceId) continue;
-      if (e.type === 'auto_positionnement' || e.type === 'qcm') {
-        if (typeof stored === 'number' && e.options[stored] !== undefined) {
-          label = e.options[stored];
-        } else if (
-          stored === 'autre' &&
-          e.type === 'auto_positionnement' &&
-          e.autre
-        ) {
-          label = e.autre.label;
+  if (
+    typeof stored === 'string' &&
+    stored !== 'autre' &&
+    stored.trim().length > 0
+  ) {
+    // Saisie libre (ex : prédiction écrite en fin de niveau précédent)
+    label = stored;
+  } else {
+    for (const s of level.sessions) {
+      for (const e of [...s.rappels, ...s.exercices]) {
+        if (e.id !== spec.exerciceId) continue;
+        if (e.type === 'auto_positionnement' || e.type === 'qcm') {
+          if (typeof stored === 'number' && e.options[stored] !== undefined) {
+            label = e.options[stored];
+          } else if (
+            stored === 'autre' &&
+            e.type === 'auto_positionnement' &&
+            e.autre
+          ) {
+            label = e.autre.label;
+          }
         }
       }
     }
   }
-  if (!label) return null;
+  const repli = !label ? spec.repli ?? null : null;
+  if (!label && !repli) return null;
 
   return (
     <div
@@ -1010,6 +1076,7 @@ function StoredAnswerRecall({
         border: '1px solid rgba(42,36,34,0.1)',
         borderLeft: '3px solid var(--d1, #E63E5C)',
         borderRadius: 12,
+        ...boxStyle,
       }}
     >
       <p
@@ -1024,7 +1091,16 @@ function StoredAnswerRecall({
       >
         {spec.etiquette}
       </p>
-      <p style={{ fontSize: 14.5, margin: 0 }}>{g(label)}</p>
+      <p
+        style={{
+          fontSize: 14.5,
+          margin: 0,
+          fontStyle: repli ? 'italic' : 'normal',
+          color: repli ? '#6B6259' : undefined,
+        }}
+      >
+        {g(label ?? repli ?? '')}
+      </p>
     </div>
   );
 }

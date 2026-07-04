@@ -11,6 +11,7 @@ import communicationNiveau8 from '../content/communication/niveau-8.json';
 import communicationNiveau9 from '../content/communication/niveau-9.json';
 import communicationNiveau10 from '../content/communication/niveau-10.json';
 import attachementNiveau1 from '../content/attachement/niveau-1.json';
+import attachementNiveau2 from '../content/attachement/niveau-2.json';
 
 /**
  * Registre des niveaux disponibles au format v2 (contenu JSON).
@@ -35,6 +36,7 @@ const V2_LEVELS: Partial<Record<DimensionKey, Record<number, LevelV2>>> = {
   },
   attachement_securite: {
     1: attachementNiveau1 as unknown as LevelV2,
+    2: attachementNiveau2 as unknown as LevelV2,
   },
 };
 
