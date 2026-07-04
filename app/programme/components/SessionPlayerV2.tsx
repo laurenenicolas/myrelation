@@ -11,6 +11,7 @@ import type {
 import { finDimensionOf } from '../lib/level-types';
 import type { DimensionKey, UserProfile } from '../lib/types';
 import { useProgrammeStore } from '../lib/store';
+import { getLevelV2 } from '../lib/v2-registry';
 import { getDimensionMeta } from '../data/dimensions';
 import { genderize, capitalizeFirst } from '../lib/accord';
 import { ExerciseView, type ExerciseResult } from './exercises/ExerciseView';
@@ -1047,18 +1048,27 @@ function StoredAnswerRecall({
     // Saisie libre (ex : prédiction écrite en fin de niveau précédent)
     label = stored;
   } else {
-    for (const s of level.sessions) {
-      for (const e of [...s.rappels, ...s.exercices]) {
-        if (e.id !== spec.exerciceId) continue;
-        if (e.type === 'auto_positionnement' || e.type === 'qcm') {
-          if (typeof stored === 'number' && e.options[stored] !== undefined) {
-            label = e.options[stored];
-          } else if (
-            stored === 'autre' &&
-            e.type === 'auto_positionnement' &&
-            e.autre
-          ) {
-            label = e.autre.label;
+    // Recherche dans tous les niveaux de la dimension : les fils rouges
+    // (ex : ATT.1.S1.E5) sont remontrés dans des niveaux ultérieurs.
+    const dimLevels: LevelV2[] = [];
+    for (let n = 1; n <= 10; n++) {
+      const l = getLevelV2(level.dimension as DimensionKey, n);
+      if (l) dimLevels.push(l);
+    }
+    for (const lvl of dimLevels) {
+      for (const s of lvl.sessions) {
+        for (const e of [...s.rappels, ...s.exercices]) {
+          if (e.id !== spec.exerciceId) continue;
+          if (e.type === 'auto_positionnement' || e.type === 'qcm') {
+            if (typeof stored === 'number' && e.options[stored] !== undefined) {
+              label = e.options[stored];
+            } else if (
+              stored === 'autre' &&
+              e.type === 'auto_positionnement' &&
+              e.autre
+            ) {
+              label = e.autre.label;
+            }
           }
         }
       }
