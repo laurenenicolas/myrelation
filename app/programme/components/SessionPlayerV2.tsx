@@ -15,6 +15,7 @@ import { getLevelV2 } from '../lib/v2-registry';
 import { getDimensionMeta } from '../data/dimensions';
 import { genderize, capitalizeFirst } from '../lib/accord';
 import { ExerciseView, type ExerciseResult } from './exercises/ExerciseView';
+import { DimensionIcon } from './DimensionIcon';
 import { FinDimensionScreen } from './FinDimensionScreen';
 import {
   trackDimensionTerminee,
@@ -474,10 +475,12 @@ export function SessionPlayerV2({
 
           {session && step.kind === 'intro' && (
             <div className={styles.center}>
-              <div className={styles.seal} aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                  <path d="M12 21s-7-4.6-7-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 7 3.5C19 16.4 12 21 12 21Z" />
-                </svg>
+              <div
+                className={styles.seal}
+                aria-hidden="true"
+                style={{ background: dimMeta?.tint }}
+              >
+                <DimensionIcon dim={dimensionKey} color={dimMeta?.deep} />
               </div>
               <p className={styles.qKicker}>
                 {capitalizeFirst(level.titre)} · session {sessionNumero} sur 6

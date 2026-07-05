@@ -7,6 +7,7 @@ import { useProgrammeStore } from '../lib/store';
 import { program } from '../lib/program';
 import { dimensionsMeta, getDimensionMeta, type DimensionMeta } from '../data/dimensions';
 import { genderize, capitalizeFirst } from '../lib/accord';
+import { DimensionIcon } from './DimensionIcon';
 
 /**
  * Écran de fin de dimension — composant standard, déclenché à la
@@ -442,9 +443,7 @@ export function FinDimensionScreen({
             animation: 'mllFdPop 0.7s 0.3s ease both',
           }}
         >
-          <svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="1.8">
-            <path d="M21 11.5a8.38 8.38 0 0 1-9 8.35 8.5 8.5 0 0 1-3.5-.75L3 21l1.9-5.5A8.38 8.38 0 1 1 21 11.5Z" strokeLinejoin="round" />
-          </svg>
+          <DimensionIcon dim={dimensionKey} color="#fff" size={46} />
         </div>
 
         {/* Le titre (après l'instant) */}
@@ -638,9 +637,11 @@ export function FinDimensionScreen({
                       boxShadow: lit ? '0 6px 16px rgba(230,62,92,0.3)' : 'none',
                     }}
                   >
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke={lit ? '#fff' : GRIS} strokeWidth="1.8">
-                      <path d="M21 11.5a8.38 8.38 0 0 1-9 8.35 8.5 8.5 0 0 1-3.5-.75L3 21l1.9-5.5A8.38 8.38 0 1 1 21 11.5Z" strokeLinejoin="round" />
-                    </svg>
+                    <DimensionIcon
+                      dim={meta.key}
+                      color={lit ? '#fff' : GRIS}
+                      size={20}
+                    />
                   </div>
                   <span
                     style={{

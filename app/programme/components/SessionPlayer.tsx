@@ -13,6 +13,7 @@ import { useProgrammeStore } from '../lib/store';
 import { getDimensionMeta } from '../data/dimensions';
 import { genderize } from '../lib/accord';
 import { CardRenderer, type CardAnswerPayload } from './cards/CardRenderer';
+import { DimensionIcon } from './DimensionIcon';
 import styles from '../programme.module.css';
 
 type Step =
@@ -264,7 +265,12 @@ export function SessionPlayer({
       <div className={styles.sBody}>
         <div key={cardKey} className={styles.sInner}>
           {step.kind === 'intro' && (
-            <IntroScreen session={session} level={level} profile={profile} />
+            <IntroScreen
+              session={session}
+              level={level}
+              profile={profile}
+              dimensionKey={dimensionKey}
+            />
           )}
           {step.kind === 'card' && currentCard && (
             <CardRenderer
@@ -320,17 +326,22 @@ function IntroScreen({
   session,
   level,
   profile,
+  dimensionKey,
 }: {
   session: SessionData;
   level: LevelData;
   profile: UserProfile;
+  dimensionKey: DimensionKey;
 }) {
+  const dimMeta = getDimensionMeta(dimensionKey);
   return (
     <div className={styles.center}>
-      <div className={styles.seal} aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-          <path d="M12 21s-7-4.6-7-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 7 3.5C19 16.4 12 21 12 21Z" />
-        </svg>
+      <div
+        className={styles.seal}
+        aria-hidden="true"
+        style={{ background: dimMeta?.tint }}
+      >
+        <DimensionIcon dim={dimensionKey} color={dimMeta?.deep} />
       </div>
       <p className={styles.qKicker}>
         Niveau {level.n} · session {session.id} · {session.kind === 'quiz' ? 'Quiz de validation' : 'Apprentissage'}
