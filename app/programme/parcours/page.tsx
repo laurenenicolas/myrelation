@@ -25,6 +25,33 @@ const QUIZ_TO_PROGRAM_DIM: Record<string, DimensionKey> = {
   soutien_coregulation: 'confiance',
 };
 
+/** Libellés FR des styles d'attachement (le style est un nom masculin, invariant). */
+const ATTACHMENT_LABELS: Record<string, string> = {
+  secure: 'sécure',
+  anxious: 'anxieux',
+  avoidant: 'évitant',
+  disorganized: 'désorganisé',
+};
+
+/** Libellés FR des phases de couple. */
+const PHASE_LABELS: Record<string, string> = {
+  lune_de_miel: 'lune de miel',
+  consolidation: 'consolidation',
+  etablissement: 'établissement',
+  longue_duree: 'longue durée',
+};
+
+/**
+ * Pills de niveau sémantiques, mêmes seuils que sur l'accueil :
+ * rouge pastel → vert pastel selon le score.
+ */
+function getLevelPill(score: number): { label: string; bg: string; color: string } {
+  if (score >= 71) return { label: 'excellent', bg: '#C2E0BD', color: '#386B33' };
+  if (score >= 51) return { label: 'solide', bg: '#DCE9C8', color: '#5F7A30' };
+  if (score >= 31) return { label: 'à renforcer', bg: '#FCE0CB', color: '#A85C2B' };
+  return { label: 'fragile', bg: '#F8D7D7', color: '#9C3F3F' };
+}
+
 export default function ParcoursPage() {
   const [hydrated, setHydrated] = useState(false);
   useEffect(() => setHydrated(true), []);
@@ -32,22 +59,48 @@ export default function ParcoursPage() {
   const prog = useProgrammeStore((s) => s.progress);
   const hasCompletedQuiz = useProgrammeStore((s) => s.hasCompletedQuiz);
   const quizResults = useProgrammeStore((s) => s.quizResults);
+  const streakDays = useProgrammeStore((s) => s.streakDays);
+
+  // Scores par dimension (depuis le test) : réutilisés par le focus,
+  // le radar et le panneau résumé de droite.
+  const dimsScored = useMemo(
+    () =>
+      dimensionsMeta.map((meta) => {
+        const quizKey = Object.entries(QUIZ_TO_PROGRAM_DIM).find(
+          ([, k]) => k === meta.key,
+        )?.[0];
+        const score = quizKey ? quizResults?.dimensionScores?.[quizKey] ?? 50 : 50;
+        const ready = program[meta.key].niveaux.some((n) => n.ready);
+        return { ...meta, score, ready };
+      }),
+    [quizResults],
+  );
 
   // Dimension "où tu en es" : le niveau le plus bas (score le plus faible)
   // parmi les dimensions jouables. C'est la seule dépliée par défaut.
   const focusKey = useMemo<DimensionKey | undefined>(() => {
-    const scored = dimensionsMeta.map((meta) => {
-      const quizKey = Object.entries(QUIZ_TO_PROGRAM_DIM).find(
-        ([, k]) => k === meta.key,
-      )?.[0];
-      const score = quizKey ? quizResults?.dimensionScores?.[quizKey] ?? 50 : 50;
-      const ready = program[meta.key].niveaux.some((n) => n.ready);
-      return { key: meta.key, score, ready };
-    });
-    const readyDims = scored.filter((d) => d.ready);
-    const pool = readyDims.length > 0 ? readyDims : scored;
+    const readyDims = dimsScored.filter((d) => d.ready);
+    const pool = readyDims.length > 0 ? readyDims : dimsScored;
     return [...pool].sort((a, b) => a.score - b.score)[0]?.key;
-  }, [quizResults]);
+  }, [dimsScored]);
+
+  // Résumé profil : score global, extrêmes, progression cumulée
+  const globalScore = Math.round(
+    dimsScored.reduce((a, d) => a + d.score, 0) / dimsScored.length,
+  );
+  const globalPill = getLevelPill(globalScore);
+  const strongest = [...dimsScored].sort((a, b) => b.score - a.score)[0];
+  const weakest = [...dimsScored].sort((a, b) => a.score - b.score)[0];
+  const totalSessionsDone = dimensionsMeta.reduce(
+    (a, m) => a + (prog[m.key]?.sessionsDone?.length ?? 0),
+    0,
+  );
+  // Un niveau est validé quand son quiz ("N.6") est dans sessionsDone.
+  const totalLevelsValidated = dimensionsMeta.reduce(
+    (a, m) =>
+      a + (prog[m.key]?.sessionsDone ?? []).filter((id) => id.endsWith('.6')).length,
+    0,
+  );
 
   // Accordéon : une seule dimension dépliée au départ (la focus).
   // `null` = état initial jamais touché → on déplie la focus.
@@ -77,7 +130,9 @@ export default function ParcoursPage() {
           quiz de validation par niveau.
         </p>
 
-        <div style={{ maxWidth: 720 }}>
+        <div className={styles.grid} style={{ maxWidth: 1100 }}>
+          {/* Colonne gauche : l'accordéon des 7 dimensions */}
+          <div>
           {dimensionsMeta.map((meta) => {
             const dim = program[meta.key];
             const sessionsDone = prog[meta.key]?.sessionsDone ?? [];
@@ -360,8 +415,335 @@ export default function ParcoursPage() {
               </div>
             );
           })}
+          </div>
+
+          {/* Colonne droite : résumé visuel du profil et des dimensions.
+              alignSelf stretch + inner sticky : le panneau suit le scroll
+              sur desktop ; en mobile la grille passe en une colonne. */}
+          <aside style={{ alignSelf: 'stretch' }}>
+            <div
+              style={{
+                position: 'sticky',
+                top: 20,
+                display: 'flex',
+                flexDirection: 'column',
+                gap: 16,
+              }}
+            >
+              {/* Radar des 7 dimensions + score global */}
+              <div className={styles.card}>
+                <h3>Ton couple en un coup d&apos;œil</h3>
+                <div className={styles.hSub}>
+                  Tes 7 dimensions, d&apos;après ton test.
+                </div>
+                <RadarChart dims={dimsScored} />
+                <div
+                  style={{
+                    display: 'flex',
+                    alignItems: 'baseline',
+                    justifyContent: 'center',
+                    gap: 10,
+                    marginTop: 6,
+                  }}
+                >
+                  <span
+                    style={{
+                      fontFamily: 'Roboto, ui-sans-serif, system-ui, sans-serif',
+                      fontSize: 30,
+                      fontWeight: 500,
+                      color: 'var(--ink)',
+                      lineHeight: 1,
+                    }}
+                  >
+                    {globalScore}
+                    <span
+                      style={{
+                        fontSize: 13,
+                        color: 'var(--ink-soft)',
+                        fontWeight: 400,
+                      }}
+                    >
+                      {' '}
+                      /100
+                    </span>
+                  </span>
+                  <span
+                    style={{
+                      fontSize: 11,
+                      fontWeight: 600,
+                      color: globalPill.color,
+                      padding: '4px 10px',
+                      borderRadius: 30,
+                      background: globalPill.bg,
+                      whiteSpace: 'nowrap',
+                    }}
+                  >
+                    {globalPill.label}
+                  </span>
+                </div>
+                <div
+                  style={{
+                    textAlign: 'center',
+                    fontSize: 11,
+                    color: 'var(--ink-soft)',
+                    marginTop: 4,
+                  }}
+                >
+                  score global
+                </div>
+                <div
+                  style={{
+                    marginTop: 14,
+                    borderTop: '1px solid var(--line)',
+                    paddingTop: 12,
+                    display: 'flex',
+                    flexDirection: 'column',
+                    gap: 9,
+                  }}
+                >
+                  {[
+                    { t: 'Ton point fort', d: strongest },
+                    { t: 'Ta zone fragile', d: weakest },
+                  ].map((r) => (
+                    <div
+                      key={r.t}
+                      style={{
+                        display: 'flex',
+                        alignItems: 'center',
+                        gap: 8,
+                        fontSize: 12.5,
+                      }}
+                    >
+                      <span
+                        style={{
+                          width: 9,
+                          height: 9,
+                          borderRadius: '50%',
+                          background: r.d.color,
+                          flexShrink: 0,
+                        }}
+                      ></span>
+                      <span style={{ color: 'var(--ink-soft)', flex: 1 }}>{r.t}</span>
+                      <span style={{ fontWeight: 600 }}>{r.d.shortLabel}</span>
+                      <span style={{ fontSize: 11.5, color: 'var(--ink-soft)' }}>
+                        {r.d.score}/100
+                      </span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              {/* Progression cumulée dans le programme */}
+              <div className={styles.card}>
+                <h3>Ta progression</h3>
+                <div className={styles.hSub}>Depuis le début du programme.</div>
+                <div
+                  style={{
+                    display: 'grid',
+                    gridTemplateColumns: '1fr 1fr 1fr',
+                    gap: 10,
+                    textAlign: 'center',
+                  }}
+                >
+                  {[
+                    {
+                      v: totalSessionsDone,
+                      l: totalSessionsDone > 1 ? 'sessions faites' : 'session faite',
+                    },
+                    {
+                      v: totalLevelsValidated,
+                      l:
+                        totalLevelsValidated > 1
+                          ? 'niveaux validés'
+                          : 'niveau validé',
+                    },
+                    {
+                      v: streakDays,
+                      l: streakDays > 1 ? 'jours de série' : 'jour de série',
+                    },
+                  ].map((m) => (
+                    <div
+                      key={m.l}
+                      style={{
+                        background: 'var(--cream)',
+                        borderRadius: 12,
+                        padding: '12px 6px',
+                      }}
+                    >
+                      <div
+                        style={{
+                          fontFamily:
+                            'Roboto, ui-sans-serif, system-ui, sans-serif',
+                          fontSize: 24,
+                          lineHeight: 1,
+                          color: 'var(--ink)',
+                        }}
+                      >
+                        {m.v}
+                      </div>
+                      <div
+                        style={{
+                          fontSize: 10.5,
+                          color: 'var(--ink-soft)',
+                          marginTop: 5,
+                        }}
+                      >
+                        {m.l}
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              {/* Repères de profil issus du test */}
+              <div className={styles.card}>
+                <h3>Ton profil</h3>
+                <div className={styles.hSub}>Établi à partir de ton test.</div>
+                {[
+                  {
+                    k: "Style d'attachement",
+                    v:
+                      ATTACHMENT_LABELS[quizResults?.attachment?.style ?? ''] ??
+                      '–',
+                  },
+                  {
+                    k: 'Phase du couple',
+                    v: PHASE_LABELS[quizResults?.relationshipPhase ?? ''] ?? '–',
+                  },
+                  {
+                    k: 'Satisfaction globale',
+                    v: quizResults ? `${quizResults.satisfactionGlobale}/10` : '–',
+                  },
+                ].map((r, i) => (
+                  <div
+                    key={r.k}
+                    style={{
+                      display: 'flex',
+                      alignItems: 'center',
+                      justifyContent: 'space-between',
+                      gap: 10,
+                      padding: '9px 0',
+                      borderTop: i > 0 ? '1px solid var(--line)' : 'none',
+                      fontSize: 12.5,
+                    }}
+                  >
+                    <span style={{ color: 'var(--ink-soft)' }}>{r.k}</span>
+                    <span style={{ fontWeight: 600, color: 'var(--ink)' }}>
+                      {r.v}
+                    </span>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </aside>
         </div>
       </div>
     </WindowChrome>
+  );
+}
+
+/**
+ * Radar (graphique araignée) des 7 dimensions, en SVG pur sans librairie.
+ * Anneaux à 25/50/75/100 %, polygone rose de marque, étiquettes courtes
+ * autour. Un plancher visuel de 4 % évite qu'un score nul écrase le tracé.
+ */
+function RadarChart({
+  dims,
+}: {
+  dims: Array<{ key: string; shortLabel: string; score: number }>;
+}) {
+  const CX = 170;
+  const CY = 148;
+  const R = 96;
+  const n = dims.length;
+  const angle = (i: number) => ((-90 + (i * 360) / n) * Math.PI) / 180;
+  const pt = (i: number, r: number) => ({
+    x: CX + r * Math.cos(angle(i)),
+    y: CY + r * Math.sin(angle(i)),
+  });
+  const ringPts = (frac: number) =>
+    dims
+      .map((_, i) => {
+        const p = pt(i, R * frac);
+        return `${p.x.toFixed(1)},${p.y.toFixed(1)}`;
+      })
+      .join(' ');
+  const dataPts = dims
+    .map((d, i) => {
+      const p = pt(i, (Math.max(d.score, 4) / 100) * R);
+      return `${p.x.toFixed(1)},${p.y.toFixed(1)}`;
+    })
+    .join(' ');
+  return (
+    <svg
+      viewBox="0 0 340 300"
+      width="100%"
+      role="img"
+      aria-label="Radar de tes 7 dimensions"
+    >
+      {[0.25, 0.5, 0.75, 1].map((f) => (
+        <polygon
+          key={f}
+          points={ringPts(f)}
+          fill="none"
+          stroke="var(--line)"
+          strokeWidth={f === 1 ? 1.4 : 1}
+        />
+      ))}
+      {dims.map((d, i) => {
+        const p = pt(i, R);
+        return (
+          <line
+            key={d.key}
+            x1={CX}
+            y1={CY}
+            x2={p.x}
+            y2={p.y}
+            stroke="var(--line)"
+            strokeWidth="1"
+          />
+        );
+      })}
+      <polygon
+        points={dataPts}
+        fill="rgba(230,62,92,0.16)"
+        stroke="#E63E5C"
+        strokeWidth="2"
+        strokeLinejoin="round"
+      />
+      {dims.map((d, i) => {
+        const p = pt(i, (Math.max(d.score, 4) / 100) * R);
+        return (
+          <circle
+            key={d.key}
+            cx={p.x}
+            cy={p.y}
+            r="3.4"
+            fill="#E63E5C"
+            stroke="#fff"
+            strokeWidth="1.5"
+          />
+        );
+      })}
+      {dims.map((d, i) => {
+        const a = angle(i);
+        const lp = pt(i, R + 22);
+        const cos = Math.cos(a);
+        const sin = Math.sin(a);
+        const anchor = Math.abs(cos) < 0.25 ? 'middle' : cos > 0 ? 'start' : 'end';
+        const dy = sin > 0.7 ? 11 : sin < -0.7 ? -4 : 4;
+        return (
+          <text
+            key={d.key}
+            x={lp.x}
+            y={lp.y + dy}
+            textAnchor={anchor}
+            style={{ fontSize: 10.5, fill: 'var(--ink-soft)', fontFamily: 'inherit' }}
+          >
+            {d.shortLabel}
+          </text>
+        );
+      })}
+    </svg>
   );
 }
