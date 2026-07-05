@@ -1,5 +1,5 @@
 'use client';
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { WindowChrome } from '../components/WindowChrome';
 import { QuizGateScreen } from '../components/QuizGateScreen';
@@ -7,7 +7,23 @@ import { dimensionsMeta } from '../data/dimensions';
 import { program, nextSessionFor } from '../lib/program';
 import { useProgrammeStore } from '../lib/store';
 import { capitalizeFirst } from '../lib/accord';
+import type { DimensionKey } from '../lib/types';
 import styles from '../programme.module.css';
+
+/**
+ * Mapping dimension du quiz → dimension du programme (identique à AccueilView).
+ * Sert à retrouver le score de chaque dimension pour déterminer celle
+ * "où tu en es" (le niveau le plus bas), dépliée par défaut.
+ */
+const QUIZ_TO_PROGRAM_DIM: Record<string, DimensionKey> = {
+  communication: 'communication',
+  affection_appreciation: 'langages_amour',
+  conflits_reparation: 'gestion_conflits',
+  intimite: 'intimite_desir',
+  confiance_attachement: 'attachement_securite',
+  engagement_projet: 'projet_commun',
+  soutien_coregulation: 'confiance',
+};
 
 export default function ParcoursPage() {
   const [hydrated, setHydrated] = useState(false);
@@ -15,6 +31,37 @@ export default function ParcoursPage() {
   const router = useRouter();
   const prog = useProgrammeStore((s) => s.progress);
   const hasCompletedQuiz = useProgrammeStore((s) => s.hasCompletedQuiz);
+  const quizResults = useProgrammeStore((s) => s.quizResults);
+
+  // Dimension "où tu en es" : le niveau le plus bas (score le plus faible)
+  // parmi les dimensions jouables. C'est la seule dépliée par défaut.
+  const focusKey = useMemo<DimensionKey | undefined>(() => {
+    const scored = dimensionsMeta.map((meta) => {
+      const quizKey = Object.entries(QUIZ_TO_PROGRAM_DIM).find(
+        ([, k]) => k === meta.key,
+      )?.[0];
+      const score = quizKey ? quizResults?.dimensionScores?.[quizKey] ?? 50 : 50;
+      const ready = program[meta.key].niveaux.some((n) => n.ready);
+      return { key: meta.key, score, ready };
+    });
+    const readyDims = scored.filter((d) => d.ready);
+    const pool = readyDims.length > 0 ? readyDims : scored;
+    return [...pool].sort((a, b) => a.score - b.score)[0]?.key;
+  }, [quizResults]);
+
+  // Accordéon : une seule dimension dépliée au départ (la focus).
+  // `null` = état initial jamais touché → on déplie la focus.
+  // Dès que l'utilisateur clique, on suit ses choix explicites.
+  const [openKeys, setOpenKeys] = useState<Set<string> | null>(null);
+  const effectiveOpen = openKeys ?? new Set<string>(focusKey ? [focusKey] : []);
+  const toggleOpen = (key: string) =>
+    setOpenKeys((prev) => {
+      const base = prev ?? new Set<string>(focusKey ? [focusKey] : []);
+      const next = new Set(base);
+      if (next.has(key)) next.delete(key);
+      else next.add(key);
+      return next;
+    });
 
   if (!hydrated) return <div style={{ minHeight: '100vh', background: '#FFF8F0' }} />;
   if (!hasCompletedQuiz) return <QuizGateScreen />;
@@ -35,6 +82,8 @@ export default function ParcoursPage() {
             const dim = program[meta.key];
             const sessionsDone = prog[meta.key]?.sessionsDone ?? [];
             const readyCount = dim.niveaux.filter((n) => n.ready).length;
+            const isReady = readyCount > 0;
+            const isOpen = isReady && effectiveOpen.has(meta.key);
             return (
               <div
                 key={meta.key}
@@ -46,12 +95,22 @@ export default function ParcoursPage() {
                   overflow: 'hidden',
                 }}
               >
-                <div
+                <button
+                  type="button"
+                  onClick={isReady ? () => toggleOpen(meta.key) : undefined}
+                  disabled={!isReady}
+                  aria-expanded={isReady ? isOpen : undefined}
                   style={{
                     display: 'flex',
                     alignItems: 'center',
                     gap: 12,
                     padding: 16,
+                    width: '100%',
+                    background: 'transparent',
+                    border: 'none',
+                    textAlign: 'left',
+                    fontFamily: 'inherit',
+                    cursor: isReady ? 'pointer' : 'default',
                   }}
                 >
                   <span
@@ -63,7 +122,7 @@ export default function ParcoursPage() {
                       flexShrink: 0,
                     }}
                   ></span>
-                  <div style={{ flex: 1 }}>
+                  <div style={{ flex: 1, minWidth: 0 }}>
                     <div style={{ fontSize: 14.5, fontWeight: 500 }}>{meta.label}</div>
                     <div style={{ fontSize: 11, color: 'var(--ink-soft)', marginTop: 2 }}>
                       {readyCount > 0
@@ -80,13 +139,34 @@ export default function ParcoursPage() {
                       background:
                         readyCount > 0 ? '#E63E5C' : 'var(--line)',
                       color: readyCount > 0 ? '#fff' : 'var(--ink-soft)',
+                      whiteSpace: 'nowrap',
                     }}
                   >
                     {readyCount > 0 ? 'jouable' : 'bientôt'}
                   </span>
-                </div>
+                  {isReady && (
+                    <svg
+                      width="16"
+                      height="16"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="var(--ink-soft)"
+                      strokeWidth="2"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      aria-hidden="true"
+                      style={{
+                        flexShrink: 0,
+                        transition: 'transform 0.2s ease',
+                        transform: isOpen ? 'rotate(180deg)' : 'rotate(0deg)',
+                      }}
+                    >
+                      <path d="M6 9l6 6 6-6" />
+                    </svg>
+                  )}
+                </button>
 
-                {readyCount > 0 && (
+                {isReady && isOpen && (
                   <div style={{ padding: '8px 16px 14px', background: 'var(--cream)' }}>
                     {/* Gros bouton : reprendre directement là où on est rendu */}
                     {(() => {
