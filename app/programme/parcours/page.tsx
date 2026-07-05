@@ -76,14 +76,6 @@ export default function ParcoursPage() {
     [quizResults],
   );
 
-  // Dimension "où tu en es" : le niveau le plus bas (score le plus faible)
-  // parmi les dimensions jouables. C'est la seule dépliée par défaut.
-  const focusKey = useMemo<DimensionKey | undefined>(() => {
-    const readyDims = dimsScored.filter((d) => d.ready);
-    const pool = readyDims.length > 0 ? readyDims : dimsScored;
-    return [...pool].sort((a, b) => a.score - b.score)[0]?.key;
-  }, [dimsScored]);
-
   // Résumé profil : score global, extrêmes, progression cumulée
   const globalScore = Math.round(
     dimsScored.reduce((a, d) => a + d.score, 0) / dimsScored.length,
@@ -102,15 +94,22 @@ export default function ParcoursPage() {
     0,
   );
 
-  // Accordéon : une seule dimension dépliée au départ (la focus).
-  // `null` = état initial jamais touché → on déplie la focus.
-  // Dès que l'utilisateur clique, on suit ses choix explicites.
-  const [openKeys, setOpenKeys] = useState<Set<string> | null>(null);
-  const effectiveOpen = openKeys ?? new Set<string>(focusKey ? [focusKey] : []);
+  // Accordéon : tout est replié au départ (dimensions ET niveaux),
+  // on n'ouvre qu'au clic. Les niveaux verrouillés ne s'ouvrent pas :
+  // leur contenu reste invisible tant qu'ils ne sont pas débloqués.
+  const [openKeys, setOpenKeys] = useState<Set<string>>(() => new Set());
   const toggleOpen = (key: string) =>
     setOpenKeys((prev) => {
-      const base = prev ?? new Set<string>(focusKey ? [focusKey] : []);
-      const next = new Set(base);
+      const next = new Set(prev);
+      if (next.has(key)) next.delete(key);
+      else next.add(key);
+      return next;
+    });
+  // Niveaux dépliés, clé "dimension:niveau"
+  const [openLevels, setOpenLevels] = useState<Set<string>>(() => new Set());
+  const toggleLevel = (key: string) =>
+    setOpenLevels((prev) => {
+      const next = new Set(prev);
       if (next.has(key)) next.delete(key);
       else next.add(key);
       return next;
@@ -138,7 +137,7 @@ export default function ParcoursPage() {
             const sessionsDone = prog[meta.key]?.sessionsDone ?? [];
             const readyCount = dim.niveaux.filter((n) => n.ready).length;
             const isReady = readyCount > 0;
-            const isOpen = isReady && effectiveOpen.has(meta.key);
+            const isOpen = isReady && openKeys.has(meta.key);
             return (
               <div
                 key={meta.key}
@@ -267,18 +266,33 @@ export default function ParcoursPage() {
                       .filter((n) => n.ready && n.sessions)
                       .map((lvl) => {
                         // Verrou inter-niveaux : le niveau n se débloque
-                        // quand le quiz du niveau n-1 est validé.
+                        // quand le quiz du niveau n-1 est validé. Un niveau
+                        // verrouillé ne se déplie pas : ses sessions restent
+                        // invisibles tant qu'il n'est pas débloqué.
                         const levelLocked =
                           lvl.n > 1 && !sessionsDone.includes(`${lvl.n - 1}.6`);
+                        const lvlKey = `${meta.key}:${lvl.n}`;
+                        const lvlOpen = !levelLocked && openLevels.has(lvlKey);
                         return (
-                        <div key={lvl.n} style={{ marginBottom: 12 }}>
-                          <div
+                        <div key={lvl.n} style={{ marginBottom: lvlOpen ? 12 : 0 }}>
+                          <button
+                            type="button"
+                            disabled={levelLocked}
+                            onClick={() => toggleLevel(lvlKey)}
+                            aria-expanded={levelLocked ? undefined : lvlOpen}
                             style={{
                               display: 'flex',
                               alignItems: 'center',
                               gap: 10,
                               padding: '10px 0',
+                              width: '100%',
+                              background: 'transparent',
+                              border: 'none',
                               borderTop: '1px solid var(--line)',
+                              textAlign: 'left',
+                              fontFamily: 'inherit',
+                              cursor: levelLocked ? 'default' : 'pointer',
+                              opacity: levelLocked ? 0.55 : 1,
                             }}
                           >
                             <div
@@ -295,11 +309,12 @@ export default function ParcoursPage() {
                                 fontWeight: 700,
                                 fontSize: 12,
                                 fontFamily: 'var(--font-display), Manrope, sans-serif',
+                                flexShrink: 0,
                               }}
                             >
                               {lvl.n}
                             </div>
-                            <div style={{ flex: 1, fontSize: 13.5 }}>
+                            <div style={{ flex: 1, fontSize: 13.5, minWidth: 0 }}>
                               <b style={{ fontWeight: 500 }}>{capitalizeFirst(lvl.title)}</b>
                               <span
                                 style={{
@@ -314,8 +329,44 @@ export default function ParcoursPage() {
                                   ` · valide le quiz du niveau ${lvl.n - 1} pour débloquer`}
                               </span>
                             </div>
-                          </div>
-                          {lvl.sessions?.map((s, si) => {
+                            {levelLocked ? (
+                              <svg
+                                width="14"
+                                height="14"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="var(--ink-soft)"
+                                strokeWidth="2"
+                                strokeLinecap="round"
+                                strokeLinejoin="round"
+                                aria-hidden="true"
+                                style={{ flexShrink: 0 }}
+                              >
+                                <rect x="4.5" y="11" width="15" height="9.5" rx="2" />
+                                <path d="M8 11V7.5a4 4 0 0 1 8 0V11" />
+                              </svg>
+                            ) : (
+                              <svg
+                                width="14"
+                                height="14"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="var(--ink-soft)"
+                                strokeWidth="2"
+                                strokeLinecap="round"
+                                strokeLinejoin="round"
+                                aria-hidden="true"
+                                style={{
+                                  flexShrink: 0,
+                                  transition: 'transform 0.2s ease',
+                                  transform: lvlOpen ? 'rotate(180deg)' : 'rotate(0deg)',
+                                }}
+                              >
+                                <path d="M6 9l6 6 6-6" />
+                              </svg>
+                            )}
+                          </button>
+                          {lvlOpen && lvl.sessions?.map((s, si) => {
                             const done = sessionsDone.includes(s.id);
                             // Progression séquentielle : la session n+1 se
                             // débloque quand la n est terminée, et le niveau
