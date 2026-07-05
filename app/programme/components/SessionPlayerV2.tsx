@@ -114,6 +114,12 @@ export function SessionPlayerV2({
   const markLevelValidated = useProgrammeStore((s) => s.markLevelValidated);
   const setExerciseAnswer = useProgrammeStore((s) => s.setExerciseAnswer);
   const addMeteo = useProgrammeStore((s) => s.addMeteo);
+  const meteoHistory = useProgrammeStore((s) => s.meteoHistory);
+  // Météo déjà donnée aujourd'hui (à l'accueil ou dans une autre session)
+  // → on ne la redemande pas, l'étape est sautée.
+  const meteoDoneToday = meteoHistory.some(
+    (m) => m.date === new Date().toISOString().slice(0, 10),
+  );
   const incrementQuizAttempt = useProgrammeStore((s) => s.incrementQuizAttempt);
   const actionsDone = useProgrammeStore((s) => s.actionsDone);
   const toggleActionDone = useProgrammeStore((s) => s.toggleActionDone);
@@ -303,7 +309,14 @@ export function SessionPlayerV2({
     if (session) {
       switch (step.kind) {
         case 'intro':
-          setStep({ kind: 'meteo' });
+          // Météo déjà renseignée aujourd'hui → directement au contenu.
+          setStep(
+            meteoDoneToday
+              ? session.rappels.length > 0
+                ? { kind: 'rappel', i: 0 }
+                : { kind: 'fiche' }
+              : { kind: 'meteo' },
+          );
           return;
         case 'meteo':
           // On n'enregistre la météo qu'en quittant l'étape : le choix

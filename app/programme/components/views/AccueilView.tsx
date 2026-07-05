@@ -149,8 +149,13 @@ export function AccueilView() {
   const router = useRouter();
   const profile = useProgrammeStore((s) => s.profile);
   const quizResults = useProgrammeStore((s) => s.quizResults);
-  const weather = useProgrammeStore((s) => s.weather);
-  const setWeather = useProgrammeStore((s) => s.setWeather);
+  const meteoHistory = useProgrammeStore((s) => s.meteoHistory);
+  const addMeteo = useProgrammeStore((s) => s.addMeteo);
+  // Météo du jour uniquement : hier ne compte plus, et la saisie faite
+  // dans une session s'affiche ici automatiquement (source commune).
+  const today = new Date().toISOString().slice(0, 10);
+  const todayMeteo =
+    meteoHistory.find((m) => m.date === today)?.value ?? null;
   const streakDays = useProgrammeStore((s) => s.streakDays);
   const prog = useProgrammeStore((s) => s.progress);
 
@@ -249,8 +254,8 @@ export function AccueilView() {
                 <button
                   key={w.key}
                   type="button"
-                  className={`${styles.wChip} ${weather === w.key ? styles.sel : ''}`}
-                  onClick={() => setWeather(w.key)}
+                  className={`${styles.wChip} ${todayMeteo === w.key ? styles.sel : ''}`}
+                  onClick={() => addMeteo(w.key)}
                 >
                   <WeatherIcon idx={w.key} />
                   {genderize(w.label, profile)}
@@ -264,12 +269,17 @@ export function AccueilView() {
           <div className={styles.card}>
             <h3>Tes 7 dimensions</h3>
             <div className={styles.hSub}>
-              Scores établis à partir de ton test. Touche une dimension jouable
-              pour lancer ta prochaine session.
+              Scores établis à partir de ton test. Le bouton rose marque la
+              dimension à jouer aujourd&apos;hui ; les autres restent jouables
+              si tu préfères.
             </div>
             {dimensionsWithScores.map((d) => {
               const pill = getLevelPill(d.score);
               const playable = program[d.key].niveaux.some((n) => n.ready);
+              // Seule la dimension du jour (la plus fragile) a le bouton
+              // rose : c'est celle à jouer aujourd'hui. Les autres restent
+              // cliquables mais leur bouton est discret.
+              const isFocus = playable && d.key === focusDim.key;
               const goPlay = () => {
                 if (!playable) return;
                 const next = nextSessionFor(d.key, prog[d.key]?.sessionsDone ?? []);
@@ -327,13 +337,16 @@ export function AccueilView() {
                         width: 28,
                         height: 28,
                         borderRadius: '50%',
-                        background: '#E63E5C',
-                        color: '#fff',
+                        background: isFocus ? '#E63E5C' : '#fff',
+                        color: isFocus ? '#fff' : 'var(--ink-faint, #B6AE9F)',
+                        border: isFocus ? 'none' : '1.5px solid var(--line)',
                         display: 'flex',
                         alignItems: 'center',
                         justifyContent: 'center',
                         flexShrink: 0,
-                        boxShadow: '0 6px 14px -6px rgba(230,62,92,0.55)',
+                        boxShadow: isFocus
+                          ? '0 6px 14px -6px rgba(230,62,92,0.55)'
+                          : 'none',
                       }}
                     >
                       <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor">

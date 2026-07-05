@@ -189,13 +189,20 @@ export const useProgrammeStore = create<ProgrammeState>()(
         set((s) => ({ exerciseAnswers: { ...s.exerciseAnswers, [id]: value } })),
 
       meteoHistory: [],
+      // Une seule météo par jour, partagée entre l'accueil et les sessions :
+      // rechoisir remplace l'entrée du jour, et `weather` (le chip de
+      // l'accueil) reste synchronisé.
       addMeteo: (value) =>
-        set((s) => ({
-          meteoHistory: [
-            ...s.meteoHistory,
-            { date: new Date().toISOString().slice(0, 10), value },
-          ],
-        })),
+        set((s) => {
+          const today = new Date().toISOString().slice(0, 10);
+          return {
+            meteoHistory: [
+              ...s.meteoHistory.filter((m) => m.date !== today),
+              { date: today, value },
+            ],
+            weather: value,
+          };
+        }),
 
       quizAttempts: {},
       incrementQuizAttempt: (levelId) =>
