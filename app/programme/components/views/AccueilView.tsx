@@ -225,7 +225,7 @@ export function AccueilView() {
             <p className={styles.sub}>
               {nextSession
                 ? capitalizeFirst(genderize(nextSession.intro, profile))
-                : 'D\'autres modules arrivent bientôt,reviens pour ta prochaine session.'}
+                : 'D\'autres modules arrivent bientôt, reviens pour ta prochaine session.'}
             </p>
             <button
               type="button"
@@ -555,9 +555,17 @@ export function AccueilView() {
               lineHeight: 1.5,
             }}
           >
-            Pour cette version de test, les niveaux 1 de Communication et Intimité sont
-            jouables. Les autres dimensions et niveaux suivants arrivent bientôt,tes
-            retours nous aident à choisir les prochains.
+            {(() => {
+              const jouables = dimensionsWithScores
+                .map((d) => ({
+                  label: d.label,
+                  n: program[d.key].niveaux.filter((lvl) => lvl.ready).length,
+                }))
+                .filter((d) => d.n > 0)
+                .sort((a, b) => b.n - a.n)
+                .map((d) => `${d.label} (${d.n} niveau${d.n > 1 ? 'x' : ''})`);
+              return `Pour cette version de test, ${jouables.length} dimensions sont déjà jouables : ${jouables.join(', ')}. Les autres dimensions et niveaux suivants arrivent bientôt, et tes retours nous aident à choisir les prochains.`;
+            })()}
           </p>
         </div>
       </section>
