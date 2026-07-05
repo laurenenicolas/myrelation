@@ -329,7 +329,8 @@ export function ResultsScreen() {
             </svg>
           </button>
           <p className="text-[12px] text-white/75">
-            Première session en moins de 2 min · accès gratuit pendant la phase de test
+            Une session courte par jour, environ 8 minutes · accès gratuit pendant la
+            phase de test
           </p>
         </section>
 
