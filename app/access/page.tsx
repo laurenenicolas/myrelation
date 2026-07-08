@@ -168,14 +168,13 @@ export default async function AccessPage({
             }}
           >
             <strong style={{ color: '#2A2422', fontWeight: 600 }}>
-              Tu n&apos;as pas de code&nbsp;?
+              Envie de devenir testeur&nbsp;?
             </strong>{' '}
-            Le site est en test privé. Laisse-nous ton adresse mail pour
-            rejoindre la bêta&nbsp;: on t&apos;envoie ton accès dès qu&apos;une
-            place se libère.
+            MyLoveLab est en phase de test privée. Écris-nous sur Instagram pour
+            nous rejoindre, on te recontacte.
           </p>
           <a
-            href="https://docs.google.com/forms/d/e/1FAIpQLSf4o8riFAcXMrFq8-rhCqSqaMVZAZk2hPsWXhh8o8kpkAXRAQ/viewform"
+            href="https://instagram.com/mylovelab.co"
             target="_blank"
             rel="noopener noreferrer"
             style={{
@@ -183,70 +182,48 @@ export default async function AccessPage({
               display: 'inline-flex',
               alignItems: 'center',
               justifyContent: 'center',
-              gap: 8,
-              padding: '13px 18px',
+              gap: 10,
+              padding: '14px 18px',
               fontSize: 15,
               fontFamily: 'inherit',
               fontWeight: 600,
-              color: '#E63E5C',
-              background: '#fff',
-              border: '1.5px solid #E63E5C',
+              color: '#fff',
+              background: '#E63E5C',
+              border: 'none',
               borderRadius: 12,
               textDecoration: 'none',
               boxSizing: 'border-box',
+              boxShadow: '0 8px 22px -10px rgba(230,62,92,0.55)',
             }}
           >
-            Demander un accès
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <path
-                d="M5 12h14m0 0-5-5m5 5-5 5"
-                stroke="currentColor"
-                strokeWidth="2"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              />
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              aria-hidden="true"
+              style={{ flexShrink: 0 }}
+            >
+              <rect x="2.5" y="2.5" width="19" height="19" rx="5.5" />
+              <circle cx="12" cy="12" r="4.2" />
+              <circle cx="17.5" cy="6.5" r="1.3" fill="currentColor" stroke="none" />
             </svg>
+            Devenir testeur
           </a>
-
-          {/* Alternative : contact direct par Instagram */}
           <p
             style={{
               margin: 0,
-              fontSize: 13,
+              fontSize: 12.5,
               lineHeight: 1.5,
               color: '#9A9088',
             }}
           >
-            Tu préfères écrire&nbsp;? Contacte-nous sur{' '}
-            <a
-              href="https://instagram.com/mylovelab.co"
-              target="_blank"
-              rel="noopener noreferrer"
-              style={{
-                color: '#E63E5C',
-                textDecoration: 'none',
-                fontWeight: 500,
-                whiteSpace: 'nowrap',
-              }}
-            >
-              <svg
-                width="14"
-                height="14"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="1.8"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                aria-hidden="true"
-                style={{ verticalAlign: '-2px', marginRight: 4 }}
-              >
-                <rect x="2.5" y="2.5" width="19" height="19" rx="5.5" />
-                <circle cx="12" cy="12" r="4" />
-                <circle cx="17.6" cy="6.4" r="1.1" fill="currentColor" stroke="none" />
-              </svg>
-              @mylovelab.co
-            </a>
+            Retrouve-nous sur Instagram&nbsp;:{' '}
+            <span style={{ color: '#6B6259', fontWeight: 500 }}>@mylovelab.co</span>
           </p>
         </div>
 
