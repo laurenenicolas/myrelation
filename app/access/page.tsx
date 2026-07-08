@@ -127,12 +127,87 @@ export default async function AccessPage({
           }}
         >
           Si tu fais partie du groupe de test, saisis ton code d&apos;accès
-          ci-dessous. Sinon, reviens nous voir bientôt, le lancement public
-          arrive très vite.
+          ci-dessous. Sinon, tu peux nous en demander un juste en dessous.
         </p>
 
         {/* Formulaire client */}
         <AccessForm nextPath={safeNext} />
+
+        {/* Séparateur "ou" */}
+        <div
+          style={{
+            display: 'flex',
+            alignItems: 'center',
+            gap: 12,
+            width: '100%',
+            maxWidth: 360,
+          }}
+        >
+          <span style={{ flex: 1, height: 1, background: 'rgba(42,36,34,0.10)' }} />
+          <span style={{ fontSize: 12, color: '#9A9088' }}>ou</span>
+          <span style={{ flex: 1, height: 1, background: 'rgba(42,36,34,0.10)' }} />
+        </div>
+
+        {/* Demande d'accès pour les visiteurs sans code */}
+        <div
+          style={{
+            width: '100%',
+            maxWidth: 360,
+            display: 'flex',
+            flexDirection: 'column',
+            alignItems: 'center',
+            gap: 14,
+          }}
+        >
+          <p
+            style={{
+              margin: 0,
+              fontSize: 14.5,
+              lineHeight: 1.55,
+              color: '#6B6259',
+            }}
+          >
+            <strong style={{ color: '#2A2422', fontWeight: 600 }}>
+              Tu n&apos;as pas de code&nbsp;?
+            </strong>{' '}
+            Le site est en test privé. Laisse-nous ton adresse mail pour
+            rejoindre la bêta&nbsp;: on t&apos;envoie ton accès dès qu&apos;une
+            place se libère.
+          </p>
+          <a
+            href="https://docs.google.com/forms/d/e/1FAIpQLSf4o8riFAcXMrFq8-rhCqSqaMVZAZk2hPsWXhh8o8kpkAXRAQ/viewform"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{
+              width: '100%',
+              display: 'inline-flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              gap: 8,
+              padding: '13px 18px',
+              fontSize: 15,
+              fontFamily: 'inherit',
+              fontWeight: 600,
+              color: '#E63E5C',
+              background: '#fff',
+              border: '1.5px solid #E63E5C',
+              borderRadius: 12,
+              textDecoration: 'none',
+              boxSizing: 'border-box',
+            }}
+          >
+            Demander un accès
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path
+                d="M5 12h14m0 0-5-5m5 5-5 5"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              />
+            </svg>
+          </a>
+        </div>
 
         {/* Pied bienveillant */}
         <p
