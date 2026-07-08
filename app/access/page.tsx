@@ -121,9 +121,10 @@ export default async function AccessPage({
           style={{
             margin: 0,
             fontSize: 15,
-            lineHeight: 1.55,
+            lineHeight: 1.65,
             color: '#6B6259',
-            maxWidth: 360,
+            textAlign: 'justify',
+            textAlignLast: 'center',
           }}
         >
           Si tu fais partie du groupe de test, saisis ton code d&apos;accès
@@ -141,7 +142,6 @@ export default async function AccessPage({
             alignItems: 'center',
             gap: 12,
             width: '100%',
-            maxWidth: 360,
           }}
         >
           <span style={{ flex: 1, height: 1, background: 'rgba(42,36,34,0.10)' }} />
@@ -153,7 +153,6 @@ export default async function AccessPage({
         <div
           style={{
             width: '100%',
-            maxWidth: 360,
             display: 'flex',
             flexDirection: 'column',
             alignItems: 'center',
@@ -164,8 +163,10 @@ export default async function AccessPage({
             style={{
               margin: 0,
               fontSize: 14.5,
-              lineHeight: 1.55,
+              lineHeight: 1.65,
               color: '#6B6259',
+              textAlign: 'justify',
+              textAlignLast: 'center',
             }}
           >
             <strong style={{ color: '#2A2422', fontWeight: 600 }}>
