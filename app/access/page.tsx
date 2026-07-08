@@ -127,7 +127,8 @@ export default async function AccessPage({
           }}
         >
           Si tu fais partie du groupe de test, saisis ton code d&apos;accès
-          ci-dessous. Sinon, tu peux nous en demander un juste en dessous.
+          ci-dessous. Sinon, tu peux candidater pour devenir testeur juste en
+          dessous.
         </p>
 
         {/* Formulaire client */}
