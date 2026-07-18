@@ -1,0 +1,756 @@
+{
+  "id": "LAM.10",
+  "dimension": "langages_amour",
+  "niveau": 10,
+  "titre": "votre langue commune",
+  "phase": "co-creer",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "le toit",
+      "rappels": [
+        {
+          "id": "LAM.10.S1.R1",
+          "type": "qcm",
+          "question": "Une demande (niveau 9) :",
+          "options": [
+            "Est le besoin lui-même",
+            "Est une traduction du besoin, parmi plusieurs possibles : quand elle bute, on retraduit",
+            "Se refuse ou s'accepte, point",
+            "Ne se discute pas"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le levier du négociateur restera dans la charte : il tient en une ligne, et il rouvre tous les jeux fermés. Aujourd'hui, on lui donne sa place définitive."
+        },
+        {
+          "id": "LAM.10.S1.R2",
+          "type": "qcm",
+          "question": "Gagner, dans une opposition de langues (niveau 9) :",
+          "options": [
+            "Obtenir sa demande initiale",
+            "2 besoins nourris, souvent par une traduction tierce : jamais un troc, la caisse reste fermée",
+            "Un compromis à parts égales",
+            "Avoir raison"
+          ],
+          "bonneReponse": 1,
+          "feedback": "la victoire à 2 et la caisse fermée : deux principes qui montent directement au toit de la charte. Tu vas voir où ils s'inscrivent."
+        },
+        {
+          "id": "LAM.10.S1.R3",
+          "type": "qcm",
+          "question": "Les zones dures et le test de la trace (niveau 9) :",
+          "options": [
+            "Tout se négocie, toujours",
+            "Part portable, affluents, acceptation active : et seulement si la différence laisse une trace, l'indolore se sourit et se passe",
+            "On évite le sujet",
+            "On insiste jusqu'au changement"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le discernement du négociateur est le dernier acquis du parcours, et le premier réflexe de la vie d'après : savoir quand ne rien faire. Garde-le : la session 4 le célèbre."
+        },
+        {
+          "id": "LAM.10.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Vérification de ta prédiction",
+          "rappelStockage": {
+            "exerciceId": "LAM.9.S5.PRED",
+            "etiquette": "Ta prédiction du niveau 9",
+            "repli": "Repense au pari que tu avais posé en fin de niveau 9 : retraduire au moins 1 demande en besoin, à voix haute ou pour toi-même."
+          },
+          "question": "Alors, cet intervalle : cette retraduction ?",
+          "options": [
+            "Oui, et ça a changé la réponse",
+            "Oui, mais après coup, en y repensant",
+            "L'occasion ne s'est pas présentée"
+          ],
+          "feedbacksParOption": [
+            "la retraduction en direct, et une réponse qui change : le négociateur est né. Ce niveau lui donne sa table de travail définitive : une page, à vous deux.",
+            "la retraduction après coup compte autant : les demandes reviennent, et ta traduction sera prête au prochain passage. C'est exactement ainsi que les réflexes s'installent : d'abord à froid, puis à chaud.",
+            "semaine sans opposition visible : profites-en, c'est le meilleur climat pour ce qui vient. Le niveau 10 se construit par temps calme, et il clôt la dimension."
+          ],
+          "stocke": true
+        }
+      ],
+      "fiche": {
+        "titre": "le toit",
+        "resume": "Bienvenue au dernier niveau, et voici sa meilleure nouvelle : **vous avez déjà tout écrit**. L'accord de tempête (niveau 7), le mot-code et le rituel protégé (niveau 8), l'accord de langues (niveau 9) : trois étages, construits un par un, souvent sans y penser. Le niveau 10 n'ajoute presque rien : **il assemble**. Ce qui manque à votre charte, c'est **le toit** : la partie qui donne sens à tout le reste. Le toit tient en 2 lignes. **Ce que la charte protège** : les besoins des 2, nommés à égalité, les rituels vitaux, les bulles de chacun. **Ce que la charte célèbre** : votre dialecte, votre histoire, ce que personne d'autre au monde ne comprend. Protéger et célébrer : une charte qui ne fait que protéger est un règlement ; une charte qui ne fait que célébrer est un album. La vôtre fera les 2, sur une seule page. Programme du niveau : poser le toit (aujourd'hui), écrire la page (session 2), installer ses rendez-vous (session 3), organiser la vie sans le manuel (session 4), et fermer la dimension en beauté (session 5).",
+        "contenu": "Promesse tenue : Vous savez négocier vos différences, il ne reste qu'à tout rassembler. Au niveau 10, vous écrivez votre langue commune : la charte complète de votre couple, ce qu'elle protège, ce qu'elle célèbre, et comment la faire vivre après le programme.\n\nPourquoi un toit ? Parce que les étages disent le \"comment\" (comment traverser une tempête, comment semer un rituel, comment négocier une opposition), et qu'il manquait le \"pourquoi\". Le toit répond : pour protéger ceci, pour célébrer cela. C'est lui qu'on relit quand on a oublié pourquoi on s'applique.\n\nL'assemblage a une règle d'or : rien ne se réécrit, tout se recopie. Si un étage te semble à refaire entièrement, c'est le signe qu'il mérite un vrai retour au niveau concerné, pas une rature de dernière minute : la charte assemble ce qui a été vécu, elle ne le corrige pas.\n\nEt si «p» n'a pas suivi le programme : la charte se propose comme un cadeau, jamais comme un devoir. Une page posée sur la table un soir calme (\"j'ai écrit ça sur nous, tu veux voir ?\") vaut tous les exposés : le contenu parle de vous 2, il n'a besoin d'aucun prérequis pour toucher."
+      },
+      "exercices": [
+        {
+          "id": "LAM.10.S1.E1",
+          "type": "qcm",
+          "question": "Le niveau 10 :",
+          "options": [
+            "Enseigne les derniers grands outils",
+            "Assemble : la charte complète existe déjà en pièces détachées dans votre parcours",
+            "Fait passer un examen final",
+            "Recommence depuis le début"
+          ],
+          "bonneReponse": 1,
+          "feedback": "dix niveaux ont écrit les pièces ; celui-ci les met sous le même toit. C'est le niveau le plus court en nouveautés et le plus grand en vue d'ensemble : exactement ce qu'il faut pour finir."
+        },
+        {
+          "id": "LAM.10.S1.E2",
+          "type": "qcm",
+          "contexte": "Tu ouvres ton carnet du programme pour retrouver les pièces de la charte.",
+          "question": "L'étage des tempêtes, où est-il déjà écrit ?",
+          "options": [
+            "Nulle part : il reste à inventer",
+            "Dans l'accord de tempête du niveau 7, enrichi au niveau 8 : vos sous-titres, vos gestes des jours durs, le mot-code, le rituel protégé",
+            "Dans les mémos uniquement",
+            "Dans la tête de «p»"
+          ],
+          "bonneReponse": 1,
+          "feedback": "il existe, il a même déjà servi peut-être : l'assemblage consiste à le recopier au bon endroit de la page. Le niveau entier fonctionne ainsi : retrouver, recopier, relier."
+        },
+        {
+          "id": "LAM.10.S1.E3",
+          "type": "tri",
+          "consigne": "Classe chaque élément : déjà écrit dans votre parcours, ou à écrire au niveau 10.",
+          "categories": ["Déjà écrit dans votre parcours", "À écrire au niveau 10"],
+          "items": [
+            { "texte": "Vos sous-titres de stress et vos gestes des jours durs", "categorie": 0 },
+            { "texte": "Ce que votre charte protège, en 1 ligne", "categorie": 1 },
+            { "texte": "Le mot-code et le rituel protégé", "categorie": 0 },
+            { "texte": "Ce que votre charte célèbre, en 1 ligne", "categorie": 1 },
+            { "texte": "L'accord de langues de votre opposition principale", "categorie": 0 },
+            { "texte": "Le fronton : vos 2 langues, nommées à égalité", "categorie": 1 }
+          ],
+          "feedback": "trois pièces à recopier, trois lignes à écrire : voilà l'exacte mesure du travail restant. Une page, quelques minutes de plume, dix niveaux de matière."
+        },
+        {
+          "id": "LAM.10.S1.E4",
+          "type": "vrai_faux",
+          "affirmation": "Pour écrire la charte, il faut tout reprendre de zéro : ce qui a été écrit en cours de route ne compte pas.",
+          "bonneReponse": false,
+          "feedback": "c'est l'inverse exact : la charte n'a de valeur que parce qu'elle a été vécue avant d'être assemblée. Une charte écrite de zéro en une soirée serait une liste de vœux ; la vôtre est un relevé d'expérience."
+        },
+        {
+          "id": "LAM.10.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Avant d'assembler : qu'est-ce qui te semble, aujourd'hui, le plus précieux à emporter de toute la dimension ?",
+          "options": [
+            "La carte des langues : la mienne, celle de «p», enfin lisibles",
+            "Les outils de traduction : les jours durs, les oppositions, les retraductions",
+            "Le dialecte et les rituels : ce qui n'existe que chez nous",
+            "La charte elle-même : tout au même endroit",
+            "Je ne sais pas encore : la semaine me le dira"
+          ],
+          "feedbackCommun": "enregistré comme fil rouge : la session 5 te reposera la question après l'assemblage, et les trésors changent parfois de nature en se relisant. Toutes les réponses sont bonnes ici : c'est ton musée, tu choisis la pièce maîtresse.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "LAM.10.F1",
+        "texte": "Vous avez déjà tout écrit : le niveau 10 assemble, il n'ajoute presque rien. La charte = 3 étages construits + un toit à poser : ce qu'elle protège, ce qu'elle célèbre. Rien ne se réécrit, tout se recopie."
+      },
+      "action": {
+        "declencheur": "ce soir, 10 minutes au calme.",
+        "action": "la chasse aux pièces : retrouve tes 3 étages (l'accord de tempête enrichi, ta pièce de dialecte et ta graine, l'accord de langues) et pose-les côte à côte. Ne corrige rien : constate.",
+        "variante": "faites la chasse ensemble : chacun se souvient de pièces différentes, et la collection complète surprend toujours.",
+        "varianteBis": "si une pièce manque (un niveau sauté, un accord jamais posé), note-la sans drame : la charte se remplit avec ce qui existe, et garde une case ouverte pour la suite.",
+        "varianteBisLabel": "Variante solo"
+      },
+      "aDemain": "demain, la page : le fronton des 2 langues, l'ordre d'assemblage, et les 2 façons de l'écrire qui sont toutes les deux les bonnes."
+    },
+    {
+      "numero": 2,
+      "titre": "une page qui vous ressemble",
+      "rappels": [
+        {
+          "id": "LAM.10.S2.R1",
+          "type": "qcm",
+          "question": "La charte complète, c'est :",
+          "options": [
+            "Un nouveau document à inventer",
+            "3 étages déjà construits (tempête, dialecte, langues) + un toit à poser : l'assemblage, pas la réécriture",
+            "Un contrat juridique",
+            "Un questionnaire"
+          ],
+          "bonneReponse": 1,
+          "feedback": "retrouver, recopier, relier : le travail d'aujourd'hui tient dans ces 3 verbes, plus 3 lignes neuves. À la plume."
+        },
+        {
+          "id": "LAM.10.S2.R2",
+          "type": "qcm",
+          "question": "Le toit de la charte dit :",
+          "options": [
+            "Les règles et les sanctions",
+            "Ce qu'elle protège et ce qu'elle célèbre : le pourquoi au-dessus des comment",
+            "Qui a raison en cas de litige",
+            "Le planning de la semaine"
+          ],
+          "bonneReponse": 1,
+          "feedback": "protéger sans célébrer fait un règlement, célébrer sans protéger fait un album : le toit tient les 2. Voyons maintenant sur quoi il se pose."
+        }
+      ],
+      "fiche": {
+        "titre": "une page qui vous ressemble",
+        "resume": "La charte tient sur **une page**, et c'est une règle, pas une coquetterie : **ce qui ne tient pas sur une page ne tiendra pas dans une vie**. Son architecture, de haut en bas. **Le fronton** : vos 2 langues, nommées **à égalité de dignité** (\"chez nous, A parle surtout les gestes, B parle surtout les mots\" : deux langues, zéro hiérarchie, personne n'aime trop ni n'aime mal). **L'étage des tempêtes** : sous-titres, gestes des jours durs, mot-code, rituel protégé, recopiés du niveau 7 enrichi. **L'étage du dialecte** : la pièce préférée, la graine en cours, ce qui se célèbre. **L'étage des langues** : l'accord de votre opposition principale, la différence acceptée en toutes lettres. **Le toit** : ce que la charte protège, ce qu'elle célèbre, en 2 lignes. Deux méthodes pour l'écrire, **toutes deux valables** : la **séance à deux** (une soirée, la page au milieu) ou **les 2 moitiés** (chacun écrit sa version, puis fusion). Le choix dépend de votre tempérament : il n'y a pas de bonne réponse de manuel, il y a la vôtre : tu connais la musique depuis le niveau 8.",
+        "contenu": "Le fronton mérite un soin particulier : c'est la première ligne qu'on relit, et la formulation à égalité fait tout. \"A aime les gestes, B a du mal avec les mots\" hiérarchise en douce ; \"A parle gestes, B parle mots\" décrit 2 langues officielles. Le test : chaque personne doit pouvoir lire sa ligne avec fierté.\n\nLa page se date, et c'est important : une charte datée assume d'être une photographie, pas une loi éternelle. La version de cette année pourra différer de celle de l'an prochain : c'est même le signe qu'elle vit. Les vieilles versions se gardent : elles deviendront des archives tendres.\n\nEt si «p» n'écrit pas : la moitié solo existe et suffit pour commencer. Une page écrite par une seule main reste une carte du territoire commun : elle se propose un soir calme, elle s'enrichira de l'autre voix quand l'autre voix voudra. La charte n'a pas de date limite de co-signature."
+      },
+      "exercices": [
+        {
+          "id": "LAM.10.S2.E1",
+          "type": "qcm",
+          "contexte": "Tu écris le fronton.",
+          "question": "Quelle formulation est la bonne ?",
+          "options": [
+            "\"A aime correctement, B doit progresser sur l'expression\"",
+            "\"Chez nous, A parle surtout la langue des gestes, B parle surtout celle des mots : deux langues officielles, aucune n'est un défaut\"",
+            "\"A est trop dans l'affectif, B est trop pratique\"",
+            "\"Langues : à déterminer\""
+          ],
+          "bonneReponse": 1,
+          "feedback": "deux langues officielles, zéro hiérarchie : le fronton donne le ton de toute la page. Les versions a et c notent et jugent ; la b décrit et honore. Chaque personne doit pouvoir lire sa ligne la tête haute."
+        },
+        {
+          "id": "LAM.10.S2.E2",
+          "type": "association",
+          "consigne": "Associe chaque étage de la page à la pièce de ton parcours qui le remplit.",
+          "gauche": [
+            "L'étage des tempêtes",
+            "L'étage du dialecte",
+            "L'étage des langues",
+            "Le toit"
+          ],
+          "droite": [
+            "L'accord de tempête enrichi : sous-titres, gestes des jours durs, mot-code, rituel protégé",
+            "La pièce préférée de l'inventaire et la graine semée",
+            "L'accord de langues : besoins nommés, traduction à l'essai, différence acceptée",
+            "Les 2 lignes neuves : ce qu'on protège, ce qu'on célèbre"
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "trois recopiages, deux lignes neuves : la page entière est là. Si une pièce manque à l'appel, la case reste ouverte sans drame : une charte à trous vaut mieux qu'une charte inventée."
+        },
+        {
+          "id": "LAM.10.S2.E3",
+          "type": "auto_positionnement",
+          "question": "Pour écrire la page, quelle méthode choisir ? Les 2 premières sont valables : prends celle qui vous ressemble.",
+          "options": [
+            "La séance à deux : une soirée calme, la page au milieu, on écrit ensemble",
+            "Les 2 moitiés : chacun écrit sa version de son côté, puis on fusionne ce qui se recoupe et on discute ce qui diffère",
+            "La confier au programme : il génère, vous signez",
+            "Attendre d'être certains de tout"
+          ],
+          "feedbackCommun": "dernier exercice à 2 bonnes réponses du programme, et il porte sur son dernier geste : c'est voulu. La séance à deux convient aux couples qui créent à voix haute ; les 2 moitiés, à ceux qui pensent mieux la plume en main, et la fusion y révèle des recoupements émouvants. Le manuel s'arrête ici, définitivement : chez vous, c'est vous qui savez. (La confier au programme ou attendre la certitude, en revanche, n'écrivent jamais la page.)",
+          "stocke": true
+        },
+        {
+          "id": "LAM.10.S2.E4",
+          "type": "qcm_multi",
+          "question": "Coche ce qui appartient à une charte vivante.",
+          "options": [
+            "Elle tient sur une page",
+            "Elle est datée : c'est une photographie, pas une loi",
+            "Elle prévoit des sanctions en cas de manquement",
+            "Elle se révise : les vieilles versions deviennent des archives tendres",
+            "Elle liste tout, pour ne rien oublier"
+          ],
+          "bonnesReponses": [0, 1, 3],
+          "feedback": "la c ferait entrer la caisse par la porte de service (des sanctions supposent des comptes), la e la ferait mourir d'épuisement. Courte, datée, révisable : la charte respire, c'est sa définition."
+        },
+        {
+          "id": "LAM.10.S2.E5",
+          "type": "vrai_faux",
+          "affirmation": "Une charte exhaustive de 6 pages protège mieux qu'une page unique.",
+          "bonneReponse": false,
+          "feedback": "une charte de 6 pages ne sera jamais relue, et une charte qu'on ne relit pas n'existe pas. La page unique se glisse dans un tiroir de cuisine, se relit en 2 minutes, se sait presque par cœur : c'est elle qui protège."
+        }
+      ],
+      "memo": {
+        "id": "LAM.10.F2",
+        "texte": "Une page, datée, révisable : ce qui ne tient pas sur une page ne tiendra pas dans une vie. Le fronton nomme les 2 langues à égalité de dignité, et l'écriture a 2 méthodes valables : la séance à deux ou les 2 moitiés fusionnées."
+      },
+      "action": {
+        "declencheur": "cette semaine, le soir qui s'y prête.",
+        "action": "écris la page : le fronton, les 3 étages recopiés, le toit en 2 lignes. Méthode au choix : la séance à deux ou ta moitié d'abord. Date-la.",
+        "variante": "la séance à deux : une soirée, la page au milieu, et le droit de rire en recopiant certains souvenirs.",
+        "varianteBis": "écris ta moitié complète et garde-la prête : elle se proposera comme un cadeau, un soir calme, sans prérequis.",
+        "varianteBisLabel": "Variante solo"
+      },
+      "aDemain": "demain, l'entretien : les 3 questions qui gardent une charte vivante, le rythme qui convient, et le rendez-vous qui existe déjà dans votre semaine."
+    },
+    {
+      "numero": 3,
+      "titre": "les rendez-vous de la charte",
+      "rappels": [
+        {
+          "id": "LAM.10.S3.R1",
+          "type": "qcm",
+          "question": "La page de la charte :",
+          "options": [
+            "Exhaustive et définitive",
+            "Une page, datée, révisable : une photographie qui respire, pas une loi",
+            "Six pages minimum",
+            "Secrète"
+          ],
+          "bonneReponse": 1,
+          "feedback": "la page existe ou s'écrit cette semaine. Reste à la garder vivante : une charte écrite ne s'entretient pas toute seule, et c'est le programme du jour."
+        },
+        {
+          "id": "LAM.10.S3.R2",
+          "type": "qcm",
+          "question": "Les 2 méthodes d'écriture :",
+          "options": [
+            "Générer et signer",
+            "La séance à deux ou les 2 moitiés fusionnées : toutes deux valables, votre tempérament décide",
+            "Tirer au sort",
+            "Attendre la certitude"
+          ],
+          "bonneReponse": 1,
+          "feedback": "la vôtre est la bonne, définitivement. Et maintenant que la page vit, donnons-lui ses rendez-vous."
+        }
+      ],
+      "fiche": {
+        "titre": "les rendez-vous de la charte",
+        "resume": "Une langue vit si on la parle ; une charte vit **si on la rouvre**. Pas souvent : bien. Le rendez-vous d'entretien tient en **5 minutes et 3 questions**. **Qu'est-ce qui vit ?** (les pièces qui servent : on les honore, un sourire suffit). **Qu'est-ce qui dort ?** (le rituel en sommeil, la case restée vide : la proposition légère existe pour ça). **Qu'est-ce qui manque ?** (le besoin nouveau, la graine à semer : la vie ajoute des lignes). Le berceau naturel de ce rendez-vous existe peut-être déjà chez vous : l'état des lieux de la semaine (si tu as suivi la dimension Communication et écoute, c'est lui : le rendez-vous de charte s'y invite, 1 fois par mois ou à chaque saison, en dernière rubrique). Sinon, le rythme se choisit seul : **mensuel, saisonnier, ou aux grands repères de l'année**. Et le garde-fou, jusqu'au dernier écran : **l'entretien n'est jamais un tribunal**. Pas de comptes, pas de bilan de dettes, pas de \"qui a fait quoi\" : la caisse reste fermée, même la page à la main. On relit une carte, on n'instruit pas un dossier.",
+        "contenu": "Pourquoi si court ? Parce que la longueur tue le rendez-vous : 5 minutes se tiennent toujours, 1 heure se reporte toujours. Le format court garantit la régularité, et la régularité fait tout le travail : une charte relue 4 fois par an vieillit mieux qu'une charte vénérée une fois.\n\nLe rythme saisonnier a un charme particulier : les changements de saison sont des repères que la vie fournit gratuitement, et la question \"qu'est-ce qui manque ?\" y trouve des réponses naturelles (les besoins d'hiver ne sont pas ceux d'été, les rituels non plus).\n\nEt l'entretien à une voix existe aussi : relire la page ⟨seule|seul⟩, un soir, vaut un vrai rendez-vous. On y remarque ce qu'on ne dit plus, ce qu'on pourrait resservir : la charte travaille même à demi-voix."
+      },
+      "exercices": [
+        {
+          "id": "LAM.10.S3.E1",
+          "type": "vrai_faux",
+          "affirmation": "Une fois écrite, une bonne charte s'entretient toute seule.",
+          "bonneReponse": false,
+          "feedback": "aucune langue ne survit sans locuteurs : la page a besoin d'être rouverte pour rester vraie. La bonne nouvelle tient dans le format : 3 questions, 5 minutes, quelques fois par an : l'entretien le plus rentable du programme."
+        },
+        {
+          "id": "LAM.10.S3.E2",
+          "type": "qcm",
+          "question": "Les 3 questions du rendez-vous d'entretien :",
+          "options": [
+            "Qui a raison, qui a tort, qui commence",
+            "Qu'est-ce qui vit, qu'est-ce qui dort, qu'est-ce qui manque",
+            "Combien, quand, pourquoi",
+            "Qu'est-ce qui va, qu'est-ce qui ne va pas, à qui la faute"
+          ],
+          "bonneReponse": 1,
+          "feedback": "vivant, endormi, manquant : trois états d'une langue, trois gestes de jardinier déjà appris (honorer, proposer léger, semer). Le rendez-vous ne demande rien de neuf : il donne un moment aux réflexes existants."
+        },
+        {
+          "id": "LAM.10.S3.E3",
+          "type": "association",
+          "consigne": "Associe chaque question d'entretien au geste qu'elle réveille.",
+          "gauche": [
+            "Qu'est-ce qui vit ?",
+            "Qu'est-ce qui dort ?",
+            "Qu'est-ce qui manque ?"
+          ],
+          "droite": [
+            "Honorer : un sourire, un usage conscient, aucun commentaire nécessaire",
+            "La proposition légère : une invitation sans peser, et la donnée sera rendue",
+            "Semer : une graine nouvelle, 2 essais, l'usage décidera"
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2]],
+          "feedback": "les 3 questions débouchent sur les 3 gestes du niveau 8 : la boucle est bouclée, et c'est le signe d'un programme qui se termine bien : plus rien à apprendre, tout à pratiquer."
+        },
+        {
+          "id": "LAM.10.S3.E4",
+          "type": "qcm",
+          "contexte": "Premier rendez-vous de charte. Au bout de 2 minutes, l'un de vous 2 sort un carnet : \"attends, on va compter qui a fait quoi ce mois-ci, ce sera plus objectif.\"",
+          "question": "Que dit tout le programme ?",
+          "options": [
+            "Bonne idée : l'objectivité aide",
+            "La caisse vient de frapper à la porte, déguisée en rigueur : on ne compte pas, on relit. Recadre avec le sourire : \"on n'est pas au tribunal, on est en relecture\" et reviens aux 3 questions",
+            "Compter, mais une seule fois",
+            "Annuler tous les rendez-vous à venir"
+          ],
+          "bonneReponse": 1,
+          "feedback": "la caisse aura tenté sa chance jusqu'au dernier niveau, et c'est sa dernière apparition au programme : déguisée en objectivité. Le rendez-vous relit une carte, il n'instruit rien : les 3 questions suffisent, et elles ne comptent jamais."
+        },
+        {
+          "id": "LAM.10.S3.E5",
+          "type": "auto_positionnement",
+          "question": "Votre rythme de rendez-vous, celui qui a une vraie chance de tenir :",
+          "options": [
+            "Mensuel, adossé à un état des lieux ou à un repère fixe",
+            "Saisonnier : à chaque changement de saison, 4 fois par an",
+            "Aux grands repères de l'année : anniversaire de la charte, veille de rentrée",
+            "Spontané : quand la vie le demande, et l'un de nous 2 le proposera"
+          ],
+          "feedbackCommun": "enregistré, et un conseil d'ami : le meilleur rythme n'est pas le plus fréquent, c'est celui qui se tient sans effort. La session 5 transmettra ce rendez-vous à qui de droit : vous.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "LAM.10.F3",
+        "texte": "Le rendez-vous de charte : 3 questions (qu'est-ce qui vit, qu'est-ce qui dort, qu'est-ce qui manque), 5 minutes, un rythme qui se tient sans effort. Et jamais un tribunal : on relit une carte, on ne compte rien."
+      },
+      "action": {
+        "declencheur": "maintenant, en 2 minutes.",
+        "action": "choisis le rythme et pose le premier rendez-vous quelque part de réel : un agenda, un repère de saison, une ligne au bas de la charte. Un rendez-vous posé existe ; un rendez-vous en tête s'évapore.",
+        "variante": "proposez-vous le premier rendez-vous comme une petite fête : la charte se relit mieux avec quelque chose de bon à boire.",
+        "varianteBis": "offre-toi une relecture à demi-voix cette semaine : 5 minutes, la page, et note ce qui te surprend.",
+        "varianteBisLabel": "Variante solo"
+      },
+      "aDemain": "demain, l'avant-dernier pas : les signes qu'une langue vit sans son manuel, les signaux qui méritent un retour aux sources, et le piège final du programme."
+    },
+    {
+      "numero": 4,
+      "titre": "la vie sans le manuel",
+      "rappels": [
+        {
+          "id": "LAM.10.S4.R1",
+          "type": "qcm",
+          "question": "Le rendez-vous d'entretien :",
+          "options": [
+            "Long et solennel",
+            "3 questions, 5 minutes, jamais un tribunal : la caisse reste fermée jusqu'au bout",
+            "Hebdomadaire obligatoire",
+            "Réservé aux crises"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le rendez-vous est posé, la caisse a fait sa dernière tentative. Aujourd'hui, la vraie question du dernier niveau : et quand le programme s'arrête ?"
+        },
+        {
+          "id": "LAM.10.S4.R2",
+          "type": "qcm",
+          "question": "Le rythme d'entretien idéal :",
+          "options": [
+            "Le plus fréquent possible",
+            "Celui qui se tient sans effort : mensuel, saisonnier ou aux grands repères",
+            "Quotidien",
+            "Aucun"
+          ],
+          "bonneReponse": 1,
+          "feedback": "la régularité douce bat l'intensité rare, jusque dans l'entretien d'une charte. Voyons maintenant ce qui doit vivre tout seul."
+        }
+      ],
+      "fiche": {
+        "titre": "la vie sans le manuel",
+        "resume": "Voici la phrase la plus importante du dernier niveau : **le but de ce programme est de devenir inutile**. Une méthode réussie s'efface dans les gestes qu'elle a installés. Les signes que votre langue vit sans manuel, tu les connais déjà : **les gestes qui partent seuls** (la perche saisie sans y penser devant le four qui rend l'âme), **le dialecte qui invente** (le mot-code qui sort tout seul un mardi de retard de train), **les retraductions à chaud** (la demande qui coûte, reformulée avant la réponse). À l'inverse, 3 **signaux de rappel** méritent un retour aux sources : **le réservoir qui reste bas** malgré les gestes (retour au niveau 6), **le dialecte qui s'assèche** durablement (le thermomètre du niveau 8), **l'opposition anonyme** qui revient sans nom (retour au niveau 9). Et le piège d'excès final, le plus tendre de tous : **la sur-consultation**. Chercher un exercice pour chaque moment doux, vouloir un niveau de plus, consulter avant de vivre : quand la vie va bien, **le bon usage du manuel est de le fermer**. Tu parles déjà la langue.",
+        "contenu": "Pourquoi l'effacement est la réussite : un couple qui consulterait sa charte avant chaque geste ne parlerait pas une langue, il réciterait un lexique. La fluidité est l'objectif : les outils ont fait leur travail quand on ne les voit plus travailler.\n\nLes signaux de rappel ne sont pas des échecs : ils sont la fonction thermomètre de tout ce que tu as construit. Y répondre par un retour ciblé (un niveau relu, un outil ressorti) est un geste d'entretien, exactement comme regonfler un pneu : personne n'en fait un drame.\n\nEt pour être ⟨prête|prêt⟩ au jour où ça tangue vraiment : la charte n'est pas un outil de crise. Les blessures datées ont leur dimension (Gestion des conflits), les peurs profondes la leur (Attachement et sécurité) : la charte, elle, est le document des jours ordinaires, et c'est précisément sa force."
+      },
+      "exercices": [
+        {
+          "id": "LAM.10.S4.E1",
+          "type": "qcm_multi",
+          "question": "Coche les signes qu'une langue vit sans son manuel.",
+          "options": [
+            "La perche saisie sans y penser, un soir de four en panne",
+            "Le mot-code qui sort tout seul, un mardi de retard de train",
+            "La charte consultée avant chaque geste tendre",
+            "La demande qui coûte, retraduite à chaud avant la réponse",
+            "L'attente d'un niveau supplémentaire pour continuer"
+          ],
+          "bonnesReponses": [0, 1, 3],
+          "feedback": "les 3 bonnes ont un point commun : personne n'y a pensé, c'est arrivé. La c et la e gardent le manuel entre vous 2 et la vie : or le manuel a toujours travaillé pour se retirer de là."
+        },
+        {
+          "id": "LAM.10.S4.E2",
+          "type": "qcm",
+          "contexte": "Dimanche après-midi doux : rien à signaler, tout roule, «p» lit à côté de toi. Machinalement, tu attrapes ton téléphone pour chercher dans le programme \"le bon exercice pour profiter encore mieux de ce moment\".",
+          "question": "Que dit le dernier niveau ?",
+          "options": [
+            "Bonne idée : il y a sûrement un outil pour ça",
+            "Cherche dans le niveau 5, c'est le plus adapté",
+            "N'applique aucun outil : pose le téléphone, tu parles déjà la langue. Le moment doux EST le résultat",
+            "Note le moment pour l'analyser plus tard"
+          ],
+          "bonneReponse": 2,
+          "feedback": "dernier piège d'excès du programme, et le plus tendre : vouloir optimiser ce qui est déjà réussi. Dix niveaux ont travaillé pour fabriquer exactement cet après-midi : le vivre est la seule consigne restante. Le manuel se ferme ici avec fierté."
+        },
+        {
+          "id": "LAM.10.S4.E3",
+          "type": "vrai_faux",
+          "affirmation": "Le but de ce programme est de devenir indispensable à votre couple.",
+          "bonneReponse": false,
+          "feedback": "c'est l'exact inverse : le but est de devenir inutile. Les gestes installés, la charte posée, les rendez-vous transmis : la réussite du programme se mesure au silence qu'il peut désormais garder."
+        },
+        {
+          "id": "LAM.10.S4.E4",
+          "type": "qcm",
+          "question": "Les 3 signaux qui méritent un retour aux sources :",
+          "options": [
+            "Une semaine chargée, un désaccord, une fatigue",
+            "Le réservoir durablement bas, le dialecte qui s'assèche, l'opposition anonyme qui revient",
+            "Toute journée sans geste noté",
+            "Le moindre silence"
+          ],
+          "bonneReponse": 1,
+          "feedback": "trois thermomètres, trois retours ciblés (niveau 6, niveau 8, niveau 9) : l'entretien d'une langue, pas le procès d'un couple. Tout le reste relève de la vie normale, qui a le droit d'avoir des semaines moyennes."
+        },
+        {
+          "id": "LAM.10.S4.E5",
+          "type": "remise_en_ordre",
+          "consigne": "Remets dans l'ordre la passation complète, du programme vers vous.",
+          "items": [
+            "La charte recueille les outils : une page, datée, dans un tiroir de cuisine",
+            "Les gestes deviennent automatiques : perches, traductions, semis partent seuls",
+            "Le programme s'efface : il ne reste que votre langue, et elle est vôtre",
+            "Les rendez-vous font vivre la page : 3 questions, quelques fois par an"
+          ],
+          "ordreCorrect": [1, 0, 3, 2],
+          "feedback": "les gestes, la page, les rendez-vous, l'effacement : la passation dans l'ordre où elle se vit. Tu es à l'avant-dernière étape : demain, la dernière."
+        }
+      ],
+      "memo": {
+        "id": "LAM.10.F4",
+        "texte": "Le but du programme est de devenir inutile : les gestes qui partent seuls sont sa réussite. Trois signaux de rappel (réservoir bas, dialecte sec, opposition anonyme), et le piège final : quand la vie est douce, ferme le manuel : tu parles déjà la langue."
+      },
+      "action": {
+        "declencheur": "aujourd'hui, au premier moment agréable venu.",
+        "action": "ne fais rien de spécial. Vraiment : repère le moment, savoure-le, et remarque après coup combien de gestes du programme s'y trouvaient sans avoir été convoqués.",
+        "variante": "racontez-vous 1 geste devenu automatique chez l'autre (\"tu fais ça sans y penser maintenant\") : la plus belle preuve du parcours.",
+        "varianteBis": "liste 3 gestes qui partent seuls désormais : c'est ton certificat de langue, écrit par la vie.",
+        "varianteBisLabel": "Variante solo"
+      },
+      "aDemain": "demain, la dernière session de la dimension : le parcours relu, votre profil au complet, et la phrase qui referme le manuel."
+    },
+    {
+      "numero": 5,
+      "titre": "la langue continue",
+      "rappels": [
+        {
+          "id": "LAM.10.S5.R1",
+          "type": "qcm",
+          "question": "Le piège d'excès final :",
+          "options": [
+            "Ne jamais rouvrir le programme",
+            "La sur-consultation : chercher un outil pour chaque moment doux : quand la vie va bien, on ferme le manuel",
+            "Trop de rendez-vous",
+            "Trop de rituels"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le manuel se ferme avec fierté quand la vie est douce : c'était le dernier apprentissage. Place au dernier regard en arrière."
+        },
+        {
+          "id": "LAM.10.S5.R2",
+          "type": "qcm",
+          "question": "L'architecture de la page, posée en session 2 :",
+          "options": [
+            "Une liste de règles et de sanctions",
+            "Le fronton des 2 langues à égalité, les 3 étages recopiés, le toit : protéger et célébrer",
+            "Un questionnaire annuel",
+            "Un album photo"
+          ],
+          "bonneReponse": 1,
+          "feedback": "rappel semé en session 2, volontairement à distance : si l'architecture t'est restée, la page se réécrira de mémoire dans 10 ans, et c'est exactement l'idée."
+        }
+      ],
+      "fiche": {
+        "titre": "la langue continue",
+        "resume": "Dernière session de la dimension : on ne la finit pas, on la referme. Le parcours, en 3 phases. **Comprendre** (niveaux 1 à 3) : les 5 langues, la tienne et son origine, celle de «p» : la carte. **Pratiquer** (niveaux 4 à 7) : les gestes, les perches, le réservoir, les jours durs : les mains. **Co-créer** (niveaux 8 à 10) : le dialecte, la négociation, la charte : la plume. L'app affiche maintenant ton **écran de fin de dimension** : ton profil complet (ta langue et son origine, la langue de «p» en hypothèse validée, ta langue de stress et son sous-titre, votre dialecte, votre opposition nommée) et votre charte assemblée. Regarde-le une fois en entier : c'est la photographie d'un chemin, pas un diplôme : rien n'y est figé, tout y est vivant. Et la phrase de clôture, à emporter : **votre langue continue sans le manuel, c'est même à cela qu'on reconnaît qu'elle est vôtre.** Il reste un verdict de trésor, une prédiction à transmettre, et un au revoir.",
+        "contenu": "L'écran de fin relit, il ne note pas : aucun score de couple, aucune moyenne. Le programme a appris à se méfier des chiffres dès son premier niveau : il se quitte fidèle à ce principe.\n\nCe que la charte devient pour la suite : un socle transportable. Les autres dimensions du programme (que tu les aies déjà parcourues ou non : Gestion des conflits, Intimité et désir, Confiance et soutien, Projet commun, et les 2 compagnes de route de celle-ci) pourront s'y adosser : une langue commune rend tous les autres chantiers plus doux.\n\nEt si un jour la page se perd, au fond d'un carton de déménagement : aucun drame. La charte n'a jamais été le papier : c'est la langue, et elle vit dans les gestes. La page se réécrira en une soirée, différente et pareille : les vraies archives sont entre vous 2."
+      },
+      "exercices": [
+        {
+          "id": "LAM.10.S5.E1",
+          "type": "auto_positionnement",
+          "question": "Bilan honnête, en relisant ces 6 acquis : repérer la langue derrière un geste de «p», saisir les perches du quotidien, sous-titrer ta langue de stress à chaud, semer un rituel sans le décréter, retraduire une demande en besoin, laisser l'indolore tranquille. Globalement, où en es-tu ?",
+          "options": [
+            "La plupart partent tout seuls : la langue est vraiment installée",
+            "Un bon socle automatique, quelques-uns encore en chantier conscient",
+            "Encore beaucoup de gestes conscients : la pratique continue, et c'est normal",
+            "Ça dépend des acquis et des jours, je ne saurais pas trancher"
+          ],
+          "feedbackCommun": "ce bilan n'a pas de corrigé, et c'est voulu : le dernier autoportrait du programme. Les chantiers restants ne sont pas des échecs : ce sont tes rendez-vous d'entretien tout trouvés, et les niveaux concernés restent ouverts à vie.",
+          "stocke": true
+        },
+        {
+          "id": "LAM.10.S5.E2",
+          "type": "association",
+          "consigne": "Associe chaque phase du parcours à ce qu'elle te laisse.",
+          "gauche": [
+            "Comprendre (niveaux 1 à 3)",
+            "Pratiquer (niveaux 4 à 7)",
+            "Co-créer (niveaux 8 à 10)",
+            "Le programme entier"
+          ],
+          "droite": [
+            "La carte : les langues lisibles, la tienne, celle de «p»",
+            "Les mains : les gestes, les perches, le réservoir, les jours durs",
+            "La plume : le dialecte, la négociation, la charte",
+            "L'effacement : une langue qui vit sans manuel"
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "la carte, les mains, la plume, l'effacement : dix niveaux en 4 mots. Si un jour quelqu'un te demande ce que tu as fait ici, la réponse tient en une phrase : j'ai appris notre langue, puis on l'a écrite."
+        },
+        {
+          "id": "LAM.10.S5.E3",
+          "type": "qcm",
+          "contexte": "L'app affiche l'écran de fin : ton profil complet et la charte assemblée, avec repli gracieux pour toute pièce manquante. Tu relis l'ensemble.",
+          "question": "Quelle est la bonne façon de recevoir cet écran ?",
+          "options": [
+            "Comme un diplôme : le couple est certifié",
+            "Comme une photographie d'étape : tout y est vivant, tout pourra évoluer, et c'est sa beauté",
+            "Comme un dossier à archiver définitivement",
+            "Comme une liste de points à corriger"
+          ],
+          "bonneReponse": 1,
+          "feedback": "ni diplôme, ni dossier, ni procès : une photographie, datée comme la charte. Dans un an, certaines lignes auront changé : la langue de stress s'adoucit, les dialectes s'enrichissent, les oppositions changent de nom. C'est un portrait de famille : on le regarde avec tendresse, pas avec une règle."
+        },
+        {
+          "id": "LAM.10.S5.E4",
+          "type": "vrai_faux",
+          "affirmation": "Une dimension terminée signifie que le sujet est clos : il n'y aura plus rien à apprendre sur vos langues.",
+          "bonneReponse": false,
+          "feedback": "la dimension se referme, la langue continue : elle inventera des mots que le programme n'a jamais prévus, et c'est le but. Les niveaux restent ouverts pour les retours d'entretien, et la vie fera le reste : tu es ⟨équipée|équipé⟩, pas ⟨diplômée|diplômé⟩."
+        },
+        {
+          "id": "LAM.10.S5.E5",
+          "type": "auto_positionnement",
+          "rappelStockage": {
+            "exerciceId": "LAM.10.S1.E5",
+            "etiquette": "Ton trésor pressenti (session 1)",
+            "repli": "Repense à ce que tu pensais emporter de plus précieux de la dimension, en session 1."
+          },
+          "question": "Après l'assemblage et la relecture : ton trésor à emporter, confirmé ou changé ?",
+          "options": [
+            "Confirmé : c'était bien lui, et l'assemblage l'a rendu plus net",
+            "Changé : la relecture a déplacé le trésor, et la surprise me plaît",
+            "Doublé : impossible de choisir entre deux, et je les garde tous les 2",
+            "C'est la charte entière : le tout vaut plus que ses pièces"
+          ],
+          "feedbacksParOption": [
+            "les trésors confirmés sont les plus solides : tu savais déjà ce qui compte, la dimension l'a poli. Stocké : il ouvrira l'écran de profil désormais.",
+            "les trésors déplacés sont les plus beaux cadeaux d'une relecture : on ne sait ce qu'on a construit qu'en le voyant assemblé. Stocké, avec sa petite histoire.",
+            "personne n'a dit qu'un musée n'avait qu'une pièce maîtresse : les 2 sont stockés, à égalité de dignité, comme il se doit chez vous.",
+            "la réponse d'⟨autrice|auteur⟩ : le tout qui dépasse les pièces, c'est la définition exacte d'une langue. Stockée : la charte devient officiellement ton trésor de dimension."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "LAM.10.F5",
+        "texte": "La carte, les mains, la plume, l'effacement : dix niveaux en 4 mots. L'écran de fin est une photographie, pas un diplôme, et la phrase de clôture t'appartient : votre langue continue sans le manuel, c'est même à cela qu'on reconnaît qu'elle est vôtre."
+      },
+      "action": {
+        "declencheur": "maintenant, pour la dernière fois dans cette dimension.",
+        "action": "pose la prédiction finale, et note bien ceci : elle est transmise à votre charte, plus au programme. \"Je prédis que notre premier rendez-vous de charte aura lieu au rythme choisi, sans que le programme ait besoin de le rappeler.\" a) Il aura lieu, la charte vivra d'elle-même, b) Il faudra que je le provoque, et je le ferai, c) La vie décidera, et on s'ajustera. C'est le rendez-vous lui-même qui vérifiera : la passation est complète.",
+        "variante": "célébrez la clôture à votre façon : une pièce de dialecte fera parfaitement l'affaire.",
+        "varianteBis": "glisse la page à sa place (le fameux tiroir de cuisine, ou mieux) et offre-toi la phrase de clôture à voix haute, une fois.",
+        "varianteBisLabel": "Variante solo"
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "LAM.10.Q1",
+        "type": "qcm",
+        "question": "Le niveau 10 :",
+        "options": [
+          "Enseigne les outils les plus avancés",
+          "Assemble : la charte existe déjà en pièces détachées dans le parcours",
+          "Fait passer un examen",
+          "Recommence tout"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.10.Q2",
+        "type": "qcm",
+        "question": "Le toit de la charte :",
+        "options": [
+          "Les règles et les sanctions",
+          "Ce qu'elle protège et ce qu'elle célèbre",
+          "Le planning",
+          "Les comptes du mois"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.10.Q3",
+        "type": "vrai_faux",
+        "affirmation": "Plus une charte est longue et exhaustive, mieux elle protège.",
+        "bonneReponse": false
+      },
+      {
+        "id": "LAM.10.Q4",
+        "type": "qcm",
+        "question": "Le rendez-vous d'entretien de la charte :",
+        "options": [
+          "Long, solennel, hebdomadaire",
+          "3 questions (qu'est-ce qui vit, dort, manque), 5 minutes, un rythme qui se tient sans effort",
+          "Réservé aux crises",
+          "Un bilan comptable"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.10.Q5",
+        "type": "qcm",
+        "contexte": "En plein rendez-vous de charte, l'idée surgit : \"comptons qui a fait quoi ce mois-ci, ce sera objectif.\"",
+        "question": "La bonne réponse :",
+        "options": [
+          "Compter, c'est équitable",
+          "Recadrer avec le sourire : on relit une carte, on n'instruit pas un dossier : la caisse reste fermée jusqu'au bout",
+          "Compter une fois par an seulement",
+          "Arrêter les rendez-vous"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.10.Q6",
+        "type": "vrai_faux",
+        "affirmation": "Le but du programme est de devenir indispensable au couple.",
+        "bonneReponse": false
+      },
+      {
+        "id": "LAM.10.Q7",
+        "type": "qcm",
+        "question": "Les 3 signaux qui méritent un retour aux sources :",
+        "options": [
+          "Toute semaine imparfaite",
+          "Le réservoir durablement bas, le dialecte qui s'assèche, l'opposition anonyme qui revient",
+          "Le moindre silence",
+          "Une journée sans rituel"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.10.Q8",
+        "type": "qcm",
+        "question": "Lequel de ces signes montre qu'une langue vit sans son manuel ?",
+        "options": [
+          "La perche saisie sans y penser, un soir de four en panne",
+          "La charte consultée avant chaque geste tendre",
+          "L'attente d'un niveau supplémentaire pour continuer",
+          "Chercher un exercice pour optimiser chaque moment doux"
+        ],
+        "bonneReponse": 0
+      },
+      {
+        "id": "LAM.10.Q9",
+        "type": "qcm",
+        "question": "Une demande est :",
+        "options": [
+          "Le besoin lui-même",
+          "Une traduction du besoin, parmi plusieurs possibles",
+          "Un caprice",
+          "Non négociable"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.10.Q10",
+        "type": "vrai_faux",
+        "affirmation": "Sous le stress, un geste offert peut légitimement attendre un merci en retour.",
+        "bonneReponse": false
+      }
+    ],
+    "messageValidation": "Niveau 10 validé, et avec lui la dimension entière : Langages d'amour, 10 niveaux sur 10. Tu es ⟨partie|parti⟩ d'une question (quelle est ma langue ?) et tu termines avec une page : le fronton de vos 2 langues à égalité, les 3 étages vécus avant d'être recopiés, le toit qui protège et célèbre, les rendez-vous qui la garderont vivante, et le discernement de savoir quand fermer le manuel. Le profil est complet, la prédiction est transmise à votre charte, et la phrase de clôture t'appartient : votre langue continue sans le manuel, c'est même à cela qu'on reconnaît qu'elle est vôtre. Les autres dimensions du programme t'attendent quand tu voudras, et elles trouveront chez vous un terrain préparé : une langue commune rend tous les chantiers plus doux. Merci d'avoir appris celle-ci jusqu'au bout : la suite s'écrit chez vous.",
+    "messageEchec": "Pas encore, et aucune inquiétude : ce dernier quiz porte sur l'assemblage, pas sur ta langue (elle, elle est déjà là). Reprends la session 2 (la page et son architecture) et la session 4 (la vie sans le manuel), qui portent l'essentiel, puis retente après ton premier vrai geste d'assemblage : recopier un seul étage suffit souvent à tout éclairer."
+  },
+  "sources": [
+    "Canary, D. J. et Stafford, L. (comportements de maintenance relationnelle) : l'entretien actif et régulier de la relation (assurances, partage des tâches, ouverture, réseau) comme prédicteur de sa qualité durable. Fondement de la session 3 (les rendez-vous) et de la session 4 (la maintenance douce).",
+    "Stanley, S. M. et Markman, H. J. (engagement et prévention, programmes de type PREP) : les rituels de couple structurés et les temps de dialogue réguliers comme protection de long terme, et la primauté des routines légères sur les interventions lourdes. Appui du rythme d'entretien et du format court.",
+    "Gottman, J. (le sens partagé) : la création d'une culture commune (rituels, symboles, buts) comme étage supérieur de la relation, et les rituels de connexion comme entretien du lien. Fondement du toit de la charte (protéger et célébrer) et de l'écran de fin.",
+    "Chapman, G. (The 5 Love Languages) : le cadre des langues, refermé ici. La charte à étages, le toit, les rendez-vous d'entretien, la passation et l'écran de fin sont des articulations propres au programme, cohérentes avec ce cadre et avec la recherche sur la maintenance relationnelle."
+  ],
+  "special": {
+    "type": "fin_dimension",
+    "sousTitre": "10 niveaux, 60 sessions, et une langue que personne d'autre au monde ne parle.",
+    "dimensionTitre": "Langages d'amour",
+    "titreDiplome": "⟨Experte|Expert⟩ en langages d'amour",
+    "statsDiplome": "60 sessions · 10 quiz validés · 1 langue commune",
+    "pont": {
+      "texte": "Votre langue est écrite, et une langue commune rend tous les autres chantiers plus doux. Les autres dimensions du programme t'attendent quand tu voudras, et elles trouveront chez vous un terrain déjà préparé.",
+      "derniereLigne": "Votre charte des langages rejoint votre charte du couple : chaque dimension terminée y ajoute sa page."
+    }
+  }
+}
