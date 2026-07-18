@@ -1,0 +1,756 @@
+{
+  "id": "LAM.9",
+  "dimension": "langages_amour",
+  "niveau": 9,
+  "titre": "quand les langages s'opposent",
+  "phase": "co-creer",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "l'opposition sans coupable",
+      "rappels": [
+        {
+          "id": "LAM.9.S1.R1",
+          "type": "qcm",
+          "question": "Les 4 familles du dialecte (niveau 8) :",
+          "options": [
+            "Les mots, les gestes, les rituels, les références",
+            "Le passé, le présent, le futur, les projets",
+            "Les cadeaux, les sorties, les fêtes, les photos",
+            "Les 4 langues principales"
+          ],
+          "bonneReponse": 0,
+          "feedback": "ton dialecte est en route, et il va servir ici aussi : les couples qui ont une langue à eux négocient mieux leurs différences. On va voir pourquoi."
+        },
+        {
+          "id": "LAM.9.S1.R2",
+          "type": "qcm",
+          "question": "La proposition légère face à un rituel qui ne reprend pas (niveau 8) :",
+          "options": [
+            "Insister avec plus de solennité",
+            "Ne pas appliquer l'outil : la donnée est rendue, on sème ailleurs",
+            "L'inscrire au calendrier",
+            "Demander des explications"
+          ],
+          "bonneReponse": 1,
+          "feedback": "tu connais déjà un piège d'excès, et ce niveau t'en réserve un second, plus subtil encore. Garde ce réflexe : savoir ne pas utiliser un outil fait partie de l'outil."
+        },
+        {
+          "id": "LAM.9.S1.R3",
+          "type": "qcm",
+          "question": "La règle du semeur (niveau 8) :",
+          "options": [
+            "Répéter jusqu'à ce que ça prenne",
+            "2 essais maximum, puis on laisse la graine tranquille : une graine déclinée n'est pas un refus de toi",
+            "Semer uniquement sur accord écrit",
+            "Noter qui a eu l'idée"
+          ],
+          "bonneReponse": 1,
+          "feedback": "cette règle va suivre le niveau entier : les solutions que tu vas inventer ici se proposent comme des graines, jamais comme des exigences. L'esprit du semeur entre en salle de négociation."
+        },
+        {
+          "id": "LAM.9.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Vérification de ta prédiction",
+          "rappelStockage": {
+            "exerciceId": "LAM.8.S5.PRED",
+            "etiquette": "Ta prédiction du niveau 8",
+            "repli": "Repense au pari que tu avais posé en fin de niveau 8 : votre nouveau morceau de dialecte servirait au moins 1 fois sans que tu aies besoin de le rappeler."
+          },
+          "question": "Alors, cet intervalle : cette graine, a-t-elle servi toute seule ?",
+          "options": [
+            "Oui : le morceau de dialecte a vécu sans rappel",
+            "Il a servi, mais avec un coup de pouce de ma part",
+            "Pas encore : la graine n'est pas installée"
+          ],
+          "feedbacksParOption": [
+            "la graine a pris toute seule, et c'est la définition même du dialecte : il appartient aux 2 dès qu'il vit sans son auteur. Tu négocieras en terrain connu.",
+            "le coup de pouce fait partie du semis : les rituels s'installent en plusieurs passages, c'est l'ordre normal des choses. Le tien est en chemin : pendant qu'il germe, ce niveau t'apprend un autre art d'auteur.",
+            "les semis ont leurs saisons : certains prennent au troisième passage spontané, des semaines plus tard. Rien à forcer : le niveau 9 t'occupera utilement pendant que ça pousse."
+          ],
+          "stocke": true
+        }
+      ],
+      "fiche": {
+        "titre": "l'opposition sans coupable",
+        "resume": "Il existe des tensions qui reviennent sans que personne n'ait fauté. Pas de mensonge, pas d'oubli, pas de mot de travers : la même friction, au même endroit, semaine après semaine. Voici la découverte du niveau : **ce ne sont pas des conflits, ce sont des oppositions de langues**. La grille pour les distinguer tient en 2 lignes. **Le conflit a un événement et un grief** : \"il s'est passé X, et ça m'a fait mal.\" **L'opposition a une structure et se répète sans événement** : \"nous ne demandons pas la même chose, encore.\" Cette distinction change tout, car les traitements diffèrent : un conflit se règle ; une opposition de langues **se négocie** : elle ne disparaît pas, elle s'aménage. Et le piège numéro 1, celui qui coûte le plus cher : **chercher un coupable transforme une opposition en conflit**. Personne n'a tort d'avoir sa langue. Ce niveau t'apprend à négocier sans marchander : la caisse du niveau 1 reste fermée, surtout ici.",
+        "contenu": "Promesse tenue : Vous avez votre langue à vous, il est temps de regarder vos différences en face. Au niveau 9, tu apprends à négocier sans marchander : quoi faire quand vos langues s'opposent, quand une langue réclame ce que l'autre ne sait pas donner, et comment gagner à deux là où chacun croyait devoir perdre.\n\nLa frontière, nette, pour travailler au bon endroit : si la tension vient d'un acte, d'une blessure, d'un grief daté, c'est le terrain de la dimension Gestion des conflits, avec de vrais outils de dispute. Ici, on traite les différences de structure : personne n'a rien fait de mal, et c'est précisément ce qui les rend déroutantes.\n\nPourquoi ce reclassement soulage : tant qu'une tension récurrente passe pour un conflit, quelqu'un doit s'excuser, et personne ne sait de quoi. Reclassée en opposition, la question change : plus \"qui a tort ?\", mais \"comment s'aménage-t-on ?\"."
+      },
+      "exercices": [
+        {
+          "id": "LAM.9.S1.E1",
+          "type": "qcm",
+          "contexte": "Chaque samedi matin, le même frottement : tu proposes un moment posé ensemble, «p» enchaîne les tâches de la maison. Personne ne crie, personne n'a rien fait de mal, et pourtant tu ranges ta déception chaque semaine.",
+          "question": "Qu'est-ce que c'est ?",
+          "options": [
+            "Un conflit larvé : il faudrait crever l'abcès",
+            "Une opposition de langues : temps partagé d'un côté, services rendus de l'autre : une structure qui se répète sans événement, à négocier",
+            "Un manque d'amour de la part de «p»",
+            "Un problème d'organisation du samedi"
+          ],
+          "bonneReponse": 1,
+          "feedback": "aucun événement, aucun grief datable, la même friction en boucle : la signature d'une opposition. «p» parle service, tu parles présence : deux langues qui se marchent dessus, zéro coupable. Et ça, ça se négocie : tout le niveau est devant toi."
+        },
+        {
+          "id": "LAM.9.S1.E2",
+          "type": "vrai_faux",
+          "affirmation": "Une tension qui revient chaque semaine sans événement déclencheur est un conflit qu'il faut régler une bonne fois pour toutes.",
+          "bonneReponse": false,
+          "feedback": "c'est très probablement une opposition de langues : une structure, pas un incident. Et les structures ne se règlent pas une bonne fois pour toutes : elles s'aménagent, se négocient, se vivent. Chercher à la \"régler\" comme un conflit, c'est chercher un coupable qui n'existe pas."
+        },
+        {
+          "id": "LAM.9.S1.E3",
+          "type": "qcm",
+          "question": "La grille opposition contre conflit :",
+          "options": [
+            "Le conflit est grave, l'opposition est légère",
+            "Le conflit a un événement et un grief ; l'opposition a une structure et se répète sans événement",
+            "Le conflit se crie, l'opposition se tait",
+            "Il n'y a pas de différence"
+          ],
+          "bonneReponse": 1,
+          "feedback": "la grille tient en une question : \"que s'est-il passé ?\" S'il y a une réponse datable, conflit (et la dimension Gestion des conflits a les outils). S'il n'y a rien à dater, opposition : tu es au bon endroit, et personne ne doit s'excuser."
+        },
+        {
+          "id": "LAM.9.S1.E4",
+          "type": "tri",
+          "consigne": "Classe chaque situation : opposition de langues ou conflit.",
+          "categories": ["Opposition de langues", "Conflit"],
+          "items": [
+            { "texte": "Chaque soir, tu voudrais raconter ta journée ; «p» a besoin de silence en rentrant", "categorie": 0 },
+            { "texte": "«p» a oublié de te prévenir d'un changement de programme, tu as attendu pour rien", "categorie": 1 },
+            { "texte": "Tu as besoin d'entendre des mots ; la pudeur verbale de «p» n'en produit presque jamais", "categorie": 0 },
+            { "texte": "Une promesse datée n'a pas été tenue, et ça pique encore", "categorie": 1 },
+            { "texte": "Tu recharges à deux, «p» recharge en solitude", "categorie": 0 },
+            { "texte": "Un mot dur a été lâché pendant une dispute la semaine dernière", "categorie": 1 }
+          ],
+          "feedback": "les 3 conflits ont une date et un grief : ils se traitent, ailleurs, avec les outils de dispute. Les 3 oppositions n'ont ni date ni coupable : des structures, à négocier ici. Ce tri est le premier geste du négociateur."
+        },
+        {
+          "id": "LAM.9.S1.E5",
+          "type": "auto_positionnement",
+          "question": "À l'instinct : votre opposition de langues principale, celle qui frotte le plus souvent ?",
+          "options": [
+            "Les mots contre les actes : la langue qui veut entendre face à celle qui préfère faire",
+            "L'ensemble contre le solo : la présence face au besoin d'espace",
+            "Le toucher contre la réserve : le contact facile face au contact compté",
+            "Les rythmes : la même langue, mais pas la même dose",
+            "Pas d'opposition nette pour l'instant"
+          ],
+          "feedbackCommun": "enregistrée comme fil rouge : ce niveau va travailler dessus, outil après outil, et la session 5 te demandera où elle en est. Si tu as répondu \"pas d'opposition nette\", tout va bien : les outils du niveau valent pour les oppositions futures, et il s'en présentera : c'est la vie normale de deux langues sous un même toit.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "LAM.9.F1",
+        "texte": "Une tension qui revient sans événement ni faute est une opposition de langues, pas un conflit : on ne la résout pas, on la négocie. Et chercher un coupable transforme l'opposition en conflit : personne n'a tort d'avoir sa langue."
+      },
+      "action": {
+        "declencheur": "ce soir, au calme.",
+        "action": "repère 1 tension récurrente et fais-lui passer la grille : événement et grief (conflit, à traiter ailleurs) ou structure qui se répète (opposition de langues, ton chantier de la semaine) ? Le reclassement est déjà un soulagement.",
+        "variante": "proposez chacun votre candidat d'opposition principale : les 2 listes se recoupent rarement du premier coup, et l'écart est une information précieuse.",
+        "varianteBis": "liste 2 tensions qui reviennent et cherche leur événement déclencheur : s'il n'y en a pas, tu tiens une opposition.",
+        "varianteBisLabel": "Variante solo"
+      },
+      "aDemain": "demain, le levier qui rouvre tous les jeux fermés : pourquoi une demande n'est jamais le besoin qu'elle transporte, et la question qui retraduit l'impossible."
+    },
+    {
+      "numero": 2,
+      "titre": "la demande n'est pas le besoin",
+      "rappels": [
+        {
+          "id": "LAM.9.S2.R1",
+          "type": "qcm",
+          "question": "La grille du niveau (session 1) :",
+          "options": [
+            "Grave contre léger",
+            "Le conflit a un événement et un grief ; l'opposition a une structure qui se répète sans événement",
+            "Bruyant contre silencieux",
+            "Récent contre ancien"
+          ],
+          "bonneReponse": 1,
+          "feedback": "tri fait, terrain dégagé : tu sais que ton chantier est une structure, pas une faute. Aujourd'hui, l'outil qui rend les structures négociables."
+        },
+        {
+          "id": "LAM.9.S2.R2",
+          "type": "qcm",
+          "question": "Chercher un coupable à une opposition de langues :",
+          "options": [
+            "Aide à trancher",
+            "La transforme en conflit : personne n'a tort d'avoir sa langue",
+            "Est inévitable",
+            "Fait gagner du temps"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le réflexe du coupable est le premier à désapprendre, et le deuxième arrive aujourd'hui : répondre à la demande au lieu du besoin. Tu vas voir la différence."
+        }
+      ],
+      "fiche": {
+        "titre": "la demande n'est pas le besoin",
+        "resume": "Le levier de toute la négociation tient en une phrase : **une demande est une traduction d'un besoin, jamais le besoin lui-même**. \"Viens te coucher en même temps que moi\" est une demande ; dessous vit un besoin : finir la journée ensemble, se sentir prioritaire. Pourquoi c'est capital : **un besoin a plusieurs traductions possibles ; une demande n'en est qu'une**. Quand la traduction demandée n'existe pas dans la langue de «p», le besoin, lui, reste traduisible autrement : c'est exactement là que le jeu se rouvre. Deux gestes pour remonter de la demande au besoin. Pour les tiennes : la question **\"qu'est-ce que ça m'apporterait, au fond ?\"**. Pour celles de «p» : **reformuler jusqu'au \"c'est ça\"**. (Si tu as suivi la dimension Communication et écoute, tu reconnais la reformulation : la voici en version désaccord : avant de répondre à une demande qui te coûte, reformule-la : \"si je comprends bien, tu as besoin de...\" et laisse «p» valider ou corriger.) Le contre-intuitif du jour : **quand une demande te paraît impossible, c'est presque toujours la traduction qui est impossible, pas le besoin**.",
+        "contenu": "Remonter au besoin n'est pas psychanalyser, et la nuance est un garde-fou d'auteur : tu proposes une lecture, «p» valide ou corrige. L'hypothèse t'appartient ; le verdict appartient à «p», toujours. \"En fait, tu as juste besoin qu'on te rassure\" n'est pas une remontée : c'est un verdict déguisé en profondeur.\n\nLa reformulation en désaccord a un pouvoir étrange : elle calme avant même de résoudre. Une demande reformulée avec justesse cesse d'être une attaque : elle devient une information."
+      },
+      "exercices": [
+        {
+          "id": "LAM.9.S2.E1",
+          "type": "qcm",
+          "question": "Une demande, c'est :",
+          "options": [
+            "Le besoin, dit poliment",
+            "Une traduction du besoin, parmi plusieurs possibles",
+            "Un ordre déguisé",
+            "Toujours à prendre au pied de la lettre"
+          ],
+          "bonneReponse": 1,
+          "feedback": "et c'est la meilleure nouvelle du niveau : quand une traduction bute sur la langue d'en face, le besoin reste ouvert à d'autres. Le négociateur ne se bat jamais sur une traduction : il travaille le besoin."
+        },
+        {
+          "id": "LAM.9.S2.E2",
+          "type": "qcm",
+          "contexte": "Ta demande qui échoue depuis des mois : \"viens te coucher en même temps que moi.\" «p» veille tard, ça ne prend pas. Tu appliques la question du jour : \"qu'est-ce que ça m'apporterait, au fond ?\" Réponse honnête : un vrai moment de fin de journée à deux, sentir qu'on se retrouve.",
+          "question": "Qu'est-ce qui vient de changer ?",
+          "options": [
+            "Rien : la demande reste refusée",
+            "Tout : le besoin est nommé, et il a d'autres traductions possibles qu'une heure de coucher commune : le jeu se rouvre",
+            "Tu dois insister davantage",
+            "Il faut renoncer au besoin"
+          ],
+          "bonneReponse": 1,
+          "feedback": "\"se retrouver en fin de journée\" peut se traduire de dix façons : la demi-heure après le dîner, le thé de 22h, le premier quart d'heure au lit même si «p» se relève. La demande était bloquée ; le besoin, lui, ne l'a jamais été. Tu viens de faire le geste central du niveau : proposer, ⟨sûre|sûr⟩ de rien : la validation viendra d'en face."
+        },
+        {
+          "id": "LAM.9.S2.E3",
+          "type": "association",
+          "consigne": "Associe chaque demande au besoin qu'elle traduit probablement.",
+          "gauche": [
+            "\"Réponds à mes messages dans la journée\"",
+            "\"Prends-moi la main dans la rue\"",
+            "\"Laisse-moi une heure en rentrant\"",
+            "\"Dis-moi ce que tu as pensé de ma présentation\""
+          ],
+          "droite": [
+            "Rester ⟨reliée|relié⟩ même à distance, sentir le fil dans la journée",
+            "Être ⟨choisie|choisi⟩ au vu de tous, l'appartenance visible",
+            "Un sas de décompression pour revenir vraiment disponible",
+            "Être ⟨vue|vu⟩ dans ses efforts, compter aux yeux de l'autre"
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "quatre demandes très concrètes, quatre besoins très négociables : chacun a d'autres traductions que celle demandée. Garde-fou : ce sont des hypothèses de départ, la personne qui demande valide la sienne."
+        },
+        {
+          "id": "LAM.9.S2.E4",
+          "type": "vrai_faux",
+          "affirmation": "Remonter au besoin de «p», c'est jouer au psychologue et analyser à sa place.",
+          "bonneReponse": false,
+          "feedback": "c'est l'inverse d'une analyse : une reformulation offerte à validation. \"Si je comprends bien, tu as besoin de...\" se termine toujours par la voix d'en face : \"c'est ça\" ou \"pas tout à fait, plutôt...\". Celui qui décrète le besoin de l'autre a quitté la négociation pour le tribunal."
+        },
+        {
+          "id": "LAM.9.S2.E5",
+          "type": "qcm_multi",
+          "question": "Coche les remontées bien formées face à une demande qui te coûte.",
+          "options": [
+            "\"Si je comprends bien, tu as besoin qu'on se retrouve vraiment en fin de journée, c'est ça ?\"",
+            "\"En fait, tu as juste besoin de contrôler mon emploi du temps.\"",
+            "\"Dis-m'en plus : qu'est-ce que ça t'apporterait, si on faisait comme tu demandes ?\"",
+            "\"Ce que j'entends, c'est un besoin de sentir qu'on est une équipe : je suis à côté ou proche ?\"",
+            "\"Tu demandes ça parce que tu es comme ta mère.\""
+          ],
+          "bonnesReponses": [0, 2, 3],
+          "feedback": "les 3 bonnes proposent et laissent valider ; la b et la e décrètent, et la e ajoute un procès de famille. La remontée au besoin s'entend à sa fin : elle se termine toujours par une question, jamais par une sentence."
+        }
+      ],
+      "memo": {
+        "id": "LAM.9.F2",
+        "texte": "Une demande est une traduction d'un besoin, jamais le besoin lui-même : un besoin a plusieurs traductions possibles. Quand une demande paraît impossible, retraduis : reformule jusqu'au \"c'est ça\", et laisse «p» valider."
+      },
+      "action": {
+        "declencheur": "la prochaine demande qui coûte, la tienne ou celle de «p».",
+        "action": "remonte au besoin avant de répondre : pour toi, \"qu'est-ce que ça m'apporterait, au fond ?\" ; pour «p», reformule jusqu'au \"c'est ça\". La réponse attendra ce point-là.",
+        "variante": "chacun choisit 1 demande ancienne et la retraduit en besoin, à voix haute : les surprises sont fréquentes, et souvent joyeuses.",
+        "varianteBis": "reprends une demande qui échoue depuis des mois et écris 3 traductions différentes du même besoin : tu viens de fabriquer tes options de négociation.",
+        "varianteBisLabel": "Variante solo"
+      },
+      "aDemain": "demain, le cœur du niveau : pourquoi le donnant-donnant est interdit ici, ce que gagner veut vraiment dire à deux, et l'art de la traduction tierce qui coûte peu et nourrit beaucoup."
+    },
+    {
+      "numero": 3,
+      "titre": "gagner à deux",
+      "rappels": [
+        {
+          "id": "LAM.9.S3.R1",
+          "type": "qcm",
+          "question": "Une demande est :",
+          "options": [
+            "Le besoin lui-même",
+            "Une traduction du besoin, parmi plusieurs possibles : quand la traduction bute, le besoin reste ouvert",
+            "Un caprice à trier",
+            "Toujours non négociable"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le levier est en place. Aujourd'hui, on s'en sert pour gagner : et tu vas voir que gagner, à deux, ne ressemble pas du tout à ce qu'on croit."
+        },
+        {
+          "id": "LAM.9.S3.R2",
+          "type": "qcm",
+          "question": "Avant de répondre à une demande qui te coûte :",
+          "options": [
+            "Répondre vite, pour ne pas laisser traîner",
+            "La reformuler jusqu'au \"c'est ça\" : l'hypothèse est à toi, le verdict appartient à «p»",
+            "La refuser par principe",
+            "L'accepter par principe"
+          ],
+          "bonneReponse": 1,
+          "feedback": "la reformulation calme avant de résoudre : une demande comprise cesse d'être une attaque. Maintenant, la table de négociation : et la première chose à en bannir."
+        }
+      ],
+      "fiche": {
+        "titre": "gagner à deux",
+        "resume": "Voici le moment le plus important du niveau. Face à une opposition, le réflexe universel s'appelle **le marchandage** : \"je te fais tes mots si tu me laisses ma soirée.\" Ce réflexe est interdit ici, et pas par principe : parce qu'il **transforme vos langues en monnaies**. Chaque geste devient un dû, chaque oubli une dette : la caisse du niveau 1, fermée depuis le début du programme, rouvrirait précisément là où elle fait le plus de dégâts. La négociation de langues fait l'inverse du troc : **chercher la traduction qui nourrit le besoin de l'un sans coûter à l'autre ce qu'il ne peut pas donner**. La victoire s'y redéfinit : **gagner, c'est 2 besoins nourris**, pas 2 demandes satisfaites à moitié. Car le contre-intuitif du jour est là : **le compromis à parts égales est souvent la pire issue d'une opposition de langues** : chacun y perd la moitié de l'essentiel. La bonne solution est presque toujours **asymétrique et créative** : une **traduction tierce**, qui coûte peu à l'un et nourrit beaucoup l'autre.",
+        "contenu": "La traduction tierce, concrètement : le besoin d'entendre face à une pudeur verbale peut passer par l'écrit bref (trois mots à midi, une ligne au bas d'une liste), par le tiers témoin (ce que «p» dit de toi aux autres, et qu'on te rapporte), par le mot d'occasion (la carte de tes anniversaires, gardée). Aucune ne force la déclamation ; toutes nourrissent. Et il y a rarement UNE bonne réponse : il y a les vôtres.\n\nLe test anti-caisse, à garder sur soi : si tu entends \"je fais X si tu fais Y\", la caisse s'entrouvre. Reformule en \"j'essaie X, et tu essaies Y : chacun pour l'autre, pas l'un contre l'autre\". La nuance a l'air mince ; elle est immense : d'un côté un contrat à surveiller, de l'autre 2 cadeaux à l'essai."
+      },
+      "exercices": [
+        {
+          "id": "LAM.9.S3.E1",
+          "type": "vrai_faux",
+          "affirmation": "Face à une opposition de langues, le compromis à parts égales (chacun cède la moitié) est la meilleure issue.",
+          "bonneReponse": false,
+          "feedback": "à parts égales, chacun perd la moitié de l'essentiel, et personne n'est nourri : c'est la solution qui fatigue les couples en donnant l'impression d'être juste. La bonne issue est asymétrique : peu coûteuse dans une langue, très nourrissante dans l'autre."
+        },
+        {
+          "id": "LAM.9.S3.E2",
+          "type": "qcm",
+          "contexte": "En pleine discussion sur votre opposition, une phrase te vient : \"d'accord, je te laisse tes soirées tranquilles SI tu me prends la main dehors.\"",
+          "question": "Que dit ce niveau ?",
+          "options": [
+            "Excellente idée : chacun y trouve son compte",
+            "La caisse vient de s'entrouvrir : les langues deviennent des monnaies, chaque geste un dû. Reformule : \"j'essaie de te laisser de vraies bulles, et toi tu essaies la main dehors : chacun pour l'autre, pas l'un contre l'autre\"",
+            "Il faut un contrat écrit pour que ça tienne",
+            "C'est du gagnant-gagnant moderne"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le \"si\" conditionnel est le bruit exact de la caisse qui s'ouvre : dès lors, un oubli devient une rupture de contrat, et un geste offert devient un paiement. La version reformulée propose 2 cadeaux à l'essai : mêmes gestes, nature opposée."
+        },
+        {
+          "id": "LAM.9.S3.E3",
+          "type": "auto_positionnement",
+          "question": "Ton besoin d'entendre bute sur la pudeur verbale de «p», qui ne déclame pas. Quelle traduction tierce proposer à l'essai ? Les 2 premières sont valables : choisis celle qui te ressemble.",
+          "options": [
+            "L'écrit bref : trois mots à midi, une ligne au bas de la liste de courses",
+            "Le tiers témoin : ce que «p» dit de toi aux autres, qu'on te rapporte et que tu gardes",
+            "Exiger l'oral quand même : c'est la seule vraie preuve",
+            "Renoncer au besoin : il coûte trop cher"
+          ],
+          "feedbackCommun": "deuxième exercice du programme à 2 bonnes réponses, et il tombe au cœur du sujet : les traductions tierces sont plurielles par nature. L'écrit bref nourrit par sa trace, le tiers témoin par sa sincérité désarmée (personne ne déclame pour la galerie). Le manuel s'arrête ici : l'essai, chez vous, départagera : peut-être les deux, peut-être une troisième encore. (Exiger ou renoncer, en revanche, ne traduisent rien : l'un force, l'autre abandonne.)",
+          "stocke": true
+        },
+        {
+          "id": "LAM.9.S3.E4",
+          "type": "association",
+          "consigne": "Associe chaque opposition à une traduction tierce plausible.",
+          "gauche": [
+            "Besoin d'entendre contre pudeur verbale",
+            "Fin de journée ensemble contre besoin de veiller seul le soir",
+            "Main dans la rue contre réserve en public",
+            "Récit du soir contre besoin de silence en rentrant"
+          ],
+          "droite": [
+            "Trois mots écrits à midi, qui ne demandent aucune déclamation",
+            "Le premier quart d'heure au lit à deux, même si l'un se relève ensuite",
+            "Le bras serré 3 secondes au passage piéton, plus discret qu'une main tenue",
+            "Le récit décalé d'une heure : silence à l'arrivée, conversation à table"
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "quatre solutions asymétriques : chacune coûte peu dans la langue réticente et nourrit beaucoup dans la langue demandeuse. Remarque ce qu'aucune ne fait : forcer, troquer, ou couper la poire en deux. La créativité remplace la caisse."
+        },
+        {
+          "id": "LAM.9.S3.E5",
+          "type": "auto_positionnement",
+          "question": "Dans l'autre sens maintenant : la demande de «p» qui te coûte le plus, celle que ta langue ne sait pas bien donner ?",
+          "options": [
+            "Des mots que je ne sais pas dire",
+            "Une présence ou une disponibilité que je n'arrive pas à fournir",
+            "Un contact physique plus fréquent que mon naturel",
+            "Un rythme ou une quantité au-dessus de mes moyens",
+            "Je ne vois pas de demande qui me coûte vraiment"
+          ],
+          "feedbackCommun": "stockée comme hypothèse de travail, et c'est un geste courageux : le négociateur regarde aussi ce qu'il ne sait pas donner. La session 4 t'équipera : la part portable existe presque toujours. Si tu ne vois pas de demande qui te coûte, garde l'œil ouvert : ces demandes-là se déguisent parfois en agacements.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "LAM.9.F3",
+        "texte": "Gagner, c'est 2 besoins nourris, jamais un troc : le marchandage transforme les langues en monnaies et rouvre la caisse. Cherche la traduction tierce, asymétrique et créative : peu coûteuse d'un côté, nourrissante de l'autre."
+      },
+      "action": {
+        "declencheur": "ton opposition principale, celle du fil rouge.",
+        "action": "cherche 1 traduction tierce : peu coûteuse dans une langue, nourrissante dans l'autre. Propose-la comme une hypothèse, à l'essai, jamais comme un marché.",
+        "variante": "listez ensemble 3 traductions tierces pour la même opposition, sans en choisir aucune ce soir : le choix mûrit tout seul, et la liste est déjà une victoire.",
+        "varianteBis": "écris la version poche de la demande que tu n'oses plus faire : tu prépares la session de demain.",
+        "varianteBisLabel": "Variante solo"
+      },
+      "aDemain": "demain, les zones dures : que faire quand une part du besoin reste vraiment hors de portée, les 3 outils qui restent, et le piège le plus subtil de toute la phase."
+    },
+    {
+      "numero": 4,
+      "titre": "les zones dures",
+      "rappels": [
+        {
+          "id": "LAM.9.S4.R1",
+          "type": "qcm",
+          "question": "Gagner, dans une opposition de langues :",
+          "options": [
+            "Obtenir sa demande initiale",
+            "2 besoins nourris, souvent par une traduction tierce asymétrique",
+            "Un compromis à parts égales",
+            "Avoir le dernier mot"
+          ],
+          "bonneReponse": 1,
+          "feedback": "la victoire à 2 est posée. Mais parfois, même retraduit, un besoin bute encore : aujourd'hui, l'équipement des zones dures."
+        },
+        {
+          "id": "LAM.9.S4.R2",
+          "type": "qcm",
+          "question": "\"Je fais X si tu fais Y\" :",
+          "options": [
+            "Une négociation saine",
+            "La caisse qui s'entrouvre : reformuler en \"chacun pour l'autre, pas l'un contre l'autre\"",
+            "Une preuve d'organisation",
+            "La seule façon d'avancer"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le \"si\" conditionnel reste banni, même dans les zones dures : surtout dans les zones dures. Les outils du jour n'en auront pas besoin."
+        }
+      ],
+      "fiche": {
+        "titre": "les zones dures",
+        "resume": "Parfois, même retraduit, un besoin reste partiellement hors de portée : la langue de «p» ne le parlera jamais couramment, ou l'inverse. Trois outils pour ces zones-là. **La part portable** : découper la demande. Si le grand format n'existe pas, la version poche existe presque toujours : la soirée hebdomadaire impossible devient le petit déjeuner du samedi, sanctuarisé. **Les autres affluents** : un besoin peut être nourri par plusieurs sources : l'amitié des conversations-fleuves, la famille des récits, le sport des décharges. Le couple n'est pas le fournisseur unique de tous les besoins, et ce n'est ni un échec ni un abandon : c'est une écologie. **L'acceptation active** : nommer ensemble ce qui restera une différence (\"là-dessus, nous ne parlerons jamais pareil\") et décider comment on vit avec. Et le piège d'excès du niveau, le plus subtil de la phase : **toutes les différences ne méritent pas une négociation**. Négocier une différence qui ne fait mal à personne, c'est créer un problème pour le plaisir de le résoudre. **N'applique les outils qu'aux différences qui coûtent** : celles qui laissent une trace (déception récurrente, évitement, tristesse d'après-coup). L'indolore se remarque, se sourit, se passe. Et l'acceptation n'est pas de la résignation : la résignation subit en silence et paie des intérêts, l'acceptation nomme à voix haute et solde le sujet.",
+        "contenu": "La part portable, en pratique : elle se propose sans rancune (\"le grand format n'est pas dans mes cordes ; la version poche, oui, et de bon cœur\"). Offerte, elle nourrit ; arrachée, elle appauvrit. C'est la réponse d'auteur à la demande stockée hier : ce que tu ne sais pas donner en entier, tu sais souvent le donner en poche.\n\nLes affluents, avec un garde-fou net : chercher un affluent n'est jamais une punition ni un message caché. Ça se dit simplement (\"mes conversations-fleuves, je les ai avec Léa, et ça me fait du bien\"), ça se choisit soi-même, et ça ne remplace pas le couple : ça le décharge de l'impossible."
+      },
+      "exercices": [
+        {
+          "id": "LAM.9.S4.E1",
+          "type": "remise_en_ordre",
+          "consigne": "Remets dans l'ordre le protocole complet du négociateur, tel que le niveau l'a construit.",
+          "items": [
+            "Chercher une traduction tierce : asymétrique, peu coûteuse, nourrissante, à l'essai",
+            "Vérifier la grille : structure qui se répète, sans grief ? C'est bien une opposition",
+            "Si une part reste dure : version poche, affluent, ou acceptation active nommée",
+            "Remonter de la demande au besoin, et faire valider la remontée"
+          ],
+          "ordreCorrect": [1, 3, 0, 2],
+          "feedback": "trier, retraduire, inventer, aménager : le protocole tient en 4 gestes, et aucun ne passe par la caisse. Remarque l'ordre : beaucoup de zones dures fondent dès la retraduction."
+        },
+        {
+          "id": "LAM.9.S4.E2",
+          "type": "qcm",
+          "question": "Les 3 outils des zones dures :",
+          "options": [
+            "L'insistance, la patience, le temps",
+            "La part portable, les autres affluents, l'acceptation active",
+            "Le compromis, le tirage au sort, l'alternance",
+            "La distance, le silence, l'humour"
+          ],
+          "bonneReponse": 1,
+          "feedback": "découper, irriguer autrement, nommer : trois façons de vivre avec un besoin qui ne sera jamais couvert à 100 pour cent par une seule langue. Les trois se cumulent très bien, et aucun n'ouvre de compte."
+        },
+        {
+          "id": "LAM.9.S4.E3",
+          "type": "qcm",
+          "contexte": "En rangeant le salon, tu remarques pour la dixième fois : «p» classe les livres par taille, toi par auteur. Ça ne gêne ni vos soirées ni vos étagères respectives, personne n'en a jamais souffert. Fort de tes nouveaux outils, tu songes à ouvrir une petite négociation de langues sur \"nos rapports différents à l'ordre\".",
+          "question": "Que dit ce niveau ?",
+          "options": [
+            "Bonne idée : tout se négocie, autant s'entraîner",
+            "Ouvre plutôt une acceptation active formelle",
+            "N'applique aucun outil : cette différence ne laisse aucune trace. Souris, et passe",
+            "Propose une part portable : la moitié des étagères par taille"
+          ],
+          "bonneReponse": 2,
+          "feedback": "voici le piège d'excès du niveau, le plus tentant de la phase : les outils neufs demandent à servir. Mais négocier l'indolore, c'est fabriquer un problème pour le plaisir de le résoudre, et transformer le couple en table de négociation permanente. Le test de la trace a parlé : aucune déception, aucun évitement. L'outil reste au tiroir, et c'est sa meilleure utilisation."
+        },
+        {
+          "id": "LAM.9.S4.E4",
+          "type": "vrai_faux",
+          "affirmation": "Nourrir un besoin par un affluent hors du couple (une amitié, un sport), c'est abandonner le couple.",
+          "bonneReponse": false,
+          "feedback": "c'est le décharger de l'impossible, et c'est une écologie saine : aucun couple ne fournit 100 pour cent de tous les besoins de chacun. L'affluent se choisit soi-même, se dit simplement, et rend les retrouvailles plus légères : personne n'y arrive en créancier."
+        },
+        {
+          "id": "LAM.9.S4.E5",
+          "type": "qcm_multi",
+          "question": "Coche les situations qui méritent une négociation de langues.",
+          "options": [
+            "Ton besoin d'entendre bute sur la pudeur verbale, et tu ranges une déception chaque semaine",
+            "«p» plie les serviettes en triangle, toi en rectangle, et tout le monde s'en amuse",
+            "Le soir, tu voudrais raconter, «p» veut du silence, et tu commences à éviter les retours ensemble",
+            "Vos façons de ranger les livres diffèrent, sans gêne d'aucun côté",
+            "Le rythme du toucher vous oppose, et la tristesse d'après-coup revient"
+          ],
+          "bonnesReponses": [0, 2, 4],
+          "feedback": "le test de la trace tranche net : déception récurrente, évitement, tristesse d'après-coup pour les 3 premières ; rien pour les serviettes et les livres. Les différences drôles sont un trésor de dialecte, pas un dossier : on les collectionne, on ne les instruit pas."
+        }
+      ],
+      "memo": {
+        "id": "LAM.9.F4",
+        "texte": "Pour les zones dures : la part portable, les autres affluents, l'acceptation active. Et le piège d'excès : n'applique les outils qu'aux différences qui coûtent : négocier l'indolore, c'est créer un problème."
+      },
+      "action": {
+        "declencheur": "une différence repérée cette semaine.",
+        "action": "fais-lui passer le test de la trace : laisse-t-elle une déception, un évitement, une tristesse d'après-coup ? Si oui, un des 3 outils. Si non, n'applique rien : souris, et passe.",
+        "variante": "nommez ensemble 1 différence qui restera : l'acceptation active, à voix haute, une fois, et le sujet est soldé.",
+        "varianteBis": "identifie 1 besoin que tu portes ⟨seule|seul⟩ et l'affluent qui pourrait le nourrir, sans que ce soit un abandon : juste une écologie.",
+        "varianteBisLabel": "Variante solo"
+      },
+      "aDemain": "demain, la clôture : l'accord de langues en 3 lignes, la charte qui gagne son étage, et la phrase qui résume ce que ce niveau a changé."
+    },
+    {
+      "numero": 5,
+      "titre": "l'accord de langues",
+      "rappels": [
+        {
+          "id": "LAM.9.S5.R1",
+          "type": "qcm",
+          "question": "Les zones dures se travaillent avec :",
+          "options": [
+            "De l'insistance et du temps",
+            "La part portable, les affluents, l'acceptation active : et seulement si la différence laisse une trace",
+            "Un contrat détaillé",
+            "Le silence"
+          ],
+          "bonneReponse": 1,
+          "feedback": "et le tiroir reste la meilleure place des outils face à l'indolore. Dernier jour : tout rassembler en 3 lignes qui tiennent."
+        },
+        {
+          "id": "LAM.9.S5.R2",
+          "type": "qcm",
+          "question": "Le levier posé en session 2 :",
+          "options": [
+            "Une demande se refuse ou s'accepte, point",
+            "Une demande est une traduction du besoin, parmi plusieurs : quand elle bute, on retraduit",
+            "Les besoins sont non négociables",
+            "Il faut deviner les besoins sans les dire"
+          ],
+          "bonneReponse": 1,
+          "feedback": "rappel semé en session 2, volontairement à distance : c'est le levier de tout le niveau. Si cette phrase t'est restée, aucune opposition ne te trouvera plus jamais ⟨démunie|démuni⟩ : il restera toujours une traduction à essayer."
+        }
+      ],
+      "fiche": {
+        "titre": "l'accord de langues",
+        "resume": "Dernier geste du niveau : écrire. **L'accord de langues** tient en 3 lignes par opposition. **Le besoin de chacun, nommé** (validé par sa voix, pas deviné). **La traduction tierce choisie**, à l'essai, 2 essais, comme une graine. **La part acceptée comme différence**, en toutes lettres. Pas un contrat : une carte. Et cette carte rejoint votre charte : l'accord de tempête (niveau 7), enrichi du mot-code et du rituel protégé (niveau 8), gagne aujourd'hui **son étage des langues**. Il ne lui manque plus qu'un toit : ce sera le niveau 10, le dernier. La vue d'ensemble à emporter, en attendant : **un couple solide n'est pas un couple sans oppositions : c'est un couple qui connaît les siennes par leur nom**. La différence nommée cesse d'être une menace : elle devient une caractéristique de chez vous, au même titre que votre dialecte. Verdict de fil rouge, demande stockée et prédiction t'attendent : le négociateur ferme boutique, la langue commune ouvre demain.",
+        "contenu": "L'accord de langues vit comme tout le reste : à l'essai, révisable. Une traduction tierce qui ne nourrit pas au bout de 2 essais se remplace sans procès : c'était une hypothèse, elle a rendu sa réponse, la suivante attend.\n\nEt l'annonce du dernier niveau, sans détour : votre langue commune. La charte qui rassemble tempête, dialecte et langues, ce qu'elle protège, ce qu'elle célèbre, et comment elle vivra quand le programme ne sera plus là pour la porter. La dimension se referme là où elle a commencé : chez vous.\n\nPromesse pour le niveau 10 : Vous savez négocier vos différences, il ne reste qu'à tout rassembler. Au niveau 10, vous écrivez votre langue commune : la charte complète de votre couple, ce qu'elle protège, ce qu'elle célèbre, et comment la faire vivre après le programme."
+      },
+      "exercices": [
+        {
+          "id": "LAM.9.S5.E1",
+          "type": "association",
+          "consigne": "La charte de votre couple, étage par étage : associe.",
+          "gauche": [
+            "Niveau 7",
+            "Niveau 8",
+            "Niveau 9",
+            "Niveau 10"
+          ],
+          "droite": [
+            "L'accord de tempête : sous-titres et gestes des jours durs",
+            "Le mot-code et le rituel protégé : l'étage du dialecte",
+            "L'accord de langues : besoins nommés, traduction à l'essai, différence acceptée",
+            "Le toit : la charte complète, la langue commune"
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "trois étages posés, un toit annoncé : la charte s'est construite sans que vous y pensiez, un niveau à la fois."
+        },
+        {
+          "id": "LAM.9.S5.E2",
+          "type": "qcm",
+          "contexte": "Tu écris ton premier accord de langues sur l'opposition présence contre solo.",
+          "question": "Quelle version est la bonne ?",
+          "options": [
+            "\"«p» devra me consacrer ses soirées du mardi et jeudi, en échange je garantis le silence les autres jours\"",
+            "\"Besoin de A : se retrouver en fin de journée. Besoin de B : décompresser ⟨seule|seul⟩ d'abord. À l'essai : le récit décalé, silence à l'arrivée, conversation à table. Reste différent, et c'est ok : nos vitesses d'atterrissage\"",
+            "\"Constat : incompatibilité de rythme. Aucune solution\"",
+            "\"B fera des efforts\""
+          ],
+          "bonneReponse": 1,
+          "feedback": "trois lignes, deux besoins à égalité de dignité, une hypothèse à l'essai, une différence nommée sans drame : l'accord complet. La a est un contrat de la caisse (\"en échange\", \"garantis\"), la c un renoncement sans acceptation, la d un procès en une ligne. Remarque le détail qui change tout : la différence a reçu un petit nom (\"nos vitesses d'atterrissage\") : elle est déjà en route vers le dialecte."
+        },
+        {
+          "id": "LAM.9.S5.E3",
+          "type": "qcm",
+          "question": "Un couple solide, d'après ce niveau :",
+          "options": [
+            "N'a pas d'oppositions de langues",
+            "Connaît ses oppositions par leur nom : nommées, aménagées, parfois simplement acceptées",
+            "A gagné toutes ses négociations",
+            "Évite les sujets qui fâchent"
+          ],
+          "bonneReponse": 1,
+          "feedback": "l'opposition est la vie normale de 2 langues sous un même toit ; c'est l'anonymat qui la rend dangereuse. Nommée, elle rejoint la carte de chez vous : on sait où elle habite, on ne lui marche plus dessus dans le noir."
+        },
+        {
+          "id": "LAM.9.S5.E4",
+          "type": "vrai_faux",
+          "affirmation": "Nommer une différence noir sur blanc la rend plus menaçante : mieux vaut la laisser dans le flou.",
+          "bonneReponse": false,
+          "feedback": "c'est l'inverse : le flou fait payer des intérêts (chacun rejoue la scène en espérant une autre fin), le nom solde le compte. La différence écrite cesse d'être une menace diffuse : elle devient une caractéristique, avec ses aménagements à côté."
+        },
+        {
+          "id": "LAM.9.S5.E5",
+          "type": "auto_positionnement",
+          "rappelStockage": {
+            "exerciceId": "LAM.9.S1.E5",
+            "etiquette": "Ton opposition principale (session 1)",
+            "repli": "Repense à l'opposition de langues principale que tu avais identifiée en session 1."
+          },
+          "question": "Après cette semaine de négociation : où en est-elle ?",
+          "options": [
+            "Retraduite : le besoin est nommé, une traduction tierce est à l'essai",
+            "Découpée : la part portable est trouvée, ou l'affluent identifié",
+            "Nommée : elle restera une différence, et l'acceptation active a soldé le sujet",
+            "Reclassée : c'était en fait un conflit (un grief datable), je le traiterai avec les bons outils",
+            "Encore entière : il me faut plus de temps, ou une vraie conversation à deux"
+          ],
+          "feedbacksParOption": [
+            "le chemin royal du niveau : demande retraduite, hypothèse à l'essai : laisse-lui ses 2 essais, et note ce qu'elle nourrit. Stocke ton accord : il rejoint la charte.",
+            "le négociateur pragmatique : la version poche et les affluents comptent autant que les grandes traductions. Stocke l'accord : la charte s'enrichit.",
+            "l'acceptation active est le geste le plus adulte du niveau : la différence a un nom, le sujet est soldé, les intérêts cessent de courir. Stocke-la en toutes lettres : c'est un étage de charte à part entière.",
+            "excellent tri : un conflit mal classé se traite enfin au bon endroit (la dimension Gestion des conflits t'attendra). Stocke le reclassement : il fait partie de la carte.",
+            "les oppositions anciennes ont des racines : une semaine ne les déterre pas toutes, et l'honnêteté vaut mieux qu'un accord de façade. Garde le fil rouge ouvert : le niveau 10 rassemblera même les chantiers en cours."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "LAM.9.F5",
+        "texte": "L'accord de langues en 3 lignes : les besoins nommés, la traduction à l'essai, la différence acceptée. Un couple solide connaît ses oppositions par leur nom : la charte gagne son étage des langues."
+      },
+      "action": {
+        "declencheur": "maintenant, en clôture de cette session.",
+        "action": "pose ta prédiction (donnée stockée) : \"Je prédis que d'ici le début du niveau 10, j'aurai retraduit au moins 1 demande (la mienne ou celle de «p») en besoin, à voix haute ou pour moi-même.\" a) Oui, et ça aura changé la réponse, b) Oui, mais après coup, en y repensant, c) L'occasion ne se sera pas présentée. Puis écris l'accord de langues de ton opposition principale : 3 lignes, pas plus.",
+        "variante": "la relecture légère : l'accord rejoint la charte, un soir calme, sans sur-commentaire.",
+        "varianteBis": "écris ta moitié de l'accord : ton besoin nommé, la traduction que tu proposes, la part que tu acceptes.",
+        "varianteBisLabel": "Variante solo",
+        "saisie": {
+          "id": "LAM.9.S5.PRED",
+          "etiquette": "Ta prédiction pour le niveau 10",
+          "placeholder": "Je prédis que d'ici le niveau 10, j'aurai retraduit au moins 1 demande en besoin, à voix haute ou pour moi-même (oui et ça a changé la réponse / oui mais après coup / pas d'occasion)"
+        }
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "LAM.9.Q1",
+        "type": "qcm",
+        "question": "Une opposition de langues se reconnaît à :",
+        "options": [
+          "Son intensité sonore",
+          "Sa structure : elle se répète sans événement ni grief datable",
+          "Sa gravité",
+          "Son ancienneté"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.9.Q2",
+        "type": "vrai_faux",
+        "affirmation": "Chercher un coupable aide à résoudre une opposition de langues.",
+        "bonneReponse": false
+      },
+      {
+        "id": "LAM.9.Q3",
+        "type": "qcm",
+        "question": "Une demande est :",
+        "options": [
+          "Le besoin lui-même",
+          "Une traduction du besoin, parmi plusieurs possibles",
+          "Un caprice",
+          "Non négociable par nature"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.9.Q4",
+        "type": "qcm",
+        "contexte": "La demande de «p» te paraît impossible à satisfaire.",
+        "question": "Le premier geste du négociateur :",
+        "options": [
+          "Refuser clairement, pour ne pas donner de faux espoirs",
+          "Accepter en serrant les dents",
+          "Reformuler jusqu'au \"c'est ça\" pour atteindre le besoin : la traduction est peut-être impossible, le besoin rarement",
+          "Changer de sujet"
+        ],
+        "bonneReponse": 2
+      },
+      {
+        "id": "LAM.9.Q5",
+        "type": "qcm",
+        "question": "Le marchandage (\"je fais X si tu fais Y\") est banni parce que :",
+        "options": [
+          "Il est trop compliqué",
+          "Il transforme les langues en monnaies et rouvre la caisse : chaque geste devient un dû",
+          "Il prend trop de temps",
+          "Il est démodé"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.9.Q6",
+        "type": "vrai_faux",
+        "affirmation": "Le compromis à parts égales est généralement la meilleure issue d'une opposition de langues.",
+        "bonneReponse": false
+      },
+      {
+        "id": "LAM.9.Q7",
+        "type": "qcm",
+        "question": "Les 3 outils des zones dures :",
+        "options": [
+          "La patience, l'humour, le temps",
+          "La part portable, les autres affluents, l'acceptation active",
+          "Le vote, l'alternance, le hasard",
+          "L'évitement, le silence, la distance"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.9.Q8",
+        "type": "qcm",
+        "question": "Laquelle de ces différences mérite une négociation de langues (elle laisse une trace) ?",
+        "options": [
+          "La pudeur verbale face au besoin d'entendre, avec une déception qui revient chaque semaine",
+          "Le pliage des serviettes en triangle ou en rectangle, qui amuse tout le monde",
+          "Le classement des livres par taille ou par auteur, sans gêne d'aucun côté",
+          "Vos réveils à des heures différentes le week-end, sans que ça pèse"
+        ],
+        "bonneReponse": 0
+      },
+      {
+        "id": "LAM.9.Q9",
+        "type": "qcm",
+        "question": "Les meilleurs rituels d'un couple :",
+        "options": [
+          "Se décrètent en réunion",
+          "Se sèment (essai silencieux ou annonce légère), 2 essais maximum, et l'usage décide",
+          "S'imposent au calendrier",
+          "S'imitent des autres couples"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.9.Q10",
+        "type": "vrai_faux",
+        "affirmation": "Un grand geste de rattrapage vaut mieux que des petites attentions régulières.",
+        "bonneReponse": false
+      }
+    ],
+    "messageValidation": "Niveau 9 validé, et c'était le plus exigeant de la phase Co-créer. Tu sais désormais trier l'opposition du conflit, remonter de la demande au besoin et faire valider la remontée, gagner à deux sans jamais rouvrir la caisse (la traduction tierce plutôt que le troc ou le compromis à parts égales), équiper les zones dures en laissant l'indolore tranquille, et écrire un accord de langues en 3 lignes. La charte a son étage des langues, ton opposition principale a un nom, et la phrase du niveau t'appartient : un couple solide connaît ses oppositions par leur nom. Vous savez négocier vos différences, il ne reste qu'à tout rassembler. Au niveau 10, vous écrivez votre langue commune : la charte complète de votre couple, ce qu'elle protège, ce qu'elle célèbre, et comment la faire vivre après le programme.",
+    "messageEchec": "Pas encore, et ce niveau touche au plus délicat : nos différences. Reprends la session 2 (la demande et le besoin) et la session 3 (gagner à deux sans marchander), qui portent l'essentiel du quiz, puis retente à tête reposée : les 2 t'attendent sans bouger."
+  },
+  "sources": [
+    "Fisher, R. et Ury, W. (Getting to Yes, négociation raisonnée) : la distinction entre positions et intérêts, fondement de la remontée de la demande au besoin, et la recherche de solutions à bénéfice mutuel plutôt que le compromis positionnel. Fondement des sessions 2 et 3.",
+    "Gottman, J. (problèmes solubles et problèmes perpétuels) : la distinction qualitative entre les désaccords ponctuels et les différences durables liées aux personnalités, et le passage du blocage au dialogue autour de ces différences. Fondement de la session 1 (l'opposition structurelle) et de la session 4 (l'acceptation active, le rêve dans le conflit).",
+    "Jacobson, N. S. et Christensen, A. (thérapie de couple intégrative comportementale) : l'acceptation de la différence comme levier de changement, complémentaire de la résolution de problème. Appui de la session 4 (l'acceptation active distincte de la résignation).",
+    "Chapman, G. (The 5 Love Languages) : le cadre des langues. La grille opposition contre conflit, la traduction tierce, le test de la trace et l'accord de langues sont des articulations propres au programme, cohérentes avec ce cadre et avec la recherche sur la négociation et l'acceptation."
+  ],
+  "special": null
+}
