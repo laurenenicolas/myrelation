@@ -1,0 +1,751 @@
+{
+  "id": "INT.2",
+  "dimension": "intimite_desir",
+  "niveau": 2,
+  "titre": "comment fonctionne ton désir",
+  "phase": "comprendre",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "le malentendu de l'étincelle",
+      "rappels": [
+        {
+          "id": "INT.2.S1.R1",
+          "type": "qcm",
+          "question": "Les 5 formes d'intimité (niveau 1), ce sont :",
+          "options": [
+            "Émotionnelle, intellectuelle, expérientielle, physique, érotique",
+            "Verbale, sociale, sexuelle, spirituelle, familiale",
+            "Affective, amicale, sexuelle, sociale, professionnelle",
+            "Proche, lointaine, chaude, froide, tiède"
+          ],
+          "bonneReponse": 0,
+          "feedback": "ce niveau entre dans la cinquième, l'érotique, avec tout le socle des autres sous les pieds."
+        },
+        {
+          "id": "INT.2.S1.R2",
+          "type": "qcm",
+          "question": "Complète la devise de l'escalier (niveau 1) : petit et vrai bat...",
+          "options": [
+            "Long et sincère",
+            "Grand et rare",
+            "Fréquent et léger",
+            "Fort et bruyant"
+          ],
+          "bonneReponse": 1,
+          "feedback": "elle vaudra aussi pour le désir : ce niveau va te le montrer."
+        },
+        {
+          "id": "INT.2.S1.R3",
+          "type": "qcm",
+          "question": "La question de version (niveau 1), et les 3 mots qui la rendent douce :",
+          "options": [
+            "\"Pourquoi tu ne me dis rien ?\", sans aucun mot qui adoucit",
+            "\"Et en ce moment, c'est quoi pour toi... ?\", les 3 mots étant \"en ce moment\"",
+            "\"Tu as changé, non ?\", avec les mots \"tu\", \"as\", \"changé\"",
+            "\"On parle sérieusement ?\", avec les mots \"on\", \"parle\", \"sérieusement\""
+          ],
+          "bonneReponse": 1,
+          "feedback": "garde-la sous la main : elle resservira en session 4, appliquée cette fois au démarrage du désir."
+        },
+        {
+          "id": "INT.2.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Vérification de ta prédiction",
+          "rappelStockage": {
+            "exerciceId": "INT.1.S5.PRED",
+            "etiquette": "Ta porte et ta prédiction du niveau 1",
+            "repli": "Repense à la porte que tu avais choisie en fin de niveau 1 (quelque chose de toi, petit mais vrai, jamais dit à «p»), et à ce qu'elle est devenue."
+          },
+          "question": "Au niveau 1, tu avais choisi une porte et prédit comment «p» l'accueillerait. Que s'est-il passé ?",
+          "options": [
+            "Ma prédiction s'est confirmée : «p» a accueilli comme je l'imaginais",
+            "«p» m'a surpris : l'accueil n'a pas été celui que je prédisais",
+            "La porte n'est pas encore ouverte"
+          ],
+          "feedbacksParOption": [
+            "ta lecture de «p» tombe juste sur ce point : ta carte intérieure est à jour là où tu regardais.",
+            "c'est encore mieux que juste : ta carte vient de se mettre à jour en direct, exactement le mouvement que le niveau 1 t'a appris.",
+            "l'avoir choisie est déjà la moitié du chemin, et le bon moment n'a pas de date limite."
+          ],
+          "stocke": true
+        }
+      ],
+      "fiche": {
+        "titre": "l'étincelle qu'on guette s'éteint",
+        "resume": "Il y a une croyance si répandue qu'on ne la voit même plus : **l'envie doit venir toute seule, avant tout, sinon quelque chose cloche**. Elle vient des débuts de relation, où l'envie surgissait sans prévenir, et des écrans, où personne ne commence jamais par un \"pas ce soir\". Le problème : cette croyance décrit **un** chemin du désir, pas **le** chemin. Et elle fabrique exactement ce qu'elle redoute. Quand tu guettes ton envie (\"elle devrait être là, pourquoi elle ne vient pas ?\"), tu la mets sous **surveillance**, et le désir surveillé se fige : la pression est son pire ennemi. C'est l'idée qui pique de la semaine : **attendre d'avoir envie est souvent le meilleur moyen de ne pas avoir envie**. La sortie de ce piège n'est pas de forcer quoi que ce soit : c'est de comprendre comment ton désir démarre vraiment. C'est le programme des 4 prochaines sessions, et ça commence demain par une découverte qui soulage : il existe 2 chemins, et le tien est peut-être celui dont personne ne parle.",
+        "contenu": "Promesse tenue : le niveau 2 démonte le malentendu qui fait le plus de dégâts sur le désir : tu vas découvrir pourquoi attendre d'avoir envie est souvent le meilleur moyen de ne pas avoir envie, comment ton désir démarre vraiment, et ce que ça change dès cette semaine. C'est exactement le programme des 5 prochaines sessions.\n\nLe modèle de l'envie qui précède tout a longtemps été le seul enseigné, parce qu'il décrivait bien les débuts de relation et une partie des gens. La recherche a ensuite montré qu'une large part des personnes, dans les couples installés, fonctionne autrement, et que ce fonctionnement n'a rien d'une anomalie. Le malentendu n'est donc pas seulement théorique : il transforme une différence de fonctionnement en inquiétude (\"on a un problème\"), puis l'inquiétude en surveillance, puis la surveillance en extinction. Le simple fait de renommer l'envie absente en information (\"mon système est au repos ce soir\") au lieu d'un verdict (\"quelque chose cloche\") suffit souvent à faire retomber la pression, et c'est ta seule mission jusqu'à demain."
+      },
+      "exercices": [
+        {
+          "id": "INT.2.S1.E1",
+          "type": "vrai_faux",
+          "affirmation": "Si l'envie ne vient pas toute seule, c'est le signe que quelque chose ne va pas dans le couple.",
+          "bonneReponse": false,
+          "feedback": "l'envie qui surgit sans prévenir est un des chemins du désir, pas un thermomètre du couple. Une envie au repos peut refléter mille choses (la charge, la saison de vie, le fonctionnement de ton système) et souvent rien d'inquiétant du tout. Le vrai risque n'est pas l'envie absente, c'est le verdict qu'on colle dessus : lui, il éteint pour de bon."
+        },
+        {
+          "id": "INT.2.S1.E2",
+          "type": "qcm",
+          "contexte": "Dimanche soir, vous regardez un film où 2 personnages se jettent l'un sur l'autre dans un ascenseur, dévorés d'envie au premier regard. Tu te surprends à penser : \"nous, ce n'est plus jamais comme ça.\"",
+          "question": "Quelle est la lecture la plus juste ?",
+          "options": [
+            "Le film a raison : c'est ça, le vrai désir, et le vôtre s'est éteint",
+            "Le film montre le chemin de l'étincelle, celui des débuts et des scénarios : un chemin réel, mais pas le seul, et pas une norme",
+            "Il faut recréer des ascenseurs : plus d'imprévu réglera tout",
+            "Mieux vaut arrêter les films de ce genre"
+          ],
+          "bonneReponse": 1,
+          "feedback": "les écrans adorent l'étincelle parce qu'elle se filme bien : le désir qui se met en route en chemin, lui, ne fait pas de bonnes scènes de cinéma, et pourtant il remplit autant de vraies vies. La réponse a prend une convention de scénario pour une norme de couple. La réponse c n'est pas absurde (la nouveauté compte, le niveau 7 s'en occupera) mais elle répond à côté du vrai sujet de ce soir : la comparaison, pas l'imprévu. Gain : tu sais maintenant nommer ce que tu regardes."
+        },
+        {
+          "id": "INT.2.S1.E3",
+          "type": "qcm",
+          "question": "Pourquoi guetter son envie est-il le meilleur moyen de l'éteindre ?",
+          "options": [
+            "Parce que l'envie est une question de volonté, et guetter est un manque de volonté",
+            "Parce que la surveillance crée de la pression, et la pression fige le désir",
+            "Parce que l'envie n'existe que chez les autres",
+            "Ce n'est pas vrai : plus on y pense, plus elle vient"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le désir ressemble au sommeil sur ce point : plus tu vérifies s'il arrive, moins il arrive. La surveillance transforme un moment potentiellement agréable en examen à réussir, et personne n'a envie pendant un examen. Retiens le mécanisme (surveillance, pression, extinction) : le simple fait de le voir suffit souvent à le désamorcer."
+        },
+        {
+          "id": "INT.2.S1.E4",
+          "type": "association",
+          "consigne": "Associe chaque phrase entendue partout à ce qu'elle suppose à tort.",
+          "gauche": [
+            "\"Avant, c'était tout le temps.\"",
+            "\"Quand on aime vraiment, l'envie vient toute seule.\"",
+            "\"Réveillez la flamme en 10 astuces.\"",
+            "\"Ça doit rester naturel, sinon c'est triché.\""
+          ],
+          "droite": [
+            "Suppose que le désir obéit à des commandes",
+            "Suppose qu'il n'existe qu'un seul chemin, l'étincelle",
+            "Prend le cocktail de la nouveauté des débuts pour la norme éternelle",
+            "Confond l'amour et le désir, qui sont 2 systèmes distincts"
+          ],
+          "paires": [[0, 2], [1, 3], [2, 0], [3, 1]],
+          "feedback": "4 phrases, 4 malentendus, et tu viens de les désarmer un par un. Note la paire \"quand on aime vraiment...\" : l'amour et le désir sont liés mais distincts, et leur relation est plus étrange qu'on ne croit. Le niveau 3 lui est entièrement consacré. Pour l'instant, garde ceci : aucune de ces 4 phrases ne décrit ton système. La suite du niveau, si."
+        },
+        {
+          "id": "INT.2.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Première hypothèse, à chaud : en ce moment, ton envie démarre plutôt comment ?",
+          "options": [
+            "Comme une étincelle, avant tout signal",
+            "Plutôt en chemin, en réponse à un moment déjà agréable",
+            "En mélange variable selon les périodes",
+            "Elle est en pause en ce moment"
+          ],
+          "feedbackCommun": "il n'y a aucune bonne réponse, et surtout aucune réponse inquiétante : les 4 existent, les 4 sont des fonctionnements. C'est ton hypothèse de départ : les 4 prochaines sessions vont te donner le vocabulaire et les outils pour la vérifier, et tu rendras ton verdict en session 5.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "INT.2.F1",
+        "texte": "L'envie qu'on guette se fige : surveillance, pression, extinction. Une envie au repos est une information sur ce soir, jamais un verdict sur le couple."
+      },
+      "action": {
+        "declencheur": "la prochaine fois que tu te surprends à guetter ton envie (\"elle devrait être là\").",
+        "action": "remplace le verdict par une observation neutre, formulée dans ta tête ou à voix basse : \"mon envie est au repos, c'est une info sur ce soir, pas sur nous.\"",
+        "variante": "raconte à «p» le malentendu de l'étincelle en 2 phrases, comme une découverte du jour, sans agenda derrière.",
+        "varianteBis": "repère dans ta semaine passée un moment où ce malentendu t'a traversé l'esprit, et réécris la pensée en version information.",
+        "varianteBisLabel": "Variante solo"
+      },
+      "aDemain": "demain, tu découvres qu'il n'existe pas un chemin vers l'envie mais 2, et que le tien est peut-être celui dont personne ne parle."
+    },
+    {
+      "numero": 2,
+      "titre": "les 2 chemins du désir",
+      "rappels": [
+        {
+          "id": "INT.2.S2.R1",
+          "type": "qcm",
+          "question": "Le mécanisme en 3 temps qui fait que guetter son envie l'éteint :",
+          "options": [
+            "Envie, plaisir, repos",
+            "Surveillance, pression, extinction : le désir observé se fige",
+            "Fatigue, stress, sommeil",
+            "Attente, patience, récompense"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le désir observé se fige : c'est le mécanisme à voir pour le désamorcer."
+        },
+        {
+          "id": "INT.2.S2.R2",
+          "type": "qcm",
+          "question": "Le modèle de l'envie qui précède tout décrit :",
+          "options": [
+            "Le chemin du désir, le seul valable",
+            "Un chemin parmi d'autres : réel, mais pas la norme",
+            "Un chemin réservé aux débuts de relation uniquement",
+            "Une erreur qu'il faut corriger"
+          ],
+          "bonneReponse": 1,
+          "feedback": "il est réel, mais l'ériger en norme fabrique de l'inquiétude pour rien. Aujourd'hui, l'autre chemin, celui dont personne ne parle."
+        }
+      ],
+      "fiche": {
+        "titre": "l'étincelle et l'appétit",
+        "resume": "Le désir a 2 chemins, aussi normaux l'un que l'autre. Le **désir spontané** : l'envie arrive avant tout, sans raison apparente, comme la faim qui précède le repas. Le **désir réactif** : l'envie naît en réponse à un moment déjà agréable, une fois la proximité, la détente ou la tendresse en route, comme **l'appétit qui vient en mangeant**. Aucun des 2 n'est supérieur : le réactif n'est pas un désir de consolation ni une version affaiblie, il mène aux mêmes moments, il démarre juste par une autre porte. Chacun de nous porte un **mélange** des 2, et ce mélange bouge : le début d'une relation dope le spontané (la nouveauté est un carburant puissant), la vie installée fait souvent glisser vers le réactif. Ce **glissement est un fonctionnement, pas une panne** : le savoir change la lecture de dizaines de soirées. Beaucoup de couples s'inquiètent d'un problème de désir alors qu'ils ont seulement un désir qui a changé de porte d'entrée.",
+        "contenu": "La recherche sur le désir dans les couples installés a documenté ce point avec constance : le fonctionnement réactif est extrêmement répandu, chez tous les genres, et il n'est corrélé ni à la qualité du lien ni à la profondeur de l'attirance. Ce qui abîme les couples n'est presque jamais le chemin réactif lui-même : c'est de le mesurer à l'aune du spontané et de conclure à une panne. L'analogie de l'appétit mérite d'être gardée précieusement : personne ne s'inquiète de ne pas avoir faim avant de passer à table quand le repas sent bon, et personne ne trouve cet appétit-là moins vrai que la faim de 13 heures. Demain, tu découvres la carte complète de ce chemin : le cercle."
+      },
+      "exercices": [
+        {
+          "id": "INT.2.S2.E1",
+          "type": "qcm",
+          "question": "Le désir réactif, c'est :",
+          "options": [
+            "Un désir qui réagit mal",
+            "L'envie qui naît en réponse à un moment déjà agréable, une fois la proximité en route",
+            "Un désir de politesse, pour faire plaisir",
+            "Une phase passagère qu'il faut corriger"
+          ],
+          "bonneReponse": 1,
+          "feedback": "réactif veut dire \"qui se met en route en réponse\", rien d'autre. Ce n'est ni de la politesse (l'envie est réelle, elle démarre juste plus tard dans la séquence) ni une phase à corriger (c'est un fonctionnement stable et répandu). La réponse c décrit autre chose, qui n'est pas du désir du tout, et la distinction sera au cœur de demain."
+        },
+        {
+          "id": "INT.2.S2.E2",
+          "type": "tri",
+          "consigne": "Trie ces 6 moments : chemin spontané, ou chemin réactif ?",
+          "categories": ["Chemin spontané", "Chemin réactif"],
+          "items": [
+            { "texte": "En pleine visio de travail, une pensée pour «p» traverse, et l'envie arrive de nulle part.", "categorie": 0 },
+            { "texte": "Vous cuisinez ensemble, ça rit, les épaules se frôlent, et l'envie se met en route.", "categorie": 1 },
+            { "texte": "Un matin ordinaire, l'envie est là au réveil, avant même le café.", "categorie": 0 },
+            { "texte": "Après 20 minutes de conversation légère sous le plaid, l'idée de prolonger le moment devient une envie.", "categorie": 1 },
+            { "texte": "Un parfum croisé dans la rue te ramène à «p» et allume quelque chose.", "categorie": 0 },
+            { "texte": "Le câlin du coucher, commencé sans arrière-pensée, se transforme doucement.", "categorie": 1 }
+          ],
+          "feedback": "remarque que les 6 moments finissent au même endroit : seule la porte d'entrée change. Les 3 réactifs ont un point commun : quelque chose d'agréable était déjà en route avant l'envie. C'est la signature du chemin, et tu sais maintenant la reconnaître chez toi."
+        },
+        {
+          "id": "INT.2.S2.E3",
+          "type": "vrai_faux",
+          "affirmation": "Le désir réactif est une version affaiblie du vrai désir.",
+          "bonneReponse": false,
+          "feedback": "il n'y a pas de vrai désir et de désir de seconde classe : il y a 2 portes d'entrée vers les mêmes moments. La hiérarchie entre les 2 est une invention culturelle, pas une réalité du fonctionnement humain. Ranger cette hiérarchie au placard soulage instantanément la moitié des couples qui s'inquiètent."
+        },
+        {
+          "id": "INT.2.S2.E4",
+          "type": "qcm",
+          "contexte": "Samedi matin, vous traînez au lit. Fou rire sur un vieux souvenir, la main de «p» trouve la tienne, et une envie arrive, alors qu'elle n'y était pas 10 minutes plus tôt.",
+          "question": "Que vient-il de se passer ?",
+          "options": [
+            "Une coïncidence agréable, sans logique particulière",
+            "Le chemin réactif en action : un moment déjà bon a mis ton envie en route",
+            "La preuve que tu devrais toujours attendre le samedi",
+            "Un accident de parcours : l'envie aurait dû être là avant le fou rire"
+          ],
+          "bonneReponse": 1,
+          "feedback": "rien d'accidentel ni de magique : tu viens d'observer ton système fonctionner exactement comme il est conçu. Le rire a détendu, la main a rapproché, l'envie a suivi. La réponse d remet le malentendu de l'étincelle au pouvoir : l'ordre \"moment agréable puis envie\" est un ordre complet, pas un ordre inversé. Gain : tu sais maintenant reconnaître ce chemin en direct."
+        },
+        {
+          "id": "INT.2.S2.E5",
+          "type": "remise_en_ordre",
+          "consigne": "Remets dans l'ordre le chemin réactif, du début à la fin.",
+          "items": [
+            "L'envie se met en route, en réponse à ce qui est déjà là.",
+            "Un contexte agréable s'installe (détente, complicité, tendresse).",
+            "La suite se décide à 2, librement, ou ne se décide pas.",
+            "Le plaisir du moment est apprécié pour lui-même."
+          ],
+          "ordreCorrect": [1, 3, 0, 2],
+          "feedback": "note le dernier maillon, le plus important : la suite se décide librement, ou ne se décide pas. Le chemin réactif n'est pas un tapis roulant : chaque étape reste un choix. C'est précisément ce qui le rend sûr, et demain lui donne son nom complet : le cercle."
+        }
+      ],
+      "memo": {
+        "id": "INT.2.F2",
+        "texte": "2 chemins, aucune hiérarchie : l'étincelle qui précède, et l'appétit qui vient en mangeant. Le glissement de l'un vers l'autre avec les années est un fonctionnement, pas une panne."
+      },
+      "action": {
+        "declencheur": "le prochain moment agréable partagé avec «p» (un rire, une cuisine à 2, un canapé).",
+        "action": "observe en silence si une envie se met en route en chemin, sans rien provoquer ni rien attendre : tu regardes ton système fonctionner, c'est tout.",
+        "variante": "demandez-vous mutuellement, hors du lit et avec légèreté : \"toi, en ce moment, plutôt étincelle ou plutôt en chemin ?\"",
+        "varianteBis": "repense à ta dernière vraie envie et retrace son départ : avant tout, ou en réponse à quelque chose ?",
+        "varianteBisLabel": "Variante solo"
+      },
+      "aDemain": "demain, tu découvres le cercle : comment un moment commencé sans envie peut en fabriquer, sans jamais forcer personne."
+    },
+    {
+      "numero": 3,
+      "titre": "le cercle, pas la ligne droite",
+      "rappels": [
+        {
+          "id": "INT.2.S3.R1",
+          "type": "qcm",
+          "question": "Les 2 chemins du désir, et lequel est supérieur à l'autre ?",
+          "options": [
+            "Le spontané est supérieur, le réactif est un rattrapage",
+            "Le spontané (l'envie avant tout) et le réactif (l'envie en réponse) : aucun n'est supérieur, 2 portes vers les mêmes moments",
+            "Le réactif est supérieur, plus mûr",
+            "Ça dépend des jours"
+          ],
+          "bonneReponse": 1,
+          "feedback": "2 portes, une seule destination : c'est le socle du cercle que tu découvres aujourd'hui."
+        },
+        {
+          "id": "INT.2.S3.R2",
+          "type": "qcm",
+          "question": "Une envie absente un soir, c'est :",
+          "options": [
+            "Un verdict sur le couple",
+            "Une information sur ce soir, jamais un verdict sur le couple",
+            "Un problème à régler d'urgence",
+            "La preuve d'une incompatibilité"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le verdict, lui, éteint. L'information laisse le système tranquille, et un système tranquille se remet en route bien plus facilement."
+        }
+      ],
+      "fiche": {
+        "titre": "entrer par la disponibilité, sortir quand on veut",
+        "resume": "Le vieux schéma du désir est une **ligne droite** : d'abord l'envie, puis le rapprochement, puis la suite. Utile pour décrire l'étincelle, trompeur pour tout le reste. Le schéma qui décrit le chemin réactif est un **cercle** : on peut y entrer par la **disponibilité choisie** (pas d'envie requise, juste l'ouverture à un moment agréable), le **plaisir du moment** arrive (détente, complicité, tendresse, appréciées pour elles-mêmes), **l'envie se met en route en chemin**, et la **trace** laissée par le moment (quelle qu'ait été sa suite) rend la prochaine entrée plus facile. Le cercle a une loi absolue, sans laquelle il devient toxique : **la sortie reste ouverte à chaque pas**. Entrer n'engage rien, continuer n'engage rien, et \"pas maintenant\" reste une réponse complète du premier au dernier instant. C'est la loi de la porte du niveau 1, appliquée au désir : **consentir à explorer n'est pas se contraindre**. Un moment commencé sans envie et resté un simple bon moment n'est pas un échec : c'est la preuve que la sortie fonctionne.",
+        "contenu": "La différence entre explorer et se contraindre tient aussi à la raison d'entrer. Entrer dans le cercle \"pour\" (se retrouver, partager un moment, voir ce que ça donne) nourrit le lien et le désir. Entrer \"pour éviter\" (une bouderie, un reproche, une dette imaginaire) les abîme tous les 2, même si les gestes se ressemblent de l'extérieur. La recherche sur les motivations dans le couple retrouve ce contraste avec une grande régularité : les moments vécus par élan d'approche laissent de bonnes traces, ceux vécus par évitement en laissent de mauvaises. Si l'entrée \"pour éviter\" est devenue fréquente chez toi, ce n'est pas un exercice qu'il te faut mais une conversation, et le niveau 9 de cette dimension sera entièrement consacré à ces situations, sans culpabiliser personne."
+      },
+      "exercices": [
+        {
+          "id": "INT.2.S3.E1",
+          "type": "qcm",
+          "contexte": "Mardi, 21h30, canapé. Tu n'as pas d'envie particulière, mais rien en toi ne dit non au moment. «p» propose : \"on éteint les écrans et on traîne un peu, juste nous 2 ?\"",
+          "question": "Que réponds-tu, dans l'esprit du cercle ?",
+          "options": [
+            "Non : sans envie préalable, accepter serait mentir",
+            "Oui, en te promettant intérieurement d'aller jusqu'au bout quoi qu'il arrive",
+            "Oui, pour le moment lui-même, la suite restant totalement ouverte dans les 2 sens",
+            "\"Ça implique quoi exactement ?\" pour clarifier le contrat avant de répondre"
+          ],
+          "bonneReponse": 2,
+          "feedback": "la réponse a confond envie du moment et envie de l'issue : le malentendu de l'étincelle sous une autre forme. La réponse b ferme la sortie avant même d'entrer : c'est l'exact contraire du cercle. La réponse d part d'une bonne intention mais transforme une proposition légère en négociation de contrat, ce qui tue le moment qu'elle voulait protéger. La c dit tout : on entre pour le moment, la suite appartient au moment."
+        },
+        {
+          "id": "INT.2.S3.E2",
+          "type": "association",
+          "consigne": "Associe chaque étape du cercle à sa description.",
+          "gauche": [
+            "L'entrée",
+            "Le plaisir du moment",
+            "L'envie en chemin",
+            "La trace"
+          ],
+          "droite": [
+            "Le désir qui se met en route en réponse à ce qui est déjà bon",
+            "Un moment de disponibilité choisie, sans envie requise ni suite promise",
+            "Le souvenir agréable qui rend la prochaine entrée plus facile à pousser",
+            "La détente, la complicité, la tendresse, appréciées pour elles-mêmes"
+          ],
+          "paires": [[0, 1], [1, 3], [2, 0], [3, 2]],
+          "feedback": "le cercle tient en 4 étapes, et aucune n'exige la suivante : c'est ce qui le distingue d'un tapis roulant. Remarque la puissance discrète de la trace : chaque bon moment, avec ou sans suite, travaille pour les moments d'après. Le cercle est un investisseur patient."
+        },
+        {
+          "id": "INT.2.S3.E3",
+          "type": "vrai_faux",
+          "affirmation": "Commencer un moment de proximité sans envie préalable revient forcément à se forcer.",
+          "bonneReponse": false,
+          "feedback": "à une condition, et elle est absolue : la sortie reste ouverte à chaque pas. Consentir à explorer un moment (en gardant toute liberté d'en rester là) et se contraindre (entrer en se sentant ⟨obligée|obligé⟩ d'aller au bout) sont 2 actes opposés, même si le premier pas se ressemble. Le premier fabrique du désir avec le temps, le second le détruit. Si le mot \"forcer\" résonne au-delà de cette nuance, ce n'est plus une question de cercle : c'est une situation qui mérite d'en parler à un professionnel."
+        },
+        {
+          "id": "INT.2.S3.E4",
+          "type": "qcm",
+          "question": "Qu'est-ce qui transforme l'entrée dans le cercle en pression ?",
+          "options": [
+            "Commencer sans envie",
+            "L'idée qu'un début engagerait une suite",
+            "La présence de «p» dans la pièce",
+            "Le fait d'en avoir parlé ensemble"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le poison n'est pas le point de départ, c'est le contrat implicite. Dès qu'un début vaut engagement, chaque entrée devient un risque, et plus personne n'ose pousser la porte : le cercle se vide. À l'inverse, quand les 2 savent qu'on peut s'arrêter à chaque étape sans froisser personne, entrer ne coûte rien, et le cercle tourne. Ce garde-fou vaut de l'or : il reviendra jusqu'au niveau 10."
+        },
+        {
+          "id": "INT.2.S3.E5",
+          "type": "auto_positionnement",
+          "question": "Ta porte d'entrée la plus naturelle dans le cercle, celle qui te tente même sans envie :",
+          "options": [
+            "La détente partagée (un moment calme, sans écrans)",
+            "La complicité et le rire",
+            "La tendresse physique sans agenda",
+            "Les retrouvailles après une séparation de la journée"
+          ],
+          "feedbackCommun": "ta réponse est précieuse : c'est la porte que tu sauras pousser les soirs où l'envie est au repos. Elle est stockée et tu la retrouveras en session 5, dans ta photo du désir. Et note-le déjà : la porte de «p» a toutes les chances d'être différente de la tienne, et c'est très bien ainsi.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "INT.2.F3",
+        "texte": "Le cercle : entrer par la disponibilité choisie, apprécier le moment pour lui-même, laisser l'envie se mettre en route ou non. Sa loi absolue : la sortie reste ouverte à chaque pas."
+      },
+      "action": {
+        "declencheur": "le prochain soir où tu constates \"pas d'envie\".",
+        "action": "pose-toi la seule question du cercle : la porte d'entrée me tente-t-elle, elle (le moment, la détente, la proximité), indépendamment de toute suite ?",
+        "variante": "proposez-vous un moment de disponibilité explicite et nommé comme tel : \"un moment nous 2, sans aucune suite attendue\", et tenez la promesse du \"sans suite attendue\".",
+        "varianteBis": "liste tes 3 portes d'entrée préférées dans le cercle, de la plus facile à pousser à la plus rare.",
+        "varianteBisLabel": "Variante solo"
+      },
+      "aDemain": "demain, tu dresses ton profil de démarrage, et tu découvres pourquoi celui de «p» a toutes les chances d'être différent, sans que ce soit un problème."
+    },
+    {
+      "numero": 4,
+      "titre": "ton profil, son profil",
+      "rappels": [
+        {
+          "id": "INT.2.S4.R1",
+          "type": "qcm",
+          "question": "La loi absolue qui garde le cercle sain :",
+          "options": [
+            "Toujours aller au bout une fois commencé",
+            "La sortie reste ouverte à chaque pas : aucun début n'engage une suite",
+            "Prévenir «p» à l'avance",
+            "Ne jamais entrer sans envie"
+          ],
+          "bonneReponse": 1,
+          "feedback": "\"pas maintenant\" reste une réponse complète du premier au dernier instant : c'est ce qui rend le cercle sûr."
+        },
+        {
+          "id": "INT.2.S4.R2",
+          "type": "qcm",
+          "question": "L'analogie qui résume le désir réactif :",
+          "options": [
+            "La jauge de carburant qu'on remplit avant de partir",
+            "L'appétit qui vient en mangeant",
+            "L'orage qui éclate sans prévenir",
+            "Le réveil qui sonne à heure fixe"
+          ],
+          "bonneReponse": 1,
+          "feedback": "l'envie naît en réponse à un moment déjà agréable, et elle n'en est pas moins vraie que la faim qui précède."
+        }
+      ],
+      "fiche": {
+        "titre": "2 profils sous le même toit",
+        "resume": "Ton **profil de démarrage** (plutôt étincelle, plutôt en chemin, un mélange) n'est pas une étiquette gravée : il **bouge avec les saisons de la vie**. La charge, le sommeil, le stress, la santé, la nouveauté : tout cela déplace le curseur, dans les 2 sens, et le profil d'une année n'est pas celui de la suivante. Deuxième vérité, celle qui apaise le plus de couples : **dans la plupart des couples, les 2 partenaires n'ont pas le même profil au même moment**. L'un démarre à l'étincelle, l'autre en chemin ; l'un traverse une saison d'envie vive, l'autre une saison de repos. Ce **décalage de démarrage n'est ni un décalage d'amour ni un problème de compatibilité** : c'est la rencontre de 2 systèmes, chacun avec sa porte d'entrée. Dernier point, le plus délicat : le profil de «p» ne se **décrète pas de l'extérieur**. Il s'observe avec douceur, il se demande avec la question de version, et il s'accueille sans corriger. Un profil énoncé en verdict (\"toi, de toute façon...\") se referme ; un profil demandé en hypothèse s'ouvre.",
+        "contenu": "Méfie-toi des scripts tout faits sur qui démarre comment : la recherche montre que les profils de démarrage ne suivent pas les clichés de genre, et qu'ils varient davantage à l'intérieur de chaque genre qu'entre les genres. Le profil de «p» ne se déduit donc d'aucune généralité : il ne se lit que dans la réalité de «p», aujourd'hui. C'est une bonne nouvelle déguisée : elle t'oblige à regarder la vraie personne plutôt qu'une catégorie, et c'est exactement le muscle de la curiosité que le niveau 1 t'a fait travailler avec la carte intérieure. Un profil, c'est une zone de cette carte, et comme toute la carte : il se périme, il se met à jour, il se demande en version d'aujourd'hui."
+      },
+      "exercices": [
+        {
+          "id": "INT.2.S4.E1",
+          "type": "remise_en_ordre",
+          "consigne": "Tu veux vérifier ton hypothèse sur le profil de «p». Remets la démarche dans l'ordre.",
+          "items": [
+            "Formuler en hypothèse : \"j'ai l'impression que...\"",
+            "Accueillir la réponse sans corriger, même si elle contredit ton hypothèse.",
+            "Observer quelques jours, sans conclure.",
+            "Demander la version de «p» : \"et toi, tu dirais quoi, en ce moment ?\"",
+            "Choisir un moment neutre : loin du lit, loin d'un refus récent."
+          ],
+          "ordreCorrect": [2, 4, 0, 3, 1],
+          "feedback": "remarque l'étape du moment neutre, celle qu'on saute le plus : le lieu et le moment décident de la moitié de la conversation. Une question de profil posée au lit ou juste après un \"pas ce soir\" arrive chargée ; la même question, un dimanche en marchant, arrive légère. Et la dernière étape reprend l'accueil du niveau 1 : la première minute décide de tout."
+        },
+        {
+          "id": "INT.2.S4.E2",
+          "type": "qcm",
+          "question": "Vos profils de démarrage sont différents. Qu'est-ce que ça signifie ?",
+          "options": [
+            "Que l'un de vous 2 aime moins que l'autre",
+            "Que vous avez 2 portes d'entrée différentes vers les mêmes moments, rien de plus",
+            "Qu'il y a une incompatibilité de fond à régler d'urgence",
+            "Que ça finira par s'aligner tout seul, inutile d'en parler"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le décalage de démarrage est probablement la source d'inquiétude la plus répandue et la moins fondée des couples installés. Il ne mesure ni l'amour (réponse a) ni la compatibilité (réponse c) : il décrit 2 systèmes. Et s'il ne condamne à rien, il gagne quand même à se parler (réponse d) : c'est ce que ton action du jour te propose."
+        },
+        {
+          "id": "INT.2.S4.E3",
+          "type": "tri",
+          "consigne": "Trie ces 6 phrases sur le profil de «p» : hypothèse qui ouvre, ou verdict qui ferme ?",
+          "categories": ["Hypothèse qui ouvre", "Verdict qui ferme"],
+          "items": [
+            { "texte": "\"J'ai l'impression que ton envie démarre plutôt en chemin, je me trompe ?\"", "categorie": 0 },
+            { "texte": "\"Toi, de toute façon, tu n'as jamais envie.\"", "categorie": 1 },
+            { "texte": "\"On dirait que les périodes de charge mettent ton envie en pause, tu confirmes ?\"", "categorie": 0 },
+            { "texte": "\"Tu n'es plus comme avant, c'est tout.\"", "categorie": 1 },
+            { "texte": "\"Et en ce moment, ton envie, elle démarre comment, toi ?\"", "categorie": 0 },
+            { "texte": "\"C'est ton travail qui t'a cassé l'envie.\"", "categorie": 1 }
+          ],
+          "feedback": "les 3 hypothèses partagent une grammaire : un \"j'ai l'impression\" ou un \"en ce moment\", et un point d'interrogation qui rend le crayon à «p». Les 3 verdicts signent à sa place, et le dernier ajoute un coupable : double fermeture. Tu tiens la grammaire : elle vaut pour tous les sujets sensibles de la dimension."
+        },
+        {
+          "id": "INT.2.S4.E4",
+          "type": "qcm_multi",
+          "question": "Coche tout ce qui peut faire bouger un profil de démarrage au fil d'une vie.",
+          "options": [
+            "Une période de charge ou de stress",
+            "Le sommeil et la fatigue",
+            "La nouveauté (d'une relation, d'une saison de vie)",
+            "La santé et certains traitements",
+            "Le niveau d'amour dans le couple"
+          ],
+          "bonnesReponses": [0, 1, 2, 3],
+          "feedback": "tout bouge le curseur, sauf le niveau d'amour : le profil de démarrage n'est pas un thermomètre du sentiment, et c'est la confusion qui fait le plus de dégâts. Note la santé et les traitements au passage : quand une chute d'envie coïncide avec un traitement ou un souci de santé, la bonne porte est celle du médecin, simplement et sans drame."
+        },
+        {
+          "id": "INT.2.S4.E5",
+          "type": "vrai_faux",
+          "affirmation": "Si nos profils de démarrage diffèrent, c'est que l'un de nous 2 a un problème.",
+          "bonneReponse": false,
+          "feedback": "2 profils différents sous le même toit, c'est le cas le plus courant, pas l'exception. Personne n'a de problème : vous avez 2 portes d'entrée, et le couple qui les connaît toutes les 2 a un avantage sur celui qui l'ignore. Le niveau 4 t'apprendra à travailler finement avec le tien ; le niveau 9 s'occupera des décalages qui durent, si un jour il le faut."
+        }
+      ],
+      "memo": {
+        "id": "INT.2.F4",
+        "texte": "Un profil de démarrage bouge avec les saisons, et 2 profils différents sous un même toit ne disent rien de l'amour. Celui de «p» se demande en hypothèse, jamais en verdict."
+      },
+      "action": {
+        "declencheur": "le prochain moment neutre à 2 (un trajet, une marche, un moment calme loin du lit).",
+        "action": "pose à «p» la question de version du démarrage : \"et en ce moment, ton envie, elle démarre plutôt comme une étincelle ou plutôt en chemin ?\" et accueille la réponse sans corriger.",
+        "variante": "répondez chacun à la question, et comparez vos portes d'entrée du cercle sans chercher à les aligner.",
+        "varianteBis": "écris ton hypothèse sur le profil de «p», date-la, et note-la comme hypothèse à vérifier, pas comme un fait.",
+        "varianteBisLabel": "Variante solo"
+      },
+      "aDemain": "demain, tu assembles tout : ta photo du désir, et les 3 changements concrets qu'elle apporte dès cette semaine."
+    },
+    {
+      "numero": 5,
+      "titre": "ta photo du désir",
+      "rappels": [
+        {
+          "id": "INT.2.S5.R1",
+          "type": "qcm",
+          "question": "Que dit un décalage de profils de démarrage sur l'amour dans le couple ?",
+          "options": [
+            "Que l'un aime moins",
+            "Rien : il décrit 2 portes d'entrée, jamais 2 niveaux de sentiment",
+            "Qu'il faut se réaligner vite",
+            "Que le couple est fragile"
+          ],
+          "bonneReponse": 1,
+          "feedback": "2 portes d'entrée, pas 2 niveaux d'amour : la confusion des 2 est la plus coûteuse de la dimension."
+        },
+        {
+          "id": "INT.2.S5.R2",
+          "type": "qcm",
+          "question": "Le glissement du désir spontané vers le réactif avec les années, c'est :",
+          "options": [
+            "Une panne à réparer",
+            "Un fonctionnement très répandu, sans lien avec la qualité du lien",
+            "Le signe que l'attirance faiblit",
+            "Une exception rare"
+          ],
+          "bonneReponse": 1,
+          "feedback": "rappel semé en session 2, volontairement à distance : le début de relation dopait le spontané ; la vie installée change de porte, pas de destination."
+        }
+      ],
+      "fiche": {
+        "titre": "assembler ta photo du désir",
+        "resume": "Ce niveau t'a donné 4 pièces, les voici assemblées. Le **malentendu de l'étincelle** est désarmé : tu sais pourquoi guetter l'envie l'éteint. Les **2 chemins** sont nommés : l'étincelle qui précède, l'appétit qui vient en mangeant, sans hiérarchie. Le **cercle** remplace la ligne droite : entrer par la disponibilité choisie, sortie ouverte à chaque pas. Et les **2 profils** sous ton toit sont posés : le tien en verdict personnel, celui de «p» en hypothèse douce. Ta **photo du désir** tient donc en 3 lignes : ton profil de démarrage, ta porte d'entrée préférée dans le cercle, et ton hypothèse sur le profil de «p». Elle change 3 choses dès cette semaine. 1 : **l'envie absente au départ est une information**, plus jamais un verdict. 2 : **la disponibilité choisie est une entrée légitime**, avec sortie garantie. 3 : **le décalage de profils se parle** avec la question de version, jamais en reproche. La question utile n'est plus \"pourquoi je n'ai pas envie\" mais \"**quelle porte d'entrée me tente**\", et ce simple déplacement change la couleur de dizaines de soirées.",
+        "contenu": "Ta photo du désir rejoint ta photo de départ du niveau 1 : ce sont les 2 premières pièces de ta connaissance de ton propre système, et les niveaux suivants construiront dessus. Le niveau 4 partira exactement d'ici pour cartographier ce qui met ton système en route et ce qui le retient, avec une précision que ce niveau a volontairement laissée de côté. 2 repères de sécurité avant de refermer : si ton envie est en pause depuis longtemps et que cette pause te pèse, ou si une douleur s'invite dans les moments d'intimité, la bonne réponse n'est ni un exercice ni de la patience : c'est une conversation avec un professionnel (médecin, sexologue, thérapeute), et la faire tôt est un geste de soin, pas un aveu d'échec.\n\nEt maintenant, le paradoxe : si la proximité nourrit l'amour, pourquoi n'allume-t-elle pas automatiquement le désir ? C'est la question du niveau 3, et sa réponse surprend tout le monde.\n\nPromesse pour le niveau 3 : le niveau 3 t'emmène au cœur du paradoxe le plus troublant de la vie à 2 : pourquoi l'amour qui grandit peut endormir le désir, pourquoi ce n'est la faute de personne, et ce que les couples qui durent font de cette tension au lieu de la subir."
+      },
+      "exercices": [
+        {
+          "id": "INT.2.S5.E1",
+          "type": "association",
+          "consigne": "Associe chaque situation à sa lecture utile.",
+          "gauche": [
+            "Pas d'envie ce soir.",
+            "Une envie arrivée en chemin, samedi, après le fou rire.",
+            "Nos démarrages ne se ressemblent pas.",
+            "Un moment de disponibilité qui est resté un simple bon moment."
+          ],
+          "droite": [
+            "Le chemin réactif qui fonctionne exactement comme prévu",
+            "La preuve que la porte de sortie fonctionne : une réussite, pas un échec",
+            "Une information sur ce soir, pas un verdict sur le couple",
+            "2 portes d'entrée différentes, pas 2 niveaux d'amour"
+          ],
+          "paires": [[0, 2], [1, 0], [2, 3], [3, 1]],
+          "feedback": "4 situations de la vraie vie, 4 lectures qui apaisent au lieu d'inquiéter. Si ces associations te sont venues sans effort, le niveau est en place : tu ne lis plus ton désir avec l'ancien manuel."
+        },
+        {
+          "id": "INT.2.S5.E2",
+          "type": "vrai_faux",
+          "affirmation": "La photo du désir dressée dans ce niveau décrit ton fonctionnement pour de bon.",
+          "bonneReponse": false,
+          "feedback": "elle décrit ta saison actuelle, et c'est déjà beaucoup. Le profil bouge avec la charge, le sommeil, la nouveauté, la santé : ta photo se remettra à jour comme la carte intérieure du niveau 1, avec la même question de version. Une photo datée et honnête vaut infiniment mieux qu'un portrait définitif et faux."
+        },
+        {
+          "id": "INT.2.S5.E3",
+          "type": "remise_en_ordre",
+          "consigne": "Remets dans l'ordre la boucle vertueuse du cercle sur la durée.",
+          "items": [
+            "La porte d'entrée suivante devient plus facile à pousser.",
+            "Un moment partagé, apprécié pour lui-même, avec ou sans suite.",
+            "L'envie se met en route plus souvent, et plus tôt, en chemin.",
+            "Une trace agréable qui reste."
+          ],
+          "ordreCorrect": [1, 3, 0, 2],
+          "feedback": "voilà pourquoi le cercle est un investisseur patient : chaque bon moment, même sans suite, abaisse le coût d'entrée du suivant. À l'échelle des mois, c'est cette boucle discrète qui réveille les systèmes au repos, bien plus sûrement que n'importe quel grand soir planifié."
+        },
+        {
+          "id": "INT.2.S5.E4",
+          "type": "tri",
+          "consigne": "Trie ces 6 phrases qu'on se dit à soi-même : elle laisse le désir tranquille, ou elle le met sous pression ?",
+          "categories": ["Laisse le désir tranquille", "Met le désir sous pression"],
+          "items": [
+            { "texte": "\"Mon envie est au repos ce soir, c'est une info.\"", "categorie": 0 },
+            { "texte": "\"Il faut que ça revienne, ce n'est pas normal.\"", "categorie": 1 },
+            { "texte": "\"Je me donne le droit d'entrer dans le moment et de voir.\"", "categorie": 0 },
+            { "texte": "\"Si je commence, je serai ⟨obligée|obligé⟩ d'aller au bout.\"", "categorie": 1 },
+            { "texte": "\"On a passé un bon moment, point.\"", "categorie": 0 },
+            { "texte": "\"Tous les couples normaux ont plus d'envie que nous.\"", "categorie": 1 }
+          ],
+          "feedback": "le désir écoute ce qu'on se raconte. Les 3 phrases de pression ont un point commun : elles convoquent une norme (le normal, l'obligation, les autres couples) au chevet d'un système qui n'a besoin que de place. Les 3 phrases tranquilles ne demandent rien : c'est exactement pour ça qu'elles obtiennent plus."
+        },
+        {
+          "id": "INT.2.S5.E5",
+          "type": "auto_positionnement",
+          "rappelStockage": {
+            "exerciceId": "INT.2.S1.E5",
+            "etiquette": "Ton hypothèse de démarrage (session 1)",
+            "repli": "Repense à l'hypothèse que tu avais posée en session 1 sur la façon dont ton envie démarre."
+          },
+          "question": "Reprends ton hypothèse de la session 1 et rends ton verdict : en ce moment, ton profil de démarrage ? C'est ta photo du désir officielle.",
+          "options": [
+            "Plutôt étincelle : l'envie arrive avant tout signal",
+            "Plutôt en chemin : l'envie naît en réponse à un moment déjà agréable",
+            "Mélange variable selon les périodes",
+            "En pause en ce moment"
+          ],
+          "feedbackCommun": "hypothèse confirmée ou déplacée, tu as gagné dans les 2 cas : une photo confirmée est fiable, une photo qui a bougé prouve que ton regard s'est affiné en 5 sessions. Cette photo est stockée avec ta porte d'entrée préférée : le niveau 4 s'en servira comme point de départ pour cartographier ton système en détail, et le niveau 9 saura la retrouver si un jour une traversée l'exige.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "INT.2.F5",
+        "texte": "Ta photo du désir : ton profil de démarrage, ta porte d'entrée, l'hypothèse sur «p». La question utile n'est plus \"pourquoi je n'ai pas envie\" mais \"quelle porte d'entrée me tente\"."
+      },
+      "action": {
+        "declencheur": "le prochain créneau calme à 2 avant ta prochaine session.",
+        "action": "choisis une entrée du cercle (un moment de disponibilité partagée, nommé sans suite attendue : ta porte préférée fera très bien l'affaire) et vis-le. Et prédis maintenant ce que ton envie fera : elle se mettra en route en chemin, elle restera au repos, ou le moment sera bon sans envie du tout. Tu vérifieras au début du niveau 3, et les 3 issues sont des réussites : une envie en chemin confirme ton cercle, une envie au repos est une observation fidèle de ta saison, et un bon moment sans envie est la preuve que ta porte de sortie fonctionne.",
+        "variante": "propose à «p» de poser sa propre prédiction de son côté, et comparez après coup, avec légèreté.",
+        "varianteBis": "écris l'entrée choisie et ta prédiction ; si le créneau ne vient pas, l'observation vaudra pour le prochain moment agréable spontané de la semaine.",
+        "varianteBisLabel": "Variante solo",
+        "saisie": {
+          "id": "INT.2.S5.PRED",
+          "etiquette": "Ta prédiction pour le niveau 3",
+          "placeholder": "Je choisis une entrée du cercle et je prédis ce que mon envie fera : elle se mettra en route en chemin / elle restera au repos / le moment sera bon sans envie du tout"
+        }
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "INT.2.Q1",
+        "type": "qcm",
+        "question": "Le malentendu central que ce niveau démonte, c'est :",
+        "options": [
+          "L'idée que le désir se travaille",
+          "L'idée que l'envie doit précéder tout, sinon quelque chose cloche",
+          "L'idée que le désir change avec le temps",
+          "L'idée que les couples doivent en parler"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "INT.2.Q2",
+        "type": "vrai_faux",
+        "affirmation": "Le désir réactif est une version affaiblie du vrai désir.",
+        "bonneReponse": false
+      },
+      {
+        "id": "INT.2.Q3",
+        "type": "qcm",
+        "question": "L'analogie qui résume le chemin réactif :",
+        "options": [
+          "La jauge de carburant qu'on remplit avant de partir",
+          "L'appétit qui vient en mangeant",
+          "L'orage qui éclate sans prévenir",
+          "Le réveil qui sonne à heure fixe"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "INT.2.Q4",
+        "type": "qcm",
+        "question": "L'entrée légitime dans le cercle, c'est :",
+        "options": [
+          "L'envie, et rien d'autre",
+          "La disponibilité choisie, avec la sortie ouverte à chaque pas",
+          "Le devoir conjugal",
+          "L'envie de «p», qui décide pour 2"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "INT.2.Q5",
+        "type": "vrai_faux",
+        "affirmation": "Commencer un moment de proximité sans envie préalable revient toujours à se forcer.",
+        "bonneReponse": false
+      },
+      {
+        "id": "INT.2.Q6",
+        "type": "qcm",
+        "question": "Ce qui transforme le cercle en pression :",
+        "options": [
+          "Commencer sans envie",
+          "En parler ensemble",
+          "L'idée qu'un début engagerait une suite",
+          "Choisir sa porte d'entrée"
+        ],
+        "bonneReponse": 2
+      },
+      {
+        "id": "INT.2.Q7",
+        "type": "qcm",
+        "question": "Un décalage de profils de démarrage entre toi et «p» signifie :",
+        "options": [
+          "Que l'un de vous 2 aime moins",
+          "Une différence de porte d'entrée, rien sur l'amour ni la compatibilité",
+          "Une incompatibilité de fond",
+          "Un problème à régler en urgence"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "INT.2.Q8",
+        "type": "vrai_faux",
+        "affirmation": "Le profil de démarrage est fixé une fois pour toutes.",
+        "bonneReponse": false
+      },
+      {
+        "id": "INT.2.Q9",
+        "type": "qcm",
+        "question": "Au sens de cette dimension, l'intimité c'est d'abord :",
+        "options": [
+          "La vie sexuelle du couple",
+          "Se laisser voir, et accueillir ce que l'autre laisse voir",
+          "Le temps passé ensemble",
+          "L'absence de disputes"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "INT.2.Q10",
+        "type": "qcm",
+        "question": "La loi de la porte, posée au niveau 1, dit que l'intimité :",
+        "options": [
+          "Se réclame quand on en manque",
+          "Se propose et s'accueille, mais ne se force jamais",
+          "Se planifie à l'avance",
+          "Se mesure à la fréquence"
+        ],
+        "bonneReponse": 1
+      }
+    ],
+    "messageValidation": "Niveau 2 validé, et pas n'importe lequel : celui qui change la lecture de dizaines de soirées. Tu tiens les 2 chemins, le cercle et sa loi, ta photo du désir, et ta prédiction est posée. Et voici où tu vas : le niveau 3 t'emmène au cœur du paradoxe le plus troublant de la vie à 2 : pourquoi l'amour qui grandit peut endormir le désir, pourquoi ce n'est la faute de personne, et ce que les couples qui durent font de cette tension au lieu de la subir.",
+    "messageEchec": "Pas encore, et c'est normal : ce niveau bouscule des croyances installées depuis longtemps, ça demande un peu plus d'un passage. Tes 5 fiches mémo tiennent l'essentiel : le malentendu de l'étincelle, les 2 chemins, le cercle et sa sortie ouverte, les 2 profils, la photo du désir. Relis-les tranquillement et retente quand tu te sens ⟨prête|prêt⟩ : ton désir, lui non plus, n'aime pas la pression."
+  },
+  "sources": [
+    "Basson, R. : le modèle circulaire du désir et de la réponse dans les relations installées, socle des sessions 2 et 3 (le cercle, l'entrée par la disponibilité, la satisfaction qui nourrit la motivation suivante).",
+    "Nagoski, E. : la vulgarisation du désir spontané et du désir réactif, la non-hiérarchie entre les 2, et le rôle central du contexte, sessions 1, 2 et 4.",
+    "Kaplan, H. S. : le modèle triphasique historique (le désir comme phase préalable), présenté en creux comme la ligne droite de la session 3.",
+    "Masters, W. et Johnson, V. : le cycle de réponse linéaire historique, arrière-plan du contraste ligne contre cercle.",
+    "Meana, M. : les travaux sur le désir dans la durée et la critique des normes du désir spontané, session 2.",
+    "Impett, E. et Muise, A. : les motivations d'approche et d'évitement dans l'intimité (entrer \"pour\" contre entrer \"pour éviter\"), bloc en savoir plus de la session 3.",
+    "Perel, E. : le paradoxe amour et désir, effleuré en session 1 et annoncé pour le niveau 3."
+  ],
+  "special": null
+}

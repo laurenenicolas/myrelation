@@ -31,6 +31,7 @@ import langagesNiveau8 from '../content/langages/niveau-8.json';
 import langagesNiveau9 from '../content/langages/niveau-9.json';
 import langagesNiveau10 from '../content/langages/niveau-10.json';
 import intimiteNiveau1 from '../content/intimite/niveau-1.json';
+import intimiteNiveau2 from '../content/intimite/niveau-2.json';
 
 /**
  * Registre des niveaux disponibles au format v2 (contenu JSON).
@@ -79,6 +80,7 @@ const V2_LEVELS: Partial<Record<DimensionKey, Record<number, LevelV2>>> = {
   },
   intimite_desir: {
     1: intimiteNiveau1 as unknown as LevelV2,
+    2: intimiteNiveau2 as unknown as LevelV2,
   },
 };
 
