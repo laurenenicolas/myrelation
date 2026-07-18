@@ -1,0 +1,744 @@
+{
+  "id": "LAM.5",
+  "dimension": "langages_amour",
+  "niveau": 5,
+  "titre": "les tentatives de connexion",
+  "phase": "pratiquer",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "les perches invisibles",
+      "rappels": [
+        {
+          "id": "LAM.5.S1.R1",
+          "type": "qcm",
+          "question": "D'après le niveau 4, un geste choisi avec effort dans une langue qui n'est pas la tienne :",
+          "options": [
+            "Vaut moins qu'un geste spontané",
+            "En dit plus long : l'effort signe le geste",
+            "Sonne forcément faux",
+            "Doit rester secret"
+          ],
+          "bonneReponse": 1,
+          "feedback": "l'effort signe, et bonne nouvelle pour cette semaine : les gestes qui t'attendent ici sont les plus petits du programme. Des réponses de 10 secondes."
+        },
+        {
+          "id": "LAM.5.S1.R2",
+          "type": "qcm",
+          "question": "Toujours au niveau 4 : un geste sans réaction visible le soir même :",
+          "options": [
+            "Est un geste raté",
+            "S'évalue dans les jours d'après, jamais à chaud",
+            "Doit être réclamé",
+            "Prouve un mauvais canal"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le différé protège tes essais. Et tu vas découvrir aujourd'hui que «p» aussi émet des signaux discrets... probablement bien plus que tu ne crois."
+        },
+        {
+          "id": "LAM.5.S1.R3",
+          "type": "qcm",
+          "question": "\"Tu as vu ce que j'ai fait ?\" après un geste, c'est :",
+          "options": [
+            "Une bonne vérification",
+            "Le geste transformé en facture : réclamé, il s'annule",
+            "Obligatoire",
+            "Sans effet"
+          ],
+          "bonneReponse": 1,
+          "feedback": "la caisse reste fermée, et la règle vaudra aussi cette semaine : on ne comptera les perches de personne. On apprend à les voir, pas à les facturer."
+        },
+        {
+          "id": "LAM.5.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Vérification de ta prédiction",
+          "rappelStockage": {
+            "exerciceId": "LAM.4.S5.PRED",
+            "etiquette": "Ta prédiction du niveau 4",
+            "repli": "Repense au pari que tu avais posé en fin de niveau 4 : au moins un de tes gestes dans la langue de «p» déclencherait une réaction visible d'ici le niveau 5."
+          },
+          "question": "Alors, cet intervalle : qu'ont donné tes gestes ?",
+          "options": [
+            "Au moins une réaction visible (un merci appuyé, un retour spontané, un sourire qui s'attarde)",
+            "Mes gestes ont semblé passer inaperçus sur le moment",
+            "Je n'ai pas trouvé l'occasion d'en faire"
+          ],
+          "feedbacksParOption": [
+            "réussite, et ce n'est que le début : ce niveau va démultiplier ta vision. Tu vas apprendre à voir des dizaines de réactions et d'invitations qui passaient sous ton radar, dans les 2 sens.",
+            "le différé et les retours en sourdine sont exactement le sujet de la semaine : les réponses discrètes existent, il te manquait les lunettes. Les voici, et elles servent aussi à voir ce que «p» t'envoie.",
+            "ce niveau tombe à pic : les tentatives de connexion de «p» sont des occasions offertes, prêtes à l'emploi. Plus besoin de créer le moment : il suffit d'apprendre à le voir, et à le saisir en 10 secondes."
+          ],
+          "stocke": true
+        }
+      ],
+      "fiche": {
+        "titre": "les perches invisibles",
+        "resume": "Une tentative de connexion, c'est **une perche tendue** : un micro-signal qui demande, sans le dire, un instant d'attention partagée. \"Regarde ce chien en bas\", un soupir appuyé, \"écoute ça, 2 secondes\", \"tu dors ?\" : **le contenu est banal, la fonction ne l'est jamais**. Le vrai message tient en une question : \"es-tu là, avec moi, maintenant ?\" Différence capitale avec le niveau 3 : là-bas, tu lisais des **indices** (des traces, qui se notent) ; ici, tu reçois des **invitations** (des balles lancées, qui se répondent, et vite). Et le contre-intuitif d'ouverture : on ne rate pas ces perches par manque d'amour. On les rate parce qu'**elles ne ressemblent pas à des demandes d'amour**. Le programme : les voir (sessions 1 et 2), y répondre (session 3), les rattraper quand la vie s'en mêle (session 4), comprendre pourquoi elles pèsent si lourd (session 5). (Si tu as suivi la dimension Attachement et sécurité, une promesse t'attendait ici : la voici tenue.)",
+        "contenu": "Promesse tenue : Tu parles tes premiers mots dans la langue de «p», il est temps d'entendre les siens. Au niveau 5, tu apprends à repérer les tentatives de connexion : ces micro-signaux que «p» envoie plusieurs fois par jour sans les nommer, faciles à rater, et qui pèsent lourd dans la température d'un couple.\n\nPourquoi \"perche\" plutôt que \"demande\" ? Parce qu'une demande s'adresse, quand une perche se tend, prête à être retirée sans drame si personne ne la saisit. C'est toute sa discrétion, et toute sa fragilité. Ces signaux partent plusieurs fois par jour dans la plupart des couples, en période douce comme en période grise : le matériau du niveau est déjà chez toi, aujourd'hui même.\n\nUn mot de continuité : certaines petites phrases que tu as appris à lire au niveau 3 sont aussi des perches à saisir. Même matière, nouveau métier : hier tu notais, aujourd'hui tu réponds. Et la jonction avec ton entraînement du niveau 4 viendra d'elle-même : une perche saisie est le geste minuscule le plus facile du monde, l'occasion est fournie, la langue aussi.\n\nDernière balise avant de partir en guet : voir les perches n'est pas se surveiller. On cherche une tendance, jamais un procès-verbal, et cette semaine commence par compter sans rien corriger."
+      },
+      "exercices": [
+        {
+          "id": "LAM.5.S1.E1",
+          "type": "vrai_faux",
+          "affirmation": "Une tentative de connexion se présente toujours comme une demande explicite d'attention.",
+          "bonneReponse": false,
+          "feedback": "presque jamais, et c'est le cœur du problème : elle arrive en habits de banalité. Le radar ne se règle pas sur \"demande d'amour\", il se règle sur \"petite invitation ordinaire\", et il en trouve partout."
+        },
+        {
+          "id": "LAM.5.S1.E2",
+          "type": "qcm",
+          "question": "La différence entre le travail du niveau 3 et celui de ce niveau :",
+          "options": [
+            "Aucune, c'est de l'observation dans les 2 cas",
+            "Au niveau 3, tu lisais des indices, qui se notent ; ici, tu reçois des invitations, qui se répondent, et vite",
+            "Ce niveau demande moins d'attention",
+            "Le niveau 3 était plus important"
+          ],
+          "bonneReponse": 1,
+          "feedback": "l'indice tolère le différé, l'invitation vit dans l'instant : une perche non saisie retombe. Bonne nouvelle : la réponse attendue tient en 10 secondes, tu vas le voir en session 3."
+        },
+        {
+          "id": "LAM.5.S1.E3",
+          "type": "qcm",
+          "contexte": "Tu lis, ⟨plongée|plongé⟩ dans ton chapitre. «p», à la fenêtre : \"Oh, regarde ce chien en bas !\"",
+          "question": "Qu'est-ce qui vient d'être demandé, vraiment ?",
+          "options": [
+            "Ton avis d'expert sur les chiens",
+            "Rien : c'est du bruit de fond",
+            "Un instant d'attention partagée : le chien est le prétexte, la question réelle est \"es-tu là, avec moi ?\"",
+            "Que tu descendes voir le chien"
+          ],
+          "bonneReponse": 2,
+          "feedback": "le sujet n'est jamais le chien. Et voilà pourquoi ces signaux se ratent si facilement : on répond à la question posée (un chien, bof) au lieu de la question réelle (moi, maintenant). Ton radar vient de changer de fréquence."
+        },
+        {
+          "id": "LAM.5.S1.E4",
+          "type": "tri",
+          "consigne": "Classe chaque phrase de «p» : tentative de connexion ou logistique pure.",
+          "categories": ["Tentative de connexion", "Logistique pure"],
+          "items": [
+            { "texte": "\"Oh, regarde ce chien en bas !\"", "categorie": 0 },
+            { "texte": "\"Le rendez-vous de la banque est confirmé pour mardi.\"", "categorie": 1 },
+            { "texte": "\"Écoute cette chanson, ça m'a rappelé notre trajet vers la mer.\"", "categorie": 0 },
+            { "texte": "\"Tu as pris le courrier ?\"", "categorie": 1 },
+            { "texte": "Un long soupir en s'asseyant dans le canapé.", "categorie": 0 },
+            { "texte": "\"Il reste du lait ?\"", "categorie": 1 }
+          ],
+          "feedback": "le test tient en une question : \"qu'est-ce que ça demande, là, maintenant ?\" Les tentatives demandent un instant de toi ; la logistique demande une information. Et répondre gentiment à la logistique reste gratuit : personne n'a jamais perdu au change."
+        },
+        {
+          "id": "LAM.5.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Honnêtement, avant tout entraînement : parmi les perches que «p» tend chaque jour, combien crois-tu en voir passer ?",
+          "options": [
+            "Presque toutes : je crois avoir l'œil",
+            "J'en rate sûrement quelques-unes",
+            "J'en rate probablement beaucoup",
+            "Aucune idée : je découvre que ça existe"
+          ],
+          "feedbackCommun": "enregistré, et toutes les réponses ouvrent le même chemin : cette semaine, on compte avant de corriger. La session 5 te reposera exactement la même question, après 4 jours de guet : la comparaison des 2 réponses sera ton vrai résultat.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "LAM.5.F1",
+        "texte": "Une tentative de connexion est une perche tendue : contenu banal, fonction vitale. La vraie question derrière \"regarde ce chien\" : es-tu là, avec moi, maintenant ? On les rate parce qu'elles ne ressemblent pas à des demandes d'amour."
+      },
+      "action": {
+        "declencheur": "dès la fin de cette session, et jusqu'à ce soir.",
+        "action": "repère 1 perche de «p», une seule, sans rien changer à ta réponse : aujourd'hui on compte, on ne corrige pas encore.",
+        "variante": "rien à annoncer pour l'instant : le guet silencieux est le protocole du niveau, et la transparence habituelle vaut si «p» pose la question (\"j'apprends à mieux capter tes petits signaux\").",
+        "varianteBis": "à distance, les perches passent par messages : relis les échanges du jour et cherche l'invitation cachée sous une banalité.",
+        "varianteBisLabel": "Variante solo"
+      },
+      "aDemain": "demain, la garde-robe complète : les 5 costumes préférés des tentatives, et pourquoi les plus importantes sont précisément les mieux déguisées."
+    },
+    {
+      "numero": 2,
+      "titre": "l'art du déguisement",
+      "rappels": [
+        {
+          "id": "LAM.5.S2.R1",
+          "type": "qcm",
+          "question": "La différence entre un indice (niveau 3) et une invitation (ce niveau) :",
+          "options": [
+            "Aucune",
+            "L'indice se note et tolère le différé ; l'invitation se répond, et vite, sinon elle retombe",
+            "L'invitation est moins importante",
+            "L'indice demande une réponse immédiate"
+          ],
+          "bonneReponse": 1,
+          "feedback": "même matière parfois, nouveau métier toujours. Aujourd'hui : apprendre à reconnaître l'invitation sous ses déguisements, car elle en porte toujours un."
+        },
+        {
+          "id": "LAM.5.S2.R2",
+          "type": "qcm",
+          "question": "\"Regarde ce chien en bas !\" demande en réalité :",
+          "options": [
+            "Un avis sur le chien",
+            "Un instant d'attention partagée : es-tu là, avec moi, maintenant ?",
+            "Une promenade",
+            "Rien du tout"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le sujet n'est jamais le chien. Et tu vas voir aujourd'hui que plus le sujet réel compte, plus le prétexte a l'air insignifiant."
+        }
+      ],
+      "fiche": {
+        "titre": "l'art du déguisement",
+        "resume": "Pourquoi tant de discrétion ? Parce qu'une perche est un **test à faible risque** : essuyer un silence sur \"regarde ce chien\" fait moins mal qu'essuyer un silence sur \"j'ai besoin de toi\". D'où la loi du déguisement : **plus une tentative compte, plus elle se déguise**. On miniaturise ses demandes importantes pour pouvoir survivre à leur échec. Les 5 costumes les plus courants : **la banalité** (\"il paraît qu'il va neiger jeudi\"), **le partage** (\"écoute ça\", la photo envoyée en pleine journée), **l'humeur exposée** (le long soupir, le \"pfff\" en fermant l'ordinateur), **la question anodine** (\"tu fais quoi, là ?\" depuis le couloir), **le geste silencieux** (s'asseoir tout près, tendre une cuillère à goûter). Et où guetter en priorité ? Tu le sais déjà : **une perche part le plus souvent dans la langue de son émetteur**. La langue observée au niveau 3 te dit dans quel rayon regarder.",
+        "contenu": "Le décodeur tient en une question, toujours la même : \"**qu'est-ce que ça demande, là, maintenant ?**\", et non \"qu'est-ce que ça dit ?\". Le contenu peut mentir par banalité ; la demande, elle, se sent dès qu'on la cherche.\n\nDeux précautions de terrain. D'abord, gare au sur-décodage : tout n'est pas une perche, la logistique existe, et \"le rendez-vous est confirmé\" demande une information, rien d'autre. L'erreur dans le sens généreux ne coûte rien : répondre chaleureusement à une simple info n'a jamais abîmé personne. Ensuite, la frontière : les grandes bonnes nouvelles de «p» (le poste obtenu, le projet accepté) relèvent d'un autre art, celui d'y répondre en grand, qui appartient à la dimension Confiance et soutien. Ici, on travaille les micro-signaux du quotidien.\n\nLes perches à distance existent aussi : la photo de midi, la blague envoyée entre 2 réunions suivent les mêmes règles, en différé court. Et les perches en public (\"tu te souviens du serveur qui imitait les accents ?\", lancé devant des amis) offrent un bonus : y répondre est un se-tourner-vers devant témoins, doublement nourrissant."
+      },
+      "exercices": [
+        {
+          "id": "LAM.5.S2.E1",
+          "type": "association",
+          "consigne": "Associe chaque costume à son exemple.",
+          "gauche": [
+            "La banalité",
+            "Le partage",
+            "L'humeur exposée",
+            "La question anodine",
+            "Le geste silencieux"
+          ],
+          "droite": [
+            "\"Il paraît qu'il va neiger jeudi.\"",
+            "La blague envoyée par message en pleine journée",
+            "Le long soupir en s'asseyant dans le canapé",
+            "\"Tu fais quoi, là ?\" depuis le couloir",
+            "«p» vient s'asseoir sur l'accoudoir de ton fauteuil pendant que tu lis"
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3], [4, 4]],
+          "feedback": "5 costumes, 1 seule fonction : vérifier que tu es là. À partir de maintenant, chacun de ces habits doit allumer une petite lampe : quelque chose vient d'être tendu."
+        },
+        {
+          "id": "LAM.5.S2.E2",
+          "type": "qcm",
+          "contexte": "Pendant que tu mets la table, «p» tend une cuillère de la sauce en cours : \"Goûte.\"",
+          "question": "Le décodage le plus fin ?",
+          "options": [
+            "«p» doute de sa sauce, rien de plus",
+            "Une perche en costume de geste silencieux : une invitation à un micro-moment partagé, ET un avis demandé sur la sauce : les 2 coexistent",
+            "Une corvée de dégustation",
+            "Un test culinaire piège"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le déguisement parfait a toujours un prétexte réel : la sauce existe, l'invitation aussi. Saisir les 2 tient en 5 secondes : goûter, commenter, sourire. Le prétexte est servi, la connexion avec."
+        },
+        {
+          "id": "LAM.5.S2.E3",
+          "type": "vrai_faux",
+          "affirmation": "Plus une tentative compte pour «p», plus elle a de chances d'arriver déguisée en banalité.",
+          "bonneReponse": true,
+          "feedback": "la miniaturisation est une protection : un silence sur \"regarde ce chien\" se survit, un silence sur \"j'ai besoin de toi\" beaucoup moins. La discrétion d'une perche ne mesure jamais son importance : souvent, c'est l'inverse."
+        },
+        {
+          "id": "LAM.5.S2.E4",
+          "type": "qcm_multi",
+          "question": "Parmi ces phrases de «p», coche les probables perches.",
+          "options": [
+            "\"Le rendez-vous de la banque est confirmé pour mardi.\"",
+            "\"Tu te souviens du serveur qui imitait les accents ?\"",
+            "\"Il reste du lait ?\"",
+            "\"Écoute ça, 2 secondes.\"",
+            "Un \"pfff\" appuyé en fermant l'ordinateur."
+          ],
+          "bonnesReponses": [1, 3, 4],
+          "feedback": "la b invite un souvenir à 2, la d un partage, la e une présence. Les 2 autres demandent une information, rien de plus. Le décodeur, toujours : \"qu'est-ce que ça demande, là, maintenant ?\""
+        },
+        {
+          "id": "LAM.5.S2.E5",
+          "type": "qcm",
+          "question": "Où guetter les perches de «p» en priorité ?",
+          "options": [
+            "Partout, au hasard",
+            "Dans la langue observée de «p» : une perche part le plus souvent dans la langue de son émetteur",
+            "Uniquement le soir",
+            "Dans les grandes occasions"
+          ],
+          "bonneReponse": 1,
+          "feedback": "ton niveau 3 sert encore : si la langue de «p» ressort côté moments, guette les \"viens voir\" et les récits du soir ; côté toucher, les rapprochements silencieux ; côté paroles, les \"tu en penses quoi ?\". Le radar se règle sur sa fréquence."
+        }
+      ],
+      "memo": {
+        "id": "LAM.5.F2",
+        "texte": "Plus une tentative compte, plus elle se déguise : la perche est un test à faible risque. Cinq costumes : la banalité, le partage, l'humeur, la question anodine, le geste silencieux. Guette d'abord dans la langue de «p»."
+      },
+      "action": {
+        "declencheur": "la prochaine banalité de «p» (une météo, une photo, un soupir).",
+        "action": "passe-la au décodeur (\"qu'est-ce que ça demande, là, maintenant ?\") et note son costume : banalité, partage, humeur, question, geste.",
+        "variante": "tends toi-même une perche minuscule aujourd'hui, et observe ce que ça fait d'être à l'émission : la fragilité du perchiste s'apprend en perchant.",
+        "varianteBis": "liste de mémoire 3 perches types de «p» et leur costume préféré : chaque personne a sa garde-robe.",
+        "varianteBisLabel": "Variante solo"
+      },
+      "aDemain": "demain, le cœur du niveau : les 3 réponses possibles à une perche, celle qui nourrit, celle qui blesse... et celle qui use en silence sans que personne ne décide rien."
+    },
+    {
+      "numero": 3,
+      "titre": "les 3 réponses",
+      "rappels": [
+        {
+          "id": "LAM.5.S3.R1",
+          "type": "qcm",
+          "question": "Pourquoi les tentatives importantes arrivent-elles déguisées en banalités ?",
+          "options": [
+            "Par paresse",
+            "Parce que la perche est un test à faible risque : on miniaturise pour survivre à un éventuel silence",
+            "Par manque de vocabulaire",
+            "Pour piéger l'autre"
+          ],
+          "bonneReponse": 1,
+          "feedback": "la discrétion protège le perchiste. Maintenant que tu vois les perches, la vraie question du niveau : qu'est-ce que tu en fais ? Trois réponses possibles, pas une de plus."
+        },
+        {
+          "id": "LAM.5.S3.R2",
+          "type": "qcm",
+          "question": "Une perche part le plus souvent :",
+          "options": [
+            "Dans la langue de celui ou celle qui la reçoit",
+            "Dans la langue de son émetteur : la langue de «p» te dit où guetter",
+            "Dans une langue neutre",
+            "Au hasard des canaux"
+          ],
+          "bonneReponse": 1,
+          "feedback": "ton radar est réglé sur la bonne fréquence. Place à la réception : ce que ta réponse fabrique, en 10 secondes, dans un sens ou dans l'autre."
+        }
+      ],
+      "fiche": {
+        "titre": "les 3 réponses",
+        "resume": "Chaque perche reçoit toujours l'une de 3 réponses. **Se tourner vers** : tu réponds au signal, même brièvement : lever les yeux, un mot, un \"montre ?\". **Se détourner** : tu ne réponds pas : ⟨happée|happé⟩ par l'écran, la tête ailleurs, le plus souvent sans le vouloir. **Se retourner contre** : tu réponds par l'agacement : \"quoi, encore ?\". La recherche qui a suivi des couples pendant des années est formelle : c'est la fréquence du **se tourner vers** qui distingue les couples qui tiennent. Le contre-intuitif du jour : **le plus corrosif n'est pas l'agacement, c'est l'ignorance**. Se retourner contre blesse, mais dit au moins \"je t'ai entendu\" ; se détourner, répété, finit par dire \"tu n'existes pas\", sans que personne n'ait rien décidé. La bonne nouvelle est à la même échelle : **l'existence de ta réponse compte plus que sa qualité**. Dix secondes suffisent. Et pour les perches verbales, la réponse la plus simple du monde : **renvoyer en une phrase ce que tu as entendu** (\"en pleine démo, sérieux ?\"). Si tu as exploré la dimension Communication et écoute, tu reconnais la reformulation : ici en format express, elle prouve que la balle est attrapée.",
+        "contenu": "Le se-tourner-vers minimal est parfaitement légitime : tu n'es pas ⟨obligée|obligé⟩ d'adorer le chien. \"Haha, il a une bonne tête\" suffit : une perche demande une présence, pas une passion. C'est même la clé qui rend le niveau tenable : personne ne peut s'enthousiasmer 20 fois par jour, tout le monde peut se tourner 10 secondes.\n\nL'agacement arrive, à tout le monde, surtout ⟨fatiguée|fatigué⟩. Un se-retourner-contre isolé se répare d'une phrase : \"pardon, j'étais à cran : montre-moi ?\". Et la frontière est nette : si l'agacement est devenu le régime ordinaire de vos échanges, ce n'est plus une affaire de perches, c'est le terrain de la dimension Gestion des conflits.\n\nPourquoi le détournement est-il invisible pour qui le commet ? Parce qu'on ne sent pas qu'on ignore : on était juste occupé. C'est tout l'objet de l'exercice de la semaine : rendre visible l'invisible, sans se juger. Et la reformulation express reste ton outil le plus rentable : une phrase, pas un compte rendu ; elle prouve la réception, elle n'ouvre pas de dossier."
+      },
+      "exercices": [
+        {
+          "id": "LAM.5.S3.E1",
+          "type": "qcm",
+          "question": "Les 3 réponses possibles à une perche :",
+          "options": [
+            "Oui, non, peut-être",
+            "Se tourner vers, se détourner, se retourner contre",
+            "Répondre, ignorer, punir",
+            "Accepter, refuser, négocier"
+          ],
+          "bonneReponse": 1,
+          "feedback": "3 directions, et une seule nourrit. Retiens surtout la deuxième : c'est celle qu'on prend sans la choisir, et c'est elle qu'on va apprendre à repérer chez soi."
+        },
+        {
+          "id": "LAM.5.S3.E2",
+          "type": "qcm_multi",
+          "question": "Coche ce qui compte comme se tourner vers.",
+          "options": [
+            "Lever les yeux et lancer \"montre ?\", même ⟨distraite|distrait⟩",
+            "Continuer à scroller sans un mot",
+            "\"Haha, il a une bonne tête, ce chien\", sans lâcher longtemps ton livre",
+            "\"Quoi, encore ?\"",
+            "Un simple \"mmh ?\" accompagné d'un vrai regard"
+          ],
+          "bonnesReponses": [0, 2, 4],
+          "feedback": "la barre est volontairement basse, et c'est scientifique : l'existence de la réponse compte plus que sa qualité. Un \"mmh ?\" avec un regard attrape la balle ; le silence la laisse tomber, aussi gentil que soit le silencieux."
+        },
+        {
+          "id": "LAM.5.S3.E3",
+          "type": "qcm",
+          "contexte": "«p» rentre, encore en manteau, et lance : \"Le nouveau logiciel a encore planté, en pleine démonstration, devant le client.\"",
+          "question": "Ta meilleure première réponse ?",
+          "options": [
+            "\"Il fallait faire une sauvegarde avant\"",
+            "\"Mmh\", sans lever les yeux de ton écran",
+            "\"En pleine démo, devant le client ? Sérieux ?\"",
+            "\"Moi aussi, ma journée était compliquée\""
+          ],
+          "bonneReponse": 2,
+          "feedback": "une phrase qui renvoie ce que tu as entendu fait 3 choses : elle prouve la réception, elle invite la suite, elle ne juge rien. C'est la reformulation express, 10 secondes. Et si le doute persiste ensuite entre écouter et aider, tu connais depuis le niveau 3 la question qui tranche."
+        },
+        {
+          "id": "LAM.5.S3.E4",
+          "type": "vrai_faux",
+          "affirmation": "Se détourner (ignorer sans le vouloir) abîme moins que se retourner contre (répondre agacé).",
+          "bonneReponse": false,
+          "feedback": "l'agacement blesse mais prouve la réception ; l'ignorance répétée efface. Personne ne choisit de se détourner, et c'est exactement ce qui le rend sournois : il se produit tout seul, écran en main."
+        },
+        {
+          "id": "LAM.5.S3.E5",
+          "type": "auto_positionnement",
+          "question": "Honnêtement, ces derniers temps, ta réponse la plus fréquente aux perches de «p» :",
+          "options": [
+            "Je me tourne vers, la plupart du temps",
+            "Je me détourne souvent sans le vouloir : écran, tête ailleurs",
+            "Il m'arrive de me retourner contre, quand je suis à cran",
+            "Ça dépend tellement des jours que je ne sais pas"
+          ],
+          "feedbackCommun": "enregistré, sans procès : ce niveau travaille une tendance, pas un casier. La session 4 équipe précisément les jours difficiles (l'absorption, la fatigue), et la session 5 croisera cette réponse avec ton estimation d'ouverture : le portrait sera complet.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "LAM.5.F3",
+        "texte": "Trois réponses possibles : se tourner vers, se détourner, se retourner contre. Le plus corrosif est l'ignorance, pas l'agacement, et l'existence de ta réponse compte plus que sa qualité : 10 secondes suffisent."
+      },
+      "action": {
+        "declencheur": "la prochaine perche verbale de «p».",
+        "action": "tourne-toi vers en 10 secondes : lève les yeux et renvoie une phrase de ce que tu as entendu. La reformulation express, rien de plus.",
+        "variante": "c'est déjà une action à deux, par construction.",
+        "varianteBis": "entraîne le geste sur le prochain message reçu : commence ta réponse en reformulant ce que «p» vient d'envoyer, avant tout le reste.",
+        "varianteBisLabel": "Variante solo"
+      },
+      "aDemain": "demain, les jours réels : l'écran, la fatigue, la charge mentale... et les 2 outils qui sauvent les perches quand tu ne peux vraiment pas répondre tout de suite."
+    },
+    {
+      "numero": 4,
+      "titre": "rattraper les balles",
+      "rappels": [
+        {
+          "id": "LAM.5.S4.R1",
+          "type": "qcm",
+          "question": "Les 3 réponses possibles à une perche, et celle qui use en silence :",
+          "options": [
+            "Se tourner vers",
+            "Se détourner : invisible pour qui le commet, corrosive à la longue",
+            "Se retourner contre",
+            "Aucune n'use"
+          ],
+          "bonneReponse": 1,
+          "feedback": "personne ne décide de se détourner, ça se produit tout seul. Aujourd'hui : les 2 outils qui empêchent la vie réelle de transformer ton attention en silence."
+        },
+        {
+          "id": "LAM.5.S4.R2",
+          "type": "qcm",
+          "question": "Face à une perche, ce qui compte le plus :",
+          "options": [
+            "La qualité littéraire de ta réponse",
+            "L'existence de ta réponse : 10 secondes suffisent",
+            "L'enthousiasme obligatoire",
+            "La longueur de l'échange"
+          ],
+          "bonneReponse": 1,
+          "feedback": "la barre est basse, exprès : tout le monde peut se tourner 10 secondes. Et quand même ces 10 secondes manquent ? C'est le programme du jour."
+        }
+      ],
+      "fiche": {
+        "titre": "rattraper les balles",
+        "resume": "Le vrai adversaire n'est pas la mauvaise volonté : c'est **l'absorption**. L'écran, la charge mentale, la fatigue. Deux outils pour les jours réels. 1. **Le \"pas maintenant\" honnête** : quand tu ne peux vraiment pas, dis-le, avec un retour daté : \"2 minutes, je finis ça et tu me montres.\" Contre-intuitif : ce \"pas maintenant\" explicite est un **se-tourner-vers différé** : il attrape la perche et promet la suite. Le silence, lui, reste un se-détourner, même involontaire. 2. **Le rattrapage** : une perche tombée se ramasse : \"tu voulais me montrer quoi, tout à l'heure ?\" Et parfois, le rattrapage touche plus que la réponse immédiate : il dit, mieux que tout, que même dans le tourbillon, «p» ne quitte pas tes pensées. Garde-fou de la semaine : **on ne compte pas les points**, ni les tiens ni ceux de «p». La caisse reste fermée, la tendance suffit.",
+        "contenu": "Le piège numéro 1 a un écran dans la main : la plupart des détournements se produisent téléphone levé. Pas de moralisation ici, un simple réglage : quand une perche arrive, écran retourné 10 secondes. La perche d'abord, la notification survivra.\n\nTes propres perches, ensuite : tu en tends aussi, tous les jours. Les reconnaître chez toi affine ton radar chez «p». Et si les tiennes tombent souvent, le vocabulaire du niveau te permet de le dire sans procès : une information, jamais une exigence, tu connais la musique depuis le niveau 2.\n\nLe rattrapage a une fenêtre : le jour même ou le lendemain. Au-delà, ramasse la suivante plutôt que d'exhumer l'ancienne : les perches sont des denrées fraîches. Et si le tableau d'ensemble t'inquiète (des perches rares côté «p», les tiennes qui tombent systématiquement), la tendance mérite des mots posés : la dimension Communication et écoute est le bon terrain pour cette conversation-là."
+      },
+      "exercices": [
+        {
+          "id": "LAM.5.S4.E1",
+          "type": "qcm",
+          "contexte": "Tu es en pleine déclaration d'impôts en ligne, concentration maximale. «p» arrive : \"Viens voir, 2 secondes, c'est drôle.\" Tu ne peux vraiment pas lâcher.",
+          "question": "La meilleure réponse ?",
+          "options": [
+            "Ne rien dire, finir ta page d'abord",
+            "\"Là, tu vois bien que je suis occupé...\" avec un soupir",
+            "\"2 minutes, je finis cette page et j'arrive, garde-le-moi !\"",
+            "Y aller en pestant intérieurement"
+          ],
+          "bonneReponse": 2,
+          "feedback": "la perche est attrapée, la suite est datée, ta concentration est protégée : tout le monde gagne. Une seule condition rend l'outil crédible : honorer le retour. Un \"pas maintenant\" jamais suivi redevient un silence."
+        },
+        {
+          "id": "LAM.5.S4.E2",
+          "type": "vrai_faux",
+          "affirmation": "Dire clairement 'pas maintenant, je te retrouve dans 2 minutes' est une forme de se-tourner-vers.",
+          "bonneReponse": true,
+          "feedback": "c'est un se-tourner-vers différé : le signal est reçu, la suite est promise. La différence avec le silence est totale : l'un attrape la balle en la posant, l'autre la laisse rouler sous le meuble."
+        },
+        {
+          "id": "LAM.5.S4.E3",
+          "type": "remise_en_ordre",
+          "consigne": "Remets le protocole du rattrapage dans l'ordre.",
+          "items": [
+            "La balle est rattrapée, souvent avec un bonus : «p» découvre que la perche n'avait pas disparu",
+            "Une perche t'échappe sur le moment : absorption, fatigue, mauvais timing",
+            "Tu t'en aperçois après coup, dans la journée ou le lendemain",
+            "Tu reviens vers «p» : \"tu voulais me montrer quoi, tout à l'heure ?\""
+          ],
+          "ordreCorrect": [1, 2, 3, 0],
+          "feedback": "4 temps, et le troisième fait tout : revenir. La plupart des gens croient qu'une perche ratée est perdue ; elle est juste tombée, et se ramasser fait partie du jeu."
+        },
+        {
+          "id": "LAM.5.S4.E4",
+          "type": "qcm",
+          "question": "Pourquoi le rattrapage touche-t-il parfois plus que la réponse immédiate ?",
+          "options": [
+            "Parce qu'il est plus rare",
+            "Parce qu'il prouve que même dans le tourbillon, «p» ne quitte pas tes pensées : l'attention a survécu à l'absorption",
+            "Parce qu'il coûte plus cher",
+            "Il ne touche jamais plus"
+          ],
+          "bonneReponse": 1,
+          "feedback": "la réponse immédiate dit \"je suis là\" ; le rattrapage dit \"tu restes dans ma tête même quand je n'y suis pas\". Pour beaucoup de personnes, le second message est le plus précieux des 2."
+        },
+        {
+          "id": "LAM.5.S4.E5",
+          "type": "qcm_multi",
+          "question": "Coche ce qui protège tes perches (et celles de «p») dans une semaine chargée.",
+          "options": [
+            "L'écran retourné 10 secondes quand une perche arrive",
+            "Le \"pas maintenant\" honnête, avec un retour daté... et honoré",
+            "Le rattrapage du soir : \"tu voulais me montrer quoi ?\"",
+            "Un tableau de score des perches saisies et ratées, tenu à jour",
+            "Reconnaître tes propres perches pour affiner ton radar"
+          ],
+          "bonnesReponses": [0, 1, 2, 4],
+          "feedback": "la d ouvre la caisse, et la caisse tue le jeu : on cherche une tendance, jamais une comptabilité. Les 4 autres tiennent dans n'importe quelle semaine réelle, même la pire."
+        }
+      ],
+      "memo": {
+        "id": "LAM.5.F4",
+        "texte": "Le \"pas maintenant\" honnête avec retour daté est un se-tourner-vers différé ; le silence reste un détournement. Une perche tombée se ramasse le jour même ou le lendemain, et la caisse reste fermée."
+      },
+      "action": {
+        "declencheur": "le prochain moment où une perche arrive alors que tu ne peux vraiment pas répondre.",
+        "action": "remplace le silence par le \"pas maintenant\" honnête avec retour daté... et honore le retour. C'est le retour qui fait l'outil.",
+        "variante": "si une perche est tombée aujourd'hui, ramasse-la ce soir : \"tu voulais me montrer quoi, tout à l'heure ?\" Regarde ce que ça ouvre.",
+        "varianteBis": "repère dans ta journée le moment où TU as tendu une perche, et ce qu'elle est devenue : l'émission éclaire la réception.",
+        "varianteBisLabel": "Variante solo"
+      },
+      "aDemain": "demain, la vue d'ensemble : pourquoi ces micro-échanges pèsent plus lourd que les grandes soirées, ton verdict de la semaine, et la jonction avec ton entraînement du niveau 4."
+    },
+    {
+      "numero": 5,
+      "titre": "la température du couple",
+      "rappels": [
+        {
+          "id": "LAM.5.S5.R1",
+          "type": "qcm",
+          "question": "Le \"pas maintenant\" honnête compte comme se-tourner-vers à une condition :",
+          "options": [
+            "Le dire très fort",
+            "Dater le retour... et l'honorer",
+            "S'excuser longuement",
+            "Le réserver aux grandes occasions"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le retour honoré fait l'outil, et le rattrapage ramasse le reste. Dernier jour : comprendre pourquoi tout ce minuscule pèse si lourd, et poser ton verdict."
+        },
+        {
+          "id": "LAM.5.S5.R2",
+          "type": "vrai_faux",
+          "affirmation": "Plus une tentative compte pour «p», plus elle arrive déguisée en banalité.",
+          "bonneReponse": true,
+          "feedback": "rappel semé en session 2, volontairement à distance : la miniaturisation protège le perchiste. Si cette loi t'est restée, plus aucune banalité de «p» ne te semblera banale."
+        }
+      ],
+      "fiche": {
+        "titre": "la température du couple",
+        "resume": "Pourquoi tant d'importance pour si peu de chose ? Parce que la connexion d'un couple ne se joue pas d'abord dans les grandes conversations ni les grands moments : elle se joue **dans les interstices**. Ces dizaines de micro-échanges où chacun vérifie, sans le dire, que l'autre est là. Chaque se-tourner-vers est un **dépôt minuscule** ; chaque détournement, un petit retrait. Un par un, insignifiants ; accumulés, ils font la **température** que tu sens en rentrant le soir. D'où le contre-intuitif final : **les grands gestes comptent moins que la poussière des petits**. Une semaine de perches saisies pèse plus lourd qu'une soirée exceptionnelle par trimestre. Et la boucle se referme avec ton entraînement : répondre à une perche, **c'est parler la langue de «p» en format minuscule**. L'occasion est offerte, la langue est fournie : le niveau 4 et le niveau 5 viennent de se rejoindre.",
+        "contenu": "La relecture du soir, ton entraînement de la semaine qui vient : repasser sa journée en cherchant les perches après coup entraîne l'œil pour le direct. Deux minutes suffisent : 3 perches retrouvées, souvent 1 à rattraper le lendemain. L'œil s'aiguise en différé avant de s'aiguiser en direct, c'est l'ordre normal.\n\nCe que tu stockes aujourd'hui : la tentative signature de «p» (son costume préféré) et ta réponse la plus naturelle. Ton profil s'enrichit côté micro-échanges, et le niveau 6 s'en servira.\n\nEt si ta semaine a compté trop de détournements : aucune panique. La tendance se déplace vite, précisément parce que chaque unité est minuscule : 10 secondes à la fois, la température remonte. C'est exactement l'arithmétique que le niveau 6 va mettre à plat : ce qui remplit, ce qui vide, et l'équilibre que la recherche a mesuré chez les couples qui tiennent. Tes perches saisies y trouveront leur vraie place.\n\nPromesse pour le niveau 6 : Tu sais attraper les perches au vol, il est temps de t'occuper du réservoir. Au niveau 6, tu entres dans la comptabilité invisible du quotidien : ce qui remplit, ce qui vide, et la règle d'équilibre précise que la recherche a mesurée chez les couples qui tiennent."
+      },
+      "exercices": [
+        {
+          "id": "LAM.5.S5.E1",
+          "type": "qcm",
+          "question": "Où se joue principalement la connexion d'un couple ?",
+          "options": [
+            "Dans les grandes conversations de fond",
+            "Dans les interstices : les dizaines de micro-échanges du quotidien",
+            "Dans les vacances",
+            "Dans les grandes occasions réussies"
+          ],
+          "bonneReponse": 1,
+          "feedback": "les grandes conversations comptent, mais elles reposent sur un sol : la température faite de milliers de micro-échanges. Un couple qui se tourne l'un vers l'autre dans les interstices aborde même les grands sujets autrement."
+        },
+        {
+          "id": "LAM.5.S5.E2",
+          "type": "association",
+          "consigne": "La jonction des niveaux 4 et 5 : associe chaque perche de «p» au micro-geste qui la saisit dans sa langue.",
+          "gauche": [
+            "Le long soupir en s'asseyant dans le canapé",
+            "\"Regarde ce que j'ai trouvé au vide-grenier !\"",
+            "\"Viens voir, 2 secondes !\" depuis l'autre pièce",
+            "\"La bibliothèque ferme à 18h, je n'y arriverai jamais cette semaine\""
+          ],
+          "droite": [
+            "La main posée sur l'épaule, 5 secondes, sans un mot (toucher)",
+            "\"Belle prise ! Raconte, c'était où ?\" (paroles)",
+            "Y aller, vraiment, 2 minutes (moments)",
+            "\"Donne-moi le livre, j'y passe demain midi\" (services)"
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "chaque saisie parle une langue, et la perche fournit l'occasion : ton niveau 4 fournit le geste, ton niveau 5 fournit le moment. Les 2 entraînements n'en font désormais plus qu'un."
+        },
+        {
+          "id": "LAM.5.S5.E3",
+          "type": "vrai_faux",
+          "affirmation": "Un couple qui réussit ses grandes occasions peut se passer des micro-échanges du quotidien.",
+          "bonneReponse": false,
+          "feedback": "c'est l'inverse qui se vérifie : les grandes occasions tirent leur chaleur de la température de fond, et la température de fond se fabrique dans les interstices. La poussière des petits pèse plus lourd que l'éclat des grands."
+        },
+        {
+          "id": "LAM.5.S5.E4",
+          "type": "qcm",
+          "contexte": "Ce soir, tu relis ta journée : le \"il paraît qu'il va neiger jeudi\" du petit-déjeuner, la photo d'une devanture repeinte en bleu canard envoyée à midi, le fredonnement dans la cuisine à 19h.",
+          "question": "Combien de perches, et que faire de celles qui sont tombées ?",
+          "options": [
+            "Zéro perche : rien que du banal",
+            "Trois perches, toutes déguisées : celles qui sont tombées peuvent encore se rattraper demain (\"c'était où, cette devanture bleue ?\")",
+            "Une seule : la photo",
+            "Trois perches, mais trop tard pour toutes"
+          ],
+          "bonneReponse": 1,
+          "feedback": "la journée la plus banale est un terrain couvert de perches, et la relecture du soir les fait apparaître. Le rattrapage du lendemain reste ouvert : les perches d'hier font d'excellentes conversations d'aujourd'hui."
+        },
+        {
+          "id": "LAM.5.S5.E5",
+          "type": "auto_positionnement",
+          "rappelStockage": {
+            "exerciceId": "LAM.5.S1.E5",
+            "etiquette": "Ton estimation de réception (session 1)",
+            "repli": "Repense à ton estimation de départ : combien de perches de «p» croyais-tu voir passer, en session 1 ?"
+          },
+          "question": "Après ces jours de guet : ton estimation d'ouverture tient-elle encore ?",
+          "options": [
+            "Oui : je voyais déjà l'essentiel, et maintenant je réponds mieux",
+            "Non : j'en ratais bien plus que je ne croyais, et je commence à les voir",
+            "Surprise inverse : «p» tend moins de perches que je ne l'imaginais, ou en sourdine",
+            "Trop tôt : mon guet a été irrégulier cette semaine"
+          ],
+          "feedbacksParOption": [
+            "le meilleur des cas de départ : un radar déjà réglé, qui gagne maintenant en réponse ce qu'il avait en détection. Stocke la tentative signature de «p» : elle devient ton point de repère.",
+            "la découverte la plus courante et la plus rentable du niveau : l'invisible est devenu visible, et chaque perche vue est une occasion offerte. Stocke la tentative signature de «p» : ton radar a désormais sa fréquence favorite.",
+            "information précieuse et délicate : certaines personnes perchent en sourdine, d'autres ont rangé leurs perches après trop de silences. Dans les 2 cas, tes propres perches et tes se-tourner-vers rouvrent le jeu : les perches saisies ont tendance à en appeler d'autres. Le niveau 6 t'aidera à lire l'ensemble.",
+            "aucune sanction : le guet s'apprend, et la relecture du soir est faite pour les semaines irrégulières. Reprends 3 soirs de relecture, et reviens poser ton verdict : les perches, elles, ne partent pas."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "LAM.5.F5",
+        "texte": "La connexion se joue dans les interstices : chaque se-tourner-vers est un dépôt minuscule, et la poussière des petits pèse plus lourd que les grands gestes. Répondre à une perche, c'est parler la langue de «p» en format minuscule."
+      },
+      "action": {
+        "declencheur": "maintenant, en clôture de cette session.",
+        "action": "pose ta prédiction (donnée stockée) : \"Je prédis que d'ici le début du niveau 6, je rattraperai au moins 1 tentative de «p» que l'ancienne version de moi aurait laissée passer.\" a) Oui, au moins une, b) J'en verrai passer, mais trop tard pour les saisir en direct, c) Je n'en repérerai pas. Puis programme la relecture du soir pour 3 jours (2 minutes chacune).",
+        "variante": "raconte à «p» ta perche préférée de la semaine, celle que tu as failli rater, et ce qu'elle t'a appris. Sur le ton de la gratitude, jamais du rapport d'audit.",
+        "varianteBis": "la relecture écrite : 3 perches retrouvées aujourd'hui, 1 à rattraper demain, et le costume préféré de «p» noté en marge.",
+        "varianteBisLabel": "Variante solo",
+        "saisie": {
+          "id": "LAM.5.S5.PRED",
+          "etiquette": "Ta prédiction pour le niveau 6",
+          "placeholder": "Je prédis que d'ici le niveau 6, je rattraperai au moins 1 tentative de «p» que l'ancienne version de moi aurait laissée passer (oui au moins une / trop tard pour les saisir / je n'en repérerai pas)"
+        }
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "LAM.5.Q1",
+        "type": "qcm",
+        "question": "Une tentative de connexion, c'est :",
+        "options": [
+          "Une demande explicite d'attention",
+          "Une perche tendue : un micro-signal au contenu banal qui demande un instant d'attention partagée",
+          "Un reproche déguisé",
+          "Un test de compatibilité"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.5.Q2",
+        "type": "vrai_faux",
+        "affirmation": "Le contenu banal d'une tentative signifie qu'elle est sans importance.",
+        "bonneReponse": false
+      },
+      {
+        "id": "LAM.5.Q3",
+        "type": "qcm",
+        "question": "Pourquoi les tentatives importantes se déguisent-elles ?",
+        "options": [
+          "Par manque de vocabulaire",
+          "Parce que la perche est un test à faible risque : on miniaturise pour survivre à un éventuel silence",
+          "Par jeu",
+          "Pour compliquer la vie de l'autre"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.5.Q4",
+        "type": "qcm",
+        "question": "Les 3 réponses possibles à une perche :",
+        "options": [
+          "Accepter, refuser, reporter",
+          "Se tourner vers, se détourner, se retourner contre",
+          "Parler, se taire, partir",
+          "Rire, ignorer, répondre"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.5.Q5",
+        "type": "vrai_faux",
+        "affirmation": "Se retourner contre (répondre agacé) est plus corrosif à la longue que se détourner (ignorer sans le vouloir).",
+        "bonneReponse": false
+      },
+      {
+        "id": "LAM.5.Q6",
+        "type": "qcm",
+        "question": "Face à une perche, ce qui compte le plus :",
+        "options": [
+          "La qualité littéraire de la réponse",
+          "L'existence de la réponse : 10 secondes suffisent",
+          "L'enthousiasme spectaculaire",
+          "La longueur de l'échange"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.5.Q7",
+        "type": "qcm",
+        "contexte": "Concentration maximale sur un dossier, «p» lance : \"Viens voir, 2 secondes !\" Tu ne peux vraiment pas.",
+        "question": "La meilleure réponse :",
+        "options": [
+          "Le silence, le dossier d'abord",
+          "\"Tu vois bien que je suis occupé...\"",
+          "\"2 minutes, je finis et j'arrive, garde-le-moi !\", puis honorer le retour",
+          "Y aller en soupirant"
+        ],
+        "bonneReponse": 2
+      },
+      {
+        "id": "LAM.5.Q8",
+        "type": "qcm",
+        "question": "Lequel de ces comportements attrape vraiment la perche (un vrai se-tourner-vers) ?",
+        "options": [
+          "Le rattrapage du soir : \"tu voulais me montrer quoi, tout à l'heure ?\"",
+          "Le silence bienveillant, sans un mot ni un regard",
+          "\"Quoi, encore ?\"",
+          "Attendre que «p» insiste avant de réagir"
+        ],
+        "bonneReponse": 0
+      },
+      {
+        "id": "LAM.5.Q9",
+        "type": "qcm",
+        "question": "La bonne taille pour un premier geste dans une langue étrangère :",
+        "options": [
+          "Grand, pour marquer le coup",
+          "2 minutes maximum, à faible enjeu, renouvelable : presque trop petit pour compter",
+          "Un geste par heure",
+          "La taille n'a aucune importance"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.5.Q10",
+        "type": "vrai_faux",
+        "affirmation": "Quand tes gestes sincères ne touchent pas, le premier suspect est la quantité d'efforts.",
+        "bonneReponse": false
+      }
+    ],
+    "messageValidation": "Niveau 5 validé. Tu vois désormais ce que presque tout le monde traverse sans le voir : les perches déguisées en banalités, la loi qui les miniaturise, les 3 réponses possibles et celle qui use en silence, le \"pas maintenant\" qui attrape quand même, et le rattrapage qui dit \"tu restes dans mes pensées\". Ta tendance est identifiée, la tentative signature de «p» figure au profil, et tu sais maintenant où se fabrique la température d'un couple : dans les interstices. Tu sais attraper les perches au vol, il est temps de t'occuper du réservoir. Au niveau 6, tu entres dans la comptabilité invisible du quotidien : ce qui remplit, ce qui vide, et la règle d'équilibre précise que la recherche a mesurée chez les couples qui tiennent.",
+    "messageEchec": "Pas encore, et ce niveau change littéralement la fréquence de ton radar : quelques jours de plus sont un investissement, pas un retard. Reprends la session 2 (les déguisements) et la session 3 (les 3 réponses), qui portent l'essentiel du quiz, puis retente après 2 soirs de relecture : les perches de «p» continueront de partir, elles t'attendent."
+  },
+  "sources": [
+    "Gottman, J. (The Relationship Cure et recherche observationnelle) : les tentatives de connexion (bids), la triade se tourner vers, se détourner, se retourner contre, et le lien entre la fréquence du se-tourner-vers et le devenir des couples. Cœur du niveau, restitué qualitativement, sans reprise de chiffres dans le contenu.",
+    "Driver, J. et Gottman, J. (2004, Family Process) : l'étude des micro-échanges du quotidien, où les réponses aux tentatives dans les moments ordinaires prédisent la qualité des interactions, y compris en conflit. Fondement des sessions 3 et 5 (les interstices).",
+    "Reis, H. T. (réactivité perçue du partenaire) : se sentir vu, compris et pris en compte comme moteur central de la connexion ; l'existence de la réponse prime sur sa sophistication. Appui de la session 3 (l'existence bat la qualité).",
+    "McDaniel, B. T. et Coyne, S. M. (technoference) : l'intrusion des écrans dans les interactions de couple, associée à une moindre qualité relationnelle. Appui de la session 4 (le piège du téléphone), restitué sans chiffres.",
+    "Chapman, G. (The 5 Love Languages) : le lien tentative-langue (une perche part le plus souvent dans la langue de son émetteur) est une articulation propre au programme, cohérente avec le cadre des langages et celui des tentatives de connexion."
+  ],
+  "special": null
+}
