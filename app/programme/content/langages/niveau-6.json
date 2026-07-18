@@ -1,0 +1,748 @@
+{
+  "id": "LAM.6",
+  "dimension": "langages_amour",
+  "niveau": 6,
+  "titre": "le réservoir au quotidien",
+  "phase": "pratiquer",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "le compte commun invisible",
+      "rappels": [
+        {
+          "id": "LAM.6.S1.R1",
+          "type": "qcm",
+          "question": "D'après le niveau 5, plus une tentative de connexion compte, plus elle :",
+          "options": [
+            "Se dit clairement",
+            "Se déguise en banalité : la perche est un test à faible risque",
+            "Se fait rare",
+            "Arrive au mauvais moment"
+          ],
+          "bonneReponse": 1,
+          "feedback": "la loi du déguisement tient toujours. Cette semaine, tu vas découvrir ce que chaque perche saisie devient : un dépôt sur un compte que personne ne voit."
+        },
+        {
+          "id": "LAM.6.S1.R2",
+          "type": "qcm",
+          "question": "Face à une perche, ce qui compte le plus :",
+          "options": [
+            "La qualité littéraire de la réponse",
+            "L'existence de la réponse : se tourner vers, même 10 secondes",
+            "L'enthousiasme spectaculaire",
+            "La rapidité record"
+          ],
+          "bonneReponse": 1,
+          "feedback": "10 secondes suffisent, et tu vas voir aujourd'hui pourquoi ces 10 secondes pèsent bien plus que leur taille : elles alimentent la température de fond."
+        },
+        {
+          "id": "LAM.6.S1.R3",
+          "type": "qcm",
+          "question": "Quand tu ne peux vraiment pas répondre à une perche, le bon réflexe :",
+          "options": [
+            "Le silence, on verra plus tard",
+            "Le \"pas maintenant\" honnête avec retour daté et honoré, puis le rattrapage si elle est tombée",
+            "S'excuser pendant 5 minutes",
+            "Répondre à moitié en continuant autre chose"
+          ],
+          "bonneReponse": 1,
+          "feedback": "attraper en différé reste attraper. Garde ces outils à portée : au niveau du réservoir, ils font la différence entre une journée qui prélève et une journée qui dépose."
+        },
+        {
+          "id": "LAM.6.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Vérification de ta prédiction",
+          "rappelStockage": {
+            "exerciceId": "LAM.5.S5.PRED",
+            "etiquette": "Ta prédiction du niveau 5",
+            "repli": "Repense au pari que tu avais posé en fin de niveau 5 : rattraper au moins 1 tentative de «p» que l'ancienne version de toi aurait laissée passer."
+          },
+          "question": "Alors, cet intervalle : qu'a donné ton radar ?",
+          "options": [
+            "Au moins 1 tentative saisie en direct, ou rattrapée après coup",
+            "J'en ai vu passer, mais trop tard pour les saisir ou les rattraper",
+            "Je n'en ai pas repéré"
+          ],
+          "feedbacksParOption": [
+            "réussite : le radar est installé, et il change de métier aujourd'hui : chaque perche saisie devient un dépôt sur le compte invisible du couple. Tu vas enfin voir où tout cela s'accumule.",
+            "la détection précède toujours la saisie, c'est l'ordre normal de l'apprentissage. Et bonne nouvelle comptable : les perches vues comptent déjà, car un radar allumé détourne moins. Le rattrapage, lui, reste ouvert.",
+            "semaine en sourdine, ou regard encore réglé sur le ponctuel : ce niveau tombe à point. On élargit du signal isolé à l'ambiance d'ensemble, et l'ambiance, elle, se lit toujours, même les semaines silencieuses."
+          ],
+          "stocke": true
+        }
+      ],
+      "fiche": {
+        "titre": "le compte commun invisible",
+        "resume": "Chaque couple tient, sans le savoir, **un compte commun invisible** : le réservoir. Tout y entre : les perches saisies (tu en connais désormais le prix), les gestes dans la langue de l'autre, les mercis précis, l'humour qui atterrit, les réparations. Tout en sort : les piques, les détournements en série, les promesses glissées, les absences présentes. Et voici ta découverte du jour, celle qui change la lecture de tout le reste : **le réservoir décide du sens des gestes**. À niveau haut, un chargeur oublié au bureau est une distraction ; à niveau bas, le même oubli devient une preuve. **Vous ne vivez pas les mêmes événements selon le niveau** : le réservoir réécrit les faits avant même que tu les penses. D'où la première compétence du trésorier : **lire la jauge sans compteur**. Trois signaux suffisent : comment **les maladresses** atterrissent (elles glissent, ou elles s'impriment), comment **l'humour** passe (il détend, ou il pique), comment **les silences** pèsent (confortables, ou chargés).",
+        "contenu": "Promesse tenue : Tu sais attraper les perches au vol, il est temps de t'occuper du réservoir. Au niveau 6, tu entres dans la comptabilité invisible du quotidien : ce qui remplit, ce qui vide, et la règle d'équilibre précise que la recherche a mesurée chez les couples qui tiennent.\n\nD'où vient l'image ? De la recherche sur les couples, qui parle d'un compte émotionnel commun : chacun y dépose et y retire sans relevé mensuel, et le solde se sent au lieu de se lire. La métaphore a une vertu : elle rend visible l'invisible, et négociable ce qui semblait être \"l'ambiance\".\n\nLa différence avec le niveau 5, pour être net : les perches sont une famille de dépôts, précieuse mais pas unique. Le réservoir encaisse tout, y compris ce qui n'est pas un signal : la fiabilité ordinaire, l'humeur générale, la charge partagée sans bruit. On passe du gros plan au plan large.\n\nDernier point, et pas le moindre : la jauge se lit des 2 côtés. Ton propre filtre se dérègle à niveau bas : les jours où tout t'agace, vérifie la jauge avant de vérifier les faits. C'est la première utilité de l'instrument : se méfier de ses propres lectures les mauvais jours."
+      },
+      "exercices": [
+        {
+          "id": "LAM.6.S1.E1",
+          "type": "qcm",
+          "question": "Qu'est-ce qui alimente (ou vide) le réservoir d'un couple ?",
+          "options": [
+            "Uniquement les grands gestes et les grandes disputes",
+            "Uniquement les perches et leurs réponses",
+            "Tout : gestes, mercis, humour, réparations côté dépôts ; piques, promesses glissées, détournements, absences côté retraits",
+            "Uniquement ce qui se dit à voix haute"
+          ],
+          "bonneReponse": 2,
+          "feedback": "le réservoir est un plan large : les signaux du niveau 5 y entrent, mais aussi tout le reste, jusqu'à la fiabilité silencieuse. C'est ce qui le rend juste : rien de ce que vous faites l'un pour l'autre n'est perdu pour le compte."
+        },
+        {
+          "id": "LAM.6.S1.E2",
+          "type": "vrai_faux",
+          "affirmation": "Un même geste de «p» se vit de la même façon quel que soit le niveau du réservoir.",
+          "bonneReponse": false,
+          "feedback": "le réservoir décide du sens des gestes : c'est lui qui choisit entre \"distraction\" et \"preuve\". Retiens l'ordre des opérations : le niveau d'abord, la lecture ensuite. Tu ne juges jamais un fait, tu juges un fait filtré."
+        },
+        {
+          "id": "LAM.6.S1.E3",
+          "type": "qcm",
+          "contexte": "«p» a encore oublié de te rapporter ton chargeur resté au bureau, malgré ton message de rappel. Il y a 2 mois, tu avais haussé les épaules en souriant ; ce soir, la même scène te serre la mâchoire : \"ça veut tout dire\".",
+          "question": "Qu'est-ce qui a changé ?",
+          "options": [
+            "«p», clairement",
+            "Le geste : cette fois c'est plus grave",
+            "Probablement le niveau du réservoir : même fait, autre filtre, autre lecture",
+            "Rien, tu réagis au hasard"
+          ],
+          "bonneReponse": 2,
+          "feedback": "même oubli, 2 lectures : la différence n'était pas dans le chargeur. Le réflexe du trésorier : quand une petite chose \"veut tout dire\", vérifier la jauge avant de vérifier les faits. La moitié des procès du quotidien s'arrêtent là."
+        },
+        {
+          "id": "LAM.6.S1.E4",
+          "type": "tri",
+          "consigne": "Classe chaque signal : réservoir plutôt haut ou plutôt bas.",
+          "categories": ["Réservoir plutôt haut", "Réservoir plutôt bas"],
+          "items": [
+            { "texte": "Les maladresses de la semaine ont glissé sans laisser de trace", "categorie": 0 },
+            { "texte": "L'humour tombe à plat et pique au lieu de détendre", "categorie": 1 },
+            { "texte": "Les silences dans la voiture sont confortables", "categorie": 0 },
+            { "texte": "Tout semble demander un effort, même les échanges simples", "categorie": 1 },
+            { "texte": "Une taquinerie a déclenché un vrai rire des 2 côtés", "categorie": 0 },
+            { "texte": "Le moindre retard prend des allures de message caché", "categorie": 1 }
+          ],
+          "feedback": "voilà ta jauge : les maladresses, l'humour, les silences. Aucun compteur, 3 lectures, et une précision honnête : un réservoir bas n'accuse personne, il informe. C'est un niveau, pas un verdict."
+        },
+        {
+          "id": "LAM.6.S1.E5",
+          "type": "auto_positionnement",
+          "question": "À l'instinct, avec les 3 signaux du jour : le niveau de votre réservoir, ces temps-ci ?",
+          "options": [
+            "Plutôt haut : les maladresses glissent, l'humour passe, les silences reposent",
+            "Moyen : ça dépend franchement des jours",
+            "Plutôt bas : tout frotte un peu, même les petites choses",
+            "Je découvre l'idée : je ne sais pas encore lire"
+          ],
+          "feedbackCommun": "enregistré, sans jugement : une jauge n'est ni une note ni une faute, c'est un point de départ. La session 5 te reposera la question, et voici l'honnêteté du niveau : en une semaine, on n'apprend pas à remplir un réservoir, on apprend à le lire. C'est déjà la compétence qui change tout.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "LAM.6.F1",
+        "texte": "Le réservoir décide du sens des gestes : à niveau haut l'oubli glisse, à niveau bas il devient une preuve. Lis la jauge sans compteur : comment les maladresses atterrissent, comment l'humour passe, comment les silences pèsent."
+      },
+      "action": {
+        "declencheur": "ce soir, au calme.",
+        "action": "lis la jauge du jour avec les 3 signaux (maladresses, humour, silences) et pose un mot dessus : haut, moyen ou bas. Aucune correction aujourd'hui : on étalonne l'instrument.",
+        "variante": "propose le jeu de la jauge : chacun donne son mot en même temps, et vous comparez sans débattre. Deux lectures valent mieux qu'une, et l'écart entre elles est déjà une information.",
+        "varianteBis": "relis ta semaine et cherche 1 événement que le niveau du moment a réécrit : le même fait aurait eu une autre couleur un autre jour.",
+        "varianteBisLabel": "Variante solo"
+      },
+      "aDemain": "demain, une exception historique : ce programme ne t'a jamais donné un seul chiffre issu de la recherche. Il en existe un, un seul, et il vaut le détour. Rendez-vous à la session 2."
+    },
+    {
+      "numero": 2,
+      "titre": "la loi du change",
+      "rappels": [
+        {
+          "id": "LAM.6.S2.R1",
+          "type": "qcm",
+          "question": "Le rôle le plus important du réservoir :",
+          "options": [
+            "Compter les gestes",
+            "Décider du sens des gestes : même fait, autre niveau, autre lecture",
+            "Récompenser les efforts",
+            "Mesurer l'amour"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le niveau d'abord, la lecture ensuite. Aujourd'hui, tu découvres à quel taux s'échangent les dépôts et les retraits : accroche-toi, il n'est pas de 1 pour 1."
+        },
+        {
+          "id": "LAM.6.S2.R2",
+          "type": "qcm",
+          "question": "La jauge du réservoir se lit sans compteur, avec 3 signaux :",
+          "options": [
+            "Les cadeaux, les sorties, les projets",
+            "Comment les maladresses atterrissent, comment l'humour passe, comment les silences pèsent",
+            "Le nombre de messages par jour",
+            "La durée des conversations"
+          ],
+          "bonneReponse": 1,
+          "feedback": "3 lectures, zéro registre. Et ce refus du registre va devenir crucial dans quelques minutes : le chiffre qui arrive éclaire, il ne se compte pas."
+        }
+      ],
+      "fiche": {
+        "titre": "la loi du change, et le seul chiffre du programme",
+        "resume": "Ce programme ne t'a jamais donné un chiffre issu de la recherche. En voici un, le seul, parce qu'il le mérite : **5 pour 1**. Des chercheurs ont filmé des couples en plein désaccord et ont compté chaque échange, positif ou négatif. Des années plus tard, ils sont retournés voir qui tenait encore. Chez les couples qui duraient, l'équilibre tournait autour de **5 interactions positives pour 1 négative**, même en désaccord. Ce que ce chiffre dit vraiment : **le négatif pèse environ 5 fois plus lourd que le positif**. Un retrait coûte 5 dépôts. C'est une **loi de change**, pas un quota. La conséquence pratique tient en une ligne : **la réponse au déséquilibre n'est pas la grosseur des billets, c'est le volume des petites coupures**. Et le garde-fou, aussi important que le chiffre : **personne ne compte**. Le ratio éclaire une asymétrie, il ne s'affiche pas sur le frigo. Si tu tiens un registre, tu as déjà changé de jeu : la caisse, encore elle, reste fermée.",
+        "contenu": "Pourquoi cette asymétrie ? Parce que le négatif colle. Tu l'as appris au niveau 2 côté mémoire (le manque crie plus fort que le plaisir ne chante) : la même pente s'applique au réservoir. Un retrait s'imprime, un dépôt s'évapore plus vite. L'entretien ne compense pas une faute : il compense une fuite naturelle, la même pour tout le monde.\n\nCe que le chiffre n'est pas : une moyenne à viser calculette en main, un permis de piquer 1 fois toutes les 5 gentillesses, ou un score à opposer à «p». L'esprit du chiffre est préventif : il explique pourquoi une seule phrase sèche à 19h peut effacer une journée entière de gestes doux, et pourquoi ce n'est la faute de personne : c'est le taux de change.\n\nD'où l'ordre volontaire de ce niveau : la session 3 s'occupe des retraits avant de parler remplissage. À ce taux-là, limiter les fuites rapporte plus vite que forcer les dépôts."
+      },
+      "exercices": [
+        {
+          "id": "LAM.6.S2.E1",
+          "type": "vrai_faux",
+          "affirmation": "Dans un couple, une interaction négative et une interaction positive pèsent à peu près pareil.",
+          "bonneReponse": false,
+          "feedback": "le négatif pèse environ 5 fois plus lourd : c'est le seul chiffre du programme, et il vient de couples réels filmés puis suivis pendant des années. Retiens l'image du taux de change : elle t'évitera bien des comptes ronds qui tombent faux. Tu n'as pas besoin d'être 5 fois ⟨meilleure|meilleur⟩, seulement plus ⟨régulière|régulier⟩."
+        },
+        {
+          "id": "LAM.6.S2.E2",
+          "type": "qcm",
+          "question": "Que dit vraiment le ratio 5 pour 1 ?",
+          "options": [
+            "Qu'il faut compter 5 gentillesses après chaque pique",
+            "Que le négatif pèse environ 5 fois plus lourd : une asymétrie à connaître, jamais un quota à tenir",
+            "Que les couples heureux ne se disputent jamais",
+            "Que 5 compliments réparent tout"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le chiffre décrit une pente, il ne prescrit pas une comptabilité. Celui qui compense \"mécaniquement\" une pique par 5 gestes calculés rouvre la caisse du niveau 1 : le geste compté perd exactement ce qui le faisait déposer."
+        },
+        {
+          "id": "LAM.6.S2.E3",
+          "type": "remise_en_ordre",
+          "consigne": "Remets dans l'ordre la démarche qui a produit le seul chiffre du programme.",
+          "items": [
+            "Des années plus tard, retour auprès des mêmes couples : qui tient encore, qui s'est défait",
+            "Des couples sont filmés en plein désaccord, dans des conditions réelles",
+            "Chez les couples qui duraient, l'équilibre tournait autour de 5 positives pour 1 négative",
+            "Chaque échange est compté, positif ou négatif, sans en manquer un"
+          ],
+          "ordreCorrect": [1, 3, 0, 2],
+          "feedback": "voilà pourquoi ce chiffre a gagné sa place d'exception : il ne sort pas d'un sondage, il sort d'échanges réels comptés un à un, puis du temps qui a départagé. C'est le genre de preuve qui mérite qu'on retienne un nombre."
+        },
+        {
+          "id": "LAM.6.S2.E4",
+          "type": "qcm",
+          "contexte": "Un ami, conquis par le chiffre, a collé un tableau sur son frigo : une colonne \"positif\", une colonne \"négatif\", des croix chaque soir.",
+          "question": "Qu'en dit ce niveau ?",
+          "options": [
+            "Excellente rigueur, à copier",
+            "Le tableau trahit le chiffre : le ratio éclaire une asymétrie, il ne se compte pas. Un registre transforme les dons en points, et les points rouvrent la caisse",
+            "Il manque juste une troisième colonne",
+            "C'est bien, mais seulement le week-end"
+          ],
+          "bonneReponse": 1,
+          "feedback": "l'intention est touchante, l'outil est toxique : dès que les gestes deviennent des croix, chacun joue pour le tableau. Le bon usage du chiffre est intérieur : il règle ta vigilance (les retraits coûtent cher) et ta stratégie (petites coupures, gros volume), jamais un affichage."
+        },
+        {
+          "id": "LAM.6.S2.E5",
+          "type": "qcm_multi",
+          "question": "Coche les bonnes conséquences pratiques de la loi de change.",
+          "options": [
+            "Viser le volume : beaucoup de petites coupures plutôt que quelques gros billets",
+            "Compenser chaque pique par exactement 5 gestes, comptés",
+            "Comprendre pourquoi une phrase sèche peut effacer une belle journée, sans chercher de coupable",
+            "Tenir un registre hebdomadaire des dépôts et retraits",
+            "Soigner l'étanchéité (limiter les retraits) autant que le remplissage"
+          ],
+          "bonnesReponses": [0, 2, 4],
+          "feedback": "la b et la d rouvrent la caisse en version comptable. Les 3 autres tiennent dans une poche : volume, lucidité sans procès, étanchéité. C'est tout l'art du trésorier : la loi en tête, jamais sur le frigo."
+        }
+      ],
+      "memo": {
+        "id": "LAM.6.F2",
+        "texte": "Le seul chiffre du programme : 5 pour 1. Le négatif pèse environ 5 fois plus lourd : une loi de change, jamais un quota. La réponse : le volume des petites coupures, et personne ne compte, jamais."
+      },
+      "action": {
+        "declencheur": "la prochaine contrariété minuscule qui te démange la langue.",
+        "action": "applique la loi de change avant de parler : cette phrase vaut-elle les 5 dépôts qu'elle coûtera ? Si non, reformule ou range : tu viens d'économiser une journée.",
+        "variante": "partage le chiffre avec «p» comme une curiosité de recherche, jamais comme un règlement intérieur, et voyez ce qu'il vous inspire à chacun.",
+        "varianteBis": "repère dans ta journée d'hier 1 retrait, même minuscule, et liste les petites coupures qui l'ont compensé, ou auraient pu : tu verras le taux de change en action.",
+        "varianteBisLabel": "Variante solo"
+      },
+      "aDemain": "demain, la face sombre du compte : les 4 retraits que tout le monde fait sans le vouloir, celui qui coûte le plus cher en série, et les 2 outils qui limitent la casse en une phrase."
+    },
+    {
+      "numero": 3,
+      "titre": "les retraits ordinaires",
+      "rappels": [
+        {
+          "id": "LAM.6.S3.R1",
+          "type": "qcm",
+          "question": "Le ratio 5 pour 1 est :",
+          "options": [
+            "Un quota de gentillesses à tenir chaque semaine",
+            "Une loi de change : le négatif pèse environ 5 fois plus lourd, à connaître, jamais à compter",
+            "Une moyenne à afficher sur le frigo",
+            "Un score à comparer entre couples"
+          ],
+          "bonneReponse": 1,
+          "feedback": "la loi en tête, jamais sur le frigo. Et à ce taux-là, tu devines la suite logique : avant de remplir, on colmate. Aujourd'hui, les fuites."
+        },
+        {
+          "id": "LAM.6.S3.R2",
+          "type": "qcm",
+          "question": "La réponse au déséquilibre du taux de change :",
+          "options": [
+            "Quelques gros billets de temps en temps",
+            "Le volume des petites coupures : beaucoup de petits dépôts réguliers",
+            "Un grand geste par mois",
+            "Attendre que ça remonte tout seul"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le volume bat la grosseur. Mais le calcul le plus rentable de tous reste ailleurs : chaque retrait évité vaut 5 dépôts épargnés. Voyons où partent les fuites."
+        }
+      ],
+      "fiche": {
+        "titre": "les retraits ordinaires",
+        "resume": "Presque aucun retrait n'est volontaire, et c'est bien le problème : ils partent tout seuls. Les 4 plus courants : **la pique** (lâchée ⟨fatiguée|fatigué⟩ ou en retard, elle visait le décor et touche «p»), **la promesse glissée** (\"je regarde ça ce week-end\", jamais suivi), **le détournement en série** (tu sais le lire depuis le niveau 5), **l'absence présente** (là, mais pas là). Le contre-intuitif du jour : **le retrait le plus coûteux n'est pas la dispute, c'est la petite promesse glissée en série**. La dispute se voit, se nomme, se répare ; la promesse glissée retire 2 fois : elle retire le dépôt promis, et elle apprend à ne plus croire les suivants. Deux outils, format poche. **La rustine express** : la réparation à chaud, en une phrase : \"pardon, c'était injuste : je suis en retard et je m'en prends au décor.\" Une pique réparée dans la minute coûte une fraction de la pique laissée. **La promesse à taille réelle** : ne promets que ce qui sera tenu, et annonce ce qui ne le sera pas. \"Je ne pourrai pas ce soir\" annoncé est un petit retrait ; le silence suivi d'absence en est un gros.",
+        "contenu": "La rustine n'est pas une auto-flagellation : une phrase suffit, qui nomme sans plaider. La version longue, avec justifications et dossier, rouvre la plaie qu'elle prétend fermer. Nomme, répare, avance.\n\nLa promesse à taille réelle rétrécit d'abord, puis regrandit : promettre petit et tenir, encore et encore, refait la confiance bien plus vite que promettre grand. Le réservoir adore les gens prévisibles.\n\nTon radar retourné, maintenant : repérer ton retrait fréquent n'est pas te juger. C'est le geste du niveau 2 appliqué à la trésorerie : la disproportion comme donnée, pas comme faute. Un trésorier qui connaît sa fuite principale la colmate en quelques jours.\n\nEt la frontière, posée sans détour : si les piques sont devenues le régime ordinaire de vos échanges, ou si la critique vise la personne plutôt que l'acte, ce n'est plus une affaire de trésorerie. C'est le terrain de la dimension Gestion des conflits, qui t'attend avec de vrais outils de dispute."
+      },
+      "exercices": [
+        {
+          "id": "LAM.6.S3.E1",
+          "type": "association",
+          "consigne": "Associe chaque retrait ordinaire à son coût caché.",
+          "gauche": [
+            "La pique partie toute seule",
+            "La promesse glissée",
+            "Le détournement en série",
+            "Le retard jamais annoncé"
+          ],
+          "droite": [
+            "Retire 2 fois : le dépôt promis, et la confiance dans les promesses suivantes",
+            "Un retrait immédiat, plus la réplique qu'elle appelle souvent",
+            "Use en silence : le message reçu finit par être \"tu ne comptes pas\"",
+            "Transforme chaque minute d'attente en petite preuve"
+          ],
+          "paires": [[0, 1], [1, 0], [2, 2], [3, 3]],
+          "feedback": "4 fuites, aucune méchanceté, et pourtant le compte descend. La bonne nouvelle du trésorier : chacune a un antidote d'une phrase, et tu en repars avec 2 dès aujourd'hui."
+        },
+        {
+          "id": "LAM.6.S3.E2",
+          "type": "qcm",
+          "question": "Le retrait le plus coûteux en série, d'après ce niveau :",
+          "options": [
+            "La dispute franche",
+            "La petite promesse glissée : elle retire le dépôt promis ET apprend à ne plus croire",
+            "L'oubli d'un anniversaire",
+            "Le silence d'une soirée"
+          ],
+          "bonneReponse": 1,
+          "feedback": "la dispute fait du bruit et se répare ; la promesse glissée s'accumule sans bruit, et c'est la confiance elle-même qu'elle prélève. D'où l'outil : la promesse à taille réelle. Le réservoir préfère un \"non\" honnête à un \"oui\" évaporé."
+        },
+        {
+          "id": "LAM.6.S3.E3",
+          "type": "qcm",
+          "contexte": "En retard, tu cherches tes affaires partout et tu lâches : \"évidemment, personne ne range jamais rien ici.\" «p» encaisse sans répondre. Trente secondes plus tard, tu réalises.",
+          "question": "Le meilleur geste ?",
+          "options": [
+            "Faire comme si de rien n'était : ça passera",
+            "Te justifier : \"en même temps, si les affaires étaient rangées...\"",
+            "La rustine express : \"pardon, c'était injuste : je suis en retard et je m'en prends au décor\"",
+            "Promettre un restaurant pour compenser"
+          ],
+          "bonneReponse": 2,
+          "feedback": "une phrase, dans la minute : le retrait est colmaté avant de s'imprimer. La a laisse la fuite ouverte, la b l'agrandit, la d essaie d'acheter ce qui se répare gratuitement. La rustine nomme sans plaider : c'est toute sa force."
+        },
+        {
+          "id": "LAM.6.S3.E4",
+          "type": "vrai_faux",
+          "affirmation": "Annoncer un empêchement ('je ne pourrai pas ce soir') coûte moins cher au réservoir que le laisser glisser en silence.",
+          "bonneReponse": true,
+          "feedback": "l'annonce est un petit retrait assumé ; la glissade est un gros retrait découvert. À taux de change égal, la prévisibilité est la meilleure affaire du compte : le réservoir adore savoir à quoi s'en tenir."
+        },
+        {
+          "id": "LAM.6.S3.E5",
+          "type": "auto_positionnement",
+          "question": "Honnêtement, ta fuite principale ces temps-ci :",
+          "options": [
+            "La pique, quand je suis à cran",
+            "La promesse glissée : je dis oui, puis ça s'évapore",
+            "Le détournement : l'écran, la tête ailleurs",
+            "L'absence présente : là sans être là"
+          ],
+          "feedbackCommun": "enregistré, en donnée, pas en faute : tout le monde a une fuite principale, et la connaître est déjà la moitié du colmatage. La session 4 t'apprend quand ta fuite coule le plus (indice : dans les tempêtes), et la session 5 croisera tout ça avec ta jauge.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "LAM.6.F3",
+        "texte": "Presque aucun retrait n'est volontaire : la pique, la promesse glissée, le détournement, l'absence présente. La rustine express répare à chaud en une phrase, et la promesse à taille réelle ne promet que ce qui sera tenu."
+      },
+      "action": {
+        "declencheur": "ta prochaine pique partie toute seule (elle viendra, c'est humain).",
+        "action": "rustine dans la minute : une phrase qui nomme sans plaider. \"Pardon, c'était sec : je recommence.\"",
+        "variante": "fais l'inventaire de tes promesses en cours, à voix haute si le moment s'y prête : garde celles à taille réelle, requalifie honnêtement les autres (\"celle-là, je la retire tant que je ne peux pas la tenir\").",
+        "varianteBis": "écris tes 3 promesses en cours et choisis celle que tu tiendras cette semaine. Une seule, tenue : le réservoir fera la différence.",
+        "varianteBisLabel": "Variante solo"
+      },
+      "aDemain": "demain, le grand malentendu du remplissage : pourquoi le geste spectaculaire échoue quand tout va mal, ce qui marche à la place, et le mode spécial pour les semaines qui vident toutes seules."
+    },
+    {
+      "numero": 4,
+      "titre": "l'entretien, pas le sauvetage",
+      "rappels": [
+        {
+          "id": "LAM.6.S4.R1",
+          "type": "qcm",
+          "question": "La promesse à taille réelle, c'est :",
+          "options": [
+            "Promettre grand pour motiver",
+            "Ne promettre que ce qui sera tenu, et annoncer ce qui ne le sera pas : la promesse glissée retire 2 fois",
+            "Ne plus rien promettre du tout",
+            "Promettre par écrit"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le réservoir adore les gens prévisibles. Aujourd'hui, on change d'échelle : que faire des semaines entières qui prélèvent, et pourquoi le grand geste réparateur tombe si souvent à plat."
+        },
+        {
+          "id": "LAM.6.S4.R2",
+          "type": "qcm",
+          "question": "La rustine express, mode d'emploi :",
+          "options": [
+            "Une longue explication avec contexte et justifications",
+            "Une phrase à chaud qui nomme sans plaider, dans la minute",
+            "Un cadeau de compensation",
+            "Attendre le soir pour en reparler posément"
+          ],
+          "bonneReponse": 1,
+          "feedback": "nomme, répare, avance : la fuite se colmate avant de s'imprimer. Garde la rustine en poche, elle va servir dans le mode que tu découvres aujourd'hui."
+        }
+      ],
+      "fiche": {
+        "titre": "l'entretien, pas le sauvetage",
+        "resume": "Le contre-intuitif majeur du niveau : **on ne remplit pas un réservoir en urgence**. Le grand geste de rattrapage (le coffret spa réservé après une semaine de frictions) arrive sur un filtre déréglé : à niveau bas, il est lu comme un rachat, pas comme un don. **L'entretien de routine bat le sauvetage spectaculaire** : les petites coupures régulières tombent sur un filtre favorable ET constituent la réserve des jours durs. Déposer quand tout va bien n'est pas du zèle : c'est le moment où le taux de change est au meilleur. Et puis il y a **les tempêtes** : ces périodes où le réservoir baisse sans que personne ne fasse rien de mal (la salle de bains en travaux depuis 15 jours, le lavabo dans le couloir, les nuits courtes). Trois gestes sauvent la traversée : **nommer la tempête** (\"c'est la période qui est dure, pas nous\"), viser **l'étanchéité avant le remplissage** (en tempête, éviter les retraits rapporte plus que forcer les dépôts), et **protéger 1 micro-rituel** de dépôt, un seul, tenu coûte que coûte. (Si tu as suivi la dimension Attachement et sécurité, tu reconnais l'esprit du protocole de tempête : le voici appliqué à la trésorerie.)",
+        "contenu": "Pourquoi le geste de crise échoue-t-il si souvent ? Parce qu'il demande au réservoir vide de financer sa propre lecture. Le don est réel, mais le filtre le taxe : \"qu'est-ce que ça cache\", \"ça ne règle rien\". Le même coffret offert un mardi ordinaire aurait déposé plein pot. Ce n'est pas le geste qui est mauvais, c'est le moment qui est cher.\n\nL'étanchéité en pratique : piques sous surveillance, promesses réduites au minimum tenable, des \"pas maintenant\" honnêtes plutôt que des silences. Rien de nouveau à apprendre : c'est tout ton outillage des niveaux précédents, passé en mode économie d'énergie. En tempête, ne pas vider est déjà remplir.\n\nLe micro-rituel protégé, lui, se choisit petit, quotidien et à 2 : les 3 chansons de la vaisselle faites ensemble, quoi qu'il arrive. Un seul rituel qui tient vaut mieux que 5 intentions qui tombent : il dit chaque jour \"la tempête est dehors, pas entre nous\".\n\nEt après la tempête ? Le niveau remonte plus vite qu'on ne le craint, précisément parce que rien ne s'est déchiré pendant : l'étanchéité a préservé le fond. Les couples ne se vident pas dans les tempêtes, ils se vident dans les tempêtes non nommées."
+      },
+      "exercices": [
+        {
+          "id": "LAM.6.S4.E1",
+          "type": "qcm_multi",
+          "question": "Coche ce qui relève de l'entretien de routine (par opposition au sauvetage).",
+          "options": [
+            "Le merci précis d'un mardi sans occasion",
+            "Le coffret spa réservé pour se faire pardonner la semaine",
+            "La perche saisie en 10 secondes",
+            "Le grand dîner de réconciliation après 3 jours de froid",
+            "Le mot glissé sans raison dans la poche d'une veste"
+          ],
+          "bonnesReponses": [0, 2, 4],
+          "feedback": "la b et la d ne sont pas des fautes, ce sont des dépôts taxés : ils arrivent sur un filtre déréglé qui les lit en rachats. Les 3 autres tombent au meilleur taux : sans occasion, sans dette, sans procès à financer."
+        },
+        {
+          "id": "LAM.6.S4.E2",
+          "type": "qcm",
+          "question": "Pourquoi le grand geste de crise dépose-t-il si peu ?",
+          "options": [
+            "Parce qu'il coûte trop cher en argent",
+            "Parce qu'il arrive sur un filtre déréglé : à niveau bas, il est lu comme un rachat, pas comme un don",
+            "Parce que «p» ne le remarque pas",
+            "Parce qu'il arrive toujours trop tard le soir"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le don est réel, le filtre le taxe. Retiens la conversion : le même geste, un mardi ordinaire, aurait déposé plein pot. Déposer quand tout va bien n'est pas du zèle, c'est de l'arbitrage."
+        },
+        {
+          "id": "LAM.6.S4.E3",
+          "type": "qcm",
+          "contexte": "La salle de bains est en travaux depuis 15 jours, le lavabo trône dans le couloir, la poussière colle, les nuits sont courtes. Vous vous parlez par télégrammes et le réservoir descend, sans qu'aucun de vous 2 ne fasse rien de mal.",
+          "question": "Le meilleur plan ?",
+          "options": [
+            "Un week-end de rattrapage spectaculaire dès maintenant, pour compenser",
+            "Serrer les dents en silence jusqu'à la fin des travaux",
+            "Nommer la tempête (\"c'est la salle de bains, pas nous\"), passer en étanchéité, et protéger 1 micro-rituel quotidien coûte que coûte",
+            "Chercher lequel de vous 2 gère le moins bien"
+          ],
+          "bonneReponse": 2,
+          "feedback": "nommer sépare la période du couple, l'étanchéité arrête l'hémorragie, le rituel maintient 1 dépôt quotidien au meilleur taux. La a paiera la taxe du filtre, la b laisse la tempête sans nom (ce sont celles-là qui coûtent), la d transforme la météo en procès."
+        },
+        {
+          "id": "LAM.6.S4.E4",
+          "type": "vrai_faux",
+          "affirmation": "Un réservoir peut baisser sans que personne ne fasse rien de mal.",
+          "bonneReponse": true,
+          "feedback": "les tempêtes prélèvent toutes seules : charge, fatigue, imprévus. C'est même la lecture qui sauve des couples : chercher un coupable à une baisse de niveau, c'est souvent accuser quelqu'un de la pluie."
+        },
+        {
+          "id": "LAM.6.S4.E5",
+          "type": "tri",
+          "consigne": "Semaine de tempête : classe chaque réflexe : protecteur ou aggravant.",
+          "categories": ["Protecteur", "Aggravant"],
+          "items": [
+            { "texte": "Dire à voix haute \"c'est la période qui est dure, pas nous\"", "categorie": 0 },
+            { "texte": "Compenser par de grandes promesses pour après les travaux", "categorie": 1 },
+            { "texte": "Réduire les promesses au minimum tenable", "categorie": 0 },
+            { "texte": "Remplacer les silences par des \"pas maintenant\" honnêtes", "categorie": 0 },
+            { "texte": "Laisser les piques passer sans rustine, vu le contexte", "categorie": 1 },
+            { "texte": "Tenir le micro-rituel choisi, même 5 minutes, même fatigués", "categorie": 0 }
+          ],
+          "feedback": "en tempête, tout ce qui est petit et tenu protège, tout ce qui est grand et promis aggrave. Et la rustine ne prend jamais de vacances : c'est par gros temps qu'elle rapporte le plus."
+        }
+      ],
+      "memo": {
+        "id": "LAM.6.F4",
+        "texte": "On ne remplit pas un réservoir en urgence : l'entretien de routine bat le sauvetage spectaculaire. En tempête : nommer la tempête, viser l'étanchéité avant le remplissage, protéger 1 micro-rituel coûte que coûte."
+      },
+      "action": {
+        "declencheur": "le prochain jour surchargé, ou dès aujourd'hui si vous êtes déjà en tempête.",
+        "action": "bascule en mode étanchéité (piques sous surveillance, promesses minimales, \"pas maintenant\" honnêtes) et choisis LE micro-rituel à protéger.",
+        "variante": "nommez la tempête ensemble, en une phrase qui la sépare du couple (\"c'est la salle de bains, pas nous\"), et scellez le rituel protégé d'un commun accord.",
+        "varianteBis": "si la tempête est de ton seul côté, annonce-la simplement : \"je suis en période dure, mes silences ne te visent pas.\" L'information est déjà une étanchéité.",
+        "varianteBisLabel": "Variante solo"
+      },
+      "aDemain": "demain, le bilan du trésorier : ta jauge relue, ton dépôt signature, la jonction des niveaux 4, 5 et 6, et la dernière vérité du réservoir : il ne reste jamais plein tout seul."
+    },
+    {
+      "numero": 5,
+      "titre": "le trésorier tranquille",
+      "rappels": [
+        {
+          "id": "LAM.6.S5.R1",
+          "type": "qcm",
+          "question": "En pleine tempête, la priorité du trésorier :",
+          "options": [
+            "Le remplissage spectaculaire, pour compenser",
+            "L'étanchéité : limiter les retraits rapporte plus que forcer les dépôts, avec 1 micro-rituel protégé",
+            "Faire le point des responsabilités",
+            "Attendre sans rien changer"
+          ],
+          "bonneReponse": 1,
+          "feedback": "ne pas vider est déjà remplir, et le rituel maintient le fil. Dernier jour : la vue d'ensemble, ton verdict de jauge, et ce que la phase Pratiquer vient de construire pièce par pièce."
+        },
+        {
+          "id": "LAM.6.S5.R2",
+          "type": "vrai_faux",
+          "affirmation": "Le négatif et le positif pèsent pareil : il suffit de compenser un retrait par un dépôt.",
+          "bonneReponse": false,
+          "feedback": "rappel semé en session 2, volontairement à distance : le négatif pèse environ 5 fois plus lourd, c'est la loi de change. Si ce taux t'est resté, tu tiens l'essentiel du niveau : volume de petites coupures, et chasse aux fuites."
+        }
+      ],
+      "fiche": {
+        "titre": "le trésorier tranquille",
+        "resume": "La phase Pratiquer forme un tout, et il se voit maintenant : le niveau 4 t'a donné **les gestes** (les dépôts au meilleur taux : ceux qui parlent la langue de «p»), le niveau 5 **les occasions** (les perches : des dépôts offerts, 10 secondes), le niveau 6 **la trésorerie** (le volume, les fuites, les tempêtes). Dernier contre-intuitif : **un réservoir plein n'est pas un acquis, c'est une pratique**. Il fuit naturellement : l'habitude use la visibilité des gestes (tu le sais depuis le niveau 1), le quotidien prélève sa part. L'entretien n'est donc pas le rattrapage d'une faute : c'est **le régime normal d'un couple vivant**, et il tient en presque rien : des petites coupures en volume, des retraits limités à la source, une rustine dans la poche. Ton verdict de jauge t'attend, avec une précision d'honnêteté : en une semaine, on n'apprend pas à remplir un réservoir, on apprend à le **lire**. C'est la compétence qui change tout : le niveau, lui, suit.",
+        "contenu": "Le dépôt signature, d'abord : tu stockes aujourd'hui ton dépôt le plus efficace repéré cette semaine, celui qui, pour 2 minutes, déplace visiblement l'aiguille. Chaque couple a le sien, et le connaître vaut tous les manuels : c'est ta petite coupure préférée, toujours dans la poche.\n\nLa jauge des 2 côtés, ensuite, à ne jamais perdre : ton filtre aussi se dérègle à niveau bas. Les jours où tout t'agace, vérifie la jauge avant de vérifier les faits : la moitié des procès du quotidien sont des lectures de réservoir bas.\n\nCe qui arrive au niveau 7 : le stress ne se contente pas de vider le réservoir, il déforme les langues elles-mêmes. On émet moins, on reçoit de travers, et certains se mettent à parler une langue de stress qui n'est pas leur langue d'amour. C'est le dernier bastion de la phase Pratiquer.\n\nUn mot de fierté honnête, pour finir : tenir une trésorerie invisible sans jamais la compter est un art discret. Personne n'applaudira tes journées d'étanchéité ni tes rustines posées à temps. Elles font pourtant la température que vous respirez.\n\nPromesse pour le niveau 7 : Ton réservoir a son trésorier, il est temps de préparer les jours de tempête. Au niveau 7, tu découvres ce que le stress fait aux langages : pourquoi les tiens se déforment sous pression, comment reconnaître la langue de «p» quand tout se brouille, et les gestes qui fonctionnent encore quand rien ne fonctionne."
+      },
+      "exercices": [
+        {
+          "id": "LAM.6.S5.E1",
+          "type": "remise_en_ordre",
+          "consigne": "Remets dans l'ordre la vie d'un dépôt réussi.",
+          "items": [
+            "Il est lu comme un don, et dépose plein pot",
+            "Un geste minuscule part dans la langue de «p»",
+            "Le dépôt rend le filtre encore plus favorable au geste suivant",
+            "Il tombe sur le filtre du moment, à niveau correct"
+          ],
+          "ordreCorrect": [1, 3, 0, 2],
+          "feedback": "voilà le cercle vertueux du trésorier : chaque dépôt améliore le taux du suivant. C'est pour amorcer ce cercle que l'entretien commence les jours où \"ce n'est pas nécessaire\" : c'est là qu'il rapporte le plus."
+        },
+        {
+          "id": "LAM.6.S5.E2",
+          "type": "qcm",
+          "question": "Pourquoi un réservoir ne reste-t-il jamais plein tout seul ?",
+          "options": [
+            "Parce que quelqu'un fait forcément une faute",
+            "Parce qu'il fuit naturellement : l'habitude use la visibilité des gestes, le quotidien prélève sa part",
+            "Parce que les couples ne s'aiment plus",
+            "Il reste plein tout seul si on l'a bien rempli une fois"
+          ],
+          "bonneReponse": 1,
+          "feedback": "la fuite est de série, pas un défaut de votre modèle. D'où la vraie définition de l'entretien : pas le rattrapage d'une faute, le régime normal d'un couple vivant. Ceux qui durent ne remplissent pas mieux : ils remplissent tout le temps, par petites coupures."
+        },
+        {
+          "id": "LAM.6.S5.E3",
+          "type": "association",
+          "consigne": "La jonction de la phase Pratiquer : associe chaque outil à son rôle de trésorerie.",
+          "gauche": [
+            "Le geste minuscule dans la langue de «p» (niveau 4)",
+            "La perche saisie en 10 secondes (niveau 5)",
+            "La rustine express (niveau 6)",
+            "L'étanchéité en tempête (niveau 6)"
+          ],
+          "droite": [
+            "Le dépôt au meilleur taux de change",
+            "Le dépôt offert : l'occasion et la langue sont fournies",
+            "Le retrait limité avant qu'il ne s'imprime",
+            "La réserve protégée quand la période prélève toute seule"
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "3 niveaux, 1 seule trésorerie : de quoi déposer, des occasions de le faire, et l'art de ne pas perdre ce qui est acquis. Le trésorier est équipé : il ne lui manque plus que les jours de gros temps, et c'est le niveau 7."
+        },
+        {
+          "id": "LAM.6.S5.E4",
+          "type": "qcm",
+          "contexte": "Fin de semaine. Rien de spectaculaire ne s'est passé : quelques mercis précis, 2 perches saisies, une pique évitée de justesse mardi (rangée avant de sortir), et dimanche, le silence sur le canapé était confortable.",
+          "question": "Que dit le trésorier ?",
+          "options": [
+            "Semaine perdue : aucun grand moment",
+            "Belle semaine de trésorerie : des dépôts en volume, un retrait évité qui vaut 5 dépôts, et la jauge qui le confirme au signal des silences",
+            "Impossible à évaluer sans registre",
+            "Il aurait fallu au moins un dîner marquant"
+          ],
+          "bonneReponse": 1,
+          "feedback": "voilà à quoi ressemble le travail invisible : personne n'applaudit, et pourtant tout monte. La pique rangée de mardi est peut-être le geste le plus rentable de la semaine : les retraits évités ne se voient nulle part, sauf à la température."
+        },
+        {
+          "id": "LAM.6.S5.E5",
+          "type": "auto_positionnement",
+          "rappelStockage": {
+            "exerciceId": "LAM.6.S1.E5",
+            "etiquette": "Ta jauge de la session 1",
+            "repli": "Repense au niveau que tu avais estimé pour votre réservoir en session 1 : haut, moyen ou bas."
+          },
+          "question": "Après cette semaine de trésorerie : relis la jauge avec les 3 signaux. Où en êtes-vous, et surtout : sais-tu mieux lire ?",
+          "options": [
+            "Le niveau semble monter, et je le lis avec plus de finesse",
+            "Le niveau est stable, mais ma lecture a gagné en précision : je vois les dépôts et les fuites",
+            "Le niveau est bas, et maintenant je le vois clairement : c'est dur et utile à la fois",
+            "Ma lecture reste floue : il me faut encore quelques jours de jauge"
+          ],
+          "feedbacksParOption": [
+            "le cercle vertueux est amorcé : chaque dépôt améliore le taux du suivant. Stocke ton dépôt signature : c'est ta petite coupure fétiche, garde-la toujours en poche.",
+            "c'est exactement la promesse tenue du niveau : apprendre à lire. Un trésorier qui voit ses flux ne subit plus sa température. Stocke ton dépôt signature : le volume fera le reste.",
+            "lire clairement un niveau bas est un acte de courage, pas un échec : tu peux être ⟨fière|fier⟩ de cette lucidité, car tu sais désormais où passe l'argent. Commence par l'étanchéité (elle rapporte le plus vite), garde la rustine sortie, et si la période est une tempête, nomme-la. Le niveau 7 arrive avec l'équipement des jours durs : tu es exactement au bon endroit du programme.",
+            "la jauge s'étalonne en quelques lectures, pas en une : continue le relevé du soir (maladresses, humour, silences), sans te presser. Stocke quand même ton meilleur dépôt de la semaine : l'instrument se réglera sur l'usage."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "LAM.6.F5",
+        "texte": "Un réservoir plein n'est pas un acquis, c'est une pratique : il fuit naturellement, l'entretien est le régime normal. En une semaine on apprend à lire la jauge : le niveau, lui, suit."
+      },
+      "action": {
+        "declencheur": "maintenant, en clôture de cette session.",
+        "action": "pose ta prédiction (donnée stockée) : \"Je prédis que d'ici le début du niveau 7, je réussirai au moins 1 journée d'étanchéité : une journée sans aucun retrait volontaire de ma part.\" a) Oui, au moins une journée nette, b) Presque : un retrait m'échappera, mais je le réparerai à chaud (rustine), c) La semaine s'annonce trop tendue pour le promettre.",
+        "variante": "offre à «p» ton dépôt signature ce soir, sans commentaire ni annonce : le trésorier travaille en silence.",
+        "varianteBis": "écris la liste de tes 5 petites coupures préférées : ton carnet de billets pour les semaines pressées.",
+        "varianteBisLabel": "Variante solo",
+        "saisie": {
+          "id": "LAM.6.S5.PRED",
+          "etiquette": "Ta prédiction pour le niveau 7",
+          "placeholder": "Je prédis que d'ici le niveau 7, je réussirai au moins 1 journée d'étanchéité, sans aucun retrait volontaire (oui une journée nette / presque, réparée à chaud / semaine trop tendue)"
+        }
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "LAM.6.Q1",
+        "type": "qcm",
+        "question": "Le réservoir d'un couple encaisse :",
+        "options": [
+          "Uniquement les grands gestes et les grandes disputes",
+          "Tout : gestes, mercis, humour et réparations côté dépôts ; piques, promesses glissées, détournements et absences côté retraits",
+          "Uniquement ce qui se dit",
+          "Uniquement les perches"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.6.Q2",
+        "type": "qcm",
+        "question": "Le rôle central du réservoir :",
+        "options": [
+          "Compter les efforts de chacun",
+          "Décider du sens des gestes : même fait, autre niveau, autre lecture",
+          "Mesurer la compatibilité",
+          "Prédire les disputes"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.6.Q3",
+        "type": "vrai_faux",
+        "affirmation": "Le ratio 5 pour 1 est un quota d'interactions positives à compter chaque semaine.",
+        "bonneReponse": false
+      },
+      {
+        "id": "LAM.6.Q4",
+        "type": "qcm",
+        "question": "Ce que dit vraiment le seul chiffre du programme :",
+        "options": [
+          "Que 5 compliments réparent n'importe quoi",
+          "Que le négatif pèse environ 5 fois plus lourd : d'où le volume de petites coupures et la chasse aux fuites",
+          "Que les couples heureux ne se disputent jamais",
+          "Qu'il faut 5 rendez-vous par mois"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.6.Q5",
+        "type": "qcm",
+        "question": "Le retrait le plus coûteux en série :",
+        "options": [
+          "La dispute franche",
+          "La promesse glissée : elle retire le dépôt promis et apprend à ne plus croire les suivants",
+          "Le retard occasionnel",
+          "L'humour maladroit"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.6.Q6",
+        "type": "vrai_faux",
+        "affirmation": "Une pique réparée à chaud par une rustine express coûte à peu près autant qu'une pique laissée sans réparation.",
+        "bonneReponse": false
+      },
+      {
+        "id": "LAM.6.Q7",
+        "type": "qcm",
+        "contexte": "Travaux dans l'appartement, nuits courtes, échanges par télégrammes : le réservoir descend sans faute de personne.",
+        "question": "Le bon plan :",
+        "options": [
+          "Un grand geste de rattrapage immédiat",
+          "Nommer la tempête (\"c'est la période, pas nous\"), viser l'étanchéité, protéger 1 micro-rituel quotidien",
+          "Serrer les dents sans rien dire",
+          "Chercher qui gère le moins bien"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.6.Q8",
+        "type": "qcm",
+        "question": "Lequel de ces gestes relève de l'entretien de routine (par opposition au sauvetage) ?",
+        "options": [
+          "Le merci précis d'un mardi sans occasion",
+          "Le coffret spa réservé pour se faire pardonner la semaine",
+          "Le grand dîner de réconciliation après 3 jours de froid",
+          "Le registre hebdomadaire des dépôts et retraits"
+        ],
+        "bonneReponse": 0
+      },
+      {
+        "id": "LAM.6.Q9",
+        "type": "qcm",
+        "question": "La réponse la plus corrosive à la longue face aux tentatives de connexion :",
+        "options": [
+          "Se retourner contre : l'agacement",
+          "Se détourner : l'ignorance, souvent involontaire, qui finit par dire \"tu ne comptes pas\"",
+          "Se tourner vers trop brièvement",
+          "Répondre en retard"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.6.Q10",
+        "type": "vrai_faux",
+        "affirmation": "La joie vraie d'un geste se lit surtout dans la seconde où il arrive.",
+        "bonneReponse": false
+      }
+    ],
+    "messageValidation": "Niveau 6 validé. Tu tiens désormais la comptabilité que personne ne voit : le réservoir qui décide du sens des gestes, la jauge qui se lit sans compteur, le seul chiffre du programme et sa vraie leçon (le négatif pèse 5 fois plus lourd : volume de petites coupures, chasse aux fuites), la rustine express, la promesse à taille réelle, et le mode tempête qui protège le fond quand la période prélève toute seule. Ta fuite principale est identifiée, ton dépôt signature est au profil, et ta jauge est étalonnée. Ton réservoir a son trésorier, il est temps de préparer les jours de tempête. Au niveau 7, tu découvres ce que le stress fait aux langages : pourquoi les tiens se déforment sous pression, comment reconnaître la langue de «p» quand tout se brouille, et les gestes qui fonctionnent encore quand rien ne fonctionne.",
+    "messageEchec": "Pas encore, et ce niveau porte le seul chiffre du programme : il mérite d'être bien arrimé. Reprends la session 2 (la loi de change et son garde-fou) et la session 3 (les retraits et leurs antidotes), qui portent l'essentiel du quiz, puis retente après 2 lectures de jauge : le réservoir ne bouge pas d'ici là, et toi tu liras mieux."
+  },
+  "sources": [
+    "Gottman, J. et Levenson, R. W. (recherche observationnelle longitudinale) : le ratio d'environ 5 interactions positives pour 1 négative observé pendant les désaccords chez les couples stables, identifié par codage des échanges puis suivi sur des années. Source du seul chiffre du programme, présenté comme loi d'asymétrie et jamais comme quota.",
+    "Gottman, J. (emotional bank account) : la métaphore du compte émotionnel commun, dépôts et retraits du quotidien. Base de l'image du réservoir, retravaillée par le programme (jauge sans compteur, filtre d'interprétation, étanchéité, dépôt signature).",
+    "Weiss, R. L. (sentiment override) : le sentiment global envers le partenaire filtre l'interprétation de ses comportements concrets, au point de primer sur le comportement lui-même. Fondement de la session 1 (le réservoir décide du sens des gestes).",
+    "Baumeister, R. F., Bratslavsky, E., Finkenauer, C. et Vohs, K. D. (2001, bad is stronger than good) : l'asymétrie générale du négatif, déjà mobilisée au niveau 2 côté mémoire, appliquée ici à la trésorerie relationnelle (un retrait s'imprime, un dépôt s'évapore)."
+  ],
+  "special": null
+}
