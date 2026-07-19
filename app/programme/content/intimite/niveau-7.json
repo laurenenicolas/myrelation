@@ -1,0 +1,894 @@
+{
+ "id": "INT.7",
+ "dimension": "intimite_desir",
+ "niveau": 7,
+ "titre": "raviver",
+ "phase": "pratiquer",
+ "sessions": [
+  {
+   "numero": 1,
+   "titre": "l'ennui n'est pas ce que tu crois",
+   "rappels": [
+    {
+     "id": "INT.7.S1.R1",
+     "type": "qcm",
+     "question": "La solidité (niveau 6), et son test en 2 mots :",
+     "options": [
+      "se fondre dans l'autre pour ne faire qu'un ; son test est l'accord total",
+      "rester pleinement toi-même sous le regard de «p», ni fusion ni coupure ; le test : le « moi je », dit sans agressivité et sans excuse",
+      "garder ses distances par sécurité ; son test est le silence",
+      "imposer ses choix ; son test est de ne jamais céder"
+     ],
+     "bonneReponse": 1,
+     "feedback": "une position douce qui fait exister 2 personnes : c'est là que le désir respire."
+    },
+    {
+     "id": "INT.7.S1.R2",
+     "type": "qcm",
+     "question": "Pourquoi ne désire-t-on pas un miroir (niveau 6) ?",
+     "options": [
+      "parce qu'un miroir est trop parfait",
+      "parce que le désir a besoin de rencontrer quelqu'un : des contours, des goûts, des surprises ; un écho qui approuve tout se traverse, il ne se rencontre pas",
+      "parce qu'un miroir ne fait jamais de compliments",
+      "on peut désirer un miroir si on l'aime assez"
+     ],
+     "bonneReponse": 1,
+     "feedback": "un écho se traverse, une personne se rencontre : le désir cherche la rencontre."
+    },
+    {
+     "id": "INT.7.S1.R3",
+     "type": "qcm",
+     "question": "Les 3 gestes d'une vérité qui tient debout (niveau 6) :",
+     "options": [
+      "préparer le dossier, choisir ses preuves, gagner",
+      "dire depuis soi (la fenêtre, pas le procès), tenir les 60 premières secondes, ne pas retirer ; et la boussole : franchise, jamais brutalité",
+      "adoucir à l'extrême, reporter, laisser tomber si ça résiste",
+      "dire par message et couper le téléphone"
+     ],
+     "bonneReponse": 1,
+     "feedback": "la fenêtre plutôt que le procès, le calme tenu, le vrai qui ne se rembobine pas."
+    },
+    {
+     "id": "INT.7.S1.P1",
+     "type": "auto_positionnement",
+     "kicker": "Vérification de ta prédiction",
+     "rappelStockage": {
+      "exerciceId": "INT.6.S5.PRED",
+      "etiquette": "Ta prédiction du niveau 6",
+      "repli": "Repense simplement à la dernière fois où tu as exprimé une préférence depuis toi, et à ce que ton corps en a fait."
+     },
+     "question": "Au niveau 6, tu t'étais offert un « moi je » de la semaine et tu avais prédit ton ressenti : une fierté tranquille, un inconfort qui passe, ou rien de notable. Qu'est-ce que ça a donné en vrai ?",
+     "options": [
+      "Une fierté tranquille est venue",
+      "Un inconfort est passé par là",
+      "Rien de notable"
+     ],
+     "feedbacksParOption": [
+      "c'est la signature d'un contour retrouvé, et ce niveau va lui donner un terrain de jeu.",
+      "c'est le prix normal des premières fois, il fond avec la répétition, et chaque « moi je » suivant coûtera moins.",
+      "information fidèle : certains « moi je » étaient plus mûrs qu'on ne le croyait, la solidité avance parfois en silence."
+     ],
+     "stocke": true
+    }
+   ],
+   "fiche": {
+    "titre": "on ne s'ennuie pas de l'autre",
+    "resume": "Voici le diagnostic que presque tout le monde pose de travers. Quand un couple s'ennuie, chacun pense en secret : l'amour s'use, ou pire, c'est l'autre qui est devenu ennuyeux. Le vrai mécanisme est ailleurs. Au début d'une histoire, **aimer, c'est découvrir un monde** : l'autre t'ouvre des idées, des lieux, des manières de vivre, et tu grandis à toute vitesse à son contact. Ce sentiment d'agrandissement, le cerveau l'adore, et il le colle à la personne qui le provoque : c'est une des sources les plus puissantes de l'élan. Puis la carte semble finie, l'exploration s'arrête, et l'agrandissement avec elle. D'où le vrai diagnostic : **on ne s'ennuie pas de l'autre, on s'ennuie de ne plus grandir ensemble**. L'ennui du couple est un **arrêt de croissance**, pas un manque d'amour. Et la conséquence stratégique change tout : **raviver, ce n'est pas rejouer le début** (refaire le premier rendez-vous à l'identique réchauffe un souvenir, il ne relance rien), c'est **relancer l'agrandissement** : remettre de l'inconnu là où tout est devenu connu. Bonne nouvelle : l'inconnu, ça se fabrique, et ce niveau est un atelier.",
+    "contenu": "Promesse tenue : le niveau 7 passe à l'offensive : raviver. Tu vas découvrir pourquoi la vraie nouveauté n'est pas celle qu'on achète mais celle qui vous agrandit à 2, et comment l'inédit partagé redonne au désir l'écart dont il vit, avec des gestes concrets dès cette semaine. En avant.\n\nce mécanisme a été observé de près : des couples installés à qui l'on demande de partager régulièrement des activités nouvelles et un peu stimulantes voient leur satisfaction et leur élan remonter, quand des couples assignés à des activités agréables mais familières bougent beaucoup moins. La différence ne tient ni au plaisir ni au temps passé ensemble : elle tient à la dose d'inconnu. Cohérent avec le niveau 3 : le désir vit d'un écart, et le « je te connais par cœur » envoyait 2 factures ; ce niveau ajoute la contre-attaque : l'inconnu partagé restaure l'écart à 2, sans fabriquer un centimètre de distance. Dernier repère avant d'avancer : si l'ennui dont tu pars ressemble moins à une routine confortable qu'à une traversée (des mois d'éloignement des corps, du découragement), ce niveau aidera, et le niveau 9 sera ta vraie maison : chaque chose en son temps."
+   },
+   "exercices": [
+    {
+     "id": "INT.7.S1.E1",
+     "type": "qcm",
+     "question": "Un couple s'ennuie après des années heureuses. Le diagnostic de ce niveau :",
+     "options": [
+      "l'amour s'use, c'est mécanique",
+      "l'un des 2 est devenu ennuyeux",
+      "l'agrandissement s'est arrêté : ils ont cessé de grandir ensemble, pas de s'aimer",
+      "ils manquent de volonté"
+     ],
+     "bonneReponse": 2,
+     "feedback": "le diagnostic change tout parce qu'il change la cible : on ne répare pas un amour usé (personne ne sait faire), on relance une croissance arrêtée (tout le monde peut). Ni coupable (réponse b) ni fatalité (réponse a) : un moteur en veille, et un contact à remettre."
+    },
+    {
+     "id": "INT.7.S1.E2",
+     "type": "tri",
+     "consigne": "Trie ces 6 souvenirs de début d'histoire : agrandissement, ou simple plaisir ?",
+     "categories": [
+      "Agrandissement",
+      "Simple plaisir"
+     ],
+     "items": [
+      {
+       "texte": "«p» t'a fait découvrir la randonnée, toi qui ne quittais jamais le bitume.",
+       "categorie": 0
+      },
+      {
+       "texte": "Vos premiers restaurants, délicieux et sans surprise.",
+       "categorie": 1
+      },
+      {
+       "texte": "Cette conversation qui a retourné ta vision de ta propre famille.",
+       "categorie": 0
+      },
+      {
+       "texte": "Les soirées à regarder des films que vous aimiez déjà chacun.",
+       "categorie": 1
+      },
+      {
+       "texte": "Le voyage où tu as osé des choses que tu ne te connaissais pas.",
+       "categorie": 0
+      },
+      {
+       "texte": "Les grasses matinées des premiers dimanches.",
+       "categorie": 1
+      }
+     ],
+     "feedback": "les 6 souvenirs sont doux, et remarque lesquels te reviennent avec le plus de relief : presque toujours ceux de gauche, ceux où tu es ⟨devenue|devenu⟩ un peu plus grande ou plus grand à son contact. Le plaisir entretient la tendresse ; l'agrandissement fabrique l'élan. Les 2 comptent, mais ils ne font pas le même métier."
+    },
+    {
+     "id": "INT.7.S1.E3",
+     "type": "vrai_faux",
+     "affirmation": "Pour raviver, la meilleure méthode est de rejouer le début : refaire le premier rendez-vous, les mêmes lieux, les mêmes gestes.",
+     "bonneReponse": false,
+     "feedback": "rejouer le début réchauffe un souvenir, et c'est une jolie soirée nostalgique. Mais le début n'était pas magique parce que c'était le début : il l'était parce que tout était inconnu. Ce qu'il faut rejouer, ce n'est pas la scène, c'est le mécanisme : de l'inconnu, ensemble, aujourd'hui."
+    },
+    {
+     "id": "INT.7.S1.E4",
+     "type": "association",
+     "consigne": "Associe chaque acquis de la dimension à son rôle dans l'offensive de ce niveau.",
+     "gauche": [
+      "L'écart du niveau 3",
+      "Le terrain du niveau 5",
+      "La solidité du niveau 6",
+      "L'inédit partagé (nouveau)"
+     ],
+     "droite": [
+      "le sol sans lequel oser du neuf relève de l'héroïsme",
+      "ce que l'inconnu partagé vient restaurer, sans fabriquer de distance",
+      "le carburant : la dose d'inconnu qui relance l'agrandissement",
+      "ce qui permet d'oser proposer, rater, recommencer sans se perdre"
+     ],
+     "paires": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     "feedback": "l'offensive de ce niveau n'invente rien, elle assemble : un sol sûr, 2 personnes solides, et de l'inconnu par-dessus. C'est pour ça que raviver arrive au niveau 7 et pas au niveau 1 : sans les fondations, la nouveauté n'est qu'une agitation. Avec elles, c'est une croissance."
+    },
+    {
+     "id": "INT.7.S1.E5",
+     "type": "auto_positionnement",
+     "question": "Votre niveau d'inédit, à l'instinct : en ce moment, vous découvrez encore des choses ensemble, vous tournez en boucle confortable, vous tournez en boucle et ça commence à peser, ou tu n'arrives pas à le dire ?",
+     "options": [
+      "Vous découvrez encore des choses ensemble",
+      "Vous tournez en boucle confortable",
+      "Vous tournez en boucle et ça commence à peser",
+      "Je n'arrive pas à le dire"
+     ],
+     "feedbackCommun": "aucune réponse n'est une condamnation : la boucle confortable est l'état naturel de tout couple installé, et c'est précisément une matière première. Ta réponse est stockée : tu la retrouveras en session 5 pour rendre ton verdict, rendez-vous inédit à l'appui.",
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "INT.7.F1",
+    "texte": "on ne s'ennuie pas de l'autre, on s'ennuie de ne plus grandir ensemble : l'ennui est un arrêt de croissance, pas un manque d'amour. Raviver, c'est relancer l'agrandissement, pas rejouer le début."
+   },
+   "action": {
+    "declencheur": "ce soir, 10 minutes, avec «p» si possible, seul sinon.",
+    "action": "liste 3 choses qu'aucun de vous 2 n'a jamais faites et qui tiennent dans une semaine ordinaire (une recette d'un pays dont vous ne savez rien, un quartier jamais exploré, une activité où vous seriez débutants à égalité). Pas d'engagement encore : juste la liste.",
+    "variante": "chacun propose ses 3 idées, et vous entourez celle qui vous fait le plus peur pour de faux.",
+    "varianteBis": "note aussi, pour chaque idée, ce qu'elle pourrait vous apprendre sur vous 2.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, le tri qui change tout : la nouveauté qu'on achète contre celle qui agrandit, et pourquoi la seconde ne coûte presque rien."
+  },
+  {
+   "numero": 2,
+   "titre": "la nouveauté qu'on n'achète pas",
+   "rappels": [
+    {
+     "id": "INT.7.S2.R1",
+     "type": "qcm",
+     "question": "Le vrai diagnostic de l'ennui du couple (session 1) :",
+     "options": [
+      "l'amour s'use : c'est mécanique et sans remède",
+      "un arrêt de croissance, pas un manque d'amour : on ne s'ennuie pas de l'autre, on s'ennuie de ne plus grandir ensemble",
+      "l'un des 2 est devenu ennuyeux : il faut qu'il change",
+      "une fatalité de tous les couples installés"
+     ],
+     "bonneReponse": 1,
+     "feedback": "on ne répare pas un amour usé, on relance une croissance arrêtée."
+    },
+    {
+     "id": "INT.7.S2.R2",
+     "type": "qcm",
+     "question": "Raviver, c'est rejouer le début (session 1) ?",
+     "options": [
+      "oui : refaire le premier rendez-vous à l'identique relance tout",
+      "non : c'est relancer le mécanisme du début, l'inconnu partagé ; rejouer la scène réchauffe un souvenir, remettre de l'inconnu relance l'agrandissement",
+      "oui : les mêmes lieux et les mêmes gestes ravivent",
+      "non : rien ne peut raviver un couple installé"
+     ],
+     "bonneReponse": 1,
+     "feedback": "on rejoue le mécanisme, pas la scène : de l'inconnu, ensemble, aujourd'hui."
+    }
+   ],
+   "fiche": {
+    "titre": "le critère qui ne trompe pas",
+    "resume": "Toutes les nouveautés ne se valent pas, et le marché adore te vendre les mauvaises. La **fausse nouveauté**, c'est celle qui change le décor sans vous changer : le restaurant inédit où vous refaites la même conversation, la destination lointaine où vous emportez vos habitudes dans la valise, l'accessoire acheté pour pimenter qui dort dans un tiroir. Neuf à l'extérieur, identiques à l'intérieur : le lendemain, rien n'a bougé. La **vraie nouveauté**, c'est celle qui vous **agrandit** : apprendre ensemble, oser ensemble, être débutants ensemble, toucher à ce qu'aucun des 2 ne maîtrise. Le **critère** tient en une question : **est-ce qu'on en ressort un peu différents ?** Un peu plus habiles, un peu plus surpris l'un par l'autre, riches d'une histoire à nous. Si oui, c'était de la vraie. Et le corollaire libérateur : **la nouveauté se mesure en agrandissement, pas en kilomètres ni en euros**. Une recette d'un pays dont vous ne savez rien, tentée un mardi soir dans votre cuisine, ratée avec panache, peut raviver plus qu'une semaine à l'autre bout du monde. L'inconnu le plus puissant est souvent à 20 minutes de chez toi, ou dans ton placard.",
+    "contenu": "pourquoi la fausse nouveauté échoue-t-elle si régulièrement ? Parce qu'elle sous-traite l'inconnu au décor au lieu de le placer entre vous : le restaurant se charge d'être nouveau pour que vous n'ayez pas à l'être. Or l'agrandissement demande votre participation : c'est vous 2 qui devez rencontrer quelque chose que vous ne savez pas faire, pas le décor qui doit changer autour de la même conversation. C'est aussi pour ça qu'aucune injonction d'intensité n'a sa place ici : l'inédit spectaculaire et coûteux n'a aucun avantage mécanique sur l'inédit minuscule et gratuit, et il a un inconvénient : il se reporte, quand le minuscule se fait. Tu reconnais la devise de la dimension : elle s'applique à l'inconnu aussi. Dernier garde-fou : la nouveauté se propose, elle ne s'impose jamais ; un non à une idée d'inédit est une réponse complète, et il reste 1000 autres portes."
+   },
+   "exercices": [
+    {
+     "id": "INT.7.S2.E1",
+     "type": "qcm",
+     "question": "Pour raviver, un couple réserve un grand voyage : 9 heures d'avion, hôtel superbe. Sur place, mêmes conversations, mêmes rythmes, mêmes rôles, chacun son transat et son téléphone. Retour : rien n'a bougé. Qu'est-ce qui s'est passé ?",
+     "options": [
+      "le voyage était trop court",
+      "ils ont acheté un décor neuf en y emportant leurs habitudes : l'inconnu est resté autour d'eux, jamais entre eux",
+      "il fallait un hôtel encore mieux",
+      "ce couple est fichu"
+     ],
+     "bonneReponse": 1,
+     "feedback": "la valise contenait les maillots et la boucle. Rien de grave, et rien d'étonnant : le décor se chargeait d'être nouveau à leur place. Le même budget en version agrandissement (apprendre 10 mots de la langue, se perdre sans plan, oser l'activité où les 2 sont nuls) aurait changé le retour. Et une soirée d'inconnu à la maison aussi."
+    },
+    {
+     "id": "INT.7.S2.E2",
+     "type": "qcm",
+     "question": "Le critère de la vraie nouveauté :",
+     "options": [
+      "est-ce que c'était cher ?",
+      "est-ce que c'était loin ?",
+      "est-ce qu'on en ressort un peu différents ?",
+      "est-ce que c'était photogénique ?"
+     ],
+     "bonneReponse": 2,
+     "feedback": "un peu plus habiles, un peu plus surpris l'un par l'autre, riches d'une histoire à nous : voilà la signature. Les 3 autres critères mesurent le décor ; celui-ci mesure vous. Et il a un avantage décisif : il est atteignable un mardi soir."
+    },
+    {
+     "id": "INT.7.S2.E3",
+     "type": "vrai_faux",
+     "affirmation": "Plus une nouveauté coûte cher et emmène loin, plus elle ravive.",
+     "bonneReponse": false,
+     "feedback": "aucun lien mécanique : la nouveauté se mesure en agrandissement, pas en kilomètres ni en euros. Le grand format a même un défaut bien à lui : il se reporte (« quand on aura le temps, le budget... »), pendant que le petit format se fait. L'inconnu qui ravive est celui qui a lieu."
+    },
+    {
+     "id": "INT.7.S2.E4",
+     "type": "tri",
+     "consigne": "Trie ces 6 initiatives : vraie nouveauté (agrandissement), ou fausse nouveauté (décor neuf) ?",
+     "categories": [
+      "Vraie nouveauté",
+      "Fausse nouveauté"
+     ],
+     "items": [
+      {
+       "texte": "Une recette géorgienne tentée à 2, sans aucune idée du résultat.",
+       "categorie": 0
+      },
+      {
+       "texte": "Le 4e restaurant italien du quartier, très bon, conversation habituelle.",
+       "categorie": 1
+      },
+      {
+       "texte": "Une initiation d'escalade en salle où vous êtes aussi nuls l'un que l'autre.",
+       "categorie": 0
+      },
+      {
+       "texte": "Rejouer votre premier rendez-vous à l'identique, par nostalgie.",
+       "categorie": 1
+      },
+      {
+       "texte": "Échanger vos rôles d'un soir : celui qui planifie toujours suit, celui qui suit organise tout.",
+       "categorie": 0
+      },
+      {
+       "texte": "Le même week-end que d'habitude, dans un hôtel plus étoilé.",
+       "categorie": 1
+      }
+     ],
+     "feedback": "regarde la colonne de gauche : coût quasi nul, distance quasi nulle, et dans chaque cas, vous 2 en terrain inconnu. La 5 mérite un mot : l'inédit peut être relationnel, changer la chorégraphie des rôles agrandit autant qu'une activité neuve. La 4, on l'a vu : une belle soirée souvenir, pas une relance."
+    },
+    {
+     "id": "INT.7.S2.E5",
+     "type": "association",
+     "consigne": "Associe chaque fausse nouveauté à ce qui lui manque pour agrandir.",
+     "gauche": [
+      "Le restaurant inédit, conversation identique.",
+      "La destination lointaine, habitudes dans la valise.",
+      "L'accessoire qui dort dans le tiroir.",
+      "Le premier rendez-vous rejoué à l'identique."
+     ],
+     "droite": [
+      "l'inconnu est resté un objet : rien à apprendre ensemble, rien à oser à 2",
+      "l'inconnu regarde le passé : on y réchauffe ce qui fut, on n'y rencontre rien",
+      "l'inconnu s'est arrêté au décor : entre vous 2, tout est resté connu",
+      "l'inconnu a été transporté, pas rencontré : la boucle a juste changé de fuseau horaire"
+     ],
+     "paires": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "feedback": "4 échecs, 1 seule cause : l'inconnu n'a jamais été placé entre vous. Retiens le geste correcteur, il est toujours le même : ramener l'inconnu à l'intérieur du couple, dans ce que vous faites, apprenez ou osez à 2. Le décor peut suivre, il n'est jamais le moteur."
+    }
+   ],
+   "memo": {
+    "id": "INT.7.F2",
+    "texte": "la fausse nouveauté change le décor, la vraie vous change : le critère, c'est « est-ce qu'on en ressort un peu différents ? ». Elle se mesure en agrandissement, jamais en kilomètres ni en euros, et elle se propose sans jamais s'imposer."
+   },
+   "action": {
+    "declencheur": "aujourd'hui, un moment calme, 5 minutes.",
+    "action": "repère votre dernière fausse nouveauté (un décor neuf, rien d'agrandi), sans aucun jugement : c'est un diagnostic, pas un procès. Note ce qui aurait suffi à la basculer en vraie (un rôle échangé, un truc à apprendre, un inconnu à oser).",
+    "variante": "faites ce repérage ensemble, en riant : « notre plus belle fausse nouveauté » est un excellent sujet de dîner.",
+    "varianteBis": "reprends ta liste d'hier et vérifie chaque idée au critère : en ressortirait-on un peu différents ?",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, le cœur du mécanisme : pourquoi c'est dans la maladresse partagée, et pas dans la maîtrise, que vous allez vous redécouvrir."
+  },
+  {
+   "numero": 3,
+   "titre": "rater ensemble",
+   "rappels": [
+    {
+     "id": "INT.7.S3.R1",
+     "type": "qcm",
+     "question": "Le critère de la vraie nouveauté (session 2), et sa devise économique :",
+     "options": [
+      "est-ce que c'était impressionnant ? ; elle se mesure en euros",
+      "est-ce qu'on en ressort un peu différents ? ; elle se mesure en agrandissement, pas en kilomètres ni en euros, le mardi soir bat souvent le bout du monde",
+      "est-ce que ça a duré longtemps ? ; elle se mesure en heures",
+      "est-ce que c'était loin ? ; plus c'est loin, plus ça ravive"
+     ],
+     "bonneReponse": 1,
+     "feedback": "le mardi soir bat souvent le bout du monde : c'est la dose d'inconnu qui compte."
+    },
+    {
+     "id": "INT.7.S3.R2",
+     "type": "qcm",
+     "question": "Pourquoi le début d'une histoire produit-il tant d'élan (session 1) ?",
+     "options": [
+      "parce qu'on est plus jeune et plus insouciant",
+      "parce qu'aimer, au début, c'est découvrir un monde : l'agrandissement à toute vitesse, que le cerveau colle à la personne qui le provoque",
+      "parce que le corps est neuf",
+      "parce qu'on se connaît mal et qu'on s'idéalise"
+     ],
+     "bonneReponse": 1,
+     "feedback": "c'est ce mécanisme d'agrandissement qu'on relance, pas la scène."
+    }
+   ],
+   "fiche": {
+    "titre": "la maladresse qui rallume",
+    "resume": "Voici pourquoi l'inédit partagé agit directement sur le désir, et pas seulement sur la bonne humeur. Quand vous faites ensemble quelque chose qu'aucun des 2 ne maîtrise, il se produit 2 choses. 1 : **tu vois «p» en terrain inconnu**. La concentration inhabituelle, les hésitations, le courage de recommencer, le fou rire d'échec : autant d'angles que la routine ne montre jamais. La carte « je te connais par cœur » du niveau 3 se froisse d'un coup : il reste de l'inexploré, tu viens de le voir. C'est la distance moyenne offerte à domicile : pas besoin de t'éloigner pour que l'autre redevienne une découverte. 2 : **le nous grandit sans avaler les je**. Vous vivez la même chose et chacun la vit à sa façon : on grandit côte à côte, pas l'un dans l'autre, exactement la proximité vivante que la dimension défend depuis le début. D'où l'idée qui pique du jour : **c'est dans la maladresse partagée, pas dans la maîtrise, que l'autre redevient le plus visible**. Rater ensemble rapproche (l'histoire à nous) et ravive (l'inconnu entre nous) : le plat immangeable du mardi soir travaille sur les 2 tableaux. L'imperfection permise du niveau 5 vient de changer de statut : de pilier du terrain, elle devient carburant.",
+    "contenu": "ce double effet éclaire un choix pratique : à inédit égal, préfère celui où vous serez débutants à égalité. Si l'un des 2 maîtrise déjà (son sport, sa cuisine, son terrain), l'activité reste précieuse, mais elle rejoue les rôles connus : l'expert et l'invité. Débutants ensemble, vous êtes à égalité d'inconnu, et c'est là que les angles neufs apparaissent des 2 côtés à la fois. Précision d'importance pour les caractères prudents : l'inédit n'exige aucun exploit ; la nouveauté douce (un quartier, une recette, un jeu) produit le mécanisme aussi sûrement que la nouveauté à sensations, l'essentiel étant l'inconnu partagé, pas l'adrénaline. Et si une proposition tombe à plat, la loi de la porte s'applique : un non complet, zéro facture, et 1000 autres portes."
+   },
+   "exercices": [
+    {
+     "id": "INT.7.S3.E1",
+     "type": "association",
+     "consigne": "Vous tentez la recette géorgienne. Associe chaque micro-moment à ce qu'il produit.",
+     "gauche": [
+      "«p» fronce les sourcils au-dessus de la pâte, une concentration que tu ne connaissais pas.",
+      "Vous ratez le pliage, fou rire, on recommence.",
+      "Le plat sort bancal mais vous l'avez fait à 2, de zéro.",
+      "Au dîner, vous racontez déjà « la fois où on a massacré les khinkalis »."
+     ],
+     "droite": [
+      "une histoire à nous de plus : le ciment des couples vivants",
+      "un angle neuf sur «p» : la carte se froisse, l'inexploré se montre",
+      "l'imperfection partagée devient complicité au lieu de rester une peur",
+      "le souvenir passe déjà en légende commune : l'agrandissement se raconte"
+     ],
+     "paires": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "feedback": "additionne : un angle neuf, une complicité, une histoire, une légende, le tout pour le prix d'un paquet de farine. Voilà le rendement de l'inédit minuscule. Et note le moment 1 : c'est lui, le plus proche du désir : «p», concentré sur l'inconnu, vient d'échapper à ta carte."
+    },
+    {
+     "id": "INT.7.S3.E2",
+     "type": "vrai_faux",
+     "affirmation": "Pour raviver, mieux vaut choisir une activité que l'un de vous 2 maîtrise déjà, pour éviter le ridicule.",
+     "bonneReponse": false,
+     "feedback": "la maîtrise rejoue les rôles connus (l'expert et l'invité), et le ridicule est précisément la matière première : débutants à égalité, vous produisez des angles neufs des 2 côtés à la fois. Le terrain du niveau 5 a rendu l'imperfection permise ; ce niveau la rend rentable."
+    },
+    {
+     "id": "INT.7.S3.E3",
+     "type": "qcm",
+     "question": "Votre liste d'inédits fonctionne bien depuis quelques semaines. «p» propose plus grand : « et si on se lançait un vrai truc à 2 ? Un potager, apprendre une langue, préparer une course à 2 ? » Que dit la logique du niveau ?",
+     "options": [
+      "refuser : seuls les petits inédits hebdomadaires comptent",
+      "accepter : un projet choisi à 2 est l'agrandissement en version longue, un inconnu qui dure des mois",
+      "accepter mais chacun de son côté, pour préserver l'écart",
+      "reporter à l'année prochaine, quand il y aura le temps"
+     ],
+     "bonneReponse": 1,
+     "feedback": "si tu as suivi la dimension Projet commun, tu reconnais son cœur ; sinon, l'essentiel tient en une phrase : un projet choisi à 2, même modeste, est un des carburants les plus fiables du sentiment d'avancer ensemble. Le rendez-vous inédit est la version hebdomadaire de l'agrandissement, le projet en est la version longue : les 2 se nourrissent. Et la réponse d, tu la connais : le grand format se reporte, alors commencez petit dès maintenant."
+    },
+    {
+     "id": "INT.7.S3.E4",
+     "type": "qcm",
+     "question": "Pourquoi l'inédit partagé recrée-t-il l'écart sans fabriquer de distance ?",
+     "options": [
+      "parce qu'il oblige à se séparer",
+      "parce que l'autre, vu en terrain inconnu, échappe à la carte : l'inexploré revient sans qu'on s'éloigne d'un mètre",
+      "parce qu'il rend jaloux",
+      "il ne recrée rien : l'écart exige de l'absence"
+     ],
+     "bonneReponse": 1,
+     "feedback": "c'est la trouvaille du niveau : la distance moyenne du niveau 3 demandait de reculer pour voir ; l'inédit fait venir l'inexploré jusqu'à vous. Aucune absence à fabriquer, aucun manque à organiser (tu sais depuis le niveau 3 ce qu'on pense des stratégies) : juste de l'inconnu placé entre vous, à 30 centimètres l'un de l'autre."
+    },
+    {
+     "id": "INT.7.S3.E5",
+     "type": "auto_positionnement",
+     "question": "La dernière fois que tu as vu «p» en terrain inconnu (débutant quelque chose, hésitant, concentré sur du neuf) : c'était récemment, il y a longtemps, ou tu ne t'en souviens plus ?",
+     "options": [
+      "C'était récemment",
+      "Il y a longtemps",
+      "Je ne m'en souviens plus"
+     ],
+     "feedbackCommun": "beaucoup de couples découvrent ici que la dernière scène remonte à des années : la vie installée protège si bien de l'inconnu qu'elle prive aussi de ces angles-là. Ta réponse est stockée : la session 5 s'en servira pour calibrer ton rendez-vous inédit, et le souvenir que tu viens de retrouver est déjà un indice de ce qui marche sur toi.",
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "INT.7.F3",
+    "texte": "l'inédit partagé agit 2 fois : «p» vu en terrain inconnu échappe à la carte (l'écart revient à domicile), et le nous grandit sans avaler les je. Rater ensemble rapproche et ravive : préférez les inédits où vous êtes débutants à égalité."
+   },
+   "action": {
+    "declencheur": "ta liste de la session 1, ce soir.",
+    "action": "choisis l'inédit le plus accueillant pour la maladresse (celui où rater serait drôle plutôt que coûteux) et propose-le à «p» pour cette semaine, comme une proposition, pas comme un programme.",
+    "variante": "choisissez-le ensemble et fixez le moment tout de suite : un inédit sans date est un inédit reporté.",
+    "varianteBis": "prépare ta phrase de proposition, légère et sans enjeu : « ça te dirait qu'on essaie un truc qu'on n'a jamais fait ? »",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, la nouveauté qui ne demande aucune activité : re-voir «p» en changeant simplement de poste d'observation."
+  },
+  {
+   "numero": 4,
+   "titre": "re-voir «p»",
+   "rappels": [
+    {
+     "id": "INT.7.S4.R1",
+     "type": "qcm",
+     "question": "Pourquoi l'inédit partagé recrée-t-il l'écart sans distance (session 3) ?",
+     "options": [
+      "parce qu'il oblige à se séparer un moment",
+      "parce que l'autre, vu en terrain inconnu, échappe à la carte : l'inexploré revient à domicile, et le nous grandit sans avaler les je",
+      "parce qu'il crée un peu de jalousie utile",
+      "il ne recrée rien sans une vraie absence"
+     ],
+     "bonneReponse": 1,
+     "feedback": "on grandit côte à côte : l'inexploré revient sans qu'on s'éloigne d'un mètre."
+    },
+    {
+     "id": "INT.7.S4.R2",
+     "type": "qcm",
+     "question": "En quoi se mesure la nouveauté (session 2) ?",
+     "options": [
+      "en kilomètres et en euros : plus c'est loin et cher, mieux c'est",
+      "en agrandissement, pas en kilomètres ni en euros ; le critère : est-ce qu'on en ressort un peu différents ?",
+      "en nombre de photos rapportées",
+      "en heures passées ensemble"
+     ],
+     "bonneReponse": 1,
+     "feedback": "le critère mesure vous, pas le décor : en ressort-on un peu différents ?"
+    }
+   ],
+   "fiche": {
+    "titre": "changer de poste d'observation",
+    "resume": "Il existe une nouveauté qui ne demande ni activité, ni créneau, ni farine : la **nouveauté de perception**. Le principe : **tu n'as pas besoin que «p» change pour le ou la revoir, il suffit de changer de poste d'observation**. 3 postes, éprouvés. **1 : «p» dans son élément.** Va assister, en vrai, à ce que «p» fait bien et que tu ne vois jamais : la répétition de sa chorale, son tournoi, sa présentation, son atelier. La compétence vue en direct est un des angles les plus puissants qui soient : tu regardes quelqu'un évoluer dans un monde qui existe sans toi, et cette autonomie, tu le sais depuis le niveau 3, est un carburant. **2 : la question d'inconnu.** Au dîner, pose-la : « raconte-moi un truc que je ne sais pas de toi. » L'été de ses 17 ans, une peur d'enfance, un rêve jamais dit : il reste toujours des pièces non visitées, et les ouvrir à 2 froisse la carte instantanément. **3 : le cadre décalé.** Observe «p» dans une scène inhabituelle : en train de marchander au vide-grenier avec un aplomb jamais vu, d'expliquer un jeu à un enfant, de défendre une idée en dîner. Même personne, autre lumière. La perception est le seul inédit disponible 7 jours sur 7, sans le moindre accord de «p», et sans budget.",
+    "contenu": "pourquoi le poste d'observation pèse-t-il autant que la scène observée ? Parce que la routine ne montre de l'autre que les angles utiles : la logistique, les rôles, le profil du canapé. À force, on croit la personne réduite à ces angles, alors que c'est le regard qui s'est réduit. Les 3 postes cassent chacun un réflexe : l'élément casse le huis clos (tu vois «p» exister pour d'autres et pour soi), la question d'inconnu casse le « je sais déjà tout » (la carte du niveau 3 se met à jour dans le bon sens), le cadre décalé casse le profil unique. Précision de doctrine : ce poste d'observation complète le test du secret du niveau 3 sans le remplacer ; garder un jardin reste un droit de «p», et la question d'inconnu invite, elle n'exige rien. Ce que «p» choisit d'ouvrir est un cadeau, jamais un dû."
+   },
+   "exercices": [
+    {
+     "id": "INT.7.S4.E1",
+     "type": "qcm_multi",
+     "question": "Coche tout ce qui relève de la nouveauté de perception.",
+     "options": [
+      "assister à la répétition de la chorale de «p», au fond de la salle",
+      "poser au dîner : « raconte-moi un truc que je ne sais pas de toi »",
+      "exiger de lire les messages de «p» pour tout connaître",
+      "observer «p» marchander au vide-grenier, avec un aplomb jamais vu",
+      "attendre que «p» devienne quelqu'un d'autre"
+     ],
+     "bonnesReponses": [
+      0,
+      1,
+      3
+     ],
+     "feedback": "les 3 bonnes réponses déplacent ton regard ; les 2 autres déplacent tout le mauvais : la c confond l'inconnu avec la surveillance («p» garde le droit à son jardin, et tu sais depuis le niveau 3 ce que la transparence totale fait au désir), la e attend que le changement vienne de «p». La perception est ton chantier, pas le sien : c'est ce qui la rend disponible dès ce soir."
+    },
+    {
+     "id": "INT.7.S4.E2",
+     "type": "qcm",
+     "question": "Samedi, tu accompagnes «p» à son tournoi d'échecs, une première. Depuis le fond de la salle, tu regardes «p» réfléchir, jouer, serrer des mains dans un monde où tu n'existes pas. Sur le trajet du retour, quelque chose a changé dans ton regard. Quoi, au sens de ce niveau ?",
+     "options": [
+      "rien : c'était juste un samedi occupé",
+      "tu as vu «p» exister en autonomie, compétent dans un monde à soi : l'angle que le huis clos du quotidien ne montre jamais",
+      "tu as vérifié que «p» ne cache rien",
+      "tu as compris qu'il fallait apprendre les échecs"
+     ],
+     "bonneReponse": 1,
+     "feedback": "c'est le niveau 3 en version active : au lieu d'attendre que la distance moyenne se présente, tu es ⟨allée|allé⟩ la chercher, au fond d'une salle. Ce que tu as vu (l'autonomie, la compétence, le monde à soi) est exactement ce que la routine efface, et ton regard du retour le prouve : «p» n'a pas changé, ton poste d'observation, si."
+    },
+    {
+     "id": "INT.7.S4.E3",
+     "type": "qcm",
+     "question": "La question d'inconnu (« raconte-moi un truc que je ne sais pas de toi ») fonctionne parce que :",
+     "options": [
+      "elle oblige «p» à tout avouer",
+      "elle rouvre la carte : il reste toujours des pièces non visitées, et les découvrir froisse le « je te connais par cœur »",
+      "elle teste la mémoire de «p»",
+      "elle remplit les silences du dîner"
+     ],
+     "bonneReponse": 1,
+     "feedback": "et remarque son double statut : c'est un inédit partagé (vous ouvrez une pièce ensemble) qui ne coûte que la question. Une seule règle d'usage : elle invite, elle n'exige pas. Ce que «p» choisit d'ouvrir est un cadeau ; le jardin qui reste fermé est un droit, et même une bonne nouvelle, tu te souviens du test du secret."
+    },
+    {
+     "id": "INT.7.S4.E4",
+     "type": "remise_en_ordre",
+     "consigne": "Remets dans l'ordre une semaine de nouveauté de perception, du plus léger au plus engageant.",
+     "items": [
+      "Bloquer une date pour assister à «p» dans son élément (répétition, tournoi, atelier).",
+      "Observer «p» dans une scène décalée qui se présente d'elle-même, sans rien organiser.",
+      "En reparler à 2 : ce que chacun a vu de l'autre cette semaine, et ce que ça a rouvert.",
+      "Poser la question d'inconnu au dîner, un soir calme."
+     ],
+     "ordreCorrect": [
+      1,
+      3,
+      0,
+      2
+     ],
+     "feedback": "du regard opportuniste au regard organisé, puis au regard partagé : la gradation est douce et chaque marche se suffit. Le dernier maillon mérite son rang final : mettre des mots à 2 sur ce qu'on a revu de l'autre transforme une perception privée en agrandissement commun, et c'est là que la boucle du niveau se ferme."
+    },
+    {
+     "id": "INT.7.S4.E5",
+     "type": "vrai_faux",
+     "affirmation": "Pour re-voir «p», il faut d'abord que «p» accepte de changer quelque chose.",
+     "bonneReponse": false,
+     "feedback": "c'est la beauté du chantier : la perception ne demande l'accord de personne, elle est disponible 7 jours sur 7 et ne coûte rien. «p» n'a pas bougé d'un millimètre samedi au tournoi : ton poste d'observation, si, et ça a suffi. Attendre que l'autre change est la version passive du désir ; déplacer son regard en est la version active."
+    }
+   ],
+   "memo": {
+    "id": "INT.7.F4",
+    "texte": "la nouveauté de perception : 3 postes d'observation, «p» dans son élément, la question d'inconnu, le cadre décalé. Tu n'as pas besoin que «p» change pour le ou la revoir : la perception est l'inédit disponible 7 jours sur 7, sans budget et sans accord."
+   },
+   "action": {
+    "declencheur": "cette semaine, à ta main.",
+    "action": "choisis un poste d'observation et occupe-le : bloque la date pour voir «p» dans son élément, ou pose la question d'inconnu ce soir. Note ensuite, pour toi, ce que ton regard en a fait.",
+    "variante": "proposez-vous l'échange : chacun invite l'autre une fois dans son élément ce mois-ci.",
+    "varianteBis": "liste les 3 mondes de «p» où tu n'as jamais mis les pieds, et repère le plus accessible.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, l'assemblage final : le rendez-vous inédit, et pourquoi 20 minutes d'inconnu par semaine battent le grand soir annuel."
+  },
+  {
+   "numero": 5,
+   "titre": "la petite dose",
+   "rappels": [
+    {
+     "id": "INT.7.S5.R1",
+     "type": "qcm",
+     "question": "La nouveauté de perception (session 4), et ses 3 postes :",
+     "options": [
+      "attendre que «p» change de lui-même ; il n'y a pas de poste à choisir",
+      "re-voir «p» en changeant de poste d'observation : l'élément, la question d'inconnu, le cadre décalé ; aucune activité requise, aucun budget, aucun accord",
+      "surveiller «p» pour tout savoir de ses mondes",
+      "photographier «p» dans des lieux nouveaux"
+     ],
+     "bonneReponse": 1,
+     "feedback": "la perception est ton chantier, disponible 7 jours sur 7, sans budget et sans accord."
+    },
+    {
+     "id": "INT.7.S5.R2",
+     "type": "qcm",
+     "question": "À quoi reconnaît-on la fausse nouveauté (session 2) ?",
+     "options": [
+      "à son prix élevé et à sa distance",
+      "elle change le décor sans vous changer : le restaurant neuf à conversation identique, la destination lointaine avec la boucle dans la valise ; l'inconnu reste autour du couple au lieu d'être placé entre les 2",
+      "à ce qu'elle est toujours ratée",
+      "à ce qu'elle se fait à la maison"
+     ],
+     "bonneReponse": 1,
+     "feedback": "l'inconnu doit être placé entre vous, pas autour de vous."
+    }
+   ],
+   "fiche": {
+    "titre": "le rendez-vous inédit",
+    "resume": "Voici l'outil qui ramasse tout le niveau, et il tient sur un quart d'heure : le **rendez-vous inédit**. Le principe : à un rythme choisi (chaque semaine, ou toutes les 2 semaines), vous faites ensemble **une chose qu'aucun de vous 2 n'a jamais faite**. Minuscule autorisé, minuscule encouragé : une recette d'un pays dont vous ne savez rien, un quartier jamais exploré à 20 minutes, un jeu jamais essayé, des rôles échangés le temps d'une soirée, 10 mots d'une langue avant le dîner. La seule règle : de l'inconnu pour les 2, placé entre vous. Pourquoi si petit, si souvent ? Parce que **la régularité de l'inédit compte plus que son intensité** : mieux vaut 20 minutes d'inconnu par semaine qu'un grand voyage par an. Le grand format éblouit puis s'espace ; la petite dose entretient l'agrandissement en continu, exactement comme le sas du soir entretient le terrain. Tu reconnais la colonne vertébrale de la dimension, dans sa 3e déclinaison : petit et vrai (niveau 1), petit et tenu (niveau 5), et désormais **petit et inédit bat grand et annulé**. Ton verdict t'attend : ton état d'inédit, ton premier rendez-vous, ton rythme.",
+    "contenu": "le rendez-vous inédit a un ennemi naturel : la panne d'idées, vers la 6e semaine. 2 parades. La réserve commune : une note partagée où chacun jette les idées au fil de l'eau (une devanture aperçue, une envie entendue chez des amis, un plat croisé) ; on ne cherche plus le jour même, on pioche. Et l'alternance des formats : une semaine une activité, une semaine une perception (l'élément de «p», la question d'inconnu), une semaine un inédit relationnel (les rôles échangés) : 3 familles, aucune usure. Dernier repère, le plus important : si les rendez-vous tombent à plat depuis des mois, que les corps s'évitent et que l'élan ne répond plus à rien, ce n'est plus un chantier de nouveauté : c'est une traversée, elle a son niveau (le 9), sa douceur et ses outils. L'inédit est un carburant, pas un pansement : on ne ravive pas un feu sous la pluie, on commence par un toit.\n\nPromesse pour le niveau 8 : le niveau 8 consolide ta phase pratique et l'emmène à son sommet : Éros et distance. Tu vas y apprendre l'art de partir et de revenir, pourquoi vos jardins séparés nourrissent le couple, et comment faire des retrouvailles un rendez-vous du désir."
+   },
+   "exercices": [
+    {
+     "id": "INT.7.S5.E1",
+     "type": "tri",
+     "consigne": "Trie ces 6 stratégies : petite dose qui ravive, ou grand soir qui se reporte ?",
+     "categories": [
+      "Petite dose qui ravive",
+      "Grand soir qui se reporte"
+     ],
+     "items": [
+      {
+       "texte": "Le rendez-vous inédit du mardi : 20 minutes, jamais fait, aucun budget.",
+       "categorie": 0
+      },
+      {
+       "texte": "« Cet été, on fera LE grand voyage qui va tout relancer. »",
+       "categorie": 1
+      },
+      {
+       "texte": "Une semaine sur 2, la question d'inconnu ou l'élément de «p».",
+       "categorie": 0
+      },
+      {
+       "texte": "Attendre l'anniversaire de rencontre pour marquer le coup en grand.",
+       "categorie": 1
+      },
+      {
+       "texte": "La réserve commune d'idées, remplie au fil de l'eau, piochée chaque semaine.",
+       "categorie": 0
+      },
+      {
+       "texte": "« Quand le travail se calmera, on s'y mettra vraiment. »",
+       "categorie": 1
+      }
+     ],
+     "feedback": "la colonne de droite n'est pas malveillante, elle est optimiste : elle croit qu'un événement peut faire le travail d'une habitude. Tu connais la réponse de la dimension : le corps et le lien croient les preuves répétées. Le grand voyage reste bienvenu : comme cerise, jamais comme gâteau."
+    },
+    {
+     "id": "INT.7.S5.E2",
+     "type": "association",
+     "consigne": "Associe chaque situation au réflexe appris dans ce niveau.",
+     "gauche": [
+      "L'ennui s'installe, la boucle pèse.",
+      "Le budget est à zéro ce mois-ci.",
+      "Vous n'avez plus d'idées d'inédit.",
+      "«p» décline ta proposition de la semaine."
+     ],
+     "droite": [
+      "la réserve commune : on pioche, on ne cherche plus à vide",
+      "la loi de la porte : un non complet, zéro facture, une autre porte la semaine suivante",
+      "relancer l'agrandissement : de l'inconnu entre vous, pas un procès à l'autre",
+      "l'inédit gratuit : le quartier, la question d'inconnu, les rôles échangés"
+     ],
+     "paires": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "feedback": "4 obstacles classiques, 4 réponses qui tiennent dans la semaine. Note la 4 : le rendez-vous inédit reste une proposition, jamais un programme imposé, et un non accueilli avec légèreté est un dépôt de plus sur le terrain. La nouveauté aussi respecte la porte."
+    },
+    {
+     "id": "INT.7.S5.E3",
+     "type": "remise_en_ordre",
+     "consigne": "Remets dans l'ordre la logique complète du niveau, du diagnostic à l'outil.",
+     "items": [
+      "La vraie nouveauté agrandit : on en ressort un peu différents, sans kilomètres ni euros.",
+      "L'ennui est un arrêt de croissance : on ne s'ennuie pas de l'autre, on s'ennuie de ne plus grandir ensemble.",
+      "Le rendez-vous inédit installe la petite dose régulière : petit et inédit bat grand et annulé.",
+      "L'inédit partagé et la perception recréent l'écart à domicile : «p» échappe à la carte."
+     ],
+     "ordreCorrect": [
+      1,
+      0,
+      3,
+      2
+     ],
+     "feedback": "un diagnostic, un critère, un mécanisme, une routine : le niveau tient en 4 temps, et aucun ne réclame ni budget ni héroïsme. Si la chaîne t'a semblé couler de source, c'est que l'offensive est prête : il ne reste qu'à dater le premier rendez-vous."
+    },
+    {
+     "id": "INT.7.S5.E4",
+     "type": "vrai_faux",
+     "affirmation": "Si des mois de rendez-vous inédits ne rallument rien et que les corps s'évitent, il faut augmenter la dose de nouveauté.",
+     "bonneReponse": false,
+     "feedback": "quand rien ne répond depuis des mois, ce n'est plus une panne de nouveauté, c'est une traversée, et elle a son propre niveau, le 9, avec sa douceur et ses outils. L'inédit est un carburant, pas un pansement : on ne ravive pas un feu sous la pluie, on commence par un toit. Savoir changer d'outil est aussi une compétence de ce programme."
+    },
+    {
+     "id": "INT.7.S5.E5",
+     "type": "auto_positionnement",
+     "rappelStockage": {
+      "exerciceId": "INT.7.S1.E5",
+      "etiquette": "Ton niveau d'inédit à l'instinct (session 1)",
+      "repli": "Repense au niveau d'inédit que tu avais estimé en session 1 : découverte, boucle douce, ou boucle qui pèse ?"
+     },
+     "question": "Reprends ta réponse de la session 1 et rends ton verdict : votre état d'inédit (découverte, boucle douce, boucle qui pèse), ton premier rendez-vous inédit (lequel, quand), et le rythme que tu crois tenable (hebdomadaire, tous les 15 jours).",
+     "options": [
+      "Découverte",
+      "Boucle douce",
+      "Boucle qui pèse"
+     ],
+     "feedbackCommun": "verdict confirmé ou déplacé, tu repars avec ce qui manque à la plupart des couples installés : un diagnostic juste et une routine datée. Ta réponse est stockée : le niveau 8 s'appuiera dessus pour l'étage suivant, et le niveau 10 viendra vérifier ce que le rendez-vous inédit est devenu.",
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "INT.7.F5",
+    "texte": "le rendez-vous inédit : une chose jamais faite par aucun des 2, à rythme régulier, minuscule autorisé. La régularité bat l'intensité : petit et inédit bat grand et annulé, et l'inédit est un carburant, jamais un pansement."
+   },
+   "action": {
+    "declencheur": "maintenant, avec ta liste et ton verdict sous les yeux.",
+    "action": "date ton premier rendez-vous inédit de la semaine (petit, jamais fait par aucun des 2, proposé et non imposé). Et prédis maintenant ce qu'il produira : un vrai moment de redécouverte, un moment sympa sans étincelle, ou un flop qui vous fera rire. Tu vérifieras ta prédiction au début du niveau 8, et les 3 issues sont des réussites : la redécouverte est le mécanisme en direct ; le moment sympa sans étincelle est un dépôt de plus et un réglage à faire (plus d'inconnu, moins de confort) ; et le flop qui fait rire est peut-être la meilleure issue des 3 : rater ensemble rapproche et ravive, tu l'as appris ici même.",
+    "variante": "datez-le ensemble et ouvrez votre réserve commune d'idées dans la foulée.",
+    "varianteBis": "prépare le tien et note ce que tu espères y voir de «p» : la prédiction affine le regard.",
+    "varianteBisLabel": "Variante solo",
+    "saisie": {
+     "id": "INT.7.S5.PRED",
+     "etiquette": "Ta prédiction pour le niveau 8",
+     "placeholder": "Je date mon premier rendez-vous inédit et je prédis ce qu'il produira : une vraie redécouverte / un moment sympa sans étincelle / un flop qui fait rire"
+    }
+   }
+  }
+ ],
+ "quiz": {
+  "seuil": 7,
+  "questions": [
+   {
+    "id": "INT.7.Q1",
+    "type": "qcm",
+    "question": "l'ennui du couple, au sens de ce niveau, c'est :",
+    "options": [
+     "la preuve que l'amour s'use",
+     "un arrêt de croissance : on ne s'ennuie pas de l'autre, on s'ennuie de ne plus grandir ensemble",
+     "le signe que l'un des 2 est devenu ennuyeux",
+     "une fatalité des couples installés"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "INT.7.Q2",
+    "type": "vrai_faux",
+    "affirmation": "Raviver, c'est rejouer le début : mêmes lieux, mêmes gestes, même premier rendez-vous.",
+    "bonneReponse": false
+   },
+   {
+    "id": "INT.7.Q3",
+    "type": "qcm",
+    "question": "le critère de la vraie nouveauté :",
+    "options": [
+     "le prix",
+     "la distance",
+     "est-ce qu'on en ressort un peu différents ?",
+     "le nombre de photos"
+    ],
+    "bonneReponse": 2
+   },
+   {
+    "id": "INT.7.Q4",
+    "type": "vrai_faux",
+    "affirmation": "Une semaine à l'autre bout du monde ravive forcément plus qu'une recette ratée un mardi soir.",
+    "bonneReponse": false
+   },
+   {
+    "id": "INT.7.Q5",
+    "type": "qcm",
+    "question": "pourquoi l'inédit partagé recrée-t-il l'écart sans fabriquer de distance ?",
+    "options": [
+     "parce qu'il oblige à partir loin",
+     "parce que l'autre, vu en terrain inconnu, échappe à la carte : l'inexploré revient à domicile, et le nous grandit sans avaler les je",
+     "parce qu'il crée du manque",
+     "parce qu'il rend les couples plus occupés"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "INT.7.Q6",
+    "type": "qcm",
+    "question": "« rater ensemble rapproche et ravive » parce que :",
+    "options": [
+     "l'échec est agréable en soi",
+     "la maladresse partagée montre des angles neufs de chacun et fabrique une histoire à nous, les 2 en même temps",
+     "ça évite de recommencer",
+     "ça prouve qu'il ne fallait pas essayer"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "INT.7.Q7",
+    "type": "qcm",
+    "question": "la nouveauté de perception, c'est :",
+    "options": [
+     "attendre que «p» change",
+     "re-voir «p» en changeant de poste d'observation : l'élément, la question d'inconnu, le cadre décalé",
+     "surveiller «p» pour tout savoir",
+     "faire semblant d'être surpris"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "INT.7.Q8",
+    "type": "vrai_faux",
+    "affirmation": "Mieux vaut un grand voyage par an que 20 minutes d'inconnu par semaine.",
+    "bonneReponse": false
+   },
+   {
+    "id": "INT.7.Q9",
+    "type": "qcm",
+    "question": "la solidité, posée au niveau 6 :",
+    "options": [
+     "ne dépendre de personne",
+     "rester pleinement toi-même sous le regard de «p», ni fusion ni coupure",
+     "garder ses distances",
+     "imposer ses choix"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "INT.7.Q10",
+    "type": "qcm",
+    "question": "les 2 chemins vers le désir, découverts au niveau 2 :",
+    "options": [
+     "le bon et le mauvais",
+     "l'étincelle spontanée, et l'appétit qui vient en mangeant (l'envie qui se réveille en chemin, une fois dans le moment)",
+     "le rapide et le lent",
+     "le sien et celui de «p»"
+    ],
+    "bonneReponse": 1
+   }
+  ],
+  "messageValidation": "niveau 7 validé : l'offensive est lancée. Tu tiens le diagnostic (l'ennui est un arrêt de croissance), le critère (en ressortir différents), le mécanisme (l'inédit qui recrée l'écart à domicile), la perception (les 3 postes) et la routine (le rendez-vous inédit). Ta prédiction est posée. Et voici où tu vas : le niveau 8 consolide ta phase pratique et l'emmène à son sommet : Éros et distance. Tu vas y apprendre l'art de partir et de revenir, pourquoi vos jardins séparés nourrissent le couple, et comment faire des retrouvailles un rendez-vous du désir.",
+  "messageEchec": "pas encore, et aucune offensive ne se lance sans un second briefing. Tes 5 fiches mémo tiennent l'essentiel : l'ennui comme arrêt de croissance, le critère de la vraie nouveauté, la maladresse qui rallume, les 3 postes d'observation, le rendez-vous inédit. Relis-les tranquillement et retente quand tu te sens ⟨prête|prêt⟩ : l'inconnu ne se périme pas."
+ },
+ "sources": [
+  "Aron, A. : le modèle de l'élargissement de soi (aimer comme inclusion de l'autre dans le soi, l'agrandissement comme source de l'élan) et les travaux sur les activités nouvelles et stimulantes partagées par les couples installés, socle des sessions 1, 2, 3 et 5.",
+  "Perel, E. : la nouveauté comme perception plutôt que comme activité (re-voir l'autre dans son élément, l'inconnu qui demeure dans le partenaire), socle de la session 4 et continuité avec l'écart du niveau 3 ; la version experte (Éros et distance) est annoncée pour le niveau 8 sans être déployée ici.",
+  "Schnarch, D. : la solidité du niveau 6 comme prérequis de l'audace partagée, arrière-plan de la session 1.",
+  "Nagoski, E. : la continuité avec les niveaux 4 et 5 (le contexte et le terrain comme conditions du carburant), arrière-plan des garde-fous.",
+  "Basson, R. : les 2 chemins du niveau 2, que le rendez-vous inédit nourrit tous les 2, rappel du quiz."
+ ],
+ "special": null
+}
