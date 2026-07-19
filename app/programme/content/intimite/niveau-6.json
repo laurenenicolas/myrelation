@@ -1,0 +1,885 @@
+{
+ "id": "INT.6",
+ "dimension": "intimite_desir",
+ "niveau": 6,
+ "titre": "rester toi sous son regard",
+ "phase": "pratiquer",
+ "sessions": [
+  {
+   "numero": 1,
+   "titre": "tenir debout dans la proximité",
+   "rappels": [
+    {
+     "id": "INT.6.S1.R1",
+     "type": "qcm",
+     "question": "Que fait ton corps en continu (niveau 5), et que retient-on du sol et de l'espace ?",
+     "options": [
+      "il attend un ordre de la volonté ; le sol et l'espace sont la même chose",
+      "il lit le climat et ne se détend que là où le lien est sûr ; la sécurité est le sol, l'air est l'espace, il faut les 2, et l'ennemi reste la fausse fusion",
+      "il ne lit rien ; seul l'espace compte, jamais le sol",
+      "il réagit à la nouveauté ; le sol étouffe, l'espace sauve"
+     ],
+     "bonneReponse": 1,
+     "feedback": "il faut les 2, et ils ne se volent rien : c'est le socle sur lequel ce niveau va planter des vérités."
+    },
+    {
+     "id": "INT.6.S1.R2",
+     "type": "qcm",
+     "question": "Cite les 4 piliers du terrain sûr (niveau 5) :",
+     "options": [
+      "le confort, le calme, le luxe, la routine",
+      "le non accueilli, le corps respecté, l'imperfection permise, le retour après tension",
+      "la transparence, la fusion, la prévisibilité, le contrôle",
+      "les compliments, les cadeaux, les sorties, les surprises"
+     ],
+     "bonneReponse": 1,
+     "feedback": "4 preuves répétées que le corps encaisse une à une."
+    },
+    {
+     "id": "INT.6.S1.R3",
+     "type": "qcm",
+     "question": "La règle du drainage (niveau 5), en une phrase :",
+     "options": [
+      "ce qui se ferme en 24 heures ne s'infiltre pas ; le terrain se dégrade par accumulation, pas par les orages réparés",
+      "un orage détruit toujours durablement le terrain",
+      "mieux vaut ne jamais rouvrir une tension, le temps l'efface",
+      "seules les grandes disputes comptent, les petites s'oublient"
+     ],
+     "bonneReponse": 0,
+     "feedback": "le terrain se dégrade par accumulation de tensions enterrées, pas par les orages réparés."
+    },
+    {
+     "id": "INT.6.S1.P1",
+     "type": "auto_positionnement",
+     "kicker": "Vérification de ta prédiction",
+     "rappelStockage": {
+      "exerciceId": "INT.5.S5.PRED",
+      "etiquette": "Ta prédiction du niveau 5",
+      "repli": "Repense au geste de terrain que tu avais choisi, et à ce qu'il est devenu cette semaine."
+     },
+     "question": "Au niveau 5, tu avais lancé ton geste de terrain (le sas, le point terrain, ou ton bout choisi) et prédit son effet sur le climat : plus de détente perceptible à 2, un mieux chez toi seulement, ou pas de changement visible. Qu'a fait le climat en vrai ?",
+     "options": [
+      "La détente s'est vue à 2",
+      "Le mieux est resté chez moi",
+      "Rien de visible"
+     ],
+     "feedbacksParOption": [
+      "le terrain a répondu en direct, les minutes régulières travaillent : garde le rituel.",
+      "c'est le début normal, le climat se propage toujours d'un corps à l'autre avec un temps de retard : continue de déposer.",
+      "information fidèle : les preuves répétées travaillent sous la surface avant de se voir, et ce niveau apporte justement l'étage qui manquait, la solidité de chacun."
+     ],
+     "stocke": true
+    }
+   ],
+   "fiche": {
+    "titre": "ni te fondre, ni te couper",
+    "resume": "Le niveau 5 l'avait promis : le sol d'abord, les vérités ensuite. Nous y sommes. Voici la compétence de l'étage : la **solidité**, c'est à dire la capacité à **rester pleinement toi-même sous le regard de «p»**. Ni te **fondre** (adopter ses goûts, ses avis, ses envies jusqu'à ne plus savoir où tu commences), ni te **couper** (te protéger en te retirant, en cachant, en vivant à côté). 2 réflexes opposés en apparence : 2 façons de ne pas tenir debout dans la proximité. D'où l'idée qui redresse tout : **le contraire de la fusion n'est pas la distance, c'est la solidité**. On peut être très proche et très soi, c'est même la définition du couple vivant. Le test du jour, simple et redoutable : le **« moi je »**. Peux-tu dire « moi, j'aimerais... », « moi, je ne suis pas d'accord », « moi, j'adore ça » devant «p», sans agressivité et sans excuse, sur les petits sujets comme sur les grands ? Là où le « moi je » circule librement dans les 2 sens, il y a 2 personnes, donc de l'écart, donc du désir possible. Là où il a disparu, le niveau 3 t'a montré ce qui s'endort.",
+    "contenu": "Promesse tenue : le niveau 6 t'emmène un étage plus haut : rester pleinement toi-même sous le regard de «p», dire tes vérités sans abîmer le lien, et la règle d'équilibre qui permet aux couples solides d'être francs et désirants à la fois. On monte.\n\npourquoi ce niveau arrive-t-il après le terrain ? Parce que la solidité ne pousse pas sur un sol miné : dire « moi je » là où le non coûte cher et où les tensions s'enterrent, c'est de l'héroïsme, pas de la croissance. Le niveau 5 a préparé ce qu'il fallait : un climat où l'imperfection est permise et où le froid ne dure pas ; tenir debout y devient un apprentissage au lieu d'un risque. Précision capitale avant d'avancer : la solidité n'est pas le « moi d'abord ». Elle dit « voici où je me tiens » et reste à portée de main ; l'égoïsme dit « voici où je me tiens, débrouille-toi ». Toute la suite du niveau tient dans cette nuance : soi ET proche, jamais soi contre proche."
+   },
+   "exercices": [
+    {
+     "id": "INT.6.S1.E1",
+     "type": "vrai_faux",
+     "affirmation": "Le contraire de la fusion, c'est la distance.",
+     "bonneReponse": false,
+     "feedback": "la distance est l'autre façon de rater la proximité : on ne se perd plus dans l'autre, on se perd loin de l'autre. Le vrai contraire de la fusion, c'est la solidité : être là, tout près, et rester quelqu'un. C'est plus exigeant que les 2 fuites, et c'est là que le désir respire."
+    },
+    {
+     "id": "INT.6.S1.E2",
+     "type": "tri",
+     "consigne": "Trie chaque scène selon ce qu'elle révèle : fusion, coupure, ou solidité.",
+     "categories": [
+      "Fusion",
+      "Coupure",
+      "Solidité"
+     ],
+     "items": [
+      {
+       "texte": "Au restaurant, tu commandes « la même chose » par réflexe, alors qu'un plat te faisait envie.",
+       "categorie": 0
+      },
+      {
+       "texte": "« Moi j'aimerais un été juste nous 2 cette année », dit doucement, en regardant «p».",
+       "categorie": 2
+      },
+      {
+       "texte": "Tu ne racontes plus tes journées : à quoi bon, tu gères ton monde de ton côté.",
+       "categorie": 1
+      },
+      {
+       "texte": "« Moi je déteste ce gris, en vrai. On peut regarder d'autres couleurs ? »",
+       "categorie": 2
+      }
+     ],
+     "feedback": "remarque la texture des 2 solidités : douces, précises, sans procès. La fusion de la scène 1 a l'air d'un détail : c'est un entraînement à disparaître. La coupure de la scène 3 a l'air d'une paix : c'est un déménagement intérieur. Les 2 privent «p» de la même chose : toi."
+    },
+    {
+     "id": "INT.6.S1.E3",
+     "type": "qcm",
+     "question": "« On fait quoi ce week-end ? » demande «p». Depuis des années, ta réponse automatique est « comme tu veux ». Aujourd'hui, tu veux essayer autre chose. Que dit la solidité ?",
+     "options": [
+      "« Comme tu veux. » C'est plus simple, et ça fait plaisir.",
+      "« Moi j'aimerais marcher quelque part, prendre l'air. Et toi, tu avais une envie ? »",
+      "« On fait toujours ce que tu veux, pour une fois on va faire ce que MOI je veux. »",
+      "« Aucune idée. » Et attendre la proposition pour t'y ranger."
+     ],
+     "bonneReponse": 1,
+     "feedback": "la b fait les 2 gestes dans le bon ordre : se positionner (moi j'aimerais) puis inviter (et toi ?). La c accroche un procès au « moi je » : contre-attaque, pas position. Les a et d sont la fusion en 2 costumes, le gentil et le passif. Le « moi je » n'a pas besoin de hausser le ton, juste d'exister."
+    },
+    {
+     "id": "INT.6.S1.E4",
+     "type": "qcm",
+     "question": "Pourquoi le « moi je » nourrit-il le désir, d'après ce que tu sais déjà de la dimension ?",
+     "options": [
+      "parce qu'il impose ses choix, et que le pouvoir attire",
+      "parce qu'il fait exister 2 personnes distinctes, donc de l'écart, donc du mouvement vers",
+      "il ne le nourrit pas : le désir préfère l'harmonie totale",
+      "parce qu'il crée du conflit, et que le conflit excite"
+     ],
+     "bonneReponse": 1,
+     "feedback": "c'est le niveau 3 qui remonte : personne ne désire son propre bras, ni son propre écho. Chaque « moi je » tranquille redessine un contour, et l'élan retrouve un « vers ». Ni pouvoir (a) ni friction (d) : juste 2 « je » visibles sous le même toit."
+    },
+    {
+     "id": "INT.6.S1.E5",
+     "type": "auto_positionnement",
+     "question": "Sous le regard de «p», en ce moment, tu es plutôt : pleinement toi, toi avec des retouches (des goûts lissés, des avis arrondis), une version validée d'avance, ou ça dépend fortement des sujets ?",
+     "options": [
+      "Pleinement moi",
+      "Moi avec des retouches",
+      "Une version validée d'avance",
+      "Ça dépend fortement des sujets"
+     ],
+     "feedbackCommun": "aucune réponse n'est une faute, et la plus fréquente est la dernière : presque tout le monde a ses zones solides et ses zones retouchées. Ta réponse est stockée : les 4 sessions qui viennent vont te montrer où et comment gagner en solidité, et tu rendras ton verdict en session 5.",
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "INT.6.F1",
+    "texte": "la solidité : rester pleinement toi sous le regard de «p», ni fusion ni coupure. Le contraire de la fusion n'est pas la distance, et le test tient en 2 mots : « moi je »."
+   },
+   "action": {
+    "declencheur": "le prochain « on fait quoi ? » ou « tu préfères quoi ? » qui circule entre vous.",
+    "action": "réponds une fois depuis toi (« moi j'aimerais... ») avant de demander l'avis de «p». Une préférence, pas un ultimatum.",
+    "variante": "proposez-vous le jeu du soir : chacun donne un vrai « moi je » sur un petit sujet (un plat, un projet, une envie), et l'autre accueille sans négocier.",
+    "varianteBis": "compte aujourd'hui tes « comme tu veux » automatiques, et note ce que tu aurais répondu depuis toi.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, le mécanisme qui explique presque tout : le regard emprunté, et pourquoi chercher l'approbation en continu éteint précisément ce qu'on espère allumer."
+  },
+  {
+   "numero": 2,
+   "titre": "le regard emprunté",
+   "rappels": [
+    {
+     "id": "INT.6.S2.R1",
+     "type": "qcm",
+     "question": "La solidité (session 1), en une phrase, et ses 2 contraires :",
+     "options": [
+      "se fondre dans l'autre pour ne faire qu'un ; ses contraires sont l'égoïsme et la fierté",
+      "rester pleinement soi-même sous le regard de «p» ; ses 2 contraires : la fusion (se fondre) et la coupure (se retirer)",
+      "garder ses distances par principe ; son seul contraire est la fusion",
+      "imposer ses choix ; ses contraires sont la douceur et l'écoute"
+     ],
+     "bonneReponse": 1,
+     "feedback": "2 façons opposées de ne pas tenir debout dans la proximité : se fondre, ou se retirer."
+    },
+    {
+     "id": "INT.6.S2.R2",
+     "type": "qcm",
+     "question": "Quel est le contraire de la fusion (session 1) ?",
+     "options": [
+      "la distance : s'éloigner pour ne plus se perdre",
+      "la solidité, pas la distance : on peut être très proche et très soi, c'est là que le désir respire",
+      "la coupure : vivre chacun de son côté",
+      "l'indifférence : ne plus rien attendre"
+     ],
+     "bonneReponse": 1,
+     "feedback": "être très proche et très soi en même temps : c'est même la définition du couple vivant."
+    }
+   ],
+   "fiche": {
+    "titre": "on ne désire pas un écho",
+    "resume": "Il existe une façon de se perdre plus discrète que la fusion des goûts : le **regard emprunté**. C'est quand ta valeur du jour dépend de l'approbation de «p» : le compliment du matin te porte jusqu'au soir, le silence du dîner te ruine la nuit, et tu vérifies chaque avis avant de le donner. Conséquences en chaîne : tu ne montres que **l'approuvable** (le film « adoré » depuis 3 ans que tu détestes, le badminton commencé pour suivre et poursuivi par politesse), tu dis **oui pour être ⟨aimée|aimé⟩** plutôt que par envie, et chaque désaccord de «p» atterrit comme un **rejet de toi** au lieu d'un simple avis différent. Et voici le coût que personne ne voit venir : **chercher l'approbation en continu rend moins désirable, pas plus**. Le désir de «p» a besoin de rencontrer quelqu'un : une personne avec des goûts à elle, des angles, des surprises. Un écho qui approuve tout ne se rencontre pas, il se traverse. Le niveau 3 le disait du couple : on ne désire pas son propre bras. Ce niveau le dit de toi : **on ne désire pas un miroir**.",
+    "contenu": "le regard emprunté n'est pas un défaut de caractère, c'est un réflexe appris, souvent bien avant le couple, et il s'entretient d'une logique qui semble imparable : plus j'obtiens d'approbation, plus je suis en sécurité. Le piège : la sécurité obtenue par retouche exige de vérifier sans fin, transforme chaque conversation en audit, et prive le lien du contact avec une personne réelle. La sortie ne consiste pas à cesser d'aimer l'approbation de «p» (elle restera douce) : elle déplace le siège de ta valeur de son regard vers le tien, un « moi je » à la fois. C'est le chantier de la session 3."
+   },
+   "exercices": [
+    {
+     "id": "INT.6.S2.E1",
+     "type": "qcm",
+     "question": "Le regard emprunté, c'est :",
+     "options": [
+      "demander parfois son avis à «p»",
+      "faire dépendre ta valeur du jour de l'approbation de «p», au point de ne montrer que l'approuvable",
+      "aimer recevoir des compliments",
+      "regarder «p» avec admiration"
+     ],
+     "bonneReponse": 1,
+     "feedback": "aimer l'approbation est humain (réponses a, c, d : rien à corriger). Le regard emprunté commence quand elle cesse d'être un plaisir pour devenir le thermomètre de ta valeur : chaque avis se fait vérifier avant de sortir, et la personne réelle passe en coulisses."
+    },
+    {
+     "id": "INT.6.S2.E2",
+     "type": "qcm",
+     "question": "Depuis 3 ans, tu regardes avec «p» une série que tu n'aimes pas, en disant « j'adore ». Ce soir, l'épisode se lance. Qu'est-ce que cette scène coûte vraiment, au sens de ce niveau ?",
+     "options": [
+      "rien : c'est un gentil compromis comme il en faut",
+      "une soirée par semaine, c'est tout",
+      "un entraînement répété à montrer l'approuvable plutôt que le vrai, et une personne de moins dans le canapé",
+      "le prix de la série en streaming"
+     ],
+     "bonneReponse": 2,
+     "feedback": "le compromis assumé (« je n'adore pas, mais je regarde pour être avec toi ») est parfaitement solide : il dit le vrai ET choisit la proximité. Le « j'adore » simulé entraîne à disparaître. La différence ne tient pas à la série : elle tient à qui est assis dans le canapé."
+    },
+    {
+     "id": "INT.6.S2.E3",
+     "type": "tri",
+     "consigne": "Trie ces 6 gestes : regard emprunté, ou solidité tranquille ?",
+     "categories": [
+      "Regard emprunté",
+      "Solidité tranquille"
+     ],
+     "items": [
+      {
+       "texte": "Vérifier l'expression de «p» avant de finir ta phrase, et l'adoucir en route.",
+       "categorie": 0
+      },
+      {
+       "texte": "« Je n'ai pas aimé ce film, mais j'ai adoré le voir avec toi. »",
+       "categorie": 1
+      },
+      {
+       "texte": "Dire oui à la soirée de samedi par peur du froid, pas par envie.",
+       "categorie": 0
+      },
+      {
+       "texte": "« Le badminton, en vrai, ce n'est pas pour moi. Je te regarderai jouer de temps en temps. »",
+       "categorie": 1
+      },
+      {
+       "texte": "Reposter l'avis de «p» comme le tien en dîner, alors que tu penses autrement.",
+       "categorie": 0
+      },
+      {
+       "texte": "Garder ton avis différent et le dire après avoir écouté le sien, sans hausser le ton.",
+       "categorie": 1
+      }
+     ],
+     "feedback": "remarque les gestes 2 et 4 : ils déçoivent potentiellement «p» d'un degré, et ils livrent quelque chose de bien plus précieux que l'approbation : une personne réelle, localisable, avec des contours. C'est exactement ce que le désir vient chercher. Les gestes 1, 3 et 5, eux, achètent de la tranquillité avec de la présence : le change coûte cher."
+    },
+    {
+     "id": "INT.6.S2.E4",
+     "type": "association",
+     "consigne": "Associe chaque signal du regard emprunté à ce qu'il fait au désir du couple.",
+     "gauche": [
+      "Ne montrer que l'approuvable.",
+      "Dire oui pour être ⟨aimée|aimé⟩ plutôt que par envie.",
+      "Vivre chaque désaccord comme un rejet de soi.",
+      "Vérifier le thermomètre du regard de «p» en continu."
+     ],
+     "droite": [
+      "les oui perdent leur valeur : «p» ne sait plus lesquels sont vrais.",
+      "l'écart disparaît : plus de surprise, plus de contour, plus de mouvement vers.",
+      "la franchise devient impossible : chaque vérité risque une blessure d'identité.",
+      "la présence se vide : tu es là, mais en audit, jamais en contact."
+     ],
+     "paires": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "feedback": "4 signaux, 4 fuites du même réservoir. Relis la paire 2a : quand les oui sont parfois des retouches, même les vrais perdent leur poids, et le cercle du niveau 2 tourne à vide. Rendre leur valeur aux oui commence par rendre leur droit aux non."
+    },
+    {
+     "id": "INT.6.S2.E5",
+     "type": "vrai_faux",
+     "affirmation": "Plus tu obtiens l'approbation de «p», plus tu deviens désirable à ses yeux.",
+     "bonneReponse": false,
+     "feedback": "l'approbation fait du bien au lien, et la quête d'approbation en continu fait l'inverse : elle lisse les contours, éteint les surprises, et transforme une personne en écho. Le désir de «p» cherche quelqu'un à rencontrer, pas un miroir à traverser. La bonne nouvelle : chaque « moi je » tranquille redessine un contour, et ça se travaille dès demain."
+    }
+   ],
+   "memo": {
+    "id": "INT.6.F2",
+    "texte": "le regard emprunté : quand ta valeur dépend de l'approbation de «p», tu ne montres que l'approuvable, et l'écho remplace la personne. On ne désire pas un miroir : le siège de ta valeur se déplace de son regard vers le tien."
+   },
+   "action": {
+    "declencheur": "aujourd'hui, au premier moment où tu sens ta phrase se retoucher en route (un avis adouci, un goût lissé, un oui de confort).",
+    "action": "note ce que tu aurais dit sans retouche. Juste le noter, sans obligation de le dire : tu cartographies ton regard emprunté.",
+    "variante": "raconte à «p» une retouche ancienne et drôle (la série, le badminton) et ce qu'elle t'a appris. Riez-en ensemble : c'est déjà de la solidité.",
+    "varianteBis": "repère ton thermomètre : quel signal de «p» (un silence, un froncement, un ton) fait le plus varier ta météo intérieure ?",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, le cœur pratique du niveau : dire une vérité inconfortable sans casser, et la tenir sans la retirer."
+  },
+  {
+   "numero": 3,
+   "titre": "la vérité qui tient debout",
+   "rappels": [
+    {
+     "id": "INT.6.S3.R1",
+     "type": "qcm",
+     "question": "Le regard emprunté (session 2), et son coût sur le désir :",
+     "options": [
+      "demander un avis de temps en temps ; ça n'a aucun coût",
+      "quand ta valeur dépend de l'approbation de «p», tu ne montres que l'approuvable, et l'écho remplace la personne : on ne désire pas un miroir",
+      "trop complimenter l'autre ; ça le rend arrogant",
+      "regarder l'autre avec admiration ; ça éteint le désir"
+     ],
+     "bonneReponse": 1,
+     "feedback": "l'écho remplace la personne, et le désir cherche quelqu'un à rencontrer."
+    },
+    {
+     "id": "INT.6.S3.R2",
+     "type": "qcm",
+     "question": "Le test du « moi je » (session 1), et sa bonne texture :",
+     "options": [
+      "dire « moi je » en haussant le ton pour s'imposer",
+      "pouvoir dire « moi j'aimerais », « moi je ne suis pas d'accord » sans agressivité et sans excuse : une position douce, se positionner puis inviter",
+      "ne parler que de soi et couper la parole",
+      "garder ses préférences pour soi, par respect"
+     ],
+     "bonneReponse": 1,
+     "feedback": "une position douce, pas une contre-attaque : se positionner, puis inviter."
+    }
+   ],
+   "fiche": {
+    "titre": "dire depuis soi, tenir 60 secondes, ne pas retirer",
+    "resume": "Une vérité inconfortable (une envie jamais dite, un « ça ne me convient plus », un désaccord de fond) se dit en 3 gestes. **1 : dire depuis soi.** « Moi, j'aimerais un été juste nous 2 cette année » et non « on ne fait jamais rien tous les 2 » : la première phrase ouvre une fenêtre sur toi, la seconde ouvre un procès contre «p». **2 : tenir les 60 premières secondes.** Si «p» accuse le coup (« mais on a toujours fait ça avec la bande... »), ton travail n'est ni de contre-attaquer ni de t'effondrer : respirer, rester, laisser l'inconfort exister sans le fuir. L'inconfort de «p» ne réclame pas d'extincteur : c'est le bruit normal d'une vérité qui atterrit. **3 : ne pas retirer.** Le réflexe qui ruine tout : « non mais oublie, c'était rien » pour acheter la paix. Retirer sa vérité abîme les 2 : ça prive «p» de te connaître, et ça t'apprend à disparaître. On peut adoucir la forme, reporter la suite de la conversation, entendre pleinement la version de «p» : on ne rembobine pas le vrai. Et la boussole qui distingue tout : **la franchise n'est pas la brutalité**. La vérité se dit avec soin ; les gants qui l'étouffent et le marteau qui l'assène sont 2 façons de la rater.",
+    "contenu": "tenir les 60 premières secondes est une compétence physique avant d'être morale : le corps qui voit «p» accuser le coup déclenche une alarme (répare, retire, rassure), et c'est cette alarme, pas la vérité, qui fait dire « oublie ». S'apaiser soi-même (une respiration lente, les pieds au sol, se rappeler « son inconfort n'est pas ma catastrophe ») laisse la phrase vivre assez longtemps pour que «p» la rencontre vraiment. Précision d'équité : tenir sa vérité n'est jamais l'imposer : la version de «p» pèse autant (« moi, la bande, ça me ressource »), et 2 vérités posées valent mieux qu'une victoire. Et si le sujet touche la direction de vie elle-même (enfants, lieu, projets), la conversation a une maison dédiée : la dimension Projet commun."
+   },
+   "exercices": [
+    {
+     "id": "INT.6.S3.E1",
+     "type": "qcm",
+     "question": "Tu te lances : « moi, j'aimerais un été juste nous 2 cette année. » Silence. Puis «p», qui accuse le coup : « mais... on a toujours fait ça avec la bande. Ils vont dire quoi ? » Que fait la solidité dans les 60 secondes qui suivent ?",
+     "options": [
+      "« Non mais oublie, c'était juste une idée comme ça. » Et relancer la série.",
+      "« Voilà, c'est toujours pareil, la bande passe avant nous. »",
+      "Respirer, rester, et : « je sais, ça bouscule. Ce n'est pas contre eux : c'est une envie de nous. Raconte-moi ce que ça te fait. »",
+      "« Laisse tomber, on en reparlera quand tu seras moins susceptible. »"
+     ],
+     "bonneReponse": 2,
+     "feedback": "la c fait les 3 gestes : la vérité reste posée, le calme tient, et la version de «p» se trouve invitée sans que la tienne se rembobine. La a retire (et t'apprend à disparaître), la b transforme la fenêtre en procès, la d punit «p» d'avoir ressenti quelque chose. Note le détail qui change tout dans la c : l'inconfort de «p» reçoit un accueil, pas un extincteur."
+    },
+    {
+     "id": "INT.6.S3.E2",
+     "type": "vrai_faux",
+     "affirmation": "Retirer sa vérité (« oublie, c'était rien ») dès que «p» accuse le coup protège le couple.",
+     "bonneReponse": false,
+     "feedback": "ça protège la minute et ça coûte au couple : «p» perd une occasion de te connaître, tu t'entraînes à disparaître, et la vérité repart sous le tapis du niveau 5. La paix achetée par retrait est une fausse paix, tu sais la reconnaître."
+    },
+    {
+     "id": "INT.6.S3.E3",
+     "type": "qcm",
+     "question": "« Dire depuis soi », concrètement, c'est :",
+     "options": [
+      "commencer toutes ses phrases par « moi je » en haussant le ton",
+      "parler de ton envie ou de ton ressenti (« moi j'aimerais... ») plutôt que d'instruire le dossier de «p» (« tu ne... jamais »)",
+      "ne parler que de soi et couper la parole",
+      "dire les choses par message pour éviter le regard"
+     ],
+     "bonneReponse": 1,
+     "feedback": "la différence tient à la direction de la phrase : la fenêtre (voici ce qui se passe en moi) contre le procès (voici ce qui cloche chez toi). La même vérité, dite par la fenêtre, a toutes ses chances d'être entendue ; dite par le procès, elle déclenche la défense avant même d'être comprise. La grammaire sans coupable du niveau 3 travaille encore ici."
+    },
+    {
+     "id": "INT.6.S3.E4",
+     "type": "tri",
+     "consigne": "Trie ces 6 phrases : franchise qui tient debout, ou brutalité déguisée en franchise ?",
+     "categories": [
+      "Franchise qui tient debout",
+      "Brutalité déguisée"
+     ],
+     "items": [
+      {
+       "texte": "« Moi, j'ai besoin qu'on parle du rythme de nos week-ends, il m'épuise. »",
+       "categorie": 0
+      },
+      {
+       "texte": "« Je dis juste la vérité : cette tenue ne te va pas du tout. »",
+       "categorie": 1
+      },
+      {
+       "texte": "« Ce que tu as dit devant tes amis m'a blessé, j'aimerais qu'on en parle. »",
+       "categorie": 0
+      },
+      {
+       "texte": "« Moi au moins je suis franc : tu es devenu ennuyeux. »",
+       "categorie": 1
+      },
+      {
+       "texte": "« J'ai remarqué que je dis oui par habitude le dimanche. En vrai, j'aimerais parfois autre chose. »",
+       "categorie": 0
+      },
+      {
+       "texte": "« Faut pas m'en vouloir d'être cash, c'est mon caractère. »",
+       "categorie": 1
+      }
+     ],
+     "feedback": "le test est infaillible : la franchise parle de soi et ouvre une conversation ; la brutalité juge et se donne un alibi (« je dis juste la vérité », « c'est mon caractère »). Quand une phrase réclame un alibi, ce n'est pas une vérité qui sort, c'est un coup."
+    },
+    {
+     "id": "INT.6.S3.E5",
+     "type": "auto_positionnement",
+     "question": "La vérité que tu retiens en ce moment, s'il y en a une : une envie jamais dite, un désaccord évité, un « ça ne me convient plus » qui attend, ou rien à signaler ?",
+     "options": [
+      "Une envie jamais dite",
+      "Un désaccord évité",
+      "Un « ça ne me convient plus » qui attend",
+      "Rien à signaler"
+     ],
+     "feedbackCommun": "la nommer ici, c'est déjà la sortir du regard emprunté : elle existe, indépendamment de l'accueil qu'elle recevra. Ta réponse est stockée : la session 5 te proposera d'en faire (ou pas) ta vérité de la semaine, à ton rythme, forme choisie, moment choisi. Et « rien à signaler » est une vraie réponse : certains chapitres sont à jour.",
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "INT.6.F3",
+    "texte": "une vérité qui tient debout : dire depuis soi (la fenêtre, pas le procès), tenir les 60 premières secondes (son inconfort n'est pas ta catastrophe), ne pas retirer. La franchise parle de soi ; la brutalité juge et s'invente des alibis."
+   },
+   "action": {
+    "declencheur": "aujourd'hui ou demain, un moment calme, choisi par toi.",
+    "action": "dis une vérité petite mais vraie (« moi, en fait, je préfère... », « moi, ça me pèse un peu quand... ») en tenant les 60 premières secondes sans la retirer.",
+    "variante": "proposez-vous l'échange équitable : chacun offre une petite vérité, l'autre accueille avec la question de version avant de répondre.",
+    "varianteBis": "écris ta vérité retenue en version fenêtre (« moi, je... ») et garde-la : la session 5 t'y ramènera.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, ce qui rend tout ça finançable : la règle d'équilibre, et pourquoi les couples les plus francs sont ceux qui déposent le plus."
+  },
+  {
+   "numero": 4,
+   "titre": "la règle d'équilibre",
+   "rappels": [
+    {
+     "id": "INT.6.S4.R1",
+     "type": "qcm",
+     "question": "Les 3 gestes d'une vérité qui tient debout (session 3) :",
+     "options": [
+      "préparer le dossier, choisir ses preuves, gagner le débat",
+      "dire depuis soi (la fenêtre, pas le procès), tenir les 60 premières secondes, ne pas retirer ; et la boussole : franchise, jamais brutalité",
+      "attendre le bon moment, adoucir à l'extrême, laisser tomber si ça résiste",
+      "dire par message, couper le téléphone, voir plus tard"
+     ],
+     "bonneReponse": 1,
+     "feedback": "la fenêtre plutôt que le procès, le calme tenu, le vrai qui ne se rembobine pas."
+    },
+    {
+     "id": "INT.6.S4.R2",
+     "type": "qcm",
+     "question": "Pourquoi la version retouchée de toi éteint-elle le désir de «p» (session 2) ?",
+     "options": [
+      "parce qu'elle est trop parfaite, et la perfection lasse",
+      "parce que le désir a besoin de rencontrer quelqu'un, avec des contours et des surprises : un écho qui approuve tout ne se rencontre pas, on ne désire pas un miroir",
+      "parce qu'elle rend l'autre jaloux",
+      "elle ne l'éteint pas : l'approbation nourrit toujours le désir"
+     ],
+     "bonneReponse": 1,
+     "feedback": "on ne désire pas un miroir : le désir cherche une personne, pas un écho."
+    }
+   ],
+   "fiche": {
+    "titre": "la franchise se finance",
+    "resume": "Pourquoi certains couples encaissent les vérités sans trembler, quand d'autres se fissurent au premier désaccord ? La réponse tient dans une **règle d'équilibre** observée chez les couples qui durent : autour des moments difficiles, il faut environ **5 dépôts positifs pour 1 retrait**. Un retrait, c'est tout ce qui pèse : une vérité qui pique, une friction, un reproche, un soir de froid. Un dépôt, c'est tout ce qui nourrit : le merci précis, le thé posé sans un mot à côté de ton livre, le message de 15h07 sans raison, le fou rire, la main qui s'attarde, l'attention vraie de 5 minutes. La logique est celle d'un **solde** : une vérité inconfortable atterrit bien sur un compte garni, mal sur un compte à découvert. D'où l'idée qui renverse la morale habituelle : **la franchise n'est pas un droit qu'on prend, c'est un luxe qu'on finance**, et les couples les plus francs sont ceux qui déposent le plus. Attention au contresens qui ruinerait tout : c'est un **climat, pas un tableur**. On ne compte pas ses dépôts, on ne facture rien, on ne dit jamais « j'ai déposé 5, tu me dois une vérité » : on entretient un solde comme on entretient le terrain du niveau 5, par petites preuves répétées.",
+    "contenu": "la règle d'équilibre éclaire 2 mystères du niveau. Pourquoi ta vérité passe-t-elle mieux certaines semaines ? Le solde varie : la même phrase sonne fenêtre sur un compte garni, ultime reproche sur un compte à sec. Pourquoi le regard emprunté s'accroche-t-il tant ? Sur un solde pauvre, chaque désaccord menace le lien et retoucher devient une survie ; sur un solde riche, un désaccord n'est qu'un désaccord. Conclusion pratique : déposer n'est ni flatterie ni calcul, c'est fabriquer l'espace où les vérités deviennent dicibles et où les « moi je » ne coûtent plus rien. Le solde est le sol du niveau 5 version cœur : comme lui, il se nourrit en minutes."
+   },
+   "exercices": [
+    {
+     "id": "INT.6.S4.E1",
+     "type": "association",
+     "consigne": "Associe chaque geste de la semaine à sa nature dans la règle d'équilibre.",
+     "gauche": [
+      "Le thé posé sans un mot à côté de ton livre.",
+      "« Moi, j'aimerais qu'on revoie le rythme de nos week-ends. »",
+      "Le message de 15h07 : « rien d'urgent, je pensais à toi. »",
+      "3 soirs de froid après la remarque de dimanche."
+     ],
+     "droite": [
+      "un dépôt discret, de ceux qui garnissent le solde sans bruit",
+      "un retrait légitime : une vérité qui pique, finançable sur un compte garni",
+      "un dépôt gratuit, sans occasion ni raison, les plus puissants",
+      "un retrait subi, de ceux qui vident le compte sans rien acheter"
+     ],
+     "paires": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "feedback": "remarque la différence entre les 2 retraits : le b achète quelque chose de précieux (une vérité posée), le d ne finance rien, il fuit. Les vérités coûtent et enrichissent ; le froid coûte et appauvrit. Un couple solide choisit les retraits qui en valent la peine, et dépose plus qu'il ne retire."
+    },
+    {
+     "id": "INT.6.S4.E2",
+     "type": "qcm_multi",
+     "question": "Coche tout ce qui constitue un dépôt au sens de la règle d'équilibre.",
+     "options": [
+      "le merci précis (« merci d'avoir gardé ma soirée de jeudi libre »)",
+      "l'attention vraie de 5 minutes, téléphone retourné",
+      "le compliment stratégique lancé juste avant de demander quelque chose",
+      "le fou rire partagé, même sur une bêtise",
+      "le geste tendre sans agenda, en passant"
+     ],
+     "bonnesReponses": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "feedback": "l'intrus est le c, et pour une raison que tu connais depuis le niveau 5 : les corps détectent toutes les stratégies. Un dépôt intéressé est un retrait déguisé : il apprend à «p» que la douceur annonce une facture. Les vrais dépôts n'achètent rien : c'est exactement ce qui les rend puissants."
+    },
+    {
+     "id": "INT.6.S4.E3",
+     "type": "qcm",
+     "question": "Semaine de rush : dossiers, horaires impossibles, énergie à zéro. Impossible de faire de grands dépôts, et pourtant tu sens le solde baisser. Que fait la règle d'équilibre ?",
+     "options": [
+      "rien : on rattrapera tout avec un grand week-end quand ça se calmera",
+      "des dépôts miniatures mais quotidiens, choisis dans ce qui touche vraiment «p» : le message de 3 mots, la main sur l'épaule en passant, le « je pense à nous » du soir",
+      "prévenir «p» qu'il ne faut rien attendre ce mois-ci",
+      "forcer un grand dîner malgré l'épuisement, pour marquer le coup"
+     ],
+     "bonneReponse": 1,
+     "feedback": "si tu as suivi la dimension Langages d'amour, tu reconnais les gestes à basse bande passante et la règle du langage de l'autre ; sinon, l'essentiel tient en une phrase : chaque personne a ses dépôts préférés, et un geste minuscule déposé dans le langage de «p» compte plus qu'un grand geste déposé dans le tien. Les semaines chargées ne suspendent pas le solde : elles le miniaturisent. Et tu connais la devise depuis le niveau 5 : petit et tenu bat grand et annulé."
+    },
+    {
+     "id": "INT.6.S4.E4",
+     "type": "qcm",
+     "question": "Que devient la règle d'équilibre si on la transforme en tableur (« j'ai déposé 5, tu me dois... ») ?",
+     "options": [
+      "elle devient plus efficace : ce qui se mesure s'améliore",
+      "elle s'inverse : chaque dépôt devient une créance, donc un retrait déguisé, et le solde s'effondre",
+      "rien ne change : l'important, c'est le total",
+      "elle devient plus juste"
+     ],
+     "bonneReponse": 1,
+     "feedback": "le solde est un climat : il se nourrit de gestes gratuits et meurt à la première facture. La comptabilité punitive du niveau 5 rôde ici sous un autre costume. Version saine : on dépose parce qu'on aime, et on laisse le total tranquille."
+    },
+    {
+     "id": "INT.6.S4.E5",
+     "type": "vrai_faux",
+     "affirmation": "Dans un couple solide, on évite au maximum les retraits, vérités comprises.",
+     "bonneReponse": false,
+     "feedback": "un couple sans aucun retrait est un couple qui retouche, tu l'as vu en session 2. La cible n'est pas zéro retrait : c'est un solde garni qui rend les bons retraits finançables, les vérités, les désaccords utiles, les « moi je » qui piquent un peu. On ne protège pas un couple en le privant de vérités : on le finance pour qu'il puisse se les offrir."
+    }
+   ],
+   "memo": {
+    "id": "INT.6.F4",
+    "texte": "la règle d'équilibre : environ 5 dépôts pour 1 retrait, en climat, jamais en tableur. La franchise est un luxe qui se finance, et les dépôts miniatures dans le langage de «p» comptent double les semaines chargées."
+   },
+   "action": {
+    "declencheur": "aujourd'hui, 3 occasions, où tu veux.",
+    "action": "fais 3 dépôts gratuits, dont au moins 1 dans ce qui touche vraiment «p» (son langage, pas le tien). Aucune annonce, aucune facture.",
+    "variante": "ce soir, dites-vous chacun le dépôt reçu qui vous a le plus touché cette semaine : vous venez d'échanger vos modes d'emploi.",
+    "varianteBis": "estime honnêtement votre solde du mois, et note le dépôt miniature que tu peux tenir chaque jour de rush.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, l'assemblage : pourquoi le désir des couples qui durent est porté par 2 personnes entières, et ton verdict de solidité."
+  },
+  {
+   "numero": 5,
+   "titre": "2 personnes entières",
+   "rappels": [
+    {
+     "id": "INT.6.S5.R1",
+     "type": "qcm",
+     "question": "La règle d'équilibre (session 4), et son piège :",
+     "options": [
+      "1 dépôt pour 1 retrait, à tenir à parts exactes ; son piège est d'en faire trop",
+      "environ 5 dépôts pour 1 retrait, en climat ; le piège : le tableur, qui transforme chaque dépôt en créance et fait s'effondrer le solde",
+      "zéro retrait, jamais de friction ; son piège est l'ennui",
+      "le total ne compte pas ; le piège est de trop réfléchir"
+     ],
+     "bonneReponse": 1,
+     "feedback": "un climat, jamais un tableur : le solde meurt à la première facture."
+    },
+    {
+     "id": "INT.6.S5.R2",
+     "type": "qcm",
+     "question": "Pourquoi ne désire-t-on pas un écho (session 2) ?",
+     "options": [
+      "parce qu'un écho est trop prévisible et ennuyeux à regarder",
+      "parce que le désir a besoin de rencontrer quelqu'un : des contours, des goûts, des surprises ; un miroir qui approuve tout se traverse, il ne se rencontre pas",
+      "parce qu'un écho ne fait jamais de compliments",
+      "on peut désirer un écho, si on l'aime assez"
+     ],
+     "bonneReponse": 1,
+     "feedback": "un miroir se traverse, une personne se rencontre : c'est cette rencontre que le désir vient chercher."
+    }
+   ],
+   "fiche": {
+    "titre": "le socle du désir long",
+    "resume": "Voici où mène tout le niveau, et avec lui la moitié de la dimension : **le désir des couples qui durent est porté par 2 personnes entières qui se choisissent**. Pas par 2 moitiés qui se complètent (la fusion en costume romantique), pas par 2 reflets qui s'approuvent (le regard emprunté à 2). 2 personnes qui ont des goûts, des vérités, des jardins, des « moi je », et qui, depuis cette solidité, se tournent l'une vers l'autre et disent : toi. Relis le niveau 3 avec les yeux d'aujourd'hui : il te demandait de cultiver l'air, l'écart, la distance moyenne. Ce niveau te révèle le secret de fabrication : **tu es l'air**. Chaque « moi je » tranquille, chaque vérité tenue, chaque contour assumé recrée l'écart dont l'élan a besoin, de l'intérieur, sans fabriquer un centimètre de manque. D'où la dernière idée qui pique, la plus belle : **devenir plus solide est le cadeau le plus érotique que tu puisses faire au couple**. Travailler sur soi n'est pas un détour avant de travailler sur le désir : c'est le travail lui-même. Ton verdict t'attend : ton état de solidité, ta vérité (choisie ou différée), ton plan de dépôts.",
+    "contenu": "cette bascule inverse le réflexe courant : face à un désir en berne, on cherche quoi ajouter au couple (sorties, surprises, techniques). Une part de la réponse ne s'ajoute pas, elle se construit en chacun : une personne qui sait où elle se tient et finance sa franchise en dépôts redevient quelqu'un, au sens plein du niveau 3, en continu. Dernier garde-fou avant de refermer : la solidité se construit avec le lien, jamais contre lui. Si « devenir plus solide » commençait à ressembler à « préparer sa sortie » ou à « ne plus rien devoir à personne », ce ne serait plus de la différenciation, ce serait de la coupure en costume de développement personnel. La cible reste la même depuis la session 1 : soi ET proche. Le niveau 7 prend la suite avec l'autre moitié du chantier : l'inédit qui vous agrandit à 2.\n\nPromesse pour le niveau 7 : le niveau 7 passe à l'offensive : raviver. Tu vas découvrir pourquoi la vraie nouveauté n'est pas celle qu'on achète mais celle qui vous agrandit à 2, et comment l'inédit partagé redonne au désir l'écart dont il vit, avec des gestes concrets dès cette semaine."
+   },
+   "exercices": [
+    {
+     "id": "INT.6.S5.E1",
+     "type": "tri",
+     "consigne": "Trie ces 6 visions du couple : socle du désir long, ou piège en costume romantique ?",
+     "categories": [
+      "Socle du désir long",
+      "Piège en costume romantique"
+     ],
+     "items": [
+      {
+       "texte": "« Tu es ma moitié : sans toi je ne suis rien. »",
+       "categorie": 1
+      },
+      {
+       "texte": "« 2 personnes entières qui se choisissent, encore, ce matin. »",
+       "categorie": 0
+      },
+      {
+       "texte": "« On est d'accord sur tout, c'est ça l'amour. »",
+       "categorie": 1
+      },
+      {
+       "texte": "« J'aime ton monde, tu aimes le mien, et on se raconte. »",
+       "categorie": 0
+      },
+      {
+       "texte": "« Il me complète : il vit ce que je n'ose pas vivre. »",
+       "categorie": 1
+      },
+      {
+       "texte": "« Nos 2 'moi je' tiennent dans la même cuisine sans se marcher dessus. »",
+       "categorie": 0
+      }
+     ],
+     "feedback": "les 3 pièges sont les plus romantiques en apparence : la moitié (1), l'accord total (3), la complétude par procuration (5) racontent la même histoire, celle d'une personne incomplète qui a besoin de l'autre pour exister. Le désir préfère l'autre histoire : 2 entiers qui choisissent. Besoin rassure, choix allume."
+    },
+    {
+     "id": "INT.6.S5.E2",
+     "type": "remise_en_ordre",
+     "consigne": "Remets dans l'ordre la logique complète du niveau, de la posture au désir.",
+     "items": [
+      "Le solde garni rend les vérités finançables : environ 5 dépôts pour 1 retrait.",
+      "La solidité : rester soi sous le regard, ni fusion ni coupure.",
+      "2 personnes entières se choisissent : l'écart vit de l'intérieur, le désir a de nouveau un « vers ».",
+      "Les vérités dites depuis soi, tenues 60 secondes, jamais retirées, redessinent les contours."
+     ],
+     "ordreCorrect": [
+      1,
+      3,
+      0,
+      2
+     ],
+     "feedback": "relis la chaîne : une posture, des vérités, un financement, un désir. Aucun maillon ne parle de séduction, et toute la chaîne y mène : cousine du niveau 4, la meilleure chose pour ton désir s'appelle ici devenir quelqu'un."
+    },
+    {
+     "id": "INT.6.S5.E3",
+     "type": "association",
+     "consigne": "Associe chaque situation au réflexe de solidité appris dans ce niveau.",
+     "gauche": [
+      "Tu sens ta phrase se retoucher en route pour plaire.",
+      "Une vérité attend depuis des semaines, et le moment semble venu.",
+      "«p» accuse le coup après ton « moi je ».",
+      "La semaine s'annonce rude, et le solde est moyen."
+     ],
+     "droite": [
+      "dire depuis soi, et tenir les 60 premières secondes sans retirer",
+      "respirer, rester : son inconfort n'est pas ta catastrophe, et sa version est invitée",
+      "les dépôts miniatures quotidiens, dans le langage de «p»",
+      "noter la version sans retouche, et déplacer le siège de ta valeur vers toi"
+     ],
+     "paires": [
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     "feedback": "4 réflexes, un seul mouvement : exister pleinement, avec soin. Si ces associations sont venues sans effort, la solidité n'est plus un concept : c'est une boîte à gestes qui tient dans une journée ordinaire."
+    },
+    {
+     "id": "INT.6.S5.E4",
+     "type": "vrai_faux",
+     "affirmation": "Travailler sur sa propre solidité, c'est s'éloigner du travail sur le désir du couple.",
+     "bonneReponse": false,
+     "feedback": "c'est le travail lui-même : chaque contour assumé recrée l'écart, chaque vérité tenue rend le couple plus réel, chaque dépôt finance la franchise. Tu es l'air que le niveau 3 demandait de cultiver. Une seule vigilance : la solidité se construit avec le lien, jamais contre lui, soi ET proche, jusqu'au bout."
+    },
+    {
+     "id": "INT.6.S5.E5",
+     "type": "auto_positionnement",
+     "rappelStockage": {
+      "exerciceId": "INT.6.S1.E5",
+      "etiquette": "Ton état sous le regard à l'instinct (session 1)",
+      "repli": "Repense à l'état que tu avais estimé en session 1 : pleinement toi, toi avec des retouches, ou une version validée d'avance ?"
+     },
+     "question": "Reprends ta réponse de la session 1 et rends ton verdict : ton état sous le regard de «p» (pleinement toi, retouché par zones, en version validée), ta vérité de la session 3 (tu la dis cette semaine, tu la différes en la gardant au chaud, ou rien en attente), et ton plan de dépôts (le geste miniature que tu tiens chaque jour).",
+     "options": [
+      "Pleinement moi",
+      "Retouché par zones",
+      "En version validée"
+     ],
+     "feedbackCommun": "verdict confirmé ou déplacé, tu sais désormais où tu te tiens : la définition même du niveau. Ta réponse est stockée, les niveaux 8 et 10 sauront la retrouver, et ta vérité différée reste à toi : pas de date limite, seulement un propriétaire.",
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "INT.6.F5",
+    "texte": "le désir long est porté par 2 personnes entières qui se choisissent : besoin rassure, choix allume. Tu es l'air du niveau 3, et devenir plus solide est le cadeau le plus érotique que tu puisses faire au couple."
+   },
+   "action": {
+    "declencheur": "cette semaine, une occasion simple, choisie par toi.",
+    "action": "offre-toi un « moi je » de la semaine : une préférence, une envie ou un avis exprimé depuis toi, sans excuse et sans agressivité (ta vérité de la session 3 si tu l'as choisie, ou un « moi je » plus léger sinon). Et prédis maintenant ce que ça te fera : une fierté tranquille, un inconfort qui passe, ou rien de notable. Tu vérifieras ta prédiction au début du niveau 7, et les 3 issues sont des réussites : la fierté tranquille est la signature d'un contour retrouvé ; l'inconfort qui passe est le prix normal des premières fois, il fond avec la répétition ; et le rien de notable est une information fidèle : certains « moi je » étaient déjà plus mûrs qu'on ne le croyait, la solidité avance parfois en silence.",
+    "variante": "invite «p» à poser son propre « moi je » en retour, et accueillez-vous mutuellement sans négocier.",
+    "varianteBis": "écris ton « moi je » avant de le dire, en version fenêtre, et note après coup ce que ton corps en a fait.",
+    "varianteBisLabel": "Variante solo",
+    "saisie": {
+     "id": "INT.6.S5.PRED",
+     "etiquette": "Ta prédiction pour le niveau 7",
+     "placeholder": "Je m'offre un « moi je » de la semaine et je prédis ce que ça me fera : une fierté tranquille / un inconfort qui passe / rien de notable"
+    }
+   }
+  }
+ ],
+ "quiz": {
+  "seuil": 7,
+  "questions": [
+   {
+    "id": "INT.6.Q1",
+    "type": "qcm",
+    "question": "la solidité, au sens de ce niveau, c'est :",
+    "options": [
+     "ne dépendre de personne et ne rien devoir",
+     "rester pleinement toi-même sous le regard de «p», ni fusion ni coupure",
+     "garder ses distances pour se protéger",
+     "imposer ses choix avec assurance"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "INT.6.Q2",
+    "type": "vrai_faux",
+    "affirmation": "Le contraire de la fusion, c'est la distance.",
+    "bonneReponse": false
+   },
+   {
+    "id": "INT.6.Q3",
+    "type": "qcm",
+    "question": "le regard emprunté, c'est :",
+    "options": [
+     "admirer «p» sincèrement",
+     "faire dépendre ta valeur de l'approbation de «p», au point de ne montrer que l'approuvable",
+     "demander un avis avant une décision importante",
+     "aimer les compliments"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "INT.6.Q4",
+    "type": "qcm",
+    "question": "les 3 gestes d'une vérité qui tient debout :",
+    "options": [
+     "préparer le dossier, choisir ses preuves, gagner",
+     "dire depuis soi, tenir les 60 premières secondes, ne pas retirer",
+     "attendre le bon moment pendant des années",
+     "la dire par message et couper son téléphone"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "INT.6.Q5",
+    "type": "vrai_faux",
+    "affirmation": "Retirer sa vérité pour rassurer «p» protège le couple.",
+    "bonneReponse": false
+   },
+   {
+    "id": "INT.6.Q6",
+    "type": "qcm",
+    "question": "la règle d'équilibre des couples qui durent :",
+    "options": [
+     "1 dépôt pour 1 retrait, strict",
+     "environ 5 dépôts positifs pour 1 retrait, en climat, jamais en tableur",
+     "zéro retrait : on évite toute friction",
+     "le total n'a aucune importance"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "INT.6.Q7",
+    "type": "qcm",
+    "question": "« la franchise est un luxe qu'on finance » signifie :",
+    "options": [
+     "que seuls les couples riches peuvent être francs",
+     "que les couples les plus francs sont ceux qui déposent le plus : le solde garni rend les vérités dicibles",
+     "qu'il faut payer pour dire la vérité",
+     "que la franchise coûte trop cher pour être pratiquée"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "INT.6.Q8",
+    "type": "vrai_faux",
+    "affirmation": "Le désir des couples qui durent est porté par 2 moitiés qui se complètent.",
+    "bonneReponse": false
+   },
+   {
+    "id": "INT.6.Q9",
+    "type": "qcm",
+    "question": "les 4 piliers du terrain sûr, posés au niveau 5 :",
+    "options": [
+     "le confort, le calme, le luxe, la routine",
+     "le non accueilli, le corps respecté, l'imperfection permise, le retour après tension",
+     "la transparence totale, la fusion, la prévisibilité, le contrôle",
+     "les cadeaux, les sorties, les surprises, les compliments"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "INT.6.Q10",
+    "type": "qcm",
+    "question": "la distance moyenne, découverte au niveau 3 :",
+    "options": [
+     "dormir chacun de son côté",
+     "le point du regard où «p» redevient une personne entière et autonome",
+     "s'éloigner pour inquiéter",
+     "le silence après une dispute"
+    ],
+    "bonneReponse": 1
+   }
+  ],
+  "messageValidation": "niveau 6 validé, et c'est un étage majeur : tu tiens la solidité, le repérage du regard emprunté, les 3 gestes de la vérité debout, la règle d'équilibre qui finance tout ça, et le socle du désir long : 2 personnes entières qui se choisissent. Ta prédiction est posée. Et voici où tu vas : le niveau 7 passe à l'offensive : raviver. Tu vas découvrir pourquoi la vraie nouveauté n'est pas celle qu'on achète mais celle qui vous agrandit à 2, et comment l'inédit partagé redonne au désir l'écart dont il vit, avec des gestes concrets dès cette semaine.",
+  "messageEchec": "pas encore, et c'est dans l'ordre : ce niveau touche à des réflexes anciens, et les réflexes ne se déplacent pas en un passage. Tes 5 fiches mémo tiennent l'essentiel : la solidité, le regard emprunté, la vérité en 3 gestes, la règle d'équilibre, les 2 personnes entières. Relis-les tranquillement et retente quand tu te sens ⟨prête|prêt⟩ : ta solidité, justement, n'a pas besoin de ce score pour exister."
+ },
+ "sources": [
+  "Schnarch, D. : la différenciation (rester soi dans la proximité), l'intimité auto-validée contre l'intimité validée par l'autre, le regard emprunté et le désir porté par 2 personnes entières, socle des sessions 1, 2, 3 et 5.",
+  "Gottman, J. : la règle d'équilibre des interactions dans les couples stables (environ 5 positives pour 1 négative), présentée en climat et réservée à ce niveau conformément au plan maître, session 4.",
+  "Johnson, S. : le sol de sécurité du niveau 5 comme condition de la franchise, arrière-plan de la session 1.",
+  "Perel, E. : l'écart et la distance moyenne du niveau 3, dont la solidité est la version incarnée (« tu es l'air »), sessions 1 et 5.",
+  "Chapman, G. : les langages de l'amour et le dépôt dans le langage de l'autre, rappel croisé de la session 4.",
+  "Aron, A. : l'élargissement de soi et l'inédit partagé, annoncés pour le niveau 7 sans être déployés ici."
+ ],
+ "special": null
+}
