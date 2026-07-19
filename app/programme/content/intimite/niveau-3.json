@@ -1,0 +1,757 @@
+{
+  "id": "INT.3",
+  "dimension": "intimite_desir",
+  "niveau": 3,
+  "titre": "le paradoxe amour et désir",
+  "phase": "comprendre",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "les 2 appétits",
+      "rappels": [
+        {
+          "id": "INT.3.S1.R1",
+          "type": "qcm",
+          "question": "Les 2 chemins du désir (niveau 2), et lequel domine l'autre ?",
+          "options": [
+            "Le spontané domine, le réactif est un rattrapage",
+            "Le spontané (l'étincelle) et le réactif (l'appétit qui vient en mangeant) : aucun ne domine, 2 portes vers les mêmes moments",
+            "Le réactif domine, plus mûr",
+            "Ça dépend des jours"
+          ],
+          "bonneReponse": 1,
+          "feedback": "2 portes, une seule destination : le socle sur lequel ce niveau va construire."
+        },
+        {
+          "id": "INT.3.S1.R2",
+          "type": "qcm",
+          "question": "La loi absolue du cercle (niveau 2) :",
+          "options": [
+            "Toujours aller au bout une fois commencé",
+            "La sortie reste ouverte à chaque pas : aucun début n'engage une suite",
+            "Prévenir «p» à l'avance",
+            "Ne jamais entrer sans envie"
+          ],
+          "bonneReponse": 1,
+          "feedback": "aucun début n'engage jamais une suite : c'est ce qui rend le cercle sûr."
+        },
+        {
+          "id": "INT.3.S1.R3",
+          "type": "qcm",
+          "question": "Une envie au repos un soir (niveau 2), c'est :",
+          "options": [
+            "Un verdict sur le couple",
+            "Une information sur ce soir, jamais un verdict sur le couple",
+            "Un problème à régler d'urgence",
+            "La preuve d'une incompatibilité"
+          ],
+          "bonneReponse": 1,
+          "feedback": "ce niveau va te montrer d'où vient une partie de ces soirs-là, sans que ce soit la faute de personne."
+        },
+        {
+          "id": "INT.3.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Vérification de ta prédiction",
+          "rappelStockage": {
+            "exerciceId": "INT.2.S5.PRED",
+            "etiquette": "Ta prédiction du niveau 2",
+            "repli": "Repense au moment de disponibilité que tu avais choisi en fin de niveau 2, et à ce que ton envie en a fait."
+          },
+          "question": "Au niveau 2, tu avais choisi une entrée du cercle et prédit ce que ferait ton envie. Qu'a fait ton système en vrai ?",
+          "options": [
+            "L'envie s'est mise en route en chemin",
+            "Elle est restée au repos",
+            "Le moment a été bon sans envie du tout"
+          ],
+          "feedbacksParOption": [
+            "ton cercle fonctionne, et tu viens de le voir en direct : c'est la meilleure démonstration possible du niveau 2.",
+            "tu as observé ta saison avec justesse, sans verdict, exactement la compétence que tu construisais.",
+            "c'est la réussite la plus subtile des 3 : la preuve vivante que ta porte de sortie fonctionne et que la disponibilité n'est pas un piège."
+          ],
+          "stocke": true
+        }
+      ],
+      "fiche": {
+        "titre": "l'amour veut se blottir, le désir veut se tendre",
+        "resume": "Ton couple abrite **2 appétits** qui ne mangent pas la même chose. **L'amour** se nourrit de proximité : le connu, la sécurité, la prévisibilité, le refuge. Il veut se blottir. **Le désir** se nourrit d'écart : l'élan vers, l'inconnu, le mouvement, la découverte. Il veut se tendre. Voilà le **paradoxe** : plus un couple réussit son amour (fusion douce, confort, transparence), plus il risque d'endormir son désir, **sans qu'aucun des 2 n'ait rien fait de mal**. Un désir qui s'assoupit dans un couple heureux n'est pas une anomalie ni un signe que l'amour faiblit : c'est presque une conséquence logique du succès de l'amour. La mauvaise nouvelle s'arrête là. La bonne : les 2 appétits **se nourrissent tous les 2**, pas l'un contre l'autre, et ce niveau t'apprend comment. Première étape, la plus libératrice : poser le paradoxe sur la table, le regarder en face, et cesser de chercher un coupable qui n'existe pas.",
+        "contenu": "Promesse tenue : le niveau 3 t'emmène au cœur du paradoxe le plus troublant de la vie à 2 : pourquoi l'amour qui grandit peut endormir le désir, pourquoi ce n'est la faute de personne, et ce que les couples qui durent font de cette tension au lieu de la subir. On y est.\n\nCe paradoxe a longtemps été le secret le moins bien gardé des cabinets de thérapie : des couples qui s'aiment profondément, s'entendent bien, et s'inquiètent d'un désir en berne, persuadés qu'un tel calme cache une panne d'amour. La recherche et la clinique convergent : l'attachement et le désir sont 2 systèmes distincts, avec des carburants différents, et leur tension est structurelle, pas accidentelle. La conséquence pratique est immense : un couple qui comprend le paradoxe cesse de s'accuser (ou de s'auto-accuser) et commence à régler une balance. Un couple qui l'ignore transforme un phénomène normal en procès. Toute la suite du niveau sert à passer du procès au réglage."
+      },
+      "exercices": [
+        {
+          "id": "INT.3.S1.E1",
+          "type": "tri",
+          "consigne": "Classe chaque élément selon l'appétit qu'il nourrit d'abord : l'amour, ou le désir ?",
+          "categories": ["L'amour", "Le désir"],
+          "items": [
+            { "texte": "Connaître par cœur les habitudes du dimanche de «p».", "categorie": 0 },
+            { "texte": "Découvrir une facette de «p» que tu ne connaissais pas.", "categorie": 1 },
+            { "texte": "Le refuge des bras qui ne demandent rien.", "categorie": 0 },
+            { "texte": "L'élan vers ce qui n'est pas encore acquis.", "categorie": 1 }
+          ],
+          "feedback": "rien de ce qui nourrit l'amour n'est mauvais, rien de ce qui nourrit le désir n'est menaçant : ce sont 2 appétits légitimes du même couple. Le problème ne vient jamais d'un des 2 : il vient d'une table où un seul est servi."
+        },
+        {
+          "id": "INT.3.S1.E2",
+          "type": "qcm",
+          "question": "Un désir qui s'assoupit dans un couple heureux et aimant, c'est :",
+          "options": [
+            "Le signe que l'amour est en train de faiblir",
+            "Une conséquence fréquente et logique du succès de l'amour, qui se travaille",
+            "La preuve qu'il fallait choisir quelqu'un d'autre",
+            "Une fatalité définitive des couples installés"
+          ],
+          "bonneReponse": 1,
+          "feedback": "c'est l'idée qui pique et qui libère à la fois. La réponse a inverse la réalité : le désir en berne coexiste très souvent avec un amour en pleine forme, précisément parce que l'amour en pleine forme sature le couple de proximité. La réponse d confond structurel et définitif : la tension est permanente, son réglage aussi, et il fonctionne. Gain : tu peux rayer \"on ne s'aime plus assez\" de la liste des explications."
+        },
+        {
+          "id": "INT.3.S1.E3",
+          "type": "vrai_faux",
+          "affirmation": "Dans un couple, plus il y a d'amour, plus il y a mécaniquement de désir.",
+          "bonneReponse": false,
+          "feedback": "si c'était vrai, les couples les plus fusionnels seraient les plus enflammés, et c'est très souvent l'inverse qu'on observe. L'amour et le désir sont 2 systèmes : le premier prospère dans le connu, le second a besoin d'un écart. Les confondre fabrique des procès injustes ; les distinguer ouvre un chantier praticable."
+        },
+        {
+          "id": "INT.3.S1.E4",
+          "type": "qcm",
+          "contexte": "Dîner chez des amis. L'un d'eux taquine : \"vous 2, vous êtes tellement fusionnels, vous faites tout ensemble, c'est le couple parfait.\" Sur le trajet du retour, tu repenses à votre désir en veilleuse depuis quelques mois.",
+          "question": "Quelle lecture ce niveau te propose-t-il ?",
+          "options": [
+            "L'ami a raison : tout va bien, il n'y a rien à regarder",
+            "La fusion est le problème : il faut d'urgence tout faire séparément",
+            "Le compliment décrit un amour qui va bien ; la veilleuse décrit un désir qui manque d'air : 2 informations vraies en même temps, sans contradiction",
+            "Le désir en veilleuse prouve que la fusion est un mensonge"
+          ],
+          "bonneReponse": 2,
+          "feedback": "tenir 2 vérités en même temps est exactement la compétence de ce niveau. La réponse a nie une information réelle, la réponse b jette la proximité avec l'eau du bain (l'amour a besoin de cette fusion douce), la réponse d retombe dans le procès. La lecture c ne dramatise rien et ouvre le seul chantier utile : pas moins d'amour, plus d'air."
+        },
+        {
+          "id": "INT.3.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Ta balance, à l'instinct : en ce moment, votre couple vit plutôt comment ?",
+          "options": [
+            "Beaucoup de proximité et peu d'air",
+            "Un équilibre des 2",
+            "Beaucoup d'air et peu de proximité",
+            "Je n'arrive pas encore à le dire"
+          ],
+          "feedbackCommun": "aucune réponse n'est une faute, pas même la dernière : ce niveau va justement affûter ton regard. Ta réponse est stockée : tu la retrouveras en session 5 pour rendre ton verdict, avec 5 sessions d'outils en plus dans les mains.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "INT.3.F1",
+        "texte": "2 appétits sous le même toit : l'amour veut se blottir, le désir veut se tendre. Leur tension est structurelle, sans coupable, et elle se règle."
+      },
+      "action": {
+        "declencheur": "ce soir, au moment de votre routine habituelle (le dîner, le canapé, le coucher).",
+        "action": "nomme intérieurement ce que ce moment nourrit : la proximité, l'air, ou les 2. Juste nommer, sans rien changer.",
+        "variante": "raconte à «p» le paradoxe des 2 appétits en 2 phrases, comme une découverte, et demande ce que ça évoque.",
+        "varianteBis": "repasse votre dernière semaine et note, de tête, combien de moments ont nourri la proximité et combien ont nourri l'air.",
+        "varianteBisLabel": "Variante solo"
+      },
+      "aDemain": "demain, tu découvres le mécanisme exact qui endort le désir dans les couples heureux, et ce n'est pas la routine."
+    },
+    {
+      "numero": 2,
+      "titre": "l'écart disparu",
+      "rappels": [
+        {
+          "id": "INT.3.S2.R1",
+          "type": "qcm",
+          "question": "Les 2 appétits du couple, et de quoi se nourrit chacun ?",
+          "options": [
+            "L'amour de nouveauté, le désir de sécurité",
+            "L'amour se nourrit de proximité (le connu, la sécurité), le désir se nourrit d'écart (l'élan vers, l'inconnu)",
+            "Les 2 se nourrissent de la même chose",
+            "L'amour de temps, le désir d'argent"
+          ],
+          "bonneReponse": 1,
+          "feedback": "2 appétits légitimes, une seule table : aujourd'hui, le mécanisme exact qui affame le second."
+        },
+        {
+          "id": "INT.3.S2.R2",
+          "type": "qcm",
+          "question": "Le paradoxe amour et désir a-t-il un coupable ?",
+          "options": [
+            "Oui, celui qui désire le moins",
+            "Non : c'est une tension structurelle, presque une conséquence logique du succès de l'amour",
+            "Oui, celui qui aime le plus",
+            "Oui, la routine"
+          ],
+          "bonneReponse": 1,
+          "feedback": "on ne cherche pas un fautif, on règle une balance : garde ce réflexe, il traverse tout le niveau."
+        }
+      ],
+      "fiche": {
+        "titre": "personne ne désire son propre bras",
+        "resume": "Le désir est un **mouvement vers** : il se tend vers ce qui n'est pas encore entièrement acquis, su, possédé. Pour se tendre, il lui faut un **écart** à franchir. Voilà le mécanisme exact du paradoxe : la vie à 2 réussie **efface l'écart**, morceau par morceau. Le **\"nous\" qui avale les \"je\"** (\"nous, on n'aime pas ça\", \"nous, on se couche tôt\"), la **transparence totale** (plus une zone d'ombre, plus une surprise), la **prévisibilité** de chaque réaction (\"je sais exactement ce que tu vas dire\"). À la fin, «p» ressemble à une extension de toi, et **personne ne désire son propre bras**. D'où l'idée qui pique du jour : **la routine des activités n'est pas le tueur**. On peut aller au même restaurant chaque mois et se désirer, si chacun reste quelqu'un ; on peut multiplier les surprises et s'éteindre, si plus personne n'est distinct. Ce qui endort le désir, ce n'est pas de refaire les mêmes choses : c'est de **cesser d'être 2**.",
+        "contenu": "Cette distinction change la cible de tous les efforts. Le réflexe courant face à un désir en veilleuse est d'attaquer la routine : un restaurant inédit, une escapade, du piquant. Ces gestes ont leur valeur (le niveau 7 leur rendra justice), mais ils échouent souvent, et pour une raison précise : on peut vivre une aventure spectaculaire en restant un \"nous\" indistinct, et il ne se passe rien. À l'inverse, le moindre moment ordinaire où l'autre redevient une personne entière et séparée (un avis qui surprend, une facette inconnue, un talent aperçu) rallume quelque chose. La recherche sur le désir au long cours pointe dans la même direction : ce qui prédit le désir, ce n'est pas la quantité de nouveauté extérieure, c'est la perception de l'autre comme un être distinct qu'on n'a pas fini de découvrir. Le niveau 1 t'avait dit que la carte de «p» se périme : tu sais maintenant que cette péremption, quand on la nie (\"je te connais par cœur\"), coûte aussi au désir."
+      },
+      "exercices": [
+        {
+          "id": "INT.3.S2.E1",
+          "type": "qcm",
+          "contexte": "À table, quelqu'un raconte une anecdote sur «p», datant d'avant votre rencontre, que tu n'avais jamais entendue. Pendant quelques secondes, tu regardes «p» comme quelqu'un que tu ne connais pas entièrement, et quelque chose bouge en toi.",
+          "question": "Que vient-il de se passer ?",
+          "options": [
+            "Une preuve que «p» te cache des choses",
+            "Un écart vient de réapparaître : «p» a cessé une seconde d'être une extension de toi, et ton désir a eu la place de se tendre",
+            "Une simple curiosité, sans lien avec le désir",
+            "Un signal d'alarme sur votre communication"
+          ],
+          "bonneReponse": 1,
+          "feedback": "tu viens d'assister au mécanisme en direct. Rien n'a été caché (une anecdote d'avant vous n'est pas un secret), rien n'est cassé : un morceau d'inconnu a réapparu, et le mouvement vers est reparti tout seul. Retiens la sensation : c'est elle que la session 3 va t'apprendre à retrouver."
+        },
+        {
+          "id": "INT.3.S2.E2",
+          "type": "vrai_faux",
+          "affirmation": "C'est la routine des activités (mêmes restaurants, mêmes soirées, mêmes week-ends) qui endort le désir.",
+          "bonneReponse": false,
+          "feedback": "la routine est le suspect idéal, et c'est un innocent. Le vrai mécanisme est la disparition de l'écart entre 2 personnes distinctes. Des activités identiques avec 2 \"je\" vivants gardent le désir en route ; des activités inédites avec un \"nous\" indistinct ne rallument rien. Cette bascule de cible t'évitera de dépenser tes efforts au mauvais endroit."
+        },
+        {
+          "id": "INT.3.S2.E3",
+          "type": "association",
+          "consigne": "Associe chaque effaceur d'écart à son exemple du quotidien.",
+          "gauche": [
+            "Le \"nous\" qui avale les \"je\"",
+            "La transparence totale",
+            "La prévisibilité décrétée",
+            "Le rôle qui remplace la personne"
+          ],
+          "droite": [
+            "\"Je sais exactement ce que tu vas répondre.\"",
+            "\"Nous, on n'aime pas les soirées qui finissent tard.\"",
+            "Ne plus voir en face de soi que la moitié logistique du foyer.",
+            "Ne plus garder aucun jardin à soi, tout dire, tout montrer, tout partager."
+          ],
+          "paires": [[0, 1], [1, 3], [2, 0], [3, 2]],
+          "feedback": "les 4 effaceurs ont un point commun troublant : ce sont tous des gestes d'amour ou de confort à l'origine. C'est ce qui rend le paradoxe si sournois et si innocent à la fois : personne ne sabote rien, l'écart s'efface par excès de réussite. La suite du niveau t'apprend à en redessiner sans rien casser."
+        },
+        {
+          "id": "INT.3.S2.E4",
+          "type": "remise_en_ordre",
+          "consigne": "Remets dans l'ordre la pente douce qui endort le désir d'un couple heureux.",
+          "items": [
+            "«p» te devient prévisible : plus de zone à découvrir.",
+            "La vie à 2 fusionne les goûts, les avis, les habitudes : le \"nous\" s'installe.",
+            "Le désir, faute d'écart à franchir, se met en veilleuse.",
+            "L'élan vers n'a plus de \"vers\" : tout est déjà là, acquis."
+          ],
+          "ordreCorrect": [1, 0, 3, 2],
+          "feedback": "remarque qu'aucune étape n'est une faute : c'est une pente, pas une chute. Et une pente se remonte par où elle est descendue : en redonnant au couple des zones où chacun redevient quelqu'un. C'est exactement le programme de demain."
+        },
+        {
+          "id": "INT.3.S2.E5",
+          "type": "qcm",
+          "question": "Pourquoi \"je te connais par cœur\" coûte-t-il au désir ?",
+          "options": [
+            "Parce que c'est toujours faux",
+            "Parce que le par cœur déclare l'écart fermé : plus rien à découvrir, donc plus de mouvement vers",
+            "Parce que ça vexe «p»",
+            "Ça ne coûte rien : bien se connaître nourrit le désir"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le niveau 1 t'avait montré que le par cœur éteint la curiosité et périme la carte. Tu découvres son deuxième prix : il ferme l'écart dont le désir a besoin pour se tendre. Une seule phrase, 2 factures. La bonne nouvelle : son antidote tient toujours en 3 mots, \"en ce moment\", et il rouvre les 2 portes à la fois."
+        }
+      ],
+      "memo": {
+        "id": "INT.3.F2",
+        "texte": "Le désir a besoin d'un écart à franchir, et la vie à 2 réussie efface l'écart : le nous qui avale les je, la transparence totale, le par cœur. Le tueur n'est pas la routine, c'est de cesser d'être 2."
+      },
+      "action": {
+        "declencheur": "la prochaine fois que tu dis ou entends un \"nous\" généralisant (\"nous, on n'aime pas...\", \"nous, on ne fait jamais...\").",
+        "action": "vérifie en silence : est-ce un vrai nous, ou un je déguisé (le tien, ou celui de «p») ? Si c'est un je, note lequel.",
+        "variante": "au dîner, cherchez ensemble un \"nous\" que vous dites souvent et qui, en vrai, n'est le je que d'un seul. Riez-en, c'est permis.",
+        "varianteBis": "liste 3 \"nous\" de votre couple et teste chacun : vrai nous, ou je déguisé ?",
+        "varianteBisLabel": "Variante solo"
+      },
+      "aDemain": "demain, tu découvres pourquoi le moment où tu désires le plus «p» arrive souvent quand «p» ne s'occupe pas de toi."
+    },
+    {
+      "numero": 3,
+      "titre": "la distance moyenne",
+      "rappels": [
+        {
+          "id": "INT.3.S3.R1",
+          "type": "qcm",
+          "question": "Le désir est un mouvement. Vers quoi, et de quoi a-t-il besoin ?",
+          "options": [
+            "Vers le confort, et il a besoin de sécurité",
+            "Vers ce qui n'est pas entièrement acquis, et il a besoin d'un écart à franchir",
+            "Vers le passé, et il a besoin de souvenirs",
+            "Vers l'autre, et il a besoin de temps"
+          ],
+          "bonneReponse": 1,
+          "feedback": "sans écart, pas d'élan : c'est le cœur du mécanisme, et la clé de la distance moyenne d'aujourd'hui."
+        },
+        {
+          "id": "INT.3.S3.R2",
+          "type": "qcm",
+          "question": "Un excès de proximité non compensé agit sur quoi : l'amour, le désir, ou les 2 ?",
+          "options": [
+            "Sur l'amour, qu'il refroidit",
+            "Sur le désir, qu'il endort, sans toucher l'amour",
+            "Sur les 2 également",
+            "Sur aucun des 2"
+          ],
+          "bonneReponse": 1,
+          "feedback": "c'est pour ça que des couples très aimants s'inquiètent à tort d'une panne de sentiment : c'est le désir qui manque d'air, pas l'amour qui faiblit."
+        }
+      ],
+      "fiche": {
+        "titre": "quand «p» redevient quelqu'un",
+        "resume": "Tout le monde a vécu ce moment sans savoir le nommer : tu regardes «p» **dans son élément** (en train de raconter une histoire qui fait rire toute la tablée, de défendre un dossier au téléphone, de réparer quelque chose avec des gestes sûrs), et un **élan** te traverse, tendresse, fierté, désir, ou les 3 mélangés. Ce moment porte un nom : la **distance moyenne**. Ni trop près (le coude à coude domestique, où il ne reste de «p» qu'un rôle : la moitié logistique, le parent, le colocataire), ni trop loin (l'absence), la distance moyenne est le point où tu vois **une personne entière, autonome, séparée de toi**. L'écart réapparaît, et avec lui le mouvement vers. D'où l'idée qui pique du jour : **le moment où tu désires le plus «p» arrive souvent quand «p» ne s'occupe pas de toi**. Ces moments ne se commandent pas, mais ils se **remarquent** (la plupart passent inaperçus) et ils se **multiplient** dès qu'on soutient les élans de chacun, ce que la session 4 t'apprendra à faire proprement.",
+        "contenu": "La distance moyenne explique un phénomène que beaucoup vivent avec culpabilité : ressentir un élan pour «p» précisément dans les moments où l'attention de «p» va ailleurs, et si peu dans le face-à-face du quotidien. Rien de tordu là-dedans : à distance moyenne, tu accèdes au point de vue de l'étranger, celui qui voit «p» comme une personne dans le monde et non comme une fonction dans ton foyer. C'est aussi pour cela que les retrouvailles après quelques jours chacun de son côté ont souvent une électricité particulière : l'écart s'est recreusé tout seul. Attention au faux jumeau de la distance moyenne : l'indifférence. Regarder «p» dans son élément est un acte d'attention aiguë ; détourner les yeux de la vie de «p» en prend le contre-pied exact. La distance moyenne rapproche par le regard, jamais par le retrait."
+      },
+      "exercices": [
+        {
+          "id": "INT.3.S3.E1",
+          "type": "qcm",
+          "question": "La distance moyenne, c'est le point où :",
+          "options": [
+            "On s'éloigne assez pour que l'autre s'inquiète",
+            "On voit l'autre comme une personne entière et autonome, ni rôle domestique ni absence",
+            "On se croise sans se parler pendant quelques jours",
+            "On observe l'autre en secret pour vérifier quelque chose"
+          ],
+          "bonneReponse": 1,
+          "feedback": "la distance moyenne est une position du regard, pas une tactique d'éloignement. La réponse a fabrique de l'angoisse (la session 4 en reparle), la réponse c décrit une dérive, la réponse d une surveillance : rien de tout cela ne recrée l'écart fécond. Voir «p» entier dans le monde, si."
+        },
+        {
+          "id": "INT.3.S3.E2",
+          "type": "association",
+          "consigne": "Associe chaque scène à ce qu'elle donne à voir de «p».",
+          "gauche": [
+            "À une fête, «p» raconte une histoire à un groupe, et tout le monde rit.",
+            "Depuis l'autre bout de l'appartement, tu entends «p» défendre un dossier au téléphone, d'une voix que tu ne connais qu'à moitié.",
+            "Un dimanche, «p» rempote les plantes du balcon, les mains dans le terreau, sans savoir que tu regardes.",
+            "Au téléphone avec sa sœur, «p» a ce rire particulier que tu n'entends jamais autrement."
+          ],
+          "droite": [
+            "Une compétence et une assurance qui existent sans toi",
+            "Un charisme social qui opère sur d'autres que toi",
+            "Une complicité et une histoire qui précèdent le couple",
+            "Une absorption paisible, un monde intérieur qui se suffit"
+          ],
+          "paires": [[0, 1], [1, 0], [2, 3], [3, 2]],
+          "feedback": "4 scènes ordinaires, 4 fenêtres sur la même vérité : «p» existe en entier en dehors de ton regard, et c'est précisément ce qui rallume l'élan. La plupart de ces fenêtres s'ouvrent chaque semaine : à partir d'aujourd'hui, tu les verras."
+        },
+        {
+          "id": "INT.3.S3.E3",
+          "type": "qcm",
+          "contexte": "Tu arrives en avance pour retrouver «p» à la fin de son cours de danse. Par la vitre, tu observes 2 minutes : la concentration, les reprises, l'aisance qui vient. Un élan te traverse.",
+          "question": "Sur le chemin du retour, que fais-tu de ce moment ?",
+          "options": [
+            "Rien : c'était juste une impression, elle passera",
+            "Tu le ranges dans ta tête comme une donnée du niveau : la distance moyenne vient de fonctionner, et tu peux le dire à «p» si le cœur t'en dit",
+            "Tu culpabilises : désirer en regardant de loin, ce n'est pas normal",
+            "Tu décides d'arriver en retard la prochaine fois pour ne plus ressentir ça"
+          ],
+          "bonneReponse": 1,
+          "feedback": "la réponse c est le contresens le plus répandu : l'élan à distance moyenne est le fonctionnement normal du désir, pas une bizarrerie. Et le partager (\"je t'ai regardé 2 minutes par la vitre, j'ai adoré ce que j'ai vu\") est un cadeau rare : il dit à «p» que son monde à part nourrit le vôtre. Gain : un levier gratuit, disponible chaque semaine."
+        },
+        {
+          "id": "INT.3.S3.E4",
+          "type": "tri",
+          "consigne": "Trie ces 6 gestes : distance moyenne (le regard qui recrée l'écart), ou son faux jumeau (le retrait qui abîme) ?",
+          "categories": ["Distance moyenne", "Faux jumeau (retrait)"],
+          "items": [
+            { "texte": "Regarder «p» animer la conversation au dîner, et savourer sans intervenir.", "categorie": 0 },
+            { "texte": "Répondre à côté quand «p» raconte sa journée, les yeux sur ton écran.", "categorie": 1 },
+            { "texte": "Venir voir «p» jouer son match, ou l'écouter répéter, en simple spectateur.", "categorie": 0 },
+            { "texte": "Bouder à l'autre bout du canapé en attendant que «p» le remarque.", "categorie": 1 },
+            { "texte": "Laisser «p» finir son chapitre sans l'interrompre, et regarder son visage lire.", "categorie": 0 },
+            { "texte": "Laisser les questions de «p» sans réponse pour garder du mystère.", "categorie": 1 }
+          ],
+          "feedback": "la ligne de partage est nette : la distance moyenne est une attention aiguë à distance, le faux jumeau est un retrait déguisé. Les gestes de retrait creusent un écart de solitude, pas un écart de désir : ils font mal, et ils n'allument rien. La session 4 grave cette frontière dans le marbre."
+        },
+        {
+          "id": "INT.3.S3.E5",
+          "type": "auto_positionnement",
+          "question": "Repense aux dernières semaines : dans quel contexte as-tu vu «p» redevenir quelqu'un sous tes yeux ? Choisis le plus récent ou le plus vif.",
+          "options": [
+            "En société : raconter, faire rire, débattre",
+            "Au travail ou dans une compétence : une voix, un geste sûr",
+            "Dans une absorption solitaire : créer, réparer, lire, jardiner",
+            "Dans une relation à d'autres : sa famille, ses amis"
+          ],
+          "feedbackCommun": "ta réponse est ta fenêtre personnelle sur la distance moyenne : c'est là que ton regard sait déjà la trouver. Elle est stockée : ta dernière action du niveau s'appuiera dessus, et le niveau 7 saura s'en resservir.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "INT.3.F3",
+        "texte": "La distance moyenne : ni le coude à coude du rôle, ni l'absence, mais le point où «p» redevient une personne entière sous tes yeux. Ça se remarque, ça se savoure, et ça peut se dire."
+      },
+      "action": {
+        "declencheur": "la prochaine occasion de voir «p» dans son élément (en société, dans une compétence, dans une absorption, avec les siens).",
+        "action": "observe 2 minutes sans intervenir, comme si tu découvrais cette personne à une fête. Note ce qui bouge en toi, même si c'est discret.",
+        "variante": "si l'élan est là, dis-le après coup, simplement : \"je t'ai ⟨regardée|regardé⟩ faire, j'ai aimé ce que j'ai vu.\"",
+        "varianteBis": "repense à la dernière fois où «p» t'a fait cet effet, et identifie ce que tu voyais à ce moment-là : la personne, ou le rôle ?",
+        "varianteBisLabel": "Variante solo"
+      },
+      "aDemain": "demain, tu apprends à donner de l'air sans jamais fabriquer de manque : la frontière la plus importante du niveau."
+    },
+    {
+      "numero": 4,
+      "titre": "l'air, pas le manque",
+      "rappels": [
+        {
+          "id": "INT.3.S4.R1",
+          "type": "qcm",
+          "question": "C'est quoi, la distance moyenne ?",
+          "options": [
+            "Une tactique d'éloignement pour se faire désirer",
+            "Le point du regard où «p» redevient une personne entière et autonome, ni rôle domestique ni absence",
+            "Dormir chacun de son côté",
+            "Le silence après une dispute"
+          ],
+          "bonneReponse": 1,
+          "feedback": "l'écart réapparaît, l'élan aussi. Aujourd'hui, comment nourrir cet écart sans jamais le fabriquer par ruse."
+        },
+        {
+          "id": "INT.3.S4.R2",
+          "type": "qcm",
+          "question": "Cite un effaceur d'écart du quotidien.",
+          "options": [
+            "Garder un jardin à soi",
+            "Le \"nous\" qui avale les \"je\", ou le \"je te connais par cœur\", ou le rôle qui remplace la personne",
+            "Soutenir un élan de «p»",
+            "Regarder «p» dans son élément"
+          ],
+          "bonneReponse": 1,
+          "feedback": "ces effaceurs sont tous des gestes d'amour à l'origine : c'est ce qui rend le paradoxe si innocent. On les compense, on ne les accuse pas."
+        }
+      ],
+      "fiche": {
+        "titre": "nourrir l'air sans fabriquer le manque",
+        "resume": "Si le désir a besoin d'écart, une tentation apparaît : **fabriquer du manque**. Jouer la distance, répondre plus froidement, se faire attendre, provoquer une pointe de jalousie. Grave-le une fois pour toutes : **ces stratégies brûlent la confiance pour un feu de paille**, et elles n'ont pas leur place ici. L'air qui nourrit le désir est d'une autre nature : c'est **l'autonomie réelle, soutenue et transparente**. Nourrir tes propres élans (une passion, des amitiés, un projet à toi). Soutenir ceux de «p», et le faire en entier : c'est le **\"vas-y complet\"**, un \"vas-y\" donné avec le cœur, sans soupir, sans conditions, avec une vraie curiosité au retour. Garder chacun un **jardin à soi**, non pas des secrets, mais un espace où l'on reste quelqu'un. La différence tient en une phrase : **le manque fabriqué s'éloigne pour se faire courir après ; l'air sain élargit la vie de chacun pour que les 2 aient plus à s'apporter**. L'un est une manipulation, l'autre est un cadeau. Et voici le plus beau : la vraie sécurité n'éteint pas le désir, elle rend l'espace respirable. Ce qui éteint, c'est la fausse fusion.",
+        "contenu": "Le \"vas-y complet\" vient d'ailleurs dans le programme : si tu as suivi la dimension Attachement et sécurité, tu l'as rencontré à son sommet ; sinon, l'essentiel tient en une phrase : un \"vas-y\" sincère et entier rapproche plus qu'un \"reste\" inquiet, parce qu'il dit à l'autre \"ton monde compte, et notre lien n'en a pas peur\". Ici, il gagne un deuxième pouvoir : le week-end de «p» avec ses amis d'enfance, le projet qui l'absorbe, l'atelier du jeudi soir sont autant d'occasions où «p» redevient quelqu'un, c'est à dire autant de distance moyenne en réserve pour ton regard. Sécurité et désir, loin de s'opposer, se servent l'un l'autre quand l'espace est donné et non arraché. Un mot sur la jalousie, puisque la tentation de la provoquer rôde autour de ce sujet : elle a sa dimension dans le programme (Confiance et soutien), et une seule règle vaut ici : on ne l'instrumentalise jamais. Un désir rallumé par l'angoisse de perdre n'est pas un désir nourri, c'est une alarme qui sonne."
+      },
+      "exercices": [
+        {
+          "id": "INT.3.S4.E1",
+          "type": "tri",
+          "consigne": "Trie ces 6 gestes : air sain, ou manque fabriqué ?",
+          "categories": ["Air sain", "Manque fabriqué"],
+          "items": [
+            { "texte": "Reprendre l'aquarelle le mardi soir, parce que ça te manquait, à toi.", "categorie": 0 },
+            { "texte": "Répondre exprès plus tard aux messages de «p» pour te faire désirer.", "categorie": 1 },
+            { "texte": "Encourager «p» à partir au week-end de ses amis d'enfance, avec un vrai sourire.", "categorie": 0 },
+            { "texte": "Mentionner un peu trop souvent ce collègue qui te trouve drôle.", "categorie": 1 },
+            { "texte": "Garder ton entraînement du jeudi même quand «p» propose autre chose ce soir-là, en le disant simplement.", "categorie": 0 },
+            { "texte": "Devenir ⟨froide|froid⟩ quelques jours, sans explication, pour voir si ça réveille quelque chose.", "categorie": 1 }
+          ],
+          "feedback": "le test infaillible : l'air sain se dit à voix haute sans rougir (\"je reprends l'aquarelle\", \"vas-y, amuse-toi\", \"je tiens à mon jeudi\") ; le manque fabriqué exige le secret pour fonctionner. Ce qui a besoin d'être caché pour marcher est une manipulation, et les manipulations se paient en confiance, la monnaie la plus chère du couple."
+        },
+        {
+          "id": "INT.3.S4.E2",
+          "type": "qcm",
+          "question": "Pourquoi la jalousie provoquée exprès est-elle écartée d'office, même si elle semble parfois \"réveiller\" quelque chose ?",
+          "options": [
+            "Parce qu'elle ne réveille jamais rien du tout",
+            "Parce que ce qu'elle allume est une alarme (la peur de perdre), pas un désir nourri, et qu'elle brûle la confiance au passage",
+            "Parce qu'elle est démodée",
+            "Elle n'est pas écartée : à petite dose, c'est un bon outil"
+          ],
+          "bonneReponse": 1,
+          "feedback": "la jalousie provoquée peut produire une agitation qui ressemble à du désir, c'est ce qui la rend tentante, et c'est un leurre : l'angoisse n'est pas de l'élan, et la confiance entamée coûte au couple bien plus que le feu de paille n'a rapporté. Si la jalousie traverse votre couple, elle a sa place dans la dimension Confiance et soutien, jamais dans une stratégie."
+        },
+        {
+          "id": "INT.3.S4.E3",
+          "type": "qcm",
+          "contexte": "«p» évoque, un peu en s'excusant, un week-end de retrouvailles avec ses amis d'enfance le mois prochain : 3 jours sans toi. Une petite pince au ventre, et en même temps tu sais ce que ce groupe représente. (Si tu as suivi la dimension Attachement et sécurité, tu reconnais ici le \"vas-y complet\".)",
+          "question": "Quelle réponse nourrit à la fois votre lien et votre désir ?",
+          "options": [
+            "\"Vas-y, fonce. Raconte-moi tout au retour, j'adore quand tu reviens de là-bas.\"",
+            "\"Vas-y si tu veux...\" avec le soupir qui dit le contraire.",
+            "\"D'accord, mais je bloque le week-end suivant pour moi, chacun son tour.\"",
+            "\"Encore ? On ne se voit déjà pas beaucoup.\""
+          ],
+          "bonneReponse": 0,
+          "feedback": "c'est le \"vas-y complet\" (si tu as suivi la dimension Attachement et sécurité, tu le reconnais ; sinon, retiens l'essentiel : un \"vas-y\" entier et sincère rapproche plus qu'un \"reste\" inquiet). Ici il travaille double : il sécurise le lien, et il t'offre 3 jours d'écart recreusé plus un retour à distance moyenne, avec des histoires que tu ne connais pas. La réponse b donne l'autorisation en confisquant la joie, la c transforme un élan en comptabilité, la d ferme tout. La pince au ventre, elle, a le droit d'exister : elle se dit (\"tu vas me manquer, et vas-y\"), elle ne se transforme pas en péage."
+        },
+        {
+          "id": "INT.3.S4.E4",
+          "type": "qcm_multi",
+          "question": "Coche tout ce qui nourrit l'air sain d'un couple.",
+          "options": [
+            "Tes propres élans : une passion, des amitiés, un projet à toi",
+            "Le soutien entier des élans de «p», vas-y complet à l'appui",
+            "Un jardin à soi pour chacun, assumé à voix haute",
+            "Le silence stratégique et les réponses retardées",
+            "Regarder «p» évoluer dans son élément, en ⟨spectatrice attentive|spectateur attentif⟩"
+          ],
+          "bonnesReponses": [0, 1, 2, 4],
+          "feedback": "la seule intruse est le silence stratégique, et tu sais désormais pourquoi : il a besoin du secret pour fonctionner, signature de la manipulation. Remarque que les 4 bonnes réponses ont un point commun : elles ajoutent de la vie (la tienne, celle de «p», celle du regard) au lieu d'en retirer. L'air sain est une addition, jamais une soustraction."
+        },
+        {
+          "id": "INT.3.S4.E5",
+          "type": "vrai_faux",
+          "affirmation": "La sécurité du lien éteint forcément le désir.",
+          "bonneReponse": false,
+          "feedback": "c'est la fausse fusion qui éteint, pas la sécurité. Une vraie base sécure rend l'espace respirable : on peut partir, explorer, briller ailleurs, parce qu'on sait où est le port. Sans sécurité, l'écart devient angoisse ; avec elle, il devient élan. Sécurité et désir ne sont pas rivaux : ils sont associés, à condition que l'espace soit donné, jamais arraché."
+        }
+      ],
+      "memo": {
+        "id": "INT.3.F4",
+        "texte": "L'air sain élargit la vie de chacun et se dit à voix haute ; le manque fabriqué exige le secret et brûle la confiance. Le vas-y complet nourrit le lien et le désir d'un même geste."
+      },
+      "action": {
+        "declencheur": "la prochaine fois que «p» évoque une envie sans toi (une sortie, un projet, un moment avec les siens).",
+        "action": "offre un vas-y complet : sincère, sans soupir, sans conditions, avec une vraie curiosité annoncée pour le retour.",
+        "variante": "dites-vous chacun un élan personnel que vous aimeriez nourrir dans le mois, et offrez-vous mutuellement le vas-y.",
+        "varianteBis": "identifie l'élan à toi que tu as mis en veilleuse, et note le premier pas concret pour le réveiller cette semaine.",
+        "varianteBisLabel": "Variante solo"
+      },
+      "aDemain": "demain, tu assembles tout : la balance de votre couple, et les 3 gestes qui la règlent dès cette semaine."
+    },
+    {
+      "numero": 5,
+      "titre": "votre balance",
+      "rappels": [
+        {
+          "id": "INT.3.S5.R1",
+          "type": "qcm",
+          "question": "À quoi reconnaît-on le manque fabriqué, face à l'air sain ?",
+          "options": [
+            "Il se dit à voix haute et élargit la vie de chacun",
+            "Il exige le secret pour fonctionner, et il brûle la confiance",
+            "Il est plus efficace sur la durée",
+            "Il ne coûte rien au couple"
+          ],
+          "bonneReponse": 1,
+          "feedback": "l'air sain se dit à voix haute et élargit la vie de chacun : c'est le test infaillible qui les sépare."
+        },
+        {
+          "id": "INT.3.S5.R2",
+          "type": "qcm",
+          "question": "Qu'est-ce qui endort le désir : la routine des activités, ou autre chose ?",
+          "options": [
+            "La routine des activités",
+            "La disparition de l'écart entre 2 personnes distinctes : on peut refaire les mêmes choses en se désirant, si chacun reste quelqu'un",
+            "Le manque de temps",
+            "L'âge de la relation"
+          ],
+          "bonneReponse": 1,
+          "feedback": "rappel semé en session 2, volontairement à distance : le tueur n'est pas la routine, c'est de cesser d'être 2."
+        }
+      ],
+      "fiche": {
+        "titre": "la balance qui se règle, pas le problème qui se résout",
+        "resume": "Voici la vérité qui clôt la phase Comprendre : **le paradoxe amour et désir ne se résout pas, il se règle**. Chaque couple a sa **balance** entre proximité et air, et cette balance bouge avec les saisons : un déménagement, une naissance, une période de charge la penchent côté fusion ; il faudra la rééquilibrer, pas une fois, **en continu**. Les couples qui durent ne sont pas ceux qui ont trouvé le réglage parfait : ce sont ceux qui **dansent avec la tension** au lieu de la vivre comme une panne. Concrètement, 3 gestes règlent la balance cette semaine. **1 : nourris un élan à toi** (l'aquarelle, la course, le projet en veilleuse). **2 : soutiens un élan de «p»**, vas-y complet à l'appui. **3 : offre-toi une distance moyenne** : regarde «p» dans son élément, 2 minutes, sans intervenir. Aucun des 3 ne retire de la proximité : ils ajoutent de l'air. Et retiens la boussole du niveau : **pas moins d'amour, plus d'air**.",
+        "contenu": "Redéfinir la victoire est le geste le plus protecteur de ce niveau. Si la victoire était \"ne plus jamais sentir la tension entre proximité et désir\", chaque retour de la tension serait un échec, et le découragement ferait le reste. La victoire réelle : voir la balance pencher de plus en plus tôt, et savoir la régler de plus en plus vite, à 2. La tension qui revient n'est pas une rechute, c'est la structure même du couple long, et sa gestion devient une compétence, puis presque un jeu. Tu as maintenant les 3 pièces de la phase Comprendre : la carte de l'intimité (niveau 1), le moteur du désir (niveau 2), la tension féconde (niveau 3). Au niveau 4, on passe aux commandes : la phase Pratiquer s'ouvre sur la carte la plus opérationnelle de toute la dimension, ton système personnel d'accélérateurs et de freins. Si en dressant votre balance tu as constaté non un réglage à faire mais une distance qui fait mal depuis longtemps (évitement, solitude à 2, sentiment d'abandon), ce n'est pas un exercice qu'il te faut : en parler à un professionnel est le geste juste, et le faire tôt est une force.\n\nPromesse pour le niveau 4 : le niveau 4 ouvre la phase pratique avec la carte la plus utile de toute la dimension : ton système d'accélérateurs et de freins. Tu vas découvrir pourquoi la plupart des pannes de désir sont des freins serrés plutôt qu'un moteur fatigué, et repartir avec ta carte personnelle pour agir dessus."
+      },
+      "exercices": [
+        {
+          "id": "INT.3.S5.E1",
+          "type": "vrai_faux",
+          "affirmation": "Les couples qui durent ont résolu le paradoxe amour et désir une bonne fois pour toutes.",
+          "bonneReponse": false,
+          "feedback": "ils ont cessé d'essayer de le résoudre, et c'est leur secret : ils règlent une balance, en continu, comme on ajuste une voile. Le retour de la tension n'est pas une rechute : c'est le vent. Ce recadrage t'évite le découragement le jour où elle revient, et elle reviendra, comme chez tout le monde."
+        },
+        {
+          "id": "INT.3.S5.E2",
+          "type": "remise_en_ordre",
+          "consigne": "Remets dans l'ordre le cycle d'un réglage réussi, tel que ce niveau l'a construit.",
+          "items": [
+            "Nommer sans coupable : \"notre balance penche côté fusion en ce moment.\"",
+            "Remarquer les signes : le nous qui avale les je, le par cœur, le désir en veilleuse.",
+            "Ajouter de l'air : un élan à toi, un vas-y complet, une distance moyenne.",
+            "Laisser la proximité intacte : on n'enlève rien, on élargit."
+          ],
+          "ordreCorrect": [1, 0, 2, 3],
+          "feedback": "remarque l'étape du nommage sans coupable, le pivot de tout. Un couple qui dit \"notre balance penche\" travaille ensemble ; un couple qui dit \"tu m'étouffes\" ou \"tu ne me désires plus\" ouvre un procès. Même constat, 2 destins. La grammaire sans coupable est le premier outil de réglage."
+        },
+        {
+          "id": "INT.3.S5.E3",
+          "type": "association",
+          "consigne": "Associe chaque situation de la semaine à son geste de réglage.",
+          "gauche": [
+            "Tu réalises que tu n'as plus d'activité rien qu'à toi depuis des mois.",
+            "«p» hésite à accepter une soirée avec ses collègues, \"parce que ça te laisse ⟨seule|seul⟩\".",
+            "Vous ne vous êtes pas vus autrement qu'en mode logistique depuis 10 jours.",
+            "Tu peux venir chercher «p» un peu en avance à son entraînement."
+          ],
+          "droite": [
+            "Le vas-y complet, avec la pince au ventre dite et non facturée",
+            "Nourrir un élan à toi, premier pas cette semaine",
+            "Une distance moyenne : 2 minutes de regard par la vitre, sans intervenir",
+            "Un moment de proximité pleine, parce que la balance penche aussi parfois côté air"
+          ],
+          "paires": [[0, 1], [1, 0], [2, 3], [3, 2]],
+          "feedback": "la paire logistique et proximité pleine est là pour une raison : la balance a 2 plateaux, et ce niveau ne prêche pas l'air contre la proximité. Certaines semaines, le geste juste est de se blottir. Régler, c'est lire de quel côté ça penche, puis servir l'appétit qui a faim."
+        },
+        {
+          "id": "INT.3.S5.E4",
+          "type": "tri",
+          "consigne": "Trie ces 6 phrases de couple : grammaire du réglage, ou grammaire du procès ?",
+          "categories": ["Grammaire du réglage", "Grammaire du procès"],
+          "items": [
+            { "texte": "\"Notre balance penche côté fusion ces temps-ci, on ajoute de l'air ?\"", "categorie": 0 },
+            { "texte": "\"Tu ne me désires plus, avoue.\"", "categorie": 1 },
+            { "texte": "\"J'ai envie de reprendre la course le dimanche matin, ça me manque.\"", "categorie": 0 },
+            { "texte": "\"Si tu m'aimais vraiment, tu n'aurais pas besoin de ta soirée du jeudi.\"", "categorie": 1 },
+            { "texte": "\"Va à ton week-end, et raconte-moi tout au retour.\"", "categorie": 0 },
+            { "texte": "\"C'est ta faute si on s'est éteints.\"", "categorie": 1 }
+          ],
+          "feedback": "les 3 phrases de procès reposent sur la même erreur de diagnostic : elles cherchent un coupable à une tension qui n'en a pas. Les 3 phrases de réglage parlent de balance, d'élans et de retours : elles ouvrent des portes. Note la plus sournoise, \"si tu m'aimais vraiment...\" : elle déguise la fusion en preuve d'amour, exactement le piège que ce niveau désamorce."
+        },
+        {
+          "id": "INT.3.S5.E5",
+          "type": "auto_positionnement",
+          "rappelStockage": {
+            "exerciceId": "INT.3.S1.E5",
+            "etiquette": "Ta balance à l'instinct (session 1)",
+            "repli": "Repense à la balance que tu avais estimée en session 1 : plutôt proximité, équilibre, ou plutôt air ?"
+          },
+          "question": "Reprends ta réponse de la session 1 et rends ton verdict : votre balance, en ce moment ? (Puis choisis ton geste de réglage prioritaire : un élan à toi, un vas-y complet, une distance moyenne, ou de la proximité pleine.)",
+          "options": [
+            "Beaucoup de proximité et peu d'air",
+            "Un équilibre des 2",
+            "Beaucoup d'air et peu de proximité"
+          ],
+          "feedbackCommun": "verdict confirmé ou déplacé, ton regard s'est affûté : tu lis maintenant la balance avec le vocabulaire du niveau. Cette photo est stockée : les niveaux 7 (raviver) et 8 (Éros et distance) sauront la retrouver, et le geste de réglage que tu choisis devient ta priorité de la semaine.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "INT.3.F5",
+        "texte": "Le paradoxe ne se résout pas, il se règle : lire la balance, nommer sans coupable, servir l'appétit qui a faim. Boussole du niveau : pas moins d'amour, plus d'air."
+      },
+      "action": {
+        "declencheur": "la prochaine occasion, avant ta prochaine session, de voir «p» dans son élément (appuie-toi sur le contexte repéré en session 3 : société, compétence, absorption, les siens).",
+        "action": "offre-toi une distance moyenne : 2 minutes de regard, sans intervenir. Et prédis maintenant ce que tu ressentiras : un élan (tendresse, fierté, désir, mélangés ou non), une curiosité neuve pour «p», ou rien de particulier. Tu vérifieras au début du niveau 4, et les 3 issues sont des réussites : l'élan confirme le mécanisme en direct, la curiosité en est le premier étage, et le rien est une information fidèle, car la distance moyenne est un réglage qui se cultive, pas un interrupteur.",
+        "variante": "si l'élan vient, dis-le après coup, en une phrase simple.",
+        "varianteBis": "si l'occasion ne se présente pas, la prédiction vaudra pour un souvenir récent de «p» dans son élément, revisité avec les yeux du niveau.",
+        "varianteBisLabel": "Variante solo",
+        "saisie": {
+          "id": "INT.3.S5.PRED",
+          "etiquette": "Ta prédiction pour le niveau 4",
+          "placeholder": "Je m'offre une distance moyenne et je prédis ce que je ressentirai : un élan / une curiosité neuve / rien de particulier"
+        }
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "INT.3.Q1",
+        "type": "qcm",
+        "question": "Les 2 appétits du couple, c'est :",
+        "options": [
+          "Le désir et la jalousie",
+          "L'amour qui se nourrit de proximité, et le désir qui se nourrit d'écart",
+          "La passion et la raison",
+          "Le quotidien et les vacances"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "INT.3.Q2",
+        "type": "vrai_faux",
+        "affirmation": "Un désir en veilleuse dans un couple heureux est le signe que l'amour faiblit.",
+        "bonneReponse": false
+      },
+      {
+        "id": "INT.3.Q3",
+        "type": "qcm",
+        "question": "Le mécanisme exact qui endort le désir dans la durée, c'est :",
+        "options": [
+          "La routine des activités",
+          "La disparition de l'écart entre 2 personnes distinctes",
+          "Le manque de temps",
+          "L'âge de la relation"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "INT.3.Q4",
+        "type": "qcm",
+        "question": "La distance moyenne, c'est :",
+        "options": [
+          "Dormir chacun de son côté une fois par semaine",
+          "Le point du regard où «p» redevient une personne entière et autonome, ni rôle ni absence",
+          "Partir sans donner de nouvelles",
+          "Garder ses distances après une dispute"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "INT.3.Q5",
+        "type": "vrai_faux",
+        "affirmation": "Provoquer un peu de jalousie est un moyen acceptable de rallumer le désir.",
+        "bonneReponse": false
+      },
+      {
+        "id": "INT.3.Q6",
+        "type": "qcm",
+        "question": "L'air sain d'un couple, c'est :",
+        "options": [
+          "Se parler moins pour garder du mystère",
+          "L'autonomie réelle de chacun, soutenue et dite à voix haute",
+          "Partir sans prévenir de temps en temps",
+          "Éviter les sujets qui fâchent"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "INT.3.Q7",
+        "type": "qcm",
+        "question": "Le \"vas-y complet\", c'est :",
+        "options": [
+          "Laisser partir en gardant une rancune pour plus tard",
+          "Un \"vas-y\" sincère, sans soupir ni conditions, avec une vraie curiosité au retour",
+          "Dire oui à tout, tout le temps",
+          "Accompagner «p» partout pour ne rien rater"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "INT.3.Q8",
+        "type": "vrai_faux",
+        "affirmation": "Le paradoxe amour et désir se résout une bonne fois quand on a trouvé le bon réglage.",
+        "bonneReponse": false
+      },
+      {
+        "id": "INT.3.Q9",
+        "type": "qcm",
+        "question": "L'entrée légitime dans le cercle du désir, c'est :",
+        "options": [
+          "L'envie préalable, obligatoirement",
+          "La disponibilité choisie, avec la sortie ouverte à chaque pas",
+          "Le devoir",
+          "L'envie de «p», qui vaut pour 2"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "INT.3.Q10",
+        "type": "qcm",
+        "question": "La carte intérieure de «p», dressée au niveau 1, a un défaut de fabrication :",
+        "options": [
+          "Elle est impossible à dresser",
+          "Elle se périme : les personnes changent, la carte reste",
+          "Elle ne sert qu'au début d'une relation",
+          "Elle appartient à «p», pas à toi"
+        ],
+        "bonneReponse": 1
+      }
+    ],
+    "messageValidation": "Niveau 3 validé, et avec lui toute la phase Comprendre de la dimension. Tu tiens la carte de l'intimité, le moteur du désir, et maintenant la tension féconde qui les traverse : le paradoxe, sa balance, la distance moyenne et le vas-y complet. Ta prédiction est posée, ton regard est armé. Et voici où tu vas : le niveau 4 ouvre la phase pratique avec la carte la plus utile de toute la dimension : ton système d'accélérateurs et de freins. Tu vas découvrir pourquoi la plupart des pannes de désir sont des freins serrés plutôt qu'un moteur fatigué, et repartir avec ta carte personnelle pour agir dessus.",
+    "messageEchec": "Pas encore, et c'est compréhensible : ce niveau demande de tenir 2 vérités à la fois, et c'est un vrai exercice d'équilibriste. Tes 5 fiches mémo tiennent l'essentiel : les 2 appétits, l'écart disparu, la distance moyenne, l'air sans le manque, la balance qui se règle. Relis-les à ton rythme et retente quand tu te sens ⟨prête|prêt⟩ : le paradoxe attendra, il est structurel."
+  },
+  "sources": [
+    "Perel, E. : le paradoxe central (l'amour se nourrit de proximité, le désir d'altérité et de distance), la distance moyenne (voir l'autre dans son élément, radieux et autonome), le feu qui a besoin d'air : socle des sessions 1, 3 et 4.",
+    "Mitchell, S. A. : la tension structurelle entre sécurité et désir dans la durée, et la fausse sécurité de la prévisibilité décrétée, sessions 1 et 2.",
+    "Meana, M. et Sims, K. : les travaux qualitatifs sur l'extinction du désir dans les couples installés (la sur-familiarité, la désexualisation du rôle domestique), session 2.",
+    "Birnbaum, G. : les liens entre attachement, sécurité et désir (la base sécure qui rend l'espace respirable), session 4.",
+    "Johnson, S. : l'esprit du \"vas-y\" sécure repris du sommet de la dimension Attachement et sécurité, rappel croisé de la session 4.",
+    "Schnarch, D. : la différenciation, annoncée pour le niveau 6 sans être déployée ici.",
+    "Aron, A. : l'élargissement de soi et la nouveauté partagée, annoncés pour le niveau 7.",
+    "Nagoski, E. : le système d'accélérateurs et de freins, annoncé pour le niveau 4."
+  ],
+  "special": null
+}
