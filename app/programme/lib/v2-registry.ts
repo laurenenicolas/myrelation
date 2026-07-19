@@ -34,6 +34,7 @@ import intimiteNiveau1 from '../content/intimite/niveau-1.json';
 import intimiteNiveau2 from '../content/intimite/niveau-2.json';
 import intimiteNiveau3 from '../content/intimite/niveau-3.json';
 import intimiteNiveau4 from '../content/intimite/niveau-4.json';
+import intimiteNiveau5 from '../content/intimite/niveau-5.json';
 
 /**
  * Registre des niveaux disponibles au format v2 (contenu JSON).
@@ -85,6 +86,7 @@ const V2_LEVELS: Partial<Record<DimensionKey, Record<number, LevelV2>>> = {
     2: intimiteNiveau2 as unknown as LevelV2,
     3: intimiteNiveau3 as unknown as LevelV2,
     4: intimiteNiveau4 as unknown as LevelV2,
+    5: intimiteNiveau5 as unknown as LevelV2,
   },
 };
 
