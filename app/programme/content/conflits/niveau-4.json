@@ -1,0 +1,911 @@
+{
+ "id": "GDC.4",
+ "dimension": "gestion_conflits",
+ "niveau": 4,
+ "titre": "les antidotes en action",
+ "phase": "pratiquer",
+ "sessions": [
+  {
+   "numero": 1,
+   "titre": "la passerelle, du repérage au remplacement",
+   "rappels": [
+    {
+     "id": "GDC.4.S1.R1",
+     "type": "qcm",
+     "question": "Connaître ta pente (flamber, discuter, éviter) sert à :",
+     "options": [
+      "prédire qui aura tort",
+      "t'excuser d'avance : c'est ma pente, je n'y peux rien",
+      "prévoir tes réactions pour les préparer, usage carte, jamais usage cage",
+      "classer «p» dans une catégorie"
+     ],
+     "bonneReponse": 2,
+     "feedback": "le profil est une carte qui aide à anticiper, pas une cage qui excuse ou enferme, ni pour toi, ni pour «p».",
+     "contexte": "Retour au niveau 1."
+    },
+    {
+     "id": "GDC.4.S1.R2",
+     "type": "vrai_faux",
+     "affirmation": "Le moment de bascule se repère surtout au volume sonore qui monte.",
+     "bonneReponse": false,
+     "feedback": "faux. Il se lit aux 4 indices : plus d'information nouvelle, le « tu » qui remplace le « je », le passé qui entre, le canal qui change. Le volume, lui, peut rester poli très longtemps.",
+     "contexte": "Niveau 2."
+    },
+    {
+     "id": "GDC.4.S1.R3",
+     "type": "qcm",
+     "question": "Une fois le disjoncteur de la submersion sauté, la seule action qui aide vraiment :",
+     "options": [
+      "parler plus doucement mais finir",
+      "s'arrêter, parce que continuer aggrave sans exception",
+      "changer de sujet en douceur",
+      "laisser «p» finir puis répondre"
+     ],
+     "bonneReponse": 1,
+     "feedback": "un cerveau inondé n'écoute plus : la suite du niveau 3 t'a donné l'outil exact pour cet arrêt.",
+     "contexte": "Niveau 2 encore."
+    },
+    {
+     "id": "GDC.4.S1.R4",
+     "type": "qcm",
+     "question": "« je sature, je tiens à cette discussion... » Quelle 3e pièce complète la phrase de demande de pause ?",
+     "options": [
+      "« alors arrête »",
+      "« on reprend à 21h »",
+      "« mais là c'est trop »",
+      "« fais un effort »"
+     ],
+     "bonneReponse": 1,
+     "feedback": "le billet de retour, la pièce qui transforme le départ en engagement. Sans elle, la meilleure demande reste une sortie.",
+     "contexte": "Niveau 3."
+    },
+    {
+     "id": "GDC.4.S1.R5",
+     "type": "qcm",
+     "question": "« on en reparle plus tard », répété pour la 5e fois sans jamais de plus tard, c'est :",
+     "options": [
+      "la pause-punition",
+      "la pause-cachette",
+      "la pause-expulsion",
+      "une vraie pause un peu lente"
+     ],
+     "bonneReponse": 1,
+     "feedback": "des pauses en série qui ne débouchent jamais sur la conversation : l'évitement en costume d'outil.",
+     "contexte": "Niveau 3 toujours."
+    },
+    {
+     "id": "GDC.4.S1.P1",
+     "type": "auto_positionnement",
+     "kicker": "Vérification de ta prédiction",
+     "rappelStockage": {
+      "exerciceId": "GDC.3.S5.PRED",
+      "etiquette": "Ton pari du niveau 3",
+      "repli": "Repense au pari que tu avais posé en fin de niveau 3 : tenter ta 1re pause structurée complète."
+     },
+     "question": "Au niveau 3, tu avais parié sur ta 1re pause structurée complète. Verdict ?",
+     "options": [
+      "Elle a abouti : demande faite, retour tenu",
+      "Tentée, mais un des 3 gestes a raté en route",
+      "Pas d'occasion, ou pas osé cette fois"
+     ],
+     "feedbacksParOption": [
+      "tu tiens déjà l'antidote du 4e cavalier, il ne reste que 3 répliques à équiper.",
+      "exactement le niveau qu'il te faut : on passe du protocole au réflexe.",
+      "ta carte reste dans la poche, et ce niveau lui ajoute 3 phrases qui servent bien avant la pause."
+     ],
+     "stocke": true
+    }
+   ],
+   "fiche": {
+    "titre": "la passerelle, du repérage au remplacement",
+    "resume": "Fais le compte de ta phase d'observation. Niveau 1 : tes **réflexes** sous pression, attaquer, te justifier, te taire, fuir, apaiser à tout prix. Niveau 2 : le film et sa **montée**, où chaque réplique ajoute un cran. Niveau 3 : la sortie de secours. Il manque un chaînon : que dire quand tu restes dans la pièce ? C'est ici qu'entrent les 4 **cavaliers** de la dimension Communication et écoute : la critique, le mépris, la défensive, le mur. Regarde bien : ce sont tes réflexes qui parlent. Attaquer prend la voix de la critique ou du mépris, te justifier celle de la défensive, te taire et fuir celle du mur. Le nouveau chantier, et c'est la contre-intuition qui ouvre la phase Pratiquer : on ne remplace pas un tempérament, on remplace des **répliques**. Tu n'as pas besoin de devenir quelqu'un de calme d'ici dimanche ; tu as besoin de 4 phrases de **rechange**, écrites à froid, prêtes à sortir à chaud. C'est le travail de la semaine, cavalier par cavalier.",
+    "contenu": "Pourquoi des répliques plutôt qu'une résolution générale ? Parce qu'en pleine montée, tu l'as vu au niveau 2, le corps a un temps d'avance sur la pensée : les bonnes intentions globales ne survivent pas au 3e barreau, mais une phrase déjà prête, elle, tient. Le principe est le même que pour ta phrase de pause : ce qui a été répété à froid sort sous pression, le reste non.\n\nPrécision d'équité, la même qu'à chaque outil : ce niveau équipe tes répliques à toi. Tu reconnaîtras forcément les cavaliers en face aussi ; la règle hypothèse contre verdict s'applique, et le réflexe utile reste de commencer par les tiens. Une réplique de rechange s'applique comme une pause : sur soi d'abord.\n\nDernier point de cadre : le mur a un statut à part. Son antidote complet, tu l'as déjà construit, c'est la pause avec billet de retour ; la session 4 fera officiellement la jonction. D'ici là, les sessions 2 et 3 s'occupent des 2 cavaliers les plus bavards, la critique et le mépris."
+   },
+   "exercices": [
+    {
+     "id": "GDC.4.S1.E1",
+     "type": "tri",
+     "consigne": "Classe ces 6 éléments : acquis d'observation (niveaux 1 à 3), ou chantier de ce niveau ?",
+     "categories": [
+      "Acquis d'observation (niveaux 1 à 3)",
+      "Chantier de ce niveau"
+     ],
+     "items": [
+      {
+       "texte": "repérer la bascule aux 4 indices",
+       "categorie": 0
+      },
+      {
+       "texte": "remplacer « tu ne fais jamais rien » par une plainte ciblée",
+       "categorie": 1
+      },
+      {
+       "texte": "demander une pause avec billet de retour",
+       "categorie": 0
+      },
+      {
+       "texte": "répondre au mépris de ton propre réflexe par une phrase à hauteur",
+       "categorie": 1
+      },
+      {
+       "texte": "nommer ta pente et celle de la dispute",
+       "categorie": 0
+      },
+      {
+       "texte": "reconnaître 2 % de ta part au lieu de plaider",
+       "categorie": 1
+      }
+     ],
+     "feedback": "la colonne 2, ce sont les 3 répliques de rechange du niveau, plus la jonction avec ta pause."
+    },
+    {
+     "id": "GDC.4.S1.E2",
+     "type": "qcm",
+     "question": "Les 4 cavaliers désignent les 4 façons de parler qui abîment le plus une relation : critique, mépris, défensive, mur. Lequel de ces 4 vise la personne plutôt que l'acte ?",
+     "options": [
+      "la défensive",
+      "le mur",
+      "la critique",
+      "aucun, ils visent tous l'acte"
+     ],
+     "bonneReponse": 2,
+     "feedback": "la critique transforme « tu n'as pas prévenu » en « tu es égoïste » : c'est le glissement de l'acte vers la personne. Le mépris ira plus loin encore, en ajoutant la hauteur.",
+     "contexte": "Pont avec Communication et écoute, niveau 4."
+    },
+    {
+     "id": "GDC.4.S1.E3",
+     "type": "association",
+     "consigne": "Associe chaque réflexe du niveau 1 à la voix qu'il prend en pleine montée.",
+     "gauche": [
+      "attaquer",
+      "te justifier",
+      "te taire ou fuir",
+      "apaiser à tout prix"
+     ],
+     "droite": [
+      "la défensive",
+      "le mur",
+      "la critique ou le mépris",
+      "aucun cavalier : un faux calme qui enterre le sujet sans le régler"
+     ],
+     "paires": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "feedback": "le 4e réflexe ne crie pas, mais il prive la discussion de sa fin : on y reviendra en toute fin de dimension."
+    },
+    {
+     "id": "GDC.4.S1.E4",
+     "type": "qcm",
+     "question": "Ça monte. 4 répliques te viennent. Laquelle est la critique, celle qui a glissé de l'acte à la personne ?",
+     "options": [
+      "« attends, on avait dit sous-couche d'abord, non ? »",
+      "« tu fais toujours tout à moitié, c'est ton problème »",
+      "« laisse tomber, fais comme tu veux », et tu quittes la pièce",
+      "« moi ? Mais c'est toi qui as changé le plan ! »"
+     ],
+     "bonneReponse": 1,
+     "feedback": "la a reste sur l'acte, la c est le mur en marche, la d la défensive. La b généralise et juge la personne : le cavalier que la session 2 va désarmer.",
+     "contexte": "Samedi bricolage : vous repeignez la chambre, et la méthode de «p» te semble aberrante."
+    },
+    {
+     "id": "GDC.4.S1.E5",
+     "type": "auto_positionnement",
+     "question": "Fil rouge du niveau. En pleine montée, ta voix la plus fréquente, celle qui sort toute seule ? (Note aussi à part : changer de réplique en plein direct, aujourd'hui, ça te semble faisable si la phrase est prête, faisable à froid mais presque impossible à chaud, ou hors de portée pour l'instant ?)",
+     "options": [
+      "La critique, le reproche qui vise la personne",
+      "Le mépris, le sarcasme ou le regard de haut",
+      "La défensive, le dossier de justification",
+      "Le mur, le silence ou la sortie"
+     ],
+     "feedbackCommun": "pas de bonne réponse : tes réponses sont enregistrées, et la session 5 construira ta carte en commençant par ce cavalier-là.",
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "GDC.4.F1",
+    "texte": "tes réflexes parlent avec la voix des 4 cavaliers : attaquer devient critique ou mépris, te justifier devient défensive, te taire devient mur. On ne remplace pas un tempérament, on remplace des répliques : 4 phrases de rechange, écrites à froid, prêtes à sortir à chaud. La pause du niveau 3 est déjà la 4e."
+   },
+   "action": {
+    "declencheur": "ce soir, 5 minutes au calme, avec le film de ta dispute témoin déjà découpé.",
+    "action": "relis-le et surligne la réplique qui revient le plus souvent dans ta bouche. Nomme son cavalier. C'est elle que la semaine va remplacer en 1er.",
+    "variante": "chacun devine son propre cavalier dominant, jamais celui de l'autre, puis comparez si vous en avez envie. On commence toujours par soi.",
+    "varianteBis": "écris cette réplique mot pour mot, telle qu'elle sort vraiment. On ne remplace bien que ce qu'on a vu en face.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, le 1er remplacement : la critique cède sa place à la plainte ciblée."
+  },
+  {
+   "numero": 2,
+   "titre": "critique, viser l'acte, jamais la personne",
+   "rappels": [
+    {
+     "id": "GDC.4.S2.R1",
+     "type": "qcm",
+     "question": "Ton réflexe attaquer, en pleine montée, prend la voix de :",
+     "options": [
+      "la défensive",
+      "la critique ou du mépris",
+      "du mur",
+      "d'aucun cavalier"
+     ],
+     "bonneReponse": 1,
+     "feedback": "attaquer parle en reproches qui visent la personne, et parfois de haut. C'est le chantier d'aujourd'hui et de demain.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "GDC.4.S2.R2",
+     "type": "vrai_faux",
+     "affirmation": "Le but de ce niveau est de devenir quelqu'un de calme qui ne critique plus jamais rien.",
+     "bonneReponse": false,
+     "feedback": "faux. Le but est de remplacer des répliques, pas un tempérament : 4 phrases de rechange, préparées à froid. Le droit de râler reste entier, c'est la cible qui change."
+    }
+   ],
+   "fiche": {
+    "titre": "critique, viser l'acte, jamais la personne",
+    "resume": "1er cavalier au tapis. La **critique** n'est pas le fait de te plaindre : c'est le glissement de l'acte vers la **personne**. « tu n'as pas sorti les poubelles » parle d'un fait ; « tu es égoïste » juge un être. Le 1er se discute, le 2e se défend, et la montée est servie. D'où la contre-intuition du jour : l'antidote n'est pas de te taire sur le problème, c'est la **plainte ciblée**, qui dit tout mais vise juste. Sa forme tient en 3 temps : le **fait** précis (quand X), ton **ressenti** en « je » (je me sens Y), le **besoin** concret (j'ai besoin de Z). « quand le rendez-vous saute sans que tu me préviennes, je me retrouve à tout réorganiser en urgence, et j'ai besoin d'un message dès que tu sais. » Aucun jugement, aucune perte d'information : le problème entier est sur la table, la personne n'est pas dessus. Repère d'urgence pour le direct : au moment où « tu es » ou « tu ne... jamais » arrive sur ta langue, remplace par « quand » plus un fait. Le début de phrase décide de presque tout.",
+    "contenu": "Pourquoi la plainte ciblée protège-t-elle mieux le lien que le silence poli ? Parce que le problème tu, lui, ne disparaît pas : il s'accumule, et ressort plus tard en critique chargée à bloc, souvent au pire moment. Dire le fait quand il est petit, c'est priver la future dispute de son carburant. Tu reconnais le cousin de cette idée : c'est le démarrage en douceur croisé au niveau 3, version plein feu.\n\n2 précisions d'usage. Le « toujours » et le « jamais » d'abord : tu les connais depuis le niveau 2, c'est la généralisation, 1er accélérateur ; dans une plainte ciblée ils sont interdits de séjour, parce qu'ils transforment un fait daté en procès permanent, et un procès ne se règle pas, il se plaide. La sincérité ensuite : viser l'acte n'est pas un exercice de diplomatie, c'est un exercice de précision. Tu as le droit d'être ⟨furieuse|furieux⟩ ; la colère dite en « je » sur un fait précis reste une information, la même colère en « tu es » devient une attaque.\n\nDernier mot pour le direct : la plainte ciblée se prépare comme la phrase de pause, à froid, sur tes cas les plus fréquents : sous pression on ne compose pas, on récite ce qui existe déjà."
+   },
+   "exercices": [
+    {
+     "id": "GDC.4.S2.E1",
+     "type": "vrai_faux",
+     "affirmation": "Renoncer à la critique, c'est renoncer à signaler ce qui ne va pas.",
+     "bonneReponse": false,
+     "feedback": "faux. La plainte ciblée dit tout du problème, fait, ressenti, besoin ; elle renonce seulement au jugement de la personne. C'est même l'inverse d'un renoncement : le problème est mieux posé."
+    },
+    {
+     "id": "GDC.4.S2.E2",
+     "type": "qcm",
+     "question": "L'inquiétude te fait monter le « tu ne prends jamais rien au sérieux ». Quelle version est la plainte ciblée ?",
+     "options": [
+      "« tu ne prends jamais ta santé au sérieux, c'est irresponsable »",
+      "« fais ce que tu veux, c'est ta santé après tout »",
+      "« quand le rendez-vous est repoussé sans nouvelle date, je m'inquiète toute la semaine, et j'ai besoin qu'on en fixe une ce soir »",
+      "« moi je n'annule jamais mes rendez-vous, tu remarqueras »"
+     ],
+     "bonneReponse": 2,
+     "feedback": "fait, ressenti, besoin, zéro jugement. La a juge la personne, la b enterre en faux calme, la d plaide ton dossier au lieu de poser le sien.",
+     "contexte": "«p» a encore repoussé le rendez-vous médical dont vous parlez depuis des semaines."
+    },
+    {
+     "id": "GDC.4.S2.E3",
+     "type": "qcm",
+     "question": "Dans la plainte ciblée, à quoi sert le 3e temps, le besoin concret ?",
+     "options": [
+      "à adoucir le ton par politesse",
+      "à donner à «p» une action possible : sans besoin nommé, la plainte reste un reproche sans sortie",
+      "à prouver que tu avais raison",
+      "à rien, c'est optionnel"
+     ],
+     "bonneReponse": 1,
+     "feedback": "le fait ouvre le dossier, le ressenti dit l'enjeu, le besoin donne la porte de sortie. Une plainte sans besoin laisse l'autre deviner, et deviner sous tension tourne rarement bien."
+    },
+    {
+     "id": "GDC.4.S2.E4",
+     "type": "remise_en_ordre",
+     "consigne": "Remets la plainte ciblée dans l'ordre de ses 3 temps.",
+     "items": [
+      "j'ai besoin d'un appel quand tu sais que tu rentres tard",
+      "quand le dîner refroidit sans nouvelles",
+      "je me sens de trop"
+     ],
+     "ordreCorrect": [
+      1,
+      2,
+      0
+     ],
+     "feedback": "le fait, le ressenti, le besoin. L'ordre peut se bousculer en vrai ; ce qui ne se négocie pas, c'est l'absence de jugement sur la personne."
+    },
+    {
+     "id": "GDC.4.S2.E5",
+     "type": "association",
+     "consigne": "Associe chaque début de phrase à ce qu'il annonce.",
+     "gauche": [
+      "« quand tu pars sans... »",
+      "« tu es vraiment... »",
+      "« tu ne penses jamais à... »",
+      "« je me sens... »"
+     ],
+     "droite": [
+      "une généralisation, l'accélérateur qui transforme le fait en procès",
+      "un fait daté : la plainte ciblée peut suivre",
+      "un ressenti en « je » : l'information passe sans attaquer",
+      "un jugement de personne : la critique est lancée"
+     ],
+     "paires": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     "feedback": "le début de phrase est le poste de pilotage : c'est là que se joue le remplacement, pas à la fin."
+    }
+   ],
+   "memo": {
+    "id": "GDC.4.F2",
+    "texte": "la critique glisse de l'acte à la personne ; la plainte ciblée fait le chemin inverse en 3 temps : le fait précis, le ressenti en « je », le besoin concret. Toujours et jamais interdits de séjour. Le signal de remplacement : quand « tu es » monte, ouvre par « quand » plus un fait. Se prépare à froid, comme la phrase de pause."
+   },
+   "action": {
+    "declencheur": "ce soir à froid, puis la prochaine irritation du quotidien, même minuscule et même hors couple.",
+    "action": "écris la version plainte ciblée de la réplique surlignée hier, fait, ressenti, besoin, avec tes mots, et dis-la 1 fois à voix haute. À la prochaine irritation réelle, tente le format en direct.",
+    "variante": "proposez-vous un code léger pour les jours calmes : quand l'un entend un « toujours » ou un « jamais », il peut demander « fait précis ? », sans procès.",
+    "varianteBis": "l'action compter les barreaux du niveau 2 revient ici, sa fenêtre est arrivée : à la prochaine montée, compte mentalement les crans et note à quel barreau ta critique voulait sortir. C'est ton point d'injection pour la plainte ciblée.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, le cavalier le plus corrosif : le mépris, et la redescente du piédestal."
+  },
+  {
+   "numero": 3,
+   "titre": "mépris, redescendre du piédestal",
+   "rappels": [
+    {
+     "id": "GDC.4.S3.R1",
+     "type": "qcm",
+     "question": "Laquelle de ces phrases est une plainte ciblée ?",
+     "options": [
+      "« tu es d'un bordélique, c'est décourageant »",
+      "« quand les papiers restent sur la table une semaine, je m'y perds, et j'ai besoin qu'on leur trouve une bannette »",
+      "« laisse, je range, comme d'habitude »",
+      "« moi au moins je range mes affaires »"
+     ],
+     "bonneReponse": 1,
+     "feedback": "fait, ressenti, besoin. Les 3 autres jugent, s'effacent ou plaident.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "GDC.4.S3.R2",
+     "type": "vrai_faux",
+     "affirmation": "Une plainte précise et datée abîme plus le lien qu'un silence poli qui évite le sujet.",
+     "bonneReponse": false,
+     "feedback": "faux. Le silence accumule et ressortira chargé ; la plainte ciblée vide le dossier pendant qu'il est petit. Dire tôt et juste protège mieux que taire longtemps."
+    }
+   ],
+   "fiche": {
+    "titre": "mépris, redescendre du piédestal",
+    "resume": "2e cavalier, le plus toxique des 4. Le **mépris**, ce n'est pas de la colère en plus fort : c'est un changement d'**étage**. La colère dit « j'ai un problème avec ce que tu as fait » ; le mépris dit « j'ai un problème avec ce que tu es, et je te regarde d'en haut ». Ses formes préférées : le **sarcasme**, déjà croisé au niveau 2 en accélérateur déguisé, les yeux au ciel, l'imitation moqueuse, le « laisse tomber, tu ne comprendrais pas ». Son effet : il ne blesse pas le dossier, il blesse la **place** de l'autre dans le couple, et c'est pour ça qu'il laisse des traces bien après la dispute. L'antidote en direct tient en 1 mouvement : redescendre du **piédestal**. Reprendre la même information et la redire à **hauteur** d'égal : le sarcasme redevient une demande, le « tu ne comprendrais pas » redevient « je n'arrive pas à me faire comprendre, je reformule ». Même contenu, étage différent, et la discussion peut continuer. Le test de détection, pour toi-même : si ta phrase pouvait se dire avec un petit rire de supériorité, c'est du mépris, quel que soit son vocabulaire.",
+    "contenu": "Pourquoi le mépris coûte-t-il si cher ? Parce qu'il attaque la seule chose que la dispute devrait épargner : le statut d'équipier. On peut se disputer fort en restant 2 personnes de même hauteur ; dès qu'un étage apparaît, la personne d'en bas ne défend plus son point de vue, elle défend sa dignité, et aucun sujet ne se règle à ce prix. C'est aussi pour ça que l'antidote de fond ne se joue pas pendant la dispute : ce qui protège un couple du mépris, c'est l'estime entretenue entre les disputes, les gestes qui disent « je te vois ». Ce chantier-là appartient à la dimension Langages d'amour ; ici, on équipe le direct, et le direct, c'est la redescente.\n\nUn mot d'honnêteté : le mépris est le cavalier qu'on déteste s'avouer. Presque personne ne se dit méprisant ; presque tout le monde a déjà levé les yeux au ciel. Cherche les formes petites, c'est là qu'il vit : le soupir appuyé, le ton de prof, le « évidemment » qui traîne. Les repérer chez toi n'est pas t'accuser, c'est reprendre la main, carte, pas cage.\n\nEt la frontière qui compte : un mépris qui n'est plus un cavalier occasionnel mais le climat permanent, avec humiliations répétées et peur en face, ne relève plus de ce niveau ni d'aucune réplique de rechange. C'est le garde-fou d'ouverture qui s'applique, sans hésiter."
+   },
+   "exercices": [
+    {
+     "id": "GDC.4.S3.E1",
+     "type": "association",
+     "consigne": "Associe chaque phrase à son étage.",
+     "gauche": [
+      "« je suis en colère : le rendez-vous a encore sauté »",
+      "« bravo, champion du monde de l'organisation »",
+      "« laisse, je vais le faire, toi et les papiers... »",
+      "« je n'arrive pas à me faire comprendre, je reformule »"
+     ],
+     "droite": [
+      "mépris en sarcasme : l'étage du dessus",
+      "colère à hauteur : l'information passe",
+      "redescente du piédestal : l'antidote en marche",
+      "mépris en dévalorisation douce : l'étage du dessus, version calme"
+     ],
+     "paires": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     "feedback": "la colère et le mépris ne se distinguent pas au volume : ils se distinguent à l'étage."
+    },
+    {
+     "id": "GDC.4.S3.E2",
+     "type": "qcm_multi",
+     "question": "Parmi ces 6 signaux, lesquels annoncent que le mépris vient d'entrer dans la pièce ? Plusieurs réponses attendues.",
+     "options": [
+      "les yeux au ciel pendant que «p» parle",
+      "une voix qui monte en restant sur le fait",
+      "l'imitation moqueuse de ce qui vient d'être dit",
+      "« quand tu ranges le garage sans me demander, je perds mes repères »",
+      "le ton de prof qui explique la vie",
+      "un silence de 3 secondes pour réfléchir"
+     ],
+     "bonnesReponses": [
+      0,
+      2,
+      4
+     ],
+     "feedback": "la b est de la colère à hauteur, la d une plainte ciblée, la f une simple respiration. Le mépris se reconnaît à la hauteur prise, pas au bruit fait."
+    },
+    {
+     "id": "GDC.4.S3.E3",
+     "type": "qcm",
+     "question": "Tu sens monter le « t'es même pas capable d'aller sonner ». Quelle réplique redescend du piédestal sans lâcher le sujet ?",
+     "options": [
+      "« bon, j'irai moi-même, comme pour tout le reste »",
+      "« laisse tomber, de toute façon tu n'oses jamais rien »",
+      "« ce bruit m'use et je n'ose pas y aller non plus : on sonne ensemble, ou on écrit un mot ? »",
+      "tu montes toi-même en claquant la porte, ça fera la démonstration"
+     ],
+     "bonneReponse": 2,
+     "feedback": "elle garde le sujet, avoue ta propre part de difficulté et propose à hauteur d'équipe. La a et la b regardent d'en haut, la d quitte la discussion sans billet.",
+     "contexte": "Le voisin du dessus refait la fête, et «p» refuse d'aller lui parler, encore."
+    },
+    {
+     "id": "GDC.4.S3.E4",
+     "type": "vrai_faux",
+     "affirmation": "Le mépris se corrige surtout pendant la dispute, en surveillant ses phrases.",
+     "bonneReponse": false,
+     "feedback": "faux. En direct, on peut redescendre du piédestal, et c'est précieux ; mais la protection de fond se construit entre les disputes, dans l'estime entretenue. La réplique de rechange gère l'incendie, pas le terrain."
+    },
+    {
+     "id": "GDC.4.S3.E5",
+     "type": "auto_positionnement",
+     "question": "Fil rouge du niveau, donnée de mi-parcours. Des 3 répliques de rechange du niveau, laquelle te coûterait le plus en plein direct : la plainte ciblée (viser l'acte quand la personne m'exaspère), la redescente du piédestal (lâcher la hauteur), ou la part reconnue (dire mes 2 % avant de me défendre) ? (Note aussi à part celle qui sort déjà presque naturellement.)",
+     "options": [
+      "La plainte ciblée, viser l'acte quand la personne m'exaspère",
+      "La redescente du piédestal, lâcher la hauteur",
+      "La part reconnue, dire mes 2 % avant de me défendre"
+     ],
+     "feedbackCommun": "pas de bonne réponse : tes réponses sont enregistrées, la carte de la session 5 mettra ta réplique la plus coûteuse en haut de la pile.",
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "GDC.4.F3",
+    "texte": "le mépris n'est pas une colère plus forte, c'est un étage : la colère parle du fait, le mépris parle de la place de l'autre, sarcasme, yeux au ciel, ton de prof. Antidote en direct : redescendre du piédestal, redire la même information à hauteur d'égal. Le test : si la phrase peut se dire avec un rire de supériorité, c'est du mépris. Le fond se joue entre les disputes."
+   },
+   "action": {
+    "declencheur": "aujourd'hui, à la 1re phrase de haut que tu te surprends à penser, sur «p» ou sur n'importe qui.",
+    "action": "redescends-la en silence : reformule la même idée à hauteur d'égal, comme si tu parlais à quelqu'un que tu respectes à égalité. C'est de la musculation d'étage, personne n'a besoin de le savoir.",
+    "variante": "dis à «p» 1 chose précise que tu apprécies, en 1 phrase, sans occasion spéciale. 1 geste ponctuel, pas un programme : le programme complet vit dans Langages d'amour.",
+    "varianteBis": "note la forme petite de mépris qui t'échappe le plus, soupir, « évidemment », ton de prof. La nommer, c'est déjà l'entendre venir.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, les 2 derniers cavaliers d'un coup : ta part contre la défensive, ta pause contre le mur."
+  },
+  {
+   "numero": 4,
+   "titre": "défensive et mur, ta part puis ta pause",
+   "rappels": [
+    {
+     "id": "GDC.4.S4.R1",
+     "type": "qcm",
+     "question": "Ce qui distingue le mépris de la colère :",
+     "options": [
+      "le volume sonore",
+      "la longueur des phrases",
+      "l'étage : la colère parle du fait, le mépris parle de la place de l'autre",
+      "rien, c'est pareil"
+     ],
+     "bonneReponse": 2,
+     "feedback": "on peut être très en colère à hauteur d'égal, et très méprisant à voix douce. C'est l'étage qui fait le cavalier.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "GDC.4.S4.R2",
+     "type": "vrai_faux",
+     "affirmation": "Face à mon propre mépris qui monte, l'antidote en direct est de redire la même information à hauteur d'égal.",
+     "bonneReponse": true,
+     "feedback": "vrai. La redescente du piédestal garde le contenu et change l'étage. Le travail de fond, lui, se joue entre les disputes."
+    }
+   ],
+   "fiche": {
+    "titre": "défensive et mur, ta part puis ta pause",
+    "resume": "2 cavaliers d'un coup, parce que tu es déjà à moitié ⟨équipée|équipé⟩. La **défensive** d'abord, la voix de ton réflexe te justifier : toute remarque est reçue comme une accusation, et la réponse part en contre-plaidoirie, « ce n'est pas moi », « oui mais toi », « j'avais mes raisons ». Résultat mécanique : 2 dossiers plaidés en parallèle, personne d'entendu. Son antidote est la contre-intuition du jour : la **part reconnue**. Trouver le morceau vrai dans la remarque, même **2 %**, et le dire en 1er : « c'est vrai, je n'ai pas prévenu ». Ces 2 % désarment plus que 10 bons arguments, parce qu'ils prouvent que tu écoutes au lieu de plaider ; le reste, le discutable, se discute après, et beaucoup mieux. Le **mur** ensuite, la voix de te taire et fuir : présence sans réponse, ou sortie sans mot. Son antidote complet existe déjà : c'est ta **pause** du niveau 3. La différence entre le mur et la pause tient aux 2 détails que tu connais, l'annonce et le retour. Le 4e cavalier était désarmé d'avance.",
+    "contenu": "Pourquoi la part reconnue coûte-t-elle si cher à dire ? Parce que la défensive confond 2 choses : reconnaître un fait et perdre le procès. Or il n'y a pas de procès, il y a un problème à 2 ; tes 2 % ne valident pas les 98 autres, ils valident l'échange. La forme compte : une part reconnue est précise et sincère, « c'est vrai, j'ai dit oui sans te consulter », pas un « je m'excuse si tu l'as mal pris », qui déplace la faute sur la réception, ni un « oui mais », qui reprend d'une main ce qu'il donne de l'autre. Dire la part, marquer 1 seconde d'arrêt, puis seulement ouvrir la discussion sur le reste : la séquence tient en 3 gestes courts, et elle change la température de la pièce.\n\nCôté mur, un mot de jonction. Quand tu sens la voix se couper et l'envie de disparaître, tu es exactement au croisement des niveaux 2 et 3 : souvent la submersion approche, et la meilleure réplique de rechange n'est pas une phrase de plus, c'est ta phrase de pause, les 3 pièces, le billet. Le mur dit « je ne suis plus là » sans le dire ; la pause dit « je reviens » en le datant. Même besoin de s'extraire, message opposé, et tu n'as rien de nouveau à apprendre : juste à sortir la carte déjà écrite.\n\nDernière précision d'équité : la part reconnue se prescrit à soi-même, comme tout le reste. Exiger les 2 % de «p» avant de donner les tiens, c'est déjà de la plaidoirie."
+   },
+   "exercices": [
+    {
+     "id": "GDC.4.S4.E1",
+     "type": "qcm",
+     "question": "Pourquoi la défensive fait-elle systématiquement échouer l'échange ?",
+     "options": [
+      "parce qu'elle est impolie",
+      "parce qu'elle transforme la discussion en 2 plaidoiries parallèles où personne n'écoute",
+      "parce qu'elle prend trop de temps",
+      "elle ne le fait pas échouer si les arguments sont bons"
+     ],
+     "bonneReponse": 1,
+     "feedback": "la qualité des arguments n'y change rien : 2 avocats qui plaident en même temps ne s'entendent pas. La part reconnue casse la symétrie, et l'écoute redevient possible."
+    },
+    {
+     "id": "GDC.4.S4.E2",
+     "type": "qcm",
+     "question": "« tu as pris ça à la dernière minute, non ? » Ça pique, et c'est en partie vrai. Ta défensive propose « j'ai passé des heures à chercher, merci bien ». Quelle réplique donne la part reconnue ?",
+     "options": [
+      "« des heures que j'y pense, tu exagères comme toujours »",
+      "« c'est vrai, je m'y suis pris trop tard, et ça ne dit pas ce que tu comptes pour moi : je me rattrape ce week-end »",
+      "« je m'excuse si tu le prends mal »",
+      "« et ton cadeau à toi en mars, on en parle ? »"
+     ],
+     "bonneReponse": 1,
+     "feedback": "un fait reconnu, précis, puis la suite. La a plaide, la c déplace la faute sur la réception, la d contre-attaque : 3 visages de la même défensive.",
+     "contexte": "«p» ouvre ton cadeau d'anniversaire et le visage se ferme."
+    },
+    {
+     "id": "GDC.4.S4.E3",
+     "type": "tri",
+     "consigne": "Classe ces 6 réponses à une remarque : part reconnue, ou défensive déguisée ?",
+     "categories": [
+      "Part reconnue",
+      "Défensive déguisée"
+     ],
+     "items": [
+      {
+       "texte": "« c'est vrai, j'ai oublié de te prévenir »",
+       "categorie": 0
+      },
+      {
+       "texte": "« oui mais toi non plus tu ne préviens pas »",
+       "categorie": 1
+      },
+      {
+       "texte": "« tu as raison sur l'horaire, j'étais en retard »",
+       "categorie": 0
+      },
+      {
+       "texte": "« je m'excuse si tu l'as mal pris »",
+       "categorie": 1
+      },
+      {
+       "texte": "« exact, j'ai dit oui sans te demander »",
+       "categorie": 0
+      },
+      {
+       "texte": "« admettons, mais ce n'est pas le sujet »",
+       "categorie": 1
+      }
+     ],
+     "feedback": "les 3 vraies posent un fait nu ; les 3 fausses le reprennent aussitôt, par le mais, le si ou le hors-sujet."
+    },
+    {
+     "id": "GDC.4.S4.E4",
+     "type": "vrai_faux",
+     "affirmation": "Reconnaître sa part, c'est endosser la responsabilité entière du problème.",
+     "bonneReponse": false,
+     "feedback": "faux. Tu reconnais un morceau, pas le dossier entier : 1 fait, 1 seconde d'arrêt, et le reste se discute, mieux qu'avant."
+    },
+    {
+     "id": "GDC.4.S4.E5",
+     "type": "remise_en_ordre",
+     "consigne": "Remets la séquence de la part reconnue dans l'ordre.",
+     "items": [
+      "discuter le reste, calmement, s'il en reste",
+      "écouter la remarque jusqu'au bout sans couper",
+      "dire la part en 1er, précise et sincère",
+      "chercher le morceau vrai, même 2 %"
+     ],
+     "ordreCorrect": [
+      1,
+      3,
+      2,
+      0
+     ],
+     "feedback": "le plus dur est d'écouter jusqu'au bout : la défensive coupe avant la fin de la phrase. Tenir jusqu'au point final est déjà la moitié de l'antidote."
+    }
+   ],
+   "memo": {
+    "id": "GDC.4.F4",
+    "texte": "la défensive plaide, la part reconnue écoute : trouver le morceau vrai, même 2 %, le dire en 1er, discuter le reste après. Ni « oui mais », ni « je m'excuse si » : un fait, sincère et précis. Le mur, lui, est désarmé d'avance : son antidote est ta pause du niveau 3, annonce et retour. Les 2 % se prescrivent à soi-même."
+   },
+   "action": {
+    "declencheur": "la prochaine remarque qui pique, de «p» ou de n'importe qui, aujourd'hui ou demain.",
+    "action": "avant toute réponse, cherche le morceau vrai et dis-le en 1er, même minuscule. Observe ce que ça change à la phrase d'après.",
+    "variante": "aux prochaines retrouvailles calmes, racontez-vous chacun 1 souvenir de dispute où un simple « c'est vrai » aurait tout changé. Sans rejouer la dispute.",
+    "varianteBis": "la phrase en 3 pièces du niveau 3 revient ici, sa fenêtre est arrivée : redis-la 1 fois à voix haute, à froid. Elle est officiellement ta réplique de rechange du 4e cavalier.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, l'assemblage : le ton qui fait vivre ou mourir une réplique, et ta carte des 4."
+  },
+  {
+   "numero": 5,
+   "titre": "le ton, le texte et ta carte des 4",
+   "rappels": [
+    {
+     "id": "GDC.4.S5.R1",
+     "type": "qcm",
+     "question": "Face à une remarque en partie juste, la part reconnue consiste à :",
+     "options": [
+      "tout endosser pour avoir la paix",
+      "dire le morceau vrai en 1er, même 2 %, puis discuter le reste",
+      "répondre « je m'excuse si tu l'as mal pris »",
+      "lister tes contre-exemples"
+     ],
+     "bonneReponse": 1,
+     "feedback": "les 2 % désarment plus que 10 arguments : ils prouvent l'écoute, et le reste se discute mieux.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "GDC.4.S5.R2",
+     "type": "qcm",
+     "question": "« tu ne penses jamais aux autres » te monte aux lèvres parce que «p» a invité du monde sans prévenir. La plainte ciblée dit :",
+     "options": [
+      "« tu es d'un égoïsme, parfois »",
+      "« quand des invités arrivent sans que je le sache, je me retrouve devant le fait accompli, et j'ai besoin qu'on se consulte avant de dire oui »",
+      "« très bien, recevez-vous sans moi »",
+      "« moi, j'aurais demandé, note bien »"
+     ],
+     "bonneReponse": 1,
+     "feedback": "fait, ressenti, besoin, zéro jugement : le problème entier, sans la personne dessus."
+    }
+   ],
+   "fiche": {
+    "titre": "le ton, le texte et ta carte des 4",
+    "resume": "Dernier étage du niveau, et il décide de tout le reste : une réplique de rechange est un **texte** plus un **ton**. Le même « quand tu rentres tard sans prévenir, je m'inquiète » peut être une plainte ciblée ou, servi avec un soupir et les yeux au ciel, du mépris en costume d'antidote. 3 **pièges** guettent le remplacement. Le **perroquet** : réciter la bonne phrase avec le ton du cavalier ; le corps parle plus fort que le texte, et c'est le corps qu'on croit. L'antidote-**arme** : utiliser l'outil pour marquer des points, « moi au moins je parle en je » ; l'outil devient un piédestal. L'antidote-**guichet** : exiger le format de «p», « reformule-moi ça en plainte ciblée » ; comme la pause, une réplique de rechange se prescrit à soi-même. La parade des 3 est la même : viser le but, être entendu sans abîmer, pas la performance. Reste l'assemblage : ta **carte des 4**, 1 ligne par cavalier, ta plainte ciblée type, ta phrase de redescente, ton « c'est vrai » d'ouverture, ta phrase de pause. 4 lignes, écrites pour ta dispute témoin.",
+    "contenu": "Un mot sur l'artificiel, parce qu'il va se produire : tes 1res répliques de rechange sonneront fabriquées, à tes oreilles et parfois à celles d'en face. C'est normal, et ce n'est pas un piège : le perroquet ment par le ton, pas par la maladresse. Une phrase neuve dite sincèrement avec des mots encore raides vaut infiniment mieux que l'ancienne réplique fluide. La fluidité vient à l'usage, jamais avant.\n\nSur la carte ensuite : écris-la vraiment, à côté de celle du niveau 3 ou au dos. L'ordre a son importance : mets en haut la réplique de ton cavalier dominant, celui du 1er jour, doublée de celle qui te coûte le plus si c'est une autre. En pleine montée on ne choisit pas, on attrape ce qui est en haut de la pile. Et donne-toi une règle de match réaliste : 1 remplacement réussi par dispute est une grande victoire. Tu n'as pas à jouer les 4 cartes d'un coup ; une seule réplique changée change la réplique d'en face, et c'est toute l'échelle qui penche autrement.\n\nDernier fil vers la suite : ces 4 répliques sont des pièces détachées. Il reste à les monter dans une scène entière, du début d'un désaccord à sa fin ; c'est exactement le programme du prochain niveau, et ta dispute témoin servira de terrain d'essai complet.\n\nPromesse pour le niveau 5 : au niveau 5, tu assembleras tout en une seule scène : mener un désaccord complet, de la 1re phrase au dernier mot, et transformer ta dispute témoin en conversation qui avance enfin."
+   },
+   "exercices": [
+    {
+     "id": "GDC.4.S5.E1",
+     "type": "qcm",
+     "question": "Le ton monte des 2 côtés. 4 sorties se présentent : laquelle est une vraie réplique de rechange, texte et ton alignés ?",
+     "options": [
+      "« quand les clés disparaissent, je panique pour l'horaire : on leur choisit une place fixe ce soir ? », dit en cherchant avec «p»",
+      "« je ne dirai rien, tu sais très bien pourquoi », en fouillant bruyamment",
+      "« quand-les-clés-disparaissent-je-panique », récité sur un ton excédé",
+      "« moi je range les miennes, simple remarque »"
+     ],
+     "bonneReponse": 0,
+     "feedback": "fait, ressenti, besoin, et un corps qui coopère. La c est le perroquet, la d un piédestal discret, la b un mur qui parle.",
+     "contexte": "Les clés de la voiture sont introuvables, c'est la 2e fois du mois, et le départ est dans 10 minutes."
+    },
+    {
+     "id": "GDC.4.S5.E2",
+     "type": "remise_en_ordre",
+     "consigne": "Remets dans l'ordre un remplacement réussi en pleine montée.",
+     "items": [
+      "sortir la réplique de rechange, même un peu raide",
+      "repérer la voix qui monte, ton cavalier au générique",
+      "accepter qu'elle sonne neuve, et laisser la suite venir",
+      "retenir 1 seconde la réplique automatique"
+     ],
+     "ordreCorrect": [
+      1,
+      3,
+      0,
+      2
+     ],
+     "feedback": "la seconde de retenue est le vrai geste sportif : c'est elle qui ouvre l'espace où la phrase préparée peut sortir."
+    },
+    {
+     "id": "GDC.4.S5.E3",
+     "type": "qcm",
+     "question": "Pourquoi le perroquet échoue-t-il alors que son texte est irréprochable ?",
+     "options": [
+      "parce que la phrase est trop longue",
+      "parce que le ton et le corps disent le contraire du texte, et c'est eux qu'on croit",
+      "parce qu'il faudrait la dire 2 fois",
+      "il n'échoue pas : seul le texte compte"
+     ],
+     "bonneReponse": 1,
+     "feedback": "un message est porté d'abord par autre chose que ses mots. Texte d'antidote plus ton de cavalier égale cavalier."
+    },
+    {
+     "id": "GDC.4.S5.E4",
+     "type": "tri",
+     "consigne": "Classe ces 6 usages : réplique de rechange fidèle, ou antidote détourné ?",
+     "categories": [
+      "Réplique de rechange fidèle",
+      "Antidote détourné"
+     ],
+     "items": [
+      {
+       "texte": "ta plainte ciblée, dite avec des mots encore raides mais un ton sincère",
+       "categorie": 0
+      },
+      {
+       "texte": "« moi au moins, je fais des phrases en je »",
+       "categorie": 1
+      },
+      {
+       "texte": "« c'est vrai, j'ai oublié », puis 1 seconde de silence",
+       "categorie": 0
+      },
+      {
+       "texte": "« reformule-moi ça correctement, on a appris comment »",
+       "categorie": 1
+      },
+      {
+       "texte": "ta phrase de pause, avec billet, dite calmement",
+       "categorie": 0
+      },
+      {
+       "texte": "la plainte ciblée parfaite, servie avec un soupir de prof",
+       "categorie": 1
+      }
+     ],
+     "feedback": "la b est l'arme, la d le guichet, la f le perroquet. La raideur sincère de la a, elle, n'est pas un piège : c'est une phrase neuve."
+    },
+    {
+     "id": "GDC.4.S5.E5",
+     "type": "auto_positionnement",
+     "kicker": "Verdict du fil rouge",
+     "rappelStockage": {
+      "exerciceId": "GDC.4.S1.E5",
+      "etiquette": "Ton cavalier dominant (jour 1)",
+      "repli": "Repense au cavalier dominant que tu avais repéré le 1er jour : celui dont la réplique va en haut de la pile."
+     },
+     "question": "Assemble ta carte. La réplique n°1, celle qui va en haut de la pile pour la dispute témoin : la plainte ciblée, la phrase de redescente, le « c'est vrai » d'ouverture, ou la phrase de pause ? (Puis, pour le 1er essai en direct, tu te sens prêt à guetter l'occasion, d'accord sur le principe mais inquiet sur le réflexe, ou pas encore là, en commençant à froid ?)",
+     "options": [
+      "La plainte ciblée",
+      "La phrase de redescente",
+      "Le « c'est vrai » d'ouverture",
+      "La phrase de pause"
+     ],
+     "feedbackCommun": "les 3 issues se valent : une carte s'apprend aussi en la relisant à froid. Que tu sois ⟨partante|partant⟩ (la phrase est prête), d'accord mais ⟨inquiète|inquiet⟩ sur le réflexe, ou pas encore là (tu commenceras hors dispute), tes réponses sont enregistrées pour le début du niveau 5.",
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "GDC.4.F5",
+    "texte": "une réplique de rechange est un texte plus un ton : le perroquet récite avec la voix du cavalier, l'arme s'en sert pour marquer des points, le guichet l'exige de l'autre. Parade unique : viser le but, être entendu sans abîmer. Ta carte des 4 tient en 4 lignes, cavalier dominant en haut, et 1 remplacement réussi par dispute est une victoire."
+   },
+   "action": {
+    "declencheur": "ce soir pour écrire, puis la prochaine vraie montée avec «p».",
+    "action": "écris ta carte des 4, 1 ligne par cavalier avec tes mots, réplique dominante en haut, et glisse-la avec celle du niveau 3. À la prochaine montée réelle, tente 1 remplacement, 1 seul. Pose ton pari, vérifié au début du niveau 5 : le remplacement sortira en direct ; ou tu verras le cavalier mais l'ancienne réplique partira plus vite ; ou l'occasion ne se présentera pas cette fois. Les 3 issues nourriront la suite, aucune n'est un échec.",
+    "variante": "montre ta carte à «p» à froid, comme une info sur toi, pas un contrat : « voilà ce que j'essaie de changer dans ma façon de me disputer ».",
+    "varianteBis": "relis ta carte 1 fois par jour jusqu'au niveau 5, 20 secondes suffisent. En pleine montée, on attrape ce qu'on a relu.",
+    "varianteBisLabel": "Variante solo",
+    "saisie": {
+     "id": "GDC.4.S5.PRED",
+     "etiquette": "Ton pari pour le niveau 5",
+     "placeholder": "Le remplacement sortira en direct / je verrai le cavalier mais l'ancienne réplique partira plus vite / pas d'occasion cette fois"
+    }
+   }
+  }
+ ],
+ "quiz": {
+  "seuil": 7,
+  "questions": [
+   {
+    "id": "GDC.4.Q1",
+    "type": "qcm",
+    "question": "Le principe central de ce niveau :",
+    "options": [
+     "devenir quelqu'un de calme qui ne se dispute plus",
+     "on ne remplace pas un tempérament, on remplace des répliques : 4 phrases de rechange préparées à froid",
+     "éviter les sujets qui fâchent",
+     "laisser toujours «p» parler en 1er"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.4.Q2",
+    "type": "vrai_faux",
+    "affirmation": "Renoncer à la critique oblige à garder pour soi ce qui ne va pas.",
+    "bonneReponse": false
+   },
+   {
+    "id": "GDC.4.Q3",
+    "type": "qcm",
+    "question": "Laquelle de ces phrases est une plainte ciblée ?",
+    "options": [
+     "« tu es d'une négligence avec les plantes, c'est fou »",
+     "« quand l'arrosage saute une semaine, je vois tout jaunir, et j'ai besoin qu'on se fasse un rappel commun »",
+     "« laisse, je m'occupe des plantes, comme du reste »",
+     "« moi, mes plantes, elles vont très bien »"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.4.Q4",
+    "type": "qcm",
+    "question": "Ce qui fait du mépris le cavalier le plus toxique :",
+    "options": [
+     "son volume sonore",
+     "sa fréquence",
+     "son étage : il ne vise pas le fait, il vise la place de l'autre, d'en haut",
+     "sa longueur"
+    ],
+    "bonneReponse": 2
+   },
+   {
+    "id": "GDC.4.Q5",
+    "type": "vrai_faux",
+    "affirmation": "La redescente du piédestal règle le mépris une fois pour toutes.",
+    "bonneReponse": false
+   },
+   {
+    "id": "GDC.4.Q6",
+    "type": "qcm",
+    "question": "Face à une remarque en partie juste, la part reconnue :",
+    "options": [
+     "endosse tout pour avoir la paix",
+     "dit le morceau vrai en 1er, même 2 %, puis discute le reste",
+     "répond « je m'excuse si tu l'as mal pris »",
+     "attend que «p» reconnaisse sa part d'abord"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.4.Q7",
+    "type": "qcm",
+    "question": "L'antidote officiel du mur est :",
+    "options": [
+     "parler plus fort pour percer le silence",
+     "la pause du niveau 3, avec annonce et billet de retour",
+     "attendre que ça passe",
+     "quitter la pièce sans un mot, mais gentiment"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.4.Q8",
+    "type": "qcm",
+    "question": "Ta plainte ciblée est parfaite sur le papier, mais servie avec un soupir et les yeux au ciel. Résultat :",
+    "options": [
+     "elle fonctionne, seul le texte compte",
+     "c'est le perroquet : le ton dit le contraire du texte, et c'est le ton qu'on croit",
+     "elle fonctionne à moitié",
+     "c'est l'antidote-guichet"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.4.Q9",
+    "type": "qcm",
+    "question": "Pendant une pause, le signe que ce n'en est plus une :",
+    "options": [
+     "tu marches d'un bon pas",
+     "ta pensée a un adversaire : procès, plaidoirie ou injustice ressassée",
+     "tu écoutes de la musique",
+     "tu vérifies l'heure du retour"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.4.Q10",
+    "type": "qcm",
+    "question": "« et pendant qu'on y est, il y a aussi le budget, et tes parents, et les vacances... » C'est quel accélérateur d'escalade ?",
+    "options": [
+     "la généralisation",
+     "le changement de cible",
+     "l'élargissement du dossier",
+     "le sarcasme déguisé"
+    ],
+    "bonneReponse": 2
+   }
+  ],
+  "messageValidation": "niveau 4 validé, et avec lui l'entrée dans la phase Pratiquer. Tes acquis d'observation sont devenus des gestes : la plainte ciblée contre la critique, la redescente contre le mépris, les 2 % contre la défensive, et ta pause promue antidote officiel du mur. Ta carte des 4 rejoint celle du niveau 3 : te voilà ⟨entraînée|entraîné⟩ pour le direct, 1 remplacement à la fois. Au niveau 5, tu assembleras tout en une seule scène : mener un désaccord complet, de la 1re phrase au dernier mot, et transformer ta dispute témoin en conversation qui avance enfin.",
+  "messageEchec": "pas encore, et c'est une information utile plutôt qu'un problème : 4 répliques neuves en 1 semaine, c'est un vrai volume, et la consolidation est faite pour être reprise. Relis les fiches des sessions 2, 3 et 4, laisse reposer 1 journée, puis retente le quiz. Tu seras vite ⟨prête|prêt⟩ à valider, et ta carte des 4 t'attendra au même endroit."
+ },
+ "sources": [
+  "Gottman, J. et Silver, N. : les 4 cavaliers (critique, mépris, défensive, mur) et leurs antidotes (la plainte sans blâme, la culture d'appréciation, la prise de responsabilité, l'auto-apaisement), en continuité directe avec la dimension Communication et écoute.",
+  "Rosenberg, M. : la communication non violente, pour la structure en « je » (fait, ressenti, besoin) de la plainte ciblée.",
+  "Le rôle du canal non verbal dans la réception d'un message, travaux classiques de psychologie de la communication, vulgarisés prudemment.",
+  "Gollwitzer, P. : les intentions d'implémentation, arrière-plan du format des actions du jour."
+ ],
+ "special": null
+}
