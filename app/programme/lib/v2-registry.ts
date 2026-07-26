@@ -40,6 +40,7 @@ import intimiteNiveau7 from '../content/intimite/niveau-7.json';
 import intimiteNiveau8 from '../content/intimite/niveau-8.json';
 import intimiteNiveau9 from '../content/intimite/niveau-9.json';
 import intimiteNiveau10 from '../content/intimite/niveau-10.json';
+import conflitsNiveau1 from '../content/conflits/niveau-1.json';
 
 /**
  * Registre des niveaux disponibles au format v2 (contenu JSON).
@@ -97,6 +98,9 @@ const V2_LEVELS: Partial<Record<DimensionKey, Record<number, LevelV2>>> = {
     8: intimiteNiveau8 as unknown as LevelV2,
     9: intimiteNiveau9 as unknown as LevelV2,
     10: intimiteNiveau10 as unknown as LevelV2,
+  },
+  gestion_conflits: {
+    1: conflitsNiveau1 as unknown as LevelV2,
   },
 };
 
