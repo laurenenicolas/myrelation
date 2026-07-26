@@ -1,0 +1,908 @@
+{
+ "id": "GDC.5",
+ "dimension": "gestion_conflits",
+ "niveau": 5,
+ "titre": "le conflit constructif",
+ "phase": "pratiquer",
+ "sessions": [
+  {
+   "numero": 1,
+   "titre": "la scène complète, ouvrir, tenir, atterrir",
+   "rappels": [
+    {
+     "id": "GDC.5.S1.R1",
+     "type": "qcm",
+     "question": "« quand le linge reste 3 jours sur l'étendoir, j'ai besoin qu'on se partage le pliage. » Quel temps de la plainte ciblée manque ici ?",
+     "options": [
+      "le fait",
+      "le ressenti en « je »",
+      "le besoin concret",
+      "aucun, elle est complète"
+     ],
+     "bonneReponse": 1,
+     "feedback": "fait et besoin sont là, l'enjeu émotionnel manque : sans lui, la demande ressemble à une consigne. Les 3 temps font la plainte.",
+     "contexte": "Niveau 4."
+    },
+    {
+     "id": "GDC.5.S1.R2",
+     "type": "qcm",
+     "question": "Le meilleur moment pour dire ta part reconnue, tes 2 %, c'est :",
+     "options": [
+      "à la fin, si «p» a été correct",
+      "en 1er, avant de discuter le reste",
+      "jamais, ça affaiblit ta position",
+      "seulement si on te la demande"
+     ],
+     "bonneReponse": 1,
+     "feedback": "dite en 1er, la part casse la symétrie des plaidoiries et rouvre l'écoute. Gardée pour la fin, elle arrive après la bataille.",
+     "contexte": "Niveau 4 encore."
+    },
+    {
+     "id": "GDC.5.S1.R3",
+     "type": "qcm",
+     "question": "Ta plainte ciblée est parfaite sur le papier, mais servie avec un soupir et un ton de prof. C'est :",
+     "options": [
+      "une réussite, le texte compte seul",
+      "le perroquet : texte d'antidote, ton de cavalier, et c'est le ton qu'on croit",
+      "l'antidote-guichet",
+      "une redescente du piédestal"
+     ],
+     "bonneReponse": 1,
+     "feedback": "une réplique de rechange est un texte plus un ton. Le corps parle plus fort que la phrase, ce niveau va s'en servir dans les 2 sens.",
+     "contexte": "Niveau 4 toujours."
+    },
+    {
+     "id": "GDC.5.S1.P1",
+     "type": "auto_positionnement",
+     "kicker": "Vérification de ta prédiction",
+     "rappelStockage": {
+      "exerciceId": "GDC.4.S5.PRED",
+      "etiquette": "Ton pari du niveau 4",
+      "repli": "Repense au pari que tu avais posé en fin de niveau 4 : tenter 1 remplacement de réplique en direct."
+     },
+     "question": "Au niveau 4, tu avais parié sur ton 1er remplacement en direct. Verdict ?",
+     "options": [
+      "Sorti : la réplique de rechange a pris la place de l'ancienne",
+      "Cavalier vu, mais l'ancienne réplique est partie plus vite",
+      "Pas d'occasion, ou pas cette fois"
+     ],
+     "feedbacksParOption": [
+      "tu tiens une pièce du jeu, la scène va lui donner ses partenaires.",
+      "le repérage est acquis, c'est la vitesse qui vient, et une scène préparée la donne.",
+      "parfait terrain : ce niveau t'apprend justement à ne plus attendre l'occasion mais à la créer."
+     ],
+     "stocke": true
+    }
+   ],
+   "fiche": {
+    "titre": "la scène complète, ouvrir, tenir, atterrir",
+    "resume": "Regarde tes disputes avec le recul de la dimension : jusqu'ici, elles commencent sans ton accord, montent sans pilote et finissent sans fin. Tu sais désormais les éteindre et remplacer tes répliques ; il reste à faire l'inverse d'une dispute subie : un désaccord **mené**. Une scène menée a 3 **temps**. **Ouvrir** : c'est toi qui choisis le moment, le sujet, la 1re phrase, au lieu d'attendre que ça déborde. **Tenir** : c'est écouter pour comprendre, pas pour recharger, avec tes 4 répliques en poche pour les cavaliers de passage. **Atterrir** : c'est finir vraiment, sur une décision même minuscule, au lieu de s'épuiser ou d'enterrer. Et la contre-intuition qui gouverne tout le niveau : une dispute réussie ne se **gagne** pas, elle **atterrit**. Son succès se mesure à 2 choses, la décision prise et l'état du lien à la fin, jamais à qui avait raison. Avoir raison tout seul dans un couple, ça s'appelle avoir perdu à 2.",
+    "contenu": "Pourquoi parler de scène ? Parce qu'un désaccord mené se prépare comme une scène se répète : pas le texte de «p», que tu ne contrôles pas, mais ton entrée, tes répliques, ta sortie. C'est la suite logique de tout ce que tu as construit : la carte du niveau 4 t'a donné les répliques, ce niveau te donne la pièce entière. Et comme au théâtre, le trou de mémoire n'annule pas la représentation : un temps raté se rattrape au temps suivant.\n\nPrécision qui change le regard : mener n'est pas dominer. Tu mènes ta moitié de la scène, jamais celle de «p» ; l'autre moitié se joue en face, avec ou sans les mêmes outils, et la scène tient dès qu'une seule moitié est tenue. C'est la même logique d'équité que pour la pause et les répliques : tout ce qui suit se prescrit sur soi.\n\nDernier cadrage : tous les désaccords ne méritent pas une scène. Les agacements du quotidien se règlent très bien d'une plainte ciblée au vol. La scène complète est pour les sujets qui reviennent, ceux qui pèsent, celui de ta dispute témoin en 1er : c'est elle, le terrain d'essai de la semaine."
+   },
+   "exercices": [
+    {
+     "id": "GDC.5.S1.E1",
+     "type": "qcm_multi",
+     "question": "À quoi mesure-t-on qu'un désaccord a réussi ? Plusieurs réponses attendues.",
+     "options": [
+      "une décision a été prise, même minuscule",
+      "tu as fait admettre ton point de vue",
+      "le lien est intact : vous êtes encore une équipe en sortant",
+      "«p» a présenté des excuses",
+      "le sujet a avancé, même sans être réglé",
+      "la discussion a été courte"
+     ],
+     "bonnesReponses": [
+      0,
+      2,
+      4
+     ],
+     "feedback": "décision, lien, avancée : le trio de l'atterrissage. Les 3 autres mesurent une victoire, et une victoire à 1 se paie plus tard."
+    },
+    {
+     "id": "GDC.5.S1.E2",
+     "type": "qcm",
+     "question": "Hier soir, la scène s'est jouée : lancée à minuit à bout de fatigue, tenue en reproches croisés, close sur « laisse tomber, dors ». Quel temps de la scène a lâché en 1er ?",
+     "options": [
+      "l'ouverture : sujet lancé au pire moment, sans rendez-vous",
+      "le milieu : personne n'écoutait",
+      "l'atterrissage : aucune décision",
+      "aucun, c'est la faute du sujet"
+     ],
+     "bonneReponse": 0,
+     "feedback": "le milieu et la fin ont suivi la pente de l'ouverture : à minuit, à bout, aucun début ne tient. Demain, tu apprends à choisir ton heure.",
+     "contexte": "Couple de rythmes opposés : «p» vit tard, toi tôt, et les couchers décalés pèsent depuis des mois."
+    },
+    {
+     "id": "GDC.5.S1.E3",
+     "type": "vrai_faux",
+     "affirmation": "Mener un désaccord, c'est garder le contrôle de la conversation et amener «p» à ta conclusion.",
+     "bonneReponse": false,
+     "feedback": "faux. Tu mènes ta moitié de la scène : ton moment, tes répliques, ta sortie. La conclusion, elle, se fabrique à 2, sinon elle ne tient pas."
+    },
+    {
+     "id": "GDC.5.S1.E4",
+     "type": "qcm",
+     "question": "Quelle est la place de ta carte des 4 dans la scène complète ?",
+     "options": [
+      "elle remplace la scène",
+      "elle équipe le milieu : les répliques de rechange servent quand un cavalier traverse le plateau",
+      "elle sert uniquement à ouvrir",
+      "elle ne sert plus à ce niveau"
+     ],
+     "bonneReponse": 1,
+     "feedback": "l'ouverture et l'atterrissage sont les temps neufs de ce niveau ; le milieu, lui, mobilise tout l'acquis, carte en tête."
+    },
+    {
+     "id": "GDC.5.S1.E5",
+     "type": "auto_positionnement",
+     "question": "Fil rouge du niveau. Des 3 temps de la scène, le plus difficile pour toi aujourd'hui : ouvrir (je repousse ou je lance au mauvais moment), tenir (j'écoute mal ou je recharge), ou atterrir (nos discussions s'éteignent sans fin) ? (Note aussi à part où en est ta dispute témoin depuis le début de la dimension : pas revenue, revenue à l'identique, ou revenue avec un mieux quelque part.)",
+     "options": [
+      "Ouvrir : je repousse ou je lance au mauvais moment",
+      "Tenir : j'écoute mal ou je recharge",
+      "Atterrir : nos discussions s'éteignent sans fin"
+     ],
+     "feedbackCommun": "pas de bonne réponse : tes réponses sont enregistrées, et le plan de scène de la session 5 commencera par ton temps faible.",
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "GDC.5.F1",
+    "texte": "une dispute subie commence sans ton accord et finit sans fin ; un désaccord mené a 3 temps : ouvrir (ton moment, ta 1re phrase), tenir (écouter pour comprendre, carte des 4 en poche), atterrir (une décision, même minuscule). Le succès se mesure à la décision plus l'état du lien, jamais à qui avait raison."
+   },
+   "action": {
+    "declencheur": "ce soir, 5 minutes au calme.",
+    "action": "repense à ton dernier vrai désaccord avec «p» et fais l'autopsie en 3 temps : lequel a existé, lequel a manqué ? La plupart des disputes n'ont ni ouverture choisie ni atterrissage : constate-le sur pièce.",
+    "variante": "posez-vous la question du soir : « nos discussions difficiles, elles se terminent comment, d'habitude ? » Constat commun, sans procès.",
+    "varianteBis": "la relecture de la carte des 4 revient ici, sa fenêtre est arrivée : relis-la, 20 secondes. C'est ton équipement de plateau pour toute la semaine.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, le 1er temps : ouvrir, ou l'art de donner rendez-vous à un désaccord."
+  },
+  {
+   "numero": 2,
+   "titre": "ouvrir, le rendez-vous du désaccord",
+   "rappels": [
+    {
+     "id": "GDC.5.S2.R1",
+     "type": "qcm",
+     "question": "Le succès d'un désaccord se mesure à :",
+     "options": [
+      "qui avait raison à la fin",
+      "la décision prise et l'état du lien",
+      "la durée de la discussion",
+      "l'absence de voix qui montent"
+     ],
+     "bonneReponse": 1,
+     "feedback": "une décision même minuscule, et 2 personnes encore en équipe : le reste est du décor.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "GDC.5.S2.R2",
+     "type": "vrai_faux",
+     "affirmation": "Mener une scène, c'est mener les 2 moitiés, la tienne et celle de «p».",
+     "bonneReponse": false,
+     "feedback": "faux. Ta moitié seulement : ton moment, tes répliques, ta sortie. Et une seule moitié tenue suffit à changer la scène entière."
+    }
+   ],
+   "fiche": {
+    "titre": "ouvrir, le rendez-vous du désaccord",
+    "resume": "Le 1er temps se joue avant la 1re phrase. 3 décisions font une **ouverture**. Le **moment** d'abord, et c'est la contre-intuition du jour : le meilleur moment n'est presque jamais celui où le sujet te brûle. À chaud, tu confonds l'urgence de le dire avec le bon créneau pour le traiter ; un désaccord qui prend **rendez-vous** est à moitié mené. La forme est simple : « j'aimerais qu'on parle du budget vacances, ce soir après manger ? » Le sujet est annoncé, l'heure proposée, et la discussion arrive dans une oreille prête au lieu d'une oreille prise en embuscade. Le **périmètre** ensuite : 1 scène, 1 **sujet**. Tu connais l'élargissement du dossier depuis le niveau 2 ; le périmètre est son vaccin préventif, décidé avant d'entrer. Tout ce qui n'est pas le sujet du jour attend son propre rendez-vous. La **1re phrase** enfin : tu l'as déjà, c'est ta plainte ciblée, fait, ressenti, besoin. Une scène qui s'ouvre par une plainte ciblée à l'heure convenue part de plus haut qu'aucune dispute n'a jamais fini.",
+    "contenu": "Pourquoi l'annonce change-t-elle autant la suite ? Parce qu'un sujet lancé sans prévenir déclenche en face le réflexe de défense avant même le contenu : c'est l'embuscade qui est traitée, pas la phrase. Annoncé, le même sujet devient un projet commun daté. Et l'annonce te travaille aussi de ton côté : entre elle et le rendez-vous, tu choisis tes mots à froid, exactement le principe de tes répliques de rechange.\n\n3 précisions d'usage. Le refus d'abord : si «p» répond « pas ce soir », tu reprogrammes comme pour une pause, une autre heure, à découvert : un rendez-vous déplacé reste un rendez-vous, un sujet sans date rejoint les sujets enterrés. La taille ensuite : un rendez-vous de désaccord n'est pas un sommet diplomatique ; 2 phrases d'annonce suffisent, et le format vaut aussi pour les sujets moyens, pas seulement les gros. Le piège enfin : annoncer n'est pas menacer. « il faut qu'on parle », lâché sans sujet ni heure, est une annonce qui fait tout l'inverse, elle ouvre une nuit d'inquiétude au lieu d'une discussion ; l'annonce utile nomme le sujet et propose l'heure dans la même phrase.\n\nDernier mot sur ton corps : ouvrir à froid ne veut pas dire ouvrir sans émotion. Tu peux être ⟨remontée|remonté⟩ au moment de l'annonce ; la différence est que tu choisis de traiter le sujet quand le corps sera redescendu, et cette décision-là, tu sais la prendre depuis le niveau 2."
+   },
+   "exercices": [
+    {
+     "id": "GDC.5.S2.E1",
+     "type": "remise_en_ordre",
+     "consigne": "Remets l'ouverture menée dans l'ordre.",
+     "items": [
+      "dire ta 1re phrase préparée, la plainte ciblée",
+      "annoncer le sujet et proposer une heure",
+      "choisir le périmètre : 1 sujet, et lequel",
+      "arriver au rendez-vous, corps redescendu"
+     ],
+     "ordreCorrect": [
+      2,
+      1,
+      3,
+      0
+     ],
+     "feedback": "le périmètre se décide avant l'annonce : on annonce un sujet choisi, pas un nuage."
+    },
+    {
+     "id": "GDC.5.S2.E2",
+     "type": "vrai_faux",
+     "affirmation": "Attendre le rendez-vous pour traiter un sujet qui te brûle, c'est de l'évitement.",
+     "bonneReponse": false,
+     "feedback": "faux. L'évitement n'a pas de date ; le rendez-vous en a une. C'est même l'inverse : tu garantis au sujet une vraie discussion au lieu d'une explosion au hasard du couloir."
+    },
+    {
+     "id": "GDC.5.S2.E3",
+     "type": "qcm",
+     "question": "L'échéance approche et tu sens la moutarde monter chaque fois que tu passes devant. Quelle ouverture est un vrai rendez-vous ?",
+     "options": [
+      "« il faut qu'on parle », en quittant la cuisine",
+      "« j'aimerais qu'on cale un moment sur la déclaration avant dimanche : demain après le dîner ? »",
+      "tu poses la bannette sur son assiette au petit-déjeuner",
+      "« c'est toujours moi qui gère les papiers dans cette maison »"
+     ],
+     "bonneReponse": 1,
+     "feedback": "sujet nommé, heure proposée, avant l'échéance. La a inquiète sans informer, la c ouvre en embuscade, la d ouvre en critique.",
+     "contexte": "La déclaration d'impôts dort depuis 3 semaines dans la bannette de «p», l'échéance approche."
+    },
+    {
+     "id": "GDC.5.S2.E4",
+     "type": "association",
+     "consigne": "Associe chaque ouverture à ce qu'elle produit.",
+     "gauche": [
+      "« il faut qu'on parle », sans sujet ni heure",
+      "« on peut parler du planning des week-ends ce soir ? »",
+      "le sujet lancé en pleine dispute sur autre chose",
+      "« je note qu'on en reparle samedi matin, d'accord ? » après un refus"
+     ],
+     "droite": [
+      "un rendez-vous reprogrammé : le sujet reste vivant",
+      "une nuit d'inquiétude : l'annonce qui fait l'inverse",
+      "un élargissement du dossier : 2 sujets, 0 traité",
+      "un rendez-vous posé : oreille prête à l'heure dite"
+     ],
+     "paires": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       0
+      ]
+     ],
+     "feedback": "l'annonce utile tient le sujet et l'heure dans la même phrase ; tout le reste ouvre autre chose qu'une discussion."
+    },
+    {
+     "id": "GDC.5.S2.E5",
+     "type": "qcm",
+     "question": "À quoi sert la règle du périmètre, 1 scène 1 sujet ?",
+     "options": [
+      "à écourter la discussion",
+      "à vacciner la scène contre l'élargissement du dossier : ce qui n'est pas le sujet du jour attend son propre rendez-vous",
+      "à éviter les sujets qui fâchent",
+      "à donner raison à celui qui a choisi le sujet"
+     ],
+     "bonneReponse": 1,
+     "feedback": "6 sujets à la fois, 0 réglé : tu l'as vu au niveau 2. Le périmètre décide à froid ce que l'escalade décidait à chaud."
+    }
+   ],
+   "memo": {
+    "id": "GDC.5.F2",
+    "texte": "ouvrir se joue avant la 1re phrase : le moment (jamais celui qui brûle, un désaccord qui prend rendez-vous est à moitié mené), l'annonce (sujet plus heure dans la même phrase, sinon c'est « il faut qu'on parle » et une nuit d'inquiétude), le périmètre (1 scène, 1 sujet), puis ta plainte ciblée en 1re réplique."
+   },
+   "action": {
+    "declencheur": "aujourd'hui ou demain, avec un sujet moyen, pas encore la dispute témoin.",
+    "action": "pose un vrai rendez-vous de désaccord : sujet nommé, heure proposée, périmètre en tête. Puis honore-le.",
+    "variante": "proposez-vous une règle de maison : tout « il faut qu'on parle » doit arriver avec son sujet et son heure. Fou rire autorisé à la 1re infraction.",
+    "varianteBis": "écris l'annonce que tu ferais pour ta dispute témoin, 2 phrases, sans l'envoyer encore. Elle servira en fin de semaine.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, le 2e temps : tenir, ou comment écouter sans céder."
+  },
+  {
+   "numero": 3,
+   "titre": "tenir, écouter sans céder",
+   "rappels": [
+    {
+     "id": "GDC.5.S3.R1",
+     "type": "qcm",
+     "question": "L'annonce qui ouvre vraiment un désaccord :",
+     "options": [
+      "« il faut qu'on parle »",
+      "le sujet lancé dès que ça brûle",
+      "le sujet et l'heure dans la même phrase",
+      "un long message écrit la nuit"
+     ],
+     "bonneReponse": 2,
+     "feedback": "nommer et dater : le sujet arrive annoncé, pas en embuscade, et tes mots ont été choisis à froid.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "GDC.5.S3.R2",
+     "type": "vrai_faux",
+     "affirmation": "Le meilleur moment pour ouvrir un sujet chaud est celui où il te brûle, tant que c'est sincère.",
+     "bonneReponse": false,
+     "feedback": "faux. La sincérité ne fait pas le créneau : à chaud, c'est l'urgence de le dire qui parle. Le rendez-vous garantit au sujet un corps et une oreille disponibles."
+    }
+   ],
+   "fiche": {
+    "titre": "tenir, écouter sans céder",
+    "resume": "Le milieu de la scène tient sur un geste que presque personne ne fait en désaccord : **écouter pour comprendre**, pas pour recharger. En dispute ordinaire, pendant que «p» parle, tu prépares ta réponse ; l'écoute est une salle d'attente. Le geste de rechange s'appelle la **reformulation** : avant de répondre, redire avec tes mots ce que tu as compris de la position d'en face, et vérifier, jusqu'au « **c'est ça** ». « donc pour toi, le vrai souci c'est pas le rangement, c'est que la décision se prend sans toi, c'est ça ? » Tant que le « c'est ça » n'est pas venu, tu n'as pas encore le droit de contre-attaquer : tu n'as pas encore la cible. Et la contre-intuition du jour : comprendre n'est pas **céder**. Reformuler la position de «p» ne te fait rien perdre, ne valide rien, ne signe rien ; ça te fait tout entendre, et ça change l'adversaire en interlocuteur. C'est le geste qui fait le plus avancer un désaccord, précisément parce qu'il est le plus contraire à l'instinct du moment.",
+    "contenu": "Pourquoi l'écoute est-elle si difficile en plein désaccord ? Un mot de la dimension Attachement et sécurité, dont c'est le territoire : pour ton système d'alarme, un désaccord avec la personne qui compte le plus ressemble à une menace sur le lien lui-même, et un corps qui défend le lien n'écoute plus, il guette. La reformulation agit exactement là : en prouvant que l'autre a été entendu, elle envoie aux 2 alarmes le message que la dispute ne dit pas, on peut ne pas être d'accord et rester une équipe. Ce n'est pas une technique de politesse, c'est un geste de sécurité.\n\n2 précisions d'exécution. La sincérité du ton d'abord : tu connais le perroquet depuis le niveau 4, et il guette ici aussi ; une reformulation servie en imitation moqueuse est un mépris déguisé, pas une écoute. Reformule comme on vérifie une adresse avant de partir : pour de vrai. L'ordre ensuite : reformuler d'abord, répondre après, et l'ordre n'est pas négociable. La reformulation qui arrive après ta contre-attaque ne répare rien, elle décore.\n\nEt si «p» ne reformule jamais en retour ? Rien ne t'y oblige ni ne t'en prive : une moitié de scène tenue suffit, et l'effet est contagieux à retardement. La personne qui se sent enfin comprise finit presque toujours par poser la question qu'on ne lui a jamais posée : « et toi, tu le vois comment ? »"
+   },
+   "exercices": [
+    {
+     "id": "GDC.5.S3.E1",
+     "type": "qcm",
+     "question": "Au rendez-vous posé, «p» dit : « c'est mon seul moment à moi de la semaine, j'en ai besoin pour tenir. » Quelle reformulation ouvre la suite ?",
+     "options": [
+      "« donc ton vélo passe avant nos matins, je note »",
+      "« donc ce créneau, c'est ta soupape de la semaine, celle qui te fait tenir, c'est ça ? »",
+      "« moi aussi j'aurais besoin de moments à moi, figure-toi »",
+      "« on parle de nos dimanches, pas de ton bien-être »"
+     ],
+     "bonneReponse": 1,
+     "feedback": "elle redit la position d'en face à sa hauteur et vérifie. La a reformule en réquisitoire, la c change de dossier, la d confond périmètre et fermeture.",
+     "contexte": "Le vélo du dimanche matin : «p» y tient, toi tu vis mal ces réveils en solo chaque week-end."
+    },
+    {
+     "id": "GDC.5.S3.E2",
+     "type": "tri",
+     "consigne": "Pendant que «p» expose sa position, classe ces 6 activités mentales : écouter pour comprendre, ou écouter pour recharger ?",
+     "categories": [
+      "Écouter pour comprendre",
+      "Écouter pour recharger"
+     ],
+     "items": [
+      {
+       "texte": "chercher ce que ça fait vivre à «p», concrètement",
+       "categorie": 0
+      },
+      {
+       "texte": "guetter la faille dans l'argument",
+       "categorie": 1
+      },
+      {
+       "texte": "repérer le besoin sous la position",
+       "categorie": 0
+      },
+      {
+       "texte": "préparer ton contre-exemple",
+       "categorie": 1
+      },
+      {
+       "texte": "noter le mot qui revient, pour le reprendre dans ta reformulation",
+       "categorie": 0
+      },
+      {
+       "texte": "attendre la respiration pour placer ta réponse",
+       "categorie": 1
+      }
+     ],
+     "feedback": "les 3 premières regardent la position d'en face ; les 3 autres regardent déjà ta réplique."
+    },
+    {
+     "id": "GDC.5.S3.E3",
+     "type": "qcm",
+     "question": "Pourquoi un simple désaccord de planning peut-il mettre ton corps en état de siège ?",
+     "options": [
+      "parce que le planning est un sujet grave",
+      "parce que pour le système d'alarme, un désaccord avec la personne qui compte le plus ressemble à une menace sur le lien",
+      "parce que tu manques d'arguments",
+      "parce que le corps confond désaccord et bruit"
+     ],
+     "bonneReponse": 1,
+     "feedback": "l'alarme défend le lien, pas le planning. La reformulation la calme en prouvant que l'équipe tient malgré le désaccord.",
+     "contexte": "Pont avec la dimension Attachement et sécurité."
+    },
+    {
+     "id": "GDC.5.S3.E4",
+     "type": "association",
+     "consigne": "«p» vient de dire : « j'ai l'impression que mon avis compte pour du beurre dans les décisions de la maison. » Associe chaque réponse à ce qu'elle est.",
+     "gauche": [
+      "« ton avis compte, arrête »",
+      "« donc en ce moment, tu te sens à l'écart des décisions, c'est ça ? »",
+      "« pour du beurre, carrément », avec le sourire en coin",
+      "« et le mien d'avis, on en parle ? »"
+     ],
+     "droite": [
+      "une reformulation qui vérifie : le milieu tient",
+      "un perroquet moqueur : mépris en costume d'écoute",
+      "une défensive qui referme en 3 mots",
+      "un renversement de dossier : la scène change de sujet"
+     ],
+     "paires": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "feedback": "une seule réponse donne envie de continuer à parler : c'est toute la mesure du geste."
+    },
+    {
+     "id": "GDC.5.S3.E5",
+     "type": "auto_positionnement",
+     "question": "Fil rouge du niveau, donnée de mi-parcours. Ce qui rend l'écoute en désaccord la plus difficile pour toi : l'envie de corriger tout de suite ce qui est faux, l'alarme du corps (je guette au lieu d'entendre), ou l'impression que comprendre c'est déjà céder ? (Note aussi à part si reformuler jusqu'au « c'est ça » te semble faisable, faisable à froid mais dur en plein désaccord, ou contre-nature pour l'instant.)",
+     "options": [
+      "L'envie de corriger tout de suite ce qui est faux",
+      "L'alarme du corps : je guette au lieu d'entendre",
+      "L'impression que comprendre, c'est déjà céder"
+     ],
+     "feedbackCommun": "pas de bonne réponse : tes réponses sont enregistrées, le plan de scène de la session 5 en tiendra compte.",
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "GDC.5.F3",
+    "texte": "tenir, c'est écouter pour comprendre, pas pour recharger : reformuler la position de «p» avec tes mots et vérifier jusqu'au « c'est ça », avant toute réponse. Comprendre n'est pas céder : ça ne valide rien, ça donne la cible et ça calme les 2 alarmes. Ton sincère obligatoire, le perroquet guette ici aussi."
+   },
+   "action": {
+    "declencheur": "la prochaine conversation où quelqu'un t'expose un avis différent du tien, couple ou pas.",
+    "action": "reformule avant de répondre, 1 fois, jusqu'à obtenir un « c'est ça » ou sa correction. Observe ce que devient la phrase d'après.",
+    "variante": "au prochain petit désaccord sans enjeu, testez la règle à 2 : chacun reformule l'autre avant de répondre. 2 minutes de jeu, des années d'usage.",
+    "varianteBis": "repense à la position de «p» dans ta dispute témoin et écris sa reformulation la plus honnête possible, celle que «p» signerait. Tu viens de préparer ton milieu de scène.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, le cœur du match : construire la solution à 2, ou pourquoi une victoire à 1 coûte si cher."
+  },
+  {
+   "numero": 4,
+   "titre": "construire, la solution à 2",
+   "rappels": [
+    {
+     "id": "GDC.5.S4.R1",
+     "type": "vrai_faux",
+     "affirmation": "Reformuler la position de «p» jusqu'au « c'est ça », c'est commencer à lui donner raison.",
+     "bonneReponse": false,
+     "feedback": "faux. Comprendre n'est pas céder : la reformulation ne valide rien, elle te donne la vraie cible et calme les 2 alarmes. On ne peut répondre juste qu'à ce qu'on a entendu juste.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "GDC.5.S4.R2",
+     "type": "qcm",
+     "question": "Le geste qui précède toute réponse dans un milieu tenu :",
+     "options": [
+      "poser ta contre-proposition pendant que c'est frais",
+      "reformuler la position d'en face et vérifier",
+      "rappeler ta position initiale",
+      "laisser un silence de politesse"
+     ],
+     "bonneReponse": 1,
+     "feedback": "reformuler d'abord, répondre après, et l'ordre n'est pas négociable : la reformulation qui arrive après la contre-attaque ne répare rien, elle décore."
+    }
+   ],
+   "fiche": {
+    "titre": "construire, la solution à 2",
+    "resume": "Tu as ouvert, tu as écouté : reste à décider quoi faire du désaccord. L'instinct propose 2 issues, imposer ta solution ou avaler la sienne, et les 2 échouent de la même façon, en différé. C'est la contre-intuition du jour : dans un couple, une **victoire à 1** est une **défaite différée**. La solution imposée est mal appliquée, traîne du ressentiment, et le sujet revient, plus lourd. Construire fait autrement, en 2 gestes. Le **point marqué** d'abord : chercher dans la position de «p», que tu viens de reformuler, le morceau qui est simplement juste, et le dire à voix haute, « là-dessus, tu marques un point ». Attention à la différence avec tes 2 % du niveau 4 : la part reconnue avoue ta part de tort, le point marqué salue sa part de raison. Ce sont les 2 mains du même mouvement. La **3e solution** ensuite : ni la tienne, ni la sienne, celle qui n'existait pas avant la discussion et qui se fabrique avec les morceaux justes des 2 positions. Elle est rarement spectaculaire ; elle est la seule qui tient, parce que ses 2 auteurs ont envie qu'elle marche.",
+    "contenu": "Pourquoi la victoire à 1 coûte-t-elle si cher alors qu'elle est si tentante ? Parce qu'une solution de couple n'est pas un jugement, c'est un projet : elle ne vaut que par l'énergie que les 2 mettront à l'appliquer. Le camp qui a plié ne sabote pas exprès ; il applique sans conviction, oublie, traîne, et 3 semaines plus tard te voilà avec le même sujet plus une couche de « on avait pourtant décidé ». Gagner l'argument, perdre l'application : le marché est mauvais à tous les coups.\n\n2 précisions sur le point marqué. Sa sincérité d'abord : c'est un vrai morceau de raison, pas une politesse tactique ; si tu ne trouves rien de juste dans la position d'en face, c'est presque toujours que la reformulation s'est arrêtée trop tôt, retourne au « c'est ça ». Sa réciprocité ensuite : tu le donnes sans l'exiger, comme tout le reste ; un point marqué réclamé, « reconnais au moins que j'ai raison là-dessus », est une victoire à 1 qui avance masquée.\n\nEt quand aucune 3e solution n'apparaît ? Ça arrive, et ce n'est pas un échec de la méthode : certains désaccords n'ont pas de solution du jour, parce qu'ils touchent à ce que chacun est. Tu peux être ⟨tentée|tenté⟩ de forcer une issue pour finir ; demain t'offrira mieux, une façon d'atterrir qui n'exige pas d'avoir résolu."
+   },
+   "exercices": [
+    {
+     "id": "GDC.5.S4.E1",
+     "type": "vrai_faux",
+     "affirmation": "Chercher le point juste dans la position de «p», c'est affaiblir la tienne.",
+     "bonneReponse": false,
+     "feedback": "faux. Le point marqué ne retire rien à ta position : il retire l'adversité de la pièce. Une discussion où les 2 raisons partielles sont sur la table fabrique de meilleures solutions qu'un duel de raisons entières."
+    },
+    {
+     "id": "GDC.5.S4.E2",
+     "type": "association",
+     "consigne": "Associe chaque phrase à ce qu'elle est.",
+     "gauche": [
+      "« là-dessus, tu marques un point : on n'a jamais fixé de règle claire »",
+      "« bon, on fait comme tu veux, voilà »",
+      "« reconnais au moins que j'ai raison sur ça »",
+      "« et si on gardait ton créneau du samedi, mais qu'on bloquait le dimanche pour nous ? »"
+     ],
+     "droite": [
+      "une 3e solution en construction : des morceaux des 2 positions",
+      "un point marqué sincère : la part de raison d'en face saluée",
+      "une victoire à 1 inversée : capitulation qui prépare le ressentiment",
+      "un point marqué exigé : la victoire à 1 qui avance masquée"
+     ],
+     "paires": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       0
+      ]
+     ],
+     "feedback": "le point marqué se donne et ne se réclame pas ; la capitulation n'est pas une solution à 2, c'est une défaite qui attend son tour."
+    },
+    {
+     "id": "GDC.5.S4.E3",
+     "type": "qcm",
+     "question": "Reformulations faites, points marqués des 2 côtés. Quelle issue est une 3e solution ?",
+     "options": [
+      "« le potager attendra, la terrasse est plus utile, point »",
+      "« ok pour ton potager, mais ne compte pas sur moi pour arroser »",
+      "« potager côté nord, terrasse côté soir : on dessine ça dimanche ? »",
+      "« on laisse le jardin comme il est, ça évitera le débat »"
+     ],
+     "bonneReponse": 2,
+     "feedback": "elle n'existait dans aucune des 2 têtes au départ et emprunte aux 2. La a impose, la b capitule en armant le ressentiment, la d enterre le sujet avec le jardin.",
+     "contexte": "Le coin de jardin derrière la maison : «p» le rêve en potager, toi en terrasse pour les soirs d'été, et le rendez-vous est posé."
+    },
+    {
+     "id": "GDC.5.S4.E4",
+     "type": "tri",
+     "consigne": "Classe ces 6 issues de désaccord : solution à 2, ou victoire à 1 (déguisée ou non) ?",
+     "categories": [
+      "Solution à 2",
+      "Victoire à 1"
+     ],
+     "items": [
+      {
+       "texte": "un essai d'1 mois de la formule mixte, bilan daté",
+       "categorie": 0
+      },
+      {
+       "texte": "« c'est moi qui cède, comme d'habitude, mais vas-y »",
+       "categorie": 1
+      },
+      {
+       "texte": "un compromis où chacun nomme ce qu'il gagne",
+       "categorie": 0
+      },
+      {
+       "texte": "« on fait à ma façon, tu me remercieras »",
+       "categorie": 1
+      },
+      {
+       "texte": "une décision construite, avec le point marqué de chacun dedans",
+       "categorie": 0
+      },
+      {
+       "texte": "« si tu veux », en quittant la pièce",
+       "categorie": 1
+      }
+     ],
+     "feedback": "le test tient en 1 question : est-ce que les 2 auront envie que ça marche ?"
+    },
+    {
+     "id": "GDC.5.S4.E5",
+     "type": "qcm",
+     "question": "Pourquoi la victoire à 1 se paie-t-elle toujours en différé ?",
+     "options": [
+      "parce que «p» se vengera forcément",
+      "parce qu'une solution de couple ne vaut que par l'envie des 2 de l'appliquer : sans elle, le sujet revient plus lourd",
+      "parce qu'il est interdit d'avoir raison",
+      "elle ne se paie pas si l'argument était bon"
+     ],
+     "bonneReponse": 1,
+     "feedback": "gagner l'argument, perdre l'application : le camp qui a plié n'a pas signé le projet. La qualité de l'argument n'y change rien."
+    }
+   ],
+   "memo": {
+    "id": "GDC.5.F4",
+    "texte": "une victoire à 1 est une défaite différée : la solution imposée s'applique mal et le sujet revient plus lourd. Construire tient en 2 gestes : le point marqué, saluer la part de raison de «p» (le miroir de tes 2 %, qui avouaient ta part de tort), puis la 3e solution, fabriquée avec les morceaux justes des 2 positions. Le test : les 2 ont envie que ça marche."
+   },
+   "action": {
+    "declencheur": "la prochaine discussion où vous n'êtes pas d'accord, même sur un détail sans gravité.",
+    "action": "trouve et dis 1 point marqué sincère, « là-dessus, tu marques un point », avant de défendre quoi que ce soit. Regarde ce que devient le ton d'en face.",
+    "variante": "repensez ensemble à 1 vieille décision imposée par l'un de vous : a-t-elle vraiment été appliquée ? Constat amusé autorisé, procès interdit.",
+    "varianteBis": "pour ta dispute témoin, écris le point que «p» marque honnêtement. Si rien ne vient, ta reformulation d'hier mérite un 2e passage.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, le dernier temps : atterrir, ou l'art de finir sans avoir tout résolu."
+  },
+  {
+   "numero": 5,
+   "titre": "atterrir, finir sans tout résoudre",
+   "rappels": [
+    {
+     "id": "GDC.5.S5.R1",
+     "type": "qcm",
+     "question": "« là-dessus, tu marques un point » sert à :",
+     "options": [
+      "flatter pour obtenir la suite",
+      "saluer sincèrement la part de raison de «p», et sortir la discussion du duel",
+      "préparer ta contre-attaque",
+      "clore le sujet"
+     ],
+     "bonneReponse": 1,
+     "feedback": "le point marqué se donne sans se réclamer : c'est le miroir de tes 2 %, et l'autre main du même mouvement.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "GDC.5.S5.R2",
+     "type": "qcm",
+     "question": "Le linge de la salle de sport traîne depuis des jours et tu veux en parler sans embuscade. La bonne annonce :",
+     "options": [
+      "« il faut qu'on parle »",
+      "« j'aimerais qu'on se cale 10 minutes sur l'organisation du linge, ce soir après le film ? »",
+      "tu déposes le sac de sport sur l'oreiller",
+      "tu attends que ça déborde pour que ce soit sincère"
+     ],
+     "bonneReponse": 1,
+     "feedback": "sujet nommé, heure proposée, périmètre net : l'oreille d'en face arrivera prête, la tienne aussi."
+    }
+   ],
+   "fiche": {
+    "titre": "atterrir, finir sans tout résoudre",
+    "resume": "Dernier temps, le plus négligé : la plupart des désaccords ne se terminent pas, ils s'éteignent, par épuisement, par enterrement ou par victoire. Un **atterrissage** fait autrement, en 3 gestes courts. Annoncer l'approche : « on se pose là-dessus ? » Poser ce qui a été construit : une **décision minimale**, 1 pas concret et daté quand c'est possible, « on essaie ça jusqu'à dimanche » ; et quand aucune solution n'a émergé, poser un **constat à 2**, « on le voit différemment, et on tient quand même », qui est un vrai atterrissage, pas un échec. Reconnaître enfin : 1 phrase pour l'effort d'en face, « merci d'avoir pris le temps ». C'est la contre-intuition qui clôt le niveau : un désaccord peut **réussir sans être résolu**. Le succès, tu le sais depuis la session 1, se mesure à la décision et au lien, et une décision peut être minuscule : ce qui tue les couples n'est pas la petitesse des pas, c'est l'absence de fin. Une scène qui atterrit peut redécoller un autre jour ; une scène qui s'éteint recommence toujours au même endroit.",
+    "contenu": "La différence entre un constat à 2 et un sujet enterré mérite 1 minute, parce qu'elle se joue à 1 détail : la trace. L'enterrement fait silence et laisse le sujet pourrir dans le noir ; le constat le pose sur la table, à voix haute, à 2, et souvent avec un rendez-vous de plus loin, « on en reparle cet automne ». Certains désaccords, tu le découvriras bientôt, reviennent par nature : ils ne signalent pas un couple en panne mais 2 personnes réelles, et la dimension leur consacrera un niveau entier. En attendant, le constat à 2 est leur meilleur abri.\n\n2 pièges de fin de scène. La piste d'envol infinie d'abord : prolonger la discussion jusqu'à tout régler, jusqu'à ce que les réserves soient vides et que la fatigue défasse ce que la scène avait construit. Atterris avant la panne : mieux vaut une décision minimale à 21h30 qu'un naufrage complet à minuit, et tu connais depuis le niveau 2 les signaux du réservoir. L'atterrissage-éclair ensuite : conclure à toute vitesse pour fuir l'inconfort, « bon bref, on fait comme ça, hein », qui est une fuite en costume de décision ; une vraie fin passe par les 3 gestes, même express.\n\nDernier mot sur la reconnaissance, le geste qu'on saute par pudeur : elle ne récompense pas le contenu, elle récompense la présence. « merci de ne pas avoir lâché la conversation » se dit même après un désaccord rugueux, surtout après un désaccord rugueux ; c'est la phrase qui fait que la prochaine scène sera plus facile à ouvrir, pour vous 2.\n\nPromesse pour le niveau 6 : au niveau 6, tu passeras de la dispute à l'après : le débrief à froid qui transforme un incident en réglage durable, et les gestes de réparation qui effacent la dette au lieu de la laisser courir."
+   },
+   "exercices": [
+    {
+     "id": "GDC.5.S5.E1",
+     "type": "tri",
+     "consigne": "Classe ces 6 fins de discussion : atterrissage, ou extinction ?",
+     "categories": [
+      "Atterrissage",
+      "Extinction"
+     ],
+     "items": [
+      {
+       "texte": "« on essaie ta formule jusqu'à samedi, et on se redit »",
+       "categorie": 0
+      },
+      {
+       "texte": "le sujet meurt parce que le film commence",
+       "categorie": 1
+      },
+      {
+       "texte": "« on le voit différemment, et on tient quand même : on en reparle en septembre »",
+       "categorie": 0
+      },
+      {
+       "texte": "« bon bref, on fait comme ça, hein », en te levant déjà",
+       "categorie": 1
+      },
+      {
+       "texte": "« merci d'avoir pris le temps, même si on n'a pas fini »",
+       "categorie": 0
+      },
+      {
+       "texte": "chacun s'endort fâché, le sujet en suspens",
+       "categorie": 1
+      }
+     ],
+     "feedback": "la décision datée, le constat posé, la reconnaissance : 3 façons de finir vraiment. Le reste éteint sans terminer."
+    },
+    {
+     "id": "GDC.5.S5.E2",
+     "type": "qcm",
+     "question": "Les positions sont posées, reformulées, les points marqués des 2 côtés, et aucune formule magique n'est apparue. Quel atterrissage est le bon ?",
+     "options": [
+      "« on ira où on est le mieux reçus, débrouille-toi avec ça »",
+      "« cette année chez les tiens, l'an prochain chez les miens, et on se redit en septembre si ça convient toujours »",
+      "continuer jusqu'à 1h du matin, il faut trancher ce soir",
+      "« laisse tomber, on verra bien en décembre »"
+     ],
+     "bonneReponse": 1,
+     "feedback": "décision minimale, datée, avec un rendez-vous de révision : la scène atterrit et pourra redécoller. La a impose, la c vide les réserves, la d enterre.",
+     "contexte": "Le réveillon approche et le rendez-vous a eu lieu : chez tes parents ou chez les proches de «p», les positions sont posées."
+    },
+    {
+     "id": "GDC.5.S5.E3",
+     "type": "remise_en_ordre",
+     "consigne": "Remets l'atterrissage dans l'ordre de ses gestes.",
+     "items": [
+      "reconnaître : 1 phrase pour l'effort d'en face",
+      "annoncer l'approche : « on se pose là-dessus ? »",
+      "poser la décision minimale, ou le constat à 2",
+      "clore vraiment : le sujet est fini pour ce soir"
+     ],
+     "ordreCorrect": [
+      1,
+      2,
+      0,
+      3
+     ],
+     "feedback": "l'annonce évite l'atterrissage-éclair, la reconnaissance prépare la scène suivante, et la clôture interdit le rallumage de couloir."
+    },
+    {
+     "id": "GDC.5.S5.E4",
+     "type": "association",
+     "consigne": "Associe chaque phrase de fin à ce qu'elle fait.",
+     "gauche": [
+      "« on essaie ça 1 mois, bilan le 1er du mois prochain »",
+      "« merci de ne pas avoir lâché la conversation, c'était pas simple »",
+      "« on n'est pas d'accord, et c'est pas grave pour ce soir : on en reparle après les vacances »",
+      "« puisque c'est comme ça, fais ta vie »"
+     ],
+     "droite": [
+      "une reconnaissance : elle récompense la présence, pas le contenu",
+      "une décision minimale datée : le pas concret qui fait avancer",
+      "une extinction en claquement : la scène recommencera au même endroit",
+      "un constat à 2 avec rendez-vous : l'abri des désaccords qui reviennent"
+     ],
+     "paires": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     "feedback": "3 phrases terminent la scène, 1 seule la condamne à se rejouer."
+    },
+    {
+     "id": "GDC.5.S5.E5",
+     "type": "auto_positionnement",
+     "kicker": "Verdict du fil rouge",
+     "rappelStockage": {
+      "exerciceId": "GDC.5.S1.E5",
+      "etiquette": "Ton temps le plus difficile (jour 1)",
+      "repli": "Repense au temps de la scène que tu trouvais le plus difficile le 1er jour : ouvrir, tenir, ou atterrir."
+     },
+     "question": "Pour mener la scène complète sur ta dispute témoin, le temps que tu vas soigner en 1er : l'ouverture (le rendez-vous et la 1re phrase), le milieu (la reformulation jusqu'au « c'est ça »), la construction (le point marqué et la 3e solution), ou l'atterrissage (finir vraiment, même petit) ? (Puis, pour jouer la scène entière, tu te sens confiant, au clair sur les temps et la réserve, ou pas encore là, en commençant par un sujet plus léger ?)",
+     "options": [
+      "L'ouverture : le rendez-vous et la 1re phrase",
+      "Le milieu : la reformulation jusqu'au « c'est ça »",
+      "La construction : le point marqué et la 3e solution",
+      "L'atterrissage : finir vraiment, même petit"
+     ],
+     "feedbackCommun": "les 3 issues se valent : une scène se répète aussi sur des petits sujets. Que tu te sentes ⟨confiante|confiant⟩ (le plan est clair), au clair sur les temps et la réserve, ou pas encore là (tu commenceras par un sujet plus léger), tes réponses sont enregistrées pour le début du niveau 6.",
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "GDC.5.F5",
+    "texte": "un atterrissage a 3 gestes : annoncer l'approche, poser la décision minimale (1 pas concret, daté) ou le constat à 2 (« on le voit différemment, et on tient quand même »), reconnaître la présence d'en face. Un désaccord peut réussir sans être résolu : ce qui tue, c'est l'absence de fin, pas la petitesse des pas. Atterris avant la panne de réserves."
+   },
+   "action": {
+    "declencheur": "ce soir pour écrire, puis le créneau que tu choisiras cette semaine.",
+    "action": "écris le plan de scène de ta dispute témoin, 4 lignes : ton annonce (celle de la session 2), ta 1re phrase, ta reformulation préparée, ton atterrissage minimal visé. Puis pose le rendez-vous, et joue la scène. Pose ton pari, vérifié au début du niveau 6 : la scène ira au bout, décision ou constat posé et lien intact ; ou elle s'entamera mais un temps lâchera en route ; ou le rendez-vous ne sera pas encore posé cette fois. Les 3 issues nourriront la suite, aucune n'est un échec.",
+    "variante": "si le rendez-vous est accepté, propose à «p» de choisir l'heure et le lieu : une scène co-programmée commence déjà à 2.",
+    "varianteBis": "relis ton plan de scène la veille du rendez-vous, 1 minute. On joue mieux ce qu'on a relu.",
+    "varianteBisLabel": "Variante solo",
+    "saisie": {
+     "id": "GDC.5.S5.PRED",
+     "etiquette": "Ton pari pour le niveau 6",
+     "placeholder": "La scène ira au bout (décision ou constat, lien intact) / un temps lâchera en route / le rendez-vous pas encore posé cette fois"
+    }
+   }
+  }
+ ],
+ "quiz": {
+  "seuil": 7,
+  "questions": [
+   {
+    "id": "GDC.5.Q1",
+    "type": "qcm",
+    "question": "Le succès d'un désaccord se mesure à :",
+    "options": [
+     "qui avait raison",
+     "la décision prise, même minuscule, et l'état du lien à la fin",
+     "la brièveté de la discussion",
+     "l'absence totale de tension"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.5.Q2",
+    "type": "vrai_faux",
+    "affirmation": "Le meilleur moment pour ouvrir un sujet chaud est celui où il te brûle, parce que l'émotion est authentique.",
+    "bonneReponse": false
+   },
+   {
+    "id": "GDC.5.Q3",
+    "type": "qcm",
+    "question": "L'annonce qui ouvre vraiment un désaccord contient :",
+    "options": [
+     "« il faut qu'on parle », le reste viendra",
+     "le sujet et l'heure dans la même phrase",
+     "un reproche pour montrer l'importance",
+     "le moins d'informations possible, pour l'effet de surprise"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.5.Q4",
+    "type": "qcm",
+    "question": "La reformulation jusqu'au « c'est ça » sert à :",
+    "options": [
+     "montrer que tu écoutes, par politesse",
+     "obtenir la vraie cible avant de répondre, et prouver que comprendre n'est pas céder",
+     "gagner du temps pour préparer ta réplique",
+     "donner raison à «p» en douceur"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.5.Q5",
+    "type": "vrai_faux",
+    "affirmation": "Pour ton système d'alarme, un désaccord avec la personne qui compte le plus peut ressembler à une menace sur le lien lui-même.",
+    "bonneReponse": true
+   },
+   {
+    "id": "GDC.5.Q6",
+    "type": "qcm",
+    "question": "La 3e solution, c'est :",
+    "options": [
+     "la solution de «p», acceptée pour finir",
+     "ta solution, mieux expliquée",
+     "celle qui n'existait pas avant la discussion, fabriquée avec les morceaux justes des 2 positions",
+     "l'absence de solution"
+    ],
+    "bonneReponse": 2
+   },
+   {
+    "id": "GDC.5.Q7",
+    "type": "qcm",
+    "question": "Pourquoi une victoire à 1 est-elle une défaite différée ?",
+    "options": [
+     "parce que gagner est mal",
+     "parce que la solution imposée s'applique sans conviction et que le sujet revient, plus lourd",
+     "parce que «p» gagnera la prochaine",
+     "elle ne l'est pas si tes arguments étaient meilleurs"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.5.Q8",
+    "type": "qcm",
+    "question": "Aucune solution n'a émergé au bout de la scène. L'atterrissage qui réussit quand même :",
+    "options": [
+     "prolonger jusqu'à trouver, même à minuit",
+     "le constat à 2, posé à voix haute, souvent avec un rendez-vous de plus loin",
+     "faire semblant d'être d'accord pour finir",
+     "ne plus jamais rouvrir le sujet"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.5.Q9",
+    "type": "qcm",
+    "question": "Face à une remarque en partie juste, laquelle de ces réponses est une vraie part reconnue, et non une défensive déguisée ?",
+    "options": [
+     "« oui mais toi aussi tu le fais »",
+     "« je m'excuse si tu l'as mal pris »",
+     "« c'est vrai, j'ai réservé sans te consulter »",
+     "« admettons, mais ce n'est pas le sujet »"
+    ],
+    "bonneReponse": 2
+   },
+   {
+    "id": "GDC.5.Q10",
+    "type": "qcm",
+    "question": "L'envie d'enterrer le sujet pour avoir la paix, c'est la signature de quelle pente (flamber, discuter, éviter) ?",
+    "options": [
+     "flamber",
+     "discuter",
+     "éviter",
+     "aucune des 3"
+    ],
+    "bonneReponse": 2
+   }
+  ],
+  "messageValidation": "niveau 5 validé. Tu sais désormais mener un désaccord au lieu de le subir : ouvrir sur rendez-vous avec sujet et heure, tenir en reformulant jusqu'au « c'est ça », construire la 3e solution à coups de points marqués, et atterrir sur une décision minimale ou un constat à 2, le lien intact. Ta dispute témoin a son plan de scène : te voilà ⟨aguerrie|aguerri⟩, et la suite se joue après le dernier mot. Au niveau 6, tu passeras de la dispute à l'après : le débrief à froid qui transforme un incident en réglage durable, et les gestes de réparation qui effacent la dette au lieu de la laisser courir.",
+  "messageEchec": "pas encore, et c'est une information utile plutôt qu'un problème : une scène entière, c'est 4 gestes neufs à ranger dans le bon ordre, et l'ordre vient en repassant. Relis les fiches des sessions 2, 3 et 4, laisse reposer 1 journée, puis retente le quiz. Tu seras vite ⟨prête|prêt⟩ à valider, et ton plan de scène t'attendra au même endroit."
+ },
+ "sources": [
+  "Gottman, J. et Silver, N. : l'acceptation de l'influence du ou de la partenaire, la recherche du compromis par les zones de flexibilité de chacun, et la mesure du succès au maintien du lien plutôt qu'à la victoire.",
+  "Markman, H., Stanley, S. et Blumberg, S. : les protocoles de parole et d'écoute avec reformulation vérifiée, programmes de prévention (PREP).",
+  "Johnson, S. : le désaccord comme alarme du lien, en pont avec la dimension Attachement et sécurité, travaux sur l'attachement adulte.",
+  "Gollwitzer, P. : les intentions d'implémentation, arrière-plan du format des actions du jour."
+ ],
+ "special": null
+}
