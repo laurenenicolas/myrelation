@@ -1,0 +1,874 @@
+{
+ "id": "INT.9",
+ "dimension": "intimite_desir",
+ "niveau": 9,
+ "titre": "traverser les déserts",
+ "phase": "co-creer",
+ "sessions": [
+  {
+   "numero": 1,
+   "titre": "lire le désert",
+   "rappels": [
+    {
+     "id": "INT.9.S1.R1",
+     "type": "qcm",
+     "question": "Le désir est-il un état (niveau 8) ?",
+     "options": [
+      "oui, un état stable qu'on atteint et qu'on garde",
+      "non, un mouvement entre proximité et séparation : le problème n'est jamais la position, c'est l'immobilité, les couples vivants respirent",
+      "oui, une question de distance idéale",
+      "non, une affaire de chance"
+     ],
+     "bonneReponse": 1,
+     "feedback": "collés en continu l'écart s'éteint, loin en continu le lien s'éteint : le désir demande le mouvement."
+    },
+    {
+     "id": "INT.9.S1.R2",
+     "type": "qcm",
+     "question": "Les 3 nutriments du jardin séparé (niveau 8) :",
+     "options": [
+      "le repos, le silence, la solitude",
+      "l'identité rechargée, l'inédit importé, la visibilité retrouvée : le jardin est du temps investi dans le couple",
+      "le mystère, le manque, la jalousie",
+      "le réseau, le prestige, l'indépendance"
+     ],
+     "bonneReponse": 1,
+     "feedback": "du temps investi dans le couple, jamais volé."
+    },
+    {
+     "id": "INT.9.S1.R3",
+     "type": "qcm",
+     "question": "Le couple le plus proche (niveau 8), c'est lequel ?",
+     "options": [
+      "celui qui ne se quitte jamais",
+      "celui qui sait revenir, pas celui qui ne se quitte jamais ; et les 2 premières minutes du retour appartiennent au lien",
+      "celui qui vit chacun de son côté",
+      "celui qui ne se dispute jamais"
+     ],
+     "bonneReponse": 1,
+     "feedback": "la proximité en continu est une apnée : la vraie intimité est un art du retour."
+    },
+    {
+     "id": "INT.9.S1.P1",
+     "type": "auto_positionnement",
+     "kicker": "Vérification de ta prédiction",
+     "rappelStockage": {
+      "exerciceId": "INT.8.S5.PRED",
+      "etiquette": "Ta prédiction du niveau 8",
+      "repli": "Repense au dernier moment où vous vous êtes vraiment retrouvés, même brièvement."
+     },
+     "question": "Au niveau 8, tu avais choisi ton geste de respiration (un jardin daté, un départ propre, ou les 2 premières minutes) et prédit son effet : un retour plus chaleureux, un effet surtout chez toi, ou rien de notable. Qu'est-ce que ça a donné en vrai ?",
+     "options": [
+      "Le retour a gagné en chaleur",
+      "L'effet est resté chez moi",
+      "Rien de notable"
+     ],
+     "feedbacksParOption": [
+      "la respiration a répondu : garde le mouvement.",
+      "le début normal : le mouvement se propage avec du retard.",
+      "information fidèle, et ce niveau tombe juste : il est fait pour les passages qui demandent plus de patience."
+     ],
+     "stocke": true
+    }
+   ],
+   "fiche": {
+    "titre": "une saison, pas un verdict",
+    "resume": "Le niveau 8 l'avait annoncé : quand le mouvement ne répond plus depuis des mois, on ne force pas, on change d'outil. Le voici. Une **traversée**, c'est un passage, sur des semaines ou des mois, où le désir se tait et où les corps prennent l'habitude de s'éviter : le câlin esquivé, la chambre d'amis depuis l'automne, les couchers décalés exprès. Première chose à savoir : **les traversées font partie de la vie des couples**. Une naissance et ses 8 premiers mois, un deuil, un traitement, un trimestre saturé, une étape hormonale : le désir se tait pour des raisons, et elles portent presque toujours le même nom depuis le niveau 4 : des **freins qui campent**. Pas un moteur mort : un système de sécurité qui a de bonnes raisons de rester serré, sur un terrain fatigué. D'où la lecture qui change tout : **le silence du désir parle rarement d'amour**. Il parle de charge, de saison, de peurs, de corps épuisés. Et le pire réflexe, c'est la **panique** (« on est fichus ») : elle n'informe rien et ajoute le frein le plus lourd. Ce niveau la remplace par une lecture, puis par des pas.",
+    "contenu": "Promesse tenue : le niveau 9 t'équipe pour les passages où le désir se tait longtemps : lire une traversée sans paniquer, démonter la dette qui empoisonne les retours, et retrouver le chemin l'un vers l'autre à petits pas, sans rien forcer. On y va doucement, et vraiment.\n\npourquoi la lecture d'abord ? Parce qu'un désert mal lu se traite à l'envers : on force la nouveauté quand il faudrait du repos, on prend personnellement ce qui relève d'une saison. La grille tient en 3 questions douces : qu'est-ce qui a changé dans la saison (une arrivée, une perte, une charge, un corps) ? que dirait le terrain du niveau 5 ? et qu'est-ce qui, chez chacun, campe sur le frein ? Un mot sur le corps, sans détour : les douleurs, la sécheresse, les chutes liées à un traitement ou à une étape hormonale ne se lisent pas, elles se consultent : un médecin, tôt et sans dramatiser, est souvent la plus courte des traversées. Et si le désert campe sur un conflit gelé, sa maison s'appelle Gestion des conflits, puis un professionnel de couple."
+   },
+   "exercices": [
+    {
+     "id": "INT.9.S1.E1",
+     "type": "vrai_faux",
+     "affirmation": "Un désir qui se tait pendant des mois prouve que l'amour est en train de finir.",
+     "bonneReponse": false,
+     "feedback": "le silence du désir parle rarement d'amour : il parle de saisons, de terrain fatigué et de freins qui campent. Confondre les 2, c'est ajouter la peur à la fatigue : la lecture juste est le premier soin."
+    },
+    {
+     "id": "INT.9.S1.E2",
+     "type": "qcm",
+     "question": "Depuis la naissance du petit il y a 8 mois, le désir s'est tu des 2 côtés. Quelle lecture ce niveau propose-t-il ?",
+     "options": [
+      "le couple ne survivra pas à la parentalité",
+      "une saison classique : des corps épuisés, un terrain saturé, des freins qui campent pour de bonnes raisons",
+      "l'un des 2 ne fait pas assez d'efforts",
+      "c'est définitif : autant s'y habituer"
+     ],
+     "bonneReponse": 1,
+     "feedback": "les 8 premiers mois d'une naissance cochent tous les freins du niveau 4 : fatigue massive, charge, corps chamboulés, zéro interstice. Personne à blâmer : une saison à traverser en équipe, avec les outils qui viennent. Et si le corps a des raisons médicales de se taire, le médecin fait partie de l'équipe."
+    },
+    {
+     "id": "INT.9.S1.E3",
+     "type": "association",
+     "consigne": "Associe chaque situation à ce qu'elle est probablement.",
+     "gauche": [
+      "Depuis le deuil du père de «p», l'hiver s'est installé entre vos corps.",
+      "Le trimestre est saturé : 2 agendas pleins, des soirées qui s'effondrent.",
+      "Depuis mars et le nouveau traitement, plus rien, et personne n'ose en parler.",
+      "Le désert campe sur la dispute jamais fermée du printemps."
+     ],
+     "droite": [
+      "une saison de charge : le terrain du niveau 5 en surchauffe, rien de personnel",
+      "une piste médicale : un rendez-vous, tôt et sans dramatiser, souvent la plus courte des traversées",
+      "une saison de deuil : le désir se tait par respect du chagrin, il reviendra avec la vie",
+      "un conflit gelé : la maison s'appelle Gestion des conflits, puis un professionnel si ça tient"
+     ],
+     "paires": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "feedback": "4 déserts, 4 lectures, 4 chemins : voilà pourquoi la lecture précède les gestes. La situation 3 est la plus fréquente des traversées silencieuses, et sa sortie la plus simple, à condition d'oser la nommer, à 2 et au médecin."
+    },
+    {
+     "id": "INT.9.S1.E4",
+     "type": "tri",
+     "consigne": "Trie ces 6 réactions face à un désert : lecture qui aide, ou panique qui aggrave ?",
+     "categories": [
+      "Lecture qui aide",
+      "Panique qui aggrave"
+     ],
+     "items": [
+      {
+       "texte": "« On traverse quelque chose. Qu'est-ce qui a changé pour nous ces derniers mois ? »",
+       "categorie": 0
+      },
+      {
+       "texte": "« Ce n'est plus comme avant, donc c'est fini, c'est mathématique. »",
+       "categorie": 1
+      },
+      {
+       "texte": "« Qu'est-ce qui campe sur ton frein en ce moment ? Et sur le mien ? »",
+       "categorie": 0
+      },
+      {
+       "texte": "« Si tu m'aimais vraiment, ça ne serait pas comme ça. »",
+       "categorie": 1
+      },
+      {
+       "texte": "« Le terrain a pris cher ce trimestre : on commence par le sol ? »",
+       "categorie": 0
+      },
+      {
+       "texte": "Multiplier les tentatives chaque soir pour « vérifier » que tout va encore.",
+       "categorie": 1
+      }
+     ],
+     "feedback": "les 3 paniques transforment une saison en procès (de l'amour, de l'autre, du couple) ; les 3 lectures cherchent des causes, pas des coupables. La réaction 6 : la vérification répétée est une pression déguisée, et tu verras en session 3 ce qu'elle fait au cycle."
+    },
+    {
+     "id": "INT.9.S1.E5",
+     "type": "auto_positionnement",
+     "question": "Où en êtes-vous, honnêtement : pas de désert en vue (tu suis ce niveau en prévention), un creux de quelques semaines, une vraie traversée de plusieurs mois, ou une traversée avec de la tension autour ?",
+     "options": [
+      "Pas de désert en vue (prévention)",
+      "Un creux de quelques semaines",
+      "Une vraie traversée de plusieurs mois",
+      "Une traversée avec de la tension autour"
+     ],
+     "feedbackCommun": "les 4 réponses sont les bienvenues, la première incluse : les meilleurs plans de traversée se préparent avant le désert. Ta réponse est stockée : elle calibrera la suite et ton verdict de la session 5, et rien ne t'engage à rien.",
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "INT.9.F1",
+    "texte": "une traversée est une saison avec des freins qui campent, presque jamais un verdict : le silence du désir parle rarement d'amour. La lecture précède les gestes, la panique est le seul réflexe qui aggrave à coup sûr, et le corps qui se tait se consulte."
+   },
+   "action": {
+    "declencheur": "ce soir, 5 minutes au calme, seul d'abord.",
+    "action": "fais ta lecture en 3 questions : la saison, le terrain du niveau 5, ce qui campe sur les freins (les tiens et probablement ceux de «p»). Note tes hypothèses : ce sont des hypothèses, pas des verdicts.",
+    "variante": "si le climat le permet, faites la lecture ensemble, en commençant par la saison (le moins personnel des 3 angles).",
+    "varianteBis": "note aussi ce que tu ressens à l'idée d'en parler : cette donnée servira en session 3.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, le démontage promis : la dette, son compteur, et pourquoi la peur de devoir empêche souvent les gestes qui rapprocheraient."
+  },
+  {
+   "numero": 2,
+   "titre": "la dette",
+   "rappels": [
+    {
+     "id": "INT.9.S2.R1",
+     "type": "qcm",
+     "question": "Qu'est-ce qu'un désert, et qu'est-ce qu'il n'est pas (session 1) ?",
+     "options": [
+      "un verdict sur le couple : l'amour s'en va",
+      "une saison avec des freins qui campent sur un terrain fatigué ; presque jamais un verdict : le silence du désir parle rarement d'amour",
+      "la preuve qu'on n'est pas compatibles",
+      "une anomalie rare et inquiétante"
+     ],
+     "bonneReponse": 1,
+     "feedback": "une saison, pas une sentence : la lecture juste est le premier soin."
+    },
+    {
+     "id": "INT.9.S2.R2",
+     "type": "qcm",
+     "question": "Quel est le pire réflexe face à un désert (session 1) ?",
+     "options": [
+      "en parler calmement",
+      "la panique (« on est fichus ») : elle n'informe rien et ajoute le frein le plus lourd ; la lecture d'abord, les pas ensuite",
+      "consulter un médecin si le corps a des raisons",
+      "nommer la saison qu'on traverse"
+     ],
+     "bonneReponse": 1,
+     "feedback": "la panique transforme une saison en procès : elle aggrave à coup sûr."
+    }
+   ],
+   "fiche": {
+    "titre": "le compteur qui empoisonne tout",
+    "resume": "Voici le poison le plus discret des traversées, promis au démontage : la **dette**. Elle commence par un **compteur** : « ça fait 7 semaines », calculé dans le noir, chacun de son côté. Le compteur fabrique des **échéances** (le week-end, « ce soir il faudrait ») et transforme chaque geste tendre en **acompte** possible : le câlin qu'on esquive de peur qu'il « donne des idées », le baiser raccourci pour ne pas ouvrir un dossier. Résultat : **la peur de devoir supprime les gestes qui rapprocheraient**. La dette a 2 visages, et les 2 souffrent : le débiteur (je lui dois, je suis en faute) et le créancier (on me doit, je compte). Le démontage tient en une phrase, à graver : **le désir se rencontre, il ne se rembourse pas**. Personne ne doit rien à personne : ni retard, ni dû, ni compteur légitime. Et le geste qui change tout : **suspendre officiellement le compteur**, à voix haute. « On arrête de compter, toi et moi. Aucune tendresse n'est un acompte. » Ce jour-là, les gestes redeviennent gratuits, et c'est par eux que le chemin revient.",
+    "contenu": "d'où vient la dette, si personne ne l'a signée ? De 3 sources : la norme imaginaire (l'idée d'une fréquence « normale », alors qu'il n'existe que des couples différents et des saisons différentes), le langage comptable hérité (« devoir conjugal » : des mots qui ont légalisé la dette dans les têtes bien après avoir quitté les lois), et l'amour retourné : on se sent en dette parce qu'on tient à l'autre, et l'autre compte parce qu'il a peur de ne plus compter. D'où le démontage à 2 et à voix haute : tant que le compteur tourne en silence, chacun le croit tenu par l'autre. Précision capitale, côté cercle : la sortie ouverte (« aucun début n'engage la suite ») reçoit ici sa jumelle : aucune tendresse n'est un acompte. Ensemble, elles libèrent tout le spectre : on peut entrer sans devoir continuer, et se toucher sans devoir entrer. C'est dans cet espace hors dette que le désir peut revenir se poser."
+   },
+   "exercices": [
+    {
+     "id": "INT.9.S2.E1",
+     "type": "qcm",
+     "question": "Sur le canapé, tu as envie d'un câlin, un vrai, long. Et tu ne le proposes pas : « ça pourrait donner des idées, et je ne suis pas ⟨sûre|sûr⟩ d'avoir envie de la suite. » Que vient-il de se passer, au sens de ce niveau ?",
+     "options": [
+      "de la prudence raisonnable",
+      "la dette en action : la peur de devoir vient de supprimer le geste qui aurait rapproché",
+      "la preuve qu'il ne faut plus se toucher du tout",
+      "rien de spécial"
+     ],
+     "bonneReponse": 1,
+     "feedback": "le mécanisme central du niveau, vu de l'intérieur : personne n'a rien exigé, et le compteur a suffi à confisquer un câlin. Multiplie la scène par des semaines et le désert s'auto-entretient. L'antidote tient en une règle dite à voix haute : aucune tendresse n'est un acompte, tu la poseras en session 4."
+    },
+    {
+     "id": "INT.9.S2.E2",
+     "type": "tri",
+     "consigne": "Trie ces 6 pensées ou gestes : la dette au travail, ou l'espace hors dette ?",
+     "categories": [
+      "La dette au travail",
+      "L'espace hors dette"
+     ],
+     "items": [
+      {
+       "texte": "« Ça fait 7 semaines », calculé dans le noir en éteignant la lampe.",
+       "categorie": 0
+      },
+      {
+       "texte": "« On arrête de compter, toi et moi. Aucune tendresse n'est un acompte. »",
+       "categorie": 1
+      },
+      {
+       "texte": "Le baiser raccourci exprès, pour ne pas ouvrir un dossier.",
+       "categorie": 0
+      },
+      {
+       "texte": "La main reprise devant le film du vendredi, juste pour la main.",
+       "categorie": 1
+      },
+      {
+       "texte": "« Le week-end arrive, il faudrait quand même que... »",
+       "categorie": 0
+      },
+      {
+       "texte": "« Viens là. Juste ça, rien d'autre, promis. »",
+       "categorie": 1
+      }
+     ],
+     "feedback": "la dette calcule, raccourcit, planifie des échéances ; l'espace hors dette annonce la gratuité et rend les gestes possibles. Note la 6 : le « promis » n'est pas un détail, c'est la règle dite à voix haute, et c'est elle qui rouvre la porte."
+    },
+    {
+     "id": "INT.9.S2.E3",
+     "type": "vrai_faux",
+     "affirmation": "Dans un couple, après un certain temps sans intimité, l'un des 2 devient redevable envers l'autre.",
+     "bonneReponse": false,
+     "feedback": "jamais, quel que soit le temps écoulé : le désir se rencontre, il ne se rembourse pas. Ni retard, ni dû, ni fréquence normale : des couples différents et des saisons différentes. Toute lecture en dette est un frein, le plus toxique de tous."
+    },
+    {
+     "id": "INT.9.S2.E4",
+     "type": "qcm",
+     "question": "La dette a 2 visages. Lesquels, et qui souffre ?",
+     "options": [
+      "le débiteur seulement : le créancier, lui, a raison d'attendre",
+      "le créancier seulement : le débiteur exagère",
+      "les 2 : celui qui se croit en retard vit dans la faute, celui qui compte vit dans l'attente et la peur de ne plus compter",
+      "personne : la dette est un jeu inoffensif"
+     ],
+     "bonneReponse": 2,
+     "feedback": "le démontage n'a pas de perdant : celui qui se croyait en faute retrouve les gestes gratuits, celui qui comptait retrouve mieux que son attente : des tendresses vraies, sans échéance. Le compteur ne protégeait personne : il affamait les 2."
+    },
+    {
+     "id": "INT.9.S2.E5",
+     "type": "association",
+     "consigne": "Associe chaque source de la dette à son antidote.",
+     "gauche": [
+      "La norme imaginaire (« la fréquence normale, c'est... »).",
+      "Le langage comptable hérité (« devoir conjugal », « faire son devoir »).",
+      "Le compteur silencieux, tenu chacun de son côté.",
+      "Le geste tendre devenu acompte possible."
+     ],
+     "droite": [
+      "la suspension officielle, à voix haute et à 2 : tant qu'il est silencieux, chacun croit le compteur tenu par l'autre",
+      "la règle jumelle du cercle : aucune tendresse n'est un acompte",
+      "le vrai savoir : il n'existe que des couples différents et des saisons différentes",
+      "le vrai vocabulaire : le désir se rencontre, il ne se rembourse pas"
+     ],
+     "paires": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "feedback": "4 sources, 4 antidotes, un seul mouvement : sortir la dette du silence où elle prospère. Retiens la paire 3a : le compteur meurt le jour où on le suspend à voix haute, il ne survit jamais à la lumière."
+    }
+   ],
+   "memo": {
+    "id": "INT.9.F2",
+    "texte": "la dette : un compteur, des échéances, des tendresses transformées en acomptes, et 2 visages qui souffrent. Le désir se rencontre, il ne se rembourse pas : suspendez le compteur à voix haute, aucune tendresse n'est un acompte."
+   },
+   "action": {
+    "declencheur": "aujourd'hui, un moment calme.",
+    "action": "repère ton compteur, s'il existe (le calcul dans le noir, l'échéance qui rôde, le geste retenu), et note-le. Si le climat le permet, propose la suspension officielle : « on arrête de compter, toi et moi. »",
+    "variante": "dites-vous chacun un geste que la peur de devoir vous a confisqué, et rendez-le gratuit dès ce soir.",
+    "varianteBis": "écris la phrase de suspension avec tes mots, prête pour le bon moment.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, la spirale qui épuise les 2 : le cycle pression et retrait, et ses 2 sorties."
+  },
+  {
+   "numero": 3,
+   "titre": "le cycle pression et retrait",
+   "rappels": [
+    {
+     "id": "INT.9.S3.R1",
+     "type": "qcm",
+     "question": "La dette (session 2), et son antidote en une phrase :",
+     "options": [
+      "une réalité des couples : après un temps, on se doit des choses",
+      "un compteur, des échéances, des tendresses devenues acomptes ; l'antidote : le désir se rencontre, il ne se rembourse pas, et le compteur se suspend à voix haute",
+      "un problème seulement pour celui qui compte",
+      "une motivation utile pour relancer"
+     ],
+     "bonneReponse": 1,
+     "feedback": "le compteur meurt à la lumière : on le suspend à voix haute, à 2."
+    },
+    {
+     "id": "INT.9.S3.R2",
+     "type": "qcm",
+     "question": "Pourquoi la panique est-elle le pire réflexe (session 1) ?",
+     "options": [
+      "parce qu'elle réveille l'autre",
+      "parce qu'elle n'informe rien et ajoute le frein le plus lourd ; la lecture d'abord, les pas ensuite",
+      "parce qu'elle est mal vue",
+      "elle n'est pas un problème, elle motive"
+     ],
+     "bonneReponse": 1,
+     "feedback": "elle transforme une saison en procès : le frein le plus lourd de tous."
+    }
+   ],
+   "fiche": {
+    "titre": "la spirale qui épuise les 2",
+    "resume": "Dans presque toutes les traversées, une même mécanique s'installe : le **cycle pression et retrait**. D'un côté, une personne attend, et sa déception finit par se voir : le soupir en éteignant la lampe, la blague amère au dîner (« bonne nuit... comme d'hab »). Ce sont des **pressions invisibles** : rien n'est exigé, tout se sent. De l'autre, une personne perçoit l'échéance dans chaque geste et se ferme : le câlin esquivé, le coucher décalé, la chambre d'amis. Et la spirale tourne : **plus l'attente se voit, plus le retrait se creuse ; plus le retrait se creuse, plus l'attente monte**. Vérité essentielle : dans ce cycle, **les 2 souffrent**. Côté attente : la peur de ne plus compter, de ne plus être ⟨désirée|désiré⟩. Côté retrait : la peur de décevoir, d'être ⟨jugée|jugé⟩. Personne n'est le méchant de cette histoire. Et la sortie a 2 portes, une par position : **celui qui attend désarme** (retirer la pression, sincèrement : plus de soupirs, plus de décompte) ; **celui qui se retire fait un pas minuscule** (un geste sans suite, la session 4 t'équipe). 2 gestes de paix, également valides : le cycle s'arrête dès qu'une seule porte s'ouvre.",
+    "contenu": "pourquoi le désarmement doit-il être sincère ? Parce qu'un désarmement joué (« je ne dis plus rien » avec le visage qui dit tout) est encore une pression, la pire : celle qui se nie. Désarmer, c'est décider pour de vrai que l'autre ne doit rien, et laisser la décision se voir : la soirée légère, le coucher neutre, la tendresse gratuite. C'est un cadeau à soi : l'attente comptée épuise. Pourquoi le pas minuscule suffit-il ? Parce que le retrait s'est construit geste par geste et se défait pareil : une main reprise, un vrai regard, un « je suis là » prouvent au cycle qu'il n'est plus obligatoire. Ces 2 portes marchent parce qu'elles répondent aux peurs d'en face : le désarmement dit « tu ne me dois rien », le pas dit « tu comptes toujours »."
+   },
+   "exercices": [
+    {
+     "id": "INT.9.S3.E1",
+     "type": "association",
+     "consigne": "Associe chaque scène au rouage du cycle qu'elle alimente.",
+     "gauche": [
+      "Le soupir appuyé en éteignant la lampe, tous les soirs.",
+      "Le coucher décalé exprès, en attendant que l'autre dorme.",
+      "« Bonne nuit... comme d'hab », lâché avec un sourire amer.",
+      "Le câlin esquivé, de peur de l'échéance qu'il pourrait ouvrir."
+     ],
+     "droite": [
+      "le retrait qui se creuse : le corps organise l'évitement",
+      "la pression invisible : rien n'est exigé, tout se sent",
+      "la pression amère : la déception passe en contrebande dans l'humour",
+      "le retrait par la dette : le geste confisqué par la peur de devoir"
+     ],
+     "paires": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "feedback": "aucune de ces 4 scènes ne contient une demande ni un refus explicites : le cycle entier fonctionne en contrebande, et c'est ce qui épuise. Le nommer est déjà le début de la sortie : un cycle vu tourne moins bien qu'un cycle invisible."
+    },
+    {
+     "id": "INT.9.S3.E2",
+     "type": "auto_positionnement",
+     "question": "Le cycle tourne chez vous. Quel est ton bon premier geste ? Cette question a 2 bonnes réponses, et la tienne dépend de ta position dans le cycle.",
+     "options": [
+      "Côté attente : désarmer sincèrement (plus de soupirs, plus de décompte, la tendresse redevient gratuite)",
+      "Côté retrait : un pas minuscule (une main reprise, un vrai regard, un « je suis là »)"
+     ],
+     "feedbackCommun": "un des rares exercices du programme à 2 bonnes réponses, et c'est le cœur de la phase Co-créer : pas de bon geste universel, ton geste, depuis ta place. Les 2 portes sont également valides, une seule suffit. Attendre que l'autre commence laisse la spirale tourner, et forcer une grande conversation de mise au point ajoute une échéance : le cycle ne se dissout pas en réunion, il se dissout en gestes.",
+     "stocke": true
+    },
+    {
+     "id": "INT.9.S3.E3",
+     "type": "qcm",
+     "question": "Le cycle est nommé, le climat s'est adouci. Un soir calme, vous osez la question d'en dessous : qu'est-ce qui se passe vraiment sous nos 2 rôles ? Que risque-t-on d'y trouver ?",
+     "options": [
+      "rien : le cycle est purement logistique",
+      "sous le retrait, souvent la peur de décevoir ou d'être ⟨jugée|jugé⟩ ; sous l'attente, souvent la peur de ne plus compter : 2 peurs qui se répondent sans se voir",
+      "la preuve que l'un des 2 a tort",
+      "des choses qu'il vaut mieux ne jamais dire"
+     ],
+     "bonneReponse": 1,
+     "feedback": "si tu as suivi la dimension Attachement et sécurité, tu reconnais la conversation des dessous ; sinon, l'essentiel en une phrase : sous la plupart des comportements qui blessent, il y a une peur qui protège, et parler de la peur rapproche là où juger le comportement éloigne. Les nommer à 2, un soir calme, change la nature du désert : on n'est plus face à face, on est côte à côte face aux peurs."
+    },
+    {
+     "id": "INT.9.S3.E4",
+     "type": "vrai_faux",
+     "affirmation": "Un désarmement tactique (se taire en le faisant sentir) vaut mieux que rien.",
+     "bonneReponse": false,
+     "feedback": "c'est même la pire des pressions : celle qui se nie. Le visage qui dit tout pendant que la bouche se tait ajoute une couche de brouillard. Désarmer, c'est décider pour de vrai que «p» ne doit rien, et laisser la décision se voir. Sincère, ou pas encore : les 2 sont respectables, le simulé ne l'est pas."
+    },
+    {
+     "id": "INT.9.S3.E5",
+     "type": "auto_positionnement",
+     "question": "Dans le cycle, en ce moment : tu es plutôt côté attente, plutôt côté retrait, vous alternez selon les périodes, ou vous n'êtes pas dans ce cycle ?",
+     "options": [
+      "Plutôt côté attente",
+      "Plutôt côté retrait",
+      "Vous alternez selon les périodes",
+      "Vous n'êtes pas dans ce cycle"
+     ],
+     "feedbackCommun": "aucune position n'est une faute : les 2 rôles sont des façons d'avoir peur, pas des caractères. Ta réponse est stockée : la session 4 te donnera le geste de ta position, la session 5 assemblera ton plan. Si vous alternez, c'est fréquent : tu choisiras la porte du moment.",
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "INT.9.F3",
+    "texte": "le cycle pression et retrait : l'attente qui se voit creuse le retrait, le retrait qui se creuse nourrit l'attente, et les 2 souffrent. 2 sorties également valides : désarmer sincèrement côté attente, un pas minuscule côté retrait : une seule porte ouverte arrête le cycle."
+   },
+   "action": {
+    "declencheur": "ce soir, selon ta position repérée.",
+    "action": "ouvre ta porte. Côté attente : un soir entier sans aucune pression, même invisible. Côté retrait : un signe de vie : une main, un regard tenu, un « je suis là ». Ni l'un ni l'autre : le geste de ton choix, gratuit.",
+    "variante": "si le cycle est nommable sans tension, nommez-le : « je crois qu'on est là-dedans, et j'aimerais qu'on en sorte à 2. »",
+    "varianteBis": "écris la peur qui se cache probablement sous ton rôle, et celle que tu devines sous le rôle de «p».",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, l'outil du retour : les gestes sans suite, leur règle, et le piège à éviter."
+  },
+  {
+   "numero": 4,
+   "titre": "les gestes sans suite",
+   "rappels": [
+    {
+     "id": "INT.9.S4.R1",
+     "type": "qcm",
+     "question": "Les 2 sorties du cycle (session 3), et leur condition :",
+     "options": [
+      "forcer une conversation et attendre ; la condition : la patience",
+      "désarmer côté attente, un pas minuscule côté retrait ; la condition : la sincérité, le désarmement joué est la pire des pressions",
+      "partir quelques jours ; la condition : prévenir",
+      "attendre que l'autre change ; la condition : la fermeté"
+     ],
+     "bonneReponse": 1,
+     "feedback": "un désarmement joué est encore une pression, la pire : celle qui se nie."
+    },
+    {
+     "id": "INT.9.S4.R2",
+     "type": "qcm",
+     "question": "Que fait-on du compteur, et comment (session 2) ?",
+     "options": [
+      "on le garde pour soi, au cas où",
+      "on le suspend officiellement, à voix haute et à 2 : « on arrête de compter » ; tant qu'il tourne en silence, chacun le croit tenu par l'autre",
+      "on le montre à l'autre pour qu'il réagisse",
+      "on attend qu'il s'arrête tout seul"
+     ],
+     "bonneReponse": 1,
+     "feedback": "le compteur ne survit jamais à la lumière."
+    }
+   ],
+   "fiche": {
+    "titre": "la règle dite à voix haute",
+    "resume": "Voici l'outil central du retour : le **geste sans suite**. Le principe : réapprendre le contact par **paliers minuscules** : la main reprise devant le film du vendredi, la main posée sur le dos 30 secondes, le câlin long du dimanche matin. Et la clé, c'est la **règle dite à voix haute** : « viens là. Juste ça, rien d'autre, promis. » Ces mots comptent autant que le geste : ils **désactivent la dette en direct** : annoncé sans suite, le geste ne peut plus être un acompte, et le corps peut dire oui à la main sans craindre de dire oui à tout. C'est le cercle du niveau 2, réactivé en douceur : l'entrée par disponibilité choisie, jamais par obligation, et la sortie plus ouverte que jamais. 2 règles d'or. **Le non reste une réponse complète**, y compris ici : on propose, on n'impose rien, et un non accueilli avec chaleur reste un dépôt (niveau 5). Et **la promesse se tient** : un geste sans suite qui cherche une suite détruit l'outil pour des mois. Dernier étage, le plus beau : **nommer la traversée en équipe**. « On traverse quelque chose. Je nous lâche pas. » Dit un dimanche matin, sans solennité : ce jour-là, le désert cesse d'être l'un contre l'autre, et devient vous 2 contre lui.",
+    "contenu": "le rythme, et le piège. Le rythme : un geste sans suite par semaine, proposé, suffit : la répétition douce bat l'intensité ici plus que partout (petit, gratuit et tenu, la devise dans sa version la plus délicate). Inutile d'escalader : chaque palier redevenu naturel est une victoire complète, pas une étape, et c'est parce qu'il n'est pas une étape qu'il fonctionne. Le piège, sérieux : **aucun outil de ce niveau ne doit devenir une pression**. « J'ai suspendu le compteur, j'ai fait les gestes, à toi maintenant » : cette phrase transforme le programme en dette de deuxième génération et annule tout. Parfois, la meilleure application d'un outil est de le poser : si tes gestes attendent un retour, reviens au désarmement. Et si le corps a des raisons de se taire (douleurs, sécheresse, traitement, étape hormonale), le palier le plus utile s'appelle un rendez-vous médical, pris à 2 si possible : le courage de le proposer vaut tous les gestes."
+   },
+   "exercices": [
+    {
+     "id": "INT.9.S4.E1",
+     "type": "qcm_multi",
+     "question": "Coche tout ce qui constitue un geste sans suite valide, au sens de ce niveau.",
+     "options": [
+      "la main reprise devant le film, annoncée : « juste la main »",
+      "la main posée sur le dos, 30 secondes, « juste ça »",
+      "un long câlin proposé, avec la règle dite : « rien d'autre, promis »",
+      "un câlin proposé « sans suite » en espérant secrètement une suite",
+      "la tête sur l'épaule, sans un mot de plus"
+     ],
+     "bonnesReponses": [
+      0,
+      1,
+      2,
+      4
+     ],
+     "feedback": "l'intrus est le d, vital à voir : l'espoir secret transforme le geste en acompte déguisé, et les corps détectent toutes les stratégies (niveau 5). La promesse se tient ou ne se dit pas. La e montre l'autre subtilité : la règle peut devenir implicite une fois posée : quand la confiance revient, les mots peuvent se ranger."
+    },
+    {
+     "id": "INT.9.S4.E2",
+     "type": "vrai_faux",
+     "affirmation": "Pour sortir plus vite du désert, mieux vaut escalader rapidement les paliers de contact.",
+     "bonneReponse": false,
+     "feedback": "l'escalade réinstalle l'échéance que les gestes sans suite venaient d'effacer : chaque palier redevenu naturel est une victoire complète, pas une marche vers autre chose, et c'est précisément parce qu'il ne mène nulle part qu'il rouvre tout. Petit, gratuit et tenu : la devise de la dimension, dans sa version la plus délicate."
+    },
+    {
+     "id": "INT.9.S4.E3",
+     "type": "qcm",
+     "question": "Tu as tout appliqué : compteur suspendu, désarmement, 3 gestes sans suite cette semaine. Rien ne bouge encore, et une phrase te monte : « j'ai fait tous les exercices du programme, tu pourrais faire un effort. » Que dit ce niveau ?",
+     "options": [
+      "dis-la : c'est factuel, et l'équité existe",
+      "ne la dis pas, et entends ce qu'elle t'apprend : tes gestes attendaient un retour, la dette est revenue par la porte du programme : c'est le moment de poser les outils et de revenir au désarmement vrai",
+      "dis-la plus gentiment, mais dis-la",
+      "double la dose d'exercices pour prouver ta bonne foi"
+     ],
+     "bonneReponse": 1,
+     "feedback": "le piège d'excès du niveau, redoutable parce qu'il a l'air juste : la phrase transforme tout ce que tu as fait en créance, et le programme en dette de deuxième génération. Parfois, la meilleure application d'un outil est de le poser. Ta fatigue est réelle et a le droit d'être dite, mais comme une fenêtre (« je m'essouffle, j'ai besoin qu'on se parle »), jamais comme une facture. Et si rien ne bouge durablement, la session 5 a une porte pour ça."
+    },
+    {
+     "id": "INT.9.S4.E4",
+     "type": "remise_en_ordre",
+     "consigne": "Remets dans l'ordre une semaine de retour bien menée.",
+     "items": [
+      "Un geste sans suite proposé, règle dite à voix haute, promesse tenue.",
+      "La traversée nommée en équipe : « on traverse quelque chose, je nous lâche pas. »",
+      "Le compteur suspendu officiellement, à 2.",
+      "Le palier suivant, seulement quand le précédent est redevenu naturel, et sans calendrier."
+     ],
+     "ordreCorrect": [
+      1,
+      2,
+      0,
+      3
+     ],
+     "feedback": "l'équipe d'abord, la dette ensuite, le geste après, la patience toujours : la parole précède le contact, et de loin. Beaucoup de traversées commencent à finir le jour du « je nous lâche pas », avant tout geste : savoir qu'on ne traverse plus seul change la couleur du sable."
+    },
+    {
+     "id": "INT.9.S4.E5",
+     "type": "qcm",
+     "question": "En pleine traversée, tu sens l'envie d'accepter un rapprochement surtout pour éviter le froid du lendemain. Que dit la dimension, depuis le niveau 2 ?",
+     "options": [
+      "c'est une bonne raison : la paix vaut bien ça",
+      "c'est l'entrée « pour éviter », et elle creuse le désert : le corps apprend que l'intimité sert à acheter la paix, et le frein se resserre",
+      "ça ne change rien",
+      "c'est la seule façon de sortir d'un désert"
+     ],
+     "bonneReponse": 1,
+     "feedback": "l'entrée « pour ou pour éviter » du niveau 2 n'a jamais été aussi importante : entrer pour éviter le froid soulage un soir et enseigne au corps la mauvaise leçon. En traversée, la seule entrée qui répare est l'entrée libre, par disponibilité choisie, et elle attendra le temps qu'il faut. La paix s'achète autrement : par le désarmement et les gestes gratuits."
+    }
+   ],
+   "memo": {
+    "id": "INT.9.F4",
+    "texte": "le geste sans suite : des paliers minuscules, la règle dite à voix haute (« juste ça, promis »), la promesse tenue, le non toujours complet. Nommer la traversée en équipe change la couleur du sable, et aucun outil ne doit jamais devenir une pression : parfois, la meilleure application d'un outil est de le poser."
+   },
+   "action": {
+    "declencheur": "cette semaine, au bon moment, choisi par toi.",
+    "action": "nomme la traversée en équipe si ce n'est pas fait, ou propose un geste sans suite, règle dite à voix haute, promesse tenue quoi qu'il arrive.",
+    "variante": "choisissez ensemble le premier palier, le plus doux aux 2, et laissez-le devenir naturel avant d'en reparler.",
+    "varianteBis": "si le corps a peut-être des raisons médicales de se taire, prépare la phrase du rendez-vous : « et si on en parlait à quelqu'un dont c'est le métier ? »",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, l'assemblage : ton plan de traversée, et les 2 portes qu'un couple courageux garde ouvertes."
+  },
+  {
+   "numero": 5,
+   "titre": "l'équipe et les portes",
+   "rappels": [
+    {
+     "id": "INT.9.S5.R1",
+     "type": "qcm",
+     "question": "La règle du geste sans suite (session 4), et sa condition absolue :",
+     "options": [
+      "escalader vite les paliers ; la condition : y aller franchement",
+      "des paliers minuscules, annoncés (« juste ça, promis »), et la promesse tenue : un geste qui cherche une suite détruit l'outil ; le non reste une réponse complète",
+      "un grand geste par mois ; la condition : le marquer",
+      "toucher sans rien dire ; la condition : la surprise"
+     ],
+     "bonneReponse": 1,
+     "feedback": "c'est parce qu'il ne mène nulle part qu'il rouvre tout : la promesse se tient ou ne se dit pas."
+    },
+    {
+     "id": "INT.9.S5.R2",
+     "type": "qcm",
+     "question": "Les 2 visages de la dette (session 2) :",
+     "options": [
+      "le riche et le pauvre",
+      "le débiteur (la faute) et le créancier (l'attente, la peur de ne plus compter) : les 2 souffrent, et la suspension du compteur libère les 2 en même temps",
+      "le fort et le faible",
+      "l'actif et le passif"
+     ],
+     "bonneReponse": 1,
+     "feedback": "le compteur n'a jamais protégé personne : il affamait les 2."
+    }
+   ],
+   "fiche": {
+    "titre": "le plan, et les 2 portes",
+    "resume": "Assemblons. Un **plan de traversée** tient en 5 lignes : **la lecture** (saison, terrain, freins : des hypothèses, pas des verdicts), **l'équipe** (la traversée nommée : « je nous lâche pas »), **le compteur suspendu** (à voix haute, à 2), **ta porte du cycle** (désarmer ou le pas minuscule), et **un geste sans suite par semaine**, proposé, gratuit, tenu. La plupart des déserts commencent à reculer là. Et pour les autres, les **2 portes extérieures**, qu'un couple courageux garde toujours ouvertes. **La porte du médecin**, pour le corps : douleurs, sécheresse, traitements, étapes hormonales : le rendez-vous pris tôt, à 2 si possible, est souvent la plus courte des traversées. **La porte du professionnel de couple**, pour le lien : quand le désert dure malgré la sincérité, campe sur un conflit gelé ou une blessure, ou quand la détresse s'installe. Pousser ces portes tôt n'est pas un aveu d'échec : **c'est une compétence de couple**, au même titre que le désarmement ou le geste sans suite. Et la boussole finale, à garder pour tous les déserts à venir : **on ne force pas la pluie. On marche à 2 vers là où il pleut.**",
+    "contenu": "un réglage d'attentes, parce qu'il protège : les retours ne sont presque jamais linéaires. Une bonne semaine, un creux, puis 2 bonnes : c'est le motif normal, et le compteur ne doit pas revenir par la fenêtre des progrès (« ça allait mieux, pourquoi ça retombe ? »). On mesure une traversée à sa tendance sur des semaines, jamais à sa dernière soirée. Si tu suis ce niveau en prévention, ton plan existe aussi : il s'appelle l'entretien (le terrain, la respiration, le rendez-vous inédit), avec une ligne de plus : tu sauras lire les saisons, et tu sauras qu'elles passent. Dernier mot, à relire les soirs de sable : un désert traversé à 2, compteur suspendu et gestes gratuits, laisse souvent le couple plus solide qu'avant : non pas malgré la traversée, mais grâce à la façon dont elle a été traversée.\n\nPromesse pour le niveau 10 : le niveau 10 clôt la dimension : votre laboratoire intime. Tu vas y assembler tout ce que la dimension t'a appris en un système à vous, mesurer le chemin parcouru depuis ta toute première photo, et repartir avec un rituel qui gardera votre désir vivant, avec ou sans le programme."
+   },
+   "exercices": [
+    {
+     "id": "INT.9.S5.E1",
+     "type": "tri",
+     "consigne": "Trie ces 6 attitudes de traversée : l'équipe qui marche, ou le désert qui gagne ?",
+     "categories": [
+      "L'équipe qui marche",
+      "Le désert qui gagne"
+     ],
+     "items": [
+      {
+       "texte": "« On traverse quelque chose. Je nous lâche pas. » Dit un dimanche matin, sans solennité.",
+       "categorie": 0
+      },
+      {
+       "texte": "Chacun son côté du lit et son silence, en espérant que ça passe tout seul.",
+       "categorie": 1
+      },
+      {
+       "texte": "Le rendez-vous médical pris à 2, agenda ouvert sur la table.",
+       "categorie": 0
+      },
+      {
+       "texte": "« Ça allait mieux la semaine dernière, pourquoi ça retombe ? » au premier creux.",
+       "categorie": 1
+      },
+      {
+       "texte": "Le geste sans suite du vendredi, tenu même les semaines grises.",
+       "categorie": 0
+      },
+      {
+       "texte": "Attendre que l'autre pousse une porte, par principe.",
+       "categorie": 1
+      }
+     ],
+     "feedback": "la colonne du désert n'est pas méchante, elle est passive : elle attend, compte, espère en silence, et le sable gagne. L'équipe fait 3 choses : elle nomme, elle propose, elle pousse des portes. La 4 : le compteur qui revient par la fenêtre des progrès : les retours ne sont pas linéaires, la tendance compte, pas la dernière soirée."
+    },
+    {
+     "id": "INT.9.S5.E2",
+     "type": "qcm",
+     "question": "6 mois de plan sincère : équipe nommée, compteur suspendu, gestes gratuits, désarmement vrai. Le désert tient bon, et une lassitude s'installe des 2 côtés. Que dit ce niveau ?",
+     "options": [
+      "recommencer le plan depuis le début, plus intensément",
+      "c'est le moment de la 2e porte : un professionnel de couple, proposé en équipe (« et si on se faisait aider, tous les 2 ? »)",
+      "accepter que c'est fini",
+      "ne rien changer et attendre encore un an"
+     ],
+     "bonneReponse": 1,
+     "feedback": "le plan sait reconnaître ses limites, et c'est sa force : un désert qui résiste à 6 mois de sincérité a probablement des racines qu'un programme ne peut pas atteindre seul. Le professionnel n'est pas le plan B des couples qui échouent : c'est l'outil suivant des couples qui tiennent l'un à l'autre. La phrase compte : proposée en équipe (« tous les 2 »), jamais en verdict (« tu devrais te faire aider »)."
+    },
+    {
+     "id": "INT.9.S5.E3",
+     "type": "remise_en_ordre",
+     "consigne": "Remets dans l'ordre le plan de traversée complet.",
+     "items": [
+      "Le compteur suspendu à voix haute, et ta porte du cycle ouverte.",
+      "La lecture : saison, terrain, freins, en hypothèses.",
+      "Un geste sans suite par semaine, gratuit et tenu, paliers sans calendrier.",
+      "La traversée nommée en équipe : « je nous lâche pas. »"
+     ],
+     "ordreCorrect": [
+      1,
+      3,
+      0,
+      2
+     ],
+     "feedback": "lire, nommer, libérer, marcher : 4 temps, et note leur nature : 2 paroles, un renoncement, et seul le dernier est un geste. Les traversées se gagnent d'abord dans les têtes et les mots : les corps suivent le chemin déblayé."
+    },
+    {
+     "id": "INT.9.S5.E4",
+     "type": "vrai_faux",
+     "affirmation": "Un couple qui consulte un professionnel pour une traversée a échoué quelque part.",
+     "bonneReponse": false,
+     "feedback": "pousser une porte tôt est une compétence de couple : ça dit « notre lien vaut de l'aide », pas « nous ne savons pas ». Les couples qui durent ne sont pas ceux qui n'ont jamais eu besoin de personne : ce sont ceux qui ont su demander au bon moment."
+    },
+    {
+     "id": "INT.9.S5.E5",
+     "type": "auto_positionnement",
+     "rappelStockage": {
+      "exerciceId": "INT.9.S1.E5",
+      "etiquette": "Ta situation face au désert (session 1)",
+      "repli": "Repense à la situation que tu avais estimée en session 1 : prévention, un creux, une traversée, ou une traversée avec tension ?"
+     },
+     "question": "Reprends ta réponse de la session 1 et rends ton verdict : ta lecture de la situation (prévention, creux, traversée, traversée avec tension), ton premier pas choisi (nommer, suspendre, ta porte du cycle, un geste sans suite, une porte extérieure), et ce que tu gardes ouvert (le médecin, le professionnel, ou juste l'œil sur les saisons).",
+     "options": [
+      "Prévention (pas de désert)",
+      "Un creux de quelques semaines",
+      "Une vraie traversée",
+      "Une traversée avec de la tension"
+     ],
+     "feedbackCommun": "verdict confirmé ou déplacé, tu repars avec ce qui manque à presque tous les couples face au sable : une lecture, un plan, des portes. Ta réponse est stockée : le niveau 10 la retrouvera pour l'assemblage final, et en prévention, ton plan dormira jusqu'à la première saison : c'est à ça qu'il sert.",
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "INT.9.F5",
+    "texte": "le plan de traversée : lire, nommer l'équipe, suspendre le compteur, ouvrir ta porte du cycle, un geste gratuit par semaine. Et les 2 portes extérieures, médecin et professionnel, poussées tôt et sans drame : on ne force pas la pluie, on marche à 2 vers là où il pleut."
+   },
+   "action": {
+    "declencheur": "maintenant, avec ton verdict sous les yeux.",
+    "action": "choisis ton geste de la semaine : si vous traversez, le geste sans suite annoncé (ou ta porte) ; sinon, un geste d'entretien de la panoplie (le rendez-vous inédit, les 2 premières minutes, le sas du soir). Et prédis ce qu'il produira : un rapprochement perceptible, un moment doux sans plus, ou pas d'effet visible. Tu vérifieras ta prédiction au début du niveau 10, et les 3 issues sont des réussites : le rapprochement perceptible est le chemin qui répond ; le moment doux sans plus est exactement ce qu'un geste gratuit promettait, et c'est déjà un dépôt ; et pas d'effet visible est une information fidèle : les traversées se mesurent en tendances, jamais en soirées.",
+    "variante": "si la traversée est nommée, choisissez le geste ensemble : le choix à 2 est déjà un rapprochement.",
+    "varianteBis": "note ta prédiction et la peur ou l'espoir qui l'accompagne : les 2 sont des informations.",
+    "varianteBisLabel": "Variante solo",
+    "saisie": {
+     "id": "INT.9.S5.PRED",
+     "etiquette": "Ta prédiction pour le niveau 10",
+     "placeholder": "Je choisis mon geste de la semaine et je prédis ce qu'il produira : un rapprochement perceptible / un moment doux sans plus / pas d'effet visible"
+    }
+   }
+  }
+ ],
+ "quiz": {
+  "seuil": 7,
+  "questions": [
+   {
+    "id": "INT.9.Q1",
+    "type": "qcm",
+    "question": "une traversée, au sens de ce niveau, c'est :",
+    "options": [
+     "la preuve que le couple arrive au bout",
+     "une saison où des freins campent sur un terrain fatigué : un passage, presque jamais un verdict",
+     "une question de volonté",
+     "une anomalie rare"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "INT.9.Q2",
+    "type": "vrai_faux",
+    "affirmation": "Un désir qui se tait des mois prouve que l'amour finit.",
+    "bonneReponse": false
+   },
+   {
+    "id": "INT.9.Q3",
+    "type": "qcm",
+    "question": "la dette, c'est :",
+    "options": [
+     "une réalité des couples : après un moment, on se doit des choses",
+     "un compteur imaginaire qui fabrique des échéances et transforme les tendresses en acomptes : personne ne doit jamais rien",
+     "un problème uniquement pour celui qui compte",
+     "une motivation utile"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "INT.9.Q4",
+    "type": "vrai_faux",
+    "affirmation": "Aucune tendresse n'est un acompte.",
+    "bonneReponse": true
+   },
+   {
+    "id": "INT.9.Q5",
+    "type": "qcm",
+    "question": "le cycle pression et retrait :",
+    "options": [
+     "l'un a raison, l'autre a tort",
+     "l'attente qui se voit creuse le retrait, le retrait qui se creuse nourrit l'attente : les 2 souffrent, en contrebande",
+     "un mythe",
+     "un problème qui se règle par une grande mise au point"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "INT.9.Q6",
+    "type": "qcm",
+    "question": "les sorties du cycle :",
+    "options": [
+     "une seule : attendre que l'autre change",
+     "2, également valides selon ta position : désarmer sincèrement côté attente, un pas minuscule côté retrait : une seule porte ouverte arrête le cycle",
+     "forcer une conversation de crise",
+     "partir quelques jours sans prévenir"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "INT.9.Q7",
+    "type": "qcm",
+    "question": "le geste sans suite fonctionne parce que :",
+    "options": [
+     "il est romantique",
+     "sa règle dite à voix haute (« juste ça, promis ») désactive la dette : le corps peut dire oui à la main sans dire oui à tout, et la promesse tenue rouvre les portes",
+     "il mène progressivement à autre chose",
+     "il évite de parler"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "INT.9.Q8",
+    "type": "vrai_faux",
+    "affirmation": "Quand un désert résiste, il faut forcer un peu pour relancer la machine.",
+    "bonneReponse": false
+   },
+   {
+    "id": "INT.9.Q9",
+    "type": "qcm",
+    "question": "le désir, posé au niveau 8, c'est :",
+    "options": [
+     "un état stable",
+     "un mouvement entre proximité et séparation : le problème n'est jamais la position, c'est l'immobilité",
+     "une distance idéale à trouver",
+     "une affaire de chance"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "INT.9.Q10",
+    "type": "qcm",
+    "question": "la sortie ouverte du cercle, posée au niveau 2 :",
+    "options": [
+     "il faut toujours aller au bout de ce qu'on commence",
+     "aucun début n'engage la suite : on peut entrer par disponibilité choisie et sortir à tout moment, sans facture",
+     "mieux vaut ne jamais commencer",
+     "la sortie dépend de l'humeur de «p»"
+    ],
+    "bonneReponse": 1
+   }
+  ],
+  "messageValidation": "niveau 9 validé, peut-être le plus précieux de la dimension : tu sais lire un désert, démonter la dette, sortir du cycle par ta porte, proposer des gestes gratuits qui tiennent parole, et pousser les bonnes portes tôt. Ta prédiction est posée. Et voici où tu vas : le niveau 10 clôt la dimension : votre laboratoire intime. Tu vas y assembler tout ce que la dimension t'a appris en un système à vous, mesurer le chemin parcouru depuis ta toute première photo, et repartir avec un rituel qui gardera votre désir vivant, avec ou sans le programme.",
+  "messageEchec": "pas encore, et ce niveau est dense parce qu'il est important : prends-le comme une traversée, sans compteur ni panique. Tes 5 fiches mémo tiennent l'essentiel : la saison, la dette, le cycle, les gestes sans suite, le plan et les portes. Relis-les et retente quand tu te sens ⟨prête|prêt⟩ : le chemin ne s'efface pas."
+ },
+ "sources": [
+  "Nagoski, E. : les fluctuations normales du désir, l'absence de norme de fréquence, les saisons, la poursuite qui enfonce le frein, socle des sessions 1 à 3.",
+  "Basson, R. : le cercle et sa sortie ouverte, fondement du démontage de la dette (l'entrée par disponibilité choisie, jamais par obligation), sessions 2 et 4.",
+  "Metz, B. et McCarthy, B. : le « suffisamment bon » contre la performance, la dépressurisation des attentes, arrière-plan des sessions 2 et 5.",
+  "Masters, W. et Johnson, V. : les paliers de contact sans objectif, adaptés en gestes sans suite, session 4.",
+  "Gottman, J. : la poursuite et le retrait dans les couples en difficulté, adaptés au cycle pression et retrait, session 3.",
+  "Johnson, S. : les peurs d'attachement sous les comportements (la conversation des dessous), rappel croisé de la session 3.",
+  "Kaplan, H. : les composantes du désir et leurs variations, arrière-plan clinique de la lecture des saisons, session 1."
+ ],
+ "special": null
+}
