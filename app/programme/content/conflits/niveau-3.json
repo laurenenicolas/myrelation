@@ -1,0 +1,878 @@
+{
+ "id": "GDC.3",
+ "dimension": "gestion_conflits",
+ "niveau": 3,
+ "titre": "la pause qui sauve",
+ "phase": "comprendre",
+ "sessions": [
+  {
+   "numero": 1,
+   "titre": "s'arrêter n'est pas fuir",
+   "rappels": [
+    {
+     "id": "GDC.3.S1.R1",
+     "type": "qcm",
+     "question": "Sous la phrase qui met le feu, l'étage qui explique pourquoi la même dispute revient encore et encore :",
+     "options": [
+      "l'étincelle",
+      "le terrain",
+      "la cause, le besoin touché",
+      "le costume"
+     ],
+     "bonneReponse": 2,
+     "feedback": "le terrain règle l'inflammabilité du jour ; la cause, elle, fait revenir la dispute tant que le besoin n'est pas entendu.",
+     "contexte": "Retour au niveau 2."
+    },
+    {
+     "id": "GDC.3.S1.R2",
+     "type": "vrai_faux",
+     "affirmation": "S'il reste 1 point vraiment important à dire, ça vaut la peine de finir la discussion malgré la submersion.",
+     "bonneReponse": false,
+     "feedback": "faux. Passé le disjoncteur, continuer aggrave, sans exception. Le sujet attendra, et ce niveau t'apprend exactement comment le faire attendre.",
+     "contexte": "Toujours du niveau 2."
+    },
+    {
+     "id": "GDC.3.S1.R3",
+     "type": "qcm",
+     "question": "Lequel de ces signes n'est pas un indice de bascule ?",
+     "options": [
+      "plus aucune information nouvelle dans les répliques",
+      "le « je » qui domine et le sujet qui avance",
+      "le passé qui entre dans la pièce",
+      "le canal qui change d'un coup"
+     ],
+     "bonneReponse": 1,
+     "feedback": "c'est l'inverse d'un indice : tant que le « je » parle et que le sujet avance, la discussion tient. La bascule s'annonce quand le « tu » prend la place.",
+     "contexte": "Dernier rappel."
+    },
+    {
+     "id": "GDC.3.S1.P1",
+     "type": "auto_positionnement",
+     "kicker": "Vérification de ta prédiction",
+     "rappelStockage": {
+      "exerciceId": "GDC.2.S5.PRED",
+      "etiquette": "Ton pari du niveau 2",
+      "repli": "Repense au pari que tu avais posé en fin de niveau 2 : repérer le moment de bascule pendant une friction, après coup, ou pas cette fois."
+     },
+     "question": "Au niveau 2, tu avais parié sur ta capacité à repérer la bascule en direct, à la prochaine friction. Verdict ?",
+     "options": [
+      "Je l'ai vu pendant, au moment où le sujet disparaissait",
+      "Je l'ai reconnu après coup, en repensant au film",
+      "Je ne l'ai pas vu, ou aucune vraie friction ne s'est présentée"
+     ],
+     "feedbacksParOption": [
+      "tu tiens la sortie, ce niveau t'apprend à la prendre.",
+      "le trajet normal : cette semaine accélère le passage au direct.",
+      "la pause marche aussi sur un signal plus simple, la montée elle-même : tu pars donc avec le même équipement que tout le monde."
+     ],
+     "stocke": true
+    }
+   ],
+   "fiche": {
+    "titre": "s'arrêter n'est pas fuir",
+    "resume": "La question qui fâche : quand ta dispute témoin s'arrête, comment s'arrête-t-elle ? Dans la plupart des couples, elle ne s'arrête pas, elle s'interrompt : quelqu'un quitte la pièce, quelqu'un se mure, ou les 2 s'épuisent. Ces sorties-là aggravent : l'autre les reçoit comme un **abandon** en plein feu. La **pause** est autre chose : un arrêt volontaire, annoncé, avec une **heure de retour**, et ce dernier détail change tout. Une sortie sans retour annoncé est une fuite, quel que soit le besoin réel derrière ; la même sortie avec un billet de retour devient un acte d'**engagement** : je m'arrête pour cette discussion, pas contre elle. Tout le niveau tient dans ce renversement : tu ne vas pas apprendre à partir mais à revenir, et c'est le retour qui rend le départ légitime. Le protocole a 3 **gestes**, 1 par session : demander, traverser, revenir. À la fin, ils tiendront sur 1 carte.",
+    "contenu": "Pourquoi l'autre vit-il si mal les sorties non annoncées ? Parce qu'en pleine dispute, chacun est en alerte, et voir l'autre disparaître sans un mot ajoute la pire des informations : je ne compte plus assez pour qu'on me parle. Résultat classique : la personne qui reste suit celle qui part, et ce qui devait calmer a versé de l'essence. Ni caprice de «p», ni le tien quand les rôles s'inversent : c'est la mécanique de l'alarme du niveau 1.\n\nLe billet de retour désamorce exactement ça. « on reprend à 21h » transforme le départ en information rassurante : la discussion compte, elle aura lieu. Note la direction du geste : la pause se prescrit à soi-même, jamais à l'autre ; la fin du niveau reviendra sur ce détournement.\n\nDernier point de cadre : la pause est l'outil des disputes, pas un outil de sécurité. Si ce que tu ressens face à l'autre est de la peur, ce n'est plus une dispute, et la réponse n'est pas une pause mais les ressources rappelées en ouverture."
+   },
+   "exercices": [
+    {
+     "id": "GDC.3.S1.E1",
+     "type": "association",
+     "consigne": "Associe chaque sortie de dispute à ce qu'elle est vraiment.",
+     "gauche": [
+      "« je ne peux plus, je sature, on reprend à 20h30 » puis tu sors",
+      "tu quittes la pièce sans un mot, porte fermée un peu fort",
+      "tu restes mais tu ne réponds plus que par monosyllabes",
+      "« très bien, comme tu veux », et le sujet ne revient jamais"
+     ],
+     "droite": [
+      "la fuite : un départ sans retour",
+      "la pause : un départ avec billet de retour",
+      "l'abandon sur place : le corps reste, la discussion est partie",
+      "l'enterrement : la discussion est close sans avoir eu lieu"
+     ],
+     "paires": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "feedback": "une seule de ces 4 sorties protège toi, «p» et la discussion : celle qui annonce son retour."
+    },
+    {
+     "id": "GDC.3.S1.E2",
+     "type": "vrai_faux",
+     "affirmation": "Si l'intention est bonne et le besoin de souffler réel, une sortie sans heure de retour reste une pause.",
+     "bonneReponse": false,
+     "feedback": "faux. L'intention ne voyage pas : sans billet de retour, un départ se lit comme un abandon. C'est l'annonce du retour qui fait la pause, pas ce que tu ressens en partant."
+    },
+    {
+     "id": "GDC.3.S1.E3",
+     "type": "qcm",
+     "question": "Tu le dis, ça monte vite, le passé entre des 2 côtés. Tu sens venir des mots trop gros. Quelle sortie est une vraie pause ?",
+     "options": [
+      "tu prends ta veste et tu vas marcher, tu expliqueras plus tard",
+      "« je préfère arrêter là », et tu changes définitivement de sujet",
+      "« là je sature et je tiens à cette conversation, on la reprend à 19h »",
+      "tu restes mais tu ne réponds plus, le silence finira bien par calmer"
+     ],
+     "bonneReponse": 2,
+     "feedback": "les 3 autres interrompent sans retour : marche muette, enterrement, mur. Seule la c pose les 3 informations : ton état, la valeur de la discussion, l'heure du retour.",
+     "contexte": "La date anniversaire de votre rencontre est passée il y a 2 jours, et «p» n'y a pas pensé."
+    },
+    {
+     "id": "GDC.3.S1.E4",
+     "type": "qcm",
+     "question": "Pourquoi dit-on que c'est le retour qui rend le départ légitime ?",
+     "options": [
+      "parce que revenir prouve qu'on avait raison de partir",
+      "parce que le retour annoncé transforme l'arrêt en engagement envers la discussion, au lieu d'un abandon",
+      "parce que partir est toujours illégitime",
+      "parce que le départ n'a aucune importance"
+     ],
+     "bonneReponse": 1,
+     "feedback": "sans retour, s'arrêter dit « cette discussion ne mérite pas ma présence » ; avec un retour annoncé, « cette discussion mérite un corps capable de l'avoir ». Même geste, message opposé."
+    },
+    {
+     "id": "GDC.3.S1.E5",
+     "type": "auto_positionnement",
+     "question": "Fil rouge du niveau, sur ce qui se passe vraiment. D'abord, quand ta dispute témoin s'arrête avant sa fin naturelle, c'est le plus souvent : quelqu'un part sans un mot, quelqu'un se tait sur place, le sujet est enterré, ou une vraie pause avec retour déjà en place ? Puis, la question clé : face à l'idée de demander une pause, ta réserve principale ?",
+     "options": [
+      "Que «p» le vive comme un rejet ou un abandon",
+      "Ne pas réussir à revenir vraiment",
+      "Avoir l'air de fuir ou de perdre la discussion",
+      "Aucune réserve, plutôt du soulagement"
+     ],
+     "feedbackCommun": "pas de bonne réponse : ta réponse est enregistrée, et le protocole de la session 5 répondra exactement à cette réserve-là.",
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "GDC.3.F1",
+    "texte": "une sortie sans retour annoncé est une fuite, la même avec une heure de retour est une pause : le billet fait la différence, pas l'intention. La pause se prescrit à soi-même, jamais à l'autre, et elle se joue en 3 gestes : demander, traverser, revenir."
+   },
+   "action": {
+    "declencheur": "ce soir, dans un moment calme, 5 minutes pour toi.",
+    "action": "reprends la dernière occurrence de ta dispute témoin, déjà découpée en 4 actes, et regarde uniquement la fin : elle s'est arrêtée comment ? Classe la sortie : fuite, abandon sur place, enterrement, ou pause réelle.",
+    "variante": "posez-vous la question à 2, sur le ton du constat : « nos disputes se terminent comment, d'habitude ? », et compare vos 2 réponses sans juger personne.",
+    "varianteBis": "écris la phrase que tu aurais aimé entendre au moment où ça s'est arrêté. Garde-la : elle ressemble sûrement à celle que tu apprendras demain.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, le 1er geste : demander la pause, au bon moment, sans casser le lien."
+  },
+  {
+   "numero": 2,
+   "titre": "demander la pause sans casser le lien",
+   "rappels": [
+    {
+     "id": "GDC.3.S2.R1",
+     "type": "vrai_faux",
+     "affirmation": "Ce qui distingue une pause d'une fuite, c'est la sincérité du besoin de souffler.",
+     "bonneReponse": false,
+     "feedback": "faux. C'est le retour annoncé. Le besoin peut être sincère : sans billet, l'autre reçoit un abandon.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "GDC.3.S2.R2",
+     "type": "qcm",
+     "question": "Le protocole complet de la pause tient en 3 gestes. Lesquels, dans l'ordre ?",
+     "options": [
+      "partir, respirer, s'excuser",
+      "demander, traverser, revenir",
+      "prévenir, dormir, oublier",
+      "se taire, attendre, espérer"
+     ],
+     "bonneReponse": 1,
+     "feedback": "demander (la phrase du jour), traverser (demain), revenir (après-demain)."
+    }
+   ],
+   "fiche": {
+    "titre": "demander la pause sans casser le lien",
+    "resume": "Le 1er geste se joue en 2 décisions : quand, et comment. Le quand d'abord, contre-intuition du jour : le bon moment n'est pas quand tu n'en peux plus, c'est **dès la bascule**. Tu sais la voir depuis le niveau 2 : le sujet s'efface, le « tu » remplace le « je », le passé entre. À cet instant, il reste assez de calme pour bien demander ; à la submersion, rarement. Trop tard pour bien la demander ne veut pas dire trop tard pour la prendre : une pause vaut toujours mieux que l'acte 3, même mal formulée. Le comment ensuite : une phrase en 3 **pièces**. Ton état, en « je » : je sature. La valeur du lien : je tiens à cette discussion. Le **billet de retour** : on reprend à 21h. La pièce la plus importante est la 3e, parce que c'est elle que l'autre entendra encore quand la porte se ferme. Prépare ta phrase à froid, avec tes mots. Ce qui n'a jamais été répété calmement ne sort pas sous pression : c'est vrai des pompiers, c'est vrai de toi.",
+    "contenu": "Pourquoi la formulation pèse-t-elle autant ? Parce qu'une demande de pause arrive dans une oreille en alerte. La dimension Communication et écoute l'enseigne au démarrage en douceur : la même information passe ou casse selon qu'elle décrit ton état ou vise l'autre. « je sature, on reprend à 21h » décrit ; « avec toi c'est impossible, j'arrête » vise. Les 2 ouvrent une pause ; une seule laisse la discussion en état de reprendre.\n\n3 précisions d'usage. La version courte : une formule de 3 ou 4 mots en réserve, « pause, retour 21h », pour les jours où la longue ne sortira pas. Le signal convenu : à froid, vous pouvez choisir à 2 un mot ou un geste qui veut dire « je demande la pause » et court-circuite la formulation en pleine montée ; une option, pas une condition. Le refus : si «p» répond « non, on finit maintenant », tiens ta pause sans hausser le ton, en répétant les pièces 2 et 3 : je tiens à cette discussion, et je reviens à 21h. On ne force pas l'autre à faire une pause ; on peut toujours annoncer la sienne et la tenir.\n\nUn mot sur la 1re fois : la toute 1re demande surprend presque toujours, parce qu'elle change une habitude. Un accueil froid ne prouve pas que l'outil échoue, seulement qu'il est nouveau. C'est le retour, demain, qui fera la démonstration."
+   },
+   "exercices": [
+    {
+     "id": "GDC.3.S2.E1",
+     "type": "remise_en_ordre",
+     "consigne": "Remets dans l'ordre les 3 pièces de la phrase de demande, telles qu'elles s'enchaînent le plus naturellement.",
+     "items": [
+      "la valeur du lien : je tiens à cette discussion",
+      "l'état, en « je » : là, je sature",
+      "le billet de retour : on reprend à 21h"
+     ],
+     "ordreCorrect": [
+      1,
+      0,
+      2
+     ],
+     "feedback": "l'état explique, le lien rassure, le billet engage. L'ordre peut se bousculer sans drame : ce qui ne se négocie pas, c'est la présence de la 3e pièce."
+    },
+    {
+     "id": "GDC.3.S2.E2",
+     "type": "qcm",
+     "question": "Le démarrage en douceur enseigne qu'un sujet délicat passe s'il décrit ton vécu au lieu de viser l'autre. Appliqué à la demande de pause, quelle version est la traduction fidèle ?",
+     "options": [
+      "« tu me rends fou, je m'en vais »",
+      "« on arrête, tu es impossible ce soir »",
+      "« là je sature et je tiens à cette discussion, on reprend à 21h »",
+      "« fais une pause, ça te fera du bien »"
+     ],
+     "bonneReponse": 2,
+     "feedback": "les versions a et b visent, la d prescrit la pause à l'autre ; seule la c décrit, protège le lien et pose le billet.",
+     "contexte": "Pont avec Communication et écoute."
+    },
+    {
+     "id": "GDC.3.S2.E3",
+     "type": "qcm",
+     "question": "Tu repères la bascule : le dîner a disparu, vous parlez de qui fait tout ici. Tu veux demander la pause. Quelle formulation a le plus de chances de laisser la discussion en état de reprendre ?",
+     "options": [
+      "« stop, je ne peux plus t'écouter, on verra plus tard »",
+      "« je sature là, et cette conversation compte pour moi : on la reprend à 20h45, après le dîner »",
+      "« tu recommences comme d'habitude, je préfère me taire »",
+      "tu poses la cuillère et tu sors sans un mot, le message est clair"
+     ],
+     "bonneReponse": 1,
+     "feedback": "elle contient les 3 pièces, avec un billet précis et proche. La a part sans heure, la c accuse et enterre, la d est la fuite classique que le niveau remplace.",
+     "contexte": "Cuisine, courses du soir. Le menu de la semaine part en débat, puis en procès."
+    },
+    {
+     "id": "GDC.3.S2.E4",
+     "type": "tri",
+     "consigne": "Classe ces 6 demandes selon qu'elles protègent le lien ou le coupent.",
+     "categories": [
+      "Elle protège le lien",
+      "Elle le coupe"
+     ],
+     "items": [
+      {
+       "texte": "« je sens que je monte, pause de mon côté, retour à 21h30 »",
+       "categorie": 0
+      },
+      {
+       "texte": "« c'est toujours pareil avec toi, j'arrête les frais »",
+       "categorie": 1
+      },
+      {
+       "texte": "« pause. Je tiens à nous, on reprend après le film »",
+       "categorie": 0
+      },
+      {
+       "texte": "« parle au mur si ça t'amuse, moi je sors »",
+       "categorie": 1
+      },
+      {
+       "texte": "« j'ai besoin de redescendre, et je veux qu'on finisse cette discussion ce soir »",
+       "categorie": 0
+      },
+      {
+       "texte": "« de toute façon ça ne sert à rien de parler »",
+       "categorie": 1
+      }
+     ],
+     "feedback": "les 3 bonnes parlent de toi et de la suite ; les 3 autres, de l'autre et de la fin."
+    },
+    {
+     "id": "GDC.3.S2.E5",
+     "type": "vrai_faux",
+     "affirmation": "Convenir à froid d'un signal de pause (un mot, un geste) rend la demande plus facile à sortir en pleine montée.",
+     "bonneReponse": true,
+     "feedback": "vrai. Un signal déjà choisi enjambe le moment où les mots manquent : il porte les 3 pièces d'un coup, posées à froid. Une option qui aide, pas une condition : ta phrase suffit."
+    }
+   ],
+   "memo": {
+    "id": "GDC.3.F2",
+    "texte": "demander dès la bascule, pas à la submersion : trop tard pour bien demander n'est jamais trop tard pour prendre. La phrase a 3 pièces, l'état en « je », la valeur du lien, le billet de retour, et la 3e est celle qui reste quand la porte se ferme. Une version courte en réserve, un signal convenu si vous voulez : la demande se prépare à froid."
+   },
+   "action": {
+    "declencheur": "ce soir, à froid, devant ton miroir ou dans la voiture.",
+    "action": "écris ta phrase de demande en 3 pièces avec tes mots, puis dis-la à voix haute 2 fois : ce que la bouche a prononcé calmement sortira sous pression.",
+    "variante": "propose à «p», hors de toute dispute, de choisir votre signal de pause : un mot à vous, ou un geste. Le choix à froid fait la moitié du travail.",
+    "varianteBis": "prépare aussi ta version courte, 3 ou 4 mots, et note-la dans ton téléphone où tu la retrouveras.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, le 2e geste : traverser la pause sans la transformer en dispute en solo."
+  },
+  {
+   "numero": 3,
+   "titre": "traverser la pause sans ruminer",
+   "rappels": [
+    {
+     "id": "GDC.3.S3.R1",
+     "type": "qcm",
+     "question": "Parmi les 3 pièces de la phrase de demande, laquelle est la plus importante, celle que l'autre entendra encore quand la porte se ferme ?",
+     "options": [
+      "l'état en « je »",
+      "la valeur du lien",
+      "le billet de retour"
+     ],
+     "bonneReponse": 2,
+     "feedback": "l'état explique, le lien rassure, mais c'est l'heure de retour qui transforme le départ en engagement. Sans elle, les 2 autres pièces sonnent creux.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "GDC.3.S3.R2",
+     "type": "vrai_faux",
+     "affirmation": "Le meilleur moment pour demander la pause, c'est quand tu sens que tu n'en peux vraiment plus.",
+     "bonneReponse": false,
+     "feedback": "faux. C'est dès la bascule, quand il reste assez de calme pour bien demander. À la submersion, il est trop tard pour bien la demander, jamais trop tard pour la prendre."
+    }
+   ],
+   "fiche": {
+    "titre": "traverser la pause sans ruminer",
+    "resume": "Tu as quitté la pièce, et maintenant ? Le piège qui vide la plupart des pauses de leur effet : la **rumination**. Refaire le procès, préparer la plaidoirie du retour, repasser la scène en te donnant le beau rôle : dehors, la dispute est suspendue ; dedans, elle continue en solo. Et ton corps ne fait pas la différence entre la dispute et son replay mental : il reste en alerte, parfois il remonte. Résultat, tu reviens à l'heure, ⟨persuadée|persuadé⟩ d'avoir fait une pause, plus ⟨chargée|chargé⟩ qu'en partant. Une vraie traversée fait l'inverse : elle **occupe l'attention** ailleurs. Marche, tâche des mains, musique qui prend la tête, respiration lente : peu importe l'activité, elle doit absorber assez pour couper le replay. Et elle prend du **temps** : la redescente se mesure, elle ne se décrète pas. Ton instrument existe déjà : le scan du niveau 1, gorge, poitrine, mâchoire, ventre. Refais-le avant de revenir : si les 4 points ont molli, ton billet de retour est valide.",
+    "contenu": "La rumination se déguise bien, alors voici ses 3 costumes favoris. Le procès : tu rejoues la scène et tu accumules les preuves contre «p». La plaidoirie : tu affûtes tes répliques du retour, tu gagnes le match dans ta tête. L'injustice : tu ressasses « après tout ce que je fais », et la colère se recharge à chaque tour. Point commun des 3 : la dispute reste vivante, le corps reste en alerte. Le test est simple : si ta pensée a un adversaire, ce n'est pas une pause, c'est un entraînement.\n\nCôté durée, tu l'as croisé en Communication et écoute : le corps demande au moins 20 minutes pour vraiment redescendre, et changer de pièce ne suffit pas si la tête reste sur le ring. Retiens la logique : c'est le scan qui décide, pas l'horloge seule. Et si les 4 points sont encore durs à l'heure convenue, tu reviens quand même : demain montrera que revenir peut vouloir dire reprogrammer.\n\nDernière astuce : donne une consigne à ta tête plutôt que de lui interdire la dispute. « ne pense pas au conflit » échoue toujours ; « compte tes pas », « nomme 5 sons », « range par taille » réussissent souvent, parce qu'une attention occupée n'a plus de place pour le procès. C'est aussi pour ça que relire le fil de messages qui a mis le feu est la pire activité de pause qui existe."
+   },
+   "exercices": [
+    {
+     "id": "GDC.3.S3.E1",
+     "type": "qcm_multi",
+     "question": "Parmi ces 6 façons d'occuper une pause, lesquelles font vraiment redescendre ? Plusieurs réponses attendues.",
+     "options": [
+      "marcher d'un bon pas en comptant tes pas",
+      "relire le fil de messages qui a lancé la dispute",
+      "une playlist qui prend toute la place, volume confortable",
+      "répéter mentalement tes 3 meilleurs arguments pour le retour",
+      "ranger, trier, cuisiner, n'importe quelle tâche des mains",
+      "rejouer la scène pour vérifier que tu avais raison"
+     ],
+     "bonnesReponses": [
+      0,
+      2,
+      4
+     ],
+     "feedback": "les 3 autres portent un adversaire : b rallume l'étincelle, d prépare la plaidoirie, f instruit le procès. Le critère : une attention absorbée ailleurs."
+    },
+    {
+     "id": "GDC.3.S3.E2",
+     "type": "tri",
+     "consigne": "Classe ces 6 pensées de pause : régulation, ou rumination ?",
+     "categories": [
+      "Régulation",
+      "Rumination"
+     ],
+     "items": [
+      {
+       "texte": "« qu'est-ce que je sens là, gorge, poitrine, mâchoire, ventre ? »",
+       "categorie": 0
+      },
+      {
+       "texte": "« et quand je vais revenir, je vais lui sortir le coup du mois dernier »",
+       "categorie": 1
+      },
+      {
+       "texte": "« inspire 4 temps, expire 6 temps, encore 10 fois »",
+       "categorie": 0
+      },
+      {
+       "texte": "« après tout ce que je fais, c'est quand même fort »",
+       "categorie": 1
+      },
+      {
+       "texte": "« je nomme 5 sons : la rue, le frigo, un oiseau, mes pas, le vent »",
+       "categorie": 0
+      },
+      {
+       "texte": "« objectivement, qui a commencé ? Reprenons depuis le début »",
+       "categorie": 1
+      }
+     ],
+     "feedback": "la régulation regarde le présent et le corps ; la rumination regarde la dispute et cherche un verdict."
+    },
+    {
+     "id": "GDC.3.S3.E3",
+     "type": "qcm",
+     "question": "Tu as demandé ta pause : retour dans 30 minutes, tu pars marcher. 4 pensées se présentent. Laquelle signale que ta pause vient de se transformer en dispute en solo ?",
+     "options": [
+      "« mes épaules sont encore dures, je continue à marcher »",
+      "« à mon retour, je commencerai par dire que je suis là »",
+      "« la prochaine fois je dirai : et en plus tu ne t'excuses jamais, ça fera mouche »",
+      "« tiens, 3 oiseaux sur ce fil, je souffle un coup »"
+     ],
+     "bonneReponse": 2,
+     "feedback": "préparer la réplique qui fera mouche, c'est la plaidoirie : la dispute continue. La pensée b, elle, prépare le retour sans munitions.",
+     "contexte": "Trajet du samedi. Un détour improvisé par «p» vous a mis très en retard, le ton est monté, et à l'arrivée tu as demandé ta pause."
+    },
+    {
+     "id": "GDC.3.S3.E4",
+     "type": "qcm",
+     "question": "À quoi sert le scan corporel hérité du niveau 1 pendant la pause ?",
+     "options": [
+      "à te distraire comme n'importe quelle activité",
+      "à mesurer la redescente : si gorge, poitrine, mâchoire et ventre ont molli, le retour est jouable",
+      "à vérifier que tu avais raison de partir",
+      "à remplacer l'heure de retour"
+     ],
+     "bonneReponse": 1,
+     "feedback": "à l'aller, le scan nommait l'alarme ; ici, il sert de jauge. Il ne remplace pas l'heure : il dit dans quel état tu la retrouves."
+    },
+    {
+     "id": "GDC.3.S3.E5",
+     "type": "auto_positionnement",
+     "question": "Fil rouge du niveau, donnée de mi-parcours. Construis ta traversée type : ton activité de régulation la plus réaliste, celle que tu feras vraiment ? (Note aussi à part ton costume de rumination favori : le procès qui accumule les preuves, la plaidoirie qui prépare les répliques, l'injustice qui ressasse « après tout ce que je fais », ou le zapping qui fait comme si de rien n'était.)",
+     "options": [
+      "Marcher ou bouger dehors",
+      "Une tâche des mains, ranger, cuisiner, bricoler",
+      "Musique ou respiration guidée, au calme",
+      "Autre chose à moi, déjà en tête"
+     ],
+     "feedbackCommun": "pas de bonne réponse : tes réponses sont enregistrées, elles rejoindront ta carte de protocole en session 5.",
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "GDC.3.F3",
+    "texte": "une pause passée à préparer sa réponse est une dispute en solo : si ta pensée a un adversaire, ce n'est pas une pause. La traversée occupe l'attention, marche, mains, musique, respiration, et se vérifie au scan du niveau 1. La redescente se mesure, elle ne se décrète pas."
+   },
+   "action": {
+    "declencheur": "la prochaine montée de tension, même légère et même hors couple ; à défaut, ce soir au calme.",
+    "action": "offre-toi 10 minutes de traversée d'entraînement : ton activité du volet A, scan avant, scan après. Compare les 4 points : tu viens de mesurer ta 1re redescente.",
+    "variante": "échangez vos activités qui redescendent le mieux, et ce qui ne marche pas pour chacun. Savoir à quoi ressemble la traversée de «p» t'évitera de la lire comme de la bouderie.",
+    "varianteBis": "écris ton costume de rumination du volet B, avec sa phrase type : le nommer, c'est déjà le voir venir.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, le 3e geste, celui qui compte double : revenir à l'heure dite, par la bonne porte."
+  },
+  {
+   "numero": 4,
+   "titre": "revenir, le geste qui compte double",
+   "rappels": [
+    {
+     "id": "GDC.3.S4.R1",
+     "type": "qcm",
+     "question": "Pendant la pause, préparer les répliques qui feront mouche au retour, c'est :",
+     "options": [
+      "une bonne utilisation du temps",
+      "la plaidoirie : la dispute qui continue en solo, mieux armée",
+      "de la régulation, puisque tu es hors de la pièce",
+      "obligatoire pour ne rien oublier"
+     ],
+     "bonneReponse": 1,
+     "feedback": "si ta pensée a un adversaire, ce n'est pas une pause, c'est un entraînement. Tu reviendrais à l'heure, mais avec des munitions en plus.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "GDC.3.S4.R2",
+     "type": "vrai_faux",
+     "affirmation": "Quitter la pièce suffit, le corps redescend tout seul dès que la dispute s'éloigne.",
+     "bonneReponse": false,
+     "feedback": "faux. La redescente demande du temps et une attention occupée ailleurs, et elle se mesure au scan. Changer de pièce sans changer de pensée, c'est déménager la dispute."
+    }
+   ],
+   "fiche": {
+    "titre": "revenir, le geste qui compte double",
+    "resume": "Voici le geste que personne ne travaille et qui décide pourtant de tout : le **retour**. Contre-intuition du jour : il compte plus que le départ, parce qu'il construit le **crédit** de toutes les pauses futures. Un billet honoré, et ta prochaine demande sera accueillie avec confiance ; un billet oublié, et la pause redevient suspecte de fuite pour longtemps. 3 règles tiennent le geste. La 1re : tu reviens à l'**heure dite**, exactement ; à l'heure, on reprend ou on **reprogramme**, mais on ne disparaît pas. La 2e : on ne rentre pas par la porte de sortie. Tu ne reprends pas la dispute là où elle hurlait : tu redémarres plus bas, à hauteur de **sujet**, par une 1re phrase qui reconnaît : « je suis là ; on la reprend, cette histoire ? » La 3e : si ça remonte, une 2e pause est permise ; une vraie discussion peut avoir besoin de plusieurs respirations, et ce n'est pas un échec. Et si ton scan est encore dur à l'heure convenue ? Tu reviens quand même : « je suis là comme promis, pas fini de redescendre ; on dit 21h30 ? » Billet honoré, discussion protégée.",
+    "contenu": "Pourquoi la re-entrée par le bas change-t-elle tout ? Parce que la mémoire de la dispute n'a pas fait de pause : si ta 1re phrase rejoue la dernière réplique d'avant l'arrêt, les 2 corps retrouvent l'échelle au barreau exact où ils l'avaient laissée. Repartir du sujet en version douce, c'est reprendre la discussion sans reprendre l'escalade. La grammaire est celle de la demande : l'état en « je », le lien, et le sujet posé calmement sur la table.\n\n2 situations ont leur mode d'emploi. Si «p» ne veut pas reprendre à l'heure convenue : tu n'imposes rien, tu reprogrammes, « d'accord, pas maintenant ; demain 19h ? » Une discussion reportée avec une nouvelle heure reste vivante ; sans date, elle rejoint les sujets enterrés. La règle du report : toujours une nouvelle heure, jamais un « plus tard » sans rendez-vous, jamais au-delà de 24 heures, où le report devient de l'évitement. Si c'est toi qui n'as plus envie de reprendre, parce que la pause a fait son travail et que le sujet paraît soudain tout petit : reviens quand même le dire en 1 phrase, « j'y ai repensé, on a flambé pour un détail, mais je voulais revenir comme promis ». Le sujet peut se refermer, le billet s'honore toujours : c'est lui qu'on rembourse, pas la dispute.\n\nDernier mot sur la régularité : le crédit du retour se construit par petites échéances tenues, chaque « on en parle ce soir » suivi d'effet, chaque « je te rappelle dans 10 minutes » honoré. Le retour de pause n'est que la version sous pression d'une fiabilité qui s'entraîne à froid."
+   },
+   "exercices": [
+    {
+     "id": "GDC.3.S4.E1",
+     "type": "qcm",
+     "question": "La pause a eu lieu. Retour à 20h30, comme annoncé. Quelle 1re phrase rentre par la bonne porte ?",
+     "options": [
+      "« donc, comme je disais, c'est toujours moi qui gère tout dans cette maison »",
+      "« je suis là, merci d'avoir attendu. On la reprend, cette histoire de véto ? »",
+      "tu reviens et tu attends que «p» parle en premier, c'est le minimum",
+      "« c'est bon, oublions ça »"
+     ],
+     "bonneReponse": 1,
+     "feedback": "la b reconnaît, puis repose le sujet en bas de l'échelle ; la a rentre par la porte de sortie, la c fait du retour une épreuve, la d enterre.",
+     "contexte": "Le sujet : le rendez-vous du vétérinaire oublié alors que le chien boite et que c'était convenu."
+    },
+    {
+     "id": "GDC.3.S4.E2",
+     "type": "vrai_faux",
+     "affirmation": "Si tu n'as pas fini de redescendre à l'heure convenue, tu peux laisser passer l'heure et revenir plus tard, quand tu seras vraiment ⟨calmée|calmé⟩.",
+     "bonneReponse": false,
+     "feedback": "faux. L'heure se tient même quand le calme n'est pas au rendez-vous : tu reviens et tu reprogrammes à découvert, « je suis là comme promis, pas fini de redescendre ; on se redonne 30 minutes ? » Billet honoré, crédit protégé ; l'heure qui file en silence le détruit."
+    },
+    {
+     "id": "GDC.3.S4.E3",
+     "type": "remise_en_ordre",
+     "consigne": "Remets dans l'ordre les 4 temps d'un retour réussi.",
+     "items": [
+      "reposer le sujet en version douce, en bas de l'échelle",
+      "revenir à l'heure convenue, exactement",
+      "reconnaître : je suis là, merci d'avoir attendu",
+      "si ça remonte, poser une 2e pause sans drame"
+     ],
+     "ordreCorrect": [
+      1,
+      2,
+      0,
+      3
+     ],
+     "feedback": "le dernier temps ne sert pas à chaque fois, mais le prévoir enlève la honte de s'en servir."
+    },
+    {
+     "id": "GDC.3.S4.E4",
+     "type": "qcm",
+     "question": "Pourquoi dit-on que le retour compte double ?",
+     "options": [
+      "parce qu'il faut parler 2 fois plus fort en revenant",
+      "parce qu'il clôt la pause du jour et finance le crédit de toutes les pauses futures",
+      "parce qu'il dure 2 fois plus longtemps que le départ",
+      "parce que c'est le seul geste du protocole"
+     ],
+     "bonneReponse": 1,
+     "feedback": "chaque billet honoré rend la prochaine demande plus facile à accorder, pour toi comme pour «p» : le retour fabrique la confiance des pauses suivantes."
+    },
+    {
+     "id": "GDC.3.S4.E5",
+     "type": "association",
+     "consigne": "Associe chaque situation de retour à sa bonne réponse.",
+     "gauche": [
+      "«p» répond « pas maintenant, je n'ai pas envie »",
+      "la discussion repart et le ton remonte en 2 répliques",
+      "le sujet te paraît soudain minuscule, presque réglé",
+      "ton scan est encore dur à l'heure convenue"
+     ],
+     "droite": [
+      "revenir quand même, le dire, et reprogrammer une heure précise",
+      "proposer une nouvelle heure précise, jamais un « plus tard » sans date",
+      "poser une 2e pause, avec un nouveau billet",
+      "revenir comme promis, le dire en 1 phrase, et refermer le sujet à 2"
+     ],
+     "paires": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       0
+      ]
+     ],
+     "feedback": "aucune de ces 4 situations n'est un échec : les 4 réponses honorent le billet, et c'est lui qui compte."
+    }
+   ],
+   "memo": {
+    "id": "GDC.3.F4",
+    "texte": "le retour compte double : il clôt la pause du jour et finance le crédit des suivantes. 3 règles : revenir à l'heure exacte, même pour reprogrammer ; rentrer par le bas, reconnaître puis reposer le sujet, jamais par la porte de sortie ; et si ça remonte, une 2e pause est permise. Un report a toujours une nouvelle heure, dans les 24 heures."
+   },
+   "action": {
+    "declencheur": "la prochaine fois où tu donnes à «p» un petit rendez-vous du quotidien, « on en parle ce soir », « je te rappelle dans 10 minutes ».",
+    "action": "honore-le à la minute, exprès. Tu muscles à froid le geste exact du retour de pause : la fiabilité.",
+    "variante": "raconte à «p» la règle du billet et demandez-vous ce qui rendrait un retour vraiment rassurant : la ponctualité, la 1re phrase, autre chose.",
+    "varianteBis": "écris ta 1re phrase de retour type, sur le modèle reconnaître puis reposer le sujet, avec tes mots. Elle rejoindra ta carte demain.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, dernière pièce : les 3 contrefaçons de la pause, et l'assemblage de ton protocole sur 1 carte."
+  },
+  {
+   "numero": 5,
+   "titre": "ton protocole et ses contrefaçons",
+   "rappels": [
+    {
+     "id": "GDC.3.S5.R1",
+     "type": "qcm",
+     "question": "Au-delà de clore la pause du jour, un billet de retour honoré sert à quoi ?",
+     "options": [
+      "à rien de plus, la pause est finie",
+      "à financer le crédit des pauses suivantes : la prochaine demande sera accueillie avec confiance",
+      "à prouver que tu avais raison de partir",
+      "à clore le sujet sans en reparler"
+     ],
+     "bonneReponse": 1,
+     "feedback": "le retour compte double : il clôt aujourd'hui et met les pauses de demain en crédit.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "GDC.3.S5.R2",
+     "type": "qcm",
+     "question": "Parmi ces 4 demandes, laquelle laisse la discussion en état de reprendre ?",
+     "options": [
+      "« j'arrête, c'est invivable de parler avec toi »",
+      "« fais donc une pause, ça te calmera »",
+      "« je sature, je tiens à cette discussion, on reprend à 21h »",
+      "« très bien, comme tu veux », suivi du silence"
+     ],
+     "bonneReponse": 2,
+     "feedback": "l'état en « je », le lien, le billet : les 3 pièces. La a vise, la b prescrit la pause à l'autre, la d enterre."
+    }
+   ],
+   "fiche": {
+    "titre": "ton protocole et ses contrefaçons",
+    "resume": "Dernier apprentissage du niveau, et il était semé depuis le niveau 1 : tout outil peut être détourné. La pause a 3 **contrefaçons**, qui portent son nom et font l'inverse de son travail. La **pause-punition** : le silence infligé pour faire payer, sans billet de retour, dont la fin dépend de la reddition de l'autre. La **pause-cachette** : des pauses en série qui ne débouchent jamais sur la conversation, la pente éviter qui a trouvé un vocabulaire respectable. La **pause-expulsion** : « va te calmer », la pause prescrite à l'autre, qui n'est pas un arrêt mais un jugement. Ce qui sépare la vraie pause de ses 3 contrefaçons tient en 2 détails : l'**annonce** (un état en « je », un billet) et le **retour** (tenu, à l'heure, par le bas). Vérifie-les, et tu ne confondras plus un soin avec une arme, chez toi comme en face. Reste à assembler : ton **protocole** tient sur 1 carte. Signal ou phrase, version courte, traversée, scan, 1re phrase de retour. 5 lignes, et la sortie de secours est installée.",
+    "contenu": "Un mot d'équité : tu reconnaîtras les contrefaçons des 2 côtés, et le réflexe utile est le même qu'avec les accélérateurs, commencer par les tiennes. Pente éviter : la cachette te tend les bras. Réflexe te taire : la punition s'installe sans qu'on la choisisse. Réflexe attaquer : l'expulsion sort toute seule. Ta carte du niveau 1 te dit laquelle surveiller. Et si tu crois reconnaître une contrefaçon chez «p», règle hypothèse contre verdict : « j'ai l'impression que cette pause n'a pas de retour prévu, on se donne une heure ? » ouvre une porte ; « tu me punis, avoue » en ferme 2.\n\nUne précision pour la suite : si la même dispute réclame des pauses en série alors que chaque billet est honoré, ce n'est ni l'outil qui échoue ni la cachette qui s'installe. C'est souvent le signe d'une autre catégorie de problèmes, ceux qui ne se règlent pas en une conversation, et la dimension leur consacrera un niveau entier. Des retours tenus qui ne suffisent pas, c'est une information, pas une défaite.\n\nEnfin, la carte. Écris-la vraiment, papier ou téléphone : en pleine montée, on ne se souvient pas d'un niveau entier, on se souvient d'1 carte. C'est la 1re pièce d'un document plus grand que la dimension t'aidera à construire tout au bout, le protocole complet de votre couple ; celui-ci commence par ta sortie de secours à toi.\n\nPromesse pour le niveau 4 : au niveau 4, tu passeras du ralenti au direct : les 4 cavaliers, que tu sais déjà repérer, trouveront leurs antidotes en pleine montée, et ta dispute témoin recevra ses 1res répliques de rechange."
+   },
+   "exercices": [
+    {
+     "id": "GDC.3.S5.E1",
+     "type": "tri",
+     "consigne": "Classe ces 6 comportements : vraie pause, ou contrefaçon ?",
+     "categories": [
+      "Vraie pause",
+      "Contrefaçon"
+     ],
+     "items": [
+      {
+       "texte": "« je sature, retour à 21h », et le retour a lieu à 21h",
+       "categorie": 0
+      },
+      {
+       "texte": "3 jours de silence, fin du silence quand l'autre s'excuse",
+       "categorie": 1
+      },
+      {
+       "texte": "« pause », dit avec le signal convenu, puis marche et retour à l'heure",
+       "categorie": 0
+      },
+      {
+       "texte": "« on en reparle plus tard », pour la 5e fois, sans jamais de plus tard",
+       "categorie": 1
+      },
+      {
+       "texte": "« va prendre l'air, tu es insupportable là »",
+       "categorie": 1
+      },
+      {
+       "texte": "« pas fini de redescendre, on dit 21h30 ? », dit à l'heure promise",
+       "categorie": 0
+      }
+     ],
+     "feedback": "les 3 vraies partagent les 2 détails : une annonce en « je » et un retour tenu ou reprogrammé à découvert."
+    },
+    {
+     "id": "GDC.3.S5.E2",
+     "type": "association",
+     "consigne": "Associe chaque contrefaçon à sa signature.",
+     "gauche": [
+      "la pause-punition",
+      "la pause-cachette",
+      "la pause-expulsion",
+      "la vraie pause"
+     ],
+     "droite": [
+      "prescrite à l'autre : ce n'est pas un arrêt, c'est un jugement",
+      "sans billet de retour, elle se termine quand l'autre cède",
+      "annoncée en « je », retour tenu à l'heure",
+      "en série, elle promet une conversation qui n'arrive jamais"
+     ],
+     "paires": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     "feedback": "les signatures se lisent aux 2 mêmes détails : qui annonce quoi, et ce que devient le retour."
+    },
+    {
+     "id": "GDC.3.S5.E3",
+     "type": "qcm",
+     "question": "Ça monte, la bascule arrive. Laquelle est la vraie pause ?",
+     "options": [
+      "« très bien, vas-y sans moi », et tu quittes la pièce pour la soirée",
+      "« je sature et je tiens à cette discussion : on la reprend à 21h, après avoir mangé »",
+      "« tu devrais aller réfléchir à ce que tu viens de faire »",
+      "« on verra ça plus tard », comme la semaine dernière, comme le mois dernier"
+     ],
+     "bonneReponse": 1,
+     "feedback": "la a est une punition qui commence, la c une expulsion, la d la cachette qui dure. La b annonce en « je » et pose le billet : les 2 détails y sont.",
+     "contexte": "Tu découvres que «p» a accepté pour vous 2 un dîner samedi chez des collègues, sans te consulter, alors que ce samedi était réservé."
+    },
+    {
+     "id": "GDC.3.S5.E4",
+     "type": "qcm",
+     "question": "« va te calmer » ressemble à une demande de pause. Pourquoi n'en est-ce pas une ?",
+     "options": [
+      "parce que la phrase est trop courte",
+      "parce que la pause se prescrit à soi-même : envoyée sur l'autre, elle devient un verdict sur son état, pas un arrêt du tien",
+      "parce qu'il manque le mot pause",
+      "parce qu'une pause doit toujours durer longtemps"
+     ],
+     "bonneReponse": 1,
+     "feedback": "la direction du geste fait tout : « je sature » parle de toi et t'engage ; « va te calmer » juge l'autre et n'engage personne. Même besoin de calme, message opposé."
+    },
+    {
+     "id": "GDC.3.S5.E5",
+     "type": "auto_positionnement",
+     "kicker": "Verdict du fil rouge",
+     "rappelStockage": {
+      "exerciceId": "GDC.3.S1.E5",
+      "etiquette": "Ta réserve du jour 1",
+      "repli": "Repense à la réserve principale que tu avais nommée le 1er jour face à l'idée de demander une pause."
+     },
+     "question": "Assemble ta carte à partir de tes réponses de la semaine. Ta carte est-elle complète ? Vérifie les 5 lignes : signal ou phrase, version courte, traversée, scan, 1re phrase de retour. (Puis, face à ta réserve du jour 1, où en es-tu pour la 1re vraie tentative ?)",
+     "options": [
+      "Complète, les 5 lignes sont prêtes",
+      "Presque, il manque 1 ligne que je complète ce soir",
+      "L'ossature est là, les mots exacts restent à poser"
+     ],
+     "feedbackCommun": "les 3 issues se valent : carte complète, carte en chantier ou réserve lucide préparent la même chose, la 1re tentative. Que la réserve ait fondu, qu'elle soit encore là avec de quoi lui répondre, ou qu'elle reste entière (tu tenteras quand même, en commençant petit), tes réponses sont enregistrées pour le début du niveau 4.",
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "GDC.3.F5",
+    "texte": "3 contrefaçons portent le nom de la pause : la punition (sans billet, elle finit quand l'autre cède), la cachette (des pauses en série, jamais de conversation), l'expulsion (« va te calmer », un jugement, pas un arrêt). 2 détails les démasquent toutes : l'annonce en « je » et le retour tenu. Ta carte tient en 5 lignes : signal, version courte, traversée, scan, 1re phrase de retour."
+   },
+   "action": {
+    "declencheur": "la prochaine vraie montée avec «p», quand tu verras la bascule ou sentiras la marée ; d'ici là, ce soir, pour écrire la carte.",
+    "action": "écris ta carte en 5 lignes, puis, à la prochaine occasion réelle, tente la pause complète : demander avec ta phrase, traverser avec ton activité, revenir à l'heure par le bas. Pose ton pari, vérifié au début du niveau 4 : la pause complète aboutira, demande faite et retour tenu ; un des 3 gestes ratera en route ; ou l'occasion ne se présentera pas cette fois. Les 3 issues nourriront la suite, aucune n'est un échec.",
+    "variante": "présente ta carte à «p» à froid, comme une info, pas un contrat : « voilà comment je compte m'y prendre la prochaine fois que je sature ». Annoncée à l'avance, la pause ne surprendra personne.",
+    "varianteBis": "glisse ta carte là où tu la retrouveras en 5 secondes, fond d'écran, portefeuille, porte du frigo.",
+    "varianteBisLabel": "Variante solo",
+    "saisie": {
+     "id": "GDC.3.S5.PRED",
+     "etiquette": "Ton pari pour le niveau 4",
+     "placeholder": "La pause complète aboutira / un des 3 gestes ratera en route / pas d'occasion cette fois"
+    }
+   }
+  }
+ ],
+ "quiz": {
+  "seuil": 7,
+  "questions": [
+   {
+    "id": "GDC.3.Q1",
+    "type": "qcm",
+    "question": "Qu'est-ce qui transforme une sortie de dispute en pause plutôt qu'en fuite ?",
+    "options": [
+     "la sincérité du besoin de souffler",
+     "le billet de retour : une heure de reprise annoncée",
+     "la durée de l'absence",
+     "le fait de fermer la porte doucement"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.3.Q2",
+    "type": "vrai_faux",
+    "affirmation": "Le meilleur moment pour demander la pause, c'est dès le moment de bascule, pas quand la submersion est là.",
+    "bonneReponse": true
+   },
+   {
+    "id": "GDC.3.Q3",
+    "type": "qcm",
+    "question": "« là, je n'en peux plus, je sors. » Quelle pièce manque à cette demande pour qu'elle protège la discussion ?",
+    "options": [
+     "une accusation claire, pour que l'autre comprenne",
+     "le billet de retour, et un mot pour le lien",
+     "un ton plus ferme",
+     "rien, elle est complète"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.3.Q4",
+    "type": "qcm",
+    "question": "Pendant la pause, tu affûtes les arguments que tu serviras au retour. C'est :",
+    "options": [
+     "de la préparation responsable",
+     "la plaidoirie : la dispute qui continue en solo, et un corps qui reste en alerte",
+     "de la régulation, puisque tu es hors de la pièce",
+     "le protocole qui fonctionne"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.3.Q5",
+    "type": "vrai_faux",
+    "affirmation": "Changer de pièce suffit : une fois la dispute hors de vue, le corps redescend tout seul.",
+    "bonneReponse": false
+   },
+   {
+    "id": "GDC.3.Q6",
+    "type": "qcm",
+    "question": "À l'heure convenue, tu n'as pas fini de redescendre. Le protocole dit :",
+    "options": [
+     "laisser filer l'heure, le calme passe avant tout",
+     "revenir quand même, le dire, et reprogrammer une heure précise",
+     "envoyer un message d'excuse et attendre demain",
+     "revenir et reprendre la dispute où elle s'était arrêtée"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.3.Q7",
+    "type": "qcm",
+    "question": "La 1re phrase d'un bon retour ressemble à :",
+    "options": [
+     "« donc, je disais que tu exagères »",
+     "« je suis là, merci d'avoir attendu ; on la reprend, cette discussion ? »",
+     "rien : revenir suffit, l'autre n'a qu'à commencer",
+     "« c'est bon, on oublie tout »"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.3.Q8",
+    "type": "qcm",
+    "question": "3 jours de silence, aucun retour prévu, et ça se terminera quand l'autre présentera des excuses. C'est :",
+    "options": [
+     "une pause un peu longue",
+     "la pause-punition : sans billet, sa fin dépend de la reddition de l'autre",
+     "la preuve d'un grand calme",
+     "la pause-cachette"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.3.Q9",
+    "type": "qcm",
+    "question": "Le moment de bascule d'une dispute se joue en général :",
+    "options": [
+     "au sommet, dans les éclats",
+     "tout en bas du film, dans les 1res répliques de la montée",
+     "après la submersion",
+     "au moment de l'après"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.3.Q10",
+    "type": "qcm",
+    "question": "Dans les 10 premières secondes d'une friction, qu'est-ce qui arrive en premier ?",
+    "options": [
+     "la pensée claire, qui analyse la situation",
+     "la vague du corps, avant toute pensée claire",
+     "le choix délibéré d'un réflexe",
+     "rien, tout arrive en même temps"
+    ],
+    "bonneReponse": 1
+   }
+  ],
+  "messageValidation": "niveau 3 validé, et avec lui la phase d'observation de la dimension. Tu sais t'arrêter sans fuir : demander dès la bascule avec ta phrase en 3 pièces, traverser sans adversaire, revenir à l'heure par le bas, démasquer les 3 contrefaçons à leurs 2 détails. Ta carte tient dans une poche : te voilà ⟨équipée|équipé⟩, et ta dispute témoin a une sortie de secours. Au niveau 4, tu passeras du ralenti au direct : les 4 cavaliers, que tu sais déjà repérer, trouveront leurs antidotes en pleine montée, et ta dispute témoin recevra ses 1res répliques de rechange.",
+  "messageEchec": "pas encore, et c'est une information utile plutôt qu'un problème : un protocole s'installe en plusieurs passages, comme tout geste nouveau. Relis les fiches des sessions 2, 3 et 4, laisse reposer 1 journée, puis retente le quiz. Tu seras vite ⟨prête|prêt⟩ à valider, et cet outil te suivra dans tous les niveaux qui viennent."
+ },
+ "sources": [
+  "Gottman, J. et Levenson, R. : le time-out structuré, la submersion physiologique qui le justifie et le temps de récupération réel, travaux sur la physiologie du conflit de couple.",
+  "Markman, H., Stanley, S. et Blumberg, S. : la pause avec signal convenu, engagement de retour et règle de reprise, programmes de prévention des conflits (PREP).",
+  "Gottman, J. : le démarrage en douceur (formuler en termes d'état plutôt que d'accusation), en rappel de la dimension Communication et écoute.",
+  "Nolen-Hoeksema, S. : les repères sur la rumination.",
+  "Gollwitzer, P. : les intentions d'implémentation, arrière-plan du format des actions du jour."
+ ],
+ "special": null
+}
