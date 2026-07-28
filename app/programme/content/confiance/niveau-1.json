@@ -1,0 +1,862 @@
+{
+ "id": "CFS.1",
+ "dimension": "confiance",
+ "niveau": 1,
+ "titre": "de quoi est faite la confiance",
+ "phase": "comprendre",
+ "sessions": [
+  {
+   "numero": 1,
+   "titre": "le mot qui écrase",
+   "rappelsTitre": "Depuis Gestion des conflits",
+   "rappels": [
+    {
+     "id": "CFS.1.S1.R1",
+     "type": "qcm",
+     "question": "Une charte de dispute co-écrite sert d'abord à :",
+     "options": [
+      "prouver qui avait raison la dernière fois",
+      "servir de référence commune qu'on invoque doucement quand ça chauffe",
+      "interdire les désaccords"
+     ],
+     "bonneReponse": 1,
+     "feedback": "une charte ne gagne pas les disputes, elle les encadre. Tu viens de réviser l'esprit du document qui reviendra plusieurs fois dans cette dimension.",
+     "contexte": "Si tu arrives de Gestion des conflits, ces 3 questions réveillent tes acquis. Sinon, bienvenue : chacune t'offre l'essentiel en 1 phrase."
+    },
+    {
+     "id": "CFS.1.S1.R2",
+     "type": "qcm",
+     "question": "Les lignes rouges d'un couple, c'est :",
+     "options": [
+      "les sujets qu'on s'interdit d'aborder pour éviter tout conflit",
+      "ce qu'on s'engage à ne jamais se dire ni se faire, posé à l'avance",
+      "une punition prévue en cas de dispute"
+     ],
+     "bonneReponse": 1,
+     "feedback": "posées à l'avance, les lignes rouges fabriquent de la sécurité, parce que chacun sait ce qui n'arrivera pas. Garde cette idée au chaud, elle sert dès la session 2.",
+     "contexte": "Depuis Gestion des conflits."
+    },
+    {
+     "id": "CFS.1.S1.R3",
+     "type": "qcm",
+     "question": "Au bout du chemin, une dispute bien menée devient surtout :",
+     "options": [
+      "une victoire à remporter",
+      "une information sur ce qui compte pour chacun",
+      "un souvenir à effacer au plus vite"
+     ],
+     "bonneReponse": 1,
+     "feedback": "quand la dispute cesse d'être un danger, elle se met à parler. La confiance, elle, décide du volume auquel on ose parler. C'est ici que cette dimension commence.",
+     "contexte": "Depuis Gestion des conflits."
+    },
+    {
+     "id": "CFS.1.S1.P1",
+     "type": "auto_positionnement",
+     "kicker": "Vérification de ta prédiction",
+     "rappelStockage": {
+      "exerciceId": "GDC.10.S5.PRED",
+      "etiquette": "Ton dernier pari de Gestion des conflits (la charte)",
+      "repli": "Si tu arrives d'une autre dimension ou débutes le programme ici : bienvenue, il n'y a pas de pari à vérifier. Prends-toi simplement en photo à l'entrée."
+     },
+     "question": "Si tu as terminé Gestion des conflits, un pari restait ouvert : la version 1 de votre charte de dispute. Où en est-elle aujourd'hui ? (Si tu arrives d'ailleurs ou commences ici : bienvenue. En 1 mot, à quoi ressemble ta confiance dans votre couple en ce moment ? Garde ce mot, tu le retrouveras plus loin.)",
+     "options": [
+      "Écrite à 2, co-signée",
+      "Version solo prête",
+      "En cours, ou pas encore"
+     ],
+     "feedbacksParOption": [
+      "magnifique. Vous avez co-signé une référence, et une charte est aussi un acte de confiance : elle promet un cadre, et cette dimension t'apprend de quoi cette promesse est faite.",
+      "pleinement valable. Une charte solo est une boussole personnelle, et tout ce niveau se pratique aussi en solo, sans rien exiger de personne.",
+      "très bien aussi. Le pari reste ouvert, rien n'est en retard. Ce que tu apprends ici va nourrir la charte quand son heure viendra."
+     ],
+     "stocke": true
+    }
+   ],
+   "fiche": {
+    "titre": "la confiance n'est pas un bloc",
+    "resume": "Le mot **confiance** est trop gros pour être utile. Dit en bloc, il accuse ou il aveugle, mais il ne montre jamais où agir. La bonne nouvelle : la confiance se démonte. Elle tient sur **7 briques**, toutes observables dans des gestes. **Les limites** : dire ses lignes et respecter celles de l'autre. **La fiabilité** : faire ce qu'on dit, surtout sur les petites choses. **La responsabilité** : reconnaître ses ratés sans se justifier. **Le coffre-fort** : ce qui se confie reste. **L'intégrité** : choisir ce qui est juste plutôt que ce qui est confortable, même sans témoin. **Le non-jugement** : pouvoir déposer une galère sans recevoir un procès. **La générosité d'interprétation** : choisir l'histoire la plus généreuse compatible avec les faits quand une information manque. La **précision** change tout : je ne lui fais pas confiance devient la brique du coffre-fort a bougé mardi. Un chantier remplace une accusation.",
+    "contenu": "Cette grille circule dans le monde anglophone sous l'acronyme BRAVING. Ici, on la garde en français, brique par brique, parce que chaque mot doit pouvoir se dire à voix haute dans ta cuisine. Remarque ce que les 7 briques ont en commun : aucune ne demande de lire dans les pensées. Chacune se voit dans des comportements, les tiens comme ceux de «p», ce qui veut dire que chacune peut se travailler. C'est la différence entre la confiance-serment (jurée une fois, trahie pour toujours) et la confiance-jugement, qui se met à jour avec les faits, dans les 2 sens. La suite de la dimension suit ce mur : la fiabilité a son niveau entier (niveau 3), le non-jugement s'incarne dans la vulnérabilité (niveau 4), le coffre-fort rencontre la vie privée (niveau 7), et quand une brique se fissure, les niveaux 8 et 9 t'apprennent à la réparer. Tu n'auras pas à deviner : chaque brique aura son heure."
+   },
+   "exercices": [
+    {
+     "id": "CFS.1.S1.E1",
+     "type": "qcm",
+     "question": "Pourquoi le mot confiance, employé seul, aide-t-il si mal ?",
+     "options": [
+      "parce que la confiance n'existe pas vraiment",
+      "parce qu'il mélange 7 réalités différentes en 1 seul jugement",
+      "parce qu'il ne concerne que les grandes trahisons"
+     ],
+     "bonneReponse": 1,
+     "feedback": "un mot-valise produit des verdicts, jamais des chantiers. En le démontant, tu récupères le pouvoir d'agir brique par brique."
+    },
+    {
+     "id": "CFS.1.S1.E2",
+     "type": "vrai_faux",
+     "affirmation": "La phrase je ne lui fais pas confiance décrit rarement la réalité : le plus souvent, 1 ou 2 briques se fissurent pendant que les autres tiennent.",
+     "bonneReponse": true,
+     "feedback": "vrai, et c'est une excellente nouvelle. Tu n'as presque jamais tout à reconstruire, seulement 1 brique à regarder de près. La précision est déjà la moitié du travail."
+    },
+    {
+     "id": "CFS.1.S1.E3",
+     "type": "association",
+     "consigne": "Associe chaque brique à sa définition en 1 phrase.",
+     "gauche": [
+      "les limites",
+      "le coffre-fort",
+      "l'intégrité",
+      "la générosité d'interprétation"
+     ],
+     "droite": [
+      "choisir juste plutôt que confortable, même sans témoin",
+      "retenir l'histoire la plus généreuse compatible avec les faits",
+      "dire ses lignes et respecter celles de l'autre",
+      "ce qui se confie reste"
+     ],
+     "paires": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "feedback": "4 briques déjà nettes. Tu remarqueras qu'aucune ne parle d'intention cachée : toutes se voient dans des gestes, donc toutes se travaillent."
+    },
+    {
+     "id": "CFS.1.S1.E4",
+     "type": "qcm",
+     "question": "Quelles briques cette scène teste-t-elle d'abord chez toi ?",
+     "options": [
+      "la fiabilité seulement",
+      "la fiabilité et la générosité d'interprétation",
+      "le coffre-fort"
+     ],
+     "bonneReponse": 1,
+     "feedback": "la parole donnée bouge, donc la fiabilité entre en scène. Mais prévenir aussitôt et reproposer, c'est de la fiabilité qui se répare en direct. Ce qui reste à jouer, c'est ton choix d'histoire : empêchement ou désintérêt ? Voilà 2 briques nommées là où hier tu n'aurais vu qu'un vague c'est toujours pareil.",
+     "contexte": "Vous aviez prévu une soirée à 2. À 18 h, «p» annule pour dépanner un ami dont la voiture vient de lâcher, et te prévient aussitôt, avec une proposition pour demain."
+    },
+    {
+     "id": "CFS.1.S1.E5",
+     "type": "auto_positionnement",
+     "question": "Première photo du fil rouge. Sans trop réfléchir : aujourd'hui, quelle brique te semble la plus solide entre vous ?",
+     "options": [
+      "Les limites",
+      "La fiabilité",
+      "La responsabilité",
+      "Le coffre-fort",
+      "L'intégrité",
+      "Le non-jugement",
+      "La générosité d'interprétation"
+     ],
+     "feedbacksParOption": [
+      "les limites : vous savez où sont vos lignes, c'est un cadre précieux et rare.",
+      "la fiabilité : la parole tenue au quotidien, le ciment le plus discret qui existe.",
+      "la responsabilité : les ratés se reconnaissent chez vous, c'est un luxe relationnel.",
+      "le coffre-fort : ce qui se dit reste, et ça s'entend dans ce que vous osez vous dire.",
+      "l'intégrité : la cohérence sans témoin, la brique qu'on ne peut pas simuler longtemps.",
+      "le non-jugement : déposer sans procès, la porte d'entrée de toutes les autres briques.",
+      "la générosité d'interprétation : tu offres l'hypothèse haute, et elle se respire au quotidien."
+     ],
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "CFS.1.F1",
+    "texte": "la confiance n'est pas un bloc, c'est un mur de 7 briques qui se regardent une par une. Quand le mot t'écrase, remplace-le par le nom d'une brique : tu passes de l'accusation au chantier."
+   },
+   "action": {
+    "declencheur": "quand la pensée je peux ou je ne peux pas lui faire confiance traverse ta journée, à propos de n'importe qui.",
+    "action": "je m'arrête 10 secondes et je nomme la brique exacte dont il s'agit, à voix basse ou dans ma tête.",
+    "variante": "ce soir, dis à «p» en 1 phrase la brique que tu trouves la plus solide entre vous, sans rien demander en retour.",
+    "varianteBis": "note la brique dans tes notes, avec la situation qui l'a réveillée.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, on pose les 3 briques du geste : les limites, la fiabilité, la responsabilité."
+  },
+  {
+   "numero": 2,
+   "titre": "les briques du geste",
+   "rappels": [
+    {
+     "id": "CFS.1.S2.R1",
+     "type": "qcm",
+     "question": "Hier, tu as démonté le mot confiance. En combien de briques ?",
+     "options": [
+      "3",
+      "7",
+      "12"
+     ],
+     "bonneReponse": 1,
+     "feedback": "7 briques, toutes observables dans des gestes. Aujourd'hui, on en pose 3 de près.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "CFS.1.S2.R2",
+     "type": "vrai_faux",
+     "affirmation": "Dire je lui fais confiance ou je ne lui fais pas confiance en bloc est un réflexe précis et utile.",
+     "bonneReponse": false,
+     "feedback": "faux. Le bloc accuse ou aveugle. La précision, brique par brique, ouvre un chantier. C'est le réflexe que tu entraînes toute la semaine."
+    }
+   ],
+   "fiche": {
+    "titre": "les limites, la fiabilité, la responsabilité",
+    "resume": "Les 3 premières briques se posent avec les mains. **Les limites** d'abord : une limite est une phrase qui parle de toi et de la suite, j'ai besoin qu'on ne se parle pas sur ce ton, pas un jugement sur le passé. Beaucoup n'osent pas en poser, par peur d'éloigner. C'est l'inverse : une **limite dite est une carte offerte**. Sans elle, l'autre avance à l'aveugle et te blesse sans le savoir. **La fiabilité** ensuite : faire ce qu'on dit, dire ce qu'on fait, surtout sur les **petites choses**. Le rappel promis, le pain acheté, l'heure annoncée. Elle mérite un niveau entier, le niveau 3 lui est consacré. **La responsabilité** enfin : quand tu rates, la phrase qui répare commence par **j'ai**, jamais par oui mais. Reconnaître sans se justifier ni s'effondrer. La grammaire complète de la réparation t'attend au niveau 8 ; ici, tu apprends à repérer la brique quand elle joue.",
+    "contenu": "Pourquoi les limites font-elles si peur ? Parce qu'on les confond avec des murs. Un mur sépare, une limite oriente : elle dit voilà comment m'aimer sans me blesser. Les couples qui n'en posent pas ne vivent pas sans limites, ils vivent avec des limites invisibles, découvertes au moment où elles explosent. Les dire à froid, c'est choisir le moment où tout le monde peut entendre. Un mot sérieux pour finir : une limite que tu répètes et qu'on piétine, ou un climat où tu n'oses plus en poser, ce n'est plus un chantier de couple. Le 3919, anonyme et gratuit, existe pour en parler, et le 17 en cas d'urgence. Poser des limites suppose un terrain où elles ont le droit d'exister."
+   },
+   "exercices": [
+    {
+     "id": "CFS.1.S2.E1",
+     "type": "tri",
+     "consigne": "Classe chaque phrase : limite posée, ou reproche déguisé ?",
+     "categories": [
+      "Limite posée",
+      "Reproche déguisé"
+     ],
+     "items": [
+      {
+       "texte": "j'ai besoin qu'on ne regarde pas mon téléphone sans me demander",
+       "categorie": 0
+      },
+      {
+       "texte": "tu fouilles toujours dans mes affaires",
+       "categorie": 1
+      },
+      {
+       "texte": "j'ai besoin de 20 minutes de calme en rentrant du travail",
+       "categorie": 0
+      },
+      {
+       "texte": "avec toi, impossible de souffler",
+       "categorie": 1
+      },
+      {
+       "texte": "je ne veux pas qu'on se moque de moi devant tes amis",
+       "categorie": 0
+      },
+      {
+       "texte": "tu adores m'humilier en public",
+       "categorie": 1
+      }
+     ],
+     "feedback": "la limite parle de toi et de la suite, le reproche juge l'autre et le passé. Même besoin, 2 destins opposés : l'un ouvre une carte, l'autre ouvre un procès."
+    },
+    {
+     "id": "CFS.1.S2.E2",
+     "type": "qcm",
+     "question": "Tu as posé au niveau 9 des lignes rouges : ce qu'on ne se dit pas et ne se fait pas, décidé à l'avance. Poser ces lignes produit surtout :",
+     "options": [
+      "de la censure entre vous",
+      "de la prévisibilité, donc de la sécurité",
+      "de l'ennui"
+     ],
+     "bonneReponse": 1,
+     "feedback": "savoir ce qui n'arrivera jamais libère une énergie folle. Les lignes rouges, c'était déjà la brique des limites en action : tu construisais cette dimension sans le savoir.",
+     "contexte": "Pont avec Gestion des conflits, niveau 9 (aucun prérequis)."
+    },
+    {
+     "id": "CFS.1.S2.E3",
+     "type": "qcm",
+     "question": "Tu entends : j'ai complètement oublié, pardon. Je passe demain à la première heure, c'est noté sur mon téléphone. Quelle brique vient de jouer en ta faveur malgré le raté ?",
+     "options": [
+      "l'intégrité",
+      "la responsabilité : le raté est reconnu sans excuse-parapluie",
+      "aucune, un raté annule tout"
+     ],
+     "bonneReponse": 1,
+     "feedback": "la fiabilité a trébuché, la responsabilité a rattrapé. Un oubli assumé avec un plan concret nourrit souvent plus la confiance qu'un sans-faute défendu bec et ongles. Tu viens de voir 2 briques danser ensemble.",
+     "contexte": "«p» avait promis de récupérer ton colis avant la fermeture du point relais, et rentre les mains vides."
+    },
+    {
+     "id": "CFS.1.S2.E4",
+     "type": "vrai_faux",
+     "affirmation": "Reconnaître ses ratés inspire souvent plus confiance que ne jamais se tromper.",
+     "bonneReponse": true,
+     "feedback": "vrai. Le sans-faute est invérifiable, la responsabilité se voit. Quelqu'un qui sait dire j'ai raté te renseigne sur ce qui se passera au prochain raté, et c'est exactement ce que la confiance cherche à savoir."
+    },
+    {
+     "id": "CFS.1.S2.E5",
+     "type": "qcm_multi",
+     "question": "Coche tout ce qui caractérise une limite bien posée.",
+     "options": [
+      "elle parle de toi et de ce dont tu as besoin",
+      "elle vise à punir l'autre",
+      "elle se dit à froid, avant que ça déborde",
+      "elle s'applique aussi à toi",
+      "elle change selon ton humeur du jour"
+     ],
+     "bonnesReponses": [
+      0,
+      2,
+      3
+     ],
+     "feedback": "une limite stable et réciproque devient un repère. Une limite-punition ou une limite-girouette devient un piège. La différence se joue dans la constance, pas dans la sévérité."
+    }
+   ],
+   "memo": {
+    "id": "CFS.1.F2",
+    "texte": "une limite dite est une carte offerte, et la phrase qui répare un raté commence par j'ai, jamais par oui mais. Les briques du geste se posent à froid, dans les petites choses."
+   },
+   "action": {
+    "declencheur": "quand une demande ou une situation me pèse aujourd'hui, chez nous, au travail ou en famille.",
+    "action": "je pose 1 limite en 1 phrase qui commence par j'ai besoin, calmement, sans procès.",
+    "variante": "repère 1 limite déjà posée par «p» et respecte-la de façon visible aujourd'hui, sans commentaire.",
+    "varianteBis": "écris la limite dans tes notes, même si tu ne la dis pas encore. La formuler, c'est déjà la poser à moitié.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, les briques de la parole : ce qui se confie, et ce qu'on choisit quand personne ne regarde."
+  },
+  {
+   "numero": 3,
+   "titre": "les briques de la parole",
+   "rappels": [
+    {
+     "id": "CFS.1.S3.R1",
+     "type": "qcm",
+     "question": "Une limite bien posée est avant tout :",
+     "options": [
+      "un jugement sur le passé de l'autre",
+      "une carte offerte, qui parle de toi et de la suite",
+      "un ultimatum"
+     ],
+     "bonneReponse": 1,
+     "feedback": "elle oriente au lieu de séparer. Et elle se dit à froid, au moment où tout le monde peut entendre.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "CFS.1.S3.R2",
+     "type": "vrai_faux",
+     "affirmation": "La phrase qui répare un raté commence par oui mais.",
+     "bonneReponse": false,
+     "feedback": "faux. Elle commence par j'ai. Le oui mais transforme une réparation en plaidoirie, et la brique de la responsabilité s'éteint."
+    }
+   ],
+   "fiche": {
+    "titre": "le coffre-fort et l'intégrité",
+    "resume": "**Le coffre-fort** : ce qui se confie reste. Il a 2 portes, et on oublie souvent la seconde. La première protège les **confidences de «p»** : ce qui t'est confié ne circule pas, ni en famille, ni entre amis, ni surtout en pleine dispute. La seconde porte concerne les **secrets des autres** : la façon dont tu traites les confidences de tes amis devant «p», et la façon dont chacun raconte celles des tiers, annonce le sort des vôtres. Un coffre-fort, ça se voit de l'extérieur. **L'intégrité** : choisir ce qui est **juste** plutôt que ce qui est confortable, même **sans témoin**. Elle ne se joue presque jamais dans les grands dilemmes, mais dans les petits arrangements : la monnaie rendue en trop qu'on signale, la promesse faite à un tiers tenue alors que personne ne vérifiera, la version des faits qu'on n'arrange pas pour briller. L'intégrité n'est pas la perfection : c'est l'**alignement** entre ce que tu affiches et ce que tu fais quand ça coûte.",
+    "contenu": "Le coffre-fort a ses nuances. Garder une confidence n'interdit pas de demander de l'aide : si ce qu'on t'a confié te dépasse, ou t'inquiète pour la sécurité de quelqu'un, en parler à un professionnel n'est pas trahir, c'est protéger. Et le coffre-fort protège des confidences, pas des secrets qui te feraient porter quelque chose de trop lourd à la place du couple : la différence exacte entre jardin privé et secret, ce curseur délicat, a son niveau entier, le niveau 7. Côté intégrité, retiens ceci : elle se remarque rarement quand elle est là, mais son absence se paie longtemps, parce qu'elle contamine les 6 autres briques. Comment croire le coffre-fort de quelqu'un qui arrange la vérité quand ça l'arrange ?"
+   },
+   "exercices": [
+    {
+     "id": "CFS.1.S3.E1",
+     "type": "association",
+     "consigne": "Associe chaque mini-scène à la brique qu'elle met en jeu.",
+     "gauche": [
+      "tu signales à la boulangère la monnaie rendue en trop",
+      "tu dis j'ai oublié, sans te chercher d'excuse",
+      "tu refuses de raconter la rupture d'un ami au dîner",
+      "tu dis j'ai besoin qu'on ne me coupe pas la parole devant tes parents"
+     ],
+     "droite": [
+      "les limites",
+      "le coffre-fort",
+      "l'intégrité",
+      "la responsabilité"
+     ],
+     "paires": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       0
+      ]
+     ],
+     "feedback": "4 scènes minuscules, 4 briques distinctes. La confiance se lit désormais en haute définition, et c'est cette précision qui rend le travail possible."
+    },
+    {
+     "id": "CFS.1.S3.E2",
+     "type": "qcm",
+     "question": "Une collègue te demande, avec une vraie gentillesse : alors, et la santé de «p», ces fameux examens ? Quelle réponse garde le coffre-fort fermé sans fermer la relation ?",
+     "options": [
+      "tout raconter, puisqu'elle demande avec bienveillance",
+      "c'est adorable de demander, je laisse «p» choisir d'en parler, puis changer de sujet",
+      "répondre qu'il n'y a jamais eu d'examens"
+     ],
+     "bonneReponse": 1,
+     "feedback": "tu protèges sans froisser, sans mentir, et tu rends à «p» la propriété de son histoire. Un coffre-fort se voit de l'extérieur, et il se voit aussi de l'intérieur : ces gestes-là finissent toujours par revenir aux oreilles du couple.",
+     "contexte": "Pause café au travail."
+    },
+    {
+     "id": "CFS.1.S3.E3",
+     "type": "qcm",
+     "question": "Quand quelqu'un te raconte volontiers les secrets des autres, l'information la plus fiable que tu reçois, c'est :",
+     "options": [
+      "la preuve que vous êtes vraiment proches",
+      "le sort probable de tes propres confidences",
+      "un simple moment de convivialité sans conséquence"
+     ],
+     "bonneReponse": 1,
+     "feedback": "le moment se déguise en complicité, mais il te renseigne sur une brique. Ça vaut pour ce que tu observes, et ça vaut pour ce que tu fais devant «p» avec les secrets de tes amis."
+    },
+    {
+     "id": "CFS.1.S3.E4",
+     "type": "remise_en_ordre",
+     "consigne": "Remets dans l'ordre les 4 temps d'une confidence bien reçue.",
+     "items": [
+      "garder, sans exception implicite",
+      "écouter sans réclamer plus de détails",
+      "ne jamais la ressortir, surtout pas en dispute",
+      "demander ce dont l'autre a besoin : garder, aider, ou juste déposer"
+     ],
+     "ordreCorrect": [
+      1,
+      3,
+      0,
+      2
+     ],
+     "feedback": "la dernière marche est celle qui compte les soirs de tension. Une confidence ressortie en pleine dispute casse 2 briques d'un coup, le coffre-fort et le non-jugement, et c'est long à remonter."
+    },
+    {
+     "id": "CFS.1.S3.E5",
+     "type": "auto_positionnement",
+     "question": "Mi-niveau, photo 2 du fil rouge : en ce moment, quelle brique gratte le plus, celle qui te fait douter ou te pèse ?",
+     "options": [
+      "Les limites",
+      "La fiabilité",
+      "La responsabilité",
+      "Le coffre-fort",
+      "L'intégrité",
+      "Le non-jugement",
+      "La générosité d'interprétation"
+     ],
+     "feedbacksParOption": [
+      "les limites : dire ses lignes ou faire respecter celles qu'on a dites, c'est un muscle, et il se travaille.",
+      "la fiabilité : bonne nouvelle, le niveau 3 entier lui est consacré, tu arrives au bon endroit.",
+      "la responsabilité : les j'ai sans oui mais s'apprennent, et le niveau 8 t'y attend aussi.",
+      "le coffre-fort : nommer cette brique, c'est déjà cesser de la confondre avec de la distance.",
+      "l'intégrité : la repérer demande de l'honnêteté, tu viens d'en faire preuve.",
+      "le non-jugement : le niveau 4 t'apprendra à ouvrir cette porte dans les 2 sens.",
+      "la générosité d'interprétation : demain entier lui est dédié, tu es exactement au bon moment."
+     ],
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "CFS.1.F3",
+    "texte": "le coffre-fort a 2 portes : les confidences de l'autre, et les secrets des tiers qu'on tient devant l'autre. L'intégrité, elle, se joue sans témoin, dans les petits arrangements que personne ne vérifiera."
+   },
+   "action": {
+    "declencheur": "quand une conversation glisse aujourd'hui vers une personne absente et ses histoires.",
+    "action": "je garde son coffre-fort comme si elle écoutait, je protège ou je change de sujet.",
+    "variante": "à propos d'1 confidence récente, dis à «p» simplement : ce que tu me confies reste entre nous.",
+    "varianteBis": "repère 1 secret d'autrui que tu portes, et décide consciemment de le laisser au coffre.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, les briques du regard : ce que tu fais des galères de l'autre, et des informations qui manquent."
+  },
+  {
+   "numero": 4,
+   "titre": "les briques du regard",
+   "rappels": [
+    {
+     "id": "CFS.1.S4.R1",
+     "type": "qcm",
+     "question": "Quand quelqu'un raconte volontiers les secrets des autres devant toi, tu apprends surtout :",
+     "options": [
+      "que vous êtes très proches",
+      "le sort probable de tes propres confidences",
+      "rien de particulier"
+     ],
+     "bonneReponse": 1,
+     "feedback": "la seconde porte du coffre-fort. Elle se voit de l'extérieur, dans les 2 sens.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "CFS.1.S4.R2",
+     "type": "vrai_faux",
+     "affirmation": "L'intégrité se joue surtout dans les grands dilemmes de la vie.",
+     "bonneReponse": false,
+     "feedback": "faux. Elle se joue sans témoin, dans les petits arrangements. C'est pour ça qu'elle est si difficile à simuler longtemps."
+    }
+   ],
+   "fiche": {
+    "titre": "le non-jugement et la générosité d'interprétation",
+    "resume": "Les 2 dernières briques se posent avec les yeux. **Le non-jugement** : pouvoir déposer une galère, un doute ou une honte sans recevoir un **procès** ni une leçon. Attention au tribunal discret : le soupir, le sourcil levé, le je te l'avais dit. Accueillir n'est pas **approuver** : tu peux entendre un choix que tu n'aurais pas fait et rester une terre d'accueil. C'est cette brique qui décide de ce qu'on ose te dire. **La générosité d'interprétation** : quand une information manque, ton cerveau écrit une histoire, toujours. La générosité consiste à choisir l'**histoire la plus généreuse compatible avec les faits**, comme **hypothèse par défaut**, mise à jour dès que les faits parlent. Ce n'est pas de la naïveté : une hypothèse se vérifie, un verdict se venge. La confiance ne se joue donc pas seulement entre vous, elle se joue aussi dans ta tête, dans le récit que tu choisis d'écrire pendant le silence.",
+    "contenu": "Pourquoi le cerveau choisit-il si souvent la pire histoire ? Parce qu'elle protège : imaginer le pire donne l'illusion de ne jamais être pris de court. Le prix est élevé. Des procès d'intention répétés apprennent à l'autre à cacher, non pas des fautes, mais des maladresses, et chacun finit par avancer masqué. La générosité d'interprétation inverse la spirale : elle offre à l'autre une réputation à honorer plutôt qu'un casier à confirmer. Sa limite est nette : elle s'applique aux zones d'ombre ordinaires, jamais aux limites piétinées de la session 2, qui se traitent en face, pas en silence. Et si tu remarques que le doute te pousse à vérifier, fouiller ou surveiller pour te calmer, note-le sans honte : le niveau 6 de cette dimension est écrit exactement pour ça."
+   },
+   "exercices": [
+    {
+     "id": "CFS.1.S4.E1",
+     "type": "qcm",
+     "question": "Ton message reste sur vu depuis 3 heures, aucun signe de «p», qui devait juste faire un saut en ville. Quelle est l'histoire la plus généreuse compatible avec les faits ?",
+     "options": [
+      "je passe après le téléphone, comme d'habitude",
+      "la journée a dû déborder, la réponse viendra",
+      "quelque chose se prépare dans mon dos"
+     ],
+     "bonneReponse": 1,
+     "feedback": "c'est une hypothèse, pas une conclusion : elle attend des faits, là où les 2 autres options rendent un verdict avec les mêmes 3 heures de silence. Même information, 3 après-midis très différents.",
+     "contexte": "Samedi après-midi."
+    },
+    {
+     "id": "CFS.1.S4.E2",
+     "type": "tri",
+     "consigne": "Classe chaque pensée : hypothèse généreuse, ou verdict déguisé ?",
+     "categories": [
+      "Hypothèse généreuse",
+      "Verdict déguisé"
+     ],
+     "items": [
+      {
+       "texte": "il y a sûrement une explication, je demanderai ce soir",
+       "categorie": 0
+      },
+      {
+       "texte": "encore une preuve que je ne compte pas",
+       "categorie": 1
+      },
+      {
+       "texte": "le travail a dû déborder cette semaine",
+       "categorie": 0
+      },
+      {
+       "texte": "on me cache forcément quelque chose",
+       "categorie": 1
+      },
+      {
+       "texte": "la fatigue rend tout le monde silencieux, je verrai demain",
+       "categorie": 0
+      },
+      {
+       "texte": "c'est toujours à moi de faire les efforts",
+       "categorie": 1
+      }
+     ],
+     "feedback": "les verdicts portent presque toujours un adverbe de toujours ou de jamais. L'hypothèse, elle, garde une porte ouverte sur les faits."
+    },
+    {
+     "id": "CFS.1.S4.E3",
+     "type": "vrai_faux",
+     "affirmation": "Accueillir la galère de quelqu'un sans juger, c'est forcément approuver ses choix.",
+     "bonneReponse": false,
+     "feedback": "faux. Accueillir, c'est recevoir la personne ; approuver, c'est valider le choix. On peut faire le premier sans le second, et c'est précisément ce qui permet à l'autre de tout te dire."
+    },
+    {
+     "id": "CFS.1.S4.E4",
+     "type": "association",
+     "consigne": "Associe chaque réaction à ce qu'elle fabrique.",
+     "gauche": [
+      "merci de me le dire, raconte",
+      "je te l'avais dit",
+      "et tu comptes t'y prendre comment, sérieusement ?",
+      "ça a dû être un sale moment"
+     ],
+     "droite": [
+      "un procès en 5 mots",
+      "une validation qui apaise",
+      "une porte qui s'ouvre",
+      "une leçon non demandée"
+     ],
+     "paires": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "feedback": "4 phrases de moins de 10 mots, 4 destins pour la même confidence. La brique du non-jugement se joue à cette échelle-là."
+    },
+    {
+     "id": "CFS.1.S4.E5",
+     "type": "qcm",
+     "question": "La générosité d'interprétation se distingue de la naïveté parce que :",
+     "options": [
+      "elle interdit de vérifier quoi que ce soit",
+      "elle reste une hypothèse, qui se met à jour avec les faits",
+      "elle s'applique même quand une limite est piétinée"
+     ],
+     "bonneReponse": 1,
+     "feedback": "la naïveté ferme les yeux, la générosité les garde ouverts en commençant par l'histoire haute. Et elle ne couvre jamais une limite piétinée, qui se traite en face."
+    }
+   ],
+   "memo": {
+    "id": "CFS.1.F4",
+    "texte": "quand une information manque, choisis l'histoire la plus généreuse compatible avec les faits, comme hypothèse, jamais comme verdict. Et souviens-toi qu'accueillir n'est pas approuver : c'est cette nuance qui fait qu'on ose tout te dire."
+   },
+   "action": {
+    "declencheur": "quand il manque une information sur un geste ou un silence de «p» aujourd'hui.",
+    "action": "je formule d'abord, dans ma tête, l'histoire la plus généreuse compatible avec les faits, et je ne conclus qu'avec des faits.",
+    "variante": "ce soir, proposez-vous le jeu inverse : chacun raconte 1 moment récent où il a choisi l'histoire généreuse, et ce que les faits ont dit ensuite.",
+    "varianteBis": "note l'histoire choisie aujourd'hui, puis ce que les faits ont montré. Ton cerveau apprend vite quand il voit ses propres pronostics se tromper.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, on assemble le mur : ta brique solide, ta brique sensible, et l'endroit exact où ta confiance peut grandir."
+  },
+  {
+   "numero": 5,
+   "titre": "ton mur, brique par brique",
+   "rappels": [
+    {
+     "id": "CFS.1.S5.R1",
+     "type": "qcm",
+     "question": "La générosité d'interprétation fonctionne comme :",
+     "options": [
+      "un verdict définitif et confortable",
+      "une hypothèse par défaut, mise à jour avec les faits",
+      "une obligation de ne jamais poser de question"
+     ],
+     "bonneReponse": 1,
+     "feedback": "l'histoire haute d'abord, les faits ensuite. C'est de l'hygiène mentale, pas de la naïveté.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "CFS.1.S5.R2",
+     "type": "vrai_faux",
+     "affirmation": "Les briques du geste se posent surtout dans les grandes occasions.",
+     "bonneReponse": false,
+     "feedback": "faux. Elles se posent à froid, dans les petites choses, le colis, les 20 minutes de calme, le j'ai oublié assumé. Les grandes occasions ne font que révéler ce que les petites ont construit.",
+     "contexte": "Retour à la session 2."
+    }
+   ],
+   "fiche": {
+    "titre": "l'assemblage",
+    "resume": "Tu as maintenant les 7 briques en main. L'assemblage consiste à relire ta relation avec cette grille : où le mur tient, où il gratte. Ta **brique sensible** est le résultat le plus précieux du niveau, à 1 condition : la lire comme un **chantier**, jamais comme un verdict, ni sur ton couple, ni sur «p», ni sur toi. Elle raconte aussi ton histoire : nos briques sensibles viennent souvent de loin, et la dimension Attachement et sécurité explore ce territoire en profondeur si tu veux y retourner. Ici, on observe. Et **observer n'est pas surveiller** : tu regardes des situations, jamais les faits et gestes de «p». Dernier point, capital : les briques se posent, elles ne se **facturent** pas. Pas de carnet de bonnes actions, pas de solde à réclamer. Un mur n'envoie pas de facture, il abrite. La suite de la dimension s'occupe du reste : les moments où tout se joue au niveau 2, chaque brique déployée niveau après niveau, la réparation aux niveaux 8 et 9, et vos pactes d'équipe au niveau 10.",
+    "contenu": "Comment observer sans que ça tourne à l'inspection ? En te donnant une focale : cette semaine, tu ne regardes qu'une brique, la sensible, et seulement quand une situation la convoque d'elle-même. Tu ne provoques rien, tu ne testes personne, tu ne relis pas le passé à charge. Tu attrapes le moment quand il passe, tu le notes en 1 phrase, c'est tout. Cette sobriété a une raison : un diagnostic qui devient une enquête abîme précisément ce qu'il voulait mesurer. Et garde en tête la double lecture de toute brique sensible : elle parle de ce qui se passe entre vous, et elle parle de tes attentes, de ta jauge, de ton histoire. Les 2 lectures sont vraies en même temps, et c'est pour ça qu'on avance par hypothèses, jamais par verdicts.\n\nLa promesse du niveau 2 : Au niveau 2, tu découvres les moments de quelques secondes où la confiance se fait ou se rate sans bruit, et tu apprends à les attraper au vol."
+   },
+   "exercices": [
+    {
+     "id": "CFS.1.S5.E1",
+     "type": "vrai_faux",
+     "affirmation": "Une brique sensible est un verdict sur ton couple.",
+     "bonneReponse": false,
+     "feedback": "faux. C'est une adresse de chantier. Elle dit où regarder et où grandir, pas ce que vous valez. La nuance change tout ce qui suit."
+    },
+    {
+     "id": "CFS.1.S5.E2",
+     "type": "remise_en_ordre",
+     "consigne": "Remets dans l'ordre les 4 temps d'une lecture de situation avec la grille.",
+     "items": [
+      "nommer la brique touchée",
+      "choisir 1 geste : poser une limite, garder le coffre, dire j'ai",
+      "décrire les faits nus, sans adjectifs",
+      "formuler l'hypothèse la plus généreuse compatible avec les faits"
+     ],
+     "ordreCorrect": [
+      2,
+      0,
+      3,
+      1
+     ],
+     "feedback": "les faits avant la brique, la brique avant l'histoire, l'histoire avant le geste. Cet ordre-là t'évite la grande famille des fausses routes : celles où l'on choisit le geste avant d'avoir regardé les faits."
+    },
+    {
+     "id": "CFS.1.S5.E3",
+     "type": "qcm_multi",
+     "question": "Coche ce que le diagnostic de ce niveau te permet déjà de faire.",
+     "options": [
+      "nommer une brique précise au lieu du mot confiance en bloc",
+      "repérer où observer cette semaine, sans rien provoquer",
+      "transformer un reproche flou en chantier précis",
+      "prouver à «p» tout ce qui ne va pas",
+      "tout réparer d'ici dimanche"
+     ],
+     "bonnesReponses": [
+      0,
+      1,
+      2
+     ],
+     "feedback": "le diagnostic éclaire, il ne condamne pas et il ne presse pas. Les preuves et l'urgence sont exactement ce que la grille t'apprend à lâcher."
+    },
+    {
+     "id": "CFS.1.S5.E4",
+     "type": "qcm",
+     "question": "Un dimanche ordinaire, en 4 moments. Le matin, tu racontes une inquiétude de travail et tu entends raconte-moi. À midi, «p» tient la promesse d'appeler le plombier. L'après-midi, un ami te confie une grosse galère, que tu gardes pour toi le soir venu. Le soir, tu poses calmement : j'ai besoin qu'on ne mette pas ce sujet sur la table devant ta famille. Dans quel moment la brique du coffre-fort s'est-elle jouée ?",
+     "options": [
+      "le matin",
+      "à midi",
+      "l'après-midi",
+      "le soir"
+     ],
+     "bonneReponse": 2,
+     "feedback": "la galère de l'ami reste au coffre, même dans l'intimité du soir. Le matin jouait le non-jugement, midi la fiabilité, le soir les limites. Un seul dimanche, 4 briques : voilà ta nouvelle résolution d'image."
+    },
+    {
+     "id": "CFS.1.S5.E5",
+     "type": "auto_positionnement",
+     "kicker": "Verdict du fil rouge",
+     "rappelStockage": {
+      "exerciceId": "CFS.1.S3.E5",
+      "etiquette": "Ta brique sensible (session 3)",
+      "repli": "Repense à la brique que tu avais nommée comme la plus sensible en milieu de niveau."
+     },
+     "question": "Verdict du fil rouge : ta brique sensible, quand elle se joue chez vous, se joue surtout dans :",
+     "options": [
+      "les paroles données et les promesses du quotidien",
+      "les confidences, ce qui se garde et ce qui se répète",
+      "les zones d'ombre et les histoires que tu te racontes",
+      "les limites, celles qu'on dit et celles qu'on tait"
+     ],
+     "feedbacksParOption": [
+      "les paroles données : ton terrain croise la fiabilité, et le niveau 3 tombera à pic.",
+      "les confidences : ton terrain croise le coffre-fort, garde tes observations de la session 3 sous la main.",
+      "les zones d'ombre : ton terrain se joue beaucoup dans ta tête, et c'est une force de l'avoir vu.",
+      "les limites : ton terrain demande des mots dits à froid, la session 2 reste ta boîte à outils."
+     ],
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "CFS.1.F5",
+    "texte": "ta brique sensible est une adresse de chantier, pas un verdict : elle dit où ta confiance peut grandir le plus vite. On observe des situations, jamais une personne, et les briques se posent sans se facturer."
+   },
+   "action": {
+    "declencheur": "quand ma brique sensible se joue cette semaine, dans une situation qui la convoque d'elle-même.",
+    "action": "j'attrape le moment, je note la situation en 1 phrase, sans rien changer d'autre et sans rien provoquer.",
+    "variante": "dimanche, lisez-vous vos phrases de la semaine, sans débat, juste pour voir ce que chacun a attrapé.",
+    "varianteBis": "garde ta phrase précieusement, elle ouvre le niveau 2.",
+    "varianteBisLabel": "Variante solo",
+    "saisie": {
+     "id": "CFS.1.S5.PRED",
+     "etiquette": "Ton pari pour le niveau 2",
+     "placeholder": "Le moment où ma brique sensible se joue, noté en 1 phrase : attrapé en direct, repéré après coup, ou pas d'occasion cette semaine"
+    }
+   }
+  }
+ ],
+ "quiz": {
+  "seuil": 7,
+  "questions": [
+   {
+    "id": "CFS.1.Q1",
+    "type": "qcm",
+    "question": "Le problème du mot confiance employé en bloc, c'est que :",
+    "options": [
+     "il est trop moderne",
+     "il mélange 7 réalités différentes en 1 seul jugement",
+     "il ne s'applique qu'aux couples récents"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "CFS.1.Q2",
+    "type": "qcm",
+    "question": "Une limite bien posée est :",
+    "options": [
+     "une carte offerte, qui parle de toi et de la suite",
+     "un jugement sur le passé de l'autre",
+     "un mur qui sépare"
+    ],
+    "bonneReponse": 0
+   },
+   {
+    "id": "CFS.1.Q3",
+    "type": "vrai_faux",
+    "affirmation": "Reconnaître un raté inspire souvent plus confiance que ne jamais se tromper.",
+    "bonneReponse": true
+   },
+   {
+    "id": "CFS.1.Q4",
+    "type": "qcm",
+    "question": "Les 2 portes du coffre-fort sont :",
+    "options": [
+     "les confidences de ton couple, et les secrets des tiers que chacun tient devant l'autre",
+     "les mots de passe et les codes bancaires",
+     "le passé et le futur"
+    ],
+    "bonneReponse": 0
+   },
+   {
+    "id": "CFS.1.Q5",
+    "type": "qcm",
+    "question": "Au marché, on te rend 10 euros de trop. Tu le signales et tu rends le billet, sans témoin pour t'applaudir. Quelle brique vient de se poser ?",
+    "options": [
+     "la fiabilité",
+     "l'intégrité",
+     "la générosité d'interprétation"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "CFS.1.Q6",
+    "type": "qcm",
+    "question": "Accueillir la galère de quelqu'un sans juger, c'est :",
+    "options": [
+     "approuver automatiquement ses choix",
+     "recevoir la personne, sans forcément valider le choix",
+     "rester silencieux quoi qu'il arrive"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "CFS.1.Q7",
+    "type": "qcm",
+    "question": "La générosité d'interprétation, c'est :",
+    "options": [
+     "une hypothèse par défaut, compatible avec les faits et mise à jour dès qu'ils parlent",
+     "une conclusion définitive et confortable",
+     "l'interdiction de vérifier quoi que ce soit",
+     "une naïveté qui ferme les yeux"
+    ],
+    "bonneReponse": 0
+   },
+   {
+    "id": "CFS.1.Q8",
+    "type": "qcm",
+    "question": "Ta brique sensible est avant tout :",
+    "options": [
+     "un verdict sur la solidité de ton couple",
+     "une adresse de chantier, l'endroit où ta confiance peut grandir le plus vite",
+     "une preuve à présenter à «p»"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "CFS.1.Q9",
+    "type": "vrai_faux",
+    "affirmation": "La prévisibilité, savoir ce qui arrivera et ce qui n'arrivera jamais, appauvrit un couple.",
+    "bonneReponse": false
+   },
+   {
+    "id": "CFS.1.Q10",
+    "type": "qcm",
+    "question": "Utiliser la grille des 7 briques cette semaine, c'est :",
+    "options": [
+     "surveiller les faits et gestes de «p»",
+     "observer des situations précises quand elles se présentent, sans rien provoquer",
+     "tester la solidité du couple avec des pièges"
+    ],
+    "bonneReponse": 1
+   }
+  ],
+  "messageValidation": "bravo, niveau 1 validé. Tu peux être ⟨fière|fier⟩ du chemin déjà fait : le mot qui t'écrasait est devenu un mur de 7 briques que tu sais lire, et tu repars avec ta brique solide, ta brique sensible et son terrain. Ton pari de la semaine est lancé : attraper le moment où ta brique sensible se joue, en 1 phrase. Au niveau 2, tu découvres les moments de quelques secondes où la confiance se fait ou se rate sans bruit, et tu apprends à les attraper au vol.",
+  "messageEchec": "pas encore 7 sur 10, et c'est très bien comme ça : ce niveau pose un vocabulaire entier, il mérite 2 passages. Relis la fiche de la session 1 pour les 7 briques et celle de la session 4 pour l'hypothèse généreuse, puis reviens quand tu te sens ⟨prête|prêt⟩. Le quiz t'attend, et les briques ne bougent pas."
+ },
+ "sources": [
+  "Brene Brown, Dare to Lead et Braving the Wilderness : la grille BRAVING des 7 composantes de la confiance, rendue ici en francais (les limites, la fiabilite, la responsabilite, le coffre-fort, l'integrite, le non-jugement, la generosite d'interpretation).",
+  "John Gottman, The Science of Trust : la confiance comme construction comportementale observable, nourrie par les petits gestes du quotidien plutot que par les declarations.",
+  "John Rempel, John Holmes et Mark Zanna, Trust in close relationships (1985) : la confiance comme jugement a plusieurs composantes, dont la previsibilite et la fiabilite, mis a jour par l'experience.",
+  "Jeffry Simpson, Foundations of interpersonal trust (2007) : la confiance qui se teste dans des situations diagnostiques ordinaires, ou les interets des 2 personnes peuvent diverger."
+ ],
+ "special": null
+}
