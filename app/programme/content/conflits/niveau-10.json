@@ -1,0 +1,907 @@
+{
+ "id": "GDC.10",
+ "dimension": "gestion_conflits",
+ "niveau": 10,
+ "titre": "la charte de votre couple",
+ "phase": "pratiquer",
+ "sessions": [
+  {
+   "numero": 1,
+   "titre": "le bilan, et l'idée de la charte",
+   "rappels": [
+    {
+     "id": "GDC.10.S1.R1",
+     "type": "qcm",
+     "question": "Une dispute à haute intensité :",
+     "options": [
+      "se gagne avec de meilleurs arguments",
+      "se suspend : pause prioritaire et billet de retour non négociable, le travail intelligent reporté au protocole d'après",
+      "se mène comme une scène ordinaire",
+      "s'évite en cédant vite"
+     ],
+     "bonneReponse": 1,
+     "feedback": "suspendre est une compétence, pas une fuite : la charte de cette semaine lui donnera sa place écrite.",
+     "contexte": "Niveau 9."
+    },
+    {
+     "id": "GDC.10.S1.R2",
+     "type": "qcm",
+     "question": "Après un débordement mutuel :",
+     "options": [
+      "le pire des 2 s'excuse en premier",
+      "réparation en parallèle, chacun son excuse pleine sur ses propres mots, et 2 ou 3 lignes rouges posées à froid",
+      "on oublie tout",
+      "on compare les torts avant de réparer"
+     ],
+     "bonneReponse": 1,
+     "feedback": "qui a été pire est la seule question perdante, et les lignes rouges sont des murs porteurs : elles entrent dans la charte.",
+     "contexte": "Niveau 9 encore."
+    },
+    {
+     "id": "GDC.10.S1.R3",
+     "type": "qcm",
+     "question": "Le signal convenu du plan de haute intensité :",
+     "options": [
+      "se négocie au moment où il sort",
+      "suspend sans négociation, quiconque le prononce l'obtient, le débrief juge ensuite",
+      "appartient à un seul des 2",
+      "remplace le billet de retour"
+     ],
+     "bonneReponse": 1,
+     "feedback": "absolu, ou il ne protège rien : la charte le gravera noir sur blanc, avec sa règle.",
+     "contexte": "Niveau 9 toujours."
+    },
+    {
+     "id": "GDC.10.S1.P1",
+     "type": "auto_positionnement",
+     "kicker": "Vérification de ta prédiction",
+     "rappelStockage": {
+      "exerciceId": "GDC.9.S5.PRED",
+      "etiquette": "Ton pari du niveau 9",
+      "repli": "Repense au pari posé en fin de niveau 9 : poser ton plan de haute intensité, signal convenu compris."
+     },
+     "question": "Au niveau 9, tu avais parié sur le plan de haute intensité. Verdict ?",
+     "options": [
+      "Posé à 2, signal convenu scellé",
+      "Écrit de ton côté, pas encore proposé",
+      "Encore en brouillon"
+     ],
+     "feedbacksParOption": [
+      "le plan devient une rubrique de charte presque toute prête.",
+      "la charte est l'occasion parfaite de le proposer, dans un ensemble plutôt qu'isolé.",
+      "ce niveau le finit avec toi, rubrique par rubrique."
+     ],
+     "stocke": true
+    }
+   ],
+   "fiche": {
+    "titre": "le bilan, et l'idée de la charte",
+    "resume": "Regarde le chemin : au niveau 1, tu apprenais les 3 pentes et la chaîne des 10 secondes ; aujourd'hui tu possèdes une **carte des 4**, un plan de **scène**, un **protocole d'après**, des **contrats** de perpétuels, une carte des **points sensibles**, un **plan** de haute intensité et des lignes rouges. 7 pièces éparses, chacune sur sa feuille : le dernier chantier est de les faire tenir ensemble. C'est la **charte** : 1 page, écrite à 2 quand c'est possible, qui rassemble votre façon de vous disputer, décidée à froid une fois pour toutes révisables. Et la contre-intuition d'ouverture répond à la réticence classique, « on n'est pas une entreprise » : une charte ne **fige** pas la relation, elle la **libère**. Tout ce qui est écrit n'a plus à se renégocier à chaud, en pleine montée, au pire moment ; la pause ne se plaide plus, le signal ne se discute plus, les lignes rouges ne se redécouvrent plus. L'énergie que dévoraient ces renégociations retourne au lien, et c'est exactement ça, le dividende d'une charte : moins de procédure improvisée, plus de couple.",
+    "contenu": "Pourquoi maintenant, et pas au niveau 1 ? Parce qu'une charte écrite avant les outils serait une liste de vœux, « on se parlera calmement », invérifiable et morte en 1 semaine. La tienne sera faite de mécanismes éprouvés : chaque rubrique correspond à quelque chose que tu as déjà pratiqué, raté, repratiqué. On ne signe pas des intentions, on consigne des compétences.\n\n2 cadrages avant d'écrire. La charte est un document de **paix**, pas un code pénal : elle dit comment on traverse les désaccords, jamais qui a le droit de quoi dans la vie, et rien de ce qu'elle contient ne sert de pièce à charge, la règle de gardien de la carte des points sensibles s'étend à toute la page. Et elle existe en 2 régimes : la version à 2, signée des 2 côtés, est l'objectif ; la version solo, ton protocole personnel écrit, vaut déjà énormément, change tes disputes à toi, et attend l'autre signature sans la forcer.\n\nDernier mot : la dispute témoin t'accompagne depuis le niveau 1. Elle fera son dernier passage en session 5, en bilan ; d'ici là, elle sert une dernière fois de pierre de touche, chaque rubrique de la charte peut se tester sur elle."
+   },
+   "exercices": [
+    {
+     "id": "GDC.10.S1.E1",
+     "type": "qcm",
+     "question": "Une charte de couple :",
+     "options": [
+      "fige la relation dans des règles",
+      "libère : ce qui est écrit n'a plus à se renégocier à chaud, et l'énergie économisée retourne au lien",
+      "sert de pièce à charge en cas de litige",
+      "remplace les discussions"
+     ],
+     "bonneReponse": 1,
+     "feedback": "la pause ne se plaide plus, le signal ne se discute plus : moins de procédure improvisée, plus de couple."
+    },
+    {
+     "id": "GDC.10.S1.E2",
+     "type": "qcm",
+     "question": "Avec les pièces de la dimension en main, le trajet complet ressemble à :",
+     "options": [
+      "3 jours de froid, puis on oublie",
+      "plainte ciblée, mini-scène si besoin, décision, et si des mots dépassent, protocole d'après : le trajet entier existe déjà, la charte va juste l'écrire noir sur blanc",
+      "un débat sur qui paie depuis toujours",
+      "une nouvelle règle : plus d'abonnements communs"
+     ],
+     "bonneReponse": 1,
+     "feedback": "rien de nouveau à inventer : la charte n'ajoute pas d'outils, elle assemble ceux qui ont fait leurs preuves.",
+     "contexte": "L'abonnement de streaming partagé a été résilié sans concertation, petit accroc classique."
+    },
+    {
+     "id": "GDC.10.S1.E3",
+     "type": "association",
+     "consigne": "Associe chaque pièce acquise à sa fonction dans l'ensemble.",
+     "gauche": [
+      "la carte des 4",
+      "le protocole d'après",
+      "le contrat du perpétuel",
+      "le plan de haute intensité"
+     ],
+     "droite": [
+      "gérer ce qui ne se résout pas : surnom, noyaux, écorce",
+      "traverser les jours qui débordent : signaux, signal convenu, conditions",
+      "remplacer ses réflexes par leurs antidotes, 1 à la fois",
+      "solder et comprendre l'incident : perches, réparation, débrief"
+     ],
+     "paires": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "feedback": "4 des 7 pièces de la future charte : chacune éprouvée avant d'être écrite."
+    },
+    {
+     "id": "GDC.10.S1.E4",
+     "type": "vrai_faux",
+     "affirmation": "Il aurait mieux valu écrire la charte au niveau 1, pour partir sur de bonnes bases.",
+     "bonneReponse": false,
+     "feedback": "faux. Avant les outils, une charte est une liste de vœux invérifiables. La tienne consigne des compétences pratiquées, ratées, repratiquées : on ne signe pas des intentions, on consigne du vécu."
+    },
+    {
+     "id": "GDC.10.S1.E5",
+     "type": "auto_positionnement",
+     "question": "Fil rouge du niveau, donnée d'entrée. Parmi les 7 pièces, combien sont déjà écrites quelque part chez toi : la plupart (cartes, contrats et plan sur papier), quelques-unes et le reste dans ta tête, ou presque tout dans ta tête et c'est le moment ? (Note aussi à part ce que t'inspire l'idée d'une charte à 2 : ⟨emballée|emballé⟩ tu y penses depuis plusieurs niveaux, ⟨partante|partant⟩ avec prudence selon la manière, ou ⟨réservée|réservé⟩ tu commenceras en solo.)",
+     "options": [
+      "La plupart : cartes, contrats et plan existent sur papier",
+      "Quelques-unes, le reste est dans ma tête",
+      "Presque tout est dans ma tête, et c'est le moment"
+     ],
+     "feedbackCommun": "pas de bonne réponse : tes 2 choix sont enregistrés, et la session 3 s'adaptera à ton régime, à 2 ou solo.",
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "GDC.10.F1",
+    "texte": "7 pièces acquises : carte des 4, scène, protocole d'après, contrats de perpétuels, carte des points sensibles, plan de haute intensité, lignes rouges. La charte les assemble sur 1 page : ce qui est écrit ne se renégocie plus à chaud, l'énergie retourne au lien. Document de paix, jamais pièce à charge ; version à 2 en objectif, version solo qui vaut déjà."
+   },
+   "action": {
+    "declencheur": "ce soir, 10 minutes, toutes tes feuilles de la dimension rassemblées.",
+    "action": "fais l'inventaire physique des 7 pièces : ce qui est écrit, où, et ce qui manque. C'est le sommaire de ta future charte.",
+    "variante": "montre l'inventaire à «p» comme on montre un projet, pas un dossier : « regarde tout ce qu'on a construit, j'aimerais qu'on le mette sur 1 page ».",
+    "varianteBis": "note pour chaque pièce 1 souvenir où elle a servi. Une charte se signe mieux quand on se rappelle pourquoi.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, le dernier réflexe, en réserve depuis le niveau 1 : apaiser à tout prix."
+  },
+  {
+   "numero": 2,
+   "titre": "le dernier réflexe, apaiser à tout prix",
+   "rappels": [
+    {
+     "id": "GDC.10.S2.R1",
+     "type": "qcm",
+     "question": "La charte libère parce que :",
+     "options": [
+      "elle punit les écarts",
+      "ce qui est écrit ne se renégocie plus à chaud : la pause, le signal et les lignes rouges cessent d'être des débats de pleine montée",
+      "elle évite tous les conflits",
+      "elle donne raison à celui qui la cite"
+     ],
+     "bonneReponse": 1,
+     "feedback": "moins de procédure improvisée, plus de couple : c'est le dividende.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "GDC.10.S2.R2",
+     "type": "vrai_faux",
+     "affirmation": "Une charte écrite au niveau 1 aurait été plus utile, car préventive.",
+     "bonneReponse": false,
+     "feedback": "faux. Sans les outils, c'est une liste de vœux. La charte consigne des compétences éprouvées : du vécu, pas des intentions."
+    }
+   ],
+   "fiche": {
+    "titre": "le dernier réflexe, apaiser à tout prix",
+    "resume": "Au niveau 1, tu as appris 5 réflexes : attaquer, te justifier, te taire, fuir, et le 5e, signalé puis gardé en réserve, **apaiser à tout prix**. Son heure est venue, parce que la charte doit s'en protéger. Apaiser à tout prix, c'est céder pour que ça s'arrête : le « oui oui, tu as raison » qui n'en pense rien, l'**accord de façade** signé pour acheter le calme, le sujet lâché non parce qu'il est réglé mais parce que le conflit coûte trop. Il a l'air d'une vertu, c'est son déguisement : la contre-intuition du jour le démasque, apaiser à tout prix n'est pas de la **paix**, c'est de la **dette**. Le conflit évité ne disparaît pas, il **emprunte** : le sujet cédé revient chargé, le oui de façade se paie en rancune ou en explosion différée, et le couple perd 2 fois, la décision est mauvaise et le lien croit à un accord qui n'existe pas. L'antidote tient en 1 clause, la première de ta charte : le **droit au désaccord**. Chez nous, dire non est permis, un désaccord ouvert vaut mieux qu'un faux accord, et « je ne suis pas d'accord, et je reste » est une phrase complète.",
+    "contenu": "Comment distinguer le vrai apaisement du réflexe ? Au test du lendemain : le vrai accord tient le lendemain sans effort, tu peux le redire à froid avec les mêmes mots ; l'accord de façade démange dès le réveil, se rejoue dans ta tête, ressort en pique 3 jours plus tard. Et au test du corps, que tu connais depuis le scan du niveau 1 : le oui sincère détend, le oui de façade serre la gorge en le prononçant.\n\nPourquoi ce réflexe touche-t-il tant de monde ? Souvent parce qu'il a été une bonne stratégie ailleurs, avant : dans une maison où le conflit faisait peur, céder protégeait vraiment. Le niveau 8 t'a donné la lecture, c'est parfois un écho, et la même douceur s'applique : on ne se reproche pas un réflexe qui a été un abri, on le remercie et on le remplace, règle du 1 remplacement, « quand je sens le oui de façade monter, je dis : j'ai besoin d'y réfléchir, on en reparle demain ».\n\nDernière précision, qui évite le contresens : le droit au désaccord n'est pas le devoir de tout disputer. Céder existe, et c'est parfois un vrai cadeau, sur l'écorce, jamais sur un noyau, choisi et dit comme tel : « je te le laisse, celui-là, et je le fais de bon cœur ». La différence tient en 1 mot : le cadeau se donne, la façade se subit."
+   },
+   "exercices": [
+    {
+     "id": "GDC.10.S2.E1",
+     "type": "qcm",
+     "question": "Le niveau dit :",
+     "options": [
+      "dis-le, ça évitera une dispute",
+      "« je ne suis pas d'accord sur ce tableau, et j'ai besoin d'y réfléchir : on en reparle demain ? » Le désaccord ouvert vaut mieux que le faux accord.",
+      "attaque : au moins ce sera clair",
+      "cède, puis décroche-le en douce le mois prochain"
+     ],
+     "bonneReponse": 1,
+     "feedback": "le oui de façade se paierait en piques ou en décrochage clandestin, la version d à peine déguisée. Un non posé à froid coûte moins qu'un faux oui remboursé avec intérêts.",
+     "contexte": "Le tableau hérité que «p» veut au salon te déplaît profondément. Épuisement du soir aidant, tu sens venir le « ok, comme tu veux » qui n'en pense pas un mot."
+    },
+    {
+     "id": "GDC.10.S2.E2",
+     "type": "tri",
+     "consigne": "Classe ces 6 accords : vrai accord ou vrai cadeau, ou façade qui emprunte ?",
+     "categories": [
+      "Vrai accord ou vrai cadeau",
+      "Façade qui emprunte"
+     ],
+     "items": [
+      {
+       "texte": "« ok pour le canapé gris, tu m'as ⟨convaincue|convaincu⟩, vraiment »",
+       "categorie": 0
+      },
+      {
+       "texte": "« oui oui, comme tu veux », gorge serrée",
+       "categorie": 1
+      },
+      {
+       "texte": "« je te laisse le choix du restaurant, de bon cœur, celui-là est pour toi »",
+       "categorie": 0
+      },
+      {
+       "texte": "un sujet lâché parce que le conflit coûtait trop, encore vivant le lendemain",
+       "categorie": 1
+      },
+      {
+       "texte": "« je ne suis pas d'accord, et je reste : on en reparle demain »",
+       "categorie": 0
+      },
+      {
+       "texte": "un accord qu'on ne pourrait pas redire à froid avec les mêmes mots",
+       "categorie": 1
+      }
+     ],
+     "feedback": "le test du lendemain et le test du corps : le vrai accord tient sans effort, le cadeau se donne, la façade se subit."
+    },
+    {
+     "id": "GDC.10.S2.E3",
+     "type": "association",
+     "consigne": "Associe chaque destin d'un accord de façade à son mécanisme.",
+     "gauche": [
+      "le sujet revient chargé 3 semaines plus tard",
+      "la rancune s'installe en silence",
+      "la décision prise est mauvaise et personne ne la corrige",
+      "«p» croit à un accord qui n'existe pas"
+     ],
+     "droite": [
+      "le lien navigue sur une fausse carte : la confiance s'use sans bruit",
+      "la dette d'évitement : rangé, pas réglé, il ressort avec intérêts",
+      "le prix intime : céder sans le dire se paie de l'intérieur",
+      "le coût collectif : le faux oui prive le couple de la meilleure solution"
+     ],
+     "paires": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       0
+      ]
+     ],
+     "feedback": "4 factures pour 1 seul faux oui : c'est pour ça que la clause du droit au désaccord ouvre la charte."
+    },
+    {
+     "id": "GDC.10.S2.E4",
+     "type": "qcm",
+     "question": "Le droit au désaccord signifie :",
+     "options": [
+      "le devoir de tout disputer",
+      "que dire non est permis, qu'un désaccord ouvert vaut mieux qu'un faux accord, et que céder reste possible, en cadeau choisi et dit, jamais en façade subie",
+      "que céder est interdit",
+      "que chacun décide dans son coin"
+     ],
+     "bonneReponse": 1,
+     "feedback": "la différence tient en 1 mot : le cadeau se donne, la façade se subit. Et le cadeau se fait sur l'écorce, jamais sur un noyau."
+    },
+    {
+     "id": "GDC.10.S2.E5",
+     "type": "vrai_faux",
+     "affirmation": "Le réflexe d'apaiser à tout prix mérite d'être combattu avec sévérité envers soi-même.",
+     "bonneReponse": false,
+     "feedback": "faux. Comme tout réflexe, il a souvent été un abri avant d'être un piège : on le remercie et on le remplace, règle du 1 remplacement, avec la phrase de délai, « j'ai besoin d'y réfléchir, on en reparle demain »."
+    }
+   ],
+   "memo": {
+    "id": "GDC.10.F2",
+    "texte": "apaiser à tout prix : céder pour que ça s'arrête, l'accord de façade qui emprunte, le sujet revient chargé, la rancune s'installe, le lien croit à un accord inexistant. Tests : le lendemain et le corps. Antidote et clause n°1 de la charte : le droit au désaccord, dire non est permis, et céder reste possible en cadeau choisi, jamais en façade."
+   },
+   "action": {
+    "declencheur": "ce soir, à froid.",
+    "action": "repense à ton dernier « oui » de façade, même minuscule, et écris la version droit au désaccord : le non posé, ou la phrase de délai. C'est ta clause n°1, prête pour la charte.",
+    "variante": "proposez-vous le droit au désaccord comme première clause commune, avec ses 2 tests. Beaucoup de couples découvrent qu'ils l'attendaient des 2 côtés.",
+    "varianteBis": "repère cette semaine 1 moment où le oui de façade monte, et remplace-le en direct par la phrase de délai. 1 seul remplacement suffit pour commencer.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, la page elle-même : les 7 rubriques de la charte."
+  },
+  {
+   "numero": 3,
+   "titre": "écrire la charte, les 7 rubriques",
+   "rappels": [
+    {
+     "id": "GDC.10.S3.R1",
+     "type": "qcm",
+     "question": "Apaiser à tout prix, c'est :",
+     "options": [
+      "une vertu de couple",
+      "de la dette : le conflit évité emprunte, le sujet revient chargé et le lien croit à un accord qui n'existe pas",
+      "la meilleure façon de finir une dispute",
+      "un cadeau"
+     ],
+     "bonneReponse": 1,
+     "feedback": "le cadeau se donne, la façade se subit : les 2 tests, le lendemain et le corps, les distinguent à coup sûr.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "GDC.10.S3.R2",
+     "type": "qcm",
+     "question": "La clause n°1 de la charte :",
+     "options": [
+      "qui a raison a le dernier mot",
+      "le droit au désaccord : dire non est permis, un désaccord ouvert vaut mieux qu'un faux accord",
+      "interdiction de céder",
+      "obligation de tout régler le soir même"
+     ],
+     "bonneReponse": 1,
+     "feedback": "et céder reste possible, en cadeau choisi et dit comme tel, sur l'écorce, jamais sur un noyau."
+    }
+   ],
+   "fiche": {
+    "titre": "écrire la charte, les 7 rubriques",
+    "resume": "La voici, ta page. Rubrique 1, le **préambule** : 2 lignes à vous, « notre façon de nous disputer », datées. Rubrique 2, le **droit au désaccord**, la clause d'hier. Rubrique 3, les **lignes rouges**, 2 ou 3 murs porteurs, valables pour les 2. Rubrique 4, la **pause et le signal** : la phrase de suspension, le billet de retour, le signal convenu et sa règle, absolu, débrief ensuite. Rubrique 5, l'**après** : notre protocole en 1 ligne, perches, réparation en parallèle, débrief en 3 questions sur rendez-vous. Rubrique 6, les **perpétuels** : les surnoms de vos classiques et le renvoi à leurs contrats. Rubrique 7, la **clause d'indulgence**, dont la session 4 fera le cœur battant : cette charte sera trahie, et c'est prévu. Et la contre-intuition qui gouverne l'écriture : la meilleure charte est **courte** et **incomplète**. 1 page qu'on relit vaut 10 pages qu'on encadre ; elle **référence** les cartes et les contrats, elle ne les recopie pas ; elle s'écrit au **crayon**, datée, révisable, jamais gravée.",
+    "contenu": "Pourquoi référencer plutôt que recopier ? Parce qu'une charte de 10 pages devient un règlement, et un règlement devient un procès : personne ne relit un code, tout le monde relit 1 page. Les cartes détaillées, la carte des 4, celle des points sensibles, les contrats, gardent leur feuille propre ; la charte est le sommaire vivant qui les fait tenir ensemble, et c'est le sommaire qu'on affiche dans un tiroir accessible, pas au mur.\n\nComment l'écrire à 2 sans que ça tourne au sommet diplomatique ? En 1 rendez-vous annoncé, sujet et heure, comme toujours, avec 1 règle simple : chaque rubrique se remplit avec ce qui existe déjà, on assemble, on n'invente pas. Si 1 rubrique accroche, on la laisse en blanc, datée « à écrire », et la charte vit très bien avec des blancs : une rubrique vide et honnête vaut mieux qu'une rubrique remplie de façade, tu sais désormais exactement pourquoi.\n\nEt en version solo ? Même page, mêmes rubriques, à ton nom : « ma façon de traverser nos disputes ». Elle engage toi seule ou toi seul, change déjà la moitié de chaque dispute, la tienne, et reste prête à devenir commune le jour venu. Beaucoup de chartes à 2 sont nées d'une charte solo aperçue sur un coin de table."
+   },
+   "exercices": [
+    {
+     "id": "GDC.10.S3.E1",
+     "type": "remise_en_ordre",
+     "consigne": "Remets les 7 rubriques dans l'ordre de la page.",
+     "items": [
+      "la clause d'indulgence",
+      "le préambule daté, « notre façon de nous disputer »",
+      "la pause et le signal, billet de retour et règle de l'absolu",
+      "le droit au désaccord",
+      "les lignes rouges, 2 ou 3, valables pour les 2",
+      "les perpétuels, surnoms et renvoi aux contrats",
+      "l'après, perches, réparation en parallèle, débrief"
+     ],
+     "ordreCorrect": [
+      1,
+      3,
+      4,
+      2,
+      6,
+      5,
+      0
+     ],
+     "feedback": "du principe vers la pratique, et l'indulgence en dernière ligne, celle qu'on relira le plus souvent."
+    },
+    {
+     "id": "GDC.10.S3.E2",
+     "type": "association",
+     "consigne": "Associe chaque formulation de rubrique à son diagnostic.",
+     "gauche": [
+      "« lignes rouges : on ne ressort pas les familles, on ne part pas sans billet de retour »",
+      "« article 12, alinéa 3 : des reproches et de leur formulation en contexte de repas »",
+      "« perpétuels : le classique du samedi, voir contrat ; l'opéra du thermostat, voir contrat »",
+      "« pause : chacun se calme comme il peut »"
+     ],
+     "droite": [
+      "la charte qui référence : 2 surnoms, 2 renvois, 0 recopie",
+      "le mur porteur : court, concret, valable pour les 2",
+      "le code pénal : la charte devenue règlement, personne ne la relira",
+      "le flou qui ne protège rien : sans phrase ni billet, la pause redevient un débat de pleine montée"
+     ],
+     "paires": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "feedback": "courte, concrète, référencée : 1 page qu'on relit vaut 10 pages qu'on encadre."
+    },
+    {
+     "id": "GDC.10.S3.E3",
+     "type": "qcm",
+     "question": "Le bon geste d'écriture :",
+     "options": [
+      "forcer un compromis ce soir, la charte doit être complète",
+      "laisser la rubrique en blanc, datée « à écrire », et continuer : une rubrique vide et honnête vaut mieux qu'une rubrique de façade",
+      "abandonner toute la charte",
+      "écrire ta version sans le dire"
+     ],
+     "bonneReponse": 1,
+     "feedback": "la charte vit très bien avec des blancs : forcer un accord ce soir, ce serait inaugurer la page par un accord de façade, exactement ce que sa clause n°1 interdit.",
+     "contexte": "Rendez-vous de charte posé, et sur le tri des vieux vêtements, impossible de vous accorder sur une ligne : chacun campe."
+    },
+    {
+     "id": "GDC.10.S3.E4",
+     "type": "qcm",
+     "question": "La charte s'écrit au crayon, datée et révisable, parce que :",
+     "options": [
+      "le stylo coûte cher",
+      "un document de couple vivant se révise comme une écorce de perpétuel : figé, il devient un règlement, puis un procès",
+      "il faut pouvoir tout effacer en cas de dispute",
+      "ce n'est pas important"
+     ],
+     "bonneReponse": 1,
+     "feedback": "gravée, elle finit au mur et dans l'oubli ; au crayon, elle vit dans le tiroir accessible, relue, corrigée, à vous."
+    },
+    {
+     "id": "GDC.10.S3.E5",
+     "type": "auto_positionnement",
+     "question": "Fil rouge du niveau, donnée de mi-parcours. La rubrique la plus simple à écrire pour toi ce soir : les lignes rouges (elles existent déjà), la pause et le signal (tout est prêt), les perpétuels (les surnoms sont trouvés), ou le préambule (tu as déjà la phrase) ? (Note aussi à part où en est ton brouillon de charte : entamé avec des rubriques posées, le sommaire fait et tu écris demain, ou pas encore, la session 4 te décidera.)",
+     "options": [
+      "Les lignes rouges, elles existent déjà",
+      "La pause et le signal, tout est prêt",
+      "Les perpétuels, les surnoms sont trouvés",
+      "Le préambule, j'ai déjà la phrase"
+     ],
+     "feedbackCommun": "pas de bonne réponse : tes 2 choix sont enregistrés, et le verdict de la session 5 mesurera le chemin.",
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "GDC.10.F3",
+    "texte": "les 7 rubriques : préambule daté, droit au désaccord, lignes rouges, pause et signal, protocole d'après, perpétuels et leurs surnoms, clause d'indulgence. Courte et incomplète : 1 page qu'on relit, qui référence sans recopier, au crayon, avec des blancs honnêtes plutôt que des rubriques de façade. Version solo pleinement valable, prête à devenir commune."
+   },
+   "action": {
+    "declencheur": "ce soir, ou au rendez-vous de charte si tu le poses à 2.",
+    "action": "écris le brouillon, les 7 rubriques, en assemblant l'existant. Blancs autorisés, datés. Objectif : 1 page, pas plus.",
+    "variante": "écrivez le préambule ensemble en premier : 2 lignes à vous. C'est la rubrique qui donne envie d'écrire les autres.",
+    "varianteBis": "écris ta charte à ton nom, entière. Laisse-la traîner sur un coin de table si tu veux qu'elle pose la question toute seule.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, la faire vivre : le rituel, l'usage, et la clause qui pardonne."
+  },
+  {
+   "numero": 4,
+   "titre": "faire vivre la charte",
+   "rappels": [
+    {
+     "id": "GDC.10.S4.R1",
+     "type": "qcm",
+     "question": "La meilleure charte est :",
+     "options": [
+      "complète et détaillée, 10 pages reliées",
+      "courte et incomplète : 1 page au crayon, qui référence les cartes sans les recopier, blancs honnêtes autorisés",
+      "gravée et encadrée",
+      "secrète"
+     ],
+     "bonneReponse": 1,
+     "feedback": "1 page qu'on relit vaut 10 pages qu'on encadre : la charte est le sommaire vivant, pas le code.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "GDC.10.S4.R2",
+     "type": "vrai_faux",
+     "affirmation": "Si une rubrique accroche au rendez-vous de charte, il faut forcer un compromis pour finir la page.",
+     "bonneReponse": false,
+     "feedback": "faux. Un blanc daté « à écrire » vaut mieux qu'une rubrique de façade : inaugurer la charte par un faux accord violerait sa clause n°1."
+    }
+   ],
+   "fiche": {
+    "titre": "faire vivre la charte",
+    "resume": "Une charte écrite n'est encore qu'un papier ; 3 usages la rendent vivante. Le **rituel**, d'abord : le rendez-vous de charte, 1 fois par saison, 20 minutes, on relit, on raye, on remplit un blanc, on date. C'est l'héritier du rendez-vous de désaccord, en version entretien. L'**invocation**, ensuite, et sa nuance fait tout : la charte s'**invoque**, elle ne se **brandit** pas. « on avait dit signal », prononcé doucement, est un rappel qui protège les 2 ; « TU avais signé, article 3 », est une arme, et une charte transformée en arme meurt dans la semaine, règle de gardien étendue à la page entière. La **clause d'indulgence**, enfin, la rubrique 7, et la contre-intuition du jour dit pourquoi elle est le cœur : une charte **jamais trahie** est une charte qu'on n'**utilise** pas. Vous allez la trahir, l'un, l'autre, les 2 : un signal ignoré, une ligne rouge frôlée, un vieux réflexe ressorti un soir de fatigue. Les ratés n'invalident rien : ils sont le **terrain d'exercice**, et la clause l'écrit noir sur blanc, « quand l'un de nous rate, on répare, on note, on ne déchire pas la page ». Une charte, ça s'use par les bords, comme tout ce qui sert.",
+    "contenu": "Pourquoi le rituel saisonnier plutôt que la relecture au besoin ? Parce que « au besoin » veut dire à chaud, le pire moment pour toucher au texte : on ne révise pas une charte pendant qu'elle sert, comme on ne redessine pas la carte en pleine tempête. Le rendez-vous de saison, posé au calme, sépare l'usage de l'entretien, et il a un bonus : c'est souvent le seul moment de l'année où un couple se dit, preuves en main, ce qui va mieux.\n\nLe pont du jour donne à la charte sa vraie famille : la dimension Projet commun montre qu'un couple se construit par ce qu'il décide et écrit à 2, et l'essentiel tient en 1 phrase, votre charte est votre premier projet écrit ensemble, la suite de cette dimension-là en fera d'autres. Ce n'est pas un règlement qui vous surveille, c'est un ouvrage qui vous ressemble.\n\nDernier usage, le plus fin : la charte comme témoin de progrès. Au rendez-vous de saison, comparez la page à vos dernières disputes réelles : les rubriques qui ont servi toutes seules, sans qu'on y pense, sont devenues des réflexes, et c'était le but depuis le niveau 1, remplacer les vieux réflexes par des nouveaux. Le jour où la charte semble presque inutile, elle a gagné."
+   },
+   "exercices": [
+    {
+     "id": "GDC.10.S4.E1",
+     "type": "vrai_faux",
+     "affirmation": "Une charte trahie 2 fois dans le mois est une charte ratée, à réécrire de zéro.",
+     "bonneReponse": false,
+     "feedback": "faux. Une charte jamais trahie est une charte qu'on n'utilise pas : les ratés sont son terrain d'exercice. On répare, on note, on ne déchire pas la page, c'est la clause d'indulgence."
+    },
+    {
+     "id": "GDC.10.S4.E2",
+     "type": "qcm",
+     "question": "Charte en main, ta meilleure réplique :",
+     "options": [
+      "« article 3 ! Tu avais signé, j'ai la page »",
+      "« on avait dit pas de toujours-jamais, non ? », doucement, et tu tends la perche du retour au sujet",
+      "tu déchires symboliquement la charte",
+      "tu notes le point pour le rendez-vous de saison, sans rien dire, avec rancune"
+     ],
+     "bonneReponse": 1,
+     "feedback": "invoquer, pas brandir : le rappel doux protège les 2 et rouvre le sujet. La a transforme la page en arme, et une charte-arme meurt dans la semaine.",
+     "contexte": "La machine à café, encore : «p» ressort en pleine montée un « de toute façon tu ne détartres jamais rien », généralisation en ligne rouge frôlée."
+    },
+    {
+     "id": "GDC.10.S4.E3",
+     "type": "qcm",
+     "question": "La charte, dans la vie du couple, est :",
+     "options": [
+      "un règlement de surveillance mutuelle",
+      "votre premier projet écrit à 2 : un couple se construit par ce qu'il décide et consigne ensemble, et cette dimension-là en fera d'autres",
+      "un document administratif",
+      "une liste de griefs datés"
+     ],
+     "bonneReponse": 1,
+     "feedback": "pas un règlement qui surveille : un ouvrage qui ressemble à ses 2 auteurs, et qui appelle des suites.",
+     "contexte": "Pont avec la dimension Projet commun."
+    },
+    {
+     "id": "GDC.10.S4.E4",
+     "type": "association",
+     "consigne": "Associe chaque usage de la charte à son effet.",
+     "gauche": [
+      "le rendez-vous de saison, 20 minutes au calme, relire, rayer, dater",
+      "réviser la rubrique pause en pleine dispute, « de toute façon elle marche pas ta pause »",
+      "« on avait dit signal », prononcé doucement",
+      "les rubriques comparées aux dernières disputes réelles"
+     ],
+     "droite": [
+      "l'invocation : le rappel qui protège les 2",
+      "le témoin de progrès : les rubriques devenues réflexes se comptent",
+      "l'entretien au bon moment : l'usage et la révision séparés",
+      "la carte redessinée en pleine tempête : le pire moment pour toucher au texte"
+     ],
+     "paires": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "feedback": "on n'entretient pas pendant qu'on s'en sert, on invoque sans brandir, et on mesure au réel."
+    },
+    {
+     "id": "GDC.10.S4.E5",
+     "type": "remise_en_ordre",
+     "consigne": "Remets le rendez-vous de charte saisonnier dans l'ordre.",
+     "items": [
+      "remplir 1 blanc, ou le redater honnêtement",
+      "relire la page à voix haute, à tour de rôle",
+      "comparer aux dernières disputes réelles : ce qui a servi tout seul",
+      "dater la révision, et ranger la page dans son tiroir accessible"
+     ],
+     "ordreCorrect": [
+      1,
+      2,
+      0,
+      3
+     ],
+     "feedback": "relire, mesurer, compléter, dater : 20 minutes par saison, et la page reste à vous."
+    }
+   ],
+   "memo": {
+    "id": "GDC.10.F4",
+    "texte": "3 usages : le rendez-vous de saison, relire, rayer, dater, jamais de révision à chaud ; l'invocation douce, on avait dit, jamais le brandissement, une charte-arme meurt dans la semaine ; la clause d'indulgence, les ratés sont le terrain d'exercice, on répare, on note, on ne déchire pas. Le jour où la charte semble presque inutile, elle a gagné."
+   },
+   "action": {
+    "declencheur": "ce soir, brouillon d'hier en main.",
+    "action": "écris ta clause d'indulgence avec vos mots, et pose la date du premier rendez-vous de saison, dans l'agenda, vraiment.",
+    "variante": "choisissez ensemble le tiroir de la charte, accessible, pas solennel. L'endroit dit le statut : un outil du quotidien, pas une relique.",
+    "varianteBis": "rejoue mentalement ta dernière dispute avec la charte en main : quelle rubrique aurait servi, et par quelle invocation douce.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, la remise des diplômes : le bilan, et le dernier passage de ta dispute témoin."
+  },
+  {
+   "numero": 5,
+   "titre": "la remise des diplômes",
+   "rappels": [
+    {
+     "id": "GDC.10.S5.R1",
+     "type": "qcm",
+     "question": "La clause d'indulgence dit :",
+     "options": [
+      "tout raté annule la charte",
+      "quand l'un de nous rate, on répare, on note, on ne déchire pas la page : les ratés sont le terrain d'exercice",
+      "les ratés se comptabilisent pour le rendez-vous de saison",
+      "l'indulgence vaut pour un seul des 2"
+     ],
+     "bonneReponse": 1,
+     "feedback": "une charte jamais trahie est une charte qu'on n'utilise pas : elle s'use par les bords, comme tout ce qui sert.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "GDC.10.S5.R2",
+     "type": "qcm",
+     "question": "Soir de fatigue, «p» propose de repeindre la chambre en vert sombre, tu détestes l'idée, et tu sens monter le « ok, comme tu veux » qui n'en pense rien. Le geste juste :",
+     "options": [
+      "le laisser sortir, ça évite une discussion",
+      "« je ne suis pas d'accord sur ce vert, et j'ai besoin d'y réfléchir : on en reparle demain », droit au désaccord, clause n°1",
+      "céder puis saboter le projet en douce",
+      "attaquer le goût d'en face pendant qu'on y est"
+     ],
+     "bonneReponse": 1,
+     "feedback": "le faux oui se rembourse toujours avec intérêts : le désaccord ouvert, lui, coûte 1 phrase et protège la décision comme le lien.",
+     "contexte": "Retour au dernier réflexe (session 2)."
+    }
+   ],
+   "fiche": {
+    "titre": "la remise des diplômes",
+    "resume": "Regarde d'où tu pars : au niveau 1, 3 **pentes**, 5 réflexes, et une dispute témoin choisie comme terrain d'entraînement. 10 niveaux plus tard, tu sais désamorcer, mener, atterrir, réparer, débriefer, apprivoiser un perpétuel, désamorcer un écho, suspendre une tempête, et tout ça tient sur 1 page datée. Le dernier passage revient à ta **dispute témoin** : où en est-elle ? 3 destins possibles, tous honorables. **Réglée** : c'était un conflit, il a trouvé sa décision, salue-le. **Apprivoisée** : c'était un perpétuel, il a son surnom, son contrat, son écorce, et il vous accompagnera en compagnon désarmé. **En chantier outillé** : elle résiste encore, mais plus rien n'y ressemble, les mêmes scènes ne produisent plus les mêmes dégâts. Et la contre-intuition qui referme la dimension remet le diplôme à sa vraie place : le but de 10 niveaux n'a jamais été de **gagner** les disputes, ni de les faire **disparaître**. C'est qu'elles cessent d'être un **danger** pour devenir une **information** : sur les besoins, les rêves, les blessures, les limites. Un couple outillé n'est pas un couple sans vagues, c'est un couple que les vagues **renseignent**.",
+    "contenu": "Qu'est-ce qui a réellement changé, sous les outils ? La lecture. La pique de «p» n'est plus une attaque à rendre, c'est un signal à décoder, cavalier, écho ou perche. Ton propre agacement n'est plus un défaut à cacher, c'est une donnée à router, plainte ciblée, désamorçage ou pause. Le désaccord n'est plus un verdict sur le couple, c'est du travail ordinaire du lien. Cette lecture-là ne se désapprend pas : elle est ton vrai diplôme, la page n'en est que le reçu.\n\nEt maintenant ? La dimension se termine, pas le travail, et 2 voisines le prolongent directement. Confiance et soutien reprend là où tes lignes rouges s'arrêtent : comment les limites tenues deviennent de la sécurité, comment on se soutient dans les tempêtes qui viennent du dehors. Projet commun reprend là où ta charte commence : comment un couple qui sait traverser ses désaccords s'en sert pour décider grand, ensemble. Les 2 t'attendent, dans l'ordre que tu voudras.\n\nUn dernier mot, d'artisan à artisane ou artisan : tout ce parcours n'a jamais demandé la perfection, seulement le crayon. Les cartes se raturent, la charte s'use, les réflexes reviennent les soirs de fatigue, et c'est exactement comme ça que ça marche. Ce qui compte est fait : chez vous, désormais, la dispute a un mode d'emploi, et il est de vous.\n\nLa dimension Gestion des conflits est complète : la suite t'attend dans les dimensions qui la prolongent, Confiance et soutien, où les limites tenues deviennent de la sécurité, et Projet commun, où les désaccords apprivoisés deviennent des décisions à 2."
+   },
+   "exercices": [
+    {
+     "id": "GDC.10.S5.E1",
+     "type": "association",
+     "consigne": "Associe chaque destin de la dispute témoin à sa lecture de fin de parcours.",
+     "gauche": [
+      "réglée : une décision a fini par tenir",
+      "apprivoisée : surnom, contrat, écorce datée",
+      "en chantier outillé : elle résiste, mais sans les dégâts d'avant",
+      "disparue d'elle-même, sans travail identifiable"
+     ],
+     "droite": [
+      "un perpétuel devenu compagnon désarmé : mission accomplie, autrement",
+      "la victoire discrète : parfois le terrain change et le sujet s'éteint, on salue sans s'attribuer",
+      "c'était un conflit : la boîte à résoudre a fait son travail",
+      "le vrai du quotidien : mêmes scènes, dégâts en moins, et le chantier continue outillé"
+     ],
+     "paires": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "feedback": "4 destins, 0 échec : le critère n'a jamais été la disparition, c'est le coût de traversée."
+    },
+    {
+     "id": "GDC.10.S5.E2",
+     "type": "qcm",
+     "question": "Le but final de la dimension :",
+     "options": [
+      "gagner les disputes",
+      "ne plus jamais se disputer",
+      "que la dispute cesse d'être un danger pour devenir une information : besoins, rêves, blessures, limites",
+      "avoir raison plus vite"
+     ],
+     "bonneReponse": 2,
+     "feedback": "un couple outillé n'est pas un couple sans vagues : c'est un couple que les vagues renseignent."
+    },
+    {
+     "id": "GDC.10.S5.E3",
+     "type": "qcm_multi",
+     "question": "Dans le bilan, qu'est-ce qui relève de la nouvelle lecture apprise ? Plusieurs réponses attendues.",
+     "options": [
+      "la pique reçue comme un signal à décoder, cavalier, écho ou perche",
+      "la pique reçue comme une attaque à rendre",
+      "ton agacement routé : plainte ciblée, désamorçage ou pause",
+      "ton agacement caché comme un défaut",
+      "le désaccord lu comme travail ordinaire du lien",
+      "le désaccord lu comme verdict sur le couple"
+     ],
+     "bonnesReponses": [
+      0,
+      2,
+      4
+     ],
+     "feedback": "la lecture est le vrai diplôme : elle ne se désapprend pas, la page n'en est que le reçu."
+    },
+    {
+     "id": "GDC.10.S5.E4",
+     "type": "qcm",
+     "question": "Après cette dimension, les 2 voisines qui prolongent directement le travail :",
+     "options": [
+      "aucune, tout est fini",
+      "Confiance et soutien, où les limites tenues deviennent de la sécurité, et Projet commun, où les désaccords apprivoisés deviennent des décisions à 2",
+      "uniquement des révisions de celle-ci",
+      "n'importe laquelle, c'est indifférent"
+     ],
+     "bonneReponse": 1,
+     "feedback": "la dimension se termine, pas le travail : les 2 t'attendent, dans l'ordre que tu voudras."
+    },
+    {
+     "id": "GDC.10.S5.E5",
+     "type": "auto_positionnement",
+     "kicker": "Verdict du fil rouge",
+     "rappelStockage": {
+      "exerciceId": "GDC.10.S1.E5",
+      "etiquette": "Ton point de départ (jour 1)",
+      "repli": "Repense au 1er jour de ce niveau : combien de tes 7 pièces étaient déjà écrites, et ce que t'inspirait l'idée d'une charte."
+     },
+     "question": "Fil rouge du niveau, verdict, et dernier bilan de la dimension. Ta charte, ce soir : écrite et relue à 2 et datée, écrite en version solo prête à être proposée, ou en cours avec les rubriques posées et les blancs datés ? (Note aussi l'acquis qui a le plus changé vos disputes à tes yeux : la pause et tout ce qui suspend, la scène et l'après, le perpétuel apprivoisé et son surnom, les blessures connues et la carte des points sensibles, ou la lecture d'ensemble, la dispute devenue information.)",
+     "options": [
+      "Écrite et relue à 2, datée",
+      "Écrite en version solo, prête à être proposée",
+      "En cours, rubriques posées, blancs datés"
+     ],
+     "feedbackCommun": "les 3 états se valent, et l'acquis le plus marquant n'a que des bonnes réponses : tes choix sont enregistrés pour le bilan de dimension et l'ouverture de la suivante.",
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "GDC.10.F5",
+    "texte": "dernier passage de la dispute témoin : réglée, apprivoisée, ou en chantier outillé, 3 destins honorables, le critère est le coût de traversée. Le diplôme : la lecture, pique en signal, agacement routé, désaccord en travail ordinaire. Le but atteint : la dispute, de danger, est devenue information. La suite : Confiance et soutien, Projet commun."
+   },
+   "action": {
+    "declencheur": "ce soir, pour la dernière action de la dimension.",
+    "action": "termine ta charte version 1, à 2 ou solo, date-la, range-la dans son tiroir, et écris en bas de page le destin de ta dispute témoin, 1 ligne, comme on signe un livre d'or. Pose ton dernier pari, vérifié à l'ouverture de la prochaine dimension que tu entameras : la charte sera écrite et relue à 2 ; ou en version solo prête à proposer ; ou en cours, rubriques datées. Les 3 issues se valent, aucune n'est un échec.",
+    "variante": "relisez la charte une fois à voix haute, à tour de rôle, et trinquez à ce que vous venez d'écrire, même à l'eau : les ouvrages se fêtent.",
+    "varianteBis": "écris-toi 3 lignes de bilan, du niveau 1 à ce soir : ce que tu ne referas plus, ce que tu fais désormais, ce que tu veux encore apprendre.",
+    "varianteBisLabel": "Variante solo",
+    "saisie": {
+     "id": "GDC.10.S5.PRED",
+     "etiquette": "Ton dernier pari (vérifié à la prochaine dimension)",
+     "placeholder": "La charte sera écrite et relue à 2 / en version solo prête à proposer / en cours, rubriques datées"
+    }
+   }
+  }
+ ],
+ "quiz": {
+  "seuil": 7,
+  "questions": [
+   {
+    "id": "GDC.10.Q1",
+    "type": "qcm",
+    "question": "Une charte de couple :",
+    "options": [
+     "fige la relation",
+     "libère : ce qui est écrit ne se renégocie plus à chaud, et l'énergie économisée retourne au lien",
+     "sert de preuve en cas de dispute",
+     "remplace le dialogue"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.10.Q2",
+    "type": "vrai_faux",
+    "affirmation": "Apaiser à tout prix est une forme de sagesse : au moins, la paix est immédiate.",
+    "bonneReponse": false
+   },
+   {
+    "id": "GDC.10.Q3",
+    "type": "qcm",
+    "question": "L'accord de façade se reconnaît :",
+    "options": [
+     "à sa politesse",
+     "aux 2 tests : il démange dès le lendemain et serre la gorge en le prononçant, quand le vrai accord se redit à froid avec les mêmes mots",
+     "à sa longueur",
+     "impossible à reconnaître"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.10.Q4",
+    "type": "qcm",
+    "question": "Les 7 rubriques de la charte :",
+    "options": [
+     "préambule, torts, preuves, sanctions, recours, annexes, signatures",
+     "préambule daté, droit au désaccord, lignes rouges, pause et signal, protocole d'après, perpétuels, clause d'indulgence",
+     "une par dispute passée",
+     "libres et différentes chaque mois"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.10.Q5",
+    "type": "vrai_faux",
+    "affirmation": "Une bonne charte recopie intégralement les cartes et les contrats, pour tout avoir au même endroit.",
+    "bonneReponse": false
+   },
+   {
+    "id": "GDC.10.Q6",
+    "type": "qcm",
+    "question": "En pleine montée, la charte :",
+    "options": [
+     "se brandit : « tu avais signé »",
+     "s'invoque doucement : « on avait dit signal », le rappel qui protège les 2",
+     "se révise sur-le-champ",
+     "se déchire symboliquement"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.10.Q7",
+    "type": "qcm",
+    "question": "La clause d'indulgence prévoit :",
+    "options": [
+     "que la charte est annulée au premier raté",
+     "que les ratés sont le terrain d'exercice : on répare, on note, on ne déchire pas la page",
+     "un quota de ratés par personne",
+     "qu'un seul des 2 y a droit"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.10.Q8",
+    "type": "qcm",
+    "question": "Le but final de la dimension Gestion des conflits :",
+    "options": [
+     "gagner les disputes à 2 contre le monde",
+     "ne plus jamais se disputer",
+     "que la dispute cesse d'être un danger pour devenir une information sur les besoins, les rêves, les blessures et les limites",
+     "avoir le dernier mot plus gentiment"
+    ],
+    "bonneReponse": 2
+   },
+   {
+    "id": "GDC.10.Q9",
+    "type": "qcm",
+    "question": "La frontière entre conflit et violence se reconnaît :",
+    "options": [
+     "au volume des disputes",
+     "à la peur, au contrôle, à l'asymétrie répétée, aux coups et aux menaces, une seule fois suffit ; les 2 adresses du niveau 9 restent à portée de mémoire",
+     "au nombre de disputes par mois",
+     "aux mots regrettés"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.10.Q10",
+    "type": "qcm",
+    "question": "Les 3 pentes du niveau 1, celles où glisse une discussion qui se tend :",
+    "options": [
+     "crier, pleurer, claquer",
+     "flamber, discuter, éviter",
+     "attaquer, défendre, compter",
+     "hier, aujourd'hui, demain"
+    ],
+    "bonneReponse": 1
+   }
+  ],
+  "messageValidation": "niveau 10 validé, et avec lui la dimension Gestion des conflits entière. Ta charte existe, le dernier réflexe a son antidote, ta dispute témoin a son destin écrit en bas de page, et surtout la lecture est là : la dispute, chez vous, est devenue une information. Te voilà ⟨diplômée|diplômé⟩, au crayon comme il se doit. La dimension Gestion des conflits est complète : la suite t'attend dans les dimensions qui la prolongent, Confiance et soutien, où les limites tenues deviennent de la sécurité, et Projet commun, où les désaccords apprivoisés deviennent des décisions à 2.",
+  "messageEchec": "pas encore, et c'est une information utile plutôt qu'un problème : ce niveau assemble 10 niveaux d'outils, et un assemblage se range en plusieurs passages. Relis les fiches des sessions 2, 3 et 4, laisse reposer 1 journée, puis retente le quiz. Tu seras vite ⟨prête|prêt⟩ à valider, et ta charte t'attendra au même endroit, dans son tiroir."
+ },
+ "sources": [
+  "Gottman, J., Silver, N. et Schwartz Gottman, J. : les rituels d'accord et de reunion de couple ; les couts differes de l'evitement du conflit ; la fonction du conflit comme information.",
+  "Markman, H., Stanley, S. et Blumberg, S. : les contrats de communication des programmes de prevention (PREP).",
+  "Approches d'affirmation de soi en relation : la distinction entre accord authentique et complaisance (le droit au desaccord).",
+  "Gollwitzer, P. : les intentions d'implementation, arriere-plan du format des actions du jour."
+ ],
+ "special": {
+  "type": "fin_dimension",
+  "sousTitre": "10 niveaux, 60 sessions, et une façon de vous disputer qui tient sur 1 page.",
+  "dimensionTitre": "Gestion des conflits",
+  "titreDiplome": "⟨Experte|Expert⟩ en gestion des conflits",
+  "statsDiplome": "60 sessions · 10 quiz validés · 1 charte du couple",
+  "pont": {
+   "texte": "2 dimensions prolongent directement ce travail : Confiance et soutien, où les limites tenues deviennent de la sécurité, et Projet commun, où les désaccords apprivoisés deviennent des décisions à 2. Les autres dimensions du programme t'attendent quand tu voudras, et elles trouveront chez vous un terrain déjà préparé.",
+   "derniereLigne": "Votre charte des disputes rejoint votre charte du couple : chaque dimension terminée y ajoute sa page."
+  }
+ }
+}
