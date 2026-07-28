@@ -1,0 +1,890 @@
+{
+ "id": "GDC.6",
+ "dimension": "gestion_conflits",
+ "niveau": 6,
+ "titre": "réparer après la dispute",
+ "phase": "pratiquer",
+ "sessions": [
+  {
+   "numero": 1,
+   "titre": "l'après, là où la dispute continue",
+   "rappels": [
+    {
+     "id": "GDC.6.S1.R1",
+     "type": "qcm",
+     "question": "L'annonce qui ouvre vraiment un désaccord contient :",
+     "options": [
+      "« il faut qu'on parle », le reste suivra",
+      "le sujet et l'heure dans la même phrase",
+      "une pointe de reproche, pour montrer l'enjeu",
+      "le moins de détails possible"
+     ],
+     "bonneReponse": 1,
+     "feedback": "nommer et dater transforme l'embuscade en projet commun : ce niveau va s'en resservir pour rouvrir les incidents.",
+     "contexte": "Niveau 5."
+    },
+    {
+     "id": "GDC.6.S1.R2",
+     "type": "qcm",
+     "question": "Le « c'est ça » que tu cherches en reformulant sert à :",
+     "options": [
+      "montrer ta bonne volonté",
+      "vérifier que tu tiens la vraie position d'en face avant de répondre",
+      "faire admettre ta version",
+      "gagner du temps"
+     ],
+     "bonneReponse": 1,
+     "feedback": "on ne répond juste qu'à ce qu'on a entendu juste : le débrief de cette semaine reposera entièrement sur ce geste.",
+     "contexte": "Niveau 5 encore."
+    },
+    {
+     "id": "GDC.6.S1.R3",
+     "type": "qcm",
+     "question": "Aucune solution n'a émergé au bout de la scène. L'atterrissage qui réussit quand même :",
+     "options": [
+      "prolonger jusqu'à trouver",
+      "le constat à 2, posé à voix haute, souvent avec un rendez-vous de plus loin",
+      "un accord de façade pour finir",
+      "enterrer le sujet"
+     ],
+     "bonneReponse": 1,
+     "feedback": "un désaccord peut réussir sans être résolu : décision ou constat, plus le lien intact, c'est la règle du succès.",
+     "contexte": "Niveau 5 toujours."
+    },
+    {
+     "id": "GDC.6.S1.P1",
+     "type": "auto_positionnement",
+     "kicker": "Vérification de ta prédiction",
+     "rappelStockage": {
+      "exerciceId": "GDC.5.S5.PRED",
+      "etiquette": "Ton pari du niveau 5",
+      "repli": "Repense au pari posé en fin de niveau 5 : mener la scène complète sur ta dispute témoin."
+     },
+     "question": "Au niveau 5, tu avais parié sur la scène complète menée sur ta dispute témoin. Verdict ?",
+     "options": [
+      "Aboutie : décision ou constat posé, lien intact",
+      "Entamée, mais un des temps a lâché en route",
+      "Le rendez-vous n'a pas encore été posé"
+     ],
+     "feedbacksParOption": [
+      "le débrief va te montrer ce qui a marché, pour le refaire exprès.",
+      "exactement la matière d'un 1er débrief : l'incident est frais et personne n'a fauté.",
+      "ce niveau donne une raison de plus d'y aller : une scène suivie d'un après organisé fait 2 fois moins peur."
+     ],
+     "stocke": true
+    }
+   ],
+   "fiche": {
+    "titre": "l'après, là où la dispute continue",
+    "resume": "Le dernier mot est dit, et pourtant rien n'est fini. Il reste 2 choses sur la table. L'**incident** d'abord : ce qui s'est passé n'est pas compris, et ce qui n'est pas compris se rejouera, même sujet, mêmes répliques, même sortie de route. La **dette** ensuite : les mots trop durs, le ton, la porte, tout ça a débité le lien, et régler le sujet ne recrédite pas le compte, ce sont 2 comptabilités différentes. D'où la contre-intuition du jour : une dispute terminée n'est pas une dispute **finie**, et ce qui se joue dans les heures qui suivent pèse souvent plus que la dispute elle-même. C'est là que la plupart des couples improvisent : on fait comme si de rien, le froid dure, ou l'un force un « c'est bon, on oublie » qui n'oublie rien. Ce niveau installe le **protocole d'après**, en 2 chantiers : le **débrief**, qui traite l'incident, et la **réparation**, qui rembourse la dette. Les 2 se font à froid, séparément, et aucun n'exige la participation de «p» pour commencer.",
+    "contenu": "Pourquoi l'après est-il si décisif ? Parce que c'est lui qui écrit la mémoire de la dispute. Le même incident, suivi d'un froid de 3 jours, s'archive comme une blessure ; suivi d'un débrief et d'un geste, il s'archive comme une histoire que le couple a traversée. Et c'est cette archive, pas l'incident, qui décide de la couleur de la prochaine dispute : on n'entre pas pareil dans un désaccord selon qu'on sort d'une blessure ou d'une traversée.\n\nUn mot sur le « c'est bon, on oublie », parce qu'il a bonne réputation : parfois, sur un accroc minuscule, il est exactement ça, bon. Le piège est d'en faire la politique générale. Ce qui s'oublie sur commande ne s'efface pas, ça se range, et les sujets rangés ressortent chargés, tu l'as vu dès le niveau 2. Si tu te sens encore ⟨heurtée|heurté⟩ le lendemain, le sujet n'était pas de la taille d'un oubli.\n\nDernier cadrage : tout ne se débriefe pas. L'accroc de 2 minutes réglé sur place n'a pas besoin d'une réunion ; le protocole d'après est pour les disputes qui laissent une trace, celles dont on reparle dans sa tête le lendemain. Ta dispute témoin en connaît le chemin : c'est elle qui servira de matière au 1er débrief de la semaine."
+   },
+   "exercices": [
+    {
+     "id": "GDC.6.S1.E1",
+     "type": "vrai_faux",
+     "affirmation": "Une fois le sujet réglé par une décision, le lien est automatiquement remboursé.",
+     "bonneReponse": false,
+     "feedback": "faux. Le sujet et le lien tiennent 2 comptabilités : la décision solde le désaccord, pas les mots trop durs qui l'ont accompagné. La dette du lien se rembourse à part, c'est le chantier réparation."
+    },
+    {
+     "id": "GDC.6.S1.E2",
+     "type": "qcm",
+     "question": "Les 2 chantiers du protocole d'après :",
+     "options": [
+      "l'excuse et la revanche",
+      "le débrief, qui traite l'incident, et la réparation, qui rembourse la dette",
+      "le silence et le temps",
+      "la preuve et le verdict"
+     ],
+     "bonneReponse": 1,
+     "feedback": "comprendre ce qui s'est passé, recréditer ce qui a été débité : 2 chantiers séparés, tous les 2 à froid."
+    },
+    {
+     "id": "GDC.6.S1.E3",
+     "type": "qcm",
+     "question": "Qu'est-ce qui reste sur la table ?",
+     "options": [
+      "rien, le problème du colis est réglé",
+      "l'incident à comprendre et la dette à rembourser : le colis n'était que le sujet",
+      "la question de savoir qui a commencé",
+      "une bonne raison d'éviter le sujet des colis"
+     ],
+     "bonneReponse": 1,
+     "feedback": "le sujet est soldé, pas la soirée : le ton et la vieille histoire ont débité le compte, et le dérapage se rejouera s'il n'est pas compris.",
+     "contexte": "Hier soir, le colis important que «p» devait retirer est reparti au dépôt, et la discussion a dérapé : ton de procès, vieille histoire ressortie, chacun son écran pour finir. Ce matin, le point relais a rouvert, le colis sera récupéré."
+    },
+    {
+     "id": "GDC.6.S1.E4",
+     "type": "association",
+     "consigne": "Associe chaque lendemain de dispute à ce qu'il fabrique.",
+     "gauche": [
+      "on fait comme si de rien, sujets légers et regards qui glissent",
+      "un froid installé, service minimum pendant 3 jours",
+      "« c'est bon, on oublie », décrété par l'un des 2",
+      "un débrief posé et 1 geste de réparation"
+     ],
+     "droite": [
+      "une dette qui court : le compte reste débité et chacun le sait",
+      "une archive de traversée : la prochaine dispute partira de plus haut",
+      "un rangement forcé : le sujet ressortira chargé",
+      "une archive de blessure : l'incident non compris attend sa rediffusion"
+     ],
+     "paires": [
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "feedback": "4 lendemains possibles pour la même dispute : c'est l'après qui écrit la mémoire, pas l'incident."
+    },
+    {
+     "id": "GDC.6.S1.E5",
+     "type": "auto_positionnement",
+     "question": "Fil rouge du niveau, donnée d'entrée. Après vos vraies disputes, il se passe quoi, le plus souvent : on fait comme si de rien, un froid qui dure puis ça revient tout seul, on en reparle parfois sans méthode, ou ça dépend tellement des fois ? (Note aussi à part ce qui te manque le plus dans l'après : comprendre ce qui s'est vraiment passé, réparer ce que ça a abîmé, ou les 2, franchement.)",
+     "options": [
+      "On fait comme si de rien",
+      "Un froid qui dure, puis ça revient tout seul",
+      "On en reparle, parfois, sans méthode",
+      "Ça dépend tellement des fois"
+     ],
+     "feedbackCommun": "pas de bonne réponse : tes 2 choix sont enregistrés, et le protocole de la session 5 commencera par ce manque-là.",
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "GDC.6.F1",
+    "texte": "une dispute terminée n'est pas finie : il reste l'incident à comprendre et la dette du lien à rembourser, 2 comptabilités que la décision ne solde pas. L'après écrit la mémoire de la dispute, blessure ou traversée, et c'est cette archive qui colore la suivante. Protocole d'après : le débrief plus la réparation, à froid."
+   },
+   "action": {
+    "declencheur": "ce soir, 5 minutes au calme.",
+    "action": "repense au lendemain de ta dernière vraie dispute avec «p» et nomme-le : comme si de rien, froid, oubli décrété, ou vrai après ? Sans procès, c'est un relevé de compteur.",
+    "variante": "posez-vous la question en miroir, chacun décrit le lendemain type vu de sa place. Les 2 réponses diffèrent souvent, et c'est déjà une information.",
+    "varianteBis": "note ce que la dernière dispute a laissé chez toi de non compris : 1 phrase, 1 question. C'est la matière du débrief de cette semaine.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, le 1er chantier : le débrief, ou pourquoi 1 dispute fait toujours 2 films."
+  },
+  {
+   "numero": 2,
+   "titre": "le débrief, 2 films pour 1 dispute",
+   "rappels": [
+    {
+     "id": "GDC.6.S2.R1",
+     "type": "vrai_faux",
+     "affirmation": "Régler le sujet par une bonne décision rembourse aussi la dette du lien.",
+     "bonneReponse": false,
+     "feedback": "faux. 2 comptabilités : la décision solde le désaccord, la réparation recrédite le lien. L'une sans l'autre laisse un compte ouvert.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "GDC.6.S2.R2",
+     "type": "qcm",
+     "question": "Les 2 chantiers de l'après, dans l'ordre où ce niveau les traite :",
+     "options": [
+      "la réparation, puis le débrief",
+      "le débrief, qui comprend l'incident, puis la réparation, qui rembourse la dette",
+      "le verdict, puis la sanction",
+      "l'oubli, puis le pardon"
+     ],
+     "bonneReponse": 1,
+     "feedback": "comprendre d'abord, recréditer ensuite, et les 2 à froid. Aujourd'hui et demain, le débrief ; après-demain, la réparation."
+    }
+   ],
+   "fiche": {
+    "titre": "le débrief, 2 films pour 1 dispute",
+    "resume": "Rouvrir un incident sans le rejouer demande 1 cadre et 1 renversement. Le cadre, tu l'as déjà : le **rendez-vous**, hérité du niveau 5, sujet plus heure, à froid, jamais dans la foulée ni jamais du tout, plutôt le lendemain ou le surlendemain, quand les corps sont redescendus et la mémoire encore fraîche. L'annonce se fait en 1 phrase : « je repensais à hier soir, j'aimerais qu'on comprenne ce qui s'est passé, pas qu'on recommence : demain après dîner ? » Le renversement, c'est la contre-intuition du jour : il n'existe pas une vérité de la dispute, il existe 2 **films**. La même soirée, filmée par 2 caméras placées à 2 endroits, avec 2 bandes-son intérieures : les 2 films sont vrais, et aucun n'est complet. Le but du débrief n'est donc pas d'établir le bon film, c'est que chacun ait **vu le film de l'autre**. Un débrief réussit à l'instant précis où tu peux raconter la soirée de «p» de l'intérieur, et réciproquement. Le procès cherche un gagnant ; le débrief cherche 2 spectateurs.",
+    "contenu": "Pourquoi 2 films, et pas 1 vérité plus 1 erreur ? Parce qu'une dispute n'est pas un événement, c'est 2 expériences simultanées : chacun a vu des gestes différents, entendu des tons différents, et surtout senti des choses que l'autre ne peut pas deviner. Contester le film de «p», c'est contester ce que «p» a vécu, et personne ne lâche son vécu sous la pression ; le reconnaître comme un vrai film, c'est rendre l'échange possible. Tu retrouves ici la règle hypothèse contre verdict, appliquée au passé.\n\n2 précisions de cadre. Le moment d'abord : à chaud, le débrief se transforme en 2e mi-temps ; trop tard, la mémoire a réécrit les scènes. La fenêtre utile tient entre le lendemain et quelques jours, tant que les détails sont là. Le périmètre ensuite, hérité lui aussi : 1 débrief, 1 incident. On débriefe la soirée du colis, pas la relation, pas le mois, pas les habitudes de toujours : les grands dossiers ont leurs propres niveaux.\n\nEt si «p» décline ? Le débrief à 2 se propose, jamais ne s'impose ; un refus n'annule pas le chantier, il le déplace. Un débrief solo, ton film revu honnêtement avec la question « qu'est-ce que je n'ai pas vu de sa place ? », change déjà la prochaine dispute, parce qu'il te change toi."
+   },
+   "exercices": [
+    {
+     "id": "GDC.6.S2.E1",
+     "type": "qcm",
+     "question": "Le but d'un débrief réussi :",
+     "options": [
+      "établir enfin la version exacte des faits",
+      "que chacun ait vu le film de l'autre, de l'intérieur",
+      "obtenir des excuses complètes",
+      "prouver que ta mémoire est la bonne"
+     ],
+     "bonneReponse": 1,
+     "feedback": "le procès cherche un gagnant, le débrief cherche 2 spectateurs : la version exacte n'existe pas, il y a 2 films vrais et incomplets."
+    },
+    {
+     "id": "GDC.6.S2.E2",
+     "type": "tri",
+     "consigne": "Classe ces 6 phrases de débrief : langage des 2 films, ou langage du procès ?",
+     "categories": [
+      "Langage des 2 films",
+      "Langage du procès"
+     ],
+     "items": [
+      {
+       "texte": "« raconte-moi ta soirée d'hier, je veux la voir de ta place »",
+       "categorie": 0
+      },
+      {
+       "texte": "« reconnais d'abord que tu as commencé »",
+       "categorie": 1
+      },
+      {
+       "texte": "« dans mon film à moi, à ce moment-là, j'étais au mur »",
+       "categorie": 0
+      },
+      {
+       "texte": "« tout le monde aurait réagi comme moi »",
+       "categorie": 1
+      },
+      {
+       "texte": "« qu'est-ce que j'ai raté de ce que tu vivais ? »",
+       "categorie": 0
+      },
+      {
+       "texte": "« les faits sont les faits, j'ai la mémoire des dates »",
+       "categorie": 1
+      }
+     ],
+     "feedback": "le langage des films s'intéresse aux 2 vécus ; celui du procès cherche un tribunal, et le tribunal rejoue la dispute."
+    },
+    {
+     "id": "GDC.6.S2.E3",
+     "type": "qcm",
+     "question": "Quelle réouverture pose un débrief ?",
+     "options": [
+      "« il faut qu'on parle de ton comportement de samedi »",
+      "« je repensais à samedi : j'aimerais qu'on comprenne ce qui s'est passé, chacun sa version, demain après le travail ? »",
+      "tu attends que ça remonte tout seul à la prochaine occasion",
+      "« on oublie samedi, d'accord ? c'est mieux pour tout le monde »"
+     ],
+     "bonneReponse": 1,
+     "feedback": "sujet, heure, et le contrat des 2 films annoncé d'entrée. La a ouvre un procès, la c programme une rediffusion, la d range un sujet chargé.",
+     "contexte": "Samedi, vous receviez : le dîner a dérapé devant les invités, une pique de trop, un silence glacial jusqu'au dessert. On est dimanche soir, les corps sont redescendus."
+    },
+    {
+     "id": "GDC.6.S2.E4",
+     "type": "vrai_faux",
+     "affirmation": "Si le film de «p» contredit le tien sur un moment précis, l'un des 2 se trompe forcément.",
+     "bonneReponse": false,
+     "feedback": "faux. 2 caméras, 2 places, 2 bandes-son intérieures : les films peuvent différer et être vrais tous les 2. Contester le vécu d'en face ferme le débrief ; le regarder comme un vrai film l'ouvre."
+    },
+    {
+     "id": "GDC.6.S2.E5",
+     "type": "association",
+     "consigne": "Associe chaque moment de réouverture à son effet.",
+     "gauche": [
+      "dans la foulée, à chaud, « on va s'expliquer tout de suite »",
+      "le lendemain, sur rendez-vous annoncé",
+      "3 semaines plus tard, de mémoire",
+      "jamais"
+     ],
+     "droite": [
+      "la fenêtre utile : corps redescendus, détails encore là",
+      "une 2e mi-temps : la dispute repart où elle s'était arrêtée",
+      "une rediffusion garantie : l'incident non compris attend son heure",
+      "un débat de souvenirs : les scènes ont été réécrites des 2 côtés"
+     ],
+     "paires": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     "feedback": "ni dans la foulée ni jamais : entre le lendemain et quelques jours, tant que les films sont frais."
+    }
+   ],
+   "memo": {
+    "id": "GDC.6.F2",
+    "texte": "un débrief se pose comme un rendez-vous, sujet plus heure, entre le lendemain et quelques jours, 1 incident par débrief. Il n'y a pas une vérité mais 2 films, vrais et incomplets : réussir, c'est que chacun ait vu le film de l'autre. Le procès cherche un gagnant, le débrief cherche 2 spectateurs. À 2 si «p» veut, en solo sinon."
+   },
+   "action": {
+    "declencheur": "ce soir, à froid.",
+    "action": "choisis l'incident de ton 1er débrief, la dernière occurrence de ta dispute témoin ou la scène du niveau 5, et écris ton annonce de réouverture en 1 phrase, contrat des 2 films inclus. Tu la poseras quand la session 3 t'aura donné la méthode.",
+    "variante": "raconte à «p» l'image des 2 caméras, hors de tout incident, comme une trouvaille du programme. Semée à froid, elle servira à chaud.",
+    "varianteBis": "sur un vieil accroc digéré, écris 2 lignes du film de «p», de l'intérieur. Exercice d'échauffement : le débrief muscle exactement ce geste.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, la méthode complète : du film au réglage, en 3 questions."
+  },
+  {
+   "numero": 3,
+   "titre": "le débrief, du film au réglage",
+   "rappels": [
+    {
+     "id": "GDC.6.S3.R1",
+     "type": "qcm",
+     "question": "Le débrief a réussi quand :",
+     "options": [
+      "la version exacte a été établie",
+      "chacun a vu le film de l'autre, de l'intérieur",
+      "l'un des 2 a reconnu ses torts",
+      "on a promis que ça n'arriverait plus"
+     ],
+     "bonneReponse": 1,
+     "feedback": "2 films vrais et incomplets : le succès se mesure en spectateurs, pas en verdict.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "GDC.6.S3.R2",
+     "type": "vrai_faux",
+     "affirmation": "Le meilleur débrief se fait à chaud, dans la foulée, quand tout est frais.",
+     "bonneReponse": false,
+     "feedback": "faux. À chaud, c'est une 2e mi-temps. La fenêtre utile va du lendemain à quelques jours : corps redescendus, détails encore là, et toujours sur rendez-vous."
+    }
+   ],
+   "fiche": {
+    "titre": "du film au réglage, les 3 questions",
+    "resume": "Le débrief tient en 3 **questions**, posées dans l'ordre. La 1re : **qu'est-ce que tu as vécu ?** Chacun raconte son film, l'autre écoute et reformule jusqu'au « c'est ça », l'outil du niveau 5 revient ici en pièce maîtresse ; tant que les 2 films n'ont pas été vus, on ne passe pas à la suite. La 2e : **où est-ce que ça a appuyé ?** On cherche les déclencheurs, le mot, le ton, le moment où chacun a quitté la discussion pour entrer dans la dispute ; et c'est la contre-intuition du jour : **qui a commencé** est la seule question à la fois sans réponse et sans intérêt. Sans réponse, parce que chaque début a un avant ; sans intérêt, parce qu'une dispute a des **déclencheurs**, pas un coupable, et qu'un déclencheur se règle quand un coupable se venge. La 3e : **qu'est-ce qu'on règle ?** 1 **réglage** chacun, et sa forme fait tout : jamais « je ne le referai plus », toujours « voilà ce que je ferai **à la place** ». Tu connais le principe depuis la carte des 4 : on ne supprime pas une réplique, on la remplace. « la prochaine fois que je sens le procès monter, je demande la pause au lieu de continuer » est un réglage ; « je vais faire des efforts » est un vœu.",
+    "contenu": "Pourquoi la question du commencement est-elle si tenace, alors qu'elle ne mène nulle part ? Parce qu'elle promet un soulagement : si «p» a commencé, alors ta part devient de la légitime défense. Le prix est juste exorbitant, le débrief se referme en tribunal et l'incident reste incompris. Le geste de rechange existe, tu le pratiques depuis le niveau 4 : ta part reconnue, posée en 1er dans la 2e question, « je vois le moment où j'ai appuyé, c'est quand j'ai ressorti l'histoire du garage ». Une part offerte ouvre plus de films que 10 questions.\n\nSur le réglage, 2 précisions. Sa taille d'abord : 1 seul par personne et par débrief, petit et concret, plutôt que 5 résolutions qui s'évaporent ; le réglage est une pièce qu'on ajoute au protocole, pas une nouvelle personnalité. Sa vérification ensuite : un bon réglage se reconnaît à ce qu'on pourra dire, dans 1 mois, s'il a été appliqué ou non. « être plus patient » ne se vérifie pas ; « poser le téléphone quand on se parle de la journée » se vérifie tout seul.\n\nDernier mot d'équité, le même qu'à chaque outil : ton réglage t'appartient, celui de «p» appartient à «p». Un débrief qui se termine par « donc toi, tu devrais... » vient de replonger dans le procès à la dernière marche."
+   },
+   "exercices": [
+    {
+     "id": "GDC.6.S3.E1",
+     "type": "remise_en_ordre",
+     "consigne": "Remets le débrief dans l'ordre de ses 3 questions.",
+     "items": [
+      "qu'est-ce qu'on règle ? 1 réglage chacun, formulé à la place",
+      "qu'est-ce que tu as vécu ? les 2 films, reformulés jusqu'au « c'est ça »",
+      "où est-ce que ça a appuyé ? les déclencheurs, sans chercher de coupable"
+     ],
+     "ordreCorrect": [
+      1,
+      2,
+      0
+     ],
+     "feedback": "les films d'abord : on ne peut pas repérer où ça a appuyé dans un film qu'on n'a pas vu, ni régler ce qu'on n'a pas repéré."
+    },
+    {
+     "id": "GDC.6.S3.E2",
+     "type": "qcm",
+     "question": "Les 2 films sont vus, les déclencheurs posés. Quel réglage tient ?",
+     "options": [
+      "« je vais arrêter d'être maniaque de la température »",
+      "« on verra, chacun fait des efforts »",
+      "« la prochaine fois que je veux changer le thermostat, je le dis à voix haute au lieu de le faire en douce »",
+      "« toi, tu devrais juste mettre un pull »"
+     ],
+     "bonneReponse": 2,
+     "feedback": "concret, à la place, vérifiable dans 1 mois. La a est un vœu, la b un brouillard, la d le procès qui revient à la dernière marche.",
+     "contexte": "Débrief de la guerre du thermostat : montée à 21, redescente en douce à 18, gros mots sur la facture, soirée gâchée."
+    },
+    {
+     "id": "GDC.6.S3.E3",
+     "type": "qcm",
+     "question": "Pourquoi « qui a commencé » est-elle la question interdite du débrief ?",
+     "options": [
+      "parce qu'elle est impolie",
+      "parce que chaque début a un avant, et qu'un coupable se venge quand un déclencheur se règle",
+      "parce que la réponse est toujours toi",
+      "elle n'est pas interdite si on a des preuves"
+     ],
+     "bonneReponse": 1,
+     "feedback": "sans réponse et sans intérêt : le tribunal referme les films, et l'incident reste incompris. La question utile est « où est-ce que ça a appuyé »."
+    },
+    {
+     "id": "GDC.6.S3.E4",
+     "type": "tri",
+     "consigne": "Classe ces 6 conclusions de débrief : réglage qui tient, ou vœu ou procès déguisé ?",
+     "categories": [
+      "Réglage qui tient",
+      "Vœu ou procès déguisé"
+     ],
+     "items": [
+      {
+       "texte": "« quand je rentre à cran, je le dis en arrivant au lieu de le faire deviner »",
+       "categorie": 0
+      },
+      {
+       "texte": "« je serai plus à l'écoute, promis »",
+       "categorie": 1
+      },
+      {
+       "texte": "« je propose qu'on garde le sujet argent pour un rendez-vous dédié, pas les soirs de semaine »",
+       "categorie": 0
+      },
+      {
+       "texte": "« il faudrait que tu apprennes à te calmer »",
+       "categorie": 1
+      },
+      {
+       "texte": "« la prochaine fois que je sens la pique arriver, je sors ma plainte ciblée »",
+       "categorie": 0
+      },
+      {
+       "texte": "« on va faire attention tous les 2 »",
+       "categorie": 1
+      }
+     ],
+     "feedback": "le test du mois : a, c, e se vérifieront tout seuls ; b, d, f s'évaporeront, ou se retourneront."
+    },
+    {
+     "id": "GDC.6.S3.E5",
+     "type": "auto_positionnement",
+     "question": "Fil rouge du niveau, donnée de mi-parcours. Des 3 questions du débrief, la plus difficile pour toi : raconter mon film sans le transformer en réquisitoire, écouter le film de «p» sans le corriger, ou trouver un réglage à la place, concret, de mon côté ? (Note aussi à part où tu en es pour poser ton 1er débrief cette semaine : ⟨partante|partant⟩ avec l'annonce déjà écrite, d'accord sur l'idée mais à tester d'abord en solo, ou pas encore, en train de relire le mode d'emploi.)",
+     "options": [
+      "Raconter mon film sans le transformer en réquisitoire",
+      "Écouter le film de «p» sans le corriger",
+      "Trouver un réglage à la place, concret, de mon côté"
+     ],
+     "feedbackCommun": "pas de bonne réponse : tes 2 choix sont enregistrés, et le protocole de la session 5 s'ajustera à ta porte d'entrée.",
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "GDC.6.F3",
+    "texte": "le débrief en 3 questions : qu'est-ce que tu as vécu (2 films, reformulés jusqu'au « c'est ça »), où est-ce que ça a appuyé (des déclencheurs, pas un coupable : qui a commencé est sans réponse et sans intérêt), qu'est-ce qu'on règle (1 réglage chacun, à la place, vérifiable dans 1 mois). Ta part reconnue ouvre la 2e question ; le réglage de «p» ne t'appartient pas."
+   },
+   "action": {
+    "declencheur": "le créneau que tu choisis d'ici 2 jours, l'annonce d'hier en main.",
+    "action": "pose ton 1er débrief sur l'incident choisi, les 3 questions dans l'ordre, la reformulation en bandoulière. Si «p» décline, fais-le en solo par écrit : ton film, le sien imaginé honnêtement, ton réglage.",
+    "variante": "terminez le débrief en nommant chacun 1 chose que l'autre a bien faite pendant la dispute elle-même. Il y en a toujours 1.",
+    "varianteBis": "la reformulation du niveau 5 revient ici, sa fenêtre est arrivée : avant le débrief, réécris la position de «p» sur l'incident, celle que «p» signerait. C'est ton échauffement de spectateur.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, le 2e chantier : la réparation, ou comment rembourser sans capituler."
+  },
+  {
+   "numero": 4,
+   "titre": "la réparation, rembourser sans capituler",
+   "rappels": [
+    {
+     "id": "GDC.6.S4.R1",
+     "type": "qcm",
+     "question": "La question interdite du débrief :",
+     "options": [
+      "qu'est-ce que tu as vécu ?",
+      "où est-ce que ça a appuyé ?",
+      "qui a commencé ?",
+      "qu'est-ce qu'on règle ?"
+     ],
+     "bonneReponse": 2,
+     "feedback": "chaque début a un avant : une dispute a des déclencheurs, pas un coupable, et un coupable se venge quand un déclencheur se règle.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "GDC.6.S4.R2",
+     "type": "qcm",
+     "question": "La forme du réglage qui tient :",
+     "options": [
+      "« je ne le referai plus »",
+      "« je vais faire des efforts »",
+      "« voilà ce que je ferai à la place », concret et vérifiable dans 1 mois",
+      "« toi, tu devrais surtout... »"
+     ],
+     "bonneReponse": 2,
+     "feedback": "on ne supprime pas une réplique, on la remplace : le vœu s'évapore, le réglage se vérifie tout seul."
+    }
+   ],
+   "fiche": {
+    "titre": "la réparation, rembourser sans capituler",
+    "resume": "Le débrief a traité l'incident ; reste la **dette**. Chaque accroc débite le **compte** du lien, et ce compte a une loi que la recherche sur les couples stables résume en 1 ordre de grandeur, l'unique chiffre de toute la dimension : il faut autour de 5 gestes qui **créditent** pour absorber 1 accroc qui débite. Le lien ne tient pas l'équilibre, il exige l'excédent. D'où le chantier du jour : rembourser, avec 2 monnaies. L'**excuse pleine** d'abord, et sa grammaire est stricte : elle nomme le **moment précis**, « ce que j'ai dit sur ta famille », elle reconnaît l'**impact**, « ça t'a fait mal, et je le comprends », et elle ne porte ni **si** ni **mais** ; « je m'excuse si tu l'as mal pris » n'est pas une petite excuse, c'est une dette rechargée, tu le sais depuis le niveau 4. Le **geste** ensuite, la monnaie sans mots : le thé apporté, la main posée, le message de midi. Et la contre-intuition qui libère tout : réparer n'est pas **capituler**. L'excuse pleine porte sur la manière, jamais sur le fond ; tu peux maintenir ta position entière sur le sujet et rembourser entièrement le ton, la pique, la porte. 2 dossiers, 2 réponses.",
+    "contenu": "Pourquoi l'excuse pleine coûte-t-elle si cher à prononcer ? Parce qu'elle semble donner raison sur tout, alors qu'elle ne donne raison que sur 1 moment. La séparer du fond change tout : « sur la répartition des trajets, je pense toujours ce que j'ai dit ; sur le ton que j'ai pris et la pique sur ta mère, je suis ⟨désolée|désolé⟩, c'était en dessous de nous. » Position intacte, dette soldée. C'est le même geste de précision que ta part reconnue, appliqué au registre du lien.\n\nSur le geste sans mots, 1 frontière et 1 clé. La frontière : la réparation est ponctuelle, elle solde un accroc ; les gestes entretenus dans la durée, ceux qui font l'excédent du compte au quotidien, sont un art à part entière et appartiennent à la dimension Langages d'amour. La clé : un geste de réparation se dépose et ne se facture pas. Le thé posé avec un regard suffit ; le thé posé avec « tu vois tous les efforts que je fais » vient d'être encaissé par la personne qui le tendait.\n\nDernier mot d'ordre : la réparation n'attend pas le débrief, et ne le remplace pas. On peut déposer un geste le soir même et débriefer 2 jours plus tard ; les 2 chantiers roulent en parallèle, chacun sa comptabilité."
+   },
+   "exercices": [
+    {
+     "id": "GDC.6.S4.E1",
+     "type": "association",
+     "consigne": "Associe chaque tentative à ce qu'elle est.",
+     "gauche": [
+      "« je m'excuse si tu l'as mal pris »",
+      "« ce que j'ai dit sur ta sœur, je le retire : ça t'a fait mal et je le comprends »",
+      "un café déposé sans un mot, avec un vrai regard",
+      "« bon, ok, tu avais raison sur tout, on n'en parle plus »"
+     ],
+     "droite": [
+      "une excuse pleine : moment précis, impact reconnu, ni si ni mais",
+      "une capitulation : le fond bradé pour acheter le calme",
+      "une dette rechargée : l'excuse qui accuse la réception",
+      "un geste qui crédite : la monnaie sans mots"
+     ],
+     "paires": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "feedback": "réparer porte sur la manière ; ni la fausse excuse ni la reddition ne remboursent quoi que ce soit."
+    },
+    {
+     "id": "GDC.6.S4.E2",
+     "type": "qcm",
+     "question": "Quelle réparation est juste ?",
+     "options": [
+      "« je m'excuse si ma phrase est mal passée, mais la révision était ta mission »",
+      "« oublions tout, la révision c'était ma faute aussi au fond »",
+      "« ma phrase sur le rien du tout, je la retire : elle a fait mal et elle était injuste. Sur la révision, j'aimerais qu'on trouve un vrai système. »",
+      "un silence digne jusqu'à ce que ça passe"
+     ],
+     "bonneReponse": 2,
+     "feedback": "le mot est remboursé en plein, la position sur le fond reste entière, et le sujet repart vers une solution. La a recharge la dette, la b capitule, la d la laisse courir.",
+     "contexte": "La révision de la voiture est passée à la trappe, panne au pire moment, et dans la dispute tu as lâché un « on ne peut vraiment compter sur toi pour rien ». Le fond te semble toujours vrai : la révision était sa mission."
+    },
+    {
+     "id": "GDC.6.S4.E3",
+     "type": "vrai_faux",
+     "affirmation": "Présenter une excuse pleine sur ta manière t'oblige à lâcher ta position sur le fond.",
+     "bonneReponse": false,
+     "feedback": "faux. 2 dossiers, 2 réponses : la manière se rembourse en entier, le fond se discute comme avant, souvent mieux. Réparer n'est pas capituler, c'est séparer."
+    },
+    {
+     "id": "GDC.6.S4.E4",
+     "type": "qcm",
+     "question": "Dans ce niveau-ci, le geste de réparation sert à :",
+     "options": [
+      "remplacer les gestes du quotidien",
+      "solder un accroc précis, ponctuellement : l'entretien de l'excédent, lui, est le territoire de Langages d'amour",
+      "prouver sa bonne foi une fois pour toutes",
+      "éviter d'avoir à s'excuser"
+     ],
+     "bonneReponse": 1,
+     "feedback": "la réparation est une monnaie d'appoint, pas une politique : le fonds de roulement du compte se construit ailleurs, geste après geste.",
+     "contexte": "Pont avec la dimension Langages d'amour. Le compte du lien vit d'excédent au quotidien, et chacun a ses gestes qui comptent double, ceux qui le touchent vraiment."
+    },
+    {
+     "id": "GDC.6.S4.E5",
+     "type": "remise_en_ordre",
+     "consigne": "Remets l'excuse pleine dans l'ordre.",
+     "items": [
+      "laisser atterrir, sans exiger de réponse ni de retour d'excuse",
+      "nommer le moment précis, pas un brouillard de torts",
+      "reconnaître l'impact chez «p», sans le discuter",
+      "vérifier qu'aucun si ni mais ne s'est glissé dans la phrase"
+     ],
+     "ordreCorrect": [
+      1,
+      2,
+      3,
+      0
+     ],
+     "feedback": "le moment, l'impact, la phrase propre, puis le silence qui laisse la réparation faire son travail : une excuse qui réclame un reçu n'a rien remboursé."
+    }
+   ],
+   "memo": {
+    "id": "GDC.6.F4",
+    "texte": "le compte du lien exige l'excédent : autour de 5 gestes qui créditent pour 1 accroc qui débite. Rembourser a 2 monnaies : l'excuse pleine (moment précis, impact reconnu, ni si ni mais, et on laisse atterrir) et le geste déposé sans facture. Réparer n'est pas capituler : la manière se rembourse en plein, le fond reste discutable. « je m'excuse si » recharge la dette."
+   },
+   "action": {
+    "declencheur": "aujourd'hui, à froid, qu'il y ait eu accroc récent ou pas.",
+    "action": "s'il reste une dette ouverte avec «p», même vieille et même petite, dépose 1 remboursement : excuse pleine si des mots ont dépassé, geste sans facture sinon. S'il n'y a aucune dette, dépose 1 geste qui crédite, pour l'excédent.",
+    "variante": "racontez-vous chacun le geste de réparation qui marche le mieux sur vous. Les monnaies diffèrent souvent d'une personne à l'autre, autant connaître la bonne.",
+    "varianteBis": "réécris une vieille excuse en « si » que tu as prononcée un jour, version pleine : moment, impact, phrase propre. Pour la prochaine fois, elle existera déjà.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, la réparation qui n'attend pas la fin : les perches, à tendre et surtout à voir."
+  },
+  {
+   "numero": 5,
+   "titre": "les perches, la réparation en direct",
+   "rappels": [
+    {
+     "id": "GDC.6.S5.R1",
+     "type": "qcm",
+     "question": "Ce qui distingue l'excuse pleine de « je m'excuse si tu l'as mal pris » :",
+     "options": [
+      "la longueur",
+      "le moment nommé et l'impact reconnu, sans si ni mais : l'autre version accuse la réception et recharge la dette",
+      "le ton seulement",
+      "rien, c'est pareil en plus poli"
+     ],
+     "bonneReponse": 1,
+     "feedback": "l'excuse pleine rembourse la manière et laisse le fond intact ; l'excuse en si transforme la blessure en malentendu de l'autre.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "GDC.6.S5.R2",
+     "type": "qcm",
+     "question": "La dispute d'avant-hier sur le linge des invités mérite un débrief. La bonne annonce :",
+     "options": [
+      "« il faut qu'on reparle de ton attitude »",
+      "« je repensais à mardi soir : j'aimerais qu'on comprenne ce qui s'est passé, chacun sa version, demain après le dîner ? »",
+      "attendre la prochaine dispute pour tout traiter d'un coup",
+      "« on oublie mardi, c'est mieux »"
+     ],
+     "bonneReponse": 1,
+     "feedback": "sujet, heure, contrat des 2 films : la fenêtre utile est encore ouverte, et l'annonce promet un débrief, pas un procès.",
+     "contexte": "Retour à la réouverture (session 2)."
+    }
+   ],
+   "fiche": {
+    "titre": "les perches, la réparation en direct",
+    "resume": "Dernière pièce, et elle se joue pendant la dispute elle-même. Au milieu de la montée, il arrive qu'un des 2 tende une **perche** : une phrase ou un geste qui propose 1 seconde de trêve. « attends, on reprend ? », l'autodérision, « je dis n'importe quoi là », le demi-sourire, la main qui cherche l'autre, le surnom des bons jours. Les perches sont petites, souvent maladroites, toujours fragiles, et la personne qui les tend risque quelque chose. Voici la contre-intuition qui clôt le niveau : ce qui manque aux couples en difficulté, ce ne sont presque jamais les perches **tendues**, c'est l'œil pour les **voir**. En pleine montée, ton alarme classe tout ce qui vient d'en face comme une attaque, et la perche passe pour une diversion, une moquerie, une fuite ; manquée, elle fait plus de dégâts qu'une réplique ratée, précisément à cause de ce risque pris. **Saisir** compte donc plus que tendre, et saisir tient en 2 gestes : répondre à la perche, pas au dossier, « ok, on reprend », et accepter la trêve d'1 seconde même si le sujet n'est pas fini. Le sujet attendra ; il attend toujours mieux après une perche saisie.",
+    "contenu": "Pourquoi les perches sont-elles si faciles à manquer ? Parce qu'elles arrivent déguisées, au pire moment, portées par la personne contre qui ton corps est en train de s'armer. Il faut parfois 1 seconde de mauvaise foi assumée pour saisir, tu peux te sentir ⟨gênée|gêné⟩ de sourire au milieu de ta propre colère ; c'est exactement ce pas de côté qui casse l'escalade. Saisir une perche n'est pas donner raison, c'est accepter la trêve : le désaccord reste entier, la température vient de changer.\n\nCôté tendeur, 3 règles. Petite : 1 phrase, 1 geste, jamais un discours. Tôt : une perche tendue au 3e barreau a toutes ses chances, tendue au sommet elle se noie dans la submersion. Sans pique : l'humour qui égratigne n'est pas une perche, c'est le sarcasme du niveau 2 en costume de trêve, et il monte l'échelle au lieu d'en descendre. Si le doute existe sur la nature de ce qui vient d'en face, la règle hypothèse contre verdict tranche : traite-la en perche, le coût d'une fausse perche saisie est minuscule à côté du coût d'une vraie perche manquée.\n\nReste l'assemblage, et ton protocole d'après est complet : pendant la dispute, les perches et ta carte des 4 ; à la fin, l'atterrissage du niveau 5 ; dans les heures qui suivent, la réparation ; dans les jours qui suivent, le débrief. 4 étages, 1 seule idée : la dispute est un moment, le couple est une suite, et c'est la suite qu'on soigne.\n\nPromesse pour le niveau 7 : au niveau 7, tu rencontreras les désaccords qui ne se résolvent pas : les problèmes perpétuels, ceux qui reviennent parce qu'ils tiennent à ce que vous êtes, et l'art d'en faire un dialogue à vie plutôt qu'une guerre sans fin."
+   },
+   "exercices": [
+    {
+     "id": "GDC.6.S5.E1",
+     "type": "qcm",
+     "question": "C'est quoi, et tu fais quoi ?",
+     "options": [
+      "une diversion : « ne change pas de sujet »",
+      "une perche : tu la saisis, « ok, on est ridicules, on reprend ? », et le tri attendra 2 minutes",
+      "une moquerie : tu montes d'un cran",
+      "une perche, mais tu la garderas pour le débrief"
+     ],
+     "bonneReponse": 1,
+     "feedback": "répondre à la perche, pas au dossier, et accepter la trêve d'1 seconde : le tri se finira mieux après. Une perche se saisit en direct ou se perd.",
+     "contexte": "Tri des photos de l'année : ça vire à l'aigre sur qui garde quoi, le ton monte, et «p» lâche avec un demi-sourire : « on est en train de s'engueuler devant nos propres photos de vacances, quand même. »"
+    },
+    {
+     "id": "GDC.6.S5.E2",
+     "type": "qcm_multi",
+     "question": "Parmi ces 6 gestes en pleine montée, lesquels sont des perches ? Plusieurs réponses attendues.",
+     "options": [
+      "« attends, on reprend ? », dit en baissant le ton",
+      "« c'est fin, très fin, continue »",
+      "la main posée sur le bras, sans un mot",
+      "« de toute façon avec toi ça finit toujours pareil »",
+      "« je dis n'importe quoi là, pardon, je recommence »",
+      "le silence bras croisés jusqu'à ce que ça passe"
+     ],
+     "bonnesReponses": [
+      0,
+      2,
+      4
+     ],
+     "feedback": "le b est un sarcasme en costume de trêve, le d une généralisation qui monte l'échelle, le f un mur. La perche propose 1 seconde de trêve sans piquer."
+    },
+    {
+     "id": "GDC.6.S5.E3",
+     "type": "association",
+     "consigne": "«p» tend « bon, pause câlin et on s'y remet ? » au milieu d'une montée. Associe chaque réaction à son effet.",
+     "gauche": [
+      "« on n'est pas dans un dessin animé, réponds à ma question »",
+      "tu prends la trêve, 10 secondes, puis « ok, on la reprend, cette histoire de planning ? »",
+      "tu ris jaune et tu enchaînes sur le dossier",
+      "tu prends la trêve et tu enterres le sujet dans la foulée"
+     ],
+     "droite": [
+      "la perche saisie, le sujet préservé : trêve puis re-entrée par le bas",
+      "la perche manquée de face : la personne qui a risqué se le rappellera",
+      "la perche à moitié vue : la température ne change pas",
+      "la perche détournée : la trêve devient un enterrement, le sujet ressortira chargé"
+     ],
+     "paires": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "feedback": "saisir, c'est trêve puis retour au sujet : la perche suspend la dispute, elle ne la supprime pas."
+    },
+    {
+     "id": "GDC.6.S5.E4",
+     "type": "qcm",
+     "question": "Pourquoi saisir une perche compte-t-il plus qu'en tendre ?",
+     "options": [
+      "parce que tendre est facile",
+      "parce qu'une perche manquée coûte double : l'escalade continue et la personne qui a risqué le geste s'en souviendra",
+      "parce qu'il ne faut jamais tendre soi-même",
+      "ça ne compte pas plus, c'est équivalent"
+     ],
+     "bonneReponse": 1,
+     "feedback": "les perches existent dans presque tous les couples ; c'est l'œil qui manque. Et dans le doute, hypothèse contre verdict : traite-la en perche."
+    },
+    {
+     "id": "GDC.6.S5.E5",
+     "type": "auto_positionnement",
+     "kicker": "Verdict du fil rouge",
+     "rappelStockage": {
+      "exerciceId": "GDC.6.S1.E5",
+      "etiquette": "Ton manque dans l'après (jour 1)",
+      "repli": "Repense à ce qui te manquait le plus dans l'après le 1er jour : comprendre, réparer, ou les 2."
+     },
+     "question": "Fil rouge du niveau, verdict. Le geste d'après que tu choisis d'installer en 1er : le débrief sur rendez-vous (3 questions), l'excuse pleine (quand des mots dépassent), la perche (à tendre et à saisir), ou le geste sans facture (pour la dette et l'excédent) ? (Puis, face au prochain accroc réel, tu te sens au clair, au clair sur les outils mais à voir en conditions réelles, ou encore en lecture ?)",
+     "options": [
+      "Le débrief sur rendez-vous, 3 questions",
+      "L'excuse pleine, quand des mots dépassent",
+      "La perche, à tendre et à saisir",
+      "Le geste sans facture, pour la dette et l'excédent"
+     ],
+     "feedbackCommun": "les 3 issues se valent : un protocole s'installe accroc après accroc. Que tu te sentes au clair (le protocole d'après est prêt), au clair sur les outils mais à voir en conditions réelles, ou encore en lecture (et c'est déjà un début), tes réponses sont enregistrées pour le début du niveau 7.",
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "GDC.6.F5",
+    "texte": "la perche propose 1 seconde de trêve en pleine montée : petite, tôt, sans pique. Saisir compte plus que tendre : répondre à la perche, pas au dossier, prendre la trêve, puis revenir au sujet par le bas. Une perche manquée coûte double. Dans le doute, traite-la en perche. Protocole d'après complet : perches, atterrissage, réparation, débrief."
+   },
+   "action": {
+    "declencheur": "ce soir pour préparer, puis le prochain accroc réel, quel qu'il soit.",
+    "action": "choisis ta perche personnelle, la phrase ou le geste qui te ressemble, et note-la sur ta carte des 4, au dos. Au prochain accroc, applique le protocole d'après : perche si l'occasion passe, réparation dans les heures, débrief dans les jours. Pose ton pari, vérifié au début du niveau 7 : le débrief aura lieu, posé et tenu ; ou une réparation sortira, excuse pleine, geste ou perche saisie, sans débrief encore ; ou pas d'occasion cette fois. Les 3 issues nourriront la suite, aucune n'est un échec.",
+    "variante": "montrez-vous vos perches préférées, à froid : une perche connue se saisit 2 fois plus vite.",
+    "varianteBis": "repense à 1 perche que tu as manquée un jour, et rejoue la scène avec la perche saisie. C'est de la musculation d'œil.",
+    "varianteBisLabel": "Variante solo",
+    "saisie": {
+     "id": "GDC.6.S5.PRED",
+     "etiquette": "Ton pari pour le niveau 7",
+     "placeholder": "Le débrief aura lieu, posé et tenu / une réparation sortira (excuse pleine, geste ou perche saisie), sans débrief encore / pas d'occasion cette fois"
+    }
+   }
+  }
+ ],
+ "quiz": {
+  "seuil": 7,
+  "questions": [
+   {
+    "id": "GDC.6.Q1",
+    "type": "qcm",
+    "question": "Une fois la dispute close par une bonne décision :",
+    "options": [
+     "tout est soldé",
+     "il reste 2 chantiers : l'incident à comprendre et la dette du lien à rembourser",
+     "il reste à établir qui avait raison",
+     "il faut éviter le sujet quelques jours"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.6.Q2",
+    "type": "vrai_faux",
+    "affirmation": "Si vos 2 souvenirs de la dispute diffèrent, l'un des 2 se trompe forcément.",
+    "bonneReponse": false
+   },
+   {
+    "id": "GDC.6.Q3",
+    "type": "qcm",
+    "question": "La fenêtre utile pour poser un débrief :",
+    "options": [
+     "dans la foulée, à chaud",
+     "entre le lendemain et quelques jours, sur rendez-vous annoncé",
+     "au moins 1 mois plus tard, avec du recul",
+     "jamais, le temps arrange tout"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.6.Q4",
+    "type": "qcm",
+    "question": "« qui a commencé » est la question interdite du débrief parce que :",
+    "options": [
+     "elle est trop difficile",
+     "chaque début a un avant, et une dispute a des déclencheurs, pas un coupable",
+     "la réponse fait toujours mal",
+     "elle n'est pas interdite entre adultes"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.6.Q5",
+    "type": "qcm",
+    "question": "Le réglage qui tient, à la sortie d'un débrief :",
+    "options": [
+     "« je ne le referai plus »",
+     "« on fera tous les 2 attention »",
+     "« la prochaine fois que je sens le procès monter, je demande la pause au lieu de continuer »",
+     "« toi, tu devrais apprendre à écouter »"
+    ],
+    "bonneReponse": 2
+   },
+   {
+    "id": "GDC.6.Q6",
+    "type": "vrai_faux",
+    "affirmation": "Présenter une excuse pleine sur la manière oblige à céder sur le fond du désaccord.",
+    "bonneReponse": false
+   },
+   {
+    "id": "GDC.6.Q7",
+    "type": "qcm",
+    "question": "Ce qui fait une excuse pleine :",
+    "options": [
+     "« je m'excuse si tu l'as mal pris »",
+     "le moment précis nommé, l'impact reconnu, ni si ni mais, et on laisse atterrir",
+     "des excuses générales sur tout, pour être sûr",
+     "un cadeau à la place des mots"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.6.Q8",
+    "type": "qcm",
+    "question": "En pleine montée, «p» tente une autodérision maladroite, mi-drôle mi-ratée. Le meilleur réflexe :",
+    "options": [
+     "« ne change pas de sujet »",
+     "la traiter en perche : prendre la trêve d'1 seconde, puis revenir au sujet par le bas",
+     "l'ignorer et dérouler ton argument",
+     "répondre par une pique plus drôle"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.6.Q9",
+    "type": "qcm",
+    "question": "La 3e solution, dans un désaccord mené, c'est :",
+    "options": [
+     "la solution de «p», acceptée pour finir",
+     "ta solution, mieux vendue",
+     "celle qui n'existait pas avant la discussion, fabriquée avec les morceaux justes des 2 positions",
+     "tirer au sort"
+    ],
+    "bonneReponse": 2
+   },
+   {
+    "id": "GDC.6.Q10",
+    "type": "qcm",
+    "question": "« va te calmer », lancé à «p» en pleine montée, c'est :",
+    "options": [
+     "une vraie pause, un peu directe",
+     "la pause-expulsion : la pause se prescrit à soi-même, jamais à l'autre",
+     "une perche",
+     "un atterrissage"
+    ],
+    "bonneReponse": 1
+   }
+  ],
+  "messageValidation": "niveau 6 validé. Tes disputes ont désormais un après : le débrief en 3 questions qui échange les 2 films et sort 1 réglage vérifiable, l'excuse pleine qui rembourse la manière sans brader le fond, le geste déposé sans facture, et l'œil à perches pour la réparation qui n'attend pas la fin. Te voilà ⟨outillée|outillé⟩ pour la suite complète d'une dispute, du premier mot au lendemain. Au niveau 7, tu rencontreras les désaccords qui ne se résolvent pas : les problèmes perpétuels, ceux qui reviennent parce qu'ils tiennent à ce que vous êtes, et l'art d'en faire un dialogue à vie plutôt qu'une guerre sans fin.",
+  "messageEchec": "pas encore, et c'est une information utile plutôt qu'un problème : l'après est un territoire nouveau, et 2 chantiers plus les perches, ça se range en plusieurs passages. Relis les fiches des sessions 2, 3 et 4, laisse reposer 1 journée, puis retente le quiz. Tu seras vite ⟨prête|prêt⟩ à valider, et ton protocole d'après t'attendra au même endroit."
+ },
+ "sources": [
+  "Gottman, J., Silver, N. et Schwartz Gottman, J. : le traitement d'un incident a froid avec la validite des 2 realites subjectives, les tentatives de reparation comme marqueur central des couples qui durent, et le compte affectif du couple, d'ou provient l'ordre de grandeur d'environ 5 interactions positives pour 1 negative observe chez les couples stables (unique donnee chiffree de la dimension).",
+  "Psychologie sociale des excuses efficaces : la grammaire de l'excuse pleine (moment precis, reconnaissance de l'impact, absence de si et de mais), vulgarisee prudemment.",
+  "Gollwitzer, P. : les intentions d'implementation, arriere-plan du format des actions du jour."
+ ],
+ "special": null
+}

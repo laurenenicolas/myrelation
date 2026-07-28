@@ -45,6 +45,7 @@ import conflitsNiveau2 from '../content/conflits/niveau-2.json';
 import conflitsNiveau3 from '../content/conflits/niveau-3.json';
 import conflitsNiveau4 from '../content/conflits/niveau-4.json';
 import conflitsNiveau5 from '../content/conflits/niveau-5.json';
+import conflitsNiveau6 from '../content/conflits/niveau-6.json';
 
 /**
  * Registre des niveaux disponibles au format v2 (contenu JSON).
@@ -109,6 +110,7 @@ const V2_LEVELS: Partial<Record<DimensionKey, Record<number, LevelV2>>> = {
     3: conflitsNiveau3 as unknown as LevelV2,
     4: conflitsNiveau4 as unknown as LevelV2,
     5: conflitsNiveau5 as unknown as LevelV2,
+    6: conflitsNiveau6 as unknown as LevelV2,
   },
 };
 
