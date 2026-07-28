@@ -1,0 +1,859 @@
+{
+ "id": "GDC.9",
+ "dimension": "gestion_conflits",
+ "niveau": 9,
+ "titre": "la haute intensité, et la frontière",
+ "phase": "pratiquer",
+ "sessions": [
+  {
+   "numero": 1,
+   "titre": "quand ça déborde, suspendre",
+   "rappels": [
+    {
+     "id": "GDC.9.S1.R1",
+     "type": "qcm",
+     "question": "La phrase de désamorçage sépare :",
+     "options": [
+      "les torts et les raisons",
+      "la part d'hier, qui revient chez toi, et la part d'aujourd'hui, qui reste sur la table à sa taille",
+      "les sujets graves et légers",
+      "le fond et la forme"
+     ],
+     "bonneReponse": 1,
+     "feedback": "constat, adresse, part d'aujourd'hui : elle remet la dispute à sa vraie taille, et ce niveau va s'en servir sous pression.",
+     "contexte": "Niveau 8."
+    },
+    {
+     "id": "GDC.9.S1.R2",
+     "type": "qcm",
+     "question": "Face à la sur-réaction de «p», le geste interdit :",
+     "options": [
+      "reconnaître la douleur",
+      "offrir de la place",
+      "le diagnostic psychologique, même juste, surtout juste",
+      "réparer sa part d'aujourd'hui"
+     ],
+     "bonneReponse": 2,
+     "feedback": "il transforme l'histoire en munition : accueillir sans analyser, l'histoire de «p» appartient à «p».",
+     "contexte": "Niveau 8 encore."
+    },
+    {
+     "id": "GDC.9.S1.R3",
+     "type": "qcm",
+     "question": "Les règles de gardien de la carte des points sensibles :",
+     "options": [
+      "la carte se récite en dispute",
+      "jamais de munition, prévenir plutôt que guérir, carte vivante, colonne 2 réservée au confié",
+      "la carte rend les sujets interdits",
+      "la carte se remplit d'hypothèses"
+     ],
+     "bonneReponse": 1,
+     "feedback": "elle rend les passages soignés, pas les sujets interdits : cette semaine, elle servira de système d'alerte.",
+     "contexte": "Niveau 8 toujours."
+    },
+    {
+     "id": "GDC.9.S1.P1",
+     "type": "auto_positionnement",
+     "kicker": "Vérification de ta prédiction",
+     "rappelStockage": {
+      "exerciceId": "GDC.8.S5.PRED",
+      "etiquette": "Ton pari du niveau 8",
+      "repli": "Repense au pari posé en fin de niveau 8 : mettre en usage réel ta carte des points sensibles."
+     },
+     "question": "Au niveau 8, tu avais parié sur la carte des points sensibles en usage réel. Verdict ?",
+     "options": [
+      "Elle a servi : déminage à froid, phrase de désamorçage dite, ou accueil réussi",
+      "Écrite, pas encore servie",
+      "Encore en fouille"
+     ],
+     "feedbacksParOption": [
+      "tu vas voir ce qu'elle devient quand la pression monte vraiment.",
+      "la haute intensité est exactement le terrain où elle prendra vie.",
+      "ce niveau donne des raisons très concrètes de la finir."
+     ],
+     "stocke": true
+    }
+   ],
+   "fiche": {
+    "titre": "quand ça déborde, suspendre",
+    "resume": "La **haute intensité**, tu la reconnais de l'intérieur : la marée du niveau 2 est passée par-dessus les 2 digues à la fois, les voix montent, les mots **dépassent** la pensée, la carte des 4 reste dans la poche, et chaque outil tenté à chaud semble fondre. Voici la vérité qui change tout, et la contre-intuition d'ouverture : une dispute à haute intensité ne se **gagne** pas, et ne se **mène** pas non plus, même avec la meilleure scène du monde ; elle se **suspend**. Quand les 2 corps sont en submersion, plus personne n'écoute, plus personne ne pense, et continuer ne produit que des munitions pour la suite. Le seul geste juste est l'**interruption** : la pause du niveau 3, version prioritaire, billet de retour compris, prononcée court, « stop, je sature, on reprend à 21h ». Et que ce soit clair : suspendre n'est pas fuir, c'est la **compétence** la plus difficile de toute la dimension, celle qui protège tout le reste. Une dispute suspendue à temps se répare en 1 soirée ; une dispute menée jusqu'au bout du débordement se répare en 1 semaine.",
+    "contenu": "Pourquoi l'outillage semble-t-il fondre à haute intensité ? Parce qu'il suppose un minimum de calme disponible, et qu'en pleine submersion ce calme n'existe plus, ni chez toi ni chez «p». Ce n'est pas que les outils sont faux : c'est qu'ils s'appliquent avant la crête, ou après, jamais dessus. D'où la seule stratégie qui tienne : abaisser l'exigence au strict minimum pendant l'épisode : la suspension, le billet de retour, 1 perche si l'occasion passe, et tout le travail intelligent reporté au protocole d'après.\n\n2 précisions d'usage. La suspension à haute intensité se prononce pour soi, jamais contre l'autre : « je sature, je reviens à 21h » reste la pause, « va-t'en » reste l'expulsion, et la distinction du niveau 3 vaut double sous pression. Et le retour est non négociable : c'est lui qui sépare la suspension de l'abandon, et c'est lui qui permettra à «p» de laisser partir sans poursuivre.\n\nDernier cadrage, décisif pour la suite : tout ce niveau parle des débordements **mutuels**, ceux où les 2 dépassent et où les 2 le regrettent. La session 2 trace la frontière avec ce qui n'est pas un débordement mutuel, et cette frontière-là est l'enseignement le plus important du niveau."
+   },
+   "exercices": [
+    {
+     "id": "GDC.9.S1.E1",
+     "type": "vrai_faux",
+     "affirmation": "À haute intensité, la bonne stratégie est de mener la scène du niveau 5 avec encore plus de rigueur.",
+     "bonneReponse": false,
+     "feedback": "faux. La scène suppose du calme disponible ; en pleine submersion, il n'y en a plus nulle part. On suspend, billet de retour en main, et tout le travail intelligent se reporte au protocole d'après."
+    },
+    {
+     "id": "GDC.9.S1.E2",
+     "type": "association",
+     "consigne": "Associe chaque phrase prononcée en plein débordement à ce qu'elle est.",
+     "gauche": [
+      "« stop, je sature, on reprend à 21h »",
+      "« va te calmer ailleurs »",
+      "« très bien, je pars, débrouille-toi »",
+      "« on est ridicules là, non ? », demi-sourire"
+     ],
+     "droite": [
+      "une perche, à saisir si elle passe",
+      "la suspension : pause prioritaire, billet de retour compris",
+      "l'expulsion : la pause infligée à l'autre",
+      "l'abandon : une sortie sans retour annoncé"
+     ],
+     "paires": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       0
+      ]
+     ],
+     "feedback": "la suspension se prononce pour soi et promet un retour : c'est ce qui la distingue des 2 contrefaçons."
+    },
+    {
+     "id": "GDC.9.S1.E3",
+     "type": "qcm",
+     "question": "Pourquoi suspendre est-il une compétence et non une fuite ?",
+     "options": [
+      "parce que c'est facile",
+      "parce que le retour annoncé transforme la sortie en protection du lien : une dispute suspendue à temps se répare en 1 soirée",
+      "parce que ça évite le sujet pour toujours",
+      "ce n'est pas une compétence"
+     ],
+     "bonneReponse": 1,
+     "feedback": "suspendre demande de renoncer à gagner au moment où tout le corps veut gagner : c'est la chose la plus difficile de la dimension."
+    },
+    {
+     "id": "GDC.9.S1.E4",
+     "type": "qcm",
+     "question": "Ton meilleur geste :",
+     "options": [
+      "finir ta démonstration, elle est imparable",
+      "« stop, je sature, on se reprend à 21h30 », et tu traverses, billet posé",
+      "claquer la porte sans un mot",
+      "céder sur tout pour que ça s'arrête"
+     ],
+     "bonneReponse": 1,
+     "feedback": "plus personne n'écoute à cette hauteur : la suspension protège la soirée entière. La a fabrique des munitions, la c est un abandon, la d un apaisement à tout prix qui reviendra.",
+     "contexte": "Vendredi soir, le choix du film tourne au vinaigre : en 5 minutes, vieux dossiers ressortis des 2 côtés, voix très hautes, et tu sens tes propres mots dépasser ta pensée."
+    },
+    {
+     "id": "GDC.9.S1.E5",
+     "type": "auto_positionnement",
+     "question": "Fil rouge du niveau, donnée d'entrée. Les disputes qui débordent vraiment, chez vous, c'est : rare mais marquant à chaque fois, périodique et vous connaissez le scénario, fréquent en ce moment, ou quasi inexistant et tu prends le niveau en prévention ? (Note aussi à part ton sentiment dominant après ces épisodes : ⟨épuisée|épuisé⟩ surtout, ⟨honteuse|honteux⟩ des mots dits, ⟨inquiète|inquiet⟩ pour vous, ou ⟨soulagée|soulagé⟩ que ce soit sorti.)",
+     "options": [
+      "Rare, mais marquant à chaque fois",
+      "Périodique, on connaît le scénario",
+      "Fréquent en ce moment",
+      "Quasi inexistant, je prends le niveau en prévention"
+     ],
+     "feedbackCommun": "pas de bonne réponse : tes 2 choix sont enregistrés, et le plan de la session 4 partira de là.",
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "GDC.9.F1",
+    "texte": "la haute intensité : les 2 digues submergées, les mots qui dépassent, l'outillage qui fond. Elle ne se gagne ni ne se mène : elle se suspend, pause prioritaire, billet de retour non négociable, prononcée pour soi. Suspendre est une compétence, pas une fuite : réparée en 1 soirée contre 1 semaine. Le travail intelligent attend le protocole d'après."
+   },
+   "action": {
+    "declencheur": "ce soir, à froid, 5 minutes.",
+    "action": "écris ta phrase de suspension d'urgence, courte, avec heure de retour, prononçable en pleine tempête. Colle-la mentalement à ta phrase de désamorçage : les 2 tiennent ensemble.",
+    "variante": "racontez-vous votre dernier vrai débordement en historiens, sans procès : où la suspension aurait-elle sauvé la soirée ?",
+    "varianteBis": "repère ton signal corporel de crête, celui qui annonce que tes mots vont dépasser. Le nommer, c'est gagner la seconde qui permet de suspendre.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, l'enseignement le plus important de la dimension : la frontière."
+  },
+  {
+   "numero": 2,
+   "titre": "la frontière, ce qui n'est pas un conflit",
+   "rappels": [
+    {
+     "id": "GDC.9.S2.R1",
+     "type": "qcm",
+     "question": "Une dispute à haute intensité :",
+     "options": [
+      "se gagne avec de meilleurs arguments",
+      "se suspend : pause prioritaire, billet de retour, travail reporté au protocole d'après",
+      "se mène comme une scène normale",
+      "s'évite en cédant vite"
+     ],
+     "bonneReponse": 1,
+     "feedback": "plus personne n'écoute sur la crête : suspendre est la compétence qui protège tout le reste.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "GDC.9.S2.R2",
+     "type": "vrai_faux",
+     "affirmation": "La suspension d'urgence peut se formuler « va te calmer », si c'est dit calmement.",
+     "bonneReponse": false,
+     "feedback": "faux. La pause se prescrit à soi, jamais à l'autre, et sous pression la règle vaut double : « je sature, je reviens à 21h » suspend, « va te calmer » expulse."
+    }
+   ],
+   "fiche": {
+    "titre": "la frontière, ce qui n'est pas un conflit",
+    "resume": "Depuis le niveau 1, chaque niveau porte le même rappel ; aujourd'hui, il devient un enseignement entier. La **violence n'est pas un conflit** : ce n'est pas un conflit qui a mal tourné, c'est autre chose, qui ne se débriefe pas, ne se répare pas à 2 et ne relève d'aucun outil de ce programme. Et voici la contre-intuition qui sauve des lectures fausses dans les 2 sens : la frontière ne passe **pas par le volume**. On peut crier des 2 côtés, se dire des mots regrettés des 2 côtés, et rester dans le conflit, un conflit à réparer sérieusement, mais un conflit. Et on peut ne jamais hausser la voix et être dans la violence. Les vrais **critères** : la **peur**, quand l'un des 2 a peur de l'autre, peur de rentrer, peur de parler, peur de partir ; le **contrôle**, l'argent surveillé, les sorties permises ou non, les proches éloignés, le téléphone inspecté ; l'**asymétrie répétée**, l'un qui rabaisse, humilie, menace, et l'autre qui encaisse, épisode après épisode ; et bien sûr les **coups et les menaces**, une seule fois suffit. Face à ça, 2 adresses, à connaître par cœur : le **3919**, appel gratuit et anonyme, qui n'oblige à rien, écoute, informe et oriente, pour soi comme pour un proche ; et le **17** en cas de danger immédiat.",
+    "contenu": "Pourquoi cet enseignement dans un programme de couple ? Parce que la confusion coûte dans les 2 sens. Confondre intensité et violence fait paniquer des couples en conflit réparable, et les prive des outils qui les aideraient. Confondre violence et intensité fait pire : ça pousse à « mieux communiquer » face à ce qui n'est pas un problème de communication, à s'excuser de la peur qu'on ressent, à chercher sa part là où il n'y a pas de part. Si en lisant ces lignes tu te sens ⟨concernée|concerné⟩ du côté de la peur, même avec un doute, le 3919 existe exactement pour ce doute-là : en parler n'engage à rien, et personne n'y jugera ni la situation ni le fait de rester ou de partir.\n\n3 précisions qui comptent. La frontière ne se négocie pas à 2 : on ne demande pas à la personne qui fait peur de valider qu'elle fait peur. Elle ne s'auto-diagnostique pas non plus dans l'autre sens : un épisode mutuel qui déborde, suivi de vrais regrets des 2 côtés et de réparations réelles, est un conflit à haute intensité, le chantier des sessions 3 et 4. Et elle se surveille dans le temps : c'est la répétition asymétrique qui signe, pas l'épisode isolé, d'où l'importance d'un regard extérieur quand le doute persiste, professionnel ou 3919."
+   },
+   "exercices": [
+    {
+     "id": "GDC.9.S2.E1",
+     "type": "qcm",
+     "question": "La frontière entre conflit et violence passe par :",
+     "options": [
+      "le volume sonore",
+      "la peur, le contrôle, l'asymétrie répétée, les coups et les menaces",
+      "la fréquence des disputes",
+      "le nombre de mots regrettés"
+     ],
+     "bonneReponse": 1,
+     "feedback": "on peut crier des 2 côtés et rester dans le conflit ; on peut parler doucement et être dans le contrôle. Le bruit ne dit rien, la peur dit tout."
+    },
+    {
+     "id": "GDC.9.S2.E2",
+     "type": "vrai_faux",
+     "affirmation": "Un épisode bruyant où les 2 ont dépassé, suivi de vrais regrets et de réparations des 2 côtés, relève de la violence.",
+     "bonneReponse": false,
+     "feedback": "faux. C'est un conflit à haute intensité, mutuel et réparable : le chantier des prochaines sessions. La violence se reconnaît à la peur, au contrôle et à l'asymétrie répétée, pas au volume d'un soir."
+    },
+    {
+     "id": "GDC.9.S2.E3",
+     "type": "qcm",
+     "question": "La lecture juste :",
+     "options": [
+      "un couple discret, tout va bien puisque personne ne crie",
+      "un problème de communication à travailler au niveau 4",
+      "les critères de la violence sont réunis, peur, contrôle, asymétrie : aucun outil du programme ne s'applique, le 3919 est la bonne adresse, gratuite et anonyme, et le 17 en cas de danger",
+      "une phase, ça passera"
+     ],
+     "bonneReponse": 2,
+     "feedback": "la violence peut être parfaitement silencieuse : ce ne sont pas des exercices qu'il faut, c'est du soutien spécialisé, sans jugement et sans obligation.",
+     "contexte": "Cas d'école. Depuis des mois, l'un des 2 vérifie le téléphone de l'autre, décide des sorties autorisées, rabaisse en public, et l'autre dit ressentir de la peur au moment de rentrer. Aucun cri, jamais."
+    },
+    {
+     "id": "GDC.9.S2.E4",
+     "type": "association",
+     "consigne": "Associe chaque situation à sa case, avec la prudence d'hypothèse qui s'impose.",
+     "gauche": [
+      "cris des 2 côtés jeudi, mots regrettés des 2 côtés, excuses pleines croisées vendredi",
+      "l'un contrôle l'argent et les sorties de l'autre depuis des mois",
+      "une menace physique, une seule fois",
+      "débordements périodiques mutuels, regrets sincères, mais de plus en plus fréquents"
+     ],
+     "droite": [
+      "violence : une seule fois suffit, 3919 et 17 selon l'urgence",
+      "conflit à haute intensité, réparable : sessions 3 et 4",
+      "violence : le contrôle signe, même sans un cri",
+      "conflit encore, et un signal sérieux : le plan de la session 4, et l'aide professionnelle de la session 5"
+     ],
+     "paires": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "feedback": "la frontière se lit aux critères, jamais au volume ; la répétition qui s'aggrave mérite de l'aide avant la rupture."
+    },
+    {
+     "id": "GDC.9.S2.E5",
+     "type": "tri",
+     "consigne": "Classe ces 6 signaux : intensité d'un conflit mutuel, ou alerte de frontière ?",
+     "categories": [
+      "Intensité d'un conflit mutuel",
+      "Alerte de frontière"
+     ],
+     "items": [
+      {
+       "texte": "les voix très hautes pendant l'épisode",
+       "categorie": 0
+      },
+      {
+       "texte": "la peur de rentrer à la maison",
+       "categorie": 1
+      },
+      {
+       "texte": "des mots dépassés, regrettés des 2 côtés",
+       "categorie": 0
+      },
+      {
+       "texte": "les proches progressivement éloignés",
+       "categorie": 1
+      },
+      {
+       "texte": "l'épuisement partagé après la dispute",
+       "categorie": 0
+      },
+      {
+       "texte": "le téléphone inspecté et les sorties soumises à permission",
+       "categorie": 1
+      }
+     ],
+     "feedback": "l'intensité se partage et se regrette ; la frontière se reconnaît à la peur et au contrôle, qui ne se partagent pas."
+    }
+   ],
+   "memo": {
+    "id": "GDC.9.F2",
+    "texte": "la violence n'est pas un conflit : elle ne se débriefe pas, ne se répare pas à 2, ne relève d'aucun outil du programme. La frontière ne passe pas par le volume : les critères sont la peur, le contrôle, l'asymétrie répétée, les coups et les menaces, une seule fois suffit. 2 adresses par cœur : le 3919, gratuit, anonyme, sans obligation, pour soi comme pour un proche, et le 17 en danger immédiat."
+   },
+   "action": {
+    "declencheur": "aujourd'hui, au calme.",
+    "action": "mémorise les 2 adresses, 3919 et 17, et les 3 critères, peur, contrôle, asymétrie. Pas pour ton couple forcément : pour toi, et pour les proches à qui tu pourrais un jour tendre exactement cette information.",
+    "variante": "si votre couple est clairement du bon côté de la frontière, dites-le-vous une fois, simplement : nommer la sécurité qu'on se donne est un des gestes qui l'entretiennent.",
+    "varianteBis": "si un doute existe, pour toi ou pour quelqu'un que tu connais, note-le et choisis à qui en parler cette semaine, 3919 compris. Un doute posé à voix haute pèse moitié moins lourd.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, le chantier mutuel : réparer à 2 un épisode où les 2 ont dépassé."
+  },
+  {
+   "numero": 3,
+   "titre": "réparer un débordement mutuel",
+   "rappels": [
+    {
+     "id": "GDC.9.S3.R1",
+     "type": "qcm",
+     "question": "La frontière entre conflit et violence se lit à :",
+     "options": [
+      "au volume des disputes",
+      "à la peur, au contrôle, à l'asymétrie répétée, aux coups et menaces",
+      "au nombre de disputes par mois",
+      "à l'humeur du moment"
+     ],
+     "bonneReponse": 1,
+     "feedback": "le bruit ne dit rien, la peur dit tout : et la frontière ne se négocie pas à 2.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "GDC.9.S3.R2",
+     "type": "qcm",
+     "question": "Le 3919, c'est :",
+     "options": [
+      "un numéro payant réservé aux urgences",
+      "un appel gratuit et anonyme, qui écoute, informe et oriente, sans rien obliger, pour soi comme pour un proche",
+      "une ligne de médiation de couple",
+      "le numéro de la police"
+     ],
+     "bonneReponse": 1,
+     "feedback": "le danger immédiat, lui, c'est le 17. Les 2 adresses se gardent par cœur, comme un extincteur qu'on espère ne jamais utiliser."
+    }
+   ],
+   "fiche": {
+    "titre": "réparer un débordement mutuel",
+    "resume": "L'épisode est passé, la frontière vérifiée, on est bien dans le conflit : reste un champ de bataille **mutuel**, des mots dépassés des 2 côtés, de la honte des 2 côtés. Le protocole d'après du niveau 6 s'applique, avec 3 renforts. D'abord, la contre-intuition du jour : chercher **qui a été pire** est la seule question perdante. C'est la question interdite du débrief, version aggravée : elle transforme la réparation en tribunal des dommages, et personne n'en sort réparé. La règle qui la remplace : la réparation se fait en **parallèle**, pas en proportion, chacun répare ses mots à lui, excuse pleine sur ses propres dépassements, sans attendre l'autre et sans comparer les montants. Ensuite, le **double débrief**, à froid, plus tard que d'habitude : les 2 films, où ça a appuyé, et 1 réglage chacun, souvent le même, suspendre plus tôt. Enfin, les **lignes rouges** : le débordement révèle ce que votre couple ne veut plus jamais s'entendre dire ou se voir faire, et c'est le moment de les poser à froid, « chez nous, on ne ressort pas les familles », « chez nous, on ne part pas sans billet de retour ». 2 ou 3 lignes, pas 10 : des murs porteurs, pas un règlement intérieur.",
+    "contenu": "Pourquoi la réparation en parallèle marche-t-elle là où la proportion échoue ? Parce qu'après un épisode mutuel, chacun tient une comptabilité intime où l'autre a été pire, et les 2 comptabilités sont sincères : ce sont les 2 films, appliqués à la douleur. Attendre que l'autre commence, ou doser son excuse sur la sienne, c'est confier sa réparation à un désaccord de plus. Réparer ses propres mots, pleinement, indépendamment, c'est le seul geste entièrement à ta main, et il déclenche presque toujours l'autre moitié.\n\nLe pont du jour éclaire les lignes rouges : la dimension Confiance et soutien montre que la confiance se construit sur la prévisibilité, savoir ce que l'autre ne fera jamais, et l'essentiel tient en 1 phrase, une ligne rouge tenue épisode après épisode fabrique plus de sécurité que 100 promesses. C'est pour ça qu'on en pose peu, et qu'on les tient toutes.\n\nDernier renfort, hérité du niveau 8 : si l'épisode a marché sur un point sensible confié, la réparation le nomme, « et je sais que j'ai appuyé là où je savais, ça, je te le dois en plus ». Une munition tirée par accident se répare ; tirée en connaissance, elle se répare davantage, et la carte existe pour que ça n'arrive plus."
+   },
+   "exercices": [
+    {
+     "id": "GDC.9.S3.E1",
+     "type": "association",
+     "consigne": "Après un épisode mutuel, associe chaque attitude à son effet.",
+     "gauche": [
+      "« je m'excuse quand tu t'excuseras, et pour moins de choses que toi »",
+      "excuse pleine sur tes propres mots, sans attendre ni comparer",
+      "« on oublie tout, on était fous »",
+      "le double débrief posé à froid, 2 films et 1 réglage chacun"
+     ],
+     "droite": [
+      "la réparation en parallèle : le seul geste entièrement à ta main",
+      "le tribunal des dommages : la réparation confiée à un désaccord de plus",
+      "la compréhension qui évite la rediffusion : souvent le même réglage, suspendre plus tôt",
+      "le rangement forcé : la honte reste, l'épisode reviendra"
+     ],
+     "paires": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     "feedback": "parallèle, pas proportion : chacun répare les siens, et ça déclenche presque toujours l'autre moitié."
+    },
+    {
+     "id": "GDC.9.S3.E2",
+     "type": "qcm",
+     "question": "Le lendemain, quelle ouverture répare ?",
+     "options": [
+      "« on fait le compte : tu as dit 4 horreurs, moi 2 »",
+      "« mes phrases d'hier sur ton organisation, je les retire, elles étaient injustes et je les regrette. Et quand tu voudras, j'aimerais qu'on comprenne comment on est montés si haut. »",
+      "attendre des excuses avant d'en présenter",
+      "annuler la fête, ça réglera le fond"
+     ],
+     "bonneReponse": 1,
+     "feedback": "ta réparation d'abord, pleine et sans comparatif, le débrief proposé sans l'imposer. La a ouvre le tribunal, la c confie ta part à un désaccord de plus.",
+     "contexte": "La fête surprise en préparation a explosé en vol : secrets mal gardés, reproches croisés, et des 2 côtés des phrases très en dessous de vous."
+    },
+    {
+     "id": "GDC.9.S3.E3",
+     "type": "qcm",
+     "question": "Une ligne rouge posée à froid et tenue épisode après épisode :",
+     "options": [
+      "rigidifie le couple",
+      "fabrique plus de sécurité que 100 promesses : la confiance se construit sur la prévisibilité",
+      "sert surtout à prendre l'autre en faute",
+      "doit être longue et détaillée"
+     ],
+     "bonneReponse": 1,
+     "feedback": "savoir ce que l'autre ne fera jamais, même au pire de la tempête : c'est exactement ça, un mur porteur. 2 ou 3 lignes, toutes tenues.",
+     "contexte": "Pont avec la dimension Confiance et soutien."
+    },
+    {
+     "id": "GDC.9.S3.E4",
+     "type": "vrai_faux",
+     "affirmation": "Si l'épisode a marché sur un point sensible confié, la réparation standard suffit, inutile de le mentionner.",
+     "bonneReponse": false,
+     "feedback": "faux. Une munition tirée là où on savait se répare davantage, et se nomme : « j'ai appuyé où je savais, ça, je te le dois en plus ». La carte existe pour que ça ne se reproduise pas."
+    },
+    {
+     "id": "GDC.9.S3.E5",
+     "type": "auto_positionnement",
+     "question": "Fil rouge du niveau, donnée de mi-parcours. Ta ligne rouge n°1, celle que ton couple ne devrait plus jamais franchir : formulée et tu peux l'écrire ce soir, ressentie mais pas encore en mots, ou pas encore claire et tu y réfléchis ? (Note aussi à part comment tu te sens à l'idée de la poser à 2, à froid : ⟨partante|partant⟩ tu vois même le moment, d'accord sur l'idée mais tu cherches la manière, ou pas tout de suite, tu commences par réparer.)",
+     "options": [
+      "Formulée, je peux l'écrire ce soir",
+      "Ressentie, pas encore en mots",
+      "Pas encore claire, j'y réfléchis"
+     ],
+     "feedbackCommun": "pas de bonne réponse : tes 2 choix sont enregistrés, et le plan de demain leur fera une place.",
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "GDC.9.F3",
+    "texte": "après un débordement mutuel : réparation en parallèle, jamais en proportion, chacun son excuse pleine sur ses propres mots, sans attendre ni comparer ; double débrief à froid, souvent le même réglage, suspendre plus tôt ; et 2 ou 3 lignes rouges posées à froid, des murs porteurs tenus à chaque épisode. Un point sensible touché se répare davantage, et se nomme."
+   },
+   "action": {
+    "declencheur": "ce soir, ou au prochain épisode réparé.",
+    "action": "s'il reste un débordement non soldé entre vous, même ancien, répare ta moitié ce soir : excuse pleine sur tes mots à toi, sans comparatif. Sinon, écris ta ligne rouge n°1, prête à être proposée.",
+    "variante": "posez ensemble vos 2 ou 3 lignes rouges, chacun en propose, on ne garde que celles que les 2 signent.",
+    "varianteBis": "relis ta dernière dispute débordée et surligne tes phrases à toi seulement. C'est l'entraînement du parallèle : on ne surligne jamais la colonne d'en face.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, la prévention : le plan de haute intensité, négocié à froid, jamais au front."
+  },
+  {
+   "numero": 4,
+   "titre": "le plan de haute intensité",
+   "rappels": [
+    {
+     "id": "GDC.9.S4.R1",
+     "type": "qcm",
+     "question": "Après un débordement mutuel, la réparation se fait :",
+     "options": [
+      "en proportion des torts, après inventaire",
+      "en parallèle : chacun son excuse pleine sur ses propres mots, sans attendre ni comparer",
+      "par celui qui a été pire",
+      "par l'oubli commun"
+     ],
+     "bonneReponse": 1,
+     "feedback": "chercher qui a été pire est la seule question perdante : ta moitié est le seul geste entièrement à ta main.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "GDC.9.S4.R2",
+     "type": "qcm",
+     "question": "Les lignes rouges du couple :",
+     "options": [
+      "un règlement intérieur détaillé",
+      "2 ou 3 murs porteurs posés à froid et tenus à chaque épisode : la prévisibilité qui fabrique la sécurité",
+      "des menaces réciproques",
+      "une liste à réviser en pleine dispute"
+     ],
+     "bonneReponse": 1,
+     "feedback": "on en pose peu, on les tient toutes : une ligne tenue vaut plus que 100 promesses."
+    }
+   ],
+   "fiche": {
+    "titre": "le plan de haute intensité",
+    "resume": "La contre-intuition du jour commande toute la session : le meilleur moment pour gérer une dispute qui déborde est **avant** qu'elle existe. Au front, plus personne ne négocie ; à froid, tout se prépare. Le **plan** tient en 4 pièces, sur la même page que tes cartes. Les **signaux d'alerte**, d'abord : les tiens, corporels et verbaux, la voix qui monte d'un cran, les généralisations qui arrivent, ton signal de crête de la session 1 ; et ceux que «p» t'a confiés, colonne 2 de la carte, jamais devinés. Le **signal convenu**, ensuite : 1 mot ou 1 geste choisi à 2, neutre et un peu à vous, qui veut dire « on approche de la zone rouge, on suspend maintenant », et qui s'exécute **sans négociation**, sa seule règle : sa pertinence se discutera au débrief, jamais sur le moment. Le **passage soigné**, revenu du niveau 8, sa fenêtre est arrivée : les sujets à risque connu s'abordent prévenus, plainte ciblée en main, accueil prêt, jamais en embuscade. Les **conditions**, enfin : les sujets chauds ne s'ouvrent ni ⟨épuisée|épuisé⟩ ni tard dans la nuit ni en public, et chaque couple ajoute ses conditions à lui. Un plan de haute intensité ne rend pas les débordements impossibles : il les rend rares, courts, et déjà à moitié réparés.",
+    "contenu": "Pourquoi le signal convenu doit-il s'exécuter sans négociation ? Parce que négocier le signal, c'est le tirer dans la dispute : « pourquoi tu le sors maintenant, c'est toi qui as commencé » et le voilà devenu un argument de plus. Le contrat se signe à froid : quiconque le prononce obtient la suspension, immédiatement, et le débrief tranchera plus tard s'il a servi trop tôt. Un signal qui marche 1 fois sur 2 ne protège rien ; un signal absolu protège tout, y compris de ses propres excès, qui se corrigent au calme.\n\n2 précisions de construction. Le signal se choisit ensemble, un peu décalé, un mot de votre histoire qui ne ressemble à aucune réplique de dispute : il doit traverser le bruit sans s'y confondre. Et le plan s'essaie sur pièce : la dispute témoin sert de banc d'essai, repère sur elle tes 2 signaux d'alerte les plus fiables, ceux qui précèdent la crête, et note-les au plan.\n\nDernier mot d'équité : le plan protège les 2, ou il ne protège personne. Un signal que seul l'un des 2 a le droit d'utiliser, des conditions qui ne s'appliquent qu'à l'autre : ce ne serait plus un plan, ce serait du contrôle, et la session 2 t'a appris à reconnaître cette pente-là. Tout ce qui s'y écrit vaut dans les 2 sens, par construction."
+   },
+   "exercices": [
+    {
+     "id": "GDC.9.S4.E1",
+     "type": "tri",
+     "consigne": "Classe ces 6 éléments : appartient au plan, ou le sabote ?",
+     "categories": [
+      "Appartient au plan",
+      "Sabote le plan"
+     ],
+     "items": [
+      {
+       "texte": "un signal convenu qui suspend sans négociation",
+       "categorie": 0
+      },
+      {
+       "texte": "un signal que l'un des 2 seulement a le droit d'utiliser",
+       "categorie": 1
+      },
+      {
+       "texte": "les signaux d'alerte de «p» tels que confiés, colonne 2",
+       "categorie": 0
+      },
+      {
+       "texte": "les signaux de «p» tels que tu les as devinés",
+       "categorie": 1
+      },
+      {
+       "texte": "la condition « pas de sujets chauds tard dans la nuit », valable pour les 2",
+       "categorie": 0
+      },
+      {
+       "texte": "« on discutera du signal au moment où tu le sortiras »",
+       "categorie": 1
+      }
+     ],
+     "feedback": "le plan vaut dans les 2 sens et s'exécute sans débat : sinon il devient un argument, ou pire, du contrôle."
+    },
+    {
+     "id": "GDC.9.S4.E2",
+     "type": "qcm",
+     "question": "Le signal convenu s'exécute sans négociation parce que :",
+     "options": [
+      "c'est plus poli",
+      "négocié sur le moment, il devient une réplique de la dispute : le contrat se signe à froid, le débrief jugera plus tard",
+      "la négociation prend trop de temps",
+      "il ne faut jamais discuter de rien"
+     ],
+     "bonneReponse": 1,
+     "feedback": "un signal absolu protège tout, y compris de ses propres excès, qui se corrigent au calme, jamais au front."
+    },
+    {
+     "id": "GDC.9.S4.E3",
+     "type": "qcm",
+     "question": "Le plan version passage soigné :",
+     "options": [
+      "l'embuscade au dîner, effet de surprise maximal",
+      "« je voudrais qu'on parle du pull et de nos affaires, demain après le sport ? », prévenu, plainte ciblée prête, accueil prêt si un écho sonne",
+      "rien, et 3 piques réparties sur la semaine",
+      "un ultimatum écrit sur le frigo"
+     ],
+     "bonneReponse": 1,
+     "feedback": "sujet à risque égale passage soigné : prévenu, ciblé, conditions réunies. L'embuscade et les piques fabriquent exactement l'épisode que le plan existe pour éviter.",
+     "contexte": "Le pull prêté revient taché, et tu sens le sujet grossir : ce n'est pas le pull, c'est le respect des affaires, un terrain déjà chaud chez vous."
+    },
+    {
+     "id": "GDC.9.S4.E4",
+     "type": "remise_en_ordre",
+     "consigne": "Remets la construction du plan dans l'ordre.",
+     "items": [
+      "choisir à 2 le signal convenu, neutre et un peu à vous, absolu par contrat",
+      "repérer ses propres signaux d'alerte, banc d'essai sur la dispute témoin",
+      "poser les conditions, valables pour les 2",
+      "recueillir les signaux confiés de «p», colonne 2, jamais devinés"
+     ],
+     "ordreCorrect": [
+      1,
+      3,
+      0,
+      2
+     ],
+     "feedback": "on se connaît d'abord, on s'écoute ensuite, on contracte le signal, on cadre les conditions : chaque pièce vaut dans les 2 sens."
+    },
+    {
+     "id": "GDC.9.S4.E5",
+     "type": "vrai_faux",
+     "affirmation": "Un bon plan de haute intensité rend les débordements impossibles.",
+     "bonneReponse": false,
+     "feedback": "faux. Il les rend rares, courts et déjà à moitié réparés : la promesse réaliste, et la seule qui tienne. Le zéro épisode n'existe pas plus que le zéro désaccord."
+    }
+   ],
+   "memo": {
+    "id": "GDC.9.F4",
+    "texte": "le plan en 4 pièces : tes signaux d'alerte, ceux confiés de «p», le signal convenu, absolu et sans négociation, débrief juge ensuite, et les conditions valables pour les 2. Sujets à risque égale passage soigné : prévenu, plainte ciblée, accueil prêt. Le plan se négocie à froid, jamais au front, et protège les 2 ou personne."
+   },
+   "action": {
+    "declencheur": "ce soir, à froid, tes cartes sous la main.",
+    "action": "écris ton brouillon de plan : tes 2 signaux d'alerte les plus fiables, repérés sur la dispute témoin, 1 proposition de signal convenu, 2 conditions. Prêt à proposer.",
+    "variante": "choisissez le signal ensemble, et scellez sa règle : absolu, débrief ensuite. Le choix du mot peut être un vrai bon moment.",
+    "varianteBis": "liste les 3 derniers moments où un signal aurait servi. S'ils partagent une heure ou un contexte, tu tiens déjà ta 1re condition.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, le discernement : quand demander de l'aide, et pourquoi c'est une force."
+  },
+  {
+   "numero": 5,
+   "titre": "l'aide, l'outil des couples qui tiennent",
+   "rappels": [
+    {
+     "id": "GDC.9.S5.R1",
+     "type": "qcm",
+     "question": "Le signal convenu du plan :",
+     "options": [
+      "se discute au moment où il est prononcé",
+      "suspend sans négociation, quiconque le prononce l'obtient, le débrief juge ensuite",
+      "appartient à celui des 2 qui déborde le moins",
+      "remplace la pause"
+     ],
+     "bonneReponse": 1,
+     "feedback": "négocié au front, il devient une réplique ; absolu, il protège tout le monde, y compris de ses propres excès.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "GDC.9.S5.R2",
+     "type": "qcm",
+     "question": "Des semaines durant, l'un décide des dépenses et des sorties de l'autre, éloigne ses proches, et l'autre décrit de la peur, sans un éclat de voix. C'est :",
+     "options": [
+      "un couple calme",
+      "la violence : contrôle, asymétrie, peur, aucun outil du programme, 3919 gratuit et anonyme, 17 si danger",
+      "un problème de communication",
+      "une haute intensité à planifier"
+     ],
+     "bonneReponse": 1,
+     "feedback": "la frontière ne passe pas par le volume : la peur dit tout, et l'aide spécialisée existe pour ça, sans jugement et sans obligation.",
+     "contexte": "Retour à la frontière (session 2)."
+    }
+   ],
+   "fiche": {
+    "titre": "l'aide, l'outil des couples qui tiennent",
+    "resume": "Dernière pièce du niveau, et elle corrige une croyance qui coûte cher : consulter un **professionnel de couple** ne serait que le dernier recours, l'aveu d'échec, la salle d'attente des séparations. La contre-intuition qui referme le niveau dit l'inverse : consulter est l'outil des couples qui **tiennent**, et attendre le point de rupture est la seule vraie erreur de **timing**. Les signaux, sans drame : des débordements qui se **rapprochent** malgré le plan, le même épisode qui revient à l'identique, un perpétuel qui se remilitarise, ou 2 personnes de bonne foi qui n'y arrivent plus seules sur 1 sujet. Et il reste une question, la plus courageuse du programme, à se poser seul et honnêtement : **est-ce que, par moments, c'est moi qui fais peur ?** Pas « est-ce que je crie », tout le monde a crié : est-ce que mes colères font que «p» marche sur des œufs, renonce, se tait. Si la réponse honnête est peut-être, ce n'est pas un monstre qui répond, c'est une personne qui peut choisir d'agir : un professionnel, seul d'abord si besoin, est exactement le bon endroit pour ça, et ce choix-là protège tout ce que tu aimes.",
+    "contenu": "Pourquoi consulter tôt change-t-il tout ? Parce qu'un professionnel travaille avec la matière qu'on lui apporte : un lien encore vivant, c'est un chantier ; des années de trop tard, c'est du déblaiement. Les couples qui consultent au premier vrai signal n'y vont pas parce qu'ils vont mal : ils y vont pour continuer d'aller bien, exactement comme on voit un médecin sans attendre l'ambulance.\n\nComment le proposer ? Comme un rendez-vous de désaccord, jamais comme un verdict : « j'aimerais qu'on se fasse aider sur ce sujet, pas parce qu'on est cassés, parce que j'y tiens », à froid, sujet et intention nommés. Et si «p» décline, la règle de toujours : rien ne s'impose, et consulter seul reste ouvert, utile, et souvent contagieux dans le bon sens.\n\nL'assemblage du niveau : suspendre quand ça déborde, vérifier la frontière, réparer en parallèle, prévenir par le plan, demander de l'aide sans attendre la rupture. Le niveau 10 posera tout ça sur la même page que le reste : la charte de votre couple, dernière étape de la dimension.\n\nPromesse pour le niveau 10 : au niveau 10, tu rassembleras toute la dimension en 1 page : la charte de votre couple, où convergent les cartes, la scène, l'après et les contrats, votre protocole commun pour toutes les disputes à venir."
+   },
+   "exercices": [
+    {
+     "id": "GDC.9.S5.E1",
+     "type": "qcm",
+     "question": "La lecture du niveau :",
+     "options": [
+      "le sujet est maudit, on n'en parle plus jamais",
+      "un signal sérieux et banal à la fois : c'est exactement le profil où consulter tôt, à 2, transforme un chantier qui s'use en chantier qui avance",
+      "encore un système de parking, le 6e",
+      "attendre que ça passe"
+     ],
+     "bonneReponse": 1,
+     "feedback": "des débordements qui se rapprochent malgré le plan sont le signal type : pas un drame, un rendez-vous. Le 6e système, tu connais ce cimetière depuis le niveau 7.",
+     "contexte": "La place de parking partagée est devenue votre théâtre d'épisodes : 3 débordements en 1 mois malgré le plan, mêmes répliques, mêmes regrets."
+    },
+    {
+     "id": "GDC.9.S5.E2",
+     "type": "vrai_faux",
+     "affirmation": "Consulter un professionnel de couple signifie que le couple a échoué.",
+     "bonneReponse": false,
+     "feedback": "faux. C'est l'outil des couples qui tiennent : on y apporte un lien vivant plutôt que des ruines, et la seule erreur de timing est d'attendre le point de rupture. On voit un médecin sans attendre l'ambulance."
+    },
+    {
+     "id": "GDC.9.S5.E3",
+     "type": "qcm_multi",
+     "question": "Parmi ces signaux, lesquels justifient de penser à consulter, sans drame ? Plusieurs réponses attendues.",
+     "options": [
+      "les débordements qui se rapprochent malgré le plan",
+      "1 désaccord ordinaire, réglé en 1 scène",
+      "le même épisode qui revient à l'identique, débrief après débrief",
+      "1 perpétuel apprivoisé, surnom et contrat en place",
+      "un perpétuel qui se remilitarise en continu",
+      "2 personnes de bonne foi qui n'y arrivent plus seules sur 1 sujet"
+     ],
+     "bonnesReponses": [
+      0,
+      2,
+      4,
+      5
+     ],
+     "feedback": "le b et le d sont la vie normale d'un couple outillé : l'aide s'adresse aux chantiers qui s'usent, pas aux chantiers qui avancent."
+    },
+    {
+     "id": "GDC.9.S5.E4",
+     "type": "qcm",
+     "question": "La question courageuse du programme, « est-ce que, par moments, c'est moi qui fais peur ? », appelle, si la réponse honnête est peut-être :",
+     "options": [
+      "la honte et le silence",
+      "un choix d'agir : un professionnel, seul d'abord si besoin, et ce choix protège tout ce qu'on aime",
+      "l'attente que ça passe",
+      "une explication à exiger de «p»"
+     ],
+     "bonneReponse": 1,
+     "feedback": "ce n'est pas un monstre qui répond à cette question, c'est une personne qui peut choisir : et la poser honnêtement est déjà le premier geste du bon côté."
+    },
+    {
+     "id": "GDC.9.S5.E5",
+     "type": "auto_positionnement",
+     "kicker": "Verdict du fil rouge",
+     "rappelStockage": {
+      "exerciceId": "GDC.9.S1.E5",
+      "etiquette": "Ton point d'entrée (jour 1)",
+      "repli": "Repense au 1er jour : la fréquence de vos débordements et ton sentiment dominant après."
+     },
+     "question": "Fil rouge du niveau, verdict. Ton plan de haute intensité, ce soir : écrit avec le signal convenu compris (prêt ou déjà proposé), en brouillon (signaux repérés, signal à choisir), ou l'idée posée et tu t'y mets cette semaine ? (Note aussi pour toi seul, sans que personne d'autre le lise : la question courageuse, tu l'as posée avec une réponse claire et rassurante, posée avec un peut-être qui mérite suite, ou pas encore posée mais tu la prends au sérieux ?)",
+     "options": [
+      "Écrit, signal convenu compris, prêt ou déjà proposé",
+      "En brouillon : signaux repérés, signal à choisir",
+      "L'idée est posée, je m'y mets cette semaine"
+     ],
+     "feedbackCommun": "les 3 issues se valent partout, et ta réponse à la question courageuse n'est lue par personne d'autre que toi : tes réponses sont enregistrées pour le début du niveau 10.",
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "GDC.9.F5",
+    "texte": "consulter est l'outil des couples qui tiennent : on y va pour continuer d'aller bien, la seule erreur est d'attendre la rupture. Signaux : débordements qui se rapprochent, épisode identique qui revient, perpétuel remilitarisé, ou 2 bonnes volontés qui n'y arrivent plus seules. Proposition à froid, sujet et intention nommés, jamais en menace. La question courageuse se pose seul, et un peut-être appelle un choix, pas une honte."
+   },
+   "action": {
+    "declencheur": "ce soir pour finaliser, puis les 2 semaines qui viennent.",
+    "action": "termine ton plan de haute intensité et range-le avec tes cartes ; propose à «p» le signal convenu quand le moment s'y prête. Et pose-toi la question courageuse, une vraie fois, par écrit si ça aide. Pose ton pari, vérifié au début du niveau 10 : le plan sera posé à 2, signal convenu scellé ; ou écrit de ton côté, pas encore proposé ; ou encore en brouillon cette fois. Les 3 issues nourriront la charte, aucune n'est un échec.",
+    "variante": "si un signal du niveau vous concerne, choisissez ensemble la semaine où vous chercherez un professionnel, comme on pose un rendez-vous de désaccord : sujet, intention, date.",
+    "varianteBis": "écris la phrase par laquelle tu proposerais l'aide, à froid, sans menace. Qu'elle existe déjà change le jour où il faudra la dire.",
+    "varianteBisLabel": "Variante solo",
+    "saisie": {
+     "id": "GDC.9.S5.PRED",
+     "etiquette": "Ton pari pour le niveau 10",
+     "placeholder": "Le plan sera posé à 2, signal convenu scellé / écrit de ton côté, pas encore proposé / encore en brouillon cette fois"
+    }
+   }
+  }
+ ],
+ "quiz": {
+  "seuil": 7,
+  "questions": [
+   {
+    "id": "GDC.9.Q1",
+    "type": "qcm",
+    "question": "Une dispute à haute intensité :",
+    "options": [
+     "se gagne avec de meilleurs arguments",
+     "se suspend : pause prioritaire, billet de retour, et le travail intelligent reporté au protocole d'après",
+     "se mène comme une scène ordinaire",
+     "se règle en cédant vite"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.9.Q2",
+    "type": "vrai_faux",
+    "affirmation": "La frontière entre conflit et violence se reconnaît au volume : qui crie est du mauvais côté.",
+    "bonneReponse": false
+   },
+   {
+    "id": "GDC.9.Q3",
+    "type": "qcm",
+    "question": "Les critères de la violence :",
+    "options": [
+     "le bruit et la fréquence",
+     "la peur de l'autre, le contrôle, l'asymétrie répétée, les coups et les menaces, une seule fois suffit",
+     "les mots regrettés",
+     "l'intensité des émotions"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.9.Q4",
+    "type": "qcm",
+    "question": "Le 3919 :",
+    "options": [
+     "est payant et réservé aux plaintes officielles",
+     "est gratuit et anonyme, écoute, informe et oriente sans rien obliger, pour soi comme pour un proche ; le danger immédiat, c'est le 17",
+     "est une ligne de médiation de couple",
+     "ne concerne que certaines situations graves prouvées"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.9.Q5",
+    "type": "qcm",
+    "question": "Après un débordement mutuel, la réparation juste :",
+    "options": [
+     "en proportion : le pire s'excuse le plus",
+     "en parallèle : chacun son excuse pleine sur ses propres mots, sans attendre ni comparer",
+     "par tirage au sort",
+     "par l'oubli décrété"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.9.Q6",
+    "type": "qcm",
+    "question": "Les lignes rouges du couple :",
+    "options": [
+     "un règlement de 20 articles",
+     "2 ou 3 murs porteurs posés à froid, valables pour les 2, tenus à chaque épisode",
+     "des menaces en réserve",
+     "des règles à négocier en pleine dispute"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.9.Q7",
+    "type": "vrai_faux",
+    "affirmation": "Le plan de haute intensité se négocie pendant l'épisode, quand le besoin est évident.",
+    "bonneReponse": false
+   },
+   {
+    "id": "GDC.9.Q8",
+    "type": "qcm",
+    "question": "Consulter un professionnel de couple :",
+    "options": [
+     "est le dernier recours des couples finis",
+     "est l'outil des couples qui tiennent : on y va pour continuer d'aller bien, la seule erreur de timing est d'attendre la rupture",
+     "ne sert que si un des 2 a tort",
+     "remplace tous les outils du programme"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.9.Q9",
+    "type": "qcm",
+    "question": "Une réaction nettement plus grande que la situation signale, depuis le niveau 8 :",
+    "options": [
+     "un défaut de caractère",
+     "qu'un écho d'hier s'est ajouté au sujet : la disproportion est une information, à fouiller à froid",
+     "que la dispute est perdue",
+     "qu'il faut éviter le sujet"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.9.Q10",
+    "type": "qcm",
+    "question": "Ce qui distingue la pause du niveau 3 d'une fuite :",
+    "options": [
+     "la durée",
+     "le billet de retour : l'heure annoncée du retour, qui permet à l'autre de laisser partir sans poursuivre",
+     "le silence pendant",
+     "rien, c'est pareil"
+    ],
+    "bonneReponse": 1
+   }
+  ],
+  "messageValidation": "niveau 9 validé, et c'était le niveau des jours difficiles. Tu sais suspendre quand ça déborde, tu connais la frontière par ses vrais critères et les 2 adresses par cœur, tu répares en parallèle, ton plan de haute intensité existe et la question courageuse a été prise au sérieux. Te voilà ⟨prémunie|prémuni⟩ : pas contre les tempêtes, contre leurs dégâts. Au niveau 10, tu rassembleras toute la dimension en 1 page : la charte de votre couple, où convergent les cartes, la scène, l'après et les contrats, votre protocole commun pour toutes les disputes à venir.",
+  "messageEchec": "pas encore, et c'est une information utile plutôt qu'un problème : ce niveau mêle des outils de crise et un enseignement de frontière, ça se range en plusieurs passages. Relis les fiches des sessions 2, 3 et 4, laisse reposer 1 journée, puis retente le quiz. Tu seras vite ⟨prête|prêt⟩ à valider, et ton plan de haute intensité t'attendra au même endroit."
+ },
+ "sources": [
+  "Gottman, J., Silver, N. et Schwartz Gottman, J. : la submersion physiologique et l'interruption structuree des escalades ; les tentatives de reparation apres episode (en prolongement du niveau 6).",
+  "Markman, H., Stanley, S. et Blumberg, S. : les protocoles de temps mort des programmes de prevention (PREP).",
+  "Ressources publiques francaises de lutte contre les violences conjugales : la distinction conflit / violence et les criteres de peur, de controle et d'asymetrie, auxquels renvoient le 3919 et le 17.",
+  "Gollwitzer, P. : les intentions d'implementation, arriere-plan du format des actions du jour."
+ ],
+ "special": null
+}
