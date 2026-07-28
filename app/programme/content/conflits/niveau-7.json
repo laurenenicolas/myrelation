@@ -1,0 +1,872 @@
+{
+ "id": "GDC.7",
+ "dimension": "gestion_conflits",
+ "niveau": 7,
+ "titre": "les problèmes perpétuels",
+ "phase": "pratiquer",
+ "sessions": [
+  {
+   "numero": 1,
+   "titre": "la découverte, 2 sur 3 reviendront",
+   "rappels": [
+    {
+     "id": "GDC.7.S1.R1",
+     "type": "qcm",
+     "question": "Vos 2 souvenirs de la dispute diffèrent. Le débrief part du principe que :",
+     "options": [
+      "l'un des 2 se trompe",
+      "il y a 2 films, vrais et incomplets, et le but est que chacun voie celui de l'autre",
+      "la vérité sortira des détails",
+      "mieux vaut ne pas comparer"
+     ],
+     "bonneReponse": 1,
+     "feedback": "le procès cherche un gagnant, le débrief cherche 2 spectateurs : ce niveau va se servir des 2 films en profondeur.",
+     "contexte": "Niveau 6."
+    },
+    {
+     "id": "GDC.7.S1.R2",
+     "type": "qcm",
+     "question": "Le réglage qui tient, à la sortie d'un débrief :",
+     "options": [
+      "« je ne le referai plus »",
+      "« on fera attention »",
+      "« voilà ce que je ferai à la place », concret et vérifiable dans 1 mois",
+      "« à toi de changer d'abord »"
+     ],
+     "bonneReponse": 2,
+     "feedback": "à la place, de ton côté, observable : ce niveau va montrer ce que devient le réglage quand le problème, lui, ne part jamais.",
+     "contexte": "Niveau 6 encore."
+    },
+    {
+     "id": "GDC.7.S1.R3",
+     "type": "qcm",
+     "question": "En pleine montée, «p» tente une autodérision maladroite. Le meilleur réflexe :",
+     "options": [
+      "« ne change pas de sujet »",
+      "la traiter en perche : trêve d'1 seconde, puis retour au sujet par le bas",
+      "l'ignorer",
+      "surenchérir en piques"
+     ],
+     "bonneReponse": 1,
+     "feedback": "saisir compte plus que tendre, et dans le doute, hypothèse contre verdict. Les perches vont devenir vitales sur les sujets de ce niveau.",
+     "contexte": "Niveau 6 toujours."
+    },
+    {
+     "id": "GDC.7.S1.P1",
+     "type": "auto_positionnement",
+     "kicker": "Vérification de ta prédiction",
+     "rappelStockage": {
+      "exerciceId": "GDC.6.S5.PRED",
+      "etiquette": "Ton pari du niveau 6",
+      "repli": "Repense au pari posé en fin de niveau 6 : appliquer le protocole d'après au prochain accroc."
+     },
+     "question": "Au niveau 6, tu avais parié sur le protocole d'après au prochain accroc. Verdict ?",
+     "options": [
+      "Le débrief a eu lieu, posé et tenu",
+      "Une réparation est sortie (excuse pleine, geste ou perche), sans débrief encore",
+      "Pas d'occasion, ou pas cette fois"
+     ],
+     "feedbacksParOption": [
+      "parfait : tu vas découvrir pourquoi certains débriefs impeccables ne suffisent pas.",
+      "la dette est soldée, l'incident attendra : rien de perdu.",
+      "tant mieux pour la semaine, et le chantier du jour ne demande aucun accroc frais."
+     ],
+     "stocke": true
+    }
+   ],
+   "fiche": {
+    "titre": "la découverte, 2 sur 3 reviendront",
+    "resume": "Voici le seul chiffre que ce niveau te demandera de retenir, et il déplace tout : dans les couples qui durent, environ 2 conflits sur 3 sont **perpétuels**. Ils reviennent, sous des costumes variés, pendant des années, parce qu'ils ne portent pas sur un incident mais sur une **différence** entre 2 personnes : le rapport au temps, à l'ordre, au monde, à l'argent, à la famille. D'où la **grille** qui gouverne le niveau : le **conflit** est un incident, il a une cause, un débrief, un réglage, il se **résout** ; l'**opposition** est une différence durable, elle n'a pas de solution, elle se **gère**. Confondre les 2 est la source d'une usure immense : on applique à une opposition les outils du conflit, la solution du mois échoue, et chacun conclut que l'autre y met de la mauvaise volonté. La contre-intuition d'ouverture répare cette erreur : la plupart de vos désaccords ne sont pas des problèmes à **résoudre** mais des différences à **gérer**, et les couples heureux en ont autant que les autres. Ce qui les distingue n'est pas le nombre de perpétuels, c'est ce qu'ils en font.",
+    "contenu": "Pourquoi cette proportion soulage-t-elle autant, une fois digérée ? Parce qu'elle réécrit l'histoire de vos disputes qui reviennent : ce n'était pas de l'échec, c'était de la nature. Un couple n'est pas une énigme qu'on finit par résoudre, c'est 2 personnes réelles qui resteront 2 personnes réelles ; changer de partenaire ne supprime pas les perpétuels, ça en change la liste. Le but du jeu n'a jamais été zéro désaccord : c'est un dialogue vivable avec ceux qui restent.\n\nAttention au contresens symétrique : perpétuel ne veut pas dire intouchable, et encore moins tout supporter. Un perpétuel se gère, s'aménage, se discute à vie ; et certains sujets n'entrent pas dans la catégorie du tout, la violence n'est pas une différence de personnalité, le garde-fou d'ouverture reste au-dessus de toute grille.\n\nDernier cadrage : la grille ne se devine pas à l'intensité. Un conflit réglable peut hurler, une opposition peut chuchoter pendant 10 ans. La session 2 te donnera le test complet ; d'ici là, garde la question en tête : est-ce que ce désaccord a une solution qui n'a simplement pas encore été trouvée, ou est-ce qu'il n'a pas de solution parce qu'il n'est pas un problème ?"
+   },
+   "exercices": [
+    {
+     "id": "GDC.7.S1.E1",
+     "type": "qcm",
+     "question": "La grille du niveau distingue :",
+     "options": [
+      "les petits et les gros désaccords",
+      "le conflit, incident qui se résout, et l'opposition, différence durable qui se gère",
+      "les torts et les raisons",
+      "les disputes calmes et les bruyantes"
+     ],
+     "bonneReponse": 1,
+     "feedback": "la confusion des 2 fabrique l'usure : on ne répare pas une différence comme on répare un incident."
+    },
+    {
+     "id": "GDC.7.S1.E2",
+     "type": "association",
+     "consigne": "Associe chaque désaccord à sa case probable.",
+     "gauche": [
+      "le rendez-vous du garagiste oublié la semaine dernière",
+      "l'un vit la maison en fête ouverte, l'autre en refuge calme, depuis toujours",
+      "le lave-vaisselle rangé n'importe comment mardi",
+      "l'un planifie les vacances en janvier, l'autre décide la veille, chaque année"
+     ],
+     "droite": [
+      "opposition : 2 rapports au monde, à gérer",
+      "conflit : un incident, débrief et réglage",
+      "opposition : 2 rapports au temps, à gérer",
+      "conflit : un accroc daté, réglable en 1 conversation"
+     ],
+     "paires": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     "feedback": "les incidents ont une date ; les oppositions ont une histoire."
+    },
+    {
+     "id": "GDC.7.S1.E3",
+     "type": "vrai_faux",
+     "affirmation": "Un couple qui va vraiment bien finit par ne plus avoir de désaccords qui reviennent.",
+     "bonneReponse": false,
+     "feedback": "faux. Les couples heureux ont autant de perpétuels que les autres : ils en font autre chose, un dialogue au lieu d'une guerre. Le but n'a jamais été zéro désaccord."
+    },
+    {
+     "id": "GDC.7.S1.E4",
+     "type": "qcm",
+     "question": "C'est probablement :",
+     "options": [
+      "un conflit mal débriefé : il faut un 5e système",
+      "une opposition : 2 rapports au temps, et les systèmes échouent parce qu'ils traitent un incident qui n'existe pas",
+      "de la mauvaise volonté de «p»",
+      "de la mauvaise volonté de ta part"
+     ],
+     "bonneReponse": 1,
+     "feedback": "4 bonnes solutions mortes de suite : le signe classique qu'on résout au lieu de gérer. La suite du niveau t'apprend quoi faire à la place.",
+     "contexte": "Depuis 3 ans, la même scène : tu proposes de planifier le week-end dès le mardi, «p» veut voir venir, et chaque samedi matin rejoue le débat, malgré 4 systèmes d'organisation essayés et abandonnés."
+    },
+    {
+     "id": "GDC.7.S1.E5",
+     "type": "auto_positionnement",
+     "question": "Fil rouge du niveau, donnée d'entrée. Ton candidat perpétuel n°1, le désaccord qui revient le plus chez vous, il touche à quoi : le temps et l'organisation, l'ordre et la maison, le monde et les sorties et la famille, l'argent et les priorités, ou autre chose pas encore clair ? (Note aussi à part comment tu te sens face à lui aujourd'hui : ⟨combattive|combatif⟩ à chercher encore la solution, ⟨usée|usé⟩ à tourner en rond, ou ⟨curieuse|curieux⟩ à vouloir comprendre pourquoi il revient.)",
+     "options": [
+      "Le temps, l'organisation, la ponctualité",
+      "L'ordre, le rangement, la maison",
+      "Le monde, les sorties, la famille, les autres",
+      "L'argent, les priorités, les projets",
+      "Autre chose, ou pas encore clair"
+     ],
+     "feedbackCommun": "pas de bonne réponse : tes 2 choix sont enregistrés, et la session 5 fera passer le test complet à ce candidat.",
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "GDC.7.F1",
+    "texte": "environ 2 conflits sur 3 sont perpétuels : ils reviennent parce qu'ils tiennent à une différence entre 2 personnes, pas à un incident. La grille : le conflit se résout, l'opposition se gère, et les confondre fabrique l'usure. Les couples heureux ont autant de perpétuels : ils en font un dialogue, pas une guerre."
+   },
+   "action": {
+    "declencheur": "ce soir, 5 minutes au calme.",
+    "action": "liste vos 3 désaccords qui reviennent le plus, et pose sur chacun une étiquette provisoire : conflit ou opposition. Au crayon, pas au marqueur : la session 2 affinera.",
+    "variante": "faites la liste chacun de votre côté, puis comparez. Les listes qui se recoupent disent déjà beaucoup.",
+    "varianteBis": "pour ton candidat n°1, note depuis quand il existe. Un désaccord plus vieux que la plupart de vos meubles est rarement un incident.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, le test complet : reconnaître un perpétuel à coup sûr, et arrêter de l'épuiser."
+  },
+  {
+   "numero": 2,
+   "titre": "le test, reconnaître un perpétuel",
+   "rappels": [
+    {
+     "id": "GDC.7.S2.R1",
+     "type": "qcm",
+     "question": "Environ 2 conflits sur 3, dans les couples qui durent, sont :",
+     "options": [
+      "évitables avec de l'entraînement",
+      "perpétuels : ils tiennent à une différence entre 2 personnes et se gèrent au lieu de se résoudre",
+      "le signe d'un mauvais départ",
+      "réglables par une meilleure communication"
+     ],
+     "bonneReponse": 1,
+     "feedback": "la proportion ne mesure pas un échec, elle décrit la nature : 2 personnes réelles restent 2 personnes réelles.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "GDC.7.S2.R2",
+     "type": "vrai_faux",
+     "affirmation": "Un perpétuel se reconnaît à son intensité : il crie plus fort qu'un conflit ordinaire.",
+     "bonneReponse": false,
+     "feedback": "faux. Un conflit réglable peut hurler, une opposition peut chuchoter des années. La grille se lit à la nature du désaccord, pas au volume."
+    }
+   ],
+   "fiche": {
+    "titre": "le test, reconnaître un perpétuel",
+    "resume": "4 **signes**, et il en faut plusieurs, pas 1 seul. Le **retour sous costumes** : la dispute revient, tantôt sur les valises, tantôt sur le dimanche, tantôt sur l'heure du départ, mais en enlevant le costume tu retrouves le même **scénario**, exactement comme au niveau 2. Les **positions fixes** : depuis le début, chacun défend le même camp, les arguments changent, les camps jamais. Le **cimetière des solutions** : plusieurs systèmes sincèrement essayés, tous morts en quelques semaines, et c'est la contre-intuition du jour : si la même dispute a survécu à 5 bonnes solutions, ce n'était pas un **problème**, et arrêter de le résoudre est le début du progrès. L'**usure** enfin : la simple annonce du sujet fatigue d'avance, chacun connaît les répliques de l'autre par cœur. 3 signes sur 4, et tu tiens presque sûrement un perpétuel. Le geste qui suit n'est pas de baisser les bras : c'est de changer d'outillage, on range la boîte à résoudre, on ouvre la boîte à gérer, et elle commence demain.",
+    "contenu": "Pourquoi le cimetière des solutions est-il le signe le plus fiable ? Parce qu'il élimine l'explication paresseuse, la mauvaise volonté. Quand 2 personnes de bonne foi enterrent 4 systèmes de suite, le suspect n'est plus l'application, c'est le diagnostic : on soignait un incident, il n'y en avait pas. Et ce constat, loin d'accuser qui que ce soit, innocente tout le monde d'un coup, toi, «p», et les 4 systèmes.\n\nUn mot sur ce que le test n'est pas : une excuse. « c'est un perpétuel » ne peut pas devenir la réplique qui enterre toute demande, façon carte transformée en cage, tu connais le piège depuis le niveau 1. Le perpétuel décrit le fond du désaccord, jamais un incident précis : oublier le rendez-vous reste un conflit à débriefer, même quand il pousse sur le terrain d'une opposition au temps. L'incident se règle, le terrain se gère, et les 2 en même temps.\n\nDernier repère, pour les cas limites : certains désaccords sont mixtes, un noyau d'opposition entouré d'incidents réglables. C'est même le cas le plus fréquent, et la session 4 te donnera le vocabulaire exact pour le découper. En attendant, au moindre doute, traite l'incident du jour avec tes outils des niveaux 4 à 6, et note le terrain pour ce niveau-ci."
+   },
+   "exercices": [
+    {
+     "id": "GDC.7.S2.E1",
+     "type": "tri",
+     "consigne": "Classe ces 6 indices : signe de perpétuel, ou signe de simple conflit ?",
+     "categories": [
+      "Signe de perpétuel",
+      "Signe de simple conflit"
+     ],
+     "items": [
+      {
+       "texte": "la dispute revient sous 4 costumes différents en 1 an",
+       "categorie": 0
+      },
+      {
+       "texte": "c'est la 1re fois que ce sujet sort",
+       "categorie": 1
+      },
+      {
+       "texte": "3 systèmes essayés, 3 abandonnés",
+       "categorie": 0
+      },
+      {
+       "texte": "un bon débrief a suffi, plus jamais revenu",
+       "categorie": 1
+      },
+      {
+       "texte": "chacun pourrait réciter les répliques de l'autre",
+       "categorie": 0
+      },
+      {
+       "texte": "l'accroc a une date et une cause précises",
+       "categorie": 1
+      }
+     ],
+     "feedback": "les incidents ont une date et une sortie ; les perpétuels ont une garde-robe et un abonnement."
+    },
+    {
+     "id": "GDC.7.S2.E2",
+     "type": "vrai_faux",
+     "affirmation": "Étiqueter un désaccord « perpétuel » autorise à ne plus jamais traiter les incidents qu'il produit.",
+     "bonneReponse": false,
+     "feedback": "faux. Le perpétuel décrit le terrain, pas l'incident du jour : le rendez-vous oublié se débriefe, la pique se répare, même sur un terrain d'opposition. Carte, jamais cage."
+    },
+    {
+     "id": "GDC.7.S2.E3",
+     "type": "qcm",
+     "question": "Le test dit quoi ?",
+     "options": [
+      "le planning était mal fait, il en faut un 4e",
+      "3 signes au moins, costumes, positions fixes, cimetière : c'est une opposition, on change d'outillage",
+      "«p» sabote les plannings",
+      "tu sabotes les plannings"
+     ],
+     "bonneReponse": 1,
+     "feedback": "le cimetière innocente tout le monde, plannings compris : on soignait un incident qui n'existait pas. La boîte à gérer ouvre demain.",
+     "contexte": "Chez vous, c'est la maison pleine contre la maison calme : «p» invite, tu protèges le silence, et ça dure depuis l'emménagement. Ce mois-ci, 3e version du planning des invitations, déjà à l'agonie."
+    },
+    {
+     "id": "GDC.7.S2.E4",
+     "type": "qcm",
+     "question": "Le signe le plus fiable du perpétuel :",
+     "options": [
+      "le volume des disputes",
+      "le cimetière des solutions : plusieurs systèmes sincères, tous morts",
+      "la durée des silences",
+      "la fréquence des excuses"
+     ],
+     "bonneReponse": 1,
+     "feedback": "il élimine la mauvaise volonté comme suspect : quand 2 personnes de bonne foi enterrent 4 systèmes, c'est le diagnostic qui était faux."
+    },
+    {
+     "id": "GDC.7.S2.E5",
+     "type": "association",
+     "consigne": "Associe chaque réaction face à un perpétuel identifié à son effet.",
+     "gauche": [
+      "relancer un 5e système, plus strict",
+      "décréter « c'est un perpétuel » pour clore toute demande",
+      "ranger la boîte à résoudre, ouvrir la boîte à gérer",
+      "conclure que le couple est cassé"
+     ],
+     "droite": [
+      "la carte devenue cage : le mot sert d'enterrement",
+      "le contresens tragique : 2 sur 3 en ont, ce n'est pas une panne",
+      "l'usure garantie : même diagnostic, même cimetière",
+      "le geste juste : changer d'outillage, pas d'objectif"
+     ],
+     "paires": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "feedback": "un perpétuel ne se répare ni ne s'enterre : il se gère, et ça s'apprend."
+    }
+   ],
+   "memo": {
+    "id": "GDC.7.F2",
+    "texte": "4 signes du perpétuel : le retour sous costumes, les positions fixes, le cimetière des solutions, l'usure d'avance ; 3 sur 4 suffisent. Si 5 bonnes solutions sont mortes, ce n'était pas un problème : on range la boîte à résoudre, on ouvre la boîte à gérer. L'incident du jour se traite quand même : le perpétuel est un terrain, pas une excuse."
+   },
+   "action": {
+    "declencheur": "ce soir, ta liste d'hier en main.",
+    "action": "fais passer le test des 4 signes à ton candidat n°1 et confirme ou corrige l'étiquette. Compte honnêtement les solutions au cimetière : chacune innocente un peu plus tout le monde.",
+    "variante": "racontez-vous en souriant la meilleure solution morte de votre histoire commune. L'humour d'archive prépare le travail de la session 4.",
+    "varianteBis": "note les 3 derniers costumes de ton perpétuel. Les voir alignés rend le scénario impossible à rater la prochaine fois.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, la découverte du dessous : le rêve qui vit sous chaque position butée."
+  },
+  {
+   "numero": 3,
+   "titre": "le rêve sous la position",
+   "rappels": [
+    {
+     "id": "GDC.7.S3.R1",
+     "type": "qcm",
+     "question": "Les 4 signes du perpétuel :",
+     "options": [
+      "volume, durée, fréquence, gravité",
+      "costumes, positions fixes, cimetière des solutions, usure d'avance",
+      "cris, silences, portes, excuses",
+      "aucun, ça se sent"
+     ],
+     "bonneReponse": 1,
+     "feedback": "3 sur 4 suffisent, et le cimetière est le plus fiable : il innocente tout le monde, diagnostic compris.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "GDC.7.S3.R2",
+     "type": "vrai_faux",
+     "affirmation": "Une fois un perpétuel identifié, la seule issue raisonnable est d'arrêter d'en parler.",
+     "bonneReponse": false,
+     "feedback": "faux. On arrête de le résoudre, pas d'en parler : le perpétuel se gère en dialogue à vie, et les incidents qu'il produit se traitent avec les outils des niveaux 4 à 6."
+    }
+   ],
+   "fiche": {
+    "titre": "le rêve sous la position",
+    "resume": "Pourquoi les positions d'un perpétuel sont-elles si butées ? Parce que ce ne sont pas des préférences, ce sont des **parties émergées**. Sous « je veux planifier » vit peut-être une enfance de plans annulés et un besoin vital de terre ferme ; sous « je veux voir venir » vit peut-être une jeunesse d'emplois du temps imposés et une liberté conquise de haute lutte. Ce qui vit dessous porte un nom : le **rêve**, au sens large, une valeur, une histoire, une part d'identité que la position **protège**. Et c'est la contre-intuition du jour : dans un perpétuel, on ne débloque rien en négociant les **positions**, tout en écoutant les rêves **dessous**. Négocier les positions, c'est demander à chacun de céder sur ce qui le protège : échec garanti, retour au cimetière. Écouter les rêves change la question : plus « qui a raison sur le planning », mais « qu'est-ce que ça **protège**, pour toi ? ». La conversation du rêve reprend l'outillage du débrief, les 2 films et la reformulation jusqu'au « c'est ça », appliqués non plus à un incident mais à une histoire.",
+    "contenu": "Comment se mène cette conversation, concrètement ? À froid, sur rendez-vous, hors de tout incident, et avec 1 seule règle d'or : pendant qu'un rêve se raconte, l'autre ne plaide pas, ne corrige pas, ne rassure même pas trop vite, il écoute et reformule jusqu'au « c'est ça ». Les questions qui ouvrent : « qu'est-ce que ça protège, pour toi ? », « il vient d'où, ce besoin ? », « à quoi ressemblerait le pire, si tu cédais complètement ? ». Tu peux être ⟨surprise|surpris⟩ de ce qui sort : la plupart des rêves n'ont jamais été racontés, même après des années, parce que personne n'avait posé la question sans arme à la main.\n\n2 garde-fous. L'équité d'abord : les 2 rêves se valent d'avance, celui qui semble le plus petit, l'ordre, la ponctualité, le calme, protège quelque chose d'aussi vivant que les grands ; hiérarchiser les rêves est la façon la plus rapide de refermer la conversation. La frontière ensuite : écouter un rêve n'oblige pas à l'analyser. D'où il vient appartient à «p», et si l'histoire touche à des peurs profondes, la dimension Attachement et sécurité est son territoire ; ici, il suffit de savoir ce que la position protège, pas de la soigner.\n\nEt si «p» ne veut pas raconter, ou pas encore ? La règle de toujours : rien ne s'impose. Commence par ton propre rêve, découvre-le, raconte-le si tu veux. Un rêve offert ouvre plus de portes qu'une question insistante, et il arrive que l'autre film se raconte tout seul, des semaines plus tard."
+   },
+   "exercices": [
+    {
+     "id": "GDC.7.S3.E1",
+     "type": "qcm",
+     "question": "Ta meilleure réponse :",
+     "options": [
+      "« on ne compte pas chaque euro, ton argument ne tient pas »",
+      "« donc sous le rythme, il y a la sécurité, ne plus jamais revivre cette peur-là, c'est ça ? »",
+      "« et mes soirées à moi, elles protègent quoi, tu crois ? »",
+      "« il faudrait consulter pour ça »"
+     ],
+     "bonneReponse": 1,
+     "feedback": "reformuler le rêve jusqu'au « c'est ça », sans plaider ni corriger. La a conteste un vécu, la c reprend la parole, la d expédie ce qui vient d'être confié.",
+     "contexte": "Le perpétuel du travail : «p» enchaîne les projets et les soirées tardives, tu défends les soirées à 2, positions fixes depuis des années. Au rendez-vous du rêve, tu demandes « qu'est-ce que ça protège, pour toi, ce rythme ? ». «p» répond : « j'ai vu mes parents compter chaque euro, je ne veux plus jamais revivre ça. »"
+    },
+    {
+     "id": "GDC.7.S3.E2",
+     "type": "association",
+     "consigne": "Associe chaque position butée à un rêve plausible dessous. Hypothèses, jamais verdicts.",
+     "gauche": [
+      "« je veux qu'on planifie tout »",
+      "« je veux garder la maison calme »",
+      "« je veux qu'on sorte, qu'on voie du monde »",
+      "« je veux qu'on garde une réserve d'argent »"
+     ],
+     "droite": [
+      "un refuge : quelque part où le monde s'arrête",
+      "de la terre ferme : que demain soit tenu",
+      "un filet : ne jamais retomber comme avant",
+      "de l'air : exister aussi dehors, ne pas rétrécir"
+     ],
+     "paires": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     "feedback": "4 positions ordinaires, 4 choses vivantes dessous : c'est pour ça qu'elles ne cèdent pas aux arguments."
+    },
+    {
+     "id": "GDC.7.S3.E3",
+     "type": "qcm_multi",
+     "question": "Pendant que «p» raconte son rêve, qu'est-ce qui reste au vestiaire ? Plusieurs réponses attendues.",
+     "options": [
+      "la plaidoirie de ta position",
+      "la reformulation jusqu'au « c'est ça »",
+      "la correction des faits de son histoire",
+      "la question « il vient d'où, ce besoin ? »",
+      "le « oui mais concrètement, on fait quoi »",
+      "l'écoute sans rassurer trop vite"
+     ],
+     "bonnesReponses": [
+      0,
+      2,
+      4
+     ],
+     "feedback": "la conversation du rêve n'a qu'un but, voir le film de dessous ; la solution, si elle existe, viendra après, et ailleurs."
+    },
+    {
+     "id": "GDC.7.S3.E4",
+     "type": "qcm",
+     "question": "Pourquoi négocier les positions d'un perpétuel échoue-t-il toujours ?",
+     "options": [
+      "parce que personne ne sait négocier",
+      "parce que céder sur sa position, c'est céder sur ce qu'elle protège : le rêve tient bon, donc la position aussi",
+      "parce qu'il faudrait un médiateur",
+      "ça n'échoue pas avec de la bonne volonté"
+     ],
+     "bonneReponse": 1,
+     "feedback": "la position est la partie émergée : tant que le dessous n'a pas été entendu, le dessus ne bouge pas, et c'est une loyauté, pas un caprice."
+    },
+    {
+     "id": "GDC.7.S3.E5",
+     "type": "auto_positionnement",
+     "question": "Fil rouge du niveau, donnée de mi-parcours. Sous ta propre position dans votre perpétuel n°1, tu devines quoi : une histoire précise dont tu vois l'origine, une valeur forte sans histoire unique, ou rien de clair encore, et ça t'intrigue ? (Note aussi à part ce que te fait l'idée de découvrir le rêve d'en face sous la position adverse aujourd'hui : ⟨curieuse|curieux⟩ avec déjà une question en tête, ⟨prudente|prudent⟩ à petits pas, ou pas encore là, tu commences par le tien.)",
+     "options": [
+      "Une histoire précise, je vois d'où ça vient",
+      "Une valeur forte, sans histoire unique",
+      "Rien de clair encore, et ça m'intrigue"
+     ],
+     "feedbackCommun": "pas de bonne réponse : tes 2 choix sont enregistrés, et le contrat de la session 5 s'appuiera dessus.",
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "GDC.7.F3",
+    "texte": "la position d'un perpétuel est une partie émergée : dessous vit un rêve, valeur, histoire ou part d'identité qu'elle protège. On ne débloque rien en négociant les positions, tout en écoutant les rêves : « qu'est-ce que ça protège, pour toi ? », puis reformulation jusqu'au « c'est ça », sans plaider. Les 2 rêves se valent d'avance."
+   },
+   "action": {
+    "declencheur": "ce soir, seul face à une feuille, 10 minutes.",
+    "action": "écris le rêve sous ta propre position dans votre perpétuel n°1 : ce qu'elle protège, d'où ça vient si tu le sais. Personne ne lira, c'est ta fouille à toi.",
+    "variante": "si le moment s'y prête, propose à «p» la conversation du rêve, sur rendez-vous, en offrant le tien en 1er. Un rêve offert ouvre plus qu'une question insistante.",
+    "varianteBis": "écris aussi ton hypothèse, au crayon, sur le rêve de «p». Hypothèse contre verdict : elle attendra sa vérification de la bouche d'en face.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, le grand renversement : démilitariser le sujet, et négocier l'écorce sans toucher le noyau."
+  },
+  {
+   "numero": 4,
+   "titre": "démilitariser, le noyau et l'écorce",
+   "rappels": [
+    {
+     "id": "GDC.7.S4.R1",
+     "type": "qcm",
+     "question": "Sous la position butée d'un perpétuel vit :",
+     "options": [
+      "de l'entêtement",
+      "un rêve : une valeur, une histoire, une part d'identité que la position protège",
+      "une stratégie de négociation",
+      "rien, une position est une position"
+     ],
+     "bonneReponse": 1,
+     "feedback": "c'est une loyauté, pas un caprice : tant que le dessous n'est pas entendu, le dessus ne bouge pas.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "GDC.7.S4.R2",
+     "type": "qcm",
+     "question": "La question qui ouvre la conversation du rêve :",
+     "options": [
+      "« pourquoi tu es comme ça ? »",
+      "« qu'est-ce que ça protège, pour toi ? »",
+      "« on fait quoi concrètement ? »",
+      "« tu comptes changer un jour ? »"
+     ],
+     "bonneReponse": 1,
+     "feedback": "puis reformulation jusqu'au « c'est ça », sans plaider ni corriger. La solution, si elle existe, viendra après, et ailleurs."
+    }
+   ],
+   "fiche": {
+    "titre": "démilitariser, le noyau et l'écorce",
+    "resume": "Que fait-on d'un perpétuel une fois les rêves entendus ? On ne le résout toujours pas : on le **démilitarise**. C'est la contre-intuition du jour : on ne fait pas la paix avec un perpétuel en trouvant enfin la solution, mais en retirant les armes du sujet, et le **progrès se mesure au ton**, pas au règlement. Le jour où votre classique se discute en préparant le dîner, avec parfois un sourire, la guerre est finie, même si le désaccord est intact. 2 outils pour ça. Le **découpage** d'abord : tout perpétuel a un **noyau**, le rêve de chacun, non négociable et qui ne le sera jamais, et une **écorce**, tout ce qui s'aménage autour, les horaires, les fréquences, les exceptions, les tours de rôle. On ne touche jamais au noyau, on négocie l'écorce, et la caisse du marchandage, croisée dans la dimension Langages d'amour, sert exactement à ça : chacun y dépose ce qu'il peut offrir et ce qu'il demande, sur l'écorce seulement. Le **langage de paix** ensuite : donner un surnom au perpétuel, « ah, notre classique du samedi », le nommer sans le rejouer, en sourire sans s'en moquer. Un sujet qui a un surnom cesse d'être une embuscade : c'est un vieux compagnon de route qu'on sait recevoir.",
+    "contenu": "Pourquoi le ton est-il la vraie jauge ? Parce qu'un perpétuel ne menace pas un couple par son contenu, il le menace par son escalade : ce sont les mêmes 4 cavaliers, le mépris en tête, qui transforment une différence vivable en front permanent. Démilitarisé, le même désaccord devient inoffensif ; il revient, on le reconnaît, on le laisse passer ou on aménage un bout d'écorce, et la soirée continue. L'objectif n'est pas que le sujet disparaisse, c'est qu'il ne coûte presque plus rien à traverser.\n\nSur la caisse du marchandage, 2 règles d'usage. Les dépôts sont **volontaires** : on offre ce qu'on peut offrir sans se trahir, jamais un morceau de noyau, et un échange où l'un a déposé son rêve n'est pas un accord, c'est une reddition qui reviendra. Et les échanges sont **datés et révisables** : « cette saison, un week-end planifié pour un week-end libre, et on se redit en juin » vaut mieux qu'un traité éternel, parce qu'une écorce vit, elle.\n\nLa question du réglage revient ici, sa fenêtre est arrivée, et elle change de cible : sur un perpétuel, le réglage à la place ne porte jamais sur le fond, il porte sur le ton et l'écorce. « la prochaine fois que notre classique s'invite, je le nomme par son surnom au lieu de monter » est un réglage de perpétuel ; « je vais le convaincre une bonne fois » est un billet retour pour le cimetière."
+   },
+   "exercices": [
+    {
+     "id": "GDC.7.S4.E1",
+     "type": "vrai_faux",
+     "affirmation": "Faire la paix avec un perpétuel, c'est finir par trouver la solution que personne n'avait vue.",
+     "bonneReponse": false,
+     "feedback": "faux. La paix, c'est la démilitarisation : le sujet revient, mais il ne coûte presque plus rien à traverser. Le progrès se mesure au ton, pas au règlement."
+    },
+    {
+     "id": "GDC.7.S4.E2",
+     "type": "qcm",
+     "question": "Le découpage d'un perpétuel distingue :",
+     "options": [
+      "les torts et les raisons",
+      "le noyau, le rêve non négociable de chacun, et l'écorce, tout ce qui s'aménage autour",
+      "le passé et le présent",
+      "le grave et le léger"
+     ],
+     "bonneReponse": 1,
+     "feedback": "on ne touche jamais au noyau, on négocie l'écorce : horaires, fréquences, exceptions, tours de rôle. Un accord pris sur un noyau est une reddition qui reviendra."
+    },
+    {
+     "id": "GDC.7.S4.E3",
+     "type": "qcm",
+     "question": "Quelle proposition négocie l'écorce sans toucher les noyaux ?",
+     "options": [
+      "« bon, on arrête d'inviter, point final »",
+      "« invite qui tu veux, je m'adapterai », dit les dents serrées",
+      "« 2 samedis ouverts par mois, 2 samedis refuge, et le dimanche matin sanctuaire pour tout le monde : on essaie jusqu'à l'été ? »",
+      "« chacun son appartement, comme ça plus de débat »"
+     ],
+     "bonneReponse": 2,
+     "feedback": "fréquences, exceptions, date de révision : de l'écorce pure, aucun rêve bradé. La a et la b sacrifient un noyau, la d sacrifie la maison.",
+     "contexte": "Le perpétuel maison pleine contre maison calme, rêves entendus des 2 côtés : un refuge pour l'un, de l'air pour l'autre."
+    },
+    {
+     "id": "GDC.7.S4.E4",
+     "type": "qcm",
+     "question": "La caisse du marchandage, où chacun dépose ce qu'il peut offrir et ce qu'il demande, s'applique au perpétuel avec 1 règle stricte :",
+     "options": [
+      "on y dépose tout, noyau compris, pour prouver sa bonne foi",
+      "les dépôts restent sur l'écorce, volontaires, datés et révisables : jamais un morceau de rêve",
+      "c'est à «p» de déposer en 1er",
+      "un dépôt vaut engagement éternel"
+     ],
+     "bonneReponse": 1,
+     "feedback": "une caisse où quelqu'un a déposé son noyau fabrique une reddition, pas un accord : l'écorce s'échange, le rêve se respecte.",
+     "contexte": "Pont avec la dimension Langages d'amour, niveau 9."
+    },
+    {
+     "id": "GDC.7.S4.E5",
+     "type": "remise_en_ordre",
+     "consigne": "Remets la démilitarisation d'un perpétuel dans l'ordre.",
+     "items": [
+      "négocier un bout d'écorce, daté et révisable, caisse du marchandage à l'appui",
+      "écouter les 2 rêves, reformulés jusqu'au « c'est ça »",
+      "reconnaître le perpétuel au test des 4 signes",
+      "lui donner un surnom, et le nommer au lieu de le rejouer"
+     ],
+     "ordreCorrect": [
+      2,
+      1,
+      3,
+      0
+     ],
+     "feedback": "on identifie, on écoute, on désarme, et seulement ensuite on aménage : négocier l'écorce avant d'avoir entendu les noyaux renvoie tout droit au cimetière."
+    }
+   ],
+   "memo": {
+    "id": "GDC.7.F4",
+    "texte": "on ne résout pas un perpétuel, on le démilitarise : le progrès se mesure au ton. Découpage : le noyau (le rêve, jamais négocié) et l'écorce (horaires, fréquences, exceptions), seule matière de la caisse du marchandage, en dépôts volontaires, datés, révisables. Le surnom transforme l'embuscade en vieux compagnon. Réglage de perpétuel : sur le ton et l'écorce, jamais sur le fond."
+   },
+   "action": {
+    "declencheur": "ce soir, à froid, ta fouille d'hier sous la main.",
+    "action": "découpe votre perpétuel n°1 sur une feuille en 2 colonnes : le noyau de chacun tel que tu le comprends aujourd'hui, et 3 morceaux d'écorce aménageables. Hypothèses au crayon pour le noyau de «p».",
+    "variante": "trouvez ensemble le surnom de votre classique. Le bon surnom fait sourire les 2 : s'il pique l'un des 2, c'est un sarcasme déguisé, on en cherche un autre.",
+    "varianteBis": "écris ton réglage de perpétuel, 1 phrase à la place, sur le ton ou l'écorce, vérifiable dans 1 mois.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, l'assemblage : le contrat du perpétuel, et le verdict de ta dispute témoin."
+  },
+  {
+   "numero": 5,
+   "titre": "le contrat du perpétuel",
+   "rappels": [
+    {
+     "id": "GDC.7.S5.R1",
+     "type": "qcm",
+     "question": "Le progrès sur un perpétuel se mesure à :",
+     "options": [
+      "la disparition du sujet",
+      "au ton : le jour où le classique se discute sans armes, la guerre est finie, désaccord intact",
+      "au nombre de solutions trouvées",
+      "à qui cède le plus souvent"
+     ],
+     "bonneReponse": 1,
+     "feedback": "démilitariser, pas résoudre : le sujet revient, il ne coûte presque plus rien à traverser.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "GDC.7.S5.R2",
+     "type": "qcm",
+     "question": "Depuis des années, la dispute du dimanche soir revient, tantôt sur la valise du lundi, tantôt sur l'heure du coucher, tantôt sur le programme télé, positions identiques, 3 organisations enterrées, fatigue à l'annonce du sujet. Le diagnostic :",
+     "options": [
+      "un conflit mal débriefé",
+      "un perpétuel : costumes, positions fixes, cimetière, usure, les 4 signes au complet",
+      "de la mauvaise volonté des 2 côtés",
+      "un problème de télé"
+     ],
+     "bonneReponse": 1,
+     "feedback": "4 signes sur 4 : on range la boîte à résoudre, on ouvre la boîte à gérer, rêves d'abord.",
+     "contexte": "Retour au test (session 2)."
+    }
+   ],
+   "fiche": {
+    "titre": "le contrat du perpétuel",
+    "resume": "Dernier assemblage de la phase : le **contrat** de votre perpétuel n°1, 5 lignes qui tiennent sur la carte à côté des autres. Le **surnom**, pour le nommer sans le rejouer. Les 2 **noyaux**, en 1 phrase chacun, tels que les rêves les ont révélés, hypothèse tant que «p» n'a pas confirmé le sien. L'**écorce aménagée**, l'accord du moment, daté et révisable. Le **signal d'enlisement**, le signe que le sujet se remilitarise, souvent le retour du mépris ou du cimetière, et le geste convenu quand il s'allume, en général nommer le surnom et reporter à un rendez-vous. La **sortie de secours** enfin, inchangée : quand ça chauffe malgré tout, le perpétuel se traite comme n'importe quelle montée, carte des 4, pause, protocole d'après. Et la contre-intuition qui referme le niveau : un perpétuel apprivoisé devient un des lieux d'**intimité** du couple. On se connaît aussi par ses différends : savoir par cœur le rêve qui vit sous la position d'en face, c'est connaître «p» à un endroit où presque personne n'est jamais allé.",
+    "contenu": "Un mot sur la dispute témoin, parce que son heure est venue : fais-lui passer le test des 4 signes, franchement. Si elle est un perpétuel, tout ce que la dimension t'a appris reste vrai, les incidents qu'elle produit se mènent et se débriefent, et son fond, lui, change de régime : rêves, écorce, surnom, contrat. Si elle est un conflit réglable, c'est une excellente nouvelle d'un autre genre : la boîte à résoudre des niveaux 4 à 6 finira par en venir à bout. Les 2 verdicts sont des victoires, parce que les 2 donnent enfin le bon outillage.\n\nSur le contrat, 1 précision d'esprit : c'est un document vivant, pas un armistice gravé. L'écorce se renégocie aux dates prévues, les noyaux se précisent à mesure que les rêves se racontent, le surnom peut changer si l'humour s'use. Le relire de temps en temps, à froid, fait partie de son usage.\n\nEt une frontière pour finir : certains perpétuels touchent à des sujets qui ont leur propre dimension entière, le désir, la confiance, les projets de vie. Le contrat les rend vivables au quotidien ; leur exploration de fond se fera là-bas, avec leurs outils à eux. Gérer n'est pas fuir : c'est donner à chaque chantier sa bonne adresse.\n\nPromesse pour le niveau 8 : au niveau 8, tu consolideras toute la phase et tu descendras d'un étage : les blessures anciennes, celles qui chargent les disputes d'aujourd'hui de vieilles munitions, et la façon d'en désamorcer l'écho."
+   },
+   "exercices": [
+    {
+     "id": "GDC.7.S5.E1",
+     "type": "remise_en_ordre",
+     "consigne": "Remets le contrat du perpétuel dans l'ordre de ses 5 lignes.",
+     "items": [
+      "l'écorce aménagée, datée et révisable",
+      "le surnom",
+      "le signal d'enlisement et le geste convenu",
+      "les 2 noyaux, en 1 phrase chacun",
+      "la sortie de secours : montée égale outils habituels"
+     ],
+     "ordreCorrect": [
+      1,
+      3,
+      0,
+      2,
+      4
+     ],
+     "feedback": "le surnom ouvre, les noyaux fondent, l'écorce aménage, le signal surveille, la sortie de secours rassure : 5 lignes, et le classique a un mode d'emploi."
+    },
+    {
+     "id": "GDC.7.S5.E2",
+     "type": "qcm",
+     "question": "Le signal d'enlisement d'un perpétuel, c'est :",
+     "options": [
+      "le retour du sujet, en soi",
+      "le signe que le sujet se remilitarise, souvent le mépris qui pointe ou une nouvelle solution miracle au cimetière",
+      "le silence d'une soirée",
+      "l'envie d'en parler"
+     ],
+     "bonneReponse": 1,
+     "feedback": "le retour du sujet est normal, c'est un perpétuel ; le retour des armes ne l'est pas. Geste convenu : nommer le surnom, reporter au rendez-vous."
+    },
+    {
+     "id": "GDC.7.S5.E3",
+     "type": "qcm",
+     "question": "Le contrat dit :",
+     "options": [
+      "régler le fond une bonne fois, tant qu'on y est",
+      "nommer le surnom, « tiens, notre concert habituel », sourire si possible, et reporter le bout d'écorce à samedi",
+      "céder en silence, c'est un perpétuel après tout",
+      "ressortir les arguments de 2019, ils étaient bons"
+     ],
+     "bonneReponse": 1,
+     "feedback": "mardi fatigué n'est pas un créneau de perpétuel : on nomme, on désarme, on reporte. La c confond gérer et se taire, la a et la d rouvrent le cimetière.",
+     "contexte": "Votre classique du bruit et du calme s'invite un mardi soir fatigué : «p» monte le son, tu sens la réplique de toujours arriver, et le ton de prof avec."
+    },
+    {
+     "id": "GDC.7.S5.E4",
+     "type": "tri",
+     "consigne": "Classe ces 6 attitudes face à votre perpétuel : dialogue à vie, ou guerre sans fin ?",
+     "categories": [
+      "Dialogue à vie",
+      "Guerre sans fin"
+     ],
+     "items": [
+      {
+       "texte": "le surnom qui fait sourire les 2",
+       "categorie": 0
+      },
+      {
+       "texte": "la 6e solution miracle imposée d'autorité",
+       "categorie": 1
+      },
+      {
+       "texte": "l'écorce renégociée en juin, comme prévu",
+       "categorie": 0
+      },
+      {
+       "texte": "le rêve d'en face récité par cœur, avec respect",
+       "categorie": 0
+      },
+      {
+       "texte": "le sujet dégainé en pleine dispute sur autre chose",
+       "categorie": 1
+      },
+      {
+       "texte": "le soupir et les yeux au ciel dès la 1re phrase",
+       "categorie": 1
+      }
+     ],
+     "feedback": "le dialogue connaît le sujet et le désarme ; la guerre le recharge à chaque passage."
+    },
+    {
+     "id": "GDC.7.S5.E5",
+     "type": "auto_positionnement",
+     "kicker": "Verdict du fil rouge",
+     "rappelStockage": {
+      "exerciceId": "GDC.7.S1.E5",
+      "etiquette": "Ton candidat perpétuel (jour 1)",
+      "repli": "Repense au désaccord que tu avais pointé le 1er jour comme votre perpétuel n°1."
+     },
+     "question": "Fil rouge du niveau, verdict. Ta dispute témoin, au test des 4 signes, elle est : un perpétuel assez nettement, un conflit réglable finalement, mixte (un terrain perpétuel qui produit des incidents réglables), ou encore incertaine (le test demande du recul) ? (Puis, le surnom de votre perpétuel n°1 : trouvé et il vous ressemble, en cours avec des pistes, ou pas encore, tu commences par le contrat.)",
+     "options": [
+      "Un perpétuel, assez nettement",
+      "Un conflit réglable, finalement",
+      "Mixte : un terrain perpétuel qui produit des incidents réglables",
+      "Encore incertaine, le test demande du recul"
+     ],
+     "feedbackCommun": "les 3 issues se valent partout : un contrat s'écrit au crayon. Tes réponses sont enregistrées pour le début du niveau 8.",
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "GDC.7.F5",
+    "texte": "le contrat du perpétuel en 5 lignes : surnom, les 2 noyaux, l'écorce aménagée datée, le signal d'enlisement et son geste, la sortie de secours habituelle. Document vivant, relu à froid. Un perpétuel apprivoisé devient un lieu d'intimité : connaître le rêve sous la position d'en face, c'est connaître «p» où presque personne ne va."
+   },
+   "action": {
+    "declencheur": "ce soir pour écrire, puis les 2 semaines qui viennent.",
+    "action": "écris le contrat de votre perpétuel n°1, 5 lignes, hypothèses au crayon pour le noyau de «p», et range-le avec tes cartes. Puis, quand le moment s'y prête, tente la conversation du rêve, en offrant le tien. Pose ton pari, vérifié au début du niveau 8 : le perpétuel aura son surnom posé à 2 et 1 conversation du rêve tenue ; ou il sera identifié et contractualisé de ton côté, conversation pas encore ; ou le candidat restera incertain cette fois. Les 3 issues nourriront la suite, aucune n'est un échec.",
+    "variante": "lisez le contrat ensemble, au calme, et corrigez les noyaux à 2 voix : c'est la version qui compte.",
+    "varianteBis": "note le prochain costume sous lequel ton perpétuel se présentera, par anticipation. Le reconnaître d'avance, c'est déjà l'accueillir désarmé.",
+    "varianteBisLabel": "Variante solo",
+    "saisie": {
+     "id": "GDC.7.S5.PRED",
+     "etiquette": "Ton pari pour le niveau 8",
+     "placeholder": "Surnom posé à 2 et 1 conversation du rêve tenue / identifié et contractualisé de ton côté, conversation pas encore / le candidat restera incertain cette fois"
+    }
+   }
+  }
+ ],
+ "quiz": {
+  "seuil": 7,
+  "questions": [
+   {
+    "id": "GDC.7.Q1",
+    "type": "qcm",
+    "question": "Dans les couples qui durent, les conflits perpétuels représentent :",
+    "options": [
+     "une minorité, signe de couples mal assortis",
+     "environ 2 conflits sur 3 : ils tiennent à des différences entre 2 personnes et se gèrent au lieu de se résoudre",
+     "la totalité des conflits",
+     "presque rien passé la 1re année"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.7.Q2",
+    "type": "vrai_faux",
+    "affirmation": "On reconnaît un perpétuel à son intensité : il fait plus de bruit qu'un conflit ordinaire.",
+    "bonneReponse": false
+   },
+   {
+    "id": "GDC.7.Q3",
+    "type": "qcm",
+    "question": "Le signe le plus fiable du perpétuel :",
+    "options": [
+     "la fréquence des disputes",
+     "le cimetière des solutions : plusieurs systèmes sincères, tous morts",
+     "le volume sonore",
+     "la durée des silences après"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.7.Q4",
+    "type": "qcm",
+    "question": "Sous la position butée d'un perpétuel vit :",
+    "options": [
+     "de l'orgueil",
+     "un rêve : une valeur, une histoire ou une part d'identité que la position protège",
+     "une tactique",
+     "l'influence des proches"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.7.Q5",
+    "type": "vrai_faux",
+    "affirmation": "Pour débloquer un perpétuel, il faut négocier les positions avec plus de méthode.",
+    "bonneReponse": false
+   },
+   {
+    "id": "GDC.7.Q6",
+    "type": "qcm",
+    "question": "Le découpage noyau contre écorce signifie :",
+    "options": [
+     "le grave contre le léger",
+     "le rêve non négociable de chacun contre tout ce qui s'aménage autour, horaires, fréquences, exceptions",
+     "le passé contre le présent",
+     "mon camp contre le tien"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.7.Q7",
+    "type": "qcm",
+    "question": "Le progrès sur un perpétuel se mesure :",
+    "options": [
+     "à la disparition du sujet",
+     "au ton : démilitarisé, le sujet revient mais ne coûte presque plus rien à traverser",
+     "au nombre d'accords signés",
+     "à qui a cédé en dernier"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.7.Q8",
+    "type": "qcm",
+    "question": "Le contrat du perpétuel tient en 5 lignes :",
+    "options": [
+     "les torts, les preuves, les sanctions, les délais, les recours",
+     "le surnom, les 2 noyaux, l'écorce aménagée, le signal d'enlisement, la sortie de secours",
+     "le problème, la solution, la date, la signature, le témoin",
+     "rien, un perpétuel ne s'écrit pas"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.7.Q9",
+    "type": "qcm",
+    "question": "La question interdite du débrief, celle qui referme les 2 films :",
+    "options": [
+     "qu'est-ce que tu as vécu ?",
+     "où est-ce que ça a appuyé ?",
+     "qui a commencé ?",
+     "qu'est-ce qu'on règle ?"
+    ],
+    "bonneReponse": 2
+   },
+   {
+    "id": "GDC.7.Q10",
+    "type": "qcm",
+    "question": "Depuis le niveau 2, tu sais que vous ne vivez pas 30 disputes différentes mais :",
+    "options": [
+     "2 ou 3 selon les mois",
+     "1 seul scénario, rejoué sous des costumes variés",
+     "autant que de sujets",
+     "aucune si on s'organise"
+    ],
+    "bonneReponse": 1
+   }
+  ],
+  "messageValidation": "niveau 7 validé, et avec lui la phase Pratiquer touche à sa consolidation. Tu sais désormais distinguer ce qui se résout de ce qui se gère, écouter le rêve sous la position, démilitariser un sujet au lieu de l'épuiser, négocier l'écorce en respectant les noyaux, et votre classique a un contrat, peut-être déjà un surnom. Te voilà ⟨réconciliée|réconcilié⟩ avec une vérité qui soulage : un couple qui va bien n'a pas fini de différer, il a fini d'en faire la guerre. Au niveau 8, tu consolideras toute la phase et tu descendras d'un étage : les blessures anciennes, celles qui chargent les disputes d'aujourd'hui de vieilles munitions, et la façon d'en désamorcer l'écho.",
+  "messageEchec": "pas encore, et c'est une information utile plutôt qu'un problème : ce niveau renverse une croyance ancienne, et un renversement se range en plusieurs passages. Relis les fiches des sessions 2, 3 et 4, laisse reposer 1 journée, puis retente le quiz. Tu seras vite ⟨prête|prêt⟩ à valider, et le contrat de votre classique t'attendra au même endroit."
+ },
+ "sources": [
+  "Gottman, J. et Silver, N. : l'observation longitudinale des couples, la distinction entre problemes resolubles et problemes perpetuels (dont provient la proportion d'environ 2 conflits sur 3, unique donnee chiffree du niveau), la notion d'enlisement et le travail sur les reves a l'interieur du conflit ; la negociation par zones (noyau non negociable, ecorce amenageable) s'appuie sur les memes travaux sur le compromis.",
+  "Markman, H., Stanley, S. et Blumberg, S. : l'ecoute reformulee des programmes de prevention (PREP), croisee avec la conversation du reve.",
+  "Gollwitzer, P. : les intentions d'implementation, arriere-plan du format des actions du jour."
+ ],
+ "special": null
+}
