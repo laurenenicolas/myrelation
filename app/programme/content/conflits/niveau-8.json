@@ -1,0 +1,931 @@
+{
+ "id": "GDC.8",
+ "dimension": "gestion_conflits",
+ "niveau": 8,
+ "titre": "les blessures anciennes",
+ "phase": "pratiquer",
+ "sessions": [
+  {
+   "numero": 1,
+   "titre": "la passerelle, et l'étage du dessous",
+   "rappels": [
+    {
+     "id": "GDC.8.S1.R1",
+     "type": "qcm",
+     "question": "Sur ta carte des 4, la règle du 1 remplacement demande :",
+     "options": [
+      "de supprimer tes 4 cavaliers d'un coup",
+      "de choisir 1 seul réflexe et de le remplacer par son antidote, jusqu'à ce que ça tienne",
+      "de surveiller ceux de «p»",
+      "de relire la carte chaque soir"
+     ],
+     "bonneReponse": 1,
+     "feedback": "on ne supprime pas une réplique, on la remplace, et 1 seule à la fois : c'est ainsi que les antidotes prennent.",
+     "contexte": "Niveau 4."
+    },
+    {
+     "id": "GDC.8.S1.R2",
+     "type": "qcm",
+     "question": "Un désaccord mené a réussi quand :",
+     "options": [
+      "tu as gagné",
+      "une décision ou un constat à 2 est posé, et le lien est intact",
+      "le sujet ne reviendra jamais",
+      "personne n'a haussé le ton"
+     ],
+     "bonneReponse": 1,
+     "feedback": "décision plus lien, la règle du succès : un désaccord peut réussir sans être résolu, et une victoire à 1 reste une défaite différée.",
+     "contexte": "Niveau 5."
+    },
+    {
+     "id": "GDC.8.S1.R3",
+     "type": "qcm",
+     "question": "Le débrief en 3 questions, dans l'ordre :",
+     "options": [
+      "qui a commencé, qui a raison, qui s'excuse",
+      "qu'est-ce que tu as vécu, où est-ce que ça a appuyé, qu'est-ce qu'on règle",
+      "quoi, pourquoi, combien de temps",
+      "les faits, les preuves, le verdict"
+     ],
+     "bonneReponse": 1,
+     "feedback": "les 2 films d'abord, les déclencheurs ensuite, 1 réglage chacun pour finir : le procès cherche un gagnant, le débrief cherche 2 spectateurs.",
+     "contexte": "Niveau 6."
+    },
+    {
+     "id": "GDC.8.S1.R4",
+     "type": "qcm",
+     "question": "L'excuse pleine contient :",
+     "options": [
+      "« je m'excuse si tu l'as mal pris »",
+      "le moment précis, l'impact reconnu, ni si ni mais, et on laisse atterrir",
+      "des excuses générales sur tout",
+      "un cadeau"
+     ],
+     "bonneReponse": 1,
+     "feedback": "elle rembourse la manière sans brader le fond : réparer n'est pas capituler, et l'excuse en si recharge la dette.",
+     "contexte": "Niveau 6 encore."
+    },
+    {
+     "id": "GDC.8.S1.R5",
+     "type": "qcm",
+     "question": "La grille qui gouverne le perpétuel :",
+     "options": [
+      "le grave contre le léger",
+      "le conflit se résout, l'opposition se gère, et sous chaque position butée vit un rêve qui la protège",
+      "le tort contre la raison",
+      "le bruyant contre le silencieux"
+     ],
+     "bonneReponse": 1,
+     "feedback": "on n'a jamais débloqué un perpétuel en négociant les positions : tout se joue en écoutant les rêves dessous.",
+     "contexte": "Niveau 7."
+    },
+    {
+     "id": "GDC.8.S1.P1",
+     "type": "auto_positionnement",
+     "kicker": "Vérification de ta prédiction",
+     "rappelStockage": {
+      "exerciceId": "GDC.7.S5.PRED",
+      "etiquette": "Ton pari du niveau 7",
+      "repli": "Repense au pari posé en fin de niveau 7 : apprivoiser votre perpétuel n°1, surnom et conversation du rêve."
+     },
+     "question": "Au niveau 7, tu avais parié sur l'apprivoisement de votre perpétuel n°1. Verdict ?",
+     "options": [
+      "Surnom posé à 2, et 1 conversation du rêve tenue",
+      "Identifié et contractualisé de ton côté, conversation pas encore",
+      "Le candidat reste incertain"
+     ],
+     "feedbacksParOption": [
+      "tu vas retrouver exactement la même écoute, appliquée plus profond.",
+      "le niveau te donne une raison de plus d'ouvrir la conversation : les blessures et les rêves partagent la même porte.",
+      "parfait : la fouille de cette semaine éclaire souvent le perpétuel par en dessous."
+     ],
+     "stocke": true
+    }
+   ],
+   "fiche": {
+    "titre": "la passerelle, et l'étage du dessous",
+    "resume": "D'abord, l'édifice, en 4 étages appris : les **antidotes** du niveau 4, ta carte des 4 et le 1 remplacement, qui changent les répliques ; la **scène** du niveau 5, ouvrir, tenir, atterrir, qui mène le désaccord jusqu'à une décision ou un constat, lien intact ; l'**après** du niveau 6, perches, réparation, débrief, qui solde la dette et transforme l'incident en réglage ; le **perpétuel** du niveau 7, grille, rêves, contrat, qui distingue ce qui se résout de ce qui se gère. 4 étages, 1 logique : la dispute est un moment, le couple est une suite. Et pourtant, il reste un mystère que tout cet outillage n'explique pas : ces fois où la réaction, la tienne ou celle de «p», **dépasse** la situation, un mot anodin qui déclenche une tempête. Voici la matière nouvelle, et la contre-intuition d'ouverture : la **disproportion** n'est pas un défaut de contrôle, c'est une **information**. Quand la réponse est plus grande que la situation, c'est que la situation n'est pas seule à répondre : la dispute d'aujourd'hui vient d'appuyer sur une **blessure d'hier**, et c'est l'écho qui crie, pas le sujet.",
+    "contenu": "Reprenons la bascule du niveau 2 : tu sais depuis longtemps qu'à un moment la discussion quitte le sujet et entre dans la dispute. Ce niveau ajoute la question du pourquoi ici, pourquoi ce mot-là : le point de bascule tombe rarement au hasard. Quand une réaction intrigue par sa taille, cherche l'écho avant de chercher le tort.\n\n2 précautions pour toute la semaine. La 1re : l'écho n'annule pas l'incident. Une pique reste une pique, elle se répare avec l'excuse pleine, même si elle a réveillé plus vieux qu'elle ; l'étage du dessous explique la taille de la douleur, il n'excuse ni la munition ni le tir. La 2e : hypothèse contre verdict, plus que jamais. Ce niveau te fait fouiller ton propre passé proche et lire des signaux chez «p» ; tout ce qui en sortira reste au crayon, surtout ce qui concerne l'autre.\n\nEt une frontière posée d'entrée, pour de bon : ce niveau travaille les points sensibles ordinaires, ceux que la vie dépose dans toute histoire. Les blessures lourdes, violences passées, deuils, événements qui débordent le quotidien, méritent mieux qu'un programme : un professionnel, et c'est une démarche de force, pas d'échec."
+   },
+   "exercices": [
+    {
+     "id": "GDC.8.S1.E1",
+     "type": "association",
+     "consigne": "Associe chaque étage de la phase à ce qu'il t'a appris.",
+     "gauche": [
+      "niveau 4, les antidotes",
+      "niveau 5, la scène",
+      "niveau 6, l'après",
+      "niveau 7, le perpétuel"
+     ],
+     "droite": [
+      "mener un désaccord en 3 temps jusqu'à une décision ou un constat, lien intact",
+      "distinguer ce qui se résout de ce qui se gère, et écouter le rêve sous la position",
+      "remplacer ses réflexes 1 par 1 grâce à la carte des 4",
+      "solder la dette et comprendre l'incident : perches, réparation, débrief"
+     ],
+     "paires": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "feedback": "4 étages, 1 logique : la dispute est un moment, le couple est une suite."
+    },
+    {
+     "id": "GDC.8.S1.E2",
+     "type": "qcm",
+     "question": "Une réaction qui dépasse visiblement la situation signale d'abord :",
+     "options": [
+      "un manque de volonté",
+      "que la situation n'est pas seule à répondre : un écho d'hier s'est ajouté au sujet d'aujourd'hui",
+      "que la dispute est perdue",
+      "un problème de caractère"
+     ],
+     "bonneReponse": 1,
+     "feedback": "la disproportion est une information, pas un défaut : c'est l'écho qui crie, pas le sujet."
+    },
+    {
+     "id": "GDC.8.S1.E3",
+     "type": "tri",
+     "consigne": "Classe ces 6 réactions : proportionnée à la situation, ou disproportion qui mérite une fouille ?",
+     "categories": [
+      "Proportionnée à la situation",
+      "Disproportion à fouiller"
+     ],
+     "items": [
+      {
+       "texte": "agacement bref quand le lave-vaisselle est encore plein",
+       "categorie": 0
+      },
+      {
+       "texte": "2 jours de silence après une taquinerie sur ta cuisine",
+       "categorie": 1
+      },
+      {
+       "texte": "déception exprimée quand la soirée saute",
+       "categorie": 0
+      },
+      {
+       "texte": "tempête de larmes parce que «p» a répondu « comme tu veux »",
+       "categorie": 1
+      },
+      {
+       "texte": "ton sec après une 3e interruption dans la même phrase",
+       "categorie": 0
+      },
+      {
+       "texte": "colère qui monte à la simple vue d'une valise ouverte",
+       "categorie": 1
+      }
+     ],
+     "feedback": "le critère n'est pas la présence d'émotion, c'est l'écart entre la taille du déclencheur et la taille de la réponse."
+    },
+    {
+     "id": "GDC.8.S1.E4",
+     "type": "qcm",
+     "question": "La lecture du niveau :",
+     "options": [
+      "tu es ⟨fatiguée|fatigué⟩, et rien d'autre",
+      "le sujet du déménagement est interdit désormais",
+      "un écho vient de s'ajouter au sujet : quelque chose d'hier s'est invité, et ça mérite une fouille à froid, pas un verdict à chaud",
+      "«p» a fait exprès"
+     ],
+     "bonneReponse": 2,
+     "feedback": "la conversation d'aujourd'hui n'explique pas la taille de la réaction : c'est précisément la signature de l'étage du dessous. La fouille commence demain.",
+     "contexte": "Vous discutez d'un possible déménagement, calmement, listes à l'appui. «p» évoque une ville plus loin de ta famille, et en 10 secondes te voilà au bord des larmes, hors de toute proportion avec la conversation."
+    },
+    {
+     "id": "GDC.8.S1.E5",
+     "type": "auto_positionnement",
+     "question": "Fil rouge du niveau, donnée d'entrée. Une réaction à toi qui dépasse la situation, ça t'est déjà arrivé d'en repérer une : oui et tu sais à peu près sur quoi ça appuie, oui mais sans comprendre pourquoi, ou pas vraiment, tu vas observer cette semaine ? (Note aussi à part ton réflexe actuel face à une sur-réaction d'en face : te défendre ⟨prise|pris⟩ de court, chercher à comprendre quitte à trop analyser, ou laisser passer sans en parler.)",
+     "options": [
+      "Oui, et je sais à peu près sur quoi ça appuie",
+      "Oui, mais sans comprendre pourquoi",
+      "Pas vraiment, je vais observer cette semaine"
+     ],
+     "feedbackCommun": "pas de bonne réponse : tes 2 choix sont enregistrés, et la carte de la session 5 partira de là.",
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "GDC.8.F1",
+    "texte": "la phase en 4 étages : antidotes, scène, après, perpétuel, 1 logique commune, la dispute est un moment, le couple est une suite. L'étage du dessous : quand la réaction dépasse la situation, un écho d'hier s'est ajouté au sujet, la disproportion est une information. L'écho explique la taille de la douleur, il n'excuse ni la munition ni le tir. Blessures lourdes : un professionnel, démarche de force."
+   },
+   "action": {
+    "declencheur": "ce soir, 5 minutes au calme.",
+    "action": "repère 1 disproportion récente, la tienne de préférence : la situation d'un côté, la taille de la réaction de l'autre. Note juste l'écart, sans l'expliquer encore.",
+    "variante": "demande à «p», avec le sourire, quelle est ta réaction la plus mystérieuse vue de sa place. Écoute sans plaider : c'est une donnée, pas une accusation.",
+    "varianteBis": "relis ta carte des 4 et note si ton cavalier favori sort surtout sur certains sujets. Les réflexes ont souvent une adresse.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, la fouille : d'où viennent les points sensibles, et comment les reconnaître sans s'y réduire."
+  },
+  {
+   "numero": 2,
+   "titre": "les points sensibles, une carte pas une faiblesse",
+   "rappels": [
+    {
+     "id": "GDC.8.S2.R1",
+     "type": "qcm",
+     "question": "Une réaction plus grande que la situation signale :",
+     "options": [
+      "un caractère difficile",
+      "qu'un écho d'hier s'est ajouté au sujet d'aujourd'hui : la disproportion est une information",
+      "que la pause s'impose à l'autre",
+      "une dispute perdue d'avance"
+     ],
+     "bonneReponse": 1,
+     "feedback": "c'est l'écho qui crie, pas le sujet : on fouille à froid, on ne juge pas à chaud.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "GDC.8.S2.R2",
+     "type": "vrai_faux",
+     "affirmation": "L'écho d'une blessure ancienne excuse la pique qu'on vient de lancer.",
+     "bonneReponse": false,
+     "feedback": "faux. L'étage du dessous explique la taille de la douleur, jamais la munition : la pique se répare, excuse pleine à l'appui, même quand elle a réveillé plus vieux qu'elle."
+    }
+   ],
+   "fiche": {
+    "titre": "les points sensibles, une carte pas une faiblesse",
+    "resume": "Un **point sensible**, c'est un endroit de l'histoire où la peau est restée fine. 3 origines ordinaires : l'**enfance et la famille**, la place qu'on y avait, ce qui y manquait, ce qu'on y a trop entendu ; les **histoires d'avant**, ce qu'une relation passée a laissé, une trahison, une disparition sans mot, des années à se justifier ; et l'**histoire du couple lui-même**, la période difficile d'il y a 3 ans, la phrase jamais vraiment digérée, le vieux perpétuel des débuts. Chaque point sensible a ses **déclencheurs** : un mot, un ton, un geste, un thème, parfois minuscules, et c'est pour ça que la disproportion surprend tout le monde. La contre-intuition du jour renverse la honte qui va souvent avec : un point sensible **caché** tire à ta place, au moment où tu t'y attends le moins ; **connu**, il prévient. La blessure ancienne n'est pas une faiblesse à cacher, c'est une **carte** à connaître, exactement comme ta carte des 4 : on ne l'efface pas, on apprend où elle est.",
+    "contenu": "Pourquoi « connu, il prévient » ? Parce qu'un point identifié cesse d'être une mine surprise : c'est un terrain balisé. Tu sens le mot arriver, tu reconnais la montée, et tu as 1 seconde de plus pour choisir, la pause, la phrase de demain, la perche. Cette seconde-là, c'est toute la différence entre subir son histoire et la connaître.\n\nLe pont du jour éclaire la couleur de tes alarmes : la dimension Attachement et sécurité montre que chacun porte un style d'attachement qui teinte ses peurs de fond, l'abandon pour l'un, l'envahissement pour l'autre, et ce style colore aussi les points sensibles : tes alarmes ont une couleur de famille. L'exploration de fond se fait là-bas.\n\nEt 1 règle de fouille, stricte : on fouille chez soi, au crayon, avec de la douceur. Identifier un point sensible n'est pas s'y réduire, tu n'es pas ta blessure, tu es la personne qui la connaît ; et si la fouille remonte quelque chose de lourd, qui déborde le quotidien, la bonne adresse est un professionnel, pas un exercice de plus."
+   },
+   "exercices": [
+    {
+     "id": "GDC.8.S2.E1",
+     "type": "vrai_faux",
+     "affirmation": "Identifier ses points sensibles, c'est se définir par ses blessures.",
+     "bonneReponse": false,
+     "feedback": "faux. C'est l'inverse : tu n'es pas ta blessure, tu es la personne qui sait où elle est. Un point caché tire à ta place ; connu, il prévient, et te rend le choix."
+    },
+    {
+     "id": "GDC.8.S2.E2",
+     "type": "qcm",
+     "question": "Que fais-tu de cette trouvaille ?",
+     "options": [
+      "rien, c'est du passé",
+      "tu la notes comme point sensible, l'autonomie, avec son déclencheur, les remarques sur mon temps : hypothèse au crayon, et déjà 1 seconde d'avance la prochaine fois",
+      "tu exiges que «p» ne parle plus jamais du dimanche",
+      "tu conclus que la relation actuelle est en cause"
+     ],
+     "bonneReponse": 1,
+     "feedback": "la fouille produit une carte, pas un règlement : le point identifié prévient, il ne légifère pas. Et la relation d'aujourd'hui n'est pas coupable de l'écho d'hier.",
+     "contexte": "Ton temps pour toi, lecture du dimanche matin, est sacré, et la moindre remarque de «p» dessus, même gentille, te fait bondir hors de proportion. En fouillant à froid, tu retrouves des années d'agenda dicté par quelqu'un d'autre, bien avant cette relation."
+    },
+    {
+     "id": "GDC.8.S2.E3",
+     "type": "association",
+     "consigne": "Associe chaque origine ordinaire à son exemple. Hypothèses d'école, jamais des verdicts.",
+     "gauche": [
+      "l'enfance et la famille",
+      "une histoire d'avant",
+      "l'histoire du couple lui-même",
+      "aucun écho : réaction proportionnée"
+     ],
+     "droite": [
+      "la phrase de la dispute d'il y a 3 ans, jamais vraiment digérée, qui rallume tout quand elle réapparaît",
+      "l'agacement bref quand la poubelle déborde, taille normale, rien dessous",
+      "des années à se justifier auprès d'un ex qui vérifiait tout, et l'alarme qui sonne à chaque « tu étais où ? » anodin",
+      "la place de l'invisible à table dans la famille, et la tempête quand «p» répond distraitement"
+     ],
+     "paires": [
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "feedback": "3 origines, et 1 case vide qui compte : toute réaction n'a pas un étage du dessous."
+    },
+    {
+     "id": "GDC.8.S2.E4",
+     "type": "qcm",
+     "question": "Le style d'attachement de chacun :",
+     "options": [
+      "décide de qui a raison dans les disputes",
+      "colore les alarmes et les points sensibles, l'abandon pour l'un, l'envahissement pour l'autre : ta liste de déclencheurs n'est pas un hasard",
+      "se corrige en 1 semaine",
+      "est identique dans tout couple"
+     ],
+     "bonneReponse": 1,
+     "feedback": "l'essentiel en 1 phrase : tes alarmes ont une couleur de famille. Leur exploration de fond appartient à cette dimension-là ; ici, on cartographie.",
+     "contexte": "Pont avec la dimension Attachement et sécurité."
+    },
+    {
+     "id": "GDC.8.S2.E5",
+     "type": "tri",
+     "consigne": "Classe ces 6 phrases intérieures pendant la fouille : fouille au crayon, ou fouille qui déraille ?",
+     "categories": [
+      "Fouille au crayon",
+      "Fouille qui déraille"
+     ],
+     "items": [
+      {
+       "texte": "« hypothèse : les remarques sur mon poids appuient sur les années de cantine, à vérifier »",
+       "categorie": 0
+      },
+      {
+       "texte": "« je suis comme ça, c'est foutu »",
+       "categorie": 1
+      },
+      {
+       "texte": "« tiens, mes 3 disproportions ont le même thème, intéressant »",
+       "categorie": 0
+      },
+      {
+       "texte": "« c'est la faute de mes parents, point final »",
+       "categorie": 1
+      },
+      {
+       "texte": "« ce souvenir est trop lourd, j'en parlerai à quelqu'un dont c'est le métier »",
+       "categorie": 0
+      },
+      {
+       "texte": "« si je trouve la blessure, je pourrai la reprocher à qui de droit »",
+       "categorie": 1
+      }
+     ],
+     "feedback": "la fouille cherche des adresses, pas des coupables ni des condamnations, et sait passer la main quand c'est lourd."
+    }
+   ],
+   "memo": {
+    "id": "GDC.8.F2",
+    "texte": "un point sensible : un endroit où la peau est restée fine, 3 origines ordinaires, l'enfance, les histoires d'avant, l'histoire du couple. Caché, il tire à ta place ; connu, il prévient et rend 1 seconde de choix. Carte, pas faiblesse : tu n'es pas ta blessure, tu es la personne qui la connaît. Lourd : un professionnel, démarche de force."
+   },
+   "action": {
+    "declencheur": "ce soir, seul face à une feuille, 10 minutes, avec de la douceur.",
+    "action": "reprends la disproportion notée hier et fouille au crayon : quel point sensible, quelle origine probable, quels déclencheurs. Puis fais passer le même examen à ta dispute témoin : quel vieux bouton s'y allume, s'il y en a un.",
+    "variante": "raconte à «p» 1 point sensible que tu viens de comprendre, en historien, pas en procureur : « j'ai compris pourquoi ce mot me fait cet effet ».",
+    "varianteBis": "donne un nom court à ton point le plus actif, comme un surnom de perpétuel. Nommé, il se reconnaît de loin.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, le désamorçage : nommer l'écho en pleine dispute, et retirer la munition."
+  },
+  {
+   "numero": 3,
+   "titre": "désamorcer chez soi, nommer l'écho",
+   "rappels": [
+    {
+     "id": "GDC.8.S3.R1",
+     "type": "qcm",
+     "question": "Les 3 origines ordinaires des points sensibles :",
+     "options": [
+      "le travail, l'argent, la santé",
+      "l'enfance et la famille, les histoires d'avant, l'histoire du couple lui-même",
+      "le hasard, la fatigue, la météo",
+      "uniquement l'enfance"
+     ],
+     "bonneReponse": 1,
+     "feedback": "et 1 case vide qui compte : toute réaction n'a pas un étage du dessous, la proportion existe aussi.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "GDC.8.S3.R2",
+     "type": "vrai_faux",
+     "affirmation": "Un point sensible bien caché protège mieux qu'un point sensible connu.",
+     "bonneReponse": false,
+     "feedback": "faux. Caché, il tire à ta place, par surprise ; connu, il prévient et rend 1 seconde de choix. Carte, pas faiblesse."
+    }
+   ],
+   "fiche": {
+    "titre": "désamorcer chez soi, nommer l'écho",
+    "resume": "Tu es en pleine montée, et tu reconnais la signature : la réaction dépasse le sujet, un vieux bouton vient de s'allumer. Le geste du jour tient en 1 phrase, la **phrase de désamorçage** : « attends, ma réaction est trop grande, ça appuie sur un vieux truc à moi, pas seulement sur ce soir. » 3 pièces : le **constat** de la disproportion, admis à voix haute ; l'**adresse**, c'est un écho d'hier, sans forcément raconter l'histoire entière ; et la **part d'aujourd'hui**, car il en reste presque toujours une, « et il y a quand même un bout de ce soir qui compte, on y revient dans 2 minutes ». La contre-intuition du jour lève le frein principal : nommer sa blessure en pleine dispute n'est pas s'**exposer**, c'est retirer la **munition**. Une blessure nommée ne peut plus servir d'arme, même par accident : «p» ne peut plus appuyer dessus sans le savoir, et toi tu ne peux plus la faire porter au sujet du jour. Le désamorçage n'interrompt pas le désaccord, il le remet à sa vraie taille.",
+    "contenu": "Pourquoi ça marche ? Parce que la phrase sépare les 2 étages qui venaient de fusionner : la part d'hier, que tu reprends chez toi, et la part d'aujourd'hui, qui reste sur la table à sa taille réelle. Sans elle, «p» reçoit une tempête incompréhensible et se défend contre la mauvaise dispute ; avec elle, la scène reprend son cours, souvent en plus doux.\n\n3 précisions d'usage. La phrase n'exige rien : elle informe, elle ne demande ni excuse ni traitement de faveur, et surtout pas l'arrêt du sujet, la part d'aujourd'hui se discute jusqu'au bout. Elle se prépare à froid : trouve ta version à toi, avec tes mots, celle que tu pourras dire même ⟨émue|ému⟩, courte de préférence. Et elle a un plan B : si la marée est trop haute pour parler, la pause du niveau 3 reste ton billet, tu nommeras l'écho au retour, ou au débrief.\n\nDernier point, qui compte double : le désamorçage vaut aussi hors dispute. En déminage à froid : « tu sais, les remarques sur mes horaires appuient sur un vieux truc, ce n'est pas contre toi ». La session 5 en fera une carte."
+   },
+   "exercices": [
+    {
+     "id": "GDC.8.S3.E1",
+     "type": "qcm",
+     "question": "La phrase de désamorçage contient 3 pièces :",
+     "options": [
+      "l'excuse, la promesse, la preuve",
+      "le constat de la disproportion, l'adresse vers l'écho d'hier, et la part d'aujourd'hui qui reste à discuter",
+      "le tort de «p», le tien, le verdict",
+      "le sujet, la solution, la date"
+     ],
+     "bonneReponse": 1,
+     "feedback": "elle remet la dispute à sa vraie taille : la part d'hier revient chez toi, la part d'aujourd'hui reste sur la table."
+    },
+    {
+     "id": "GDC.8.S3.E2",
+     "type": "qcm",
+     "question": "Ton meilleur geste :",
+     "options": [
+      "l'accueil glacial toute la soirée, ça apprendra",
+      "« attends, ma réaction est trop grande : le bonjour raté appuie sur un vieux truc à moi. Et il y a quand même un bout de ce soir : j'aimerais qu'on se dise bonjour pour de vrai en rentrant. »",
+      "« tu me traites exactement comme on me traitait avant »",
+      "rien, tu ravales, ça passera"
+     ],
+     "bonneReponse": 1,
+     "feedback": "constat, adresse, part d'aujourd'hui, et la demande du jour reste posée, à sa taille. La c fait porter l'hier à «p», la a et la d laissent l'écho gouverner la soirée.",
+     "contexte": "Retrouvailles du soir : «p» rentre, te salue à peine, file à la douche. En 30 secondes te voilà dans une colère glacée, énorme pour un bonjour manqué, et tu reconnais la signature d'un vieux point, l'invisible à table."
+    },
+    {
+     "id": "GDC.8.S3.E3",
+     "type": "vrai_faux",
+     "affirmation": "Nommer son point sensible en pleine dispute donne à «p» une arme de plus.",
+     "bonneReponse": false,
+     "feedback": "faux. C'est l'inverse : une blessure nommée ne peut plus servir de munition, même par accident. Ce qui arme un point sensible, c'est son invisibilité."
+    },
+    {
+     "id": "GDC.8.S3.E4",
+     "type": "association",
+     "consigne": "Associe chaque version de la phrase à son défaut ou à sa réussite.",
+     "gauche": [
+      "« ma réaction est trop grande, ça appuie sur un vieux truc à moi ; et il reste un bout de ce soir, on y revient »",
+      "« je réagis comme ça à cause de toi et de tes manières »",
+      "« c'est mon passé, donc fin de la discussion »",
+      "« ⟨désolée|désolé⟩, je suis ridicule, oublie tout »"
+     ],
+     "droite": [
+      "l'écho transformé en verrou : la part d'aujourd'hui disparaît de la table",
+      "la phrase complète : constat, adresse, part d'aujourd'hui",
+      "l'écho retourné en accusation : l'hier collé sur «p»",
+      "l'auto-attaque : la disproportion devient une honte, et rien n'est séparé"
+     ],
+     "paires": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "feedback": "la phrase informe sans accuser, sans verrouiller, sans s'écraser : elle sépare les étages, c'est tout son travail."
+    },
+    {
+     "id": "GDC.8.S3.E5",
+     "type": "auto_positionnement",
+     "question": "Fil rouge du niveau, donnée de mi-parcours. Ton point sensible le plus actif, à ce stade de la fouille : identifié et nommé avec une origine à peu près claire, repéré mais l'origine encore floue, ou pas encore trouvé et tu observes ? (Note aussi à part comment tu te sens à l'idée de le nommer à voix haute, en dispute ou à froid : ⟨décidée|décidé⟩ ta phrase est prête, ⟨partagée|partagé⟩ à froid oui en dispute on verra, ou pas encore, tu continues la fouille d'abord.)",
+     "options": [
+      "Identifié, nommé, origine à peu près claire",
+      "Repéré, origine encore floue",
+      "Pas encore trouvé, j'observe"
+     ],
+     "feedbackCommun": "pas de bonne réponse : tes 2 choix sont enregistrés, et la carte de la session 5 s'ouvrira à ta vitesse.",
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "GDC.8.F3",
+    "texte": "la phrase de désamorçage en 3 pièces : constat de la disproportion, adresse vers l'écho d'hier, part d'aujourd'hui qui reste à discuter. Nommer n'est pas s'exposer, c'est retirer la munition : une blessure nommée ne peut plus servir d'arme, même par accident. Elle informe sans rien exiger, se prépare à froid, et vaut aussi hors dispute, en déminage."
+   },
+   "action": {
+    "declencheur": "ce soir à froid, puis la prochaine disproportion venue.",
+    "action": "écris ta phrase de désamorçage, avec tes mots, courte, prononçable même ⟨émue|ému⟩. Puis, à la prochaine occasion réelle, dis-la, en dispute ou en déminage à froid.",
+    "variante": "explique à «p» le principe de la phrase, hors de tout incident : « si un jour je dis ça, voilà ce que ça veut dire ». Une phrase annoncée s'entend 2 fois mieux.",
+    "varianteBis": "rejoue par écrit ta dernière disproportion avec la phrase dedans : où l'aurais-tu placée, qu'est-ce qui aurait changé.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, l'autre sens : accueillir l'écho de «p» sans jamais jouer au diagnostic."
+  },
+  {
+   "numero": 4,
+   "titre": "accueillir l'écho de «p», sans diagnostic",
+   "rappels": [
+    {
+     "id": "GDC.8.S4.R1",
+     "type": "qcm",
+     "question": "La phrase de désamorçage sert à :",
+     "options": [
+      "clore le sujet du jour",
+      "séparer les 2 étages : la part d'hier revient chez toi, la part d'aujourd'hui reste sur la table à sa taille",
+      "obtenir des excuses",
+      "prouver ta bonne foi"
+     ],
+     "bonneReponse": 1,
+     "feedback": "elle informe sans rien exiger : le désaccord continue, remis à sa vraie taille.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "GDC.8.S4.R2",
+     "type": "vrai_faux",
+     "affirmation": "Nommer son point sensible en dispute donne une arme à «p».",
+     "bonneReponse": false,
+     "feedback": "faux. C'est l'invisibilité qui arme un point sensible : nommé, il ne peut plus servir de munition, même par accident."
+    }
+   ],
+   "fiche": {
+    "titre": "accueillir l'écho de «p», sans diagnostic",
+    "resume": "La disproportion arrive aussi dans l'autre sens : ta remarque anodine, et la réaction de «p» qui dépasse tout. Ton premier réflexe connaît déjà la moitié du chemin, hypothèse contre verdict : peut-être un écho, peut-être pas, tu n'en sais rien. Et voici la contre-intuition du jour, la plus contre-nature de toutes : l'**explication psychologique** est le geste le plus blessant qui existe face à un écho. « c'est ton père qui ressort », « tu refais ton ex », « on dirait ta mère » : même juste, surtout juste, le **diagnostic** transforme l'histoire de «p» en munition, et il tire. Ce qui aide tient en 3 gestes, l'**accueil** : reconnaître la douleur sans la mesurer, « je vois que ça a fait très mal » ; faire de la **place**, sans exiger l'explication ni la fournir, « tu veux m'en dire plus, ou pas maintenant ? » ; et traiter la **part d'aujourd'hui**, la tienne, s'il y en a une, la remarque qui a appuyé se répare, excuse pleine si besoin, même si sa taille n'explique pas tout. Accueillir sans analyser : le seul chemin qui aide, parce que l'histoire de «p» appartient à «p», porte comprise.",
+    "contenu": "Pourquoi le diagnostic blesse-t-il même quand il vise juste ? Parce qu'il fait 3 choses d'un coup : il prend la parole sur une histoire qui ne t'appartient pas, il transforme une douleur en argument dans la dispute en cours, et il assigne «p» à son passé au moment exact où «p» aurait le plus besoin qu'on l'en distingue. La conversation du rêve, revenue ici comme promis, fait tout l'inverse, et sa fenêtre est arrivée : à froid, sur rendez-vous, hors de tout incident, « qu'est-ce que ça touche, pour toi, quand je dis ça ? », puis la reformulation jusqu'au « c'est ça », sans plaider, sans corriger, sans rassurer trop vite. La même écoute que pour les rêves du niveau 7, appliquée 1 étage plus bas, et la même règle d'or : un récit offert vaut 100 questions insistantes.\n\n2 limites, fermes. Tu peux te sentir ⟨démunie|démuni⟩ devant une douleur dont tu ne connais pas l'histoire : c'est normal, et l'accueil n'exige pas de comprendre, seulement de ne pas marcher dessus. Et si ce qui remonte chez «p» pèse lourd, ton rôle a un bord net : accueillir, et encourager vers un professionnel, sans jouer ni au thérapeute ni au sauveteur. Aimer quelqu'un n'est pas le soigner."
+   },
+   "exercices": [
+    {
+     "id": "GDC.8.S4.E1",
+     "type": "qcm",
+     "question": "Une fois au calme, ton meilleur geste :",
+     "options": [
+      "« franchement, c'était pour rire, tout le monde a ri »",
+      "« c'est ta mère qui ressort, elle te coupait tout le temps »",
+      "« je vois que ça a fait très mal, plus que ma taquinerie ne le mérite à mes yeux, donc j'ai appuyé quelque part sans le savoir. Tu veux m'en dire plus, ou pas maintenant ? Et pour la taquinerie devant tout le monde, je la retire. »",
+      "ne plus jamais rien dire en public, par prudence"
+     ],
+     "bonneReponse": 2,
+     "feedback": "accueil, place offerte, part d'aujourd'hui réparée. La a mesure la douleur, la b diagnostique, la d transforme l'écho en règlement.",
+     "contexte": "Apéro entre amis, tu taquines «p» gentiment sur sa façon de raconter les histoires en 3 volumes. Rires autour, mais silence glacial de «p» jusqu'au retour, hors de proportion avec la taquinerie."
+    },
+    {
+     "id": "GDC.8.S4.E2",
+     "type": "qcm",
+     "question": "Pourquoi « c'est ton père qui ressort » blesse-t-il même quand c'est vrai ?",
+     "options": [
+      "parce que c'est mal dit",
+      "parce que le diagnostic prend la parole sur une histoire qui ne t'appartient pas, en fait une munition, et assigne «p» à son passé",
+      "ça ne blesse pas si c'est exact",
+      "parce qu'il faudrait dire « ta mère »"
+     ],
+     "bonneReponse": 1,
+     "feedback": "surtout juste, il tire. L'histoire de «p» appartient à «p», porte comprise : on accueille, on n'analyse pas."
+    },
+    {
+     "id": "GDC.8.S4.E3",
+     "type": "association",
+     "consigne": "«p» vient de sur-réagir à ta remarque. Associe chaque réponse à son effet.",
+     "gauche": [
+      "« je vois que ça a fait très mal, tu veux m'en dire plus, ou pas maintenant ? »",
+      "« tu refais exactement ton ex, là »",
+      "« tu exagères, ma remarque était minuscule »",
+      "« bon, oublions tout, je ne dirai plus rien »"
+     ],
+     "droite": [
+      "la douleur mesurée et contestée : l'écho redouble",
+      "l'accueil : place offerte, aucune explication exigée",
+      "l'effacement : la part d'aujourd'hui non traitée, et un terrain qui devient interdit",
+      "le diagnostic : l'histoire transformée en munition"
+     ],
+     "paires": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     "feedback": "accueillir sans analyser ni mesurer : le seul des 4 chemins qui aide."
+    },
+    {
+     "id": "GDC.8.S4.E4",
+     "type": "vrai_faux",
+     "affirmation": "Si ta remarque était objectivement minuscule, tu n'as rien à réparer quand elle réveille un écho chez «p».",
+     "bonneReponse": false,
+     "feedback": "faux. La taille de la douleur vient de l'écho, mais ta part d'aujourd'hui existe : ce qui a appuyé se répare à sa taille, excuse pleine si besoin, pendant que l'histoire d'en dessous reste à «p»."
+    },
+    {
+     "id": "GDC.8.S4.E5",
+     "type": "remise_en_ordre",
+     "consigne": "Remets la conversation du rêve appliquée à une blessure dans l'ordre.",
+     "items": [
+      "reformuler jusqu'au « c'est ça », sans plaider, sans corriger, sans rassurer trop vite",
+      "proposer un rendez-vous à froid, hors de tout incident",
+      "poser la question d'ouverture : « qu'est-ce que ça touche, pour toi, quand je dis ça ? »",
+      "laisser le récit s'arrêter où «p» décide, porte comprise"
+     ],
+     "ordreCorrect": [
+      1,
+      2,
+      0,
+      3
+     ],
+     "feedback": "la même écoute que pour les rêves, 1 étage plus bas : un récit offert vaut 100 questions insistantes."
+    }
+   ],
+   "memo": {
+    "id": "GDC.8.F4",
+    "texte": "face à l'écho de «p» : hypothèse contre verdict, puis 3 gestes, reconnaître la douleur sans la mesurer, offrir de la place sans exiger l'explication, réparer ta part d'aujourd'hui à sa taille. Le diagnostic, même juste, surtout juste, transforme l'histoire en munition : accueillir sans analyser. Lourd : encourager vers un professionnel, sans jouer au thérapeute."
+   },
+   "action": {
+    "declencheur": "la prochaine réaction de «p» qui te surprendra par sa taille, ou ce soir en préparation.",
+    "action": "prépare tes 2 phrases d'accueil, la reconnaissance et la place offerte, avec tes mots. À la prochaine occasion, sers-les, et retiens le diagnostic même s'il te brûle les lèvres.",
+    "variante": "si le climat s'y prête, propose à «p» la conversation du rêve sur 1 point sensible, dans le sens que «p» choisit, en offrant le tien d'abord.",
+    "varianteBis": "repense à 1 diagnostic que tu as déjà prononcé un jour, et réécris la scène en accueil. Personne ne le saura, et la prochaine fois sera différente.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, l'assemblage final : la carte des points sensibles, à 2 colonnes et à 2 gardiens."
+  },
+  {
+   "numero": 5,
+   "titre": "la carte des points sensibles",
+   "rappels": [
+    {
+     "id": "GDC.8.S5.R1",
+     "type": "qcm",
+     "question": "Face à la sur-réaction de «p», le geste interdit :",
+     "options": [
+      "reconnaître la douleur",
+      "offrir de la place",
+      "le diagnostic psychologique, même juste, surtout juste : il transforme l'histoire en munition",
+      "réparer sa part d'aujourd'hui"
+     ],
+     "bonneReponse": 2,
+     "feedback": "accueillir sans analyser : l'histoire de «p» appartient à «p», porte comprise.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "GDC.8.S5.R2",
+     "type": "qcm",
+     "question": "Une tempête intérieure à chaque valise ouverte, hors de proportion, et en fouillant tu retrouves des départs sans explication dans une histoire d'avant. Ce que tu tiens :",
+     "options": [
+      "une preuve contre «p»",
+      "un point sensible identifié, origine histoire d'avant, déclencheur les départs : hypothèse au crayon, qui prévient au lieu de tirer",
+      "une raison d'interdire les voyages",
+      "une faiblesse à cacher mieux"
+     ],
+     "bonneReponse": 1,
+     "feedback": "la fouille produit une carte, pas un règlement ni un coupable : connue, la blessure rend 1 seconde de choix.",
+     "contexte": "Retour à la fouille (session 2)."
+    }
+   ],
+   "fiche": {
+    "titre": "la carte des points sensibles",
+    "resume": "Dernier assemblage de la phase, et il tient sur 1 page à **2 colonnes**. Colonne 1, **les miens** : 2 ou 3 points sensibles, leur surnom, leurs déclencheurs, ta phrase de désamorçage prête. Colonne 2, **les siens confiés** : uniquement ce que «p» t'a raconté, jamais tes hypothèses, avec les mots de «p». Et 3 **règles de gardien**, non négociables : ce qui est sur la carte ne sert **jamais** de munition, ni en dispute ni en taquinerie publique, c'est le contrat moral qui rend la carte possible ; la carte sert à **prévenir**, contourner le déclencheur quand c'est gratuit, prévenir quand on doit marcher près, « je vais parler de ton travail, je fais attention » ; et la carte reste **vivante**, au crayon, enrichie à mesure que les récits s'offrent. La contre-intuition qui clôt la phase remet l'objectif à sa vraie place : un couple qui connaît ses blessures ne se dispute pas **moins**, il se blesse **moins**. Les désaccords restent, les scènes, les perpétuels, les débriefs ; mais les balles perdues se raréfient, et c'était ça, depuis le niveau 1, le vrai objectif de toute la dimension.",
+    "contenu": "Pourquoi la colonne 2 n'accepte-t-elle que le confié ? Parce qu'une carte remplie d'hypothèses fabrique un diagnostic en fiches, exactement ce que la session 4 interdit. Tes intuitions existent : garde-les au crayon, ailleurs, en attendant qu'un récit les confirme. Sur la carte commune, seule la version de «p» fait foi, dans ses mots.\n\nSur l'usage, 1 scène pour tout dire : tu t'apprêtes à aborder un sujet qui longe un point confié. Avant, tu préviens, 1 phrase ; pendant, tu choisis tes mots, plainte ciblée plutôt que généralisation ; et si l'écho sonne quand même, tu accueilles, session 4 en main. La carte ne rend pas les sujets interdits, elle rend les passages soignés : c'est toute la différence entre un couple qui s'évite et un couple qui se connaît.\n\nEt pour finir la phase, l'assemblage complet, ton protocole de couple en 1 souffle : les antidotes changent tes répliques, la scène mène le désaccord, l'après le solde et le comprend, le contrat apprivoise le perpétuel, la carte des points sensibles protège les endroits fins. Le niveau 10 rassemblera tout sur 1 page ; d'ici là, chaque pièce vit déjà.\n\nPromesse pour le niveau 9 : au niveau 9, tu affronteras les disputes à haute intensité, celles qui débordent tout le monde, et tu apprendras la frontière qui ne se discute jamais : ce qui relève encore du conflit, et ce qui n'en relève plus."
+   },
+   "exercices": [
+    {
+     "id": "GDC.8.S5.E1",
+     "type": "tri",
+     "consigne": "Classe ces 6 usages de la carte : gardien, ou trahison de la carte ?",
+     "categories": [
+      "Gardien",
+      "Trahison de la carte"
+     ],
+     "items": [
+      {
+       "texte": "prévenir avant d'aborder un sujet qui longe un point confié",
+       "categorie": 0
+      },
+      {
+       "texte": "ressortir un point confié en pleine dispute, « et en plus on sait pourquoi tu réagis comme ça »",
+       "categorie": 1
+      },
+      {
+       "texte": "contourner un déclencheur quand le détour est gratuit",
+       "categorie": 0
+      },
+      {
+       "texte": "la taquinerie publique sur un point confié, « pour rire »",
+       "categorie": 1
+      },
+      {
+       "texte": "enrichir la colonne 2 après un récit offert, dans les mots de «p»",
+       "categorie": 0
+      },
+      {
+       "texte": "remplir la colonne 2 avec tes hypothèses, pour avancer",
+       "categorie": 1
+      }
+     ],
+     "feedback": "ce qui est confié ne tire jamais : c'est le contrat moral qui rend la carte possible, et la colonne 2 n'accepte que les mots de «p»."
+    },
+    {
+     "id": "GDC.8.S5.E2",
+     "type": "qcm",
+     "question": "Que fais-tu de ce récit ?",
+     "options": [
+      "tu arrêtes les compliments pour toujours",
+      "tu l'ajoutes colonne 2, dans les mots de «p», et tu ajustes le passage : des compliments précis, posés simplement, et l'accueil prêt si l'écho sonne",
+      "tu expliques à «p» d'où ça vient vraiment, tu as ta théorie",
+      "tu le ressortiras à la prochaine dispute de cuisine"
+     ],
+     "bonneReponse": 1,
+     "feedback": "la carte rend les passages soignés, pas les sujets interdits : on ne renonce pas aux compliments, on apprend à les poser. La c diagnostique, la d trahit la carte.",
+     "contexte": "Tu complimentes «p» sur le dîner, et la réponse claque, sèche, hors de proportion : « arrête, c'est raté et tu le sais. » Plus tard, à froid, «p» te confie que les compliments sonnaient toujours faux là d'où «p» vient."
+    },
+    {
+     "id": "GDC.8.S5.E3",
+     "type": "qcm",
+     "question": "Un couple qui connaît ses blessures :",
+     "options": [
+      "ne se dispute plus",
+      "se dispute autant, mais se blesse moins : les balles perdues se raréfient",
+      "évite tous les sujets sensibles",
+      "n'a plus besoin des autres outils"
+     ],
+     "bonneReponse": 1,
+     "feedback": "les désaccords restent, scènes, perpétuels, débriefs ; c'est la casse qui diminue, et c'était l'objectif de toute la dimension depuis le niveau 1."
+    },
+    {
+     "id": "GDC.8.S5.E4",
+     "type": "qcm_multi",
+     "question": "Que met-on dans la colonne 2, celle des points de «p» ? Plusieurs réponses attendues.",
+     "options": [
+      "ce que «p» a confié, dans les mots de «p»",
+      "tes hypothèses les plus solides",
+      "le surnom que «p» donne à son point, s'il existe",
+      "les diagnostics de ta famille sur «p»",
+      "la façon de prévenir que «p» préfère, si «p» l'a dite",
+      "ce que tu as deviné pendant les disputes"
+     ],
+     "bonnesReponses": [
+      0,
+      2,
+      4
+     ],
+     "feedback": "le e se rédige en termes neutres, la façon de prévenir préférée, dans les mots de «p». Tout le reste, hypothèses et diagnostics, reste hors carte, au crayon."
+    },
+    {
+     "id": "GDC.8.S5.E5",
+     "type": "auto_positionnement",
+     "kicker": "Verdict du fil rouge",
+     "rappelStockage": {
+      "exerciceId": "GDC.8.S1.E5",
+      "etiquette": "Ton point d'entrée (jour 1)",
+      "repli": "Repense à ce que tu avais repéré le 1er jour : une disproportion à toi, et ton réflexe face à celle d'en face."
+     },
+     "question": "Fil rouge du niveau, verdict. Ta carte des points sensibles, ce soir : commencée avec la colonne 1 remplie et ta phrase de désamorçage prête, en fouille avec des pistes mais pas encore de carte, ou l'idée posée et tu t'y mets cette semaine ? (Puis, sur l'ensemble de la phase, antidotes, scène, après, perpétuel, blessures, tu te sens ⟨équipée|équipé⟩ (les pièces s'assemblent), à l'aise sur certaines pièces et en rodage sur d'autres, ou encore en apprentissage, et c'est le bon endroit ?)",
+     "options": [
+      "Commencée, colonne 1 remplie, phrase de désamorçage prête",
+      "En fouille : des pistes, pas encore de carte",
+      "L'idée est posée, je m'y mets cette semaine"
+     ],
+     "feedbackCommun": "les 3 issues se valent partout : une carte s'écrit au crayon et une phase se consolide en pratiquant. Tes réponses sont enregistrées pour le début du niveau 9.",
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "GDC.8.F5",
+    "texte": "la carte à 2 colonnes : les miens, surnoms, déclencheurs, phrase prête ; les siens confiés, uniquement dans les mots de «p». 3 règles de gardien : jamais de munition, prévenir plutôt que guérir, carte vivante au crayon. Elle rend les passages soignés, pas les sujets interdits. Un couple qui connaît ses blessures ne se dispute pas moins : il se blesse moins."
+   },
+   "action": {
+    "declencheur": "ce soir pour écrire, puis les 2 semaines qui viennent.",
+    "action": "ouvre ta carte des points sensibles : colonne 1 complète, colonne 2 avec ce qui t'a déjà été confié, dans ses mots, et range-la avec la carte des 4 et le contrat du perpétuel. Pose ton pari, vérifié au début du niveau 9 : la carte aura servi en réel, un déminage à froid, une phrase de désamorçage dite ou un accueil réussi ; ou elle sera écrite, pas encore servie ; ou encore en fouille cette fois. Les 3 issues nourriront la suite, aucune n'est un échec.",
+    "variante": "proposez-vous 1 échange de points, chacun en confie 1, avec la façon de prévenir qu'il préfère entendre : la colonne 2 se remplit par dons croisés.",
+    "varianteBis": "note, pour ton point le plus actif, le passage soigné : comment tu aimerais qu'on t'en parle. Le jour où on te le demandera, la réponse existera.",
+    "varianteBisLabel": "Variante solo",
+    "saisie": {
+     "id": "GDC.8.S5.PRED",
+     "etiquette": "Ton pari pour le niveau 9",
+     "placeholder": "La carte aura servi en réel (déminage, phrase de désamorçage dite ou accueil réussi) / écrite mais pas encore servie / encore en fouille cette fois"
+    }
+   }
+  }
+ ],
+ "quiz": {
+  "seuil": 7,
+  "questions": [
+   {
+    "id": "GDC.8.Q1",
+    "type": "qcm",
+    "question": "Une réaction nettement plus grande que la situation signale d'abord :",
+    "options": [
+     "un défaut de contrôle",
+     "qu'un écho d'hier s'est ajouté au sujet d'aujourd'hui : la disproportion est une information",
+     "que la dispute est perdue",
+     "qu'il faut changer de sujet pour toujours"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.8.Q2",
+    "type": "vrai_faux",
+    "affirmation": "Un point sensible bien caché protège mieux qu'un point sensible connu.",
+    "bonneReponse": false
+   },
+   {
+    "id": "GDC.8.Q3",
+    "type": "qcm",
+    "question": "Les 3 origines ordinaires des points sensibles :",
+    "options": [
+     "le travail, l'argent, la fatigue",
+     "l'enfance et la famille, les histoires d'avant, l'histoire du couple lui-même",
+     "uniquement l'enfance",
+     "le hasard"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.8.Q4",
+    "type": "qcm",
+    "question": "La phrase de désamorçage contient :",
+    "options": [
+     "l'excuse, la promesse, la preuve",
+     "le constat de la disproportion, l'adresse vers l'écho d'hier, et la part d'aujourd'hui qui reste à discuter",
+     "le tort de chacun et le verdict",
+     "la liste des reproches, datée"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.8.Q5",
+    "type": "vrai_faux",
+    "affirmation": "Nommer sa blessure en pleine dispute, c'est se rendre vulnérable et donner une arme.",
+    "bonneReponse": false
+   },
+   {
+    "id": "GDC.8.Q6",
+    "type": "qcm",
+    "question": "« c'est ton père qui ressort », lancé à «p» en pleine sur-réaction :",
+    "options": [
+     "aide si c'est exact",
+     "blesse même juste, surtout juste : le diagnostic prend la parole sur une histoire qui n'est pas la tienne, en fait une munition et assigne «p» à son passé",
+     "est un accueil un peu direct",
+     "vaut mieux que le silence"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.8.Q7",
+    "type": "qcm",
+    "question": "Face à l'écho de «p», les 3 gestes qui aident :",
+    "options": [
+     "expliquer, corriger, rassurer vite",
+     "reconnaître la douleur sans la mesurer, offrir de la place sans exiger l'explication, réparer sa part d'aujourd'hui à sa taille",
+     "prouver que la remarque était minuscule",
+     "changer de sujet"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.8.Q8",
+    "type": "qcm",
+    "question": "Les règles de gardien de la carte des points sensibles :",
+    "options": [
+     "la carte se récite en dispute pour gagner",
+     "jamais de munition, prévenir plutôt que guérir, carte vivante au crayon, et colonne 2 réservée à ce que «p» a confié",
+     "la carte se remplit d'hypothèses pour avancer",
+     "la carte rend les sujets interdits"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.8.Q9",
+    "type": "qcm",
+    "question": "Dans un perpétuel, le découpage noyau contre écorce signifie :",
+    "options": [
+     "le grave contre le léger",
+     "le rêve non négociable de chacun contre tout ce qui s'aménage autour, horaires, fréquences, exceptions",
+     "mon camp contre le tien",
+     "le passé contre le présent"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.8.Q10",
+    "type": "qcm",
+    "question": "La plainte ciblée, l'antidote appris au niveau 4, se construit :",
+    "options": [
+     "« tu ne penses jamais à rien », bien senti",
+     "le fait précis introduit par « quand », ton ressenti, ton besoin, sans toujours ni jamais",
+     "une liste complète des griefs du mois",
+     "un silence éloquent"
+    ],
+    "bonneReponse": 1
+   }
+  ],
+  "messageValidation": "niveau 8 validé, et avec lui toute la phase Pratiquer. Les antidotes, la scène, l'après et le perpétuel tiennent ensemble, et tu sais désormais lire l'étage du dessous : la disproportion comme information, la phrase qui désamorce, l'accueil qui n'analyse pas, la carte qui protège les endroits fins. Te voilà ⟨apaisée|apaisé⟩ sur le vrai objectif : pas moins de désaccords, moins de blessures. Au niveau 9, tu affronteras les disputes à haute intensité, celles qui débordent tout le monde, et tu apprendras la frontière qui ne se discute jamais : ce qui relève encore du conflit, et ce qui n'en relève plus.",
+  "messageEchec": "pas encore, et c'est une information utile plutôt qu'un problème : ce niveau consolide 4 étages et en ouvre un 5e, ça fait beaucoup de pièces à ranger. Relis les fiches des sessions 2, 3 et 4, laisse reposer 1 journée, puis retente le quiz. Tu seras vite ⟨prête|prêt⟩ à valider, et ta carte des points sensibles t'attendra au même endroit."
+ },
+ "sources": [
+  "Karney, B. et Bradbury, T. : le modele vulnerabilite, stress et adaptation, d'ou provient la notion de vulnerabilites durables (points sensibles).",
+  "Gottman, J., Silver, N. et Schwartz Gottman, J. : les declencheurs durables, le traitement des incidents a la lumiere des histoires personnelles, et l'ecoute des reves a l'interieur du conflit (arriere-plan de l'accueil sans diagnostic).",
+  "Theorie de l'attachement appliquee a l'age adulte : la coloration des alarmes et des points sensibles par le style d'attachement (renvoi a la dimension Attachement et securite).",
+  "Gollwitzer, P. : les intentions d'implementation, arriere-plan du format des actions du jour."
+ ],
+ "special": null
+}
