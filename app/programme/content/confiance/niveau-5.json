@@ -1,0 +1,823 @@
+{
+ "id": "CFS.5",
+ "dimension": "confiance",
+ "niveau": 5,
+ "titre": "soutenir sans étouffer",
+ "phase": "pratiquer",
+ "sessions": [
+  {
+   "numero": 1,
+   "titre": "la question qui change tout",
+   "rappels": [
+    {
+     "id": "CFS.5.S1.R1",
+     "type": "qcm",
+     "question": "Le paradoxe fondateur disait que la confiance :",
+     "options": [
+      "précède toujours la vulnérabilité",
+      "naît de vulnérabilités risquées par petites doses",
+      "se passe très bien de preuves"
+     ],
+     "bonneReponse": 1,
+     "feedback": "chaque ouverture bien reçue devient une preuve vécue. Ce niveau travaille la réception côté galères : le soutien.",
+     "contexte": "Niveau 4."
+    },
+    {
+     "id": "CFS.5.S1.R2",
+     "type": "qcm",
+     "question": "Une demande d'aide complète est :",
+     "options": [
+      "grande, floue et implicite",
+      "petite, précise et refusable",
+      "réservée aux vraies urgences"
+     ],
+     "bonneReponse": 1,
+     "feedback": "et le non ne se fait jamais payer. Tu vas retrouver cette logique aujourd'hui, côté offre de soutien.",
+     "contexte": "Niveau 4."
+    },
+    {
+     "id": "CFS.5.S1.R3",
+     "type": "vrai_faux",
+     "affirmation": "Quand quelqu'un confie une peur, la règle des premières secondes est : zéro solution dans la première minute.",
+     "bonneReponse": true,
+     "feedback": "vrai. L'accueil d'abord, la place avant le plan. Ce niveau te donne la suite : quoi faire après la première minute, et à quelle dose.",
+     "contexte": "Niveau 4."
+    },
+    {
+     "id": "CFS.5.S1.P1",
+     "type": "auto_positionnement",
+     "kicker": "Vérification de ta prédiction",
+     "rappelStockage": {
+      "exerciceId": "CFS.4.S5.PRED",
+      "etiquette": "Ton pari du niveau 4 (risquer 1 micro-vulnérabilité de ton barreau)",
+      "repli": "Si tu commences la dimension à ce niveau : bienvenue, il n'y a pas de pari à vérifier. En 1 phrase, la dernière fois qu'un soutien t'a fait du bien, ou t'a manqué. Garde-la, elle éclairera ta session 5."
+     },
+     "question": "Ton pari du niveau 4 : risquer 1 micro-vulnérabilité de ton barreau choisi, dans ton moment témoin si l'occasion s'y prêtait, et noter en 1 phrase ce qui s'est passé. Où en es-tu ? (Si tu commences la dimension ici : bienvenue. Note plutôt, en 1 phrase, la dernière fois qu'un soutien t'a fait du bien, ou t'a manqué.)",
+     "options": [
+      "Risquée et notée",
+      "Risquée, repérée après coup",
+      "Pas d'occasion cette semaine"
+     ],
+     "feedbacksParOption": [
+      "magnifique. Une dose posée, une phrase gardée : tu viens de fabriquer de la confiance au sens propre, et ta phrase raconte comment elle a été reçue.",
+      "pleinement valable. Le geste a eu lieu, c'est lui qui compte, la conscience s'affine avec les doses.",
+      "très bien aussi. Ton barreau reste choisi, il n'expire pas. Si tu veux, note maintenant la prochaine occasion probable, en 1 phrase."
+     ],
+     "stocke": true
+    }
+   ],
+   "fiche": {
+    "titre": "le bon quai avant le bon train",
+    "resume": "Le soutien qui tombe à côté n'est presque jamais un manque d'amour. C'est un train parti du mauvais **quai**. Face à une galère, il existe 3 voies, et elles n'attendent pas la même chose de toi. **Le réconfort** : une épaule, on souffle ensemble, la chaleur d'abord. **Les solutions** : des idées, un plan, un coup de main concret. **La présence** : juste là, sans rien réparer, sans rien dire de spécial. Le drame ordinaire du couple, c'est de servir l'une quand l'autre était attendue : consoler quand on espérait des idées, dégainer un plan quand on cherchait une épaule. D'où la **question d'aiguillage**, l'outil le plus simple et le plus puissant du niveau : **tu veux du réconfort, des idées, ou juste que je sois là ?** 5 secondes de question, et ton soutien part du bon quai. Ce n'est pas un aveu d'incompétence : c'est le geste des gens qui soutiennent vraiment bien.",
+    "contenu": "Promesse tenue : le niveau 4 se terminait sur ces mots, « Au niveau 5, tu apprends l'art du soutien qui fait vraiment du bien : la question qui change tout, le dosage juste, et pourquoi la meilleure aide passe parfois inaperçue. » Nous y sommes.\n\nPourquoi cette question se pose-t-elle si peu ? À cause du mythe du deviner : aimer, ce serait savoir sans demander. C'est romantique, et c'est faux : deviner rate souvent, et rate en silence, chacun ressortant déçu sans comprendre pourquoi. Demander, à l'inverse, réussit à voix haute. Quand la question n'est pas possible, parce que le moment déborde, tu peux t'appuyer sur des indices : un débit rapide cherche souvent une oreille d'abord, des questions pratiques appellent plutôt des idées. Mais un indice reste une hypothèse, jamais un verdict : tu vérifies dès que possible. Dernier réglage : l'aiguillage peut changer en cours de route. On commence par une épaule et, 10 minutes plus tard, les idées deviennent bienvenues. Re-demander est permis, et même élégant : et maintenant, tu veux qu'on regarde des solutions, ou pas encore ?"
+   },
+   "exercices": [
+    {
+     "id": "CFS.5.S1.E1",
+     "type": "qcm",
+     "question": "«p» rentre du garage en agitant un devis : 900 euros pour les freins, ils me prennent pour une banque ! Le soutien qui part du bon quai, c'est :",
+     "options": [
+      "envoyer aussitôt 3 garages moins chers trouvés sur ton téléphone",
+      "quelle poisse... tu veux qu'on cherche des solutions, ou tu veux d'abord vider ton sac ?",
+      "c'est le prix normal pour des freins, tu sais"
+     ],
+     "bonneReponse": 1,
+     "feedback": "la première option répare peut-être au mauvais quai, la dernière invalide au lieu de soutenir. 5 secondes de question, et ton aide arrive exactement là où elle est attendue."
+    },
+    {
+     "id": "CFS.5.S1.E2",
+     "type": "association",
+     "consigne": "Associe chaque voie du soutien à sa phrase type.",
+     "gauche": [
+      "le réconfort",
+      "les solutions",
+      "la présence",
+      "la question d'aiguillage"
+     ],
+     "droite": [
+      "je reste à côté, prends ton temps",
+      "viens là, quelle journée...",
+      "épaule, idées, ou juste moi dans les parages ?",
+      "on regarde les options ensemble ?"
+     ],
+     "paires": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     "feedback": "3 voies, 3 langages, et 1 question pour choisir. Remarque la présence : elle ne fait rien, et elle fait énormément."
+    },
+    {
+     "id": "CFS.5.S1.E3",
+     "type": "qcm",
+     "question": "Le soutien rate le plus souvent à cause :",
+     "options": [
+      "d'un manque d'amour",
+      "d'un mauvais quai : la bonne intention servie sur la mauvaise voie",
+      "d'un manque de moyens"
+     ],
+     "bonneReponse": 1,
+     "feedback": "c'est une excellente nouvelle : un quai, ça se demande. Le manque d'amour ne se répare pas en 5 secondes, l'aiguillage, si."
+    },
+    {
+     "id": "CFS.5.S1.E4",
+     "type": "vrai_faux",
+     "affirmation": "Deviner le besoin de l'autre sans jamais demander est la vraie preuve d'amour.",
+     "bonneReponse": false,
+     "feedback": "faux. Deviner rate souvent, et rate en silence. Demander réussit à voix haute, et c'est le geste des gens qui soutiennent le mieux."
+    },
+    {
+     "id": "CFS.5.S1.E5",
+     "type": "auto_positionnement",
+     "question": "Photo 1 du fil rouge. Quand «p» ou un proche galère, ton réflexe par défaut, en toute honnêteté, c'est plutôt :",
+     "options": [
+      "je répare : des solutions, vite",
+      "je console : la chaleur d'abord",
+      "je dédramatise : c'est rien, ça va aller",
+      "je m'écarte : je laisse tranquille"
+     ],
+     "feedbacksParOption": [
+      "je répare : une belle énergie, qui n'attend que l'aiguillage pour tomber juste à tous les coups.",
+      "je console : la chaleur est ta langue maternelle, il ne manque que la vérification du quai.",
+      "je dédramatise : l'intention apaise, la session 2 te montrera pourquoi la validation marche mieux que la minimisation.",
+      "je m'écarte : le respect de l'espace est précieux, et la question d'aiguillage t'évitera de t'écarter les jours où on t'espérait."
+     ],
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "CFS.5.F1",
+    "texte": "le soutien rate rarement par manque d'amour, il rate par mauvais quai. La question qui change tout : tu veux du réconfort, des idées, ou juste que je sois là ?"
+   },
+   "action": {
+    "declencheur": "quand quelqu'un dépose une galère devant moi aujourd'hui.",
+    "action": "avant tout geste, je pose la question d'aiguillage : réconfort, idées, ou juste une présence ?",
+    "variante": "traduisez la question dans votre langue à vous, épaule ou boîte à outils ?, et essaie-la ce soir.",
+    "varianteBis": "note le réflexe par défaut que tu as observé chez toi aujourd'hui, en 1 phrase.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, les 3 gestes du soutien, dans l'ordre, et le plus sous-coté des 3."
+  },
+  {
+   "numero": 2,
+   "titre": "les 3 gestes, dans l'ordre",
+   "rappels": [
+    {
+     "id": "CFS.5.S2.R1",
+     "type": "qcm",
+     "question": "La question d'aiguillage propose 3 voies :",
+     "options": [
+      "le réconfort, les solutions, la présence",
+      "le passé, le présent, le futur",
+      "parler, écrire, attendre"
+     ],
+     "bonneReponse": 0,
+     "feedback": "5 secondes de question, et le soutien part du bon quai. Aujourd'hui : quoi faire une fois sur la voie.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "CFS.5.S2.R2",
+     "type": "vrai_faux",
+     "affirmation": "Deviner sans demander reste la preuve d'amour suprême.",
+     "bonneReponse": false,
+     "feedback": "faux. Deviner rate en silence, demander réussit à voix haute. Et l'aiguillage peut se redemander en cours de route."
+    }
+   ],
+   "fiche": {
+    "titre": "écouter, valider, aider",
+    "resume": "Une fois sur le bon quai, le soutien se déroule en 3 gestes, dans cet ordre. **Écouter** : vraiment, sans préparer ta réponse pendant que l'autre parle, sans finir les phrases pour accélérer. **Valider** : dire que la réaction a du sens, ta réaction se comprend, vu la journée, ça a l'air de vraiment te peser. Et ici, un acquis précieux : si tu as suivi Communication et écoute, tu sais depuis son niveau 2 qu'on peut **valider sans être d'accord**, on valide l'émotion, pas forcément l'analyse. **Aider**, enfin : du concret, à la dose demandée, ni plus ni moins. La règle qui surprend : beaucoup de soutiens réussis s'arrêtent **au 2e geste**. Parce que la validation est le geste le plus sous-coté du couple : elle fait souvent redescendre la pression mieux qu'une solution, en disant la seule chose que la personne vérifiait, ta réaction est compréhensible, tu n'exagères pas.",
+    "contenu": "Valider quand on n'est pas d'accord, c'est le cas d'école du couple : «p» fulmine, et toi tu trouves la réaction disproportionnée. Le piège serait de choisir entre mentir (tu as mille fois raison) et invalider (tu exagères). La 3e voie passe un étage plus bas : tu valides l'émotion primaire, la fatigue, le sentiment d'injustice, sans épouser l'analyse. Ça t'agace à ce point, et ça se comprend, ça fait 3 fois cette semaine : rien de faux là-dedans, et tout y soutient. Méfie-toi aussi des phrases qui invalident sans le vouloir : c'est rien, relativise, il y a bien pire. Elles visent à apaiser, elles disent en réalité ta réaction est de trop. Enfin, retiens pourquoi l'aide sans écoute échoue : elle produit des solutions parfaites au mauvais problème. Les 10 premières minutes d'oreille sont l'investissement le plus rentable de tout le soutien."
+   },
+   "exercices": [
+    {
+     "id": "CFS.5.S2.E1",
+     "type": "qcm",
+     "question": "On peut valider sans être d'accord. Concrètement, on valide :",
+     "options": [
+      "l'analyse complète de la situation",
+      "l'émotion : elle a du sens vu ce qui arrive, même si ta lecture diffère",
+      "rien du tout tant qu'on n'est pas d'accord"
+     ],
+     "bonneReponse": 1,
+     "feedback": "ta réaction se comprend n'est pas tu as raison sur tout. C'est cette nuance qui permet de soutenir sans se trahir, et elle sert dans les 2 sens.",
+     "contexte": "Pont avec Communication et écoute, niveau 2 (aucun prérequis)."
+    },
+    {
+     "id": "CFS.5.S2.E2",
+     "type": "tri",
+     "consigne": "Classe chaque phrase : elle valide, ou elle invalide sans le vouloir ?",
+     "categories": [
+      "Elle valide",
+      "Elle invalide sans le vouloir"
+     ],
+     "items": [
+      {
+       "texte": "ta réaction se comprend, vu la journée",
+       "categorie": 0
+      },
+      {
+       "texte": "c'est rien, ça va passer",
+       "categorie": 1
+      },
+      {
+       "texte": "ça a l'air de vraiment te peser",
+       "categorie": 0
+      },
+      {
+       "texte": "il y a bien pire dans la vie",
+       "categorie": 1
+      },
+      {
+       "texte": "n'importe qui serait agacé à ta place",
+       "categorie": 0
+      },
+      {
+       "texte": "tu exagères un peu, non ?",
+       "categorie": 1
+      }
+     ],
+     "feedback": "les phrases qui invalident veulent presque toutes apaiser. Elles disent pourtant la même chose : ta réaction est de trop. La validation dit l'inverse, et c'est elle qui apaise."
+    },
+    {
+     "id": "CFS.5.S2.E3",
+     "type": "qcm",
+     "question": "«p» fulmine contre le voisin : encore garé sur notre place, ça me rend dingue ! Toi, honnêtement, tu trouves la réaction un peu forte. La réponse qui valide sans mentir, c'est :",
+     "options": [
+      "tu exagères, c'est qu'une place de parking",
+      "ça t'agace à ce point, et ça se comprend : ça fait 3 fois cette semaine. Si tu veux, après, on réfléchit à quoi faire",
+      "moi, les places, ça m'est égal"
+     ],
+     "bonneReponse": 1,
+     "feedback": "tu n'as validé ni la guerre de voisinage ni l'ampleur de la réaction : tu as validé l'agacement, réel et compréhensible. Et la solution attend poliment qu'on l'invite."
+    },
+    {
+     "id": "CFS.5.S2.E4",
+     "type": "qcm_multi",
+     "question": "Coche ce qui appartient aux 3 gestes bien faits.",
+     "options": [
+      "écouter sans préparer sa réponse pendant que l'autre parle",
+      "valider avant toute solution",
+      "aider à la dose demandée",
+      "commencer par le plan d'action pour gagner du temps",
+      "finir les phrases de l'autre pour accélérer"
+     ],
+     "bonnesReponses": [
+      0,
+      1,
+      2
+     ],
+     "feedback": "l'ordre fait la moitié du travail : l'oreille, puis la validation, puis le concret. Le plan qui démarre en premier arrive presque toujours au mauvais problème."
+    },
+    {
+     "id": "CFS.5.S2.E5",
+     "type": "vrai_faux",
+     "affirmation": "Beaucoup de soutiens réussis s'arrêtent avant le 3e geste.",
+     "bonneReponse": true,
+     "feedback": "vrai. Écouté et validé, le poids descend souvent tout seul. L'aide concrète est un bonus, pas un passage obligé, et c'est l'aiguillage qui le dit."
+    }
+   ],
+   "memo": {
+    "id": "CFS.5.F2",
+    "texte": "les 3 gestes dans l'ordre : écouter sans préparer sa réponse, valider sans forcément être d'accord, aider à la dose demandée. Beaucoup de soutiens réussis s'arrêtent au 2e geste."
+   },
+   "action": {
+    "declencheur": "quand je ne suis pas d'accord avec la réaction de quelqu'un aujourd'hui.",
+    "action": "je valide d'abord l'émotion en 1 phrase, ta réaction se comprend, vu..., avant toute nuance ou solution.",
+    "variante": "ce soir, offre à «p» 1 validation pure, sans conseil accroché derrière, et observe ce que ça change.",
+    "varianteBis": "note 1 phrase invalidante que tu utilises sans le vouloir, et sa version validante.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, le secret le mieux gardé du soutien : l'aide qui ne se voit pas."
+  },
+  {
+   "numero": 3,
+   "titre": "le soutien invisible",
+   "rappels": [
+    {
+     "id": "CFS.5.S3.R1",
+     "type": "qcm",
+     "question": "L'ordre par défaut des 3 gestes du soutien, c'est :",
+     "options": [
+      "aider, écouter, valider",
+      "écouter, valider, aider",
+      "valider, aider, écouter"
+     ],
+     "bonneReponse": 1,
+     "feedback": "l'oreille, la validation, puis le concret si on le demande. Aujourd'hui, une variante experte : l'aide qui s'efface.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "CFS.5.S3.R2",
+     "type": "vrai_faux",
+     "affirmation": "Valider la réaction de quelqu'un, c'est forcément être d'accord avec son analyse.",
+     "bonneReponse": false,
+     "feedback": "faux. On valide l'émotion, pas l'analyse. La nuance qui permet de soutenir sans se trahir."
+    }
+   ],
+   "fiche": {
+    "titre": "l'aide qui s'efface",
+    "resume": "Voici le paradoxe le plus documenté du soutien : en période de stress, l'aide la plus efficace est souvent celle qu'on **ne remarque pas**. Pourquoi l'aide bien visible peut-elle coûter, alors qu'elle part du cœur ? Parce qu'elle **souligne** : recevoir de l'aide rappelle qu'on n'y arrive pas tout seul, au moment précis où l'on doute déjà. Parce qu'elle **endette** : il faudra remercier, être à la hauteur, la caisse rôde. Et parce qu'elle **ajoute** une pression : décevoir après tant d'aide devient une angoisse de plus. Le **soutien invisible** contourne tout ça, sous 3 formes : **faire sans annoncer**, la tâche prise en silence ; **alléger le décor**, la soirée calme organisée, les sollicitations filtrées ; **l'aide en passant**, je passais devant la poste, j'ai posté ton recommandé. Une précision importante : rien à voir avec l'annonce du niveau 3. Tes **paroles données** s'annoncent, c'est de la fiabilité visible. L'aide **non demandée** en période de fragilité, elle, gagne à ôter le projecteur. 2 registres, 2 réglages.",
+    "contenu": "Invisible ne veut pas dire caché. On ne dissimule rien d'important, on retire juste la cérémonie : si «p» remarque et demande, tu dis simplement, oui, j'ai pris ça, sans en faire une scène. Et l'invisible a son périmètre : il vaut surtout pour l'aide non demandée en période de stress. Quand «p» a explicitement demandé un coup de main, le voir arriver rassure, la visibilité redevient une qualité, c'est même la fiabilité du niveau 3. Enfin, connais l'anti-forme, le soutien sur-signalé : j'ai encore fait la vaisselle, hein. Chaque geste existe, et chaque annonce le transforme en facture. La caisse est fermée dans toute cette dimension, et ici plus que jamais : une aide comptée à voix haute cesse d'être un soutien, elle devient une créance. Le geste le plus élégant du niveau tient en 1 phrase : alléger la semaine de quelqu'un sans qu'il puisse dire exactement pourquoi elle a été plus douce."
+   },
+   "exercices": [
+    {
+     "id": "CFS.5.S3.E1",
+     "type": "vrai_faux",
+     "affirmation": "L'aide la plus efficace est toujours la plus visible : il faut que ça se voie pour que ça compte.",
+     "bonneReponse": false,
+     "feedback": "faux. En période de stress, l'aide discrète évite de souligner, d'endetter et d'ajouter de la pression. Le soutien le plus fin ne laisse parfois aucune empreinte, sauf une semaine plus légère."
+    },
+    {
+     "id": "CFS.5.S3.E2",
+     "type": "qcm",
+     "question": "Ce que l'aide trop visible peut murmurer, malgré la meilleure intention du monde, c'est :",
+     "options": [
+      "je t'aime plus que tout",
+      "tu n'y arriverais pas sans moi",
+      "je suis quelqu'un de bien"
+     ],
+     "bonneReponse": 1,
+     "feedback": "personne ne le pense en aidant, et pourtant c'est parfois ce qui s'entend. L'invisible aide sans rien murmurer du tout."
+    },
+    {
+     "id": "CFS.5.S3.E3",
+     "type": "qcm",
+     "question": "«p» prépare un entretien d'embauche important vendredi, et le stress se voit à l'œil nu. Le soutien invisible, cette semaine, c'est :",
+     "options": [
+      "chaque soir : alors, tu as bossé tes réponses ? je t'ai imprimé 12 questions types",
+      "prendre les dîners et filtrer les sollicitations sans le mentionner, en restant disponible",
+      "un discours de motivation quotidien au petit-déjeuner"
+     ],
+     "bonneReponse": 1,
+     "feedback": "la première option surveille en croyant aider, la dernière ajoute du bruit. L'invisible, lui, dégage la piste : «p» atterrit vendredi sans avoir eu à gérer autre chose que vendredi."
+    },
+    {
+     "id": "CFS.5.S3.E4",
+     "type": "association",
+     "consigne": "Associe chaque forme à son exemple.",
+     "gauche": [
+      "faire sans annoncer",
+      "alléger le décor",
+      "l'aide en passant",
+      "le soutien sur-signalé, l'anti-forme"
+     ],
+     "droite": [
+      "je passais devant la poste, j'ai posté ton recommandé",
+      "la lessive prise en silence",
+      "j'ai encore fait la vaisselle, hein",
+      "la soirée calme organisée sans un mot"
+     ],
+     "paires": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     "feedback": "3 formes qui allègent, 1 qui facture. La différence ne tient pas au geste, elle tient au projecteur."
+    },
+    {
+     "id": "CFS.5.S3.E5",
+     "type": "auto_positionnement",
+     "question": "Photo 2 du fil rouge. Le soutien que toi, tu préfères recevoir quand ça tangue, c'est :",
+     "options": [
+      "des solutions, vite et bien",
+      "une épaule d'abord, le reste après",
+      "une présence sans mots",
+      "l'invisible : qu'on allège autour de moi sans cérémonie"
+     ],
+     "feedbacksParOption": [
+      "des solutions : précieux à savoir, et encore plus précieux à dire, la session 5 t'y invitera.",
+      "une épaule d'abord : le réconfort avant les plans, note-le, c'est ton mode d'emploi.",
+      "une présence sans mots : la voie la plus discrète, et la plus mal devinée : dis-la, un jour, à voix haute.",
+      "l'invisible : tu sais donc exactement pourquoi il est si doux à offrir."
+     ],
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "CFS.5.F3",
+    "texte": "la meilleure aide passe parfois inaperçue : faire sans annoncer, alléger le décor, aider en passant. L'aide trop visible peut murmurer tu n'y arriverais pas sans moi, et l'aide sur-signalée devient une facture."
+   },
+   "action": {
+    "declencheur": "quand je repère un stress chez «p» cette semaine, sans demande d'aide explicite.",
+    "action": "je fais 1 geste invisible, une tâche prise en silence ou un décor allégé, sans le mentionner.",
+    "variante": "si «p» le remarque et pose la question, dis-le simplement, sans cérémonie ni facture.",
+    "varianteBis": "note le geste fait, et ce que ça t'a fait de ne pas le signaler.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, la frontière la plus fine du soutien : aider sans prendre le volant."
+  },
+  {
+   "numero": 4,
+   "titre": "soutenir sans prendre le volant",
+   "rappels": [
+    {
+     "id": "CFS.5.S4.R1",
+     "type": "qcm",
+     "question": "L'aide trop visible peut coûter parce qu'elle :",
+     "options": [
+      "coûte de l'argent",
+      "souligne, endette et ajoute de la pression",
+      "prend trop de temps"
+     ],
+     "bonneReponse": 1,
+     "feedback": "d'où l'élégance de l'invisible : alléger sans projecteur. Aujourd'hui, l'autre frontière fine : la place du conducteur.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "CFS.5.S4.R2",
+     "type": "vrai_faux",
+     "affirmation": "Le soutien invisible consiste à cacher des choses importantes à «p».",
+     "bonneReponse": false,
+     "feedback": "faux. On ne dissimule rien, on retire la cérémonie. Si la question vient, on répond simplement, sans facture."
+    }
+   ],
+   "fiche": {
+    "titre": "rendre capable, pas faire à la place",
+    "resume": "Soutenir, c'est **rendre capable**. Prendre le volant, c'est **faire à la place** et décider du trajet. La frontière est fine, et les signaux du volant pris sont très reconnaissables : corriger la **manière** de faire, ce n'est pas comme ça qu'on s'y prend ; décider du **plan** sans mandat ; **suivre l'avancement** comme un chef de projet, tu en es où, tu as fait quoi ; et finir par s'approprier le problème, qui n'est plus celui de «p» mais le tien. Pourquoi c'est si tentant ? L'inquiétude, le goût de l'efficacité, l'amour pressé. Et ce que ça murmure, malgré toi : tu n'y arriverais pas sans moi. Le soutien juste fait l'inverse : il **propose** au lieu d'imposer, tu veux un coup de main ? sur quoi ?, il aide sur le **morceau confié**, et il respecte la **manière** de «p», même différente de la tienne. Le résultat appartient au conducteur. Dernier droit, souvent oublié : tes **limites**. Tu peux ne pas pouvoir, et le dire sans refuser la personne, je ne peux pas ce soir, je peux demain 30 minutes.",
+    "contenu": "Le soutien non demandé mérite un mot à part : s'inviter dans un problème qu'on ne t'a pas tendu coûte souvent plus qu'il ne rapporte, même brillamment exécuté. La règle est la cousine exacte de la demande refusable du niveau 4, dans l'autre sens : on propose, on n'impose pas, et le non se respecte sans se faire payer. Une nuance de sécurité, importante : laisser le volant ne veut jamais dire regarder quelqu'un se mettre en danger. Un vrai danger, on en parle, on agit ; une différence de méthode, on la laisse vivre. Et un mot sérieux pour finir : si le volant est pris sur tout, tes sorties, ton argent, tes choix, tes relations, ce n'est plus du soutien maladroit, c'est du contrôle. Le 3919, anonyme et gratuit, existe pour en parler, et le 17 en cas d'urgence. Le soutien laisse toujours l'autre plus libre, jamais moins."
+   },
+   "exercices": [
+    {
+     "id": "CFS.5.S4.E1",
+     "type": "remise_en_ordre",
+     "consigne": "Remets dans l'ordre le soutien qui laisse le volant.",
+     "items": [
+      "aider sur le morceau confié, pas sur tout",
+      "proposer sans imposer : tu veux un coup de main ? sur quoi ?",
+      "rendre le volant : le résultat appartient au conducteur",
+      "respecter la manière de l'autre, même différente de la tienne"
+     ],
+     "ordreCorrect": [
+      1,
+      0,
+      3,
+      2
+     ],
+     "feedback": "proposer, cadrer, respecter, rendre. À chaque étape, l'autre reste aux commandes, et c'est exactement ce qui fait que ton aide soutient au lieu de remplacer."
+    },
+    {
+     "id": "CFS.5.S4.E2",
+     "type": "vrai_faux",
+     "affirmation": "Corriger la manière de faire de «p» pendant que tu aides, c'est un supplément d'efficacité bienvenu.",
+     "bonneReponse": false,
+     "feedback": "faux. C'est le signal numéro 1 du volant pris. L'efficacité gagne 10 minutes, le message coûte bien plus : ta façon ne vaut rien."
+    },
+    {
+     "id": "CFS.5.S4.E3",
+     "type": "qcm",
+     "question": "«p» organise une fête surprise pour un ami : liste sur papier, invitations envoyées au compte-goutte. Toi, tu aurais fait un tableur et tout envoyé d'un bloc. L'aide juste, c'est :",
+     "options": [
+      "reprendre la liste, faire le tableur, envoyer toi-même les invitations",
+      "proposer : tu veux que je prenne un morceau ? lequel ?, puis faire ce morceau dans le style de l'organisation en cours",
+      "superviser de loin : tu as relancé qui, là ? il reste combien de réponses ?"
+     ],
+     "bonneReponse": 1,
+     "feedback": "la fête n'est pas la tienne, la méthode non plus. Ton tableur est sûrement très bien : il attendra une fête que tu organises. Ici, le cadeau, c'est le morceau pris dans sa manière."
+    },
+    {
+     "id": "CFS.5.S4.E4",
+     "type": "qcm",
+     "question": "Le soutien non demandé, quand il est vraiment un soutien :",
+     "options": [
+      "s'impose, puisque c'est pour le bien de l'autre",
+      "se propose, et respecte le non sans le faire payer",
+      "s'exécute en secret, quoi qu'il arrive"
+     ],
+     "bonneReponse": 1,
+     "feedback": "la cousine exacte de la demande refusable, dans l'autre sens. Le non respecté aujourd'hui rend le oui possible demain."
+    },
+    {
+     "id": "CFS.5.S4.E5",
+     "type": "tri",
+     "consigne": "Classe chaque phrase : soutien, ou volant pris ?",
+     "categories": [
+      "Soutien",
+      "Volant pris"
+     ],
+     "items": [
+      {
+       "texte": "tu veux un coup de main sur un morceau ?",
+       "categorie": 0
+      },
+      {
+       "texte": "donne, je vais le faire, ça ira plus vite",
+       "categorie": 1
+      },
+      {
+       "texte": "je te laisse choisir, je suis là si besoin",
+       "categorie": 0
+      },
+      {
+       "texte": "ce n'est pas comme ça qu'on s'y prend",
+       "categorie": 1
+      },
+      {
+       "texte": "dis-moi où j'aide, tu restes aux commandes",
+       "categorie": 0
+      },
+      {
+       "texte": "tu en es où ? tu as fait quoi depuis hier ?",
+       "categorie": 1
+      }
+     ],
+     "feedback": "la différence tient en 1 question : après ton aide, l'autre se sent-il plus capable, ou plus surveillé ? Le soutien rend des forces, le volant en prend."
+    }
+   ],
+   "memo": {
+    "id": "CFS.5.F4",
+    "texte": "soutenir, c'est rendre capable ; prendre le volant, c'est faire à la place. Propose sans imposer, respecte la manière de l'autre, et garde le droit de dire je ne peux pas là, mais je peux ça."
+   },
+   "action": {
+    "declencheur": "quand l'envie de reprendre le volant me démange aujourd'hui, corriger, décider, superviser.",
+    "action": "je propose un morceau au lieu de prendre le tout : tu veux un coup de main ? sur quoi ?",
+    "variante": "variante déjà croisée au niveau 3 : si tu ne peux pas aider là, offre un non chaleureux avec ton vrai périmètre, je ne peux pas ce soir, je peux demain 30 minutes.",
+    "varianteBis": "note le moment où tu as laissé le volant aujourd'hui, et ce que ça a demandé ou offert.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, le juge final du soutien, et la fin du palier fondations."
+  },
+  {
+   "numero": 5,
+   "titre": "le soutien, vu depuis l'autre rive",
+   "rappels": [
+    {
+     "id": "CFS.5.S5.R1",
+     "type": "qcm",
+     "question": "La différence entre soutenir et prendre le volant, c'est :",
+     "options": [
+      "la quantité d'aide fournie",
+      "rendre capable plutôt que faire à la place",
+      "le temps que ça prend"
+     ],
+     "bonneReponse": 1,
+     "feedback": "après ton aide, l'autre se sent plus capable, ou plus surveillé ? Toute la frontière tient là.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "CFS.5.S5.R2",
+     "type": "vrai_faux",
+     "affirmation": "La phrase ta réaction se comprend, vu la journée est une phrase de validation.",
+     "bonneReponse": true,
+     "feedback": "vrai. Et c'est souvent elle, pas la solution, qui fait redescendre la pression. Le geste le plus sous-coté du soutien.",
+     "contexte": "Retour à la session 2."
+    }
+   ],
+   "fiche": {
+    "titre": "compris, validé, épaulé",
+    "resume": "Voici le juge final, et il ne siège pas chez toi. Ce qui fait qu'un soutien soutient, ce n'est pas l'effort fourni ni la quantité d'aide : c'est le **senti** de l'autre, en 3 signatures. Se sentir **compris** : tu as saisi ce qui m'arrive. Se sentir **validé** : ma réaction a du sens à tes yeux. Se sentir **épaulé** : tu es de mon côté, concrètement ou silencieusement. Aucune des 3 n'exige un volume d'aide : on peut aider beaucoup et soutenir peu, aider peu et soutenir énormément. Le kit complet du niveau tient maintenant dans une poche : la **question d'aiguillage**, les **3 gestes** dans l'ordre et dosés, l'**invisible** quand l'aide non demandée risquerait de peser, le **volant** laissé et tes **limites** dites. Et la dernière pièce te concerne : **recevoir**. Dire ton propre aiguillage, ce soir j'ai surtout besoin d'une épaule, est un barreau de l'échelle du niveau 4 et un cadeau fait au soutien de «p» : tu offres le mode d'emploi.",
+    "contenu": "Pourquoi le senti prime-t-il sur l'effort ? Parce que le soutien est une expérience, pas une comptabilité. Personne ne se sent épaulé par un relevé d'heures d'aide, et la caisse reste fermée jusqu'au bout de ce palier : le soutien compté cesse d'être un soutien. Bonne nouvelle au passage : ton chantier de la semaine muscle les 2 rôles à la fois, mieux tu aiguilles, mieux tu sauras dire ton propre quai. Et prends 1 minute pour mesurer le chemin : le palier fondations se termine ici. La grille des 7 briques t'a appris quoi regarder, les moments charnières où ça se joue, la parole tenue comment ça se prouve, la vulnérabilité comment ça se fabrique, et le soutien comment ça se donne et se reçoit. Les niveaux 6 à 10 t'attendent en terrain de maîtrise : la jalousie, la transparence juste, la réparation, la reconstruction, et l'équipe que vous allez sceller. Tu y arrives avec un vrai coffre à outils.\n\nLa promesse du niveau 6 : Au niveau 6, tu entres dans la maîtrise par la porte la plus délicate : comprendre ce que la jalousie essaie de te dire, et apaiser l'insécurité à sa source, sans jamais la nourrir de vérifications."
+   },
+   "exercices": [
+    {
+     "id": "CFS.5.S5.E1",
+     "type": "association",
+     "consigne": "Associe chaque signature du soutien réussi à sa phrase intérieure.",
+     "gauche": [
+      "compris",
+      "validé",
+      "épaulé",
+      "le volume d'aide"
+     ],
+     "droite": [
+      "ma réaction a du sens à tes yeux",
+      "ce n'est pas lui qui décide du score",
+      "tu as saisi ce qui m'arrive",
+      "tu es de mon côté, je le sens"
+     ],
+     "paires": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "feedback": "3 signatures, toutes gratuites, aucune proportionnelle à l'effort. Le juge siège de l'autre côté, et il ne compte pas les heures."
+    },
+    {
+     "id": "CFS.5.S5.E2",
+     "type": "qcm",
+     "question": "Ta semaine déborde de partout. Tu le dis, et «p» dégaine aussitôt 3 solutions d'organisation. Toi, ce soir, tu voulais une épaule. Le geste du niveau, c'est :",
+     "options": [
+      "écouter les solutions en serrant les dents, c'est gentil après tout",
+      "merci... en vrai, ce soir j'ai surtout besoin d'une épaule. Les solutions, demain ?",
+      "laisser tomber : ça ne sert à rien d'expliquer"
+     ],
+     "bonneReponse": 1,
+     "feedback": "tu viens d'offrir le mode d'emploi, et de sauver le soutien de «p» au passage : son énergie était là, seul le quai était faux. Dire son besoin, c'est le barreau 4 de l'échelle, en action."
+    },
+    {
+     "id": "CFS.5.S5.E3",
+     "type": "qcm_multi",
+     "question": "Coche ce qui compose le kit complet du soutien.",
+     "options": [
+      "la question d'aiguillage",
+      "les 3 gestes dans l'ordre, à la dose demandée",
+      "l'invisible quand l'aide non demandée risquerait de peser",
+      "le volant laissé et les limites dites",
+      "le décompte hebdomadaire des aides fournies"
+     ],
+     "bonnesReponses": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "feedback": "4 pièces, et une absente pour toujours : le décompte. Un soutien compté à voix haute devient une créance, et la caisse reste fermée."
+    },
+    {
+     "id": "CFS.5.S5.E4",
+     "type": "qcm",
+     "question": "Le juge final d'un soutien, c'est :",
+     "options": [
+      "l'effort que tu as fourni",
+      "le senti de l'autre : compris, validé, épaulé",
+      "le nombre de problèmes résolus"
+     ],
+     "bonneReponse": 1,
+     "feedback": "on peut aider beaucoup et soutenir peu, aider peu et soutenir énormément. Le score se joue de l'autre côté de la rive, et c'est très bien ainsi."
+    },
+    {
+     "id": "CFS.5.S5.E5",
+     "type": "auto_positionnement",
+     "kicker": "Verdict du fil rouge",
+     "question": "Verdict du fil rouge. Ton chantier de soutien pour la semaine, celui qui changerait le plus de choses, c'est :",
+     "options": [
+      "poser la question d'aiguillage avant tout geste",
+      "valider avant d'aider, même en désaccord",
+      "tenter 1 soutien invisible, sans projecteur",
+      "laisser le volant, ou dire 1 limite avec un non chaleureux"
+     ],
+     "feedbacksParOption": [
+      "la question d'aiguillage : 5 secondes qui changent la destination de tout le reste, choix redoutable.",
+      "valider avant d'aider : le geste le plus sous-coté du couple devient ton arme de la semaine.",
+      "le soutien invisible : le plus élégant des chantiers, personne ne saura, tout le monde respirera.",
+      "le volant ou la limite : rendre capable, ou protéger ta réserve : les 2 font grandir le soutien."
+     ],
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "CFS.5.F5",
+    "texte": "le juge du soutien n'est pas ton effort, c'est le senti de l'autre : compris, validé, épaulé. Et dire ton propre aiguillage est un cadeau : tu offres le mode d'emploi de ton soutien."
+   },
+   "action": {
+    "declencheur": "quand mon chantier de soutien rencontre une occasion cette semaine.",
+    "action": "je l'applique 1 fois, et je note en 1 phrase ce que ça a produit, chez l'autre ou chez moi.",
+    "variante": "dimanche, échangez vos phrases si vous en avez envie, sans score et sans décompte.",
+    "varianteBis": "garde ta phrase précieusement, elle ouvre le niveau 6.",
+    "varianteBisLabel": "Variante solo",
+    "saisie": {
+     "id": "CFS.5.S5.PRED",
+     "etiquette": "Ton pari pour le niveau 6",
+     "placeholder": "Ce qu'a produit mon chantier de soutien appliqué 1 fois (chez l'autre ou chez moi), noté en 1 phrase : appliqué et noté, appliqué et repéré après coup, ou pas d'occasion cette semaine"
+    }
+   }
+  }
+ ],
+ "quiz": {
+  "seuil": 7,
+  "questions": [
+   {
+    "id": "CFS.5.Q1",
+    "type": "qcm",
+    "question": "La question d'aiguillage propose :",
+    "options": [
+     "3 voies : le réconfort, les solutions, la présence",
+     "2 options : aider ou partir",
+     "1 seule bonne réponse universelle"
+    ],
+    "bonneReponse": 0
+   },
+   {
+    "id": "CFS.5.Q2",
+    "type": "vrai_faux",
+    "affirmation": "Deviner le besoin de l'autre sans demander est la vraie preuve d'amour.",
+    "bonneReponse": false
+   },
+   {
+    "id": "CFS.5.Q3",
+    "type": "qcm",
+    "question": "L'ordre par défaut des 3 gestes du soutien, c'est :",
+    "options": [
+     "aider, valider, écouter",
+     "écouter, valider, aider",
+     "valider, écouter, aider"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "CFS.5.Q4",
+    "type": "vrai_faux",
+    "affirmation": "Valider la réaction de quelqu'un, c'est être d'accord avec toute son analyse.",
+    "bonneReponse": false
+   },
+   {
+    "id": "CFS.5.Q5",
+    "type": "qcm",
+    "question": "«p» rentre à vélo sous l'orage, les vêtements trempés, et peste contre la chaîne qui a sauté en route. Le premier geste juste, c'est :",
+    "options": [
+     "je t'avais dit de prendre le bus",
+     "quelle galère... viens, raconte. Serviette d'abord, solutions après si tu en veux",
+     "il faut graisser ta chaîne plus souvent, c'est l'entretien qui compte"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "CFS.5.Q6",
+    "type": "qcm",
+    "question": "Le soutien invisible est souvent le plus efficace parce qu'il :",
+    "options": [
+     "coûte moins d'énergie",
+     "n'endette pas, ne souligne pas l'incapacité et n'ajoute aucune pression",
+     "évite toute conversation"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "CFS.5.Q7",
+    "type": "qcm",
+    "question": "Les signaux du volant pris, c'est :",
+    "options": [
+     "proposer un morceau et respecter la manière de l'autre",
+     "corriger la manière, décider du plan, superviser l'avancement",
+     "écouter sans rien dire"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "CFS.5.Q8",
+    "type": "qcm",
+    "question": "Le juge final d'un soutien, c'est :",
+    "options": [
+     "la quantité d'aide fournie",
+     "le senti de l'autre : compris, validé, épaulé",
+     "la rapidité de la solution"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "CFS.5.Q9",
+    "type": "vrai_faux",
+    "affirmation": "Une vraie demande d'aide accepte le non sans le faire payer.",
+    "bonneReponse": true
+   },
+   {
+    "id": "CFS.5.Q10",
+    "type": "qcm",
+    "question": "Quand un moment charnière est raté, ce qui décide de la trace, c'est :",
+    "options": [
+     "la gravité du sujet manqué",
+     "le retour après coup, léger et précis",
+     "le hasard"
+    ],
+    "bonneReponse": 1
+   }
+  ],
+  "messageValidation": "bravo, niveau 5 validé, et avec lui tout le palier fondations de la dimension : la grille pour voir, les moments pour situer, la parole pour prouver, la porte pour fabriquer, le soutien pour donner et recevoir. Te voilà ⟨arrivée|arrivé⟩ au sommet des fondations avec un vrai coffre à outils, et ton chantier de soutien est lancé. Au niveau 6, tu entres dans la maîtrise par la porte la plus délicate : comprendre ce que la jalousie essaie de te dire, et apaiser l'insécurité à sa source, sans jamais la nourrir de vérifications.",
+  "messageEchec": "pas encore 7 sur 10, et rien d'alarmant : ce niveau demande de désapprendre de vieux réflexes généreux, ça prend parfois 2 passages. Relis la fiche de la session 1 pour la question d'aiguillage et celle de la session 3 pour le soutien invisible, puis reviens quand tu te sens ⟨prête|prêt⟩. Les occasions de soutenir, elles, ne manqueront jamais : c'est ton terrain d'entraînement permanent."
+ },
+ "sources": [
+  "Harry Reis et Margaret Clark : la reactivite percue du partenaire, se sentir compris, valide et epaule comme coeur actif du soutien qui fait du bien.",
+  "Niall Bolger, Adam Zuckerman et Ronald Kessler, Invisible support and adjustment to stress (2000) : l'observation de couples en periode d'examen decisif, ou le soutien le plus efficace est celui que la personne aidee ne remarque pas.",
+  "Niall Bolger et David Amarel, Effects of social support visibility on adjustment to stress (2007) : la demonstration experimentale du cout de l'aide trop visible et du benefice de l'aide discrete.",
+  "Edward Deci et Richard Ryan, la theorie de l'autodetermination : le soutien qui preserve l'autonomie nourrit, celui qui la remplace affaiblit."
+ ],
+ "special": null
+}
