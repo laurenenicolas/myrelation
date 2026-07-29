@@ -1,0 +1,795 @@
+{
+ "id": "CFS.7",
+ "dimension": "confiance",
+ "niveau": 7,
+ "titre": "la transparence juste",
+ "phase": "pratiquer",
+ "sessions": [
+  {
+   "numero": 1,
+   "titre": "tout voir n'est pas tout",
+   "rappels": [
+    {
+     "id": "CFS.7.S1.R1",
+     "type": "qcm",
+     "question": "La jalousie mesure :",
+     "options": [
+      "l'amour présent dans le couple",
+      "la peur de perdre, au volume réglé par l'histoire de chacun",
+      "la réalité des faits"
+     ],
+     "bonneReponse": 1,
+     "feedback": "une alarme, pas un détecteur de faits. Ce niveau s'occupe d'un de ses terrains de chasse préférés : ce qu'on ne voit pas.",
+     "contexte": "Niveau 6."
+    },
+    {
+     "id": "CFS.7.S1.R2",
+     "type": "vrai_faux",
+     "affirmation": "Bien menée, une vérification finit par éteindre le doute durablement.",
+     "bonneReponse": false,
+     "feedback": "faux. Une dose, pas un remède : le doute cherche toujours la preuve suivante. La vraie réponse au blanc arrive en session 4.",
+     "contexte": "Niveau 6."
+    },
+    {
+     "id": "CFS.7.S1.R3",
+     "type": "qcm",
+     "question": "La ligne rouge du niveau 6, c'est :",
+     "options": [
+      "toute forme de jalousie",
+      "fouiller, exiger les mots de passe, géolocaliser, isoler : du contrôle, jamais de l'amour",
+      "demander de la réassurance en clair"
+     ],
+     "bonneReponse": 1,
+     "feedback": "l'amour élargit, le contrôle rétrécit. Cette ligne va servir de socle au niveau entier.",
+     "contexte": "Niveau 6."
+    },
+    {
+     "id": "CFS.7.S1.P1",
+     "type": "auto_positionnement",
+     "kicker": "Vérification de ta prédiction",
+     "rappelStockage": {
+      "exerciceId": "CFS.6.S5.PRED",
+      "etiquette": "Ton pari du niveau 6 (appliquer 1 fois ton geste anti-doute)",
+      "repli": "Si tu commences la dimension à ce niveau : bienvenue, il n'y a pas de pari à vérifier. En 1 phrase, ta relation à la transparence aujourd'hui : plutôt tout dire, plutôt jardin secret, ou entre les 2 ? Garde-la, elle éclairera ta session 5."
+     },
+     "question": "Ton pari du niveau 6 : appliquer 1 fois ton geste anti-doute à la prochaine vague, et noter en 1 phrase ce que ça a changé. Où en es-tu ? (Si tu commences la dimension ici : bienvenue. Note plutôt, en 1 phrase, ta relation à la transparence aujourd'hui : plutôt tout dire, plutôt jardin secret, ou entre les 2 ?)",
+     "options": [
+      "Appliqué et noté",
+      "Appliqué, repéré après coup",
+      "Pas de vague cette semaine"
+     ],
+     "feedbacksParOption": [
+      "superbe. Ta phrase raconte une vague traversée autrement, c'est exactement ainsi qu'un seuil d'alarme se remuscle.",
+      "pleinement valable. Le geste a existé, la conscience arrive toujours avec un léger décalage au début.",
+      "c'est une issue heureuse, célèbre-la comme telle. Ton geste reste choisi, il attendra la prochaine houle sans s'abîmer."
+     ],
+     "stocke": true
+    }
+   ],
+   "fiche": {
+    "titre": "la qualité, pas le volume",
+    "resume": "Le terrain de ce niveau est piégé par un faux dilemme : **tout dire**, sinon c'est cacher. Ce dilemme fabrique les 2 douleurs de l'ouverture, l'interrogatoire d'un côté, le mur de l'autre. Sortons-en par le haut : la transparence juste n'est pas un **volume**, c'est une **qualité**. La confiance n'a pas besoin de tout voir, elle a besoin que **ce qui la concerne soit dit**, et bien dit. Tout le reste appartient à 2 autres zones : ce qui **s'offre**, la transparence spontanée qui nourrit, et ce qui **respire**, le **jardin privé** : tes pensées, tes marches, ton carnet, tes amitiés vécues au grand jour, ton passé digéré. Si tu as suivi Intimité et désir, tu connais déjà le jardin : un espace vivant a besoin d'**air** et d'un peu de mystère pour rester fécond. Le jardin privé de ce niveau est son cousin : il ne prend rien au couple, il **nourrit** la personne qui y marche, et une personne nourrie revient vers le lien avec quelque chose à offrir. La fusion totale, elle, étouffe exactement ce qu'elle voulait protéger.",
+    "contenu": "Promesse tenue : le niveau 6 se terminait sur ces mots, « Au niveau 7, tu découvres la transparence juste : la différence entre un secret qui ronge et un jardin privé qui respire, et pourquoi la confiance n'a pas besoin de tout voir. » Nous y sommes.\n\nD'où vient le faux dilemme ? De la confusion entre 2 peurs légitimes : la peur du secret, qui a de bonnes raisons d'exister, certains secrets abîment vraiment, et la peur de l'engloutissement, tout aussi fondée, personne ne respire dans une maison sans une seule pièce à soi. Le dilemme force à choisir entre les 2 peurs ; la transparence juste les honore toutes les 2 : zéro secret qui concerne le lien, et un jardin pleinement légitime. Précision utile dès maintenant : le jardin n'est pas un droit au mensonge. On peut dire j'y tiens, c'est à moi, sans jamais dire il n'existe pas. La différence entre ces 2 phrases est exactement la matière de la semaine : demain, les 3 tests qui classent presque tout ; en session 3, ce qui se dit et ce qui s'offre ; en session 4, la ligne héritée du niveau 6 ; en session 5, vos curseurs à 2."
+   },
+   "exercices": [
+    {
+     "id": "CFS.7.S1.E1",
+     "type": "vrai_faux",
+     "affirmation": "La transparence d'un couple se mesure au volume de ce qui est montré : plus on montre, plus on est transparent.",
+     "bonneReponse": false,
+     "feedback": "faux. C'est une qualité, pas un volume : ce qui concerne le lien se dit, et bien dit. Un couple peut tout se montrer et mal se dire l'essentiel."
+    },
+    {
+     "id": "CFS.7.S1.E2",
+     "type": "qcm",
+     "question": "Tu connais le jardin. L'essentiel à en retenir ici, c'est :",
+     "options": [
+      "un espace vivant a besoin d'air et d'un peu de mystère pour rester fécond",
+      "tout espace non partagé est une menace",
+      "le jardin sert à cacher ce qu'on n'assume pas"
+     ],
+     "bonneReponse": 0,
+     "feedback": "le jardin privé de ce niveau est le cousin de celui-là : il ne prend rien au couple, il nourrit la personne, et une personne nourrie revient avec quelque chose à offrir.",
+     "contexte": "Pont avec Intimité et désir (aucun prérequis)."
+    },
+    {
+     "id": "CFS.7.S1.E3",
+     "type": "qcm",
+     "question": "Chaque soir ou presque, «p» écrit quelques pages dans un carnet, puis le range, sans le montrer ni le cacher vraiment. Ce carnet, c'est :",
+     "options": [
+      "un secret inquiétant, à tirer au clair rapidement",
+      "un jardin privé : il ne t'enlève rien, il nourrit, et rien de ce qui te concerne n'y est enfermé par principe",
+      "un test silencieux pour voir si tu vas fouiller"
+     ],
+     "bonneReponse": 1,
+     "feedback": "le carnet coche tout du jardin : il ne coûte rien au lien, il fait du bien à qui y écrit. Le lire en douce, en revanche, cocherait tout de la ligne rouge. On y revient en session 4."
+    },
+    {
+     "id": "CFS.7.S1.E4",
+     "type": "tri",
+     "consigne": "Classe chaque élément : la confiance en a besoin, ou la confiance n'en a pas besoin ?",
+     "categories": [
+      "La confiance en a besoin",
+      "La confiance n'en a pas besoin"
+     ],
+     "items": [
+      {
+       "texte": "que ce qui concerne le lien soit dit",
+       "categorie": 0
+      },
+      {
+       "texte": "lire toutes les conversations",
+       "categorie": 1
+      },
+      {
+       "texte": "que les transparences offertes soient bien accueillies",
+       "categorie": 0
+      },
+      {
+       "texte": "un accès permanent aux mots de passe",
+       "categorie": 1
+      },
+      {
+       "texte": "des accords clairs sur vos curseurs",
+       "categorie": 0
+      },
+      {
+       "texte": "que chaque pensée soit rapportée",
+       "categorie": 1
+      }
+     ],
+     "feedback": "la colonne de droite ressemble à de la sécurité et fabrique de la surveillance. La confiance mange à gauche : du dit, de l'accueil, des accords."
+    },
+    {
+     "id": "CFS.7.S1.E5",
+     "type": "auto_positionnement",
+     "question": "Photo 1 du fil rouge. Ton curseur naturel aujourd'hui, en toute honnêteté, c'est plutôt :",
+     "options": [
+      "tout dire, presque en continu : la transparence large",
+      "réservé : un jardin large, des mots choisis",
+      "variable selon les sujets",
+      "variable selon la confiance du moment"
+     ],
+     "feedbacksParOption": [
+      "tout dire : une générosité précieuse, et ce niveau t'apprendra qu'un jardin ne la trahit pas.",
+      "réservé : un quant-à-soi respectable, et tu vas voir comment l'annoncer pour qu'il respire au lieu d'intriguer.",
+      "selon les sujets : le plus répandu des curseurs, les 3 tests de demain vont te donner sa logique.",
+      "selon la confiance : ton curseur raconte l'état du lien, ce niveau te donnera des réglages plus fins que le thermomètre du moment."
+     ],
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "CFS.7.F1",
+    "texte": "la transparence juste est une qualité, pas un volume : la confiance n'a pas besoin de tout voir, elle a besoin que ce qui la concerne soit dit. Et un couple sans aucun espace privé n'est pas plus solide, il est plus fragile."
+   },
+   "action": {
+    "declencheur": "quand la question devrais-je le dire, ou pourquoi on ne me montre pas, me traverse aujourd'hui.",
+    "action": "je pose la boussole du niveau, ce qui concerne le lien se dit, le reste peut respirer, et je note où ma situation se place.",
+    "variante": "ce soir, échangez 1 exemple chacun d'un jardin qui vous fait du bien, sans vous en justifier.",
+    "varianteBis": "note ton curseur naturel tel que tu l'as observé aujourd'hui, en 1 phrase.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, l'outil qui classe presque tout : secret qui ronge, ou jardin qui respire ?"
+  },
+  {
+   "numero": 2,
+   "titre": "secret ou jardin ?",
+   "rappels": [
+    {
+     "id": "CFS.7.S2.R1",
+     "type": "qcm",
+     "question": "La transparence juste est :",
+     "options": [
+      "un volume : tout montrer, tout le temps",
+      "une qualité : ce qui concerne le lien se dit, et bien dit",
+      "un talent inné"
+     ],
+     "bonneReponse": 1,
+     "feedback": "le dit, l'offert, le jardin : 3 zones. Aujourd'hui, l'outil qui répartit presque tout entre elles.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "CFS.7.S2.R2",
+     "type": "vrai_faux",
+     "affirmation": "Un couple sans aucun espace privé est forcément plus solide.",
+     "bonneReponse": false,
+     "feedback": "faux. La fusion totale étouffe ce qu'elle voulait protéger. Le jardin nourrit la personne, et la personne nourrit le lien."
+    }
+   ],
+   "fiche": {
+    "titre": "les 3 tests",
+    "resume": "Voici la distinction centrale du niveau. Le **secret** : il concerne le lien ou aurait un **impact** réel sur «p», il se maintient par peur des conséquences, et il **ronge**, il demande de la gestion, du maquillage, de la vigilance. Le **jardin privé** : il ne prend **rien** à personne, il n'exige aucun mensonge pour exister, et il **nourrit** celui ou celle qui y marche. Pour classer une situation, 3 tests, dans l'ordre. **Le test de l'impact** : si «p» l'apprenait demain, est-ce que ça changerait quelque chose d'important pour «p» ou pour le couple ? **Le test du poids** : est-ce que je dois gérer, maquiller, surveiller mes phrases pour le maintenir ? **Le test de la vitalité** : est-ce que ça me nourrit, ou est-ce que ça me ronge ? Impact réel, poids à porter, énergie qui fuit : c'est un secret, et il appartient à la zone du dit. Aucun impact, aucun maquillage, de l'énergie qui revient : c'est un jardin, et il a le droit de respirer. Retiens la conséquence qui surprend : le **même contenu** peut être jardin chez l'un et secret chez l'autre. C'est l'impact et le poids qui tranchent, jamais le sujet.",
+    "contenu": "Un mot sur les surprises, pour lever un scrupule fréquent : la fête en préparation, le cadeau caché dans l'armoire. Techniquement, on dissimule ; en réalité, c'est un **jardin à durée déterminée** : bienveillant, daté, et son poids est joyeux. Les 3 tests le confirment : l'impact futur est un plaisir, le maintien est un jeu, et ça nourrit. Aucun rapport avec le secret qui ronge. Autre cas pratique, plus délicat : le passé. Un passé **digéré**, qui n'a plus d'effet sur le présent, appartient au jardin, tu n'as pas à déterrer chaque chapitre pour être une personne honnête. Un passé qui **agit encore** sur le présent du couple, une dette, un lien qui continue, une blessure qui gouverne tes réactions, repasse le test de l'impact, et souvent bascule dans la zone du dit. Enfin, si un classement reste vraiment indécis après les 3 tests, il existe un 4e indice, très fiable : si tu répètes je pourrais le dire, mais plus tard, depuis des semaines, le poids a déjà répondu à ta place."
+   },
+   "exercices": [
+    {
+     "id": "CFS.7.S2.E1",
+     "type": "tri",
+     "consigne": "Classe chaque élément : secret, ou jardin ?",
+     "categories": [
+      "Secret",
+      "Jardin"
+     ],
+     "items": [
+      {
+       "texte": "une dette cachée qui pèse sur le compte commun",
+       "categorie": 0
+      },
+      {
+       "texte": "tes pensées et rêveries du trajet",
+       "categorie": 1
+      },
+      {
+       "texte": "une amitié entretenue en la niant",
+       "categorie": 0
+      },
+      {
+       "texte": "ton carnet, ta playlist, tes marches en solo",
+       "categorie": 1
+      },
+      {
+       "texte": "la surprise d'anniversaire en préparation",
+       "categorie": 1
+      },
+      {
+       "texte": "un échange régulier maquillé en contact rare",
+       "categorie": 0
+      }
+     ],
+     "feedback": "repère le motif : les 3 secrets exigent du maquillage et touchent le lien ; les 3 jardins n'exigent rien et ne prennent rien. La surprise, elle, est un jardin à durée déterminée : son poids est joyeux et daté."
+    },
+    {
+     "id": "CFS.7.S2.E2",
+     "type": "qcm",
+     "question": "300 euros de matériel pour ton loisir, prélevés sur le compte commun, et cette petite envie de faire passer la ligne du relevé inaperçue. Le classement honnête, c'est :",
+     "options": [
+      "un jardin : mon loisir me regarde",
+      "un secret : l'impact touche le budget commun et le maintien demanderait du maquillage, donc ça se dit, et jeune",
+      "ni l'un ni l'autre : on verra bien si la question arrive"
+     ],
+     "bonneReponse": 1,
+     "feedback": "le loisir est un jardin, la ligne du compte commun ne l'est pas : c'est l'impact qui classe, pas le sujet. Et le dire cette semaine coûte 1 conversation ; le dire dans 3 mois coûtera la conversation, plus le silence."
+    },
+    {
+     "id": "CFS.7.S2.E3",
+     "type": "vrai_faux",
+     "affirmation": "Le même contenu peut être un jardin chez une personne et un secret chez une autre.",
+     "bonneReponse": true,
+     "feedback": "vrai. Tout dépend de l'impact et du poids dans ce couple-là. C'est pour ça que les curseurs se règlent à 2, et jamais en copiant un autre couple."
+    },
+    {
+     "id": "CFS.7.S2.E4",
+     "type": "qcm",
+     "question": "Les 3 tests du classement, dans l'ordre, ce sont :",
+     "options": [
+      "l'impact, le poids, la vitalité",
+      "l'ancienneté, la taille, la fréquence",
+      "l'avis des proches, la morale, l'habitude"
+     ],
+     "bonneReponse": 0,
+     "feedback": "si «p» l'apprenait, ça changerait quoi ? Est-ce que je dois maquiller pour le maintenir ? Est-ce que ça me nourrit ou me ronge ? 3 questions, et presque tout se classe."
+    },
+    {
+     "id": "CFS.7.S2.E5",
+     "type": "qcm_multi",
+     "question": "Coche ce qui appartient au jardin privé.",
+     "options": [
+      "les pensées et rêveries qui n'appartiennent qu'à toi",
+      "un passé digéré, sans effet sur le présent",
+      "une amitié vécue au grand jour",
+      "un compte alimenté en douce à l'insu du couple",
+      "la surprise en préparation pour samedi"
+     ],
+     "bonnesReponses": [
+      0,
+      1,
+      2,
+      4
+     ],
+     "feedback": "l'intrus finance sa discrétion en maquillage permanent : c'est le poids qui le trahit. Les 4 autres respirent sans coûter un seul mensonge."
+    }
+   ],
+   "memo": {
+    "id": "CFS.7.F2",
+    "texte": "secret ou jardin ? 3 tests : l'impact sur l'autre, le poids à porter, ce que ça te fait. Le secret concerne le lien et ronge ; le jardin ne prend rien à personne et respire. C'est l'impact qui tranche, jamais le sujet."
+   },
+   "action": {
+    "declencheur": "quand j'hésite aujourd'hui entre dire et garder, sur n'importe quel sujet.",
+    "action": "je passe les 3 tests, impact, poids, vitalité, et je classe : zone du dit, ou jardin qui respire.",
+    "variante": "ce soir, racontez-vous chacun 1 surprise d'autrefois, reçue ou préparée, et ce qu'elle avait de joyeux à porter.",
+    "varianteBis": "note le classement du jour et le test qui a tranché.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, la zone du dit et son carburant secret : l'accueil."
+  },
+  {
+   "numero": 3,
+   "titre": "ce qui se dit, ce qui s'offre",
+   "rappels": [
+    {
+     "id": "CFS.7.S3.R1",
+     "type": "qcm",
+     "question": "Ce qui distingue un secret d'un jardin, c'est :",
+     "options": [
+      "le sujet dont il s'agit",
+      "l'impact sur l'autre et le poids à porter",
+      "l'ancienneté de la relation"
+     ],
+     "bonneReponse": 1,
+     "feedback": "jamais le sujet. D'où les 3 tests : impact, poids, vitalité. Aujourd'hui : que faire de ce qui bascule dans la zone du dit.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "CFS.7.S3.R2",
+     "type": "vrai_faux",
+     "affirmation": "La surprise d'anniversaire en préparation est un secret qui ronge.",
+     "bonneReponse": false,
+     "feedback": "faux. Un jardin à durée déterminée : bienveillant, daté, au poids joyeux. Les 3 tests la classent sans hésiter."
+    }
+   ],
+   "fiche": {
+    "titre": "on obtient la transparence qu'on accueille",
+    "resume": "La zone du dit a 2 étages. L'étage obligatoire : ce qui **concerne le lien** se dit, les faits qui impactent, les décisions communes, le non-dit qui commence à peser. Et l'étage généreux : la **transparence offerte**, celle qu'on donne sans qu'on la demande, raconter sa journée, dire une vague d'insécurité, avouer un raté. C'est elle qui nourrit le plus, précisément parce qu'elle est **spontanée**. Or elle obéit à une loi que ce niveau grave en lettres capitales : **on obtient la transparence qu'on accueille, pas celle qu'on exige**. Chaque aveu accueilli, merci de me le dire, finance tous les suivants ; chaque aveu **puni**, procès, sarcasme, rappel à perpétuité, décourage tous les suivants. Distingue enfin 3 choses que le dilemme confond : le **mensonge actif**, fabriquer du faux, il casse la brique intégrité ; l'**omission qui maquille**, laisser croire sciemment le faux sur un sujet qui concerne l'autre, c'est un secret en costume ; et le **détail non raconté**, le tri normal de toute journée, personne ne doit un procès-verbal. Et pour le non-dit qui pèse déjà : il se dit **jeune**. Un non-dit vieillit mal : chaque semaine le rend plus lourd, et plus suspect.",
+    "contenu": "Pourquoi l'accueil est-il si décisif ? Parce qu'au moment d'avouer, l'autre fait un calcul silencieux : qu'est-ce que ça va me coûter de le dire ? Si l'expérience a montré que le prix est un procès, le calcul conclura au silence, pas par malhonnêteté, par apprentissage. Accueillir ne veut pas dire applaudir le contenu : tu peux accueillir l'aveu, merci de me le dire tout de suite, et traiter le problème, on regarde ensemble comment rattraper. Les 2 tiennent dans la même phrase, et c'est exactement la nuance valider sans être d'accord, appliquée à l'honnêteté. Côté pratique du non-dit jeune : choisis un moment calme, dis le fait simplement, ajoute pourquoi tu ne l'avais pas dit plus tôt, j'avais peur de ta réaction, j'ai laissé traîner, et accueille la réaction sans te débattre. 4 phrases suffisent presque toujours. Et si le non-dit est vieux et lourd, d'un autre calibre que les frais de retard : le niveau 8 t'équipera pour les réparations, tu n'as pas à improviser seul face à une montagne."
+   },
+   "exercices": [
+    {
+     "id": "CFS.7.S3.E1",
+     "type": "qcm",
+     "question": "«p» t'annonce d'emblée, en rentrant : j'ai raté le virement du loyer, il y a des frais, je préférais te le dire tout de suite. L'accueil qui construit, c'est :",
+     "options": [
+      "comment on peut oublier un truc pareil, sérieusement ?",
+      "merci de me le dire tout de suite. On regarde ensemble comment rattraper ?",
+      "mouais. De toute façon, je finirai par tout gérer ici"
+     ],
+     "bonneReponse": 1,
+     "feedback": "l'aveu spontané est un cadeau de confiance : le procès le taxerait, le sarcasme le découragerait. L'accueil ne valide pas l'oubli, il finance l'honnêteté des 10 prochaines fois."
+    },
+    {
+     "id": "CFS.7.S3.E2",
+     "type": "vrai_faux",
+     "affirmation": "Punir un aveu d'un procès rend le prochain aveu plus probable.",
+     "bonneReponse": false,
+     "feedback": "faux. Exactement l'inverse : le calcul silencieux d'en face apprend le prix, et conclut au silence. On obtient la transparence qu'on accueille."
+    },
+    {
+     "id": "CFS.7.S3.E3",
+     "type": "association",
+     "consigne": "Associe chaque conduite à sa nature.",
+     "gauche": [
+      "fabriquer du faux",
+      "laisser croire sciemment le faux sur un sujet qui concerne l'autre",
+      "ne pas raconter chaque détail de sa journée",
+      "dire spontanément ce qui compte, sans qu'on le demande"
+     ],
+     "droite": [
+      "le tri normal, qui ne doit de procès-verbal à personne",
+      "le mensonge actif, qui casse la brique intégrité",
+      "la transparence offerte, celle qui nourrit le plus",
+      "l'omission qui maquille, un secret en costume"
+     ],
+     "paires": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     "feedback": "le faux dilemme confondait ces 4 conduites en 2 camps. La carte fine en montre 4, et seules les 2 premières abîment la confiance."
+    },
+    {
+     "id": "CFS.7.S3.E4",
+     "type": "qcm",
+     "question": "Un non-dit qui commence à peser :",
+     "options": [
+      "attend le moment parfait, dans quelques mois",
+      "se dit jeune : chaque semaine le rend plus lourd et plus suspect",
+      "se dilue tout seul avec le temps"
+     ],
+     "bonneReponse": 1,
+     "feedback": "jeune, il coûte 1 conversation ; vieux, il coûte la conversation plus le silence qui l'a précédée. Le meilleur moment était tôt, le 2e meilleur est maintenant."
+    },
+    {
+     "id": "CFS.7.S3.E5",
+     "type": "auto_positionnement",
+     "question": "Photo 2 du fil rouge, en toute confidentialité : tu n'as pas à nommer le contenu, seulement la catégorie. Ton non-dit qui pèse, aujourd'hui, c'est :",
+     "options": [
+      "aucun en ce moment, la zone du dit est à jour",
+      "un petit : une dépense, un raté, un détail maquillé",
+      "une conversation évitée depuis un moment",
+      "une vague d'insécurité jamais dite"
+     ],
+     "feedbacksParOption": [
+      "aucun : belle zone du dit. La session 5 te proposera un chantier côté offre ou côté accueil.",
+      "un petit : la meilleure taille pour s'entraîner, 4 phrases suffiront, la session 5 t'y invite.",
+      "une conversation évitée : la plus courante des dettes silencieuses, le protocole du non-dit jeune s'y applique morceau par morceau.",
+      "une vague jamais dite : le niveau 6 t'a donné la réassurance en clair, ce niveau te donne l'occasion : les 2 se rejoignent ici."
+     ],
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "CFS.7.F3",
+    "texte": "on obtient la transparence qu'on accueille, pas celle qu'on exige : un aveu bien reçu finance tous les suivants, un aveu puni les décourage tous. Et un non-dit qui pèse se dit jeune, il vieillit toujours mal."
+   },
+   "action": {
+    "declencheur": "quand une occasion de transparence spontanée se présente aujourd'hui, un raté, un détail qui compte, une vague.",
+    "action": "je l'offre tout de suite, en 1 phrase simple, sans attendre qu'on me la demande.",
+    "variante": "si «p» t'offre une transparence aujourd'hui, accueille d'abord, merci de me le dire, avant toute autre réaction.",
+    "varianteBis": "note ce que ta transparence offerte t'a coûté, et ce qu'elle t'a rapporté.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, la ligne héritée du niveau 6, et l'art de répondre aux blancs sans écrire de roman."
+  },
+  {
+   "numero": 4,
+   "titre": "le jardin et la ligne",
+   "rappels": [
+    {
+     "id": "CFS.7.S4.R1",
+     "type": "qcm",
+     "question": "On obtient la transparence :",
+     "options": [
+      "qu'on exige, à force d'insister",
+      "qu'on accueille : chaque aveu bien reçu finance les suivants",
+      "qu'on mérite par ancienneté"
+     ],
+     "bonneReponse": 1,
+     "feedback": "le calcul silencieux d'en face retient le prix du dernier aveu. Aujourd'hui, l'autre versant : ce qui ne s'exige jamais.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "CFS.7.S4.R2",
+     "type": "vrai_faux",
+     "affirmation": "Mentir activement et ne pas raconter chaque détail de sa journée, c'est la même chose.",
+     "bonneReponse": false,
+     "feedback": "faux. Fabriquer du faux casse l'intégrité ; trier sa journée est normal. La carte fine distingue 4 conduites, pas 2 camps."
+    }
+   ],
+   "fiche": {
+    "titre": "ce qui s'offre ne s'extrait pas",
+    "resume": "Reprenons la ligne rouge du niveau 6, car elle traverse ce niveau en son centre : exiger la **transparence totale**, mots de passe, comptes rendus, accès permanent, relève du **contrôle**, jamais de l'amour, quel que soit l'argument, même le plus retors, si tu n'as rien à cacher, montre. La règle du niveau : la transparence **s'offre**, elle ne **s'extrait pas**. Extraite, elle ne rassure jamais, elle nourrit la boucle, et elle produit un effet pervers documenté : le contrôle **fabrique le secret** qu'il prétendait empêcher, car sous surveillance, tout devient cachette, même l'innocent. Reste alors la vraie question : que faire d'un **blanc** ? Un récit court, un déjeuner peu raconté, un carnet rangé. Réponse en 3 outils que tu possèdes déjà : le **tri** du niveau 6, le fait d'un côté, un déjeuner et peu de mots, le roman de l'autre, tout le reste ; la **générosité d'interprétation**, l'hypothèse la plus généreuse compatible ; et si l'envie de savoir est réelle, la **question ouverte**, raconte, c'était comment ?, qui cherche la rencontre, jamais l'**exigence de compte-rendu**, qui fabrique le silence.",
+    "contenu": "Un paragraphe sérieux, dans la droite ligne du niveau 6. Si la transparence totale t'est exigée au quotidien, comptes à rendre sur les sorties, les dépenses, les messages, les amitiés, avec un prix à payer pour chaque zone d'ombre, ce n'est pas un curseur de couple à négocier : c'est la ligne rouge, et elle porte le même nom qu'au niveau 6, le contrôle. Le 3919, anonyme et gratuit, 24 heures sur 24, existe pour en parler, même pour de simples questions, et le 17 répond en cas d'urgence. Et dans l'autre sens, le même courage : si tu te surprends à exiger des comptes, l'arrêt des exigences précède toute discussion, et l'aide d'un ou d'une thérapeute se demande sans honte. Pour tous les autres couples, l'immense majorité, retiens la version quotidienne de la règle : quand tu meurs d'envie de savoir, offre une occasion au lieu de poser un piège. Un raconte-moi ouvert le soir récolte, au fil des semaines, bien plus qu'aucun interrogatoire n'a jamais extrait."
+   },
+   "exercices": [
+    {
+     "id": "CFS.7.S4.E1",
+     "type": "qcm",
+     "question": "Exiger les mots de passe, les comptes et l'accès à tout, au nom de la transparence :",
+     "options": [
+      "c'est le prix normal d'un couple honnête",
+      "c'est la ligne rouge du niveau 6 : du contrôle, jamais de l'amour, quel que soit l'argument",
+      "c'est une preuve d'engagement"
+     ],
+     "bonneReponse": 1,
+     "feedback": "si tu n'as rien à cacher, montre est l'habillage le plus retors de la ligne : il transforme un droit fondamental, le quant-à-soi, en aveu. La transparence s'offre, elle ne s'extrait pas."
+    },
+    {
+     "id": "CFS.7.S4.E2",
+     "type": "association",
+     "consigne": "Face à un blanc, associe chaque réponse à sa nature.",
+     "gauche": [
+      "le blanc lui-même : un récit court, un détail manquant",
+      "le tri du niveau 6",
+      "la question ouverte",
+      "l'exigence de compte-rendu"
+     ],
+     "droite": [
+      "raconte, c'était comment ? : la rencontre",
+      "une page où le roman adore écrire",
+      "l'interrogatoire qui fabrique le silence",
+      "le fait d'un côté, l'histoire de l'autre"
+     ],
+     "paires": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     "feedback": "2 outils remplissent le blanc sans l'abîmer, le tri et la question ouverte. L'exigence, elle, remplit le blanc de silence pour les 10 prochaines fois."
+    },
+    {
+     "id": "CFS.7.S4.E3",
+     "type": "qcm",
+     "question": "«p» rentre d'un déjeuner avec un ami de longue date : c'était bien. Et pas grand-chose de plus. Le blanc te démange. La réponse du niveau, c'est :",
+     "options": [
+      "l'inventaire : qui était là, vous avez parlé de quoi, jusqu'à quelle heure exactement ?",
+      "trier, le fait : un déjeuner et un récit court ; le roman : tout le reste. Générosité, et si l'envie est vraie, 1 question ouverte : raconte, il devient quoi ?",
+      "bouder le blanc jusqu'à ce que ça finisse par sortir"
+     ],
+     "bonneReponse": 1,
+     "feedback": "un récit court est un fait minuscule, pas une preuve : certains déjeuners heureux tiennent en 3 mots. La question ouverte offre une porte ; l'inventaire installe un portique de sécurité."
+    },
+    {
+     "id": "CFS.7.S4.E4",
+     "type": "vrai_faux",
+     "affirmation": "La transparence s'offre, elle ne s'extrait pas : extraite, elle nourrit le contrôle au lieu de nourrir la confiance.",
+     "bonneReponse": true,
+     "feedback": "vrai. Et l'effet pervers suit toujours : sous surveillance, tout devient cachette, même l'innocent. Le contrôle fabrique le secret qu'il redoutait."
+    },
+    {
+     "id": "CFS.7.S4.E5",
+     "type": "remise_en_ordre",
+     "consigne": "Remets dans l'ordre la réponse complète à un blanc qui démange.",
+     "items": [
+      "écrire l'hypothèse la plus généreuse compatible avec les faits",
+      "remarquer le blanc et nommer la démangeaison, tiens, un blanc, et mon roman qui s'échauffe",
+      "choisir : laisser respirer, ou poser 1 question ouverte, jamais une exigence",
+      "trier : le fait d'un côté, le roman de l'autre"
+     ],
+     "ordreCorrect": [
+      1,
+      3,
+      0,
+      2
+     ],
+     "feedback": "le protocole du niveau 6, ajusté au terrain du niveau 7. Remarque la fin : 2 sorties honorables, et aucune ne s'appelle enquête."
+    }
+   ],
+   "memo": {
+    "id": "CFS.7.F4",
+    "texte": "la transparence s'offre, elle ne s'extrait pas : exiger de tout voir relève du contrôle, et le contrôle fabrique le secret qu'il prétendait empêcher. Face au blanc : le tri, la générosité, la question ouverte."
+   },
+   "action": {
+    "declencheur": "quand un blanc me démange aujourd'hui, un récit court, un détail manquant.",
+    "action": "je déroule le protocole, nommer, trier, écrire généreux, puis laisser respirer ou poser 1 question ouverte, jamais une exigence.",
+    "variante": "ce soir, offre 1 occasion au lieu d'un piège, un raconte-moi ouvert, et laisse venir ce qui vient.",
+    "varianteBis": "note le blanc du jour, et le roman que tu n'as pas écrit.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, on règle vos curseurs à 2, et tu apprends à annoncer ton jardin."
+  },
+  {
+   "numero": 5,
+   "titre": "les curseurs du couple",
+   "rappels": [
+    {
+     "id": "CFS.7.S5.R1",
+     "type": "qcm",
+     "question": "L'exigence de transparence totale, mots de passe et comptes rendus :",
+     "options": [
+      "est un curseur comme un autre",
+      "relève de la ligne rouge du contrôle, héritée du niveau 6",
+      "prouve un amour exigeant"
+     ],
+     "bonneReponse": 1,
+     "feedback": "ce qui s'offre ne s'extrait pas. Aujourd'hui, ce qui se règle vraiment à 2 : les curseurs légitimes.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "CFS.7.S5.R2",
+     "type": "vrai_faux",
+     "affirmation": "Les 3 tests du classement sont l'impact, le poids et la vitalité.",
+     "bonneReponse": true,
+     "feedback": "vrai. Si l'autre l'apprenait, ça changerait quoi ; est-ce que je maquille pour maintenir ; est-ce que ça me nourrit ou me ronge. Ils vont servir une dernière fois aujourd'hui.",
+     "contexte": "Retour à la session 2."
+    }
+   ],
+   "fiche": {
+    "titre": "vos réglages, à vous",
+    "resume": "Il n'existe **aucun standard universel** de transparence : chaque couple règle ses **curseurs**, les ex-partenaires, les soirées, l'argent personnel, les téléphones, les amitiés, et 2 couples heureux peuvent avoir des réglages opposés. Ce qui compte, ce n'est pas le réglage, c'est qu'il soit **choisi à 2** plutôt qu'imposé par l'un ou deviné par l'autre. D'où la **conversation des curseurs**, 10 minutes au calme, en 4 temps : chacun dit ce qui, pour lui, doit **toujours se dire** ; chacun nomme 1 **jardin** qui le ressource ; vous repérez 1 curseur où vous **différez** ; et vous en parlez sans verdict, en curieux. Dernier outil du niveau, le plus élégant : **annoncer son jardin**. Le jardin pris en douce devient un secret, gestion et maquillage compris ; le jardin nié devient une rancune ; le jardin **annoncé**, j'aimerais garder mes mercredis soir pour moi, ça me ressource et ça ne nous enlève rien, respire au grand jour. Un jardin déclaré n'est plus un **blanc** où le roman s'écrit : c'est un endroit connu de la carte, simplement pas visité à 2.",
+    "contenu": "3 finesses pour clore le niveau. D'abord, les curseurs **bougent** : une naissance, un déménagement, une épreuve les déplacent, et c'est normal. La conversation des curseurs n'est pas un contrat gravé, c'est un rendez-vous qui se reprend quand la vie change, la version complète et durable s'écrira d'ailleurs au niveau 10, dans votre charte. Ensuite, l'asymétrie des curseurs n'est pas une injustice : tu peux avoir un jardin large et «p» un jardin minuscule, ou l'inverse, tant que les 2 sont choisis et annoncés, rien ne cloche. Le problème n'est jamais la taille du jardin, c'est le maquillage qu'il exige ou la peur qu'il abrite. Enfin, si cette conversation fait remonter un non-dit plus lourd que prévu, un vrai caillou, pas des frais de retard, ne force pas le passage ce soir-là : le niveau 8 arrive exactement pour ça, avec la grammaire complète de la réparation. Nomme le caillou, promets-lui un rendez-vous, et arrive au niveau 8 avec.\n\nLa promesse du niveau 8 : Au niveau 8, tu consolides tout le chemin et tu apprends à réparer la confiance entamée : reconnaître sans se justifier, réparer sans se punir, reprendre sans faire semblant."
+   },
+   "exercices": [
+    {
+     "id": "CFS.7.S5.E1",
+     "type": "qcm_multi",
+     "question": "Coche ce qui compose la transparence juste, version complète.",
+     "options": [
+      "ce qui concerne le lien se dit, et jeune quand ça pèse",
+      "la transparence spontanée s'offre",
+      "le jardin s'annonce en clair au lieu de se prendre en douce",
+      "les aveux s'accueillent sans procès",
+      "tout se montre sur simple demande"
+     ],
+     "bonnesReponses": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "feedback": "4 pièces qui tiennent ensemble, et une intruse : le tout montrable sur demande, qui appartient à la ligne rouge, pas à la confiance."
+    },
+    {
+     "id": "CFS.7.S5.E2",
+     "type": "qcm",
+     "question": "Tu rêves de garder tes mercredis soir pour un cours de dessin, rien qu'à toi. Mais l'annoncer t'intimide un peu. Le geste du niveau, c'est :",
+     "options": [
+      "inventer des réunions tardives le mercredi, c'est plus simple",
+      "l'annoncer en clair : j'aimerais garder mes mercredis soir pour moi, un cours de dessin, ça me ressource et ça ne nous enlève rien",
+      "y renoncer en silence, et le regretter en silence aussi"
+     ],
+     "bonneReponse": 1,
+     "feedback": "pris en douce, ton jardin devient un secret avec réunions fictives à entretenir ; abandonné, il devient une rancune. Annoncé, il respire, et il ne laisse aucun blanc au roman d'en face."
+    },
+    {
+     "id": "CFS.7.S5.E3",
+     "type": "qcm",
+     "question": "Annoncer son jardin le protège parce que :",
+     "options": [
+      "ça oblige l'autre à l'accepter sans discuter",
+      "un jardin déclaré n'est plus un blanc où le roman s'écrit : c'est un endroit connu de la carte",
+      "ça évite d'avoir à le cultiver"
+     ],
+     "bonneReponse": 1,
+     "feedback": "le roman n'écrit que sur les blancs. Un mercredi annoncé est un fait paisible ; un mercredi mystérieux est une page offerte au doute."
+    },
+    {
+     "id": "CFS.7.S5.E4",
+     "type": "vrai_faux",
+     "affirmation": "Le contrôle fabrique le secret qu'il prétendait empêcher.",
+     "bonneReponse": true,
+     "feedback": "vrai. Sous surveillance, tout devient cachette, même l'innocent. La confiance obtient par l'accueil ce que le contrôle n'extraira jamais."
+    },
+    {
+     "id": "CFS.7.S5.E5",
+     "type": "auto_positionnement",
+     "kicker": "Verdict du fil rouge",
+     "question": "Verdict du fil rouge. Ton chantier de transparence pour la semaine, c'est :",
+     "options": [
+      "dire 1 non-dit jeune, en 4 phrases simples",
+      "annoncer 1 jardin en clair, au lieu de le prendre en douce",
+      "offrir 1 transparence spontanée par jour",
+      "accueillir sans procès la prochaine transparence de «p»"
+     ],
+     "feedbacksParOption": [
+      "le non-dit jeune : le plus courageux des 4, et le plus rentable : il coûte 1 conversation maintenant, au lieu du silence plus la conversation plus tard.",
+      "le jardin annoncé : l'élégance même : tu offres une carte à jour au lieu d'un blanc à romancer.",
+      "l'offert quotidien : le chantier qui nourrit le plus vite, 1 phrase par jour suffit.",
+      "l'accueil : le chantier invisible qui finance tous les autres : on obtient la transparence qu'on accueille."
+     ],
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "CFS.7.F5",
+    "texte": "annonce ton jardin au lieu de le prendre en douce : un jardin déclaré n'est plus un blanc où le roman s'écrit. Et réglez vos curseurs à 2 : il n'existe aucun standard universel, seulement des réglages choisis ensemble."
+   },
+   "action": {
+    "declencheur": "quand mon chantier de transparence rencontre son occasion cette semaine.",
+    "action": "je l'applique 1 fois, et je note en 1 phrase ce que ça a changé, chez moi, chez l'autre, ou entre nous.",
+    "variante": "proposez-vous la conversation des curseurs, 10 minutes au calme, avec les 4 temps de la fiche.",
+    "varianteBis": "garde ta phrase précieusement, elle ouvre le niveau 8.",
+    "varianteBisLabel": "Variante solo",
+    "saisie": {
+     "id": "CFS.7.S5.PRED",
+     "etiquette": "Ton pari pour le niveau 8",
+     "placeholder": "Ce qu'a changé mon chantier de transparence appliqué 1 fois (chez moi, chez l'autre, ou entre nous), noté en 1 phrase : appliqué et noté, appliqué et repéré après coup, ou pas d'occasion cette semaine"
+    }
+   }
+  }
+ ],
+ "quiz": {
+  "seuil": 7,
+  "questions": [
+   {
+    "id": "CFS.7.Q1",
+    "type": "qcm",
+    "question": "La transparence juste est :",
+    "options": [
+     "un volume : tout montrer",
+     "une qualité : ce qui concerne le lien se dit, le reste peut s'offrir ou respirer",
+     "une obligation de compte-rendu"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "CFS.7.Q2",
+    "type": "qcm",
+    "question": "Ce qui distingue un secret d'un jardin privé, c'est :",
+    "options": [
+     "le sujet : certains sujets sont toujours des secrets",
+     "l'impact sur l'autre et le poids à porter",
+     "la durée"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "CFS.7.Q3",
+    "type": "vrai_faux",
+    "affirmation": "La surprise en préparation est un secret qui ronge.",
+    "bonneReponse": false
+   },
+   {
+    "id": "CFS.7.Q4",
+    "type": "qcm",
+    "question": "Les 3 tests du classement, c'est :",
+    "options": [
+     "l'impact, le poids, la vitalité",
+     "l'âge, la taille, le prix",
+     "l'avis des amis, l'habitude, la morale"
+    ],
+    "bonneReponse": 0
+   },
+   {
+    "id": "CFS.7.Q5",
+    "type": "qcm",
+    "question": "Une amie te confie un moment très difficile et te demande la discrétion. Le soir, «p» sent ta préoccupation et pose la question. La réponse juste, c'est :",
+    "options": [
+     "tout raconter : dans un couple, on se dit tout",
+     "mentir : rien du tout, tout va bien",
+     "le coffre des tiers, en clair : une amie traverse un moment dur, je ne peux pas en dire plus, et ça ne concerne pas notre couple"
+    ],
+    "bonneReponse": 2
+   },
+   {
+    "id": "CFS.7.Q6",
+    "type": "qcm",
+    "question": "On obtient la transparence :",
+    "options": [
+     "qu'on exige avec assez de constance",
+     "qu'on accueille : chaque aveu bien reçu finance les suivants",
+     "qu'on surveille"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "CFS.7.Q7",
+    "type": "vrai_faux",
+    "affirmation": "Exiger les mots de passe et l'accès à tout par principe relève de la ligne rouge du contrôle.",
+    "bonneReponse": true
+   },
+   {
+    "id": "CFS.7.Q8",
+    "type": "qcm",
+    "question": "Un non-dit qui commence à peser :",
+    "options": [
+     "attend le moment parfait",
+     "se dit jeune : il vieillit toujours mal",
+     "se compense par des cadeaux"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "CFS.7.Q9",
+    "type": "qcm",
+    "question": "La vérification, face à un doute :",
+    "options": [
+     "éteint le doute quand elle est complète",
+     "apaise brièvement et muscle le doute : le seuil d'alarme baisse",
+     "n'a aucun effet"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "CFS.7.Q10",
+    "type": "vrai_faux",
+    "affirmation": "La réciprocité de la vulnérabilité se déclenche, elle ne se réclame pas.",
+    "bonneReponse": true
+   }
+  ],
+  "messageValidation": "bravo, niveau 7 validé : te voilà ⟨jardinière|jardinier⟩ d'une confiance qui respire. Tu tiens la carte fine du terrain, ce qui se dit, ce qui s'offre, ce qui respire, les 3 tests pour classer, l'accueil qui finance l'honnêteté, la ligne qui ne se franchit pas, et l'art d'annoncer un jardin au lieu d'offrir un blanc au roman. Ton chantier de transparence est lancé, et vos curseurs n'attendent que 10 minutes au calme. Au niveau 8, tu consolides tout le chemin et tu apprends à réparer la confiance entamée : reconnaître sans se justifier, réparer sans se punir, reprendre sans faire semblant.",
+  "messageEchec": "pas encore 7 sur 10, et c'est un niveau plus subtil qu'il n'en a l'air : il démonte un dilemme que tout le monde porte depuis longtemps. Relis la fiche de la session 2 pour les 3 tests et celle de la session 3 pour l'accueil, puis reviens quand tu te sens ⟨prête|prêt⟩. Ton jardin, lui, ne bouge pas : il t'attend, et il a le droit d'exister."
+ },
+ "sources": [
+  "Sissela Bok, Secrets : la distinction ethique entre le secret et la vie privee, et le poids que le secret fait porter a qui le garde.",
+  "Anita Vangelisti, les travaux sur les secrets dans les familles et les couples : ce qui separe les secrets qui pesent sur la relation des sujets simplement prives.",
+  "Esther Perel, Mating in Captivity : l'espace personnel et la part de mystere comme oxygene du lien, contre la fusion qui etouffe ce qu'elle voulait proteger.",
+  "John Gottman, What Makes Love Last : la confiance nourrie par la transparence offerte au quotidien, et abimee par la surveillance."
+ ],
+ "special": null
+}
