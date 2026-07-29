@@ -1,0 +1,834 @@
+{
+ "id": "CFS.10",
+ "dimension": "confiance",
+ "niveau": 10,
+ "titre": "une équipe qui se soutient",
+ "phase": "pratiquer",
+ "sessions": [
+  {
+   "numero": 1,
+   "titre": "le sommet, et la vue",
+   "rappelsTitre": "Depuis le niveau 9, en douceur",
+   "rappels": [
+    {
+     "id": "CFS.10.S1.R1",
+     "type": "qcm",
+     "question": "La victoire redéfinie, c'est...",
+     "options": [
+      "l'issue du couple, quelle qu'elle soit",
+      "ta clarté, ta dignité, et ta capacité à faire confiance, réparée",
+      "l'absence définitive de vagues"
+     ],
+     "bonneReponse": 1,
+     "feedback": "une victoire qui ne dépend d'aucune issue. Elle éclaire aussi ce niveau : la clôture célèbre l'appris, jamais un score.",
+     "contexte": "Niveau 9."
+    },
+    {
+     "id": "CFS.10.S1.R2",
+     "type": "qcm",
+     "question": "Les issues dignes du chemin sont...",
+     "options": [
+      "reconstruire à 2, se séparer en réparant, habiter l'indécision un temps",
+      "gagner, perdre, rejouer",
+      "une seule : rester ensemble"
+     ],
+     "bonneReponse": 0,
+     "feedback": "les 3 traversent, chacune à sa façon. Et ce niveau 10 accueille les 3 : on peut sceller une dimension avec un chemin encore en cours.",
+     "contexte": "Niveau 9."
+    },
+    {
+     "id": "CFS.10.S1.R3",
+     "type": "vrai_faux",
+     "affirmation": "La transparence d'après une trahison s'extrait, comme un droit définitif.",
+     "bonneReponse": false,
+     "feedback": "faux. Elle s'offre, temporaire et négociée. Retiens le verbe : dans cette dimension, tout ce qui compte s'offre, rien ne s'extrait.",
+     "contexte": "Niveau 9."
+    },
+    {
+     "id": "CFS.10.S1.P1",
+     "type": "auto_positionnement",
+     "kicker": "Vérification de ta prédiction",
+     "rappelStockage": {
+      "exerciceId": "CFS.9.S5.PRED",
+      "etiquette": "Ton geste de soin du niveau 9",
+      "repli": "Si la donnée manque, aucune importance : ce composant vérifie d'habitude le geste de soin posé au niveau 9. Reprends simplement là où tu es, ce jour de fête est le tien, entièrement."
+     },
+     "question": "Ton pari du niveau 9 était un geste de soin, 1 seul, à ton rythme. Où en es-tu ?",
+     "options": [
+      "Fait et noté",
+      "Fait, repéré après coup",
+      "Pas encore"
+     ],
+     "feedbacksParOption": [
+      "magnifique. Ta phrase raconte un soin donné au bon endroit, garde-la précieusement.",
+      "pleinement valable. Le soin compte, la conscience suit toujours son propre tempo.",
+      "et c'est une phrase complète, comme promis. Rien à rattraper, rien à justifier. Le geste t'attendra, et ce niveau de fête est aussi le tien, entièrement."
+     ],
+     "stocke": true
+    }
+   ],
+   "fiche": {
+    "titre": "la clôture est un chantier",
+    "resume": "Voici la vérité du dernier niveau : une dimension ne se termine pas quand on a tout appris, elle se termine quand on a tout **rangé** là où la vraie vie pourra le retrouver. La clôture est un **acte de construction**, pas une formalité. Le programme de la semaine tient en 4 gestes : la **moisson**, demain, transformer 10 niveaux en outils actifs ; les **pactes de soutien**, en session 3, votre artefact principal ; la **page de charte**, en session 4, la maison des pactes ; le **sceau**, en session 5, avec la prédiction à 1 an. Et le fil qui relie tout : le passage de 2 personnes qui s'aiment à 1 **équipe qui se soutient**. La différence tient en 1 phrase : 2 personnes de bonne volonté improvisent à chaque coup dur ; une équipe a des procédures, des mots à elle, un rituel, et une page où tout se retrouve. Un mot d'accueil, enfin, pour qui traverse encore : si le chemin du niveau 9 continue chez toi, ce niveau reste le tien. **Célébrer l'appris n'exige pas que le vécu soit fini**, et rien ici ne te pressera.",
+    "contenu": "Promesse tenue : le niveau 9 se terminait sur ces mots, « Au niveau 10, tu boucles la dimension en équipe : la moisson de tout votre chemin, vos pactes de soutien, votre page de charte, et le sceau de la confiance posé pour la suite. » Nous y sommes, et c'est un jour de fête.\n\nPourquoi célébrer, au lieu de simplement passer à la suite ? Parce que la mémoire garde ce qui se fête : un acquis célébré devient un repère, un acquis enjambé redevient une page lue. C'est aussi pour cela que ce niveau réactive un très vieux souvenir : en ouvrant la dimension, à la toute première session, tu avais posé 1 mot, en photo d'entrée, sur ta confiance dans votre couple. Retrouve-le si tu peux, dans tes notes ou dans ta mémoire : la moisson de demain te dira le chemin parcouru depuis ce mot. Et si le mot s'est perdu, aucune importance : poses-en 1 nouveau ce soir, à jour, il servira de point de comparaison à la prochaine relecture de votre page. Dernière précision sur l'esprit du niveau : il se vit idéalement à 2, et il existe entièrement en solo. Une moisson se fait très bien seule, des pactes peuvent devenir des engagements personnels, et une page peut s'écrire en attendant d'être partagée. Le programme a toujours honoré les 2 chemins : il finira de même."
+   },
+   "exercices": [
+    {
+     "id": "CFS.10.S1.E1",
+     "type": "qcm",
+     "question": "Ce soir, vous décidez de marquer le coup pour la fin de la dimension, et la question fuse : alors, ça a servi à quoi, tout ça ? Le geste du niveau, c'est...",
+     "options": [
+      "minimiser : oh, des trucs de bon sens, rien de nouveau",
+      "offrir 1 acquis concret chacun ce soir, et garder la vraie moisson pour demain, à tête reposée",
+      "réciter les 10 niveaux dans l'ordre, pour prouver"
+     ],
+     "bonneReponse": 1,
+     "feedback": "la modestie qui minimise vole la fête, et la récitation transforme le dîner en examen. 1 acquis concret chacun, c'est la juste dose : la preuve par l'exemple, et l'appétit pour demain."
+    },
+    {
+     "id": "CFS.10.S1.E2",
+     "type": "vrai_faux",
+     "affirmation": "La clôture d'une dimension est une formalité : tout est déjà appris.",
+     "bonneReponse": false,
+     "feedback": "faux. Appris n'est pas rangé. La clôture construit l'endroit où la vraie vie retrouvera les outils : la moisson, les pactes, la page. C'est le dernier chantier, et il change tout ce qui suit."
+    },
+    {
+     "id": "CFS.10.S1.E3",
+     "type": "qcm",
+     "question": "Le passage que vise ce niveau, c'est...",
+     "options": [
+      "de 2 personnes qui s'aiment à 1 équipe qui se soutient",
+      "de l'amour à l'administration",
+      "du couple au programme suivant, au plus vite"
+     ],
+     "bonneReponse": 0,
+     "feedback": "une équipe a des procédures, des mots à elle, un rituel, une page. L'amour reste le moteur ; l'équipe est ce qui le protège les mauvais jours."
+    },
+    {
+     "id": "CFS.10.S1.E4",
+     "type": "remise_en_ordre",
+     "consigne": "Remets dans l'ordre le programme de la semaine.",
+     "items": [
+      "la page de charte : la maison des pactes",
+      "la moisson : 10 niveaux transformés en outils actifs",
+      "le sceau : la prédiction à 1 an, et la fête",
+      "les pactes de soutien : l'artefact principal"
+     ],
+     "ordreCorrect": [
+      1,
+      3,
+      0,
+      2
+     ],
+     "feedback": "chaque geste prépare le suivant : on ne signe pas de pactes sans moisson, on ne range pas de pactes sans page, on ne scelle pas une page vide. 4 gestes, 4 jours, 1 équipe."
+    },
+    {
+     "id": "CFS.10.S1.E5",
+     "type": "auto_positionnement",
+     "question": "Photo 1 du fil rouge. Votre état d'équipe aujourd'hui, en toute honnêteté...",
+     "options": [
+      "on se soutient déjà comme une équipe : les réflexes sont là",
+      "on a les outils, le réflexe vient : l'équipe se construit",
+      "on est 2 personnes de bonne volonté, l'équipe se cherche encore",
+      "je fais ce chemin surtout pour moi, en solo ou en avance sur l'autre"
+     ],
+     "feedbacksParOption": [
+      "l'équipe est là : la moisson et les pactes vont donner des mots à ce qui existe déjà, et c'est précieux.",
+      "le réflexe vient : exactement l'endroit où les pactes servent le plus, ils transforment l'outil en habitude.",
+      "l'équipe se cherche : les pactes sont faits pour vous, ils donnent un terrain d'entente concret, petit et signable.",
+      "en solo : chemin pleinement honoré ici. Moisson, pactes personnels, page en attente de partage : tout existe en version solo."
+     ],
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "CFS.10.F1",
+    "texte": "une dimension ne se termine pas quand on a tout appris, mais quand on a tout rangé là où la vraie vie le retrouvera. La clôture est un chantier : la moisson, les pactes, la page, le sceau, et au bout, une équipe."
+   },
+   "action": {
+    "declencheur": "ce soir, au moment le plus simple de la soirée.",
+    "action": "je partage 1 acquis concret de la dimension, avec un exemple vécu, et j'écoute celui d'en face s'il vient.",
+    "variante": "retrouvez chacun votre mot de la photo d'entrée si vous l'avez, sinon posez-en 1 nouveau chacun, à jour.",
+    "varianteBis": "retrouve ou repose ton mot, et note-le à côté de ta phrase du geste de soin.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, la moisson : 10 niveaux, 7 briques, et ce qui a vraiment bougé."
+  },
+  {
+   "numero": 2,
+   "titre": "la moisson",
+   "rappels": [
+    {
+     "id": "CFS.10.S2.R1",
+     "type": "qcm",
+     "question": "La clôture d'une dimension consiste à...",
+     "options": [
+      "tout ranger là où la vraie vie pourra le retrouver",
+      "tout relire une dernière fois avant d'oublier",
+      "passer au niveau suivant sans se retourner"
+     ],
+     "bonneReponse": 0,
+     "feedback": "un acte de construction. Et le rangement commence aujourd'hui, par l'inventaire : la moisson.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "CFS.10.S2.R2",
+     "type": "vrai_faux",
+     "affirmation": "Le niveau 10 exige que toutes les traversées soient terminées pour être commencé.",
+     "bonneReponse": false,
+     "feedback": "faux. Célébrer l'appris n'exige pas que le vécu soit fini. Ce niveau accueille les chemins en cours, du premier au dernier composant."
+    }
+   ],
+   "fiche": {
+    "titre": "récolter des outils, pas des souvenirs",
+    "resume": "La moisson a une règle d'or : on ne récolte pas des souvenirs, on récolte des **outils actifs**. La question n'est jamais qu'ai-je appris, elle est **qu'est-ce qui me sert encore**. Le geste : reprendre les 10 niveaux, et pour chacun, écrire **1 ligne d'outil**, au présent. Le mur des 7 briques et le réflexe de précision. Les micro-moments, et les 3 réponses aux perches. Promettre petit, renégocier avant, annoncer plutôt qu'espérer. La porte qui s'ouvre de l'intérieur, barreau par barreau. La question d'aiguillage, réconfort, idées, présence. Le tri du su et des scénarios, la boucle désamorcée. Les 3 tests du dit, impact, poids, vitalité. La grammaire des accrocs, fait, impact, responsabilité. Les repères de l'infranchissable, à leur place, prêts sans être invités. Puis 2 gestes de mémoire promis depuis le début : la **re-photo des briques**, refais la photo du niveau 1, quelle brique est la plus solide aujourd'hui, laquelle reste sensible, et compare, en **hypothèse jamais en verdict** : une brique qui a bougé raconte un chemin, une brique qui n'a pas bougé raconte une information. Et le **moment témoin**, salue-le : ce petit rendez-vous ordinaire repéré au niveau 2 a servi de thermomètre à toute la dimension, il reste en service, il est désormais à vous.",
+    "contenu": "Un mot sur la brique sensible qui n'a pas bougé, car c'est le résultat le plus mal aimé et l'un des plus précieux : certaines briques se **renforcent**, d'autres s'**apprivoisent**. S'apprivoiser veut dire : je sais la nommer, je connais son terrain, je vois venir ses alarmes, je la protège mieux, et je la répare plus vite quand elle bouge. C'est une maîtrise complète, même si la sensibilité demeure, et savoir laquelle de tes briques se renforce et laquelle s'apprivoise est exactement la lucidité que le niveau 1 promettait. Ensuite, la moisson asymétrique : si l'autre n'a pas suivi le programme, la moisson se partage en **récits**, jamais en jargon. On ne dit pas la brique du coffre-fort ni le numéro d'un niveau, on raconte : j'ai appris à te demander si tu veux du réconfort, des idées ou juste ma présence, et ça a changé nos mauvais soirs. 1 outil, l'histoire vraie qui va avec, les mots de tous les jours. Enfin, souviens-toi de la toute première contre-intuitive de la dimension : je ne lui fais pas confiance est presque toujours une phrase fausse à 6 briques sur 7. Si ta moisson ne devait garder qu'une chose, garde celle-là : la précision qui remplace l'accusation par un chantier."
+   },
+   "exercices": [
+    {
+     "id": "CFS.10.S2.E1",
+     "type": "qcm",
+     "question": "La moisson récolte...",
+     "options": [
+      "des souvenirs, pour l'album",
+      "des outils actifs : ce qui sert encore, écrit au présent",
+      "des scores, pour comparer"
+     ],
+     "bonneReponse": 1,
+     "feedback": "la question n'est pas qu'ai-je appris, mais qu'est-ce qui me sert encore. 1 ligne par niveau, au présent, et l'inventaire devient une boîte à outils."
+    },
+    {
+     "id": "CFS.10.S2.E2",
+     "type": "qcm",
+     "question": "En refaisant la photo des 7 briques, tu découvres que ta brique sensible n'a presque pas bougé, malgré les 10 niveaux. La lecture juste, c'est...",
+     "options": [
+      "la dimension a échoué sur l'essentiel",
+      "une information, pas un échec : cette brique s'apprivoise plus qu'elle ne se renforce, et je sais désormais la nommer, la protéger, la réparer plus vite",
+      "il faut recommencer les 10 niveaux immédiatement"
+     ],
+     "bonneReponse": 1,
+     "feedback": "certaines briques se renforcent, d'autres s'apprivoisent, et l'apprivoisement est une maîtrise complète : voir venir, protéger, réparer vite. Savoir laquelle est laquelle, c'était la promesse du niveau 1, tenue."
+    },
+    {
+     "id": "CFS.10.S2.E3",
+     "type": "association",
+     "consigne": "Associe chaque outil moissonné à son niveau d'origine.",
+     "gauche": [
+      "la question d'aiguillage : réconfort, idées, ou présence",
+      "le su séparé des scénarios ajoutés",
+      "promettre petit, renégocier avant l'échéance",
+      "le fait, l'impact, la responsabilité, sans mais"
+     ],
+     "droite": [
+      "la parole fiable (niveau 3)",
+      "la réparation (niveau 8)",
+      "le soutien juste (niveau 5)",
+      "l'alarme et les vagues (niveaux 6 et 9)"
+     ],
+     "paires": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "feedback": "4 outils, 4 étages du mur. Remarque le 2e : un même outil a servi 2 niveaux très différents, c'est la marque des outils qui resteront."
+    },
+    {
+     "id": "CFS.10.S2.E4",
+     "type": "vrai_faux",
+     "affirmation": "Le moment témoin a fini son service avec la dimension.",
+     "bonneReponse": false,
+     "feedback": "faux. Il reste en service, et il change de propriétaire : ce n'est plus un exercice du programme, c'est votre thermomètre à vous. Salue-le, et garde-le."
+    },
+    {
+     "id": "CFS.10.S2.E5",
+     "type": "tri",
+     "consigne": "Classe chaque élément : à garder en réflexe, ou à laisser au musée de la dimension ?",
+     "categories": [
+      "À garder en réflexe",
+      "Au musée de la dimension"
+     ],
+     "items": [
+      {
+       "texte": "la question d'aiguillage avant d'aider",
+       "categorie": 0
+      },
+      {
+       "texte": "la vérification qui soulage 5 minutes",
+       "categorie": 1
+      },
+      {
+       "texte": "le tri du su et des scénarios ajoutés",
+       "categorie": 0
+      },
+      {
+       "texte": "le oui réflexe qui promet trop",
+       "categorie": 1
+      },
+      {
+       "texte": "le rituel de reprise après réparation",
+       "categorie": 0
+      },
+      {
+       "texte": "le pardon si tu l'as mal pris",
+       "categorie": 1
+      }
+     ],
+     "feedback": "la moisson a 2 faces : ce qu'on emporte, et ce qu'on laisse derrière en connaissance de cause. Les 3 pièces de musée restent visibles : on s'en souvient pour les reconnaître, plus jamais pour s'en servir."
+    }
+   ],
+   "memo": {
+    "id": "CFS.10.F2",
+    "texte": "la moisson récolte des outils actifs, pas des souvenirs : 1 ligne par niveau, au présent. Et la brique qui n'a pas bougé n'est pas un échec : certaines briques se renforcent, d'autres s'apprivoisent, savoir laquelle est laquelle est la maîtrise."
+   },
+   "action": {
+    "declencheur": "aujourd'hui, dans un moment calme, avec de quoi noter.",
+    "action": "j'écris ma moisson, 1 ligne d'outil par niveau, au présent, puis je refais la photo des briques : la plus solide, la sensible, et ce que la comparaison raconte.",
+    "variante": "partagez vos moissons en récits, 1 outil et son histoire vraie chacun, dans les mots de tous les jours.",
+    "varianteBis": "ta moisson complète t'appartient. Ajoute 1 ligne sur le moment témoin : ce qu'il t'a appris de vous.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, l'artefact principal de la dimension : vos pactes de soutien."
+  },
+  {
+   "numero": 3,
+   "titre": "les pactes de soutien",
+   "rappels": [
+    {
+     "id": "CFS.10.S3.R1",
+     "type": "qcm",
+     "question": "La moisson récolte...",
+     "options": [
+      "des outils actifs, écrits au présent",
+      "des souvenirs classés par date",
+      "des comptes à solder"
+     ],
+     "bonneReponse": 0,
+     "feedback": "et aujourd'hui, les meilleurs de ces outils changent de statut : ils deviennent des pactes.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "CFS.10.S3.R2",
+     "type": "vrai_faux",
+     "affirmation": "La brique sensible qui n'a pas bougé signe l'échec de la dimension.",
+     "bonneReponse": false,
+     "feedback": "faux. Elle s'apprivoise : nommer, protéger, réparer vite. Et tu vas voir qu'elle guide très bien le choix du premier pacte."
+    }
+   ],
+   "fiche": {
+    "titre": "la procédure de rattrapage",
+    "resume": "Un **pacte de soutien**, c'est 1 phrase **courte**, **actionnable**, **co-signée** et **datée**, qui engage l'équipe sur un mécanisme précis de la dimension. Et sa nature est contre-intuitive : un pacte n'est pas une promesse de perfection, c'est une **procédure de rattrapage**. Il ne dit pas nous ne raterons plus, il dit **voici comment nous nous rattraperons**. La bibliothèque de la dimension propose 6 candidats. Le pacte de l'**aiguillage** : on demande avant d'aider, réconfort, idées, ou présence. Le pacte du **coffre et de la caisse** : ce qui se confie reste, et ce qui est réparé ne ressort jamais. Le pacte de la **parole** : on promet petit, on renégocie avant l'échéance, on annonce plutôt que d'espérer. Le pacte de la **vague** : quand ça monte, on nomme, on ancre, on trie, on demande en clair. Le pacte de la **réparation** : l'accroc se répare en 3 temps, à la taille de l'impact, puis sort de la caisse. Le pacte du **jardin** : chacun son jardin annoncé, et ce qui concerne le lien se dit. La méthode : parcourir à 2, en choisir **3 à 5, jamais plus**, les réécrire **à vos mots**, et les dater. Le conseil d'orfèvre : que le premier pacte serve ta **brique sensible**, sur son terrain connu, c'est là qu'un rattrapage organisé change le plus de choses.",
+    "contenu": "Pourquoi jamais plus de 5 ? Parce qu'un pacte vit s'il est **rappelable de mémoire** au moment où on en a besoin : 4 phrases se retrouvent dans une soirée difficile, 10 phrases dorment dans un tiroir. La sélection est le vrai travail, et renoncer à un bon pacte pour en garder un meilleur est un geste d'équipe, pas une perte. Ensuite, la formulation qui marche : **positive** (on demande avant d'aider, plutôt que on n'impose plus jamais rien), **observable** (un geste qu'on peut voir ou entendre), et **petite** (un pacte trop ambitieux est un futur reproche). Un pacte peut aussi être **asymétrique**, et c'est légitime : de ton côté, demander avant d'aider ; du côté d'en face, dire son aiguillage sans attendre la question. Les 2 moitiés se signent ensemble, chacune tient la sienne. Enfin, la version solo, entière : si le chemin se fait sans l'autre, les pactes deviennent des **engagements personnels**, courts, actionnables, datés, signés de toi. Un engagement personnel tenu 3 semaines pèse plus lourd qu'un grand serment, et il sera prêt à devenir un pacte à 2 le jour venu."
+   },
+   "exercices": [
+    {
+     "id": "CFS.10.S3.E1",
+     "type": "remise_en_ordre",
+     "consigne": "Remets dans l'ordre la méthode des pactes.",
+     "items": [
+      "les réécrire à vos mots, courts, positifs, observables",
+      "parcourir la bibliothèque à 2, sans rien exclure d'avance",
+      "les dater, et poser la date de la première relecture",
+      "en choisir 3 à 5, jamais plus"
+     ],
+     "ordreCorrect": [
+      1,
+      3,
+      0,
+      2
+     ],
+     "feedback": "la sélection avant la rédaction, toujours : on écrit bien ce qu'on a vraiment choisi. Et la date de relecture, posée dès la signature, est ce qui gardera les pactes vivants."
+    },
+    {
+     "id": "CFS.10.S3.E2",
+     "type": "qcm",
+     "question": "Un pacte de soutien, c'est...",
+     "options": [
+      "une promesse de perfection : nous ne raterons plus",
+      "une procédure de rattrapage co-signée : voici comment nous nous rattraperons",
+      "un règlement intérieur détaillé"
+     ],
+     "bonneReponse": 1,
+     "feedback": "c'est ce qui le rend tenable : il n'exige pas des personnes parfaites, il organise des rattrapages fiables. Toute la dimension tient dans ce déplacement."
+    },
+    {
+     "id": "CFS.10.S3.E3",
+     "type": "auto_positionnement",
+     "question": "Devant la bibliothèque, 2 envies tirent : «p» propose le pacte de l'aiguillage, toi celui du coffre et de la caisse. Attention : 2 réponses sont pleinement valables ici, 1 seule est à éviter.",
+     "options": [
+      "Commencer par le pacte proposé en face, le tien viendra en 2e position",
+      "Adopter les 2 : à 2 pactes, vous êtes encore loin du plafond de 5",
+      "Fusionner les 2 en 1 phrase-monstre qui dit tout et ne se retient pas"
+     ],
+     "feedbackCommun": "les 2 valables honorent la même idée, chaque envie mérite sa phrase entière, dans l'ordre ou côte à côte. À éviter : la phrase-monstre, qui fabrique un pacte irrattrapable de mémoire, donc mort à la première soirée difficile.",
+     "stocke": true
+    },
+    {
+     "id": "CFS.10.S3.E4",
+     "type": "vrai_faux",
+     "affirmation": "10 pactes protègent mieux que 4.",
+     "bonneReponse": false,
+     "feedback": "faux. 4 pactes rappelables de mémoire battent 10 pactes endormis dans un tiroir. La sélection est le vrai travail, et renoncer à un bon pacte pour un meilleur est un geste d'équipe."
+    },
+    {
+     "id": "CFS.10.S3.E5",
+     "type": "auto_positionnement",
+     "question": "Photo 2 du fil rouge. Le pacte que tu proposerais en premier...",
+     "options": [
+      "l'aiguillage : on demande avant d'aider",
+      "le coffre et la caisse : ce qui se confie reste, ce qui est réparé ne ressort pas",
+      "la parole : promettre petit, renégocier avant, annoncer",
+      "la vague et la réparation : nommer, ancrer, trier, puis réparer en 3 temps"
+     ],
+     "feedbacksParOption": [
+      "l'aiguillage : le pacte des mauvais soirs, celui qui change le plus vite le quotidien.",
+      "le coffre et la caisse : le pacte de la sécurité profonde, souvent celui des briques sensibles.",
+      "la parole : le pacte des fondations, discret et structurel à la fois.",
+      "la vague et la réparation : le pacte des tempêtes, celui qu'on est le plus heureux d'avoir signé à froid."
+     ],
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "CFS.10.F3",
+    "texte": "un pacte de soutien : 1 phrase courte, actionnable, co-signée, datée. Jamais une promesse de perfection, toujours une procédure de rattrapage : voici comment nous nous rattraperons. 3 à 5, à vos mots, et le premier au service de ta brique sensible."
+   },
+   "action": {
+    "declencheur": "ce soir, ou au prochain moment calme à 2.",
+    "action": "nous parcourons la bibliothèque, nous choisissons nos 3 à 5 pactes, et nous les réécrivons à nos mots, datés.",
+    "variante": "si 1 seul pacte se signe ce soir, c'est déjà une équipe : commencez par celui de la brique sensible.",
+    "varianteBis": "écris tes 3 engagements personnels, courts et datés, signés de toi. Ils seront prêts à grandir.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, la maison des pactes : votre page de la charte."
+  },
+  {
+   "numero": 4,
+   "titre": "la page de la charte",
+   "rappels": [
+    {
+     "id": "CFS.10.S4.R1",
+     "type": "qcm",
+     "question": "Un pacte de soutien est...",
+     "options": [
+      "une procédure de rattrapage, courte, co-signée et datée",
+      "une promesse de perfection",
+      "un règlement de comptes"
+     ],
+     "bonneReponse": 0,
+     "feedback": "voici comment nous nous rattraperons. Aujourd'hui, on construit la maison où ces phrases vont vivre.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "CFS.10.S4.R2",
+     "type": "vrai_faux",
+     "affirmation": "Plus on signe de pactes, mieux l'équipe est protégée.",
+     "bonneReponse": false,
+     "feedback": "faux. 3 à 5 pactes rappelables de mémoire battent 10 pactes endormis. La sélection est le vrai travail d'équipe."
+    }
+   ],
+   "fiche": {
+    "titre": "un document vivant",
+    "resume": "Vos pactes méritent une maison : la **page Confiance et soutien** de votre charte de couple. Elle tient en **4 blocs**. Bloc 1, **vos pactes** : les 3 à 5 phrases co-signées d'hier, datées. Bloc 2, **vos curseurs durables** : la version stable de la conversation de transparence du niveau 7, ce qu'on partage spontanément, ce qui vit en jardin annoncé, avec vos asymétries assumées. Bloc 3, **votre rituel de reprise** : le geste ou la phrase du niveau 8, écrit noir sur blanc pour les jours où la mémoire flanche. Bloc 4, le plus important et le plus oublié : la **clause de révision**, la date de la première relecture, dans 3 mois environ, notée quelque part qui sonne. Car voici la contre-intuitive du jour : une charte qui ne prévoit pas sa propre révision est un **piège**, le document vivant vaut par sa **date de relecture** plus que par son contenu. Ajoute 2 règles de vie. La page habite un endroit qui se **retrouve en 10 secondes**, pas au fond d'un tiroir numérique. Et la page décrit votre couple **observé**, jamais un couple idéal décrété : chaque ligne est une hypothèse en service, révisable sur faits, dans les 2 sens.",
+    "contenu": "Que faire, à la relecture, d'un pacte qui n'a pas été tenu ? D'abord ce qu'on n'en fait pas : ni honte, ni procès, ni abandon de la page entière. Un pacte non tenu est une donnée d'ingénierie : trop grand, il se retaille plus petit ; mal formulé, il se réécrit en geste observable ; devenu inutile, il se remplace par un pacte qui sert. C'est exactement à cela que sert la relecture, et un pacte retaillé 2 fois avant de tenir vaut autant qu'un pacte parfait du premier coup. Ensuite, la règle d'usage la plus importante de la page : elle ne se **brandit jamais en dispute**. Relis la page, lancé au milieu d'un conflit, transforme un outil d'équipe en pièce d'accusation, et la page morte suit de peu. La page se relit à froid, aux dates choisies, ou sur invitation douce, jamais comme un arbitre de match. Un mot sérieux pour finir, dans la droite ligne de toute la dimension : si une page, des pactes ou un document deviennent des instruments de contrôle, un moyen de tenir quelqu'un en faute permanente ou dans la peur de mal faire, ce n'est plus une charte, c'est un autre registre. Le 3919, anonyme et gratuit, 24 heures sur 24, existe pour en parler, et le 17 en cas d'urgence. Une charte d'équipe augmente la liberté des 2 : c'est même à cela qu'on la reconnaît."
+   },
+   "exercices": [
+    {
+     "id": "CFS.10.S4.E1",
+     "type": "vrai_faux",
+     "affirmation": "Une charte de couple est un document vivant, écrit à 2, qui se relit à date : cette page en est le chapitre confiance.",
+     "bonneReponse": true,
+     "feedback": "vrai. L'essentiel du pont tient là. Si la charte existe déjà chez vous, cette page s'y glisse ; sinon, elle peut en devenir la première pierre, et le reste viendra.",
+     "contexte": "Pont avec Communication et écoute, niveau 10 (aucun prérequis)."
+    },
+    {
+     "id": "CFS.10.S4.E2",
+     "type": "association",
+     "consigne": "Associe chaque bloc de la page à son contenu.",
+     "gauche": [
+      "les pactes",
+      "les curseurs durables",
+      "le rituel de reprise",
+      "la clause de révision"
+     ],
+     "droite": [
+      "le geste ou la phrase qui dit : on rentre à la maison",
+      "3 à 5 phrases co-signées et datées",
+      "la date qui garde la page vivante",
+      "la version stable de la conversation de transparence, asymétries assumées"
+     ],
+     "paires": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     "feedback": "4 blocs, 2 co-créations réactivées, 1 date. La page tient sur 1 feuille, et c'est voulu : une équipe retrouve sa page en 10 secondes."
+    },
+    {
+     "id": "CFS.10.S4.E3",
+     "type": "qcm",
+     "question": "La page prend forme, et une envie monte : la graver définitive. Comme ça, c'est réglé une fois pour toutes. Le geste du niveau, c'est...",
+     "options": [
+      "graver : un bon document ne bouge plus",
+      "poser la date de la première relecture, dans 3 mois environ, notée quelque part qui sonne",
+      "ne rien écrire du tout, puisque tout finira par changer"
+     ],
+     "bonneReponse": 1,
+     "feedback": "le définitif est un piège en habits de solidité : la vie bouge, et une page qui ne peut pas bouger avec elle finit fausse, puis morte. La date de relecture est ce qui rend la page indestructible : elle sait changer."
+    },
+    {
+     "id": "CFS.10.S4.E4",
+     "type": "qcm",
+     "question": "La page décrit...",
+     "options": [
+      "le couple idéal vers lequel il faut tendre",
+      "votre couple observé : chaque ligne est une hypothèse en service, révisable sur faits",
+      "les torts respectifs, pour mémoire"
+     ],
+     "bonneReponse": 1,
+     "feedback": "l'hypothèse jusque dans la charte : c'est la signature de toute la dimension. Un idéal décrété fabrique des fautes ; un observé révisable fabrique des chantiers."
+    },
+    {
+     "id": "CFS.10.S4.E5",
+     "type": "tri",
+     "consigne": "Classe chaque élément : sur la page, ou pas sur la page ?",
+     "categories": [
+      "Sur la page",
+      "Pas sur la page"
+     ],
+     "items": [
+      {
+       "texte": "nos 3 à 5 pactes, datés",
+       "categorie": 0
+      },
+      {
+       "texte": "nos curseurs durables de transparence",
+       "categorie": 0
+      },
+      {
+       "texte": "le registre des accrocs passés",
+       "categorie": 1
+      },
+      {
+       "texte": "notre rituel de reprise",
+       "categorie": 0
+      },
+      {
+       "texte": "la liste des torts de chacun",
+       "categorie": 1
+      },
+      {
+       "texte": "la date de la première relecture",
+       "categorie": 0
+      }
+     ],
+     "feedback": "les 2 exclus sont de la comptabilité, et la caisse est fermée jusque dans la charte. La page organise l'avenir de l'équipe, elle n'archive jamais son passif."
+    }
+   ],
+   "memo": {
+    "id": "CFS.10.F4",
+    "texte": "la page de la charte : vos pactes, vos curseurs, votre rituel de reprise, et la clause de révision. Elle vaut par sa date de relecture, elle décrit l'observé, elle se retrouve en 10 secondes, et elle ne se brandit jamais en dispute."
+   },
+   "action": {
+    "declencheur": "ce soir, ou au prochain moment calme, avec la page d'hier sous la main.",
+    "action": "nous écrivons la page en 4 blocs, et nous posons la date de la première relecture, notée quelque part qui sonne.",
+    "variante": "relisez la page à voix haute une fois finie : ce qui accroche à l'oral se retaillera avant la signature.",
+    "varianteBis": "écris ta page en version personnelle, avec ta propre date de relecture. Elle attendra le partage sans s'abîmer.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, le dernier jour : le sceau, la prédiction à 1 an, et la fête."
+  },
+  {
+   "numero": 5,
+   "titre": "le sceau, et la suite",
+   "rappels": [
+    {
+     "id": "CFS.10.S5.R1",
+     "type": "qcm",
+     "question": "La page de la charte vaut surtout par...",
+     "options": [
+      "la beauté de sa mise en page",
+      "sa clause et sa date de relecture : c'est un document vivant",
+      "sa longueur"
+     ],
+     "bonneReponse": 1,
+     "feedback": "indestructible parce qu'elle sait changer. Aujourd'hui, on pose le sceau, et on regarde loin.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "CFS.10.S5.R2",
+     "type": "vrai_faux",
+     "affirmation": "La moisson récolte des souvenirs, pour l'album de la dimension.",
+     "bonneReponse": false,
+     "feedback": "faux. Des outils actifs, au présent. Et le sceau d'aujourd'hui vérifie exactement cela : ce qui continue de servir quand le programme se tait.",
+     "contexte": "Retour à la session 2."
+    }
+   ],
+   "fiche": {
+    "titre": "le sceau ne ferme rien",
+    "resume": "Dernier jour, 3 gestes. D'abord, la **prédiction à 1 an** : à 2 ou en solo, écrivez 2 ou 3 phrases au futur, dans 1 an, grâce à cette dimension, nous... C'est une carte postale envoyée à votre futur couple : rangez-la avec la page, le moteur saura vous la faire retrouver le moment venu, avec douceur et sans examen. Ensuite, le **sceau** lui-même, et sa vraie nature : le sceau ne ferme rien. Une dimension scellée est une dimension qui **tourne toute seule** : les outils sont devenus des réflexes, les pactes vivent en conditions réelles, la page attend sa relecture. La clôture réussie se mesure à **ce qui continue sans le programme**. Puis la **fête** : l'écran de fin déroulera les confettis, le récapitulatif des 10 niveaux, votre diplôme à partager si l'envie est là, et les sceaux des dimensions, dont le 6e se pose aujourd'hui. Prends le temps de le regarder : il raconte le chemin du mot qui écrasait jusqu'à l'équipe outillée. Et enfin, l'horizon. **La dimension Projet commun, la 7e et dernière, t'attend ensuite : construire à 2 ce qui vous dépasse chacun, au moment que vous choisirez.** Aucun calendrier : les pactes d'abord, la vie d'abord.",
+    "contenu": "Le pari final du programme change d'échelle : il ne se joue plus sur 1 geste mais sur 1 semaine. Vivez 1 de vos pactes en conditions réelles pendant 7 jours, sans en faire un examen : juste le laisser exister, et noter en 1 phrase, au bout, ce qu'il a changé ou pas. Ce pari sera vérifié à l'ouverture de la dimension suivante, quand vous l'ouvrirez, dans 1 semaine ou dans 1 saison : il n'expire pas. Un mot sur l'ordre des choses, car l'élan de fin de dimension joue parfois des tours : le programme sert la vie, jamais l'inverse. La meilleure chose à faire après un sceau n'est pas d'enchaîner, c'est de vivre ce qu'on vient de construire, et la session d'exercices d'aujourd'hui t'en dira un mot de plus. Enfin, le mot de la fin, car il se doit d'être dit : traverser 10 niveaux sur la confiance demande un courage discret, celui de regarder ses briques, ses alarmes, ses accrocs et parfois ses tempêtes en face. Ce courage est le tien, et si une partie du chemin s'est faite à 2, il est aussi celui d'en face. L'équipe existe : elle s'est construite exactement ici."
+   },
+   "exercices": [
+    {
+     "id": "CFS.10.S5.E1",
+     "type": "association",
+     "consigne": "Associe chaque geste du sceau à son sens.",
+     "gauche": [
+      "la prédiction à 1 an",
+      "le diplôme",
+      "le sceau",
+      "l'annonce de la 7e dimension"
+     ],
+     "droite": [
+      "la dimension qui tourne désormais toute seule",
+      "une carte postale au futur, rangée avec la page",
+      "l'horizon, au moment que vous choisirez",
+      "la fierté, partageable si l'envie est là"
+     ],
+     "paires": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     "feedback": "4 gestes, aucun n'est une fin : une carte qui reviendra, une fierté qui circule, une mécanique qui continue, un horizon qui attend. Le sceau est un départ déguisé."
+    },
+    {
+     "id": "CFS.10.S5.E2",
+     "type": "qcm",
+     "question": "Le lendemain du sceau, l'élan parle fort : on enchaîne, Projet commun ce soir, puis on refera Communication en accéléré, le couple en chantier permanent. Le geste juste, c'est...",
+     "options": [
+      "enchaîner : l'élan ne repassera peut-être pas",
+      "vivre d'abord : 1 semaine de pactes en conditions réelles, la dimension suivante attendra le bon moment",
+      "tout arrêter définitivement, puisque c'est fini"
+     ],
+     "bonneReponse": 1,
+     "feedback": "le piège d'excès du niveau, et il porte sur le programme lui-même : la bonne réponse est de ne pas l'appliquer tout de suite. Un couple en chantier permanent n'habite jamais sa maison. Les pactes ont besoin de vie réelle, pas d'un module de plus."
+    },
+    {
+     "id": "CFS.10.S5.E3",
+     "type": "qcm_multi",
+     "question": "Coche ce qui fait une clôture réussie.",
+     "options": [
+      "des outils devenus des réflexes",
+      "une page vivante, avec sa date de relecture",
+      "des pactes vécus en conditions réelles",
+      "une prédiction posée sans pression",
+      "un couple en chantier permanent"
+     ],
+     "bonnesReponses": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "feedback": "l'intrus confond amélioration et inconfort perpétuel. La clôture réussie se mesure à ce qui continue sans le programme, pas à la vitesse d'enchaînement des modules."
+    },
+    {
+     "id": "CFS.10.S5.E4",
+     "type": "vrai_faux",
+     "affirmation": "Le sceau ferme la dimension à clé : on n'y revient plus.",
+     "bonneReponse": false,
+     "feedback": "faux. Une dimension scellée tourne toute seule, et tout reste ouvert : la page se relit, les pactes se retaillent, les niveaux se re-visitent au besoin. Le sceau dit que ça vit, pas que c'est fermé."
+    },
+    {
+     "id": "CFS.10.S5.E5",
+     "type": "auto_positionnement",
+     "kicker": "Verdict du fil rouge",
+     "question": "Verdict du fil rouge, et sceau final. Ce que cette dimension a le plus changé...",
+     "options": [
+      "ma façon de demander et de recevoir du soutien",
+      "ma façon de traverser le doute et de vivre la transparence",
+      "ma façon de réparer, et de reprendre pour de vrai",
+      "notre façon d'être une équipe, tout simplement"
+     ],
+     "feedbacksParOption": [
+      "le soutien : le cœur battant de la dimension, et le plus quotidien des changements.",
+      "le doute et la transparence : le changement le plus intérieur, celui qui apaise les nuits.",
+      "la réparation : le changement le plus solide, celui qui rend les accrocs presque féconds.",
+      "l'équipe : le changement somme de tous les autres, et la plus belle des réponses possibles."
+     ],
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "CFS.10.F5",
+    "texte": "le sceau ne ferme rien : une dimension scellée tourne toute seule, et la clôture réussie se mesure à ce qui continue sans le programme. La prédiction est rangée, la page vit, les pactes respirent : place à la vie, et la 7e dimension attendra votre moment."
+   },
+   "action": {
+    "declencheur": "aujourd'hui, pour clore en beauté.",
+    "action": "nous écrivons notre prédiction à 1 an, 2 ou 3 phrases au futur, et nous la rangeons avec la page. Puis le pari final : 1 pacte vécu pendant 7 jours, en conditions réelles.",
+    "variante": "choisissez le pacte de la semaine ensemble, et convenez du jour où vous en direz 1 phrase chacun.",
+    "varianteBis": "ta prédiction et ton engagement de la semaine t'appartiennent. Range-les avec ta page : tout est prêt.",
+    "varianteBisLabel": "Variante solo",
+    "saisie": {
+     "id": "CFS.10.S5.PRED",
+     "etiquette": "Ton pari final : 1 pacte vécu 7 jours",
+     "placeholder": "Le pacte que je vis cette semaine en conditions reelles, et en 1 phrase au bout ce qu'il a change ou pas. L'issue pas encore reste permise, sans expiration."
+    }
+   }
+  }
+ ],
+ "quiz": {
+  "seuil": 7,
+  "questions": [
+   {
+    "id": "CFS.10.Q1",
+    "type": "qcm",
+    "question": "La clôture d'une dimension, c'est...",
+    "options": [
+     "une formalité de fin de parcours",
+     "un acte de construction : tout ranger là où la vraie vie le retrouvera",
+     "un examen final déguisé"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "CFS.10.Q2",
+    "type": "qcm",
+    "question": "La moisson récolte...",
+    "options": [
+     "des souvenirs, classés par niveau",
+     "des outils actifs : ce qui sert encore, au présent",
+     "des points de score"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "CFS.10.Q3",
+    "type": "vrai_faux",
+    "affirmation": "Une brique sensible qui n'a pas bougé en 10 niveaux signe l'échec de la dimension.",
+    "bonneReponse": false
+   },
+   {
+    "id": "CFS.10.Q4",
+    "type": "qcm",
+    "question": "Un pacte de soutien, c'est...",
+    "options": [
+     "une promesse de perfection",
+     "une procédure de rattrapage : courte, actionnable, co-signée, datée",
+     "un règlement intérieur complet"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "CFS.10.Q5",
+    "type": "qcm",
+    "question": "La relecture à 3 mois sonne, la page se rouvre, et 1 pacte n'a pas été tenu du tout. Le geste de l'équipe, c'est...",
+    "options": [
+     "déchirer la page : ça ne marche pas",
+     "réviser ce pacte : le retailler plus petit, le réécrire en geste observable, ou le remplacer, c'est exactement à ça que sert la relecture",
+     "le garder tel quel, en promettant de faire mieux"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "CFS.10.Q6",
+    "type": "qcm",
+    "question": "La page de la charte vaut surtout par...",
+    "options": [
+     "sa longueur et son exhaustivité",
+     "sa clause et sa date de relecture : c'est un document vivant",
+     "la solennité de sa signature"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "CFS.10.Q7",
+    "type": "vrai_faux",
+    "affirmation": "En pleine dispute, brandir la page pour trancher est un bon usage de la charte.",
+    "bonneReponse": false
+   },
+   {
+    "id": "CFS.10.Q8",
+    "type": "qcm",
+    "question": "Une clôture réussie se mesure à...",
+    "options": [
+     "la vitesse d'enchaînement vers la dimension suivante",
+     "ce qui continue sans le programme : les réflexes, les pactes vécus, la page qui vit",
+     "la perfection du couple à la sortie"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "CFS.10.Q9",
+    "type": "qcm",
+    "question": "La victoire redéfinie du niveau 9, c'est...",
+    "options": [
+     "l'issue du couple, quelle qu'elle soit",
+     "ta clarté, ta dignité, et ta capacité à faire confiance, réparée, avec ou sans ce couple",
+     "ne plus jamais ressentir de vague"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "CFS.10.Q10",
+    "type": "qcm",
+    "question": "Les 7 briques de la confiance, posées au tout premier jour de la dimension, sont...",
+    "options": [
+     "les limites, la fiabilité, la responsabilité, le coffre-fort, l'intégrité, le non-jugement, la générosité d'interprétation",
+     "l'amour, la passion, la patience, la douceur, l'humour, la loyauté, le temps",
+     "la transparence, la vérification, la promesse, le contrôle, la preuve, la vigilance, le serment"
+    ],
+    "bonneReponse": 0
+   }
+  ],
+  "messageValidation": "bravo. Niveau 10 validé, dimension scellée : te voilà ⟨Experte|Expert⟩ de la confiance et du soutien, et cette fois le mot n'est pas trop gros. Regarde le chemin : le mot-bloc démonté en 7 briques, les micro-moments, la parole calibrée, la porte ouverte par doses, le soutien juste, l'alarme comprise, la carte du dit, la grammaire des accrocs, les repères de l'infranchissable, et aujourd'hui la moisson, vos pactes, votre page vivante, votre prédiction rangée. L'écran de fin t'attend avec les confettis, le récapitulatif des 10 niveaux, ton diplôme à partager si le cœur t'en dit, et le 6e sceau posé sur les 7. Si ton mot d'entrée a refait surface cette semaine, compare-le au sceau final : ce chemin-là est le tien. Et si un chemin du niveau 9 continue chez toi, ce sceau l'honore aussi : célébrer l'appris n'a jamais exigé que le vécu soit fini. Le pari de la semaine vit déjà, la page attend sa relecture, et l'horizon est posé : La dimension Projet commun, la 7e et dernière, t'attend ensuite : construire à 2 ce qui vous dépasse chacun, au moment que vous choisirez. Merci d'avoir construit jusqu'ici : l'équipe existe, et elle se soutient.",
+  "messageEchec": "pas encore 7 sur 10, et la fête n'est pas annulée : tout ce que tu as construit cette semaine, la moisson, les pactes, la page, existe déjà et n'attend aucun score. Relis la fiche de la session 2 pour la moisson et celle de la session 4 pour la page vivante, puis reviens sceller quand tu te sens ⟨prête|prêt⟩. Le sceau ne s'enfuit pas : il attend l'équipe, et l'équipe est déjà là."
+ },
+ "sources": [
+  "John Gottman : les rituels de connexion et la culture d'appreciation comme entretien quotidien de la confiance, au-dela des crises.",
+  "Sue Johnson, Hold Me Tight : les conversations structurees qui scellent le lien, et la securite emotionnelle comme oeuvre d'equipe.",
+  "Caryl Rusbult : le modele de l'investissement, l'engagement comme choix qui se renouvelle, nourri par ce que le couple construit et range ensemble.",
+  "Harry Reis : la reactivite percue au long cours, se sentir compris, valide et epaule comme culture durable du couple plutot que comme evenement."
+ ],
+ "special": {
+  "type": "fin_dimension",
+  "sousTitre": "10 niveaux, 60 sessions, et une équipe qui se soutient, avec ses pactes rangés sur 1 page.",
+  "dimensionTitre": "Confiance et soutien",
+  "titreDiplome": "⟨Experte|Expert⟩ de la confiance et du soutien",
+  "statsDiplome": "60 sessions · 10 quiz validés · 1 page de charte",
+  "pont": {
+   "texte": "La dimension Projet commun, la 7e et dernière, t'attend ensuite : construire à 2 ce qui vous dépasse chacun, au moment que vous choisirez. Aucun calendrier : les pactes d'abord, la vie d'abord. Les autres dimensions du programme t'attendent aussi, et elles trouveront chez vous un terrain déjà préparé.",
+   "derniereLigne": "Votre page Confiance et soutien rejoint votre charte du couple : chaque dimension terminée y ajoute la sienne."
+  }
+ }
+}
