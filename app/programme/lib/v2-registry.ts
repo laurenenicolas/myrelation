@@ -55,6 +55,7 @@ import confianceNiveau2 from '../content/confiance/niveau-2.json';
 import confianceNiveau3 from '../content/confiance/niveau-3.json';
 import confianceNiveau4 from '../content/confiance/niveau-4.json';
 import confianceNiveau5 from '../content/confiance/niveau-5.json';
+import confianceNiveau6 from '../content/confiance/niveau-6.json';
 
 /**
  * Registre des niveaux disponibles au format v2 (contenu JSON).
@@ -131,6 +132,7 @@ const V2_LEVELS: Partial<Record<DimensionKey, Record<number, LevelV2>>> = {
     3: confianceNiveau3 as unknown as LevelV2,
     4: confianceNiveau4 as unknown as LevelV2,
     5: confianceNiveau5 as unknown as LevelV2,
+    6: confianceNiveau6 as unknown as LevelV2,
   },
 };
 
