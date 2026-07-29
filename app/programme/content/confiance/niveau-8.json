@@ -1,0 +1,845 @@
+{
+ "id": "CFS.8",
+ "dimension": "confiance",
+ "niveau": 8,
+ "titre": "réparer la confiance entamée",
+ "phase": "pratiquer",
+ "sessions": [
+  {
+   "numero": 1,
+   "titre": "la passerelle et le premier mot",
+   "rappelsTitre": "Consolidation : ces 5 questions balaient les niveaux 4 à 7",
+   "rappels": [
+    {
+     "id": "CFS.8.S1.R1",
+     "type": "qcm",
+     "question": "L'échelle des micro-vulnérabilités se monte :",
+     "options": [
+      "par le sommet, pour prouver son courage",
+      "un barreau à la fois : préférences, ratés, peurs, besoins du lien",
+      "seulement les bons jours"
+     ],
+     "bonneReponse": 1,
+     "feedback": "le dosage est la compétence. Tu vas retrouver cette logique aujourd'hui : la réparation aussi se dose.",
+     "contexte": "Niveau 4."
+    },
+    {
+     "id": "CFS.8.S1.R2",
+     "type": "qcm",
+     "question": "La question d'aiguillage propose :",
+     "options": [
+      "réconfort, idées, ou juste une présence",
+      "hier, aujourd'hui, demain",
+      "oui, non, peut-être"
+     ],
+     "bonneReponse": 0,
+     "feedback": "partir du bon quai. Elle revient cette semaine sous une forme nouvelle : qu'est-ce qui t'aiderait ?",
+     "contexte": "Niveau 5."
+    },
+    {
+     "id": "CFS.8.S1.R3",
+     "type": "vrai_faux",
+     "affirmation": "Une vérification bien menée finit par éteindre le doute.",
+     "bonneReponse": false,
+     "feedback": "faux. Une dose, pas un remède. La réparation, elle, est un vrai remède, à condition de suivre la grammaire.",
+     "contexte": "Niveau 6."
+    },
+    {
+     "id": "CFS.8.S1.R4",
+     "type": "qcm",
+     "question": "Les 3 tests qui classent secret et jardin sont :",
+     "options": [
+      "l'impact, le poids, la vitalité",
+      "l'âge, la taille, la durée",
+      "le sujet, la morale, l'habitude"
+     ],
+     "bonneReponse": 0,
+     "feedback": "et l'impact va rester le mot-clé du niveau : c'est lui qui dimensionne toute réparation.",
+     "contexte": "Niveau 7."
+    },
+    {
+     "id": "CFS.8.S1.R5",
+     "type": "vrai_faux",
+     "affirmation": "Soutenir c'est rendre capable, prendre le volant c'est faire à la place.",
+     "bonneReponse": true,
+     "feedback": "vrai. La frontière du soutien juste. Elle vaut aussi en réparation : on répare avec l'autre, jamais à sa place.",
+     "contexte": "Niveau 5."
+    },
+    {
+     "id": "CFS.8.S1.P1",
+     "type": "auto_positionnement",
+     "kicker": "Vérification de ta prédiction",
+     "rappelStockage": {
+      "exerciceId": "CFS.7.S5.PRED",
+      "etiquette": "Ton pari du niveau 7 (appliquer 1 fois ton chantier de transparence)",
+      "repli": "Repense au chantier de transparence que tu avais choisi en fin de niveau 7 : un non-dit dit jeune, un jardin annoncé, l'offert quotidien, ou l'accueil sans procès."
+     },
+     "question": "Ton pari du niveau 7 : appliquer 1 fois ton chantier de transparence, et noter en 1 phrase ce que ça a changé. Où en es-tu ?",
+     "options": [
+      "Appliqué et noté",
+      "Appliqué, repéré après coup",
+      "Pas d'occasion cette semaine"
+     ],
+     "feedbacksParOption": [
+      "superbe. Un non-dit sorti jeune, un jardin annoncé, un aveu accueilli : ta phrase raconte une zone du dit en meilleure santé.",
+      "pleinement valable. Le geste compte, la conscience affine sa mise au point niveau après niveau.",
+      "très bien aussi. Ton chantier reste choisi, et la transparence trouve toujours ses occasions. Si tu veux, note la prochaine en 1 phrase."
+     ],
+     "stocke": true
+    }
+   ],
+   "fiche": {
+    "titre": "la passerelle, du geste à la réparation",
+    "resume": "Mesure le chemin depuis la première consolidation. Le niveau 4 t'a donné la **porte** : la vulnérabilité par petites doses, qui fabrique la confiance. Le niveau 5, le **soutien** : l'aiguillage, les 3 gestes, l'invisible, le volant laissé. Le niveau 6, l'**alarme** comprise : le tri, la boucle désamorcée, la ligne rouge. Le niveau 7, la **carte** de la transparence : ce qui se dit, ce qui s'offre, ce qui respire. Et voici la vérité que tous ces niveaux préparaient : tout cela vit dans un couple **réel**, où l'on rate. Une pique qui dépasse, une parole qui tombe, une confidence qui glisse : l'**accroc est inévitable**. Ce qui distingue les couples solides n'est pas l'absence d'accrocs, c'est la **vitesse et la qualité de la réparation**. La réparation est une **compétence**, pas un aveu d'échec, et elle a une grammaire en 3 temps : **reconnaître** sans se justifier, **réparer** sans se punir, **reprendre** sans faire semblant. Un cadre avant de commencer : ce niveau traite la confiance **entamée**, les accrocs et les fautes moyennes. Les trahisons majeures ont leur propre chemin, au niveau 9, et rien ne t'oblige à l'aborder dans l'urgence.",
+    "contenu": "Promesse tenue : le niveau 7 se terminait sur ces mots, « Au niveau 8, tu consolides tout le chemin et tu apprends à réparer la confiance entamée : reconnaître sans se justifier, réparer sans se punir, reprendre sans faire semblant. » Nous y sommes.\n\nPourquoi une grammaire, et pas juste des excuses ? Parce que l'excuse seule est le premier temps sur 3, et qu'une réparation qui s'arrête là laisse l'entaille ouverte : reconnue, mais ni soignée ni refermée. Les 3 temps répondent aux 3 besoins de la personne dont la confiance a été entamée : être **vue** dans ce qui s'est passé, recevoir quelque chose de **proportionné**, et pouvoir **revenir** sans faire semblant. Note aussi que ce niveau s'écrit des 2 côtés : tu y apprendras autant à donner une réparation qu'à en recevoir une, car les 2 sièges se partagent dans toute vie à 2, et la moitié des réparations ratées le sont côté réception. Enfin, un mot sur la posture : ce chapitre demande de la précision, pas de la solennité. Tu verras en session 5 que la plus experte des compétences du niveau est de savoir quand ne pas dérouler la grammaire complète. Programme de la semaine : reconnaître demain, réparer en session 3, reprendre en session 4, doser et débriefer en session 5."
+   },
+   "exercices": [
+    {
+     "id": "CFS.8.S1.E1",
+     "type": "remise_en_ordre",
+     "consigne": "Remets dans l'ordre le chemin parcouru depuis la première consolidation.",
+     "items": [
+      "l'alarme comprise : le tri, la boucle des vérifications, la ligne rouge",
+      "la porte : la vulnérabilité par petites doses qui fabrique la confiance",
+      "la carte de la transparence : ce qui se dit, ce qui s'offre, ce qui respire",
+      "le soutien : l'aiguillage, les 3 gestes, l'invisible, le volant laissé"
+     ],
+     "ordreCorrect": [
+      1,
+      3,
+      0,
+      2
+     ],
+     "feedback": "4 niveaux de maîtrise du lien vivant. Il manquait la compétence des jours où l'on rate : c'est exactement celle qui commence aujourd'hui."
+    },
+    {
+     "id": "CFS.8.S1.E2",
+     "type": "qcm",
+     "question": "Samedi, devant des amis, tu as lâché une pique : de toute façon, on ne peut jamais compter sur toi pour l'organisation. Les rires ont été courts, et quelque chose s'est décalé depuis. La lecture juste de la situation, c'est :",
+     "options": [
+      "un détail : tout le monde a ri, ça passera tout seul",
+      "une confiance entamée : rien de cassé, mais une entaille réelle, qui appelle la grammaire du niveau",
+      "une faute impardonnable qui condamne le couple"
+     ],
+     "bonneReponse": 1,
+     "feedback": "ni broutille ni catastrophe : la taille moyenne, exactement le terrain de ce niveau. Une pique publique touche souvent plus que son contenu : l'entaille se répare, et vite se répare mieux."
+    },
+    {
+     "id": "CFS.8.S1.E3",
+     "type": "qcm",
+     "question": "Ce qui distingue les couples solides face aux accrocs, c'est :",
+     "options": [
+      "l'absence totale d'accrocs",
+      "la vitesse et la qualité de leurs réparations",
+      "leur capacité à faire comme si de rien n'était"
+     ],
+     "bonneReponse": 1,
+     "feedback": "l'accroc est inévitable, la réparation est une compétence. Bonne nouvelle : une compétence, ça s'apprend, et c'est le programme de la semaine."
+    },
+    {
+     "id": "CFS.8.S1.E4",
+     "type": "vrai_faux",
+     "affirmation": "Ce niveau traite aussi les trahisons majeures.",
+     "bonneReponse": false,
+     "feedback": "faux. Ici, la confiance entamée : les accrocs et les fautes moyennes du quotidien. Les trahisons majeures ont leur propre chemin, au niveau 9, à aborder quand tu le décides, jamais dans l'urgence."
+    },
+    {
+     "id": "CFS.8.S1.E5",
+     "type": "auto_positionnement",
+     "question": "Photo 1 du fil rouge. Dans les accrocs récents de votre quotidien, ton siège le plus fréquent, en toute honnêteté :",
+     "options": [
+      "plutôt côté accroc : c'est souvent moi qui entame",
+      "plutôt côté reçu : c'est souvent ma confiance qui est entamée",
+      "les 2, selon les semaines",
+      "difficile à dire, je n'avais jamais regardé"
+     ],
+     "feedbacksParOption": [
+      "côté accroc : belle lucidité, rare et précieuse. Les sessions 2 et 3 vont te donner la grammaire complète du premier siège.",
+      "côté reçu : la session 4 t'appartient particulièrement : recevoir une réparation est une compétence à part entière.",
+      "les 2 : le plus fréquent des vrais couples. Tu vas t'équiper des 2 côtés, c'est exactement le programme.",
+      "jamais regardé : cette photo est déjà un début. La semaine va te donner de quoi voir, puis de quoi faire."
+     ],
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "CFS.8.F1",
+    "texte": "un couple solide n'est pas un couple sans accrocs, c'est un couple qui répare vite et bien. La grammaire tient en 3 temps : reconnaître sans se justifier, réparer sans se punir, reprendre sans faire semblant."
+   },
+   "action": {
+    "declencheur": "quand je repère aujourd'hui 1 accroc récent non réparé, petit ou moyen, donné ou reçu.",
+    "action": "je le note en 1 phrase factuelle, le fait et l'impact, sans encore rien faire d'autre.",
+    "variante": "ce soir, racontez-vous 1 réparation réussie de votre histoire, et ce qui l'avait rendue bonne.",
+    "varianteBis": "garde ta phrase au chaud, elle servira dès demain.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, le premier temps de la grammaire, et le mot de 4 lettres qui ruine les excuses."
+  },
+  {
+   "numero": 2,
+   "titre": "reconnaître sans se justifier",
+   "rappels": [
+    {
+     "id": "CFS.8.S2.R1",
+     "type": "qcm",
+     "question": "La réparation est :",
+     "options": [
+      "un aveu d'échec du couple",
+      "une compétence, qui s'apprend en 3 temps",
+      "un talent qu'on a ou pas"
+     ],
+     "bonneReponse": 1,
+     "feedback": "reconnaître, réparer, reprendre. Aujourd'hui, le premier temps, celui qui conditionne les 2 autres.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "CFS.8.S2.R2",
+     "type": "vrai_faux",
+     "affirmation": "Ce niveau traite les trahisons majeures.",
+     "bonneReponse": false,
+     "feedback": "faux. La confiance entamée, les accrocs et les fautes moyennes. Le niveau 9 existe pour le reste, sans urgence."
+    }
+   ],
+   "fiche": {
+    "titre": "le fait, l'impact, la responsabilité",
+    "resume": "Une vraie reconnaissance tient en 3 pièces. **Le fait précis** : j'ai lâché cette phrase, devant tout le monde, pas un vague pardon pour hier. **L'impact nommé** : et ça a été blessant pour toi, humiliant devant les amis, tu dis ce que ça a fait, pas seulement ce que tu as fait. **La responsabilité** : c'est sur moi, sans partage de facture. Et maintenant, les 3 tueurs de reconnaissance. Le **mais** : pardon pour la pique, mais tu avais dit que tu gérais, le mais **efface tout ce qui le précède**, l'autre n'entend que la suite. Le **contexte en ouverture** : j'avais une journée épuisante derrière moi, donc..., placé avant, le contexte s'entend comme une excuse. La **fausse excuse** : pardon si tu l'as mal pris, qui déguise un reproche en regret et met la faute sur la réception. Le contexte a pourtant sa place, et c'est la subtilité du jour : **après** la reconnaissance, il devient de la transparence, voilà ce qui se passait pour moi, ça n'excuse rien, ça t'éclaire. Avant, il excuse ; après, il éclaire. **L'ordre change tout.**",
+    "contenu": "Pourquoi le mais est-il si destructeur, alors qu'il dit souvent quelque chose de vrai ? Parce qu'il transforme la reconnaissance en préambule de plaidoirie : l'autre comprend que la phrase d'avant servait à acheter le droit de dire la suivante. Si l'autre versant mérite vraiment d'être discuté, tu avais dit que tu gérais l'organisation, il se discutera, mais dans une autre conversation, à froid, jamais soudé à l'excuse. Deuxième précision, héritée du niveau 1 : la brique sensible. Un accroc qui touche la brique sensible de l'autre pèse plus lourd que sa taille apparente : une parole ratée pour qui la fiabilité est sensible, une confidence qui glisse pour qui le coffre est sensible. La reconnaissance experte le nomme : et je sais que la parole tenue, c'est sensible pour toi, ça compte double, je le sais. Enfin, le timing : une reconnaissance fraîche vaut mieux qu'une parfaite. Tu peux revenir en 2 temps, le soir même pour le fait et l'impact, le lendemain pour le reste, l'entaille préfère un premier soin rapide à une opération parfaite dans 3 semaines."
+   },
+   "exercices": [
+    {
+     "id": "CFS.8.S2.E1",
+     "type": "qcm",
+     "question": "Tu as raconté à ta mère un détail que «p» t'avait confié, sans gravité mais confié, et «p» l'a appris au détour d'un repas. La reconnaissance complète, c'est :",
+     "options": [
+      "pardon hein, mais ce n'était pas un secret d'État non plus",
+      "j'ai répété à ma mère ce que tu m'avais confié. C'était à toi, pas à moi, et ça a abîmé le coffre entre nous. C'est sur moi",
+      "ma mère ne le répétera pas, il n'y a pas de sujet"
+     ],
+     "bonneReponse": 1,
+     "feedback": "la première option assassine sa propre excuse au mot mais, la dernière discute la conséquence au lieu de voir l'entaille. La bonne nomme le coffre : c'est l'impact réel, au-delà du contenu répété."
+    },
+    {
+     "id": "CFS.8.S2.E2",
+     "type": "association",
+     "consigne": "Associe chaque formule à ce qu'elle est.",
+     "gauche": [
+      "pardon si tu l'as mal pris",
+      "pardon pour la pique, mais tu avais dit que tu gérais",
+      "j'ai dit ça devant tout le monde, et ça a été humiliant pour toi. C'est sur moi",
+      "voilà ce qui se passait pour moi ce jour-là, ça n'excuse rien, ça t'éclaire"
+     ],
+     "droite": [
+      "une reconnaissance complète : fait, impact, responsabilité",
+      "une fausse excuse : le reproche déguisé en regret",
+      "le contexte à sa juste place : après, en transparence",
+      "une reconnaissance effacée par son propre mais"
+     ],
+     "paires": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     "feedback": "4 phrases proches en surface, 4 effets opposés. La grammaire de la réparation se joue à ces millimètres-là, et l'autre les entend tous."
+    },
+    {
+     "id": "CFS.8.S2.E3",
+     "type": "vrai_faux",
+     "affirmation": "Le contexte n'a jamais sa place dans une réparation.",
+     "bonneReponse": false,
+     "feedback": "faux. Il a sa place après la reconnaissance, où il devient de la transparence qui éclaire. C'est avant qu'il devient une excuse qui efface. L'ordre change tout."
+    },
+    {
+     "id": "CFS.8.S2.E4",
+     "type": "qcm",
+     "question": "Un accroc qui touche la brique sensible de l'autre :",
+     "options": [
+      "compte exactement comme les autres",
+      "pèse plus lourd que sa taille apparente, et la reconnaissance experte le nomme",
+      "ne peut pas être réparé"
+     ],
+     "bonneReponse": 1,
+     "feedback": "et je sais que c'est sensible pour toi : 1 phrase qui montre que tu vois non seulement l'accroc, mais son poids réel chez l'autre. La brique sensible du niveau 1 sert exactement ici."
+    },
+    {
+     "id": "CFS.8.S2.E5",
+     "type": "tri",
+     "consigne": "Classe chaque phrase : reconnaissance solide, ou reconnaissance sabotée ?",
+     "categories": [
+      "Reconnaissance solide",
+      "Reconnaissance sabotée"
+     ],
+     "items": [
+      {
+       "texte": "j'ai annulé au dernier moment, et ça a gâché ta soirée. C'est sur moi",
+       "categorie": 0
+      },
+      {
+       "texte": "pardon, mais tu sais comment sont mes semaines",
+       "categorie": 1
+      },
+      {
+       "texte": "j'ai coupé ta phrase devant tes collègues, et ça a été vexant pour toi",
+       "categorie": 0
+      },
+      {
+       "texte": "pardon si tu es susceptible en ce moment",
+       "categorie": 1
+      },
+      {
+       "texte": "je t'ai fait attendre sans nouvelles, et l'inquiétude a été pour toi. C'était à moi de prévenir",
+       "categorie": 0
+      },
+      {
+       "texte": "on va dire que je m'excuse, comme ça on n'en parle plus",
+       "categorie": 1
+      }
+     ],
+     "feedback": "les 3 solides partagent la même colonne vertébrale, fait, impact, responsabilité. Les 3 sabotées partagent le même geste : rendre la facture à la personne d'en face."
+    }
+   ],
+   "memo": {
+    "id": "CFS.8.F2",
+    "texte": "une vraie reconnaissance : le fait précis, l'impact nommé, la responsabilité prise. Le mais efface tout ce qui le précède, et le contexte se donne après, jamais avant : avant, c'est une excuse ; après, c'est de la transparence."
+   },
+   "action": {
+    "declencheur": "quand une occasion de reconnaissance se présente aujourd'hui, fraîche ou en retard.",
+    "action": "je dis le fait précis et l'impact, sans mais et sans contexte en ouverture : j'ai fait ça, et ça a été blessant pour toi. C'est sur moi.",
+    "variante": "si l'accroc touche la brique sensible de «p», nomme-le : je sais que c'est sensible pour toi, ça compte double.",
+    "varianteBis": "écris ta reconnaissance complète dans tes notes, même si tu la dis demain. L'écrire chasse déjà les mais.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, le 2e temps : réparer à la bonne taille, sans acheter ni se flageller."
+  },
+  {
+   "numero": 3,
+   "titre": "réparer sans se punir",
+   "rappels": [
+    {
+     "id": "CFS.8.S3.R1",
+     "type": "qcm",
+     "question": "Une vraie reconnaissance contient :",
+     "options": [
+      "le fait précis, l'impact nommé, la responsabilité prise",
+      "une explication détaillée des circonstances, d'abord",
+      "une promesse que ça n'arrivera jamais plus"
+     ],
+     "bonneReponse": 0,
+     "feedback": "et le contexte vient après, en transparence. Aujourd'hui, ce qu'on fait une fois l'entaille reconnue.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "CFS.8.S3.R2",
+     "type": "vrai_faux",
+     "affirmation": "Le mot mais renforce une reconnaissance en la nuançant.",
+     "bonneReponse": false,
+     "feedback": "faux. Il efface tout ce qui le précède. L'autre versant se discute dans une autre conversation, à froid, jamais soudé à l'excuse."
+    }
+   ],
+   "fiche": {
+    "titre": "à la taille de l'impact",
+    "resume": "Le 2e temps répond à une question simple : que faut-il maintenant ? Et la première règle surprend : la réparation se **proportionne à l'impact**, jamais à ta **culpabilité**. La culpabilité est un très mauvais métreur : elle sur-répare les broutilles qui te ressemblent peu et sous-répare les accrocs qui te ressemblent trop. Le bon métreur, c'est l'autre, d'où le geste central du temps 2, cousin direct de l'aiguillage du niveau 5 : **demander**. **Qu'est-ce qui t'aiderait : des mots, un geste, ou du temps ?** Puis suivre la réponse, pas ton scénario. Reste à écarter les 2 fausses réparations. La **compensation** : les fleurs, le restaurant, le cadeau qui atterrit sans reconnaissance, c'est un pot-de-vin affectif, le pardon ne s'**achète** pas, la caisse reste fermée jusque dans les réparations. Et l'**auto-punition** : se flageller, se traiter de tous les noms, s'effondrer plus fort que la personne blessée, ça **déplace le projecteur** : l'autre se retrouve à consoler au lieu de recevoir. La vraie monnaie de la réparation, quand l'accroc touche une parole ou une habitude : le **changement observable**, petit et tenu, exactement le calibrage du niveau 3, promettre petit pour re-prouver sûr.",
+    "contenu": "Que faire quand l'autre répond je ne sais pas à la question qu'est-ce qui t'aiderait ? C'est une réponse pleinement valable : l'impact est parfois trop frais pour être métré. Propose alors 2 options et du temps, je peux te laisser la soirée tranquille, ou rester à côté, dis-moi, et reviens le lendemain. De même, une réparation peut être refusée à chaud : la vague d'en face n'est pas redescendue, tu connais la courbe depuis le niveau 6, laisse passer, reviens, la réparation n'a pas de date de péremption courte, seulement une préférence pour la fraîcheur. Dernier garde-fou, le plus important du temps 2, et il porte un nom que tu connais : hypothèse contre verdict. Réparé se constate chez l'autre, il ne se décrète pas chez soi. Bon, c'est réparé maintenant, prononcé côté accroc, n'est pas une réparation, c'est une reprise forcée. Ton travail s'arrête à offrir les 3 temps ; la validation appartient à l'autre siège, et elle viendra à son rythme."
+   },
+   "exercices": [
+    {
+     "id": "CFS.8.S3.E1",
+     "type": "qcm",
+     "question": "La réparation se proportionne :",
+     "options": [
+      "à ta culpabilité : plus tu te sens mal, plus il faut en faire",
+      "à l'impact chez l'autre, que tu découvres en demandant",
+      "au budget disponible"
+     ],
+     "bonneReponse": 1,
+     "feedback": "la culpabilité est un mauvais métreur, elle mesure ton tumulte, pas l'entaille. Le bon métreur habite en face, et il suffit de lui demander."
+    },
+    {
+     "id": "CFS.8.S3.E2",
+     "type": "auto_positionnement",
+     "question": "Tu as laissé filer la date limite pour les places du concert dont «p» rêvait : c'est complet. La reconnaissance est faite, reste à réparer. Attention : 2 réponses sont pleinement valables ici, 1 seule est à éviter.",
+     "options": [
+      "Chercher une vraie alternative et t'en charger : une autre date, une autre ville, et tu proposes sans imposer",
+      "Demander : qu'est-ce qui t'aiderait, un plan B, ou juste du temps et une soirée choisie par toi ?, puis suivre la réponse",
+      "Commander un cadeau cher dès ce soir, sans en reparler : le geste dira tout"
+     ],
+     "feedbackCommun": "2 chemins honorables, l'un offre du concret (l'alternative proposée sans imposer), l'autre offre le choix (la question suivie de la réponse), et les meilleurs réparateurs combinent souvent les 2. À éviter : le cadeau muet, qui achète sans reconnaître : la caisse s'ouvre, et l'entaille reste.",
+     "stocke": true
+    },
+    {
+     "id": "CFS.8.S3.E3",
+     "type": "tri",
+     "consigne": "Classe chaque geste : vraie réparation, ou fausse réparation ?",
+     "categories": [
+      "Vraie réparation",
+      "Fausse réparation"
+     ],
+     "items": [
+      {
+       "texte": "demander ce qui aiderait, et suivre la réponse",
+       "categorie": 0
+      },
+      {
+       "texte": "un bouquet qui atterrit sans un mot sur l'accroc",
+       "categorie": 1
+      },
+      {
+       "texte": "un changement petit et tenu sur la parole ratée",
+       "categorie": 0
+      },
+      {
+       "texte": "s'effondrer plus fort que la personne blessée",
+       "categorie": 1
+      },
+      {
+       "texte": "proposer 2 options et du temps quand l'autre ne sait pas",
+       "categorie": 0
+      },
+      {
+       "texte": "répéter je gâche tout, je rate tout, jusqu'à ce qu'on me console",
+       "categorie": 1
+      }
+     ],
+     "feedback": "les fausses ont un point commun : le projecteur revient sur la personne de l'accroc, par l'achat ou par la punition. Les vraies gardent le projecteur sur l'entaille, et sur ce qui la referme."
+    },
+    {
+     "id": "CFS.8.S3.E4",
+     "type": "vrai_faux",
+     "affirmation": "Bon, c'est réparé maintenant, prononcé côté accroc, est une étape normale de la réparation.",
+     "bonneReponse": false,
+     "feedback": "faux. Réparé se constate chez l'autre, il ne se décrète pas chez soi. Le décret est une reprise forcée, et il rouvre l'entaille qu'il prétendait fermer."
+    },
+    {
+     "id": "CFS.8.S3.E5",
+     "type": "auto_positionnement",
+     "question": "Photo 2 du fil rouge. Ta fausse réparation la plus tentante, celle qui te démange dans les mauvais jours :",
+     "options": [
+      "la compensation : un cadeau, un geste acheté, et on n'en parle plus",
+      "l'auto-punition : me flageller jusqu'à ce qu'on me console",
+      "la sur-explication : noyer l'accroc sous le contexte",
+      "l'évitement : attendre que ça passe tout seul"
+     ],
+     "feedbacksParOption": [
+      "la compensation : la plus généreuse des fausses pistes, il ne lui manque que la reconnaissance : ajoute les mots, garde le geste.",
+      "l'auto-punition : ta sévérité se trompe de cible, la session d'aujourd'hui t'a donné le projecteur à remettre en place.",
+      "la sur-explication : ton contexte est précieux, il attend juste son tour : après la reconnaissance, jamais avant.",
+      "l'évitement : l'entaille préfère un soin rapide et imparfait, tu as désormais la grammaire pour un premier geste simple."
+     ],
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "CFS.8.F3",
+    "texte": "répare à la taille de l'impact, pas de ta culpabilité, et demande d'abord : qu'est-ce qui t'aiderait, des mots, un geste, du temps ? Le pardon ne s'achète pas, et se punir déplace le projecteur."
+   },
+   "action": {
+    "declencheur": "quand je veux réparer quelque chose aujourd'hui, envers «p» ou n'importe qui.",
+    "action": "je demande d'abord, qu'est-ce qui t'aiderait, des mots, un geste, ou du temps ?, et je suis la réponse, pas mon scénario.",
+    "variante": "si l'accroc touchait une parole, propose 1 changement petit et tenu, à re-prouver cette semaine.",
+    "varianteBis": "note ta fausse réparation tentante du jour, et ce que tu as fait à la place.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, le temps que presque tout le monde oublie : reprendre, pour de vrai."
+  },
+  {
+   "numero": 4,
+   "titre": "reprendre sans faire semblant",
+   "rappels": [
+    {
+     "id": "CFS.8.S4.R1",
+     "type": "qcm",
+     "question": "La réparation se proportionne :",
+     "options": [
+      "à la culpabilité de la personne de l'accroc",
+      "à l'impact chez l'autre, découvert en demandant",
+      "à la gravité supposée du sujet"
+     ],
+     "bonneReponse": 1,
+     "feedback": "qu'est-ce qui t'aiderait, des mots, un geste, du temps ? Le métreur habite en face. Aujourd'hui : ce qui vient après la réparation.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "CFS.8.S4.R2",
+     "type": "vrai_faux",
+     "affirmation": "S'effondrer plus fort que la personne blessée est une forme de réparation.",
+     "bonneReponse": false,
+     "feedback": "faux. Le projecteur se déplace, et la personne blessée console au lieu de recevoir. La sévérité envers soi n'a jamais refermé une entaille."
+    }
+   ],
+   "fiche": {
+    "titre": "cesser de facturer",
+    "resume": "Le 3e temps est celui que presque tout le monde oublie, et c'est lui qui referme l'entaille. **Reprendre**, c'est le retour choisi à la vie normale, et sa définition tient en 3 mots : **cesser de facturer**. Un accroc reconnu et réparé **sort de la caisse pour toujours** : il ne se ressort plus en dispute, jamais, c'est la règle du niveau 1 appliquée à son terrain le plus tentant. Attention aux confusions : reprendre n'est **ni oublier ni approuver**. Tu peux te souvenir, tu peux ne pas cautionner, et reprendre quand même : reprendre, c'est choisir la **date du retour**, pas réécrire le passé. Les 2 pièges du temps 3 : le **faux c'est bon**, dit pour clore en gardant l'ardoise, c'est une dette déguisée, elle facture en secret et coûte plus cher que la rancune avouée ; et la **rancune sans date**, la peine à durée indéterminée, qui punit sans fin ce qui a pourtant été reconnu et réparé. Et parce que la reprise gagne à être visible, une **co-création**, votre première : le **rituel de reprise**, 1 geste ou 1 phrase à vous, la main serrée 2 fois, un on reprend ?, choisis ensemble, qui dit sans discours : l'ardoise est sortie, on rentre à la maison.",
+    "contenu": "À qui appartient la date de la reprise ? À la personne dont la confiance a été entamée, toujours. Tu devrais avoir tourné la page est un verdict, et un verdict prononcé du mauvais siège : le temps de l'autre ne se décrète pas, il s'accompagne. Mais la réciproque existe : une rancune sans aucune date, malgré reconnaissance, réparation et temps, devient un choix qui se dit, dans une conversation, jamais en arme silencieuse. Où lire qu'une reprise est réelle ? Dans ton moment témoin, celui du niveau 2 : quand les signaux ordinaires recommencent à recevoir des se-tourner-vers, quand les perches repartent et reviennent, la reprise a eu lieu, quelle que soit la phrase prononcée. Enfin, un mot sérieux, à lire même si tout va bien : si les reconnaissances spectaculaires alternent en boucle avec les explosions, promesses solennelles, lune de miel, tension, nouvelle explosion, ce cycle n'est pas une réparation qui rate, c'est un cycle qui porte un nom. Le 3919, anonyme et gratuit, 24 heures sur 24, existe pour en parler, et le 17 en cas d'urgence. Une vraie réparation change les gestes ; un cycle change seulement les discours."
+   },
+   "exercices": [
+    {
+     "id": "CFS.8.S4.E1",
+     "type": "vrai_faux",
+     "affirmation": "Reprendre, c'est oublier l'accroc et approuver ce qui s'est passé.",
+     "bonneReponse": false,
+     "feedback": "faux. Ni oubli ni caution : reprendre, c'est cesser de facturer et choisir la date du retour. On peut se souvenir, ne pas cautionner, et rentrer à la maison quand même."
+    },
+    {
+     "id": "CFS.8.S4.E2",
+     "type": "qcm",
+     "question": "Un accroc reconnu et réparé :",
+     "options": [
+      "reste disponible pour les grosses disputes",
+      "sort de la caisse pour toujours : il ne se ressort plus, jamais",
+      "se ressort une fois par an maximum"
+     ],
+     "bonneReponse": 1,
+     "feedback": "c'est la règle du jamais ressorti du niveau 1, appliquée à son terrain le plus tentant. Une ardoise réglée qui ressort annule la réparation qui l'avait réglée."
+    },
+    {
+     "id": "CFS.8.S4.E3",
+     "type": "qcm",
+     "question": "La semaine dernière, «p» a oublié un rendez-vous à 2, l'a reconnu et l'a réparé, proprement. Ce soir, dispute sur un tout autre sujet, et l'ardoise te démange au bout de la langue. Le geste du niveau, c'est :",
+     "options": [
+      "la ressortir : et puis c'est comme ton rendez-vous de la semaine dernière, tiens",
+      "la laisser dans la caisse fermée : l'accroc réparé est sorti du jeu, la dispute de ce soir se traite seule",
+      "la garder précieusement pour une occasion plus importante"
+     ],
+     "bonneReponse": 1,
+     "feedback": "ressortie, l'ardoise annule la réparation et t'endette au passage. La dispute du soir mérite ses propres outils, ceux de Gestion des conflits, pas des munitions d'archive."
+    },
+    {
+     "id": "CFS.8.S4.E4",
+     "type": "association",
+     "consigne": "Associe chaque conduite à sa vraie nature.",
+     "gauche": [
+      "c'est bon, dit pour clore, ardoise gardée au chaud",
+      "la peine sans aucune date de fin, malgré les 3 temps offerts",
+      "je ne cautionne pas, et je choisis de reprendre : on rentre",
+      "notre geste à nous, la main serrée 2 fois"
+     ],
+     "droite": [
+      "la reprise vraie : ni oubli, ni caution, un retour choisi",
+      "la dette déguisée, qui facture en secret",
+      "le rituel de reprise, la co-création qui rend le retour visible",
+      "la rancune sans date, une conversation à avoir, pas une arme"
+     ],
+     "paires": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     "feedback": "2 impasses, 2 chemins. Remarque la reprise vraie : elle n'exige aucun sentiment parfait, seulement une décision honnête, et c'est ce qui la rend possible."
+    },
+    {
+     "id": "CFS.8.S4.E5",
+     "type": "remise_en_ordre",
+     "consigne": "Remets dans l'ordre l'art de recevoir une réparation.",
+     "items": [
+      "dire ce qui t'aiderait, ou dire honnêtement je ne sais pas encore",
+      "accueillir la reconnaissance sans en profiter pour enfoncer",
+      "reprendre pour de vrai : le rituel, et l'ardoise sortie de la caisse",
+      "prendre le temps qu'il te faut, il t'appartient"
+     ],
+     "ordreCorrect": [
+      1,
+      0,
+      3,
+      2
+     ],
+     "feedback": "le 2e siège a sa grammaire aussi. La moitié des réparations ratées le sont côté réception : accueillir sans enfoncer est aussi difficile, et aussi précieux, que reconnaître sans se justifier."
+    }
+   ],
+   "memo": {
+    "id": "CFS.8.F4",
+    "texte": "reprendre, c'est cesser de facturer : un accroc reconnu et réparé sort de la caisse pour toujours. Ce n'est ni oublier ni approuver, c'est choisir le retour, et le faux c'est bon coûte plus cher que la rancune avouée."
+   },
+   "action": {
+    "declencheur": "quand une vieille ardoise me démange aujourd'hui, en dispute ou en pensée.",
+    "action": "si l'accroc a été reconnu et réparé, je le laisse dans la caisse fermée, et je note la victoire silencieuse.",
+    "variante": "proposez-vous votre rituel de reprise, 1 geste ou 1 phrase à vous, et choisissez-le ensemble, à 2 voix.",
+    "varianteBis": "choisis le rituel que tu proposeras, et note-le.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, l'atelier complet : doser, débriefer, et le piège du réparateur trop zélé."
+  },
+  {
+   "numero": 5,
+   "titre": "l'atelier de réparation",
+   "rappels": [
+    {
+     "id": "CFS.8.S5.R1",
+     "type": "qcm",
+     "question": "Reprendre, c'est :",
+     "options": [
+      "oublier et approuver",
+      "cesser de facturer : l'accroc réparé sort de la caisse pour toujours",
+      "attendre que l'autre fasse le premier pas"
+     ],
+     "bonneReponse": 1,
+     "feedback": "ni oubli ni caution, un retour choisi. Et sa date appartient à la personne dont la confiance a été entamée.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "CFS.8.S5.R2",
+     "type": "vrai_faux",
+     "affirmation": "Le contexte se donne après la reconnaissance, jamais avant.",
+     "bonneReponse": true,
+     "feedback": "vrai. Avant, il excuse ; après, il éclaire. L'ordre change tout, et il va servir une dernière fois aujourd'hui.",
+     "contexte": "Retour à la session 2."
+    }
+   ],
+   "fiche": {
+    "titre": "la bonne taille, et l'accroc qui revient",
+    "resume": "Dernière compétence du niveau, et la plus experte : la **proportionnalité**. La grammaire complète est un outil puissant, donc coûteux : elle se réserve aux entailles réelles. Pour la **broutille**, le pain qui manque, le retard de 10 minutes, la vraie réparation s'appelle **oups, pardon**, à sa taille, et la vie continue. **Sur-réparer** une broutille épuise le couple et rend les vraies réparations **suspectes** : quand tout est cérémonie, plus rien ne l'est. À l'autre bout, l'**accroc qui revient**, la même parole ratée pour la 4e fois, réparée sincèrement à chaque fois. Là, un outil de plus, et si tu as suivi Gestion des conflits tu le connais : le **débrief**, qui se fait **à froid, sur le mécanisme, jamais sur les torts**. Version réparation, 3 questions à 2 : qu'est-ce qui **déclenche** l'accroc, qu'est-ce qui **manque** au moment où il se produit, et qu'est-ce qu'on **change de petit** pour la prochaine fois. L'accroc récurrent est un mécanisme à comprendre, presque jamais une mauvaise volonté à juger : hypothèse, pas verdict, jusque dans les répétitions. Ton atelier est complet : la grammaire, la taille juste, le débrief, le rituel.",
+    "contenu": "Un mot d'équilibre sur la proportionnalité : elle a 2 bords. Le zèle, on vient de le voir, et la minimisation, tout classer broutille pour s'épargner la grammaire. Le juge de la taille reste le même qu'au temps 2 : l'impact chez l'autre, pas ton confort. Dans le doute, une question suffit, est-ce que ça t'a fait quelque chose, ou on passe ? Sur le débrief, une précision : il ne remplace jamais la réparation, il la suit. D'abord les 3 temps pour l'accroc d'aujourd'hui, ensuite, à froid, un autre jour, le mécanisme. Mélanger les 2, débriefer à chaud, transforme le débrief en procès. Enfin, le mot le plus important du niveau, pour finir en douceur : si en travaillant ces sessions tu as senti qu'une entaille de ton histoire dépasse ce cadre, plus profonde, plus ancienne, ou plus grave, le niveau 9 existe pour elle. Il s'aborde quand tu le décides, à ton rythme, jamais dans l'urgence, et il commence exactement là où ce niveau s'arrête. Rien ne presse, et tu n'iras pas les mains vides : tout ce niveau t'y sert de socle.\n\nLa promesse du niveau 9 : Au niveau 9, tu abordes le chemin le plus exigeant : reconstruire après une trahison, à ton rythme, sans obligation de rester ni de partir, avec des repères pour traverser ce qui semble infranchissable."
+   },
+   "exercices": [
+    {
+     "id": "CFS.8.S5.E1",
+     "type": "association",
+     "consigne": "Associe chaque outil de l'atelier à son essence.",
+     "gauche": [
+      "reconnaître",
+      "réparer",
+      "reprendre",
+      "le débrief"
+     ],
+     "droite": [
+      "cesser de facturer, pour de vrai, à la date de l'autre",
+      "le fait, l'impact, la responsabilité, sans mais",
+      "à froid, sur le mécanisme, pour l'accroc qui revient",
+      "à la taille de l'impact, en demandant ce qui aiderait"
+     ],
+     "paires": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     "feedback": "3 temps et 1 outil de renfort : l'atelier complet tient sur une carte. La suite est affaire d'entraînement, et les occasions ne manqueront hélas jamais."
+    },
+    {
+     "id": "CFS.8.S5.E2",
+     "type": "qcm",
+     "question": "Tu avais promis ce matin de rapporter le pain, et tu rentres les mains vides. L'envie te prend de dérouler la grammaire complète, reconnaissance solennelle, réparation, rituel. Le geste juste, c'est :",
+     "options": [
+      "la grammaire complète : fait, impact, responsabilité, réparation proportionnée, rituel de reprise",
+      "oups, pardon, j'y retourne avant la fermeture : la broutille se répare à sa taille, et la vie continue",
+      "rien du tout : c'est trop petit pour mériter un mot"
+     ],
+     "bonneReponse": 1,
+     "feedback": "le piège d'excès du niveau : ici, la bonne réponse est de ne pas appliquer le grand outil. La cérémonie pour un pain épuise et rend les vraies réparations suspectes ; le silence total, lui, laisse des miettes. La taille juste : 1 mot léger, 1 geste simple."
+    },
+    {
+     "id": "CFS.8.S5.E3",
+     "type": "vrai_faux",
+     "affirmation": "Le débrief se fait à froid, sur le mécanisme, jamais sur les torts.",
+     "bonneReponse": true,
+     "feedback": "vrai. L'essentiel du pont tient là. Version réparation : qu'est-ce qui déclenche, qu'est-ce qui manque, qu'est-ce qu'on change de petit. Un autre jour que l'accroc, toujours.",
+     "contexte": "Pont avec Gestion des conflits, niveau 6 (aucun prérequis)."
+    },
+    {
+     "id": "CFS.8.S5.E4",
+     "type": "qcm_multi",
+     "question": "Coche ce qui compose l'atelier de réparation complet.",
+     "options": [
+      "la grammaire en 3 temps : reconnaître, réparer, reprendre",
+      "la proportionnalité : le oups pardon pour les broutilles",
+      "le débrief à froid pour l'accroc récurrent",
+      "le rituel de reprise choisi à 2",
+      "le registre détaillé des accrocs passés, tenu à jour"
+     ],
+     "bonnesReponses": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "feedback": "l'intrus est un livre de comptes, et la caisse est fermée : un registre d'accrocs est une rancune avec un classeur. L'atelier répare, il n'archive pas."
+    },
+    {
+     "id": "CFS.8.S5.E5",
+     "type": "auto_positionnement",
+     "kicker": "Verdict du fil rouge",
+     "question": "Verdict du fil rouge. Ton chantier de réparation pour la suite, c'est :",
+     "options": [
+      "soigner mes reconnaissances : le fait, l'impact, zéro mais",
+      "demander ce qui aiderait avant de réparer, et suivre la réponse",
+      "reprendre pour de vrai : sortir 1 vieille ardoise réglée de la caisse",
+      "co-créer notre rituel de reprise, et l'utiliser"
+     ],
+     "feedbacksParOption": [
+      "les reconnaissances : le temps 1 conditionne tout le reste, chantier fondamental.",
+      "la question d'abord : le réflexe qui remet le métreur à sa place, en face.",
+      "l'ardoise sortie : le chantier le plus libérateur, pour toi la première.",
+      "le rituel : la co-création qui rend chaque retour visible, et un peu plus doux."
+     ],
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "CFS.8.F5",
+    "texte": "toutes les réparations ne méritent pas la grammaire complète : un oups pardon est une vraie réparation à sa taille. Et pour l'accroc qui revient : le débrief à froid, sur le mécanisme, jamais sur les torts."
+   },
+   "action": {
+    "declencheur": "à mon prochain accroc, petit ou moyen, donné ou reçu.",
+    "action": "j'applique mon chantier de réparation 1 fois, et je note en 1 phrase ce que ça a changé.",
+    "variante": "dimanche, échangez vos phrases si vous en avez envie, sans rejouer l'accroc, la caisse reste fermée.",
+    "varianteBis": "garde ta phrase précieusement, elle ouvre le niveau 9.",
+    "varianteBisLabel": "Variante solo",
+    "saisie": {
+     "id": "CFS.8.S5.PRED",
+     "etiquette": "Ton pari pour le niveau 9",
+     "placeholder": "Ce qu'a changé mon chantier de réparation appliqué 1 fois au prochain accroc, noté en 1 phrase : appliqué et noté, appliqué et repéré après coup, ou pas d'accroc cette semaine"
+    }
+   }
+  }
+ ],
+ "quiz": {
+  "seuil": 7,
+  "questions": [
+   {
+    "id": "CFS.8.Q1",
+    "type": "qcm",
+    "question": "La grammaire de la réparation, c'est :",
+    "options": [
+     "reconnaître, réparer, reprendre",
+     "s'excuser, offrir, oublier",
+     "expliquer, compenser, tourner la page"
+    ],
+    "bonneReponse": 0
+   },
+   {
+    "id": "CFS.8.Q2",
+    "type": "qcm",
+    "question": "Une vraie reconnaissance contient :",
+    "options": [
+     "le fait précis, l'impact nommé, la responsabilité prise",
+     "le contexte d'abord, pour qu'on comprenne",
+     "une promesse solennelle d'irréprochabilité"
+    ],
+    "bonneReponse": 0
+   },
+   {
+    "id": "CFS.8.Q3",
+    "type": "vrai_faux",
+    "affirmation": "Pardon si tu l'as mal pris est une vraie excuse.",
+    "bonneReponse": false
+   },
+   {
+    "id": "CFS.8.Q4",
+    "type": "qcm",
+    "question": "La réparation se proportionne :",
+    "options": [
+     "à la culpabilité ressentie",
+     "à l'impact chez l'autre, découvert en demandant ce qui aiderait",
+     "au prix du geste"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "CFS.8.Q5",
+    "type": "qcm",
+    "question": "Vous vous étiez promis de regarder la série ensemble, et tu as regardé 2 épisodes en solo. C'est dit, il faut le réparer. La reconnaissance complète, c'est :",
+    "options": [
+     "pardon, mais tu avais bien regardé sans moi le mois dernier",
+     "j'ai regardé 2 épisodes en solo, alors qu'on se l'était promis. Notre rituel comptait, et je l'ai abîmé. Qu'est-ce qui t'aiderait ?",
+     "commander le coffret collector en compensation, sans en reparler"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "CFS.8.Q6",
+    "type": "qcm",
+    "question": "S'auto-punir après un accroc :",
+    "options": [
+     "prouve la sincérité et répare",
+     "déplace le projecteur : la personne blessée console au lieu de recevoir",
+     "accélère la reprise"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "CFS.8.Q7",
+    "type": "vrai_faux",
+    "affirmation": "Reprendre, c'est oublier l'accroc et approuver ce qui s'est passé.",
+    "bonneReponse": false
+   },
+   {
+    "id": "CFS.8.Q8",
+    "type": "qcm",
+    "question": "Face à une broutille, le pain oublié, le retard de 10 minutes :",
+    "options": [
+     "la grammaire complète, par principe",
+     "un oups pardon à sa taille : sur-réparer épuise et rend les vraies réparations suspectes",
+     "le silence : trop petit pour un mot"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "CFS.8.Q9",
+    "type": "qcm",
+    "question": "Les 3 tests qui séparent le secret du jardin, c'est :",
+    "options": [
+     "l'impact, le poids, la vitalité",
+     "l'âge, le sujet, la durée",
+     "l'avis des proches, la morale, l'habitude"
+    ],
+    "bonneReponse": 0
+   },
+   {
+    "id": "CFS.8.Q10",
+    "type": "qcm",
+    "question": "Le soutien invisible est souvent le plus efficace parce qu'il :",
+    "options": [
+     "coûte moins cher",
+     "n'endette pas, ne souligne pas l'incapacité, n'ajoute aucune pression",
+     "évite les conversations"
+    ],
+    "bonneReponse": 1
+   }
+  ],
+  "messageValidation": "bravo, niveau 8 validé, et avec lui la 2e consolidation de la dimension : te voilà ⟨artisane|artisan⟩ de la réparation. Tu tiens l'atelier complet : la grammaire en 3 temps, la reconnaissance sans mais, la réparation à la taille de l'impact, la reprise qui cesse de facturer, la proportionnalité, le débrief à froid, et votre rituel de reprise, votre première co-création. Ton chantier est choisi, ton prochain accroc a déjà sa grammaire. Au niveau 9, tu abordes le chemin le plus exigeant : reconstruire après une trahison, à ton rythme, sans obligation de rester ni de partir, avec des repères pour traverser ce qui semble infranchissable.",
+  "messageEchec": "pas encore 7 sur 10, et ce n'est pas étonnant : ce niveau bouscule des réflexes appris très tôt, s'excuser en se justifiant, réparer en se punissant, clore en faisant semblant. Relis la fiche de la session 2 pour la reconnaissance et celle de la session 4 pour la reprise, puis reviens quand tu te sens ⟨prête|prêt⟩. Les accrocs attendront, ils attendent toujours, et ta grammaire, elle, est déjà en train de pousser."
+ },
+ "sources": [
+  "John Gottman : les tentatives de reparation comme marqueur des couples qui durent, et la vitesse de reparation comme predicteur plus fiable que la frequence des accrocs.",
+  "Harriet Lerner, Why Won't You Apologize? : l'anatomie des vraies et des fausses excuses, le mais qui efface, et la reconnaissance sans justification.",
+  "Aaron Lazare, On Apology : la mecanique de l'excuse qui repare, avec les besoins de la personne blessee au centre du processus.",
+  "Gary Chapman et Jennifer Thomas, When Sorry Isn't Enough : chacun recoit la reparation dans un langage different, d'ou la question qui precede le geste."
+ ],
+ "special": null
+}
