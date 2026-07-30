@@ -1,0 +1,949 @@
+{
+ "id": "PJC.2",
+ "dimension": "projet_commun",
+ "niveau": 2,
+ "titre": "les rituels qui tiennent le nous",
+ "phase": "comprendre",
+ "sessions": [
+  {
+   "numero": 1,
+   "titre": "habitude ou rituel ?",
+   "rappelsTitre": "Depuis le niveau 1",
+   "rappels": [
+    {
+     "id": "PJC.2.S1.R1",
+     "type": "qcm",
+     "question": "Un projet commun, c'est d'abord :",
+     "options": [
+      "un objectif à atteindre, avec une date",
+      "du sens partagé au quotidien, avec ou sans objectif en vue",
+      "un rêve identique chez les 2"
+     ],
+     "bonneReponse": 1,
+     "feedback": "les projets sont optionnels, le sens ne l'est pas.",
+     "contexte": "Si tu arrives du niveau 1, ces 3 questions réveillent tes acquis. Sinon, bienvenue : chacune t'offre l'essentiel en 1 phrase, et tout le reste s'apprend ici."
+    },
+    {
+     "id": "PJC.2.S1.R2",
+     "type": "qcm",
+     "question": "Le sens partagé se lit à 4 étages. Lesquels ?",
+     "options": [
+      "les rituels, les rôles, les buts, les symboles",
+      "les mots, les gestes, les cadeaux, le temps",
+      "le passé, le présent, le futur, les projets"
+     ],
+     "bonneReponse": 0,
+     "feedback": "aucun ne domine, et ce niveau ouvre le premier de la liste.",
+     "contexte": "Depuis le niveau 1."
+    },
+    {
+     "id": "PJC.2.S1.R3",
+     "type": "qcm",
+     "question": "Par où commence-t-on quand la carte du nous est posée ?",
+     "options": [
+      "par la friche, pour régler le problème",
+      "par l'étage le plus vivant, jamais par la friche de front",
+      "par un score des 4 étages"
+     ],
+     "bonneReponse": 1,
+     "feedback": "l'appui d'abord, le chantier à son heure.",
+     "contexte": "Depuis le niveau 1."
+    },
+    {
+     "id": "PJC.2.S1.P1",
+     "type": "auto_positionnement",
+     "kicker": "Vérification de ta prédiction",
+     "rappelStockage": {
+      "exerciceId": "PJC.1.S5.PRED",
+      "etiquette": "Ta carte de saison du niveau 1 (le moment vivant + le terrain de la friche)",
+      "repli": "Si tu commences le programme ici : pas de pari à vérifier, juste une photo d'entrée. Pose 1 phrase sur le moment régulier qui vous ressemble le plus en ce moment (un café, un trajet, un message, ce que tu veux), ou note « aucun ne me vient », réponse tout aussi valable. Cette phrase servira dès la session 3, quand l'inventaire s'ouvrira."
+     },
+     "question": "La semaine dernière, tu as posé un pari : dans les 7 jours, savourer en conscience 1 moment de votre étage vivant, et noter en 1 phrase le terrain où la friche s'est vue. Où en es-tu ? (Si tu commences le programme ici : pas de pari à vérifier, juste une photo d'entrée. Pose 1 phrase sur le moment régulier qui vous ressemble le plus, ou note « aucun ne me vient ». Elle servira dès la session 3.)",
+     "options": [
+      "Fait, les 2 phrases sont là",
+      "Fait, mais repéré après coup",
+      "Pas d'occasion, ou pas encore"
+     ],
+     "feedbacksParOption": [
+      "magnifique. Tu tiens ta carte de saison, et elle va servir dès mercredi pour l'inventaire. Relis tes 2 phrases avant de continuer.",
+      "ça compte pleinement. Un moment vivant reconnu après coup muscle exactement le même regard. Note tes phrases maintenant si tu veux.",
+      "permis, et sans date limite. Les étages vivants ont ceci de bien qu'ils reviennent. Ce niveau se suit très bien sans les phrases."
+     ],
+     "stocke": true
+    }
+   ],
+   "fiche": {
+    "titre": "un rituel est une habitude qui dit quelque chose",
+    "resume": "Voici l'idée pivot de la semaine : **un rituel est une habitude qui dit quelque chose**. Une habitude, c'est une répétition qui fait tourner la maison : utile, muette, interchangeable. Un rituel, c'est une répétition qui fait tenir le nous : si on l'enlevait, quelque chose manquerait au lien, pas à l'organisation.\n\n3 ingrédients font le rituel : la **répétition** (ça revient, à son rythme), l'**intention** (c'est à vous : choisi, ou tenu parce qu'on y tient), la **signification** (ça dit quelque chose du nous). Retire le 3e ingrédient, il reste une habitude. Très bien aussi : un couple a besoin d'habitudes muettes, on ne ritualise pas tout.\n\nEt la **taille n'y fait rien** : le message de midi en 3 mots peut porter plus de sens que le grand dîner annuel. Ce qui compte se mesure au manque, jamais au spectacle.",
+    "contenu": "Promesse tenue : à la fin du niveau 1, une promesse t'attendait, « Le niveau 2 t'attend pour l'inventaire de vos rituels : repérer ceux qui tiennent votre nous, protéger leur sens sans figer leur forme. » Nous y sommes, et ta carte du nous va servir dès aujourd'hui : l'étage des rituels vient de gagner sa loupe. Et si tu commences ton parcours ici, sans avoir suivi le niveau 1 : bienvenue. Les rappels de ce niveau te donnent les 3 idées utiles venues d'avant, et tout le reste s'apprend ici.\n\nLa recherche sur les familles fait exactement cette distinction : les routines servent l'intendance (ça fait tourner), les rituels portent du symbolique (ça fait tenir). Les 2 sont utiles, les 2 coexistent, et confondre les 2 fait rater l'essentiel dans les 2 sens : on s'épuise à ritualiser la logistique, ou on laisse mourir un rituel en croyant simplifier l'agenda.\n\nBeaucoup de rituels sont invisibles à leurs propres yeux. On découvre souvent qu'un moment était un rituel le jour où il manque : le détour qu'on ne fait plus, la phrase du soir qui a disparu. D'où le **test du manque**, ton outil de la semaine : si cette répétition sautait 3 semaines, est-ce que quelque chose manquerait au nous, ou seulement à l'organisation ? Réponse nous : rituel probable. Réponse organisation : habitude, précieuse autrement.\n\nDernier garde-fou : une habitude n'a aucun devoir de devenir rituel. Le tri de cette semaine décrit, il ne prescrit rien. Ta carte du niveau 1 décrivait votre saison sans la noter : même esprit ici, à l'étage des rituels."
+   },
+   "exercices": [
+    {
+     "id": "PJC.2.S1.E1",
+     "type": "vrai_faux",
+     "affirmation": "Une répétition quotidienne est forcément un rituel.",
+     "bonneReponse": false,
+     "feedback": "faux. La répétition est nécessaire, jamais suffisante : sans intention ni signification, c'est une habitude. Utile, mais muette."
+    },
+    {
+     "id": "PJC.2.S1.E2",
+     "type": "qcm",
+     "question": "Chaque samedi matin, vous faites les courses ensemble par pure logistique. Et sur le trajet du retour, vous prenez toujours le petit détour par le marché aux fleurs, sans aucune raison pratique. Qu'est-ce qui est quoi ?",
+     "options": [
+      "tout est rituel : vous êtes ensemble",
+      "tout est habitude : ça se répète chaque semaine",
+      "les courses relèvent de l'habitude (l'intendance), le détour est un rituel probable : aucune utilité, et pourtant vous y tenez. Il dit quelque chose de vous",
+      "rien n'est un rituel tant que ce n'est pas déclaré à voix haute"
+     ],
+     "bonneReponse": 2,
+     "feedback": "le détour passe le test du manque : supprime-le 3 semaines, et quelque chose manquera au nous, pas à l'organisation. Aucun rituel n'a besoin d'être déclaré pour exister."
+    },
+    {
+     "id": "PJC.2.S1.E3",
+     "type": "qcm",
+     "question": "Les 3 ingrédients d'un rituel sont :",
+     "options": [
+      "la répétition, le budget, la durée",
+      "la répétition, l'intention, la signification",
+      "la spontanéité, la surprise, le romantisme",
+      "la régularité, le lieu, les photos souvenirs"
+     ],
+     "bonneReponse": 1,
+     "feedback": "la répétition (ça revient), l'intention (c'est à vous), la signification (ça dit le nous). Le romantisme est optionnel, le sens ne l'est pas."
+    },
+    {
+     "id": "PJC.2.S1.E4",
+     "type": "tri",
+     "consigne": "Classe chaque élément : habitude (précieuse et muette), ou rituel probable (ça dit quelque chose du nous) ?",
+     "categories": [
+      "Habitude",
+      "Rituel probable"
+     ],
+     "items": [
+      {
+       "texte": "Le plein d'essence du dimanche, à tour de rôle.",
+       "categorie": 0
+      },
+      {
+       "texte": "La phrase code que vous dites toujours avant de raccrocher.",
+       "categorie": 1
+      },
+      {
+       "texte": "Les dents brossées côte à côte chaque soir.",
+       "categorie": 0
+      },
+      {
+       "texte": "Le toast du vendredi soir, même avec un verre d'eau.",
+       "categorie": 1
+      },
+      {
+       "texte": "Le lave-vaisselle vidé en alternance.",
+       "categorie": 0
+      },
+      {
+       "texte": "Le surnom du réveil, chaque matin.",
+       "categorie": 1
+      }
+     ],
+     "feedback": "la frontière vous appartient. Le brossage côte à côte peut devenir un rituel le jour où il porte un clin d'œil à vous. Le test du manque tranche mieux que la logique."
+    },
+    {
+     "id": "PJC.2.S1.E5",
+     "type": "auto_positionnement",
+     "question": "Photo 1 de ce niveau. En pensant à vos moments réguliers, tu dirais plutôt :",
+     "options": [
+      "J'en vois plusieurs qui disent quelque chose de nous.",
+      "J'en vois, mais je ne sais pas encore lesquels comptent vraiment.",
+      "Je vois surtout de la logistique bien huilée.",
+      "Je ne vois pas encore, j'observe."
+     ],
+     "feedbacksParOption": [
+      "bel étage vivant. L'inventaire de mercredi va nommer ce que tu sens déjà, et le choix du témoin sera un plaisir.",
+      "exactement la bonne question. Le test du manque va trier pour toi, session après session.",
+      "la logistique bien huilée est une vraie force, et elle cache souvent 1 ou 2 rituels discrets. On ira les chercher.",
+      "observer est le travail de la semaine. Aucune avance n'est requise pour bien la vivre."
+     ],
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "PJC.2.F1",
+    "texte": "un rituel est une habitude qui dit quelque chose. 3 ingrédients : répétition, intention, signification. La taille n'y fait rien : le sens se mesure au manque, pas au spectacle."
+   },
+   "action": {
+    "declencheur": "ce soir, avant de dormir.",
+    "action": "choisis 1 répétition de votre quotidien et fais-lui passer le test du manque : si elle disparaissait 3 semaines, quelque chose manquerait au nous, ou juste à l'organisation ? Note ta réponse en 1 mot : rituel, habitude, ou à suivre.",
+    "variante": "pose la question à «p» comme un jeu : « à ton avis, si on arrêtait ça 3 semaines, ça manquerait ? »",
+    "varianteBis": "garde ton mot pour l'inventaire de mercredi. C'est sa première entrée.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, on regarde ce que ces petites répétitions font vraiment au lien, et pourquoi elles comptent le plus précisément quand vous n'avez pas le temps."
+  },
+  {
+   "numero": 2,
+   "titre": "ce que les rituels font au lien",
+   "rappels": [
+    {
+     "id": "PJC.2.S2.R1",
+     "type": "qcm",
+     "question": "Qu'est-ce qui sépare un rituel d'une habitude ?",
+     "options": [
+      "la fréquence",
+      "le sens : répétition, intention, signification",
+      "l'ancienneté"
+     ],
+     "bonneReponse": 1,
+     "feedback": "la répétition fait tourner la maison, le rituel fait tenir le nous.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "PJC.2.S2.R2",
+     "type": "qcm",
+     "question": "Comment trancher quand tu hésites entre habitude et rituel ?",
+     "options": [
+      "au feeling, sur le moment",
+      "le test du manque : si ça sautait 3 semaines, le manque toucherait le nous ou l'organisation ?",
+      "en demandant à des amis"
+     ],
+     "bonneReponse": 1,
+     "feedback": "manque côté nous : rituel. Manque côté organisation : habitude.",
+     "contexte": "Hier."
+    }
+   ],
+   "fiche": {
+    "titre": "les rituels, infrastructure du lien",
+    "resume": "Pourquoi ces petites répétitions comptent-elles autant ? Parce qu'elles remplissent 3 fonctions que rien d'autre ne remplit aussi bien.\n\n1. **Point de contact fiable** : le rituel promet un retrouvage sans le renégocier chaque jour. Le message de midi, le café du samedi : on sait qu'on va se retrouver, même les jours moches. Cette prévisibilité affective est un luxe que les grands moments ne donnent pas.\n\n2. **Marqueur de transition** : se quitter le matin, se retrouver le soir, basculer du travail au nous, fermer le week-end. Les rituels font les sas. Sans eux, les mondes se percutent : la journée de bureau débarque dans la cuisine sans frapper.\n\n3. **Filet des saisons chargées** : quand tout bouge (déménagement, surcharge, fatigue), le rituel est ce qui reste debout. 5 minutes de rituel tenu valent mieux qu'un grand moment attendu qui ne vient pas.\n\nD'où l'idée contre-intuitive du jour : les rituels ne sont pas la cerise du couple, ils sont son **infrastructure**. Si tu as suivi Intimité et désir, tu connais les rendez-vous du lien, ces temps choisis et protégés pour vous 2 : les rituels du quotidien en sont la monnaie courante, plus petits, plus fréquents, même métal. Si tu ne l'as pas suivie, cette phrase suffit ici.",
+    "contenu": "L'objection classique mérite une vraie réponse : la routine ne tue-t-elle pas la magie ? Ce qui use, c'est la répétition vide, celle qui a perdu son sens. La répétition pleine fait l'inverse : elle libère l'attention. Quand le cadre est connu, plus besoin de le négocier, et toute l'attention va à l'autre. C'est le paradoxe des rituels : leur prévisibilité ne rétrécit pas la relation, elle lui fait de la place.\n\nUn mot sur les retrouvailles du soir, le rituel le plus rentable de la journée. Les premières minutes donnent le ton de toute la soirée : un sas de 5 minutes (téléphones posés, 1 vraie question) change la couleur des heures qui suivent, pour un coût dérisoire.\n\nEt la saison chargée, justement. Le réflexe presque universel consiste à couper les rituels en premier : pas le temps. C'est le plus mauvais calcul de la maison : ils coûtent le moins et rapportent le plus. Couper le rituel pour gagner 10 minutes, c'est vendre la poutre pour garder la poussière. La bonne manœuvre existe, tu la verras jeudi : on réduit la forme, on garde le rendez-vous."
+   },
+   "exercices": [
+    {
+     "id": "PJC.2.S2.E1",
+     "type": "qcm",
+     "question": "La fonction principale d'un rituel de retrouvailles le soir :",
+     "options": [
+      "vérifier que l'intendance du jour est faite",
+      "créer un sas fiable entre le dehors et le nous",
+      "occuper le temps avant le dîner",
+      "éviter les sujets qui fâchent"
+     ],
+     "bonneReponse": 1,
+     "feedback": "c'est un marqueur de transition : il empêche la journée de bureau de débarquer dans la cuisine sans frapper."
+    },
+    {
+     "id": "PJC.2.S2.E2",
+     "type": "association",
+     "consigne": "Associe chaque moment à la fonction qu'il remplit.",
+     "gauche": [
+      "Le bisou code du départ au travail.",
+      "Le message de midi, même en 3 mots.",
+      "Le thé du soir, tenu pendant tout le mois du déménagement.",
+      "Les 5 minutes canapé avant de parler intendance."
+     ],
+     "droite": [
+      "Point de contact fiable au milieu de la journée.",
+      "Filet d'une saison chargée.",
+      "Marqueur de transition pour se quitter.",
+      "Sas de retrouvailles vers le nous."
+     ],
+     "paires": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "feedback": "un même rituel peut cumuler les fonctions : ce qui compte, c'est de voir ce que chacun fait pour vous."
+    },
+    {
+     "id": "PJC.2.S2.E3",
+     "type": "qcm",
+     "question": "Saison surchargée. «p» propose d'annuler votre marche du dimanche le temps que ça passe. La lecture la plus juste :",
+     "options": [
+      "logique : quand on n'a pas le temps, on coupe",
+      "c'est précisément le moment où elle rapporte le plus : proposer la version 20 minutes plutôt que l'annulation",
+      "accepter, et culpabiliser en silence chaque dimanche",
+      "exiger la marche complète coûte que coûte, même épuisés"
+     ],
+     "bonneReponse": 1,
+     "feedback": "le filet sert pendant la tempête, pas après. Réduire la forme pour garder le rendez-vous protège le sens ; tenir la forme complète par principe épuise. Jeudi creusera exactement cette distinction."
+    },
+    {
+     "id": "PJC.2.S2.E4",
+     "type": "vrai_faux",
+     "affirmation": "La répétition finit toujours par user le lien.",
+     "bonneReponse": false,
+     "feedback": "faux. La répétition vide use. La répétition qui porte du sens rassure, et libère l'attention pour l'autre au lieu de la dépenser en négociation de cadre."
+    },
+    {
+     "id": "PJC.2.S2.E5",
+     "type": "tri",
+     "consigne": "Classe chaque moment : marqueur de transition, ou point de contact fiable ?",
+     "categories": [
+      "Marqueur de transition",
+      "Point de contact fiable"
+     ],
+     "items": [
+      {
+       "texte": "Le bisou du départ, chaque matin.",
+       "categorie": 0
+      },
+      {
+       "texte": "Le message de midi.",
+       "categorie": 1
+      },
+      {
+       "texte": "Les 5 minutes canapé en rentrant.",
+       "categorie": 0
+      },
+      {
+       "texte": "Le vocal du jeudi soir quand l'un des 2 voyage.",
+       "categorie": 1
+      },
+      {
+       "texte": "Le rangement à 2 du dimanche soir, qui ferme le week-end.",
+       "categorie": 0
+      },
+      {
+       "texte": "Le pense à moi à 15h avant un rendez-vous important.",
+       "categorie": 1
+      }
+     ],
+     "feedback": "la frontière est souple, certains moments font les 2 : l'exercice sert à voir les fonctions, pas à ranger parfaitement."
+    }
+   ],
+   "memo": {
+    "id": "PJC.2.F2",
+    "texte": "3 fonctions : point de contact fiable, marqueur de transition, filet des saisons chargées. Les rituels sont l'infrastructure du lien, et c'est quand le temps manque qu'ils rapportent le plus."
+   },
+   "action": {
+    "declencheur": "demain, au moment où vous vous retrouvez en fin de journée.",
+    "action": "offre un sas de 5 minutes avant toute intendance : téléphone posé, 1 vraie question, rien à organiser.",
+    "variante": "dis-le simplement : « 5 minutes nous d'abord, l'intendance après ? »",
+    "varianteBis": "observe ce que contiennent d'habitude les premières minutes de vos retrouvailles, et note-le en 1 phrase. C'est une donnée d'inventaire.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, l'inventaire s'ouvre : tu vas découvrir combien de rituels vous avez déjà sans le savoir, et tu choisiras votre rituel témoin."
+  },
+  {
+   "numero": 3,
+   "titre": "l'inventaire et le rituel témoin",
+   "rappels": [
+    {
+     "id": "PJC.2.S3.R1",
+     "type": "qcm",
+     "question": "Cite les 3 fonctions des rituels dans le lien :",
+     "options": [
+      "point de contact fiable, marqueur de transition, filet des saisons chargées",
+      "occuper, distraire, organiser",
+      "prouver, montrer, rassurer les proches"
+     ],
+     "bonneReponse": 0,
+     "feedback": "3 fonctions que rien d'autre ne remplit aussi bien.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "PJC.2.S3.R2",
+     "type": "qcm",
+     "question": "En pleine saison surchargée, on fait quoi des rituels ?",
+     "options": [
+      "on les coupe en premier, pour gagner du temps",
+      "on les garde en réduisant leur forme",
+      "on les remplace par un grand moment plus tard"
+     ],
+     "bonneReponse": 1,
+     "feedback": "les couper est le plus mauvais calcul : ils coûtent le moins et rapportent le plus.",
+     "contexte": "Hier."
+    }
+   ],
+   "fiche": {
+    "titre": "l'inventaire révèle, il n'invente pas",
+    "resume": "L'inventaire d'aujourd'hui obéit à 1 principe : il **révèle, il n'invente pas**. Vous avez déjà des rituels, souvent invisibles à vos propres yeux. On les cherche petits, réguliers, déjà-là, dans leurs 4 **niches** favorites : les **retrouvailles et séparations** (matins, soirs, départs, retours), les **repas et pauses** (le café, le dimanche midi, l'apéro), les **seuils du temps** (fins de semaine, veilles de départ, premiers jours du mois), les **canaux à distance** (messages, vocaux, appels, pour les journées séparées ou les couples à distance).\n\nPuis vient le choix du **rituel témoin** : 1 rituel, et 1 seul, que tu vas suivre en observation pendant toute la dimension. 3 critères : il **existe déjà** (rien à créer), il revient **au moins 1 fois par semaine**, il est **à vous** (le test de la personne extérieure du niveau 1 fonctionne ici aussi : quelqu'un d'autre n'y comprendrait pas grand-chose).\n\nEt la règle de la phase : le témoin s'observe, il ne se modifie pas. Tu le vis exactement comme d'habitude, tu le regardes vivre, c'est tout.",
+    "contenu": "Pourquoi un témoin ? Parce qu'un point d'observation stable rend visible ce qui change : le rituel restera le même, ton regard s'affinera niveau après niveau, et la différence entre les 2 te montrera le chemin parcouru. C'est un instrument de mesure, pas un chantier.\n\nPourquoi ne pas le modifier ? D'abord parce que l'observation seule change déjà les choses, en douceur : un rituel regardé avec attention reprend souvent des couleurs sans qu'on touche à rien. Ensuite parce que modifier trop tôt, c'est réparer avant d'avoir compris : la règle d'or du niveau 1 s'applique aux rituels comme au reste.\n\nEt si l'inventaire semble vide ? 3 gestes. Regarder plus petit : le « bonne nuit » particulier, le geste du café, la phrase code comptent à part entière. Vérifier les 4 niches une à une : la niche à distance est la plus oubliée. Et si c'est encore vide : le constat est une information de carte, jamais une faute. La friche des rituels a son chemin dans la dimension, et ta photo d'entrée de lundi, si tu en as posé une, est déjà un début de piste. Rien ne presse, rien ne se force."
+   },
+   "exercices": [
+    {
+     "id": "PJC.2.S3.E1",
+     "type": "tri",
+     "consigne": "Classe chaque candidat : bon candidat rituel témoin, ou candidat à écarter ?",
+     "categories": [
+      "Bon candidat témoin",
+      "Candidat à écarter"
+     ],
+     "items": [
+      {
+       "texte": "Le café du samedi matin, chaque semaine depuis des années.",
+       "categorie": 0
+      },
+      {
+       "texte": "Le grand week-end d'anniversaire, 1 fois par an.",
+       "categorie": 1
+      },
+      {
+       "texte": "Le bonne nuit code de chaque soir.",
+       "categorie": 0
+      },
+      {
+       "texte": "Le rituel dont vous rêvez mais qui n'existe pas encore.",
+       "categorie": 1
+      },
+      {
+       "texte": "Le vocal du mercredi, quand l'un des 2 rentre tard.",
+       "categorie": 0
+      },
+      {
+       "texte": "Les vacances d'été.",
+       "categorie": 1
+      }
+     ],
+     "feedback": "les 3 critères tranchent : existant, au moins hebdomadaire, à vous. L'anniversaire annuel et l'été sont trop rares pour être observés sur la dimension, le rituel rêvé n'existe pas encore (et cette semaine, on ne crée rien)."
+    },
+    {
+     "id": "PJC.2.S3.E2",
+     "type": "qcm",
+     "question": "Tu ouvres l'inventaire, et rien ne vient. La page reste blanche, c'est décourageant. Le meilleur mouvement :",
+     "options": [
+      "conclure que votre couple n'a pas de rituels, et que c'est mauvais signe",
+      "chercher plus petit (la phrase du matin, le geste du soir), passer les 4 niches une à une, et si c'est encore vide, noter le constat comme une information de carte, sans procès",
+      "créer 3 rituels immédiatement pour combler le vide",
+      "refermer l'inventaire : ce niveau n'est pas pour vous"
+     ],
+     "bonneReponse": 1,
+     "feedback": "créer dans la panique force la phase (on observe, on ne crée pas encore) et les greffes plantées dans la panique prennent rarement. Conclure au vide transforme un constat en verdict : le niveau 1 a montré mieux."
+    },
+    {
+     "id": "PJC.2.S3.E3",
+     "type": "association",
+     "consigne": "Associe chaque rituel à sa niche.",
+     "gauche": [
+      "Le bisou code du matin, avant de partir chacun de son côté.",
+      "Le dimanche midi chez vous, téléphones au tiroir.",
+      "Le rangement à 2 qui ferme le week-end, le dimanche soir.",
+      "Le vocal de bonne nuit, les soirs de déplacement."
+     ],
+     "droite": [
+      "Les repas et pauses.",
+      "Les canaux à distance.",
+      "Les retrouvailles et séparations.",
+      "Les seuils du temps."
+     ],
+     "paires": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "feedback": "les 4 niches couvrent l'essentiel des journées : c'est pour ça que l'inventaire y trouve presque toujours quelque chose."
+    },
+    {
+     "id": "PJC.2.S3.E4",
+     "type": "qcm_multi",
+     "question": "Parmi ces 6 moments, lesquels respectent les 3 critères du rituel témoin ? Plusieurs réponses possibles.",
+     "options": [
+      "Le café du samedi matin, hebdomadaire, bien à vous.",
+      "Le restaurant des grandes occasions.",
+      "Le message de midi, quotidien, avec votre formule à vous.",
+      "Le rituel des vacances, 2 fois par an.",
+      "La série du mardi soir, sous le même plaid, chaque semaine.",
+      "L'idée de vous mettre à courir ensemble, un jour."
+     ],
+     "bonnesReponses": [
+      0,
+      2,
+      4
+     ],
+     "feedback": "le restaurant des grandes occasions et le rituel des vacances sont trop rares pour l'observation, l'idée de courir n'existe pas encore. Existant, au moins hebdomadaire, à vous : les 3 critères, toujours."
+    },
+    {
+     "id": "PJC.2.S3.E5",
+     "type": "auto_positionnement",
+     "question": "Photo 2 de ce niveau. Ton rituel témoin, à cette heure :",
+     "options": [
+      "Choisi : il coulait de source.",
+      "Choisi, après hésitation entre 2 finalistes.",
+      "Pas encore : j'ai des candidats, je me donne la semaine.",
+      "L'inventaire est maigre : mon témoin sera le premier petit régulier que je repère ces jours-ci."
+     ],
+     "feedbacksParOption": [
+      "l'évidence est un bon signe. Vérifie juste les 3 critères, puis ouvre son carnet dès demain.",
+      "trancher entre 2 vivants est un problème de riche. Le finaliste écarté reste sur ta carte, il ne perd rien.",
+      "la semaine suffit largement. Observe tes candidats vivre, le bon se désignera tout seul.",
+      "autorisé, et même précieux : guetter l'apparition d'un candidat, c'est déjà de l'inventaire. Ta photo d'entrée de lundi peut aussi servir de piste."
+     ],
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "PJC.2.F3",
+    "texte": "l'inventaire révèle, il n'invente pas : chercher petit, régulier, déjà-là, dans les 4 niches. Le témoin : 1 seul, existant, au moins hebdomadaire, à vous. On l'observe, on n'y touche pas."
+   },
+   "action": {
+    "declencheur": "demain, au moment où ton rituel témoin (ou ton meilleur candidat) a lieu.",
+    "action": "vis-le exactement comme d'habitude, et note juste après 1 phrase : qu'est-ce qu'il a dit de nous, cette fois ?",
+    "variante": "partage ta phrase avec «p» si l'envie est là, sans annoncer d'étude en cours.",
+    "varianteBis": "ta phrase ouvre le carnet du témoin. On le retrouvera plus loin dans la dimension.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, la question qui sauve les rituels fatigués : quand la forme continue mais que le cœur n'y est plus, qu'est-ce qu'on protège au juste ?"
+  },
+  {
+   "numero": 4,
+   "titre": "le sens avant la forme",
+   "rappels": [
+    {
+     "id": "PJC.2.S4.R1",
+     "type": "qcm",
+     "question": "Les 3 critères du rituel témoin ?",
+     "options": [
+      "il est ancien, rare et solennel",
+      "il existe déjà, il revient au moins 1 fois par semaine, il est à vous",
+      "il plaît autant aux 2, il est daté, il est déclaré"
+     ],
+     "bonneReponse": 1,
+     "feedback": "et on l'observe sans le modifier.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "PJC.2.S4.R2",
+     "type": "qcm",
+     "question": "Que fait l'inventaire quand la page semble blanche ?",
+     "options": [
+      "il conclut que le couple n'a pas de rituels",
+      "il cherche plus petit, passe les 4 niches une à une, et note un éventuel vide comme une information de carte",
+      "il crée 3 rituels pour combler"
+     ],
+     "bonneReponse": 1,
+     "feedback": "un vide est une information de carte, jamais une faute.",
+     "contexte": "Hier."
+    }
+   ],
+   "fiche": {
+    "titre": "les 2 morts d'un rituel",
+    "resume": "Un rituel meurt de 2 morts, et aucune n'est un crime. L'**abandon** : il saute, encore, puis disparaît sans que personne ne le décide. L'histoire et les saisons du niveau 1, appliquées aux rituels. La **momification** : la forme continue, le sens est parti. On le fait parce qu'on le fait, et il pèse.\n\nLe diagnostic tient en 1 question : **qu'est-ce qu'on protège, la forme ou le sens ?** Le sens survit très bien à un changement de forme : le café du samedi devenu marche du samedi reste le même rendez-vous. La forme sans le sens, elle, fabrique de la corvée déguisée en tradition.\n\n2 gestes protègent le sens. Le dire : « pas ce soir, et j'y tiens toujours » garde le rendez-vous vivant même sauté, quand le silence à contrecœur le laisse mourir 2 fois. Et lire sans procès : un rituel qui grince n'accuse personne, exactement comme la friche du niveau 1.\n\nUne frontière, enfin. Un rituel de couple se renégocie librement, dans les 2 sens, à tout moment. Si un moment obligé sert à surveiller, à contrôler tes allées et venues ou à exiger des comptes sous pression ou sous peur, ce n'est pas un rituel : c'est un autre registre. Le 3919 (anonyme, gratuit, 24 heures sur 24) et le 17 existent pour ça.",
+    "contenu": "La momification frappe d'abord les meilleurs rituels, et c'est logique : les plus anciens ont si bien marché qu'on n'ose plus y toucher, par superstition douce. C'est l'inverse qui protège : un rituel qui a de la valeur mérite qu'on vérifie de temps en temps que sa forme lui va encore, comme on ajuste un vêtement aimé.\n\nLa phrase qui sauve tient en peu de mots : « qu'est-ce que ce moment nous fait, en ce moment ? » Posée sans gravité, à l'occasion, jamais en réunion de crise. Elle distingue en douceur la fatigue de la forme (on change la forme) et l'usure du sens (on se le dit, et on regarde ensemble).\n\nLe cas du rituel asymétrique mérite 1 mot : l'un y tient plus que l'autre. L'asymétrie d'envie du niveau 1 s'applique ici mot pour mot : aucune des 2 voix n'a tort, vouloir moins n'est pas aimer moins, et le dire vaut toujours mieux que subir en silence ou renoncer en silence.\n\nEt ce que ce niveau ne demande pas : réparer. Cette semaine apprend à poser le diagnostic. Les outils de renégociation viennent plus loin dans la dimension, avec la méthode. Diagnostiquer sans réparer est frustrant 1 jour et payant 10 ans : c'est le prix du geste juste."
+   },
+   "exercices": [
+    {
+     "id": "PJC.2.S4.E1",
+     "type": "qcm",
+     "question": "Votre apéro du vendredi, autrefois adoré, est devenu une contrainte : vous êtes fatigués, il se fait par automatisme, et il pèse. La lecture la plus juste :",
+     "options": [
+      "le couple s'essouffle, c'est le vrai message",
+      "il faut le tenir coûte que coûte : c'est votre tradition",
+      "la forme s'est peut-être décalée du sens : le rendez-vous du vendredi peut changer de forme (plus court, plus doux, un autre moment) sans rien perdre de ce qu'il dit",
+      "le supprimer sans en parler, ça fera de l'air"
+     ],
+     "bonneReponse": 2,
+     "feedback": "voir le couple s'essouffler transforme un rituel fatigué en verdict. Le tenir coûte que coûte momifie. Le supprimer en silence abandonne, la pire des 2 morts combinées. Le seul diagnostic utile : forme ou sens ?"
+    },
+    {
+     "id": "PJC.2.S4.E2",
+     "type": "remise_en_ordre",
+     "consigne": "Remets dans l'ordre les 4 temps du diagnostic d'un rituel qui grince.",
+     "items": [
+      "Poser la question du sens : qu'est-ce que ce moment nous fait, en ce moment ?",
+      "Garder la conclusion pour une conversation à 2, sans procès.",
+      "Nommer le constat : ça pèse, ça saute, ou ça tourne à vide.",
+      "Distinguer ce qui fatigue : la forme, ou le sens qui est parti."
+     ],
+     "ordreCorrect": [
+      2,
+      0,
+      3,
+      1
+     ],
+     "feedback": "le constat d'abord (des faits), la question du sens ensuite, la distinction forme ou sens, et la conclusion attend les 2 voix. La méthode du niveau 1 s'applique, version rituels."
+    },
+    {
+     "id": "PJC.2.S4.E3",
+     "type": "qcm",
+     "question": "La momification d'un rituel, c'est :",
+     "options": [
+      "sa disparition progressive, saut après saut",
+      "sa forme qui continue quand son sens est parti",
+      "son changement de forme au fil des saisons",
+      "son grand âge"
+     ],
+     "bonneReponse": 1,
+     "feedback": "la disparition, c'est l'abandon, l'autre mort. Le changement de forme est souvent un signe de santé, et l'âge n'a jamais tué un rituel qui garde son sens."
+    },
+    {
+     "id": "PJC.2.S4.E4",
+     "type": "association",
+     "consigne": "Associe chaque geste à son effet sur le rituel.",
+     "gauche": [
+      "« Pas ce soir, et j'y tiens toujours. »",
+      "Le faire quand même, à contrecœur, sans rien dire.",
+      "« Et si notre café devenait une marche, en ce moment ? »",
+      "« On le fait parce qu'on l'a toujours fait. »"
+     ],
+     "droite": [
+      "Nourrit la momification : la forme tourne, le sens s'évapore.",
+      "Garde le sens vivant en libérant la forme, le temps d'un soir.",
+      "Avance sans boussole : la forme commande, personne ne vérifie le sens.",
+      "Change la forme pour servir le sens : le rendez-vous reste le même."
+     ],
+     "paires": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     "feedback": "le fil commun : chaque fois que le sens est dit, il vit. Chaque fois qu'il est tu, la forme prend le volant."
+    },
+    {
+     "id": "PJC.2.S4.E5",
+     "type": "vrai_faux",
+     "affirmation": "Changer la forme d'un rituel, c'est le trahir.",
+     "bonneReponse": false,
+     "feedback": "faux. C'est souvent le sauver. On protège le sens, la forme est à son service : le café qui devient marche reste le même rendez-vous."
+    }
+   ],
+   "memo": {
+    "id": "PJC.2.F4",
+    "texte": "2 morts guettent un rituel : l'abandon et la momification. La question qui sauve : on protège quoi, la forme ou le sens ? Sauter en le disant vaut mieux que tenir en silence, et la forme peut changer sans que le sens bouge."
+   },
+   "action": {
+    "declencheur": "au prochain rituel qui a lieu, le témoin ou un autre.",
+    "action": "juste après, pose-toi la question en silence : aujourd'hui, ce moment a plutôt nourri, plutôt pesé, ou plutôt tourné à vide ? Note la réponse en 1 mot, sans conclusion.",
+    "variante": "si l'échange est léger, demande à «p» sa version du même moment, en curiosité, jamais en audit.",
+    "varianteBis": "ton mot rejoint le carnet du témoin. 1 observation de plus, aucun verdict.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, tout s'assemble : la carte des rituels, la règle d'or de la dimension version rituels, et le pari de la semaine."
+  },
+  {
+   "numero": 5,
+   "titre": "la carte des rituels",
+   "rappels": [
+    {
+     "id": "PJC.2.S5.R1",
+     "type": "qcm",
+     "question": "Les 2 morts d'un rituel, et la question qui sauve ?",
+     "options": [
+      "l'oubli et le hasard ; la question : est-ce grave ?",
+      "l'abandon et la momification ; la question : qu'est-ce qu'on protège, la forme ou le sens ?",
+      "la routine et la surprise ; la question : est-ce assez original ?"
+     ],
+     "bonneReponse": 1,
+     "feedback": "2 morts, 1 seule bonne question.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "PJC.2.S5.R2",
+     "type": "qcm",
+     "question": "En saison surchargée, pourquoi garder les rituels en version réduite ?",
+     "options": [
+      "par principe, pour ne rien lâcher",
+      "parce que c'est le filet : ils coûtent le moins, rapportent le plus, et 5 minutes tenues valent mieux qu'un grand moment qui ne vient pas",
+      "pour les montrer aux autres"
+     ],
+     "bonneReponse": 1,
+     "feedback": "le filet sert pendant la tempête, pas après.",
+     "contexte": "Retour à la session 2."
+    }
+   ],
+   "fiche": {
+    "titre": "la carte des rituels, photo de saison",
+    "resume": "La carte des rituels tient sur 4 lignes, comme la carte du nous. Vos **2 ou 3 rituels vivants**, nommés avec leur fonction (contact, transition, filet). Votre **rituel témoin**, celui qu'on suit. **1 rituel en veille** éventuel, abandonné ou momifié, noté sans procès et sans obligation de relance : son heure viendra si vous la choisissez. Et la **date** : photo de saison, jamais bulletin.\n\nLa règle d'or de la dimension, version rituels : **protéger le sens, pas la forme**. C'est elle qui guidera plus tard les renégociations, les relances et les créations. Cette semaine, elle guide seulement le regard.\n\nEt la carte se dessine entièrement **en solo** si besoin : observer ne demande la permission de personne, et un rituel témoin s'observe très bien même quand «p» n'observe rien du tout.\n\nLa suite, maintenant. Le niveau 3 t'attend pour écouter les rêves sous les choix : ce que vos envies disent vraiment, avant toute décision.",
+    "contenu": "Ce que la carte des rituels n'est pas, en 3 refus. Pas un programme d'animation du couple : la quantité n'y fait rien, 2 rituels pleins battent 10 rituels tenus. Pas une liste de tâches : le rituel en veille n'est pas une dette, il est une information. Pas un audit de l'autre : le carnet du témoin décrit des moments, jamais des personnes.\n\nPourquoi si peu d'éléments ? Parce que l'attention est la ressource rare du couple moderne. 1 témoin bien regardé apprend plus que 10 rituels survolés, et 3 lignes qu'on relit valent mieux que 30 qu'on oublie.\n\nLe lien avec la carte du niveau 1, pour finir. L'étage des rituels vient de gagner sa loupe. Si ta friche du niveau 1 était ici, tu as maintenant le vocabulaire pour la regarder sans la forcer : abandon ou momification, forme ou sens, et la relance aura ses outils plus loin. Si ton étage vivant était ici, tu sais désormais pourquoi il porte autant : contact, transition, filet. Dans les 2 cas, le pari de la semaine est le même : observer, pas créer. Les rituels continuent de vivre pendant qu'on regarde ailleurs. C'est exactement leur métier."
+   },
+   "exercices": [
+    {
+     "id": "PJC.2.S5.E1",
+     "type": "qcm_multi",
+     "question": "Que met-on sur la carte des rituels ? Plusieurs réponses possibles.",
+     "options": [
+      "2 ou 3 rituels vivants, avec leur fonction.",
+      "Le rituel témoin.",
+      "La liste des rituels à créer d'urgence.",
+      "1 rituel en veille éventuel, sans obligation de relance.",
+      "Un score de qualité rituelle du couple.",
+      "La date de la photo."
+     ],
+     "bonnesReponses": [
+      0,
+      1,
+      3,
+      5
+     ],
+     "feedback": "aucune liste d'urgence : la phase observe. Aucun score : une carte décrit, elle ne note pas, ni au niveau 1 ni ici."
+    },
+    {
+     "id": "PJC.2.S5.E2",
+     "type": "tri",
+     "consigne": "Classe chaque décision : le sens commande, ou la forme commande ?",
+     "categories": [
+      "Le sens commande",
+      "La forme commande"
+     ],
+     "items": [
+      {
+       "texte": "Raccourcir la marche à 20 minutes la semaine du déménagement.",
+       "categorie": 0
+      },
+      {
+       "texte": "Tenir le dîner du jeudi que tout le monde subit, parce que c'est jeudi.",
+       "categorie": 1
+      },
+      {
+       "texte": "Déplacer le café du samedi au dimanche ce mois-ci, pour le garder vivant.",
+       "categorie": 0
+      },
+      {
+       "texte": "Refuser de changer le restaurant rituel qui a perdu son charme, par principe.",
+       "categorie": 1
+      },
+      {
+       "texte": "Dire pas ce soir, et j'y tiens toujours.",
+       "categorie": 0
+      },
+      {
+       "texte": "Prolonger le rituel du soir même épuisés, pour la régularité parfaite.",
+       "categorie": 1
+      }
+     ],
+     "feedback": "le critère est toujours le même : la forme est au service du sens, jamais l'inverse."
+    },
+    {
+     "id": "PJC.2.S5.E3",
+     "type": "qcm",
+     "question": "Ta carte est posée, et une envie monte : lancer 3 rituels de plus dès lundi, pour enrichir le nous. Le meilleur mouvement :",
+     "options": [
+      "les lancer tous les 3 : plus de rituels, plus de lien",
+      "observer d'abord une saison : la phase actuelle regarde, les créations viendront outillées, et une greffe forcée prend rarement",
+      "en faire un plan d'action à faire valider par «p» dès ce soir",
+      "renoncer pour toujours à en créer"
+     ],
+     "bonneReponse": 1,
+     "feedback": "la quantité ne fait pas le sens. Le plan d'action transforme un élan en dossier, le renoncement définitif est l'excès inverse. La création aura son heure, outillée."
+    },
+    {
+     "id": "PJC.2.S5.E4",
+     "type": "association",
+     "consigne": "Associe chaque situation de carte à sa lecture juste.",
+     "gauche": [
+      "L'étage des rituels était ta friche du niveau 1.",
+      "Ton témoin a sauté cette semaine.",
+      "Tu ne trouves que 2 rituels vivants.",
+      "Ton rituel en veille te fait un pincement."
+     ],
+     "droite": [
+      "C'est largement assez : 2 pleins battent 10 tenus.",
+      "Le pincement dit que le sens compte encore. Bonne nouvelle déguisée : son heure peut venir.",
+      "Tu as maintenant la loupe : observer sans forcer, la relance aura ses outils.",
+      "C'est 1 donnée d'observation, pas un échec : note-le au carnet, c'est tout."
+     ],
+     "paires": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "feedback": "la carte transforme chaque situation en information. Aucune n'est un verdict, et aucune ne réclame d'agir cette semaine."
+    },
+    {
+     "id": "PJC.2.S5.E5",
+     "type": "auto_positionnement",
+     "question": "Photo 3 de ce niveau, la dernière. Après cette semaine, ton regard sur vos rituels :",
+     "options": [
+      "Plus riche que prévu : l'inventaire a révélé des choses.",
+      "Confirmé : je savais qu'ils comptaient, je sais mieux pourquoi.",
+      "Lucide : il y a du vivant et du figé, et je sais désormais les distinguer.",
+      "En chantier : peu de matière encore, et un témoin à trouver ou à suivre."
+     ],
+     "feedbacksParOption": [
+      "c'est le principe même de l'inventaire : révéler. Ton étage des rituels était plus riche que sa réputation.",
+      "le vocabulaire change tout : contact, transition, filet. Nommer, c'est déjà protéger.",
+      "la distinction vivant et figé est l'acquis le plus utile du niveau. Elle servira à chaque étage suivant.",
+      "le chantier est une position honnête, et le témoin viendra. L'observation continue, sans forcer, et la dimension t'outillera."
+     ],
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "PJC.2.F5",
+    "texte": "la carte des rituels : 2 ou 3 vivants avec leur fonction, le témoin, 1 en veille sans dette, la date. Règle d'or : protéger le sens, pas la forme. 2 rituels pleins battent 10 rituels tenus."
+   },
+   "action": {
+    "declencheur": "dans les 7 prochains jours, à chaque fois que ton rituel témoin a lieu, au moins 1 fois.",
+    "action": "vis-le sans rien changer, et note juste après 1 phrase au carnet : ce qu'il a dit de nous cette fois, et s'il a plutôt nourri, pesé ou tourné à vide.",
+    "variante": "si l'échange s'y prête, échangez vos 2 versions du même moment, en curiosité.",
+    "varianteBis": "ta phrase suffit. Le prochain niveau viendra vérifier ce pari, carnet en main.",
+    "varianteBisLabel": "Variante solo",
+    "saisie": {
+     "id": "PJC.2.S5.PRED",
+     "etiquette": "Le carnet de ton rituel témoin (1 phrase cette semaine)",
+     "placeholder": "Ton rituel temoin vecu sans rien changer, et en 1 phrase : ce qu'il a dit de nous, et s'il a nourri, pese ou tourne a vide."
+    }
+   }
+  }
+ ],
+ "quiz": {
+  "seuil": 7,
+  "questions": [
+   {
+    "id": "PJC.2.Q1",
+    "type": "qcm",
+    "question": "Ce qui distingue un rituel d'une habitude :",
+    "options": [
+     "sa fréquence : un rituel revient plus souvent",
+     "le sens qu'il porte : répétition, intention, signification",
+     "sa durée : un rituel prend plus de temps",
+     "son officialisation : un rituel se déclare"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "PJC.2.Q2",
+    "type": "qcm",
+    "question": "Le test du manque consiste à se demander :",
+    "options": [
+     "si le rituel plaît autant aux 2 personnes",
+     "si sa disparition pendant 3 semaines manquerait au nous, ou seulement à l'organisation",
+     "s'il existe depuis plus d'1 an",
+     "s'il serait présentable devant des amis"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "PJC.2.Q3",
+    "type": "vrai_faux",
+    "affirmation": "Plus un rituel est grand et rare, plus il compte pour le lien.",
+    "bonneReponse": false
+   },
+   {
+    "id": "PJC.2.Q4",
+    "type": "qcm",
+    "question": "Les 3 fonctions des rituels dans le lien :",
+    "options": [
+     "occuper, distraire, organiser",
+     "point de contact fiable, marqueur de transition, filet des saisons chargées",
+     "prouver, montrer, rassurer les proches",
+     "planifier, économiser, transmettre"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "PJC.2.Q5",
+    "type": "qcm",
+    "question": "En pleine saison surchargée, le meilleur réflexe avec un rituel :",
+    "options": [
+     "le couper : on le reprendra quand ça ira mieux",
+     "réduire sa forme et garder le rendez-vous : c'est là qu'il rapporte le plus",
+     "le tenir en version complète, coûte que coûte",
+     "le remplacer par un grand moment prévu pour plus tard"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "PJC.2.Q6",
+    "type": "vrai_faux",
+    "affirmation": "Quand la forme d'un rituel continue mais que son sens est parti, le plus protecteur est de tenir sans rien dire.",
+    "bonneReponse": false
+   },
+   {
+    "id": "PJC.2.Q7",
+    "type": "qcm",
+    "question": "Le rituel témoin, c'est :",
+    "options": [
+     "le rituel préféré, qu'on améliore chaque semaine",
+     "1 rituel existant, au moins hebdomadaire, à vous, observé sans modification pendant toute la dimension",
+     "un rituel modèle proposé par le programme",
+     "le rituel le plus ancien du couple, obligatoirement"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "PJC.2.Q8",
+    "type": "qcm",
+    "question": "La carte des rituels contient :",
+    "options": [
+     "tous les rituels possibles, pour ne rien oublier",
+     "un classement des rituels du plus au moins réussi",
+     "2 ou 3 vivants avec leur fonction, le témoin, 1 en veille sans obligation, et la date",
+     "les rituels des autres couples, pour comparaison"
+    ],
+    "bonneReponse": 2
+   },
+   {
+    "id": "PJC.2.Q9",
+    "type": "qcm",
+    "question": "Dans la carte du nous, le sens partagé se lit à 4 étages. Lesquels ?",
+    "options": [
+     "les rituels, les rôles, les buts, les symboles",
+     "les projets, les souvenirs, les valeurs, les amis",
+     "le passé, le présent, l'avenir, les autres",
+     "les mots, le temps, l'argent, les gestes"
+    ],
+    "bonneReponse": 0
+   },
+   {
+    "id": "PJC.2.Q10",
+    "type": "qcm",
+    "question": "Devant un étage en friche, la lecture juste tient en 3 temps :",
+    "options": [
+     "trouver le responsable, exiger le changement, vérifier",
+     "le constat concret, l'hypothèse révisable, le terrain où ça se voit, sans procès ni coupable",
+     "comparer avec d'autres couples, fixer un objectif, planifier",
+     "ignorer, attendre, espérer"
+    ],
+    "bonneReponse": 1
+   }
+  ],
+  "messageValidation": "7 sur 10 ou mieux : l'étage des rituels a maintenant sa loupe. Tu sais distinguer une habitude d'un rituel, tu connais les 3 fonctions qui font des rituels l'infrastructure du lien, ton inventaire est ouvert, ton témoin est choisi ou en passe de l'être, et tu tiens la question qui sauve : protéger le sens, pas la forme. Le carnet du témoin est lancé, et il t'accompagnera jusqu'au bout de la dimension. Le niveau 3 t'attend pour écouter les rêves sous les choix : ce que vos envies disent vraiment, avant toute décision. À très vite.",
+  "messageEchec": "6 sur 10 ou moins : aucun souci. Ce niveau introduit un vocabulaire précis, et la précision demande parfois 2 passages. Relis 2 fiches : celle de la session 1 (habitude ou rituel, les 3 ingrédients, le test du manque) et celle de la session 4 (les 2 morts, la forme et le sens), à elles 2 elles portent l'essentiel du quiz. Ton témoin, lui, continue de vivre pendant ce temps, et c'est très bien ainsi. Quand tu te sens ⟨prête|prêt⟩, le quiz t'attend, et le carnet aussi."
+ },
+ "sources": [
+  "Barbara Fiese : la recherche sur les routines et rituels familiaux, dont la distinction fondatrice du niveau (la routine sert l'intendance, le rituel porte du symbolique) est directement issue.",
+  "William Doherty : les rituels intentionnels, qui fondent l'idee que le sens d'un rituel s'entretient deliberement et que sa forme se choisit.",
+  "John Gottman : les rituels de connexion au sein du systeme de sens partage, dont les retrouvailles et separations quotidiennes eclairees en session 2."
+ ],
+ "special": null
+}
