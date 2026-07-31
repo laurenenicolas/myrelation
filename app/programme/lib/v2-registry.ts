@@ -69,6 +69,7 @@ import projetCommunNiveau6 from '../content/projet-commun/niveau-6.json';
 import projetCommunNiveau7 from '../content/projet-commun/niveau-7.json';
 import projetCommunNiveau8 from '../content/projet-commun/niveau-8.json';
 import projetCommunNiveau9 from '../content/projet-commun/niveau-9.json';
+import projetCommunNiveau10 from '../content/projet-commun/niveau-10.json';
 
 /**
  * Registre des niveaux disponibles au format v2 (contenu JSON).
@@ -161,6 +162,7 @@ const V2_LEVELS: Partial<Record<DimensionKey, Record<number, LevelV2>>> = {
     7: projetCommunNiveau7 as unknown as LevelV2,
     8: projetCommunNiveau8 as unknown as LevelV2,
     9: projetCommunNiveau9 as unknown as LevelV2,
+    10: projetCommunNiveau10 as unknown as LevelV2,
   },
 };
 
