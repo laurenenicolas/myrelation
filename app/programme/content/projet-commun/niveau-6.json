@@ -1,0 +1,931 @@
+{
+ "id": "PJC.6",
+ "dimension": "projet_commun",
+ "niveau": 6,
+ "titre": "l'argent à 2",
+ "phase": "pratiquer",
+ "sessions": [
+  {
+   "numero": 1,
+   "titre": "ce que l'argent veut dire",
+   "rappelsTitre": "Depuis le niveau 5",
+   "rappels": [
+    {
+     "id": "PJC.6.S1.R1",
+     "type": "qcm",
+     "question": "Les 5 temps de la méthode de décision ?",
+     "options": [
+      "proposer, argumenter, voter, trancher, classer",
+      "poser le choix ouvert, dire les fonctions en reformulant, trier noyaux et marges, choisir une option d'essai, dater la révision",
+      "lister les options, choisir la moins chère, signer, oublier, recommencer"
+     ],
+     "bonneReponse": 1,
+     "feedback": "chaque temps prépare le suivant.",
+     "contexte": "Ces 3 questions réactivent l'essentiel du niveau 5. Si tu découvres le programme, elles suffisent pour la suite."
+    },
+    {
+     "id": "PJC.6.S1.R2",
+     "type": "qcm",
+     "question": "Le test de l'usure ?",
+     "options": [
+      "compter les euros dépensés",
+      "la souplesse alterne, le pli ne tourne pas : si la même voix cède presque toujours, c'est une addition qui grossit",
+      "demander qui a raison"
+     ],
+     "bonneReponse": 1,
+     "feedback": "ce n'est plus de la souplesse.",
+     "contexte": "Depuis le niveau 5."
+    },
+    {
+     "id": "PJC.6.S1.R3",
+     "type": "qcm",
+     "question": "La formule de l'essai daté ?",
+     "options": [
+      "une option imposée, sans retour",
+      "une option + une durée + un rendez-vous de révision, tenu même par beau temps",
+      "une option, et on verra bien"
+     ],
+     "bonneReponse": 1,
+     "feedback": "le silence n'est pas un accord.",
+     "contexte": "Depuis le niveau 5."
+    },
+    {
+     "id": "PJC.6.S1.P1",
+     "type": "auto_positionnement",
+     "kicker": "Vérification de ta prédiction",
+     "rappelStockage": {
+      "exerciceId": "PJC.5.S5.PRED",
+      "etiquette": "Ta petite décision à la méthode du niveau 5",
+      "repli": "Si tu commences le programme ici : pas de pari à vérifier, juste une photo d'entrée. Pose 1 phrase sur un sujet d'argent présent dans votre vie en ce moment, même petit, même flou (une dépense qui revient, une organisation, un léger malaise), ou note « aucun en tête », réponse tout aussi valable. Cette phrase servira dès la session 3."
+     },
+     "question": "La semaine dernière, tu as posé un pari : appliquer la méthode en réduction sur 1 petite décision réelle, et noter 1 phrase sur ce que ça a changé, ou pas. La version solo (ta part préparée en 3 lignes) comptait entière. Où en es-tu ? (Si tu commences le programme ici : pas de pari à vérifier, juste une photo d'entrée. Pose 1 phrase sur un sujet d'argent présent en ce moment, même petit, ou note « aucun en tête ». Elle servira dès la session 3.)",
+     "options": [
+      "Fait, la phrase est notée",
+      "Fait, mais noté après coup ou en partie",
+      "Pas d'occasion, ou pas encore"
+     ],
+     "feedbacksParOption": [
+      "magnifique. La méthode est passée du papier au réel : c'est exactement le rodage qu'il fallait avant cette semaine.",
+      "ça compte pleinement. Une fonction dite ou un noyau posé, même sans le reste, muscle déjà le geste.",
+      "permis, et sans date limite. Les petites décisions repassent tous les jours : la prochaine est la tienne."
+     ],
+     "stocke": true
+    }
+   ],
+   "fiche": {
+    "titre": "le chiffre est le messager, pas le message",
+    "resume": "Voici l'idée pivot de la semaine : **un couple ne se dispute presque jamais sur des montants, il se dispute sur ce que l'argent veut dire**. Le chiffre est le messager, pas le message.\n\nCe que l'argent transporte, chez presque tout le monde, sous des formes propres à chacun : la **sécurité** (le matelas, l'avance, pouvoir voir venir), la **liberté** (pouvoir dire oui, une part sans comptes à rendre), l'**appartenance** (offrir, recevoir, tenir la table ouverte), la **transmission** (préparer, aider, laisser quelque chose). Tu reconnais la liste : ce sont les fonctions du niveau 3, et le niveau 5 t'a appris à les faire parler.\n\nD'où la lecture qui change tout : une dispute sur 30 euros peut opposer la sécurité de l'une des voix à la liberté de l'autre. Aucune des 2 n'a tort : elles ne parlent simplement pas du même étage. Tant qu'on reste au montant, on s'affronte ; dès qu'on descend aux fonctions, on se comprend, et parfois on construit.",
+    "contenu": "Promesse tenue : à la fin du niveau 5, une promesse t'attendait, « Le niveau 6 t'attend pour l'argent à 2 : le terrain le plus chargé, où la méthode révèle des fonctions sous les chiffres. » Nous y sommes, et tout ton bagage va servir : les 5 temps, le noyau, l'essai daté. Et si tu commences ton parcours ici, sans avoir suivi les niveaux précédents : bienvenue, ce niveau est un point d'entrée complet. Les rappels de ce niveau donnent l'essentiel venu d'avant, et tout le reste s'apprend cette semaine.\n\nPourquoi ce terrain chauffe-t-il plus vite que les autres ? 2 raisons se cumulent. L'argent est mesurable : il donne l'illusion qu'on se dispute sur de l'objectif, alors que chaque chiffre est pesé par une histoire. Et il est récurrent : les courses, les factures, les sorties le remettent à table chaque semaine, si bien qu'un désaccord de fonctions non dit se rejoue sous des montants toujours différents : on croit revivre 10 disputes, c'est la même qui n'a pas eu sa conversation.\n\nLe déminage tient dans une question que tu connais par cœur : « qu'est-ce que ça protège ou permet pour toi ? » Posée sur un sujet d'argent, elle change une dispute de montant en conversation de fonctions, et personne n'a tort d'avoir sa fonction. C'est le programme entier de la semaine : mettre le sens sur la table, avant les chiffres."
+   },
+   "exercices": [
+    {
+     "id": "PJC.6.S1.E1",
+     "type": "qcm",
+     "question": "Une dépense imprévue de 30 euros, et le ton monte bien plus haut que la somme. La lecture la plus juste :",
+     "options": [
+      "c'est disproportionné : il faut relativiser et passer à autre chose",
+      "la dispute ne porte probablement pas sur 30 euros : elle oppose 2 fonctions (une sécurité qui a besoin de prévoir, une liberté qui a besoin de respirer, par exemple). Le montant est le messager, pas le message",
+      "c'est la preuve qu'un des 2 gère mal",
+      "mieux vaut ne plus parler des petites dépenses"
+     ],
+     "bonneReponse": 1,
+     "feedback": "relativiser fait taire sans comprendre, le verdict fige, l'évitement laisse la même conversation se rejouer sous d'autres montants."
+    },
+    {
+     "id": "PJC.6.S1.E2",
+     "type": "tri",
+     "consigne": "Classe chaque phrase : parle d'un montant, ou parle d'une fonction ?",
+     "categories": [
+      "Parle d'une fonction",
+      "Parle d'un montant"
+     ],
+     "items": [
+      {
+       "texte": "« Ça fait 3 fois ce mois-ci. »",
+       "categorie": 1
+      },
+      {
+       "texte": "« J'ai besoin de savoir qu'on a de quoi voir venir. »",
+       "categorie": 0
+      },
+      {
+       "texte": "« Ce qui compte pour moi, c'est de pouvoir dire oui sans calculer. »",
+       "categorie": 0
+      },
+      {
+       "texte": "« C'était 30 euros, pas 300. »",
+       "categorie": 1
+      },
+      {
+       "texte": "« Offrir, pour moi, c'est une façon d'aimer. »",
+       "categorie": 0
+      },
+      {
+       "texte": "« On avait dit un plafond par mois. »",
+       "categorie": 1
+      }
+     ],
+     "feedback": "les montants ne sont pas interdits : ils arrivent plus tard, une fois les fonctions dites. C'est l'ordre qui fait la conversation."
+    },
+    {
+     "id": "PJC.6.S1.E3",
+     "type": "qcm",
+     "question": "Pourquoi l'argent est-il le terrain le plus chargé de la vie à 2 ?",
+     "options": [
+      "parce que les montants sont difficiles à calculer",
+      "parce qu'il transporte des fonctions (sécurité, liberté, appartenance, transmission) et que chaque chiffre est pesé par une histoire : on croit se disputer sur de l'objectif, on se dispute sur du sens",
+      "parce qu'un des 2 est toujours moins raisonnable",
+      "parce qu'on en parle trop souvent"
+     ],
+     "bonneReponse": 1,
+     "feedback": "et sa récurrence aggrave tout : un désaccord de fonctions non dit se rejoue chaque semaine sous des montants différents."
+    },
+    {
+     "id": "PJC.6.S1.E4",
+     "type": "association",
+     "consigne": "Associe chaque phrase d'argent à la fonction qu'elle transporte.",
+     "gauche": [
+      "« Je dors mal quand le compte descend trop bas. »",
+      "« J'ai besoin qu'une part reste à moi, sans comptes à rendre. »",
+      "« Chez nous, recevoir, ça a toujours été la table ouverte. »",
+      "« Je veux pouvoir aider les enfants plus tard. »"
+     ],
+     "droite": [
+      "La transmission : préparer, aider, laisser quelque chose.",
+      "La sécurité : le matelas, voir venir.",
+      "La liberté : une part sans justification.",
+      "L'appartenance : offrir, recevoir, faire partie."
+     ],
+     "paires": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       0
+      ]
+     ],
+     "feedback": "les 4 fonctions cohabitent souvent dans la même personne : leur dosage varie, et le dosage vient d'une histoire."
+    },
+    {
+     "id": "PJC.6.S1.E5",
+     "type": "auto_positionnement",
+     "question": "Photo 1 de ce niveau. Quand l'argent arrive dans la conversation, entre vous, tu te sens plutôt :",
+     "options": [
+      "À l'aise : on en parle comme du reste.",
+      "Sur mes gardes : le sujet chauffe vite.",
+      "En évitement : on n'en parle presque jamais.",
+      "En décalage : l'un de nous 2 est bien plus à l'aise que l'autre sur ce terrain."
+     ],
+     "feedbacksParOption": [
+      "belle base. La semaine va donner des mots à cette aisance, et un outil pour qu'elle tienne dans les saisons chargées.",
+      "la garde monte souvent parce que les fonctions n'ont jamais eu leur conversation : la semaine prépare exactement ça, à ton rythme.",
+      "l'évitement protège de la dispute, pas du désaccord : il attend. La semaine offre une façon d'ouvrir sans affrontement.",
+      "le décalage est fréquent et digne : les histoires d'argent diffèrent, et la session 2 lui est presque entièrement consacrée."
+     ],
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "PJC.6.F1",
+    "texte": "l'argent transporte des fonctions : sécurité, liberté, appartenance, transmission. Un couple ne se dispute presque jamais sur des montants : il se dispute sur ce que l'argent veut dire. Le chiffre est le messager, pas le message."
+   },
+   "action": {
+    "declencheur": "ce soir, au premier moment calme.",
+    "action": "repense à votre dernière friction d'argent, même minuscule, et cherche les 2 fonctions possibles dessous, en hypothèse. Note-les en 1 phrase, pour toi.",
+    "variante": "rien à ouvrir avec «p» aujourd'hui : la conversation aura de meilleurs outils dès demain.",
+    "varianteBis": "ta phrase est la première entrée de la semaine. La caisse est fermée, ici plus que partout : aucun grief n'en sortira.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, les histoires sous les réflexes : pourquoi l'un vérifie chaque ticket quand l'autre ne regarde jamais, et pourquoi aucun des 2 n'est un défaut. Avec le garde-fou le plus important de la dimension."
+  },
+  {
+   "numero": 2,
+   "titre": "les histoires d'argent",
+   "rappels": [
+    {
+     "id": "PJC.6.S2.R1",
+     "type": "qcm",
+     "question": "Les 4 fonctions que l'argent transporte ?",
+     "options": [
+      "gagner, dépenser, épargner, investir",
+      "la sécurité, la liberté, l'appartenance, la transmission",
+      "le compte, la carte, le budget, l'épargne"
+     ],
+     "bonneReponse": 1,
+     "feedback": "leur dosage varie d'une personne à l'autre, et le dosage vient d'une histoire.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "PJC.6.S2.R2",
+     "type": "qcm",
+     "question": "Le messager et le message ?",
+     "options": [
+      "le montant est le message, tout est dans le chiffre",
+      "le montant est le messager ; le message, c'est ce que l'argent veut dire pour chaque voix",
+      "il n'y a ni messager ni message, juste des comptes"
+     ],
+     "bonneReponse": 1,
+     "feedback": "c'est le message qu'on met sur la table.",
+     "contexte": "Hier."
+    }
+   ],
+   "fiche": {
+    "titre": "des stratégies, pas des défauts",
+    "resume": "Personne n'arrive devant l'argent les mains vides : chacun porte une **histoire d'argent**, faite d'enfance, de manques ou d'aisance, d'exemples familiaux, de premières payes. Cette histoire a fabriqué des **réflexes** : vérifier chaque ticket, dépenser vite ce qui arrive, ne jamais regarder les comptes, garder même quand tout va bien.\n\nLa lecture qui change tout : **ces réflexes sont des stratégies apprises, pas des traits de caractère**. Chacune a protégé quelque chose, un jour, quelque part. « Radin » et « dépensier » sont des verdicts : ils figent. L'hypothèse rouvre : « l'imprévu me coûte plus qu'à toi, je crois », « garder n'a jamais protégé personne, chez moi ». Et le réflexe d'en face ne se devine pas, il se demande : **« c'était comment, l'argent, chez toi ? »** est une des plus belles questions du programme.\n\nEt maintenant, la frontière, celle qui fait de cette session le garde-fou majeur de la dimension. **Organiser l'argent à 2 est un choix. Contrôler l'argent d'une voix n'en est pas un.** Quand une personne doit demander la permission pour ses propres dépenses, quand ses comptes sont surveillés ou son accès aux comptes coupé, quand chaque dépense doit se justifier, quand l'argent sert à limiter ses sorties, ses liens ou ses choix, quand on l'empêche de travailler ou qu'on confisque ses revenus : ce n'est pas de la gestion, c'est du **contrôle économique**. Il existe dans les 2 sens, quel que soit qui gagne quoi. Le 3919 (anonyme, gratuit, 24 heures sur 24) et le 17 existent pour ça, et en parler à quelqu'un de confiance est déjà un pas.",
+    "contenu": "Pourquoi insister autant sur les stratégies ? Parce que l'étiquette et l'hypothèse n'ouvrent pas les mêmes portes. « Radin » ferme : la personne se défend, le réflexe se durcit, et le vrai sujet (ce que le réflexe protège) ne se dit jamais. « Vérifier te rassure, je crois : ça vient d'où ? » ouvre l'histoire, et une histoire dite change le regard des 2, y compris celui de la personne sur son propre réflexe. Écouter n'est pas promettre, ici non plus, et comprendre n'est pas céder.\n\nUn mot sur la frontière, parce qu'elle demande de la précision : elle ne passe pas entre les modèles (un budget commun choisi à 2 n'est pas un contrôle, des comptes séparés choisis à 2 non plus) : elle passe entre le choisi et l'imposé, le symétrique et l'unilatéral, le révisable et le verrouillé. Les 3 tests tiennent en 3 questions : est-ce que les 2 voix l'ont choisi ? est-ce que ça s'applique aux 2 pareil ? est-ce que ça peut se rediscuter ? 3 oui : c'est une organisation. Un non qui dure : c'est un signal à prendre au sérieux."
+   },
+   "exercices": [
+    {
+     "id": "PJC.6.S2.E1",
+     "type": "association",
+     "consigne": "Associe chaque réflexe à l'hypothèse d'histoire qui peut le porter, toujours au conditionnel.",
+     "gauche": [
+      "Vérifier chaque ticket, chaque ligne.",
+      "Dépenser vite ce qui arrive.",
+      "Ne jamais regarder les comptes.",
+      "Garder sans dépenser, même quand tout va bien."
+     ],
+     "droite": [
+      "Une histoire où l'argent rimait avec angoisse : ne pas regarder protégerait.",
+      "Une histoire où l'imprévu coûtait cher : vérifier rassurerait.",
+      "Une histoire où le manque a laissé une trace : le matelas d'abord, toujours.",
+      "Une histoire où garder n'a jamais rien protégé : profiter pendant que c'est là."
+     ],
+     "paires": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     "feedback": "ce sont des hypothèses à vérifier en vrai, jamais des diagnostics : la seule personne qui connaît l'histoire, c'est celle qui l'a vécue."
+    },
+    {
+     "id": "PJC.6.S2.E2",
+     "type": "qcm",
+     "question": "« Radin » et « dépensier », au sens de ce niveau, sont :",
+     "options": [
+      "des descriptions objectives de la gestion de chacun",
+      "des verdicts : ils figent une stratégie apprise en trait de caractère. L'hypothèse rouvre ce que l'étiquette ferme",
+      "des mots à réserver aux cas extrêmes",
+      "des compliments selon le contexte"
+     ],
+     "bonneReponse": 1,
+     "feedback": "sous chaque réflexe d'argent, une stratégie qui a protégé quelque chose un jour : c'est elle qu'on écoute, pas l'étiquette."
+    },
+    {
+     "id": "PJC.6.S2.E3",
+     "type": "qcm",
+     "question": "Le réflexe d'en face t'agace pour de bon : chaque ticket vérifié, ou aucun regard sur les comptes, au choix. Une étiquette commence à tourner dans ta tête. Le meilleur mouvement :",
+     "options": [
+      "dire l'étiquette : au moins ce sera clair",
+      "poser la question de l'histoire, à son heure et en douceur : « c'était comment, l'argent, chez toi ? » Une histoire dite change le regard sur le réflexe, et écouter n'engage à rien",
+      "compenser en silence en faisant l'inverse",
+      "éviter tous les sujets d'argent avec cette personne"
+     ],
+     "bonneReponse": 1,
+     "feedback": "l'étiquette durcit le réflexe, la compensation silencieuse fabrique une usure, l'évitement laisse le désaccord attendre. L'histoire ouvre : l'interview du niveau 3, version argent."
+    },
+    {
+     "id": "PJC.6.S2.E4",
+     "type": "vrai_faux",
+     "affirmation": "Organiser l'argent à 2, c'est forcément qu'une voix contrôle un peu l'autre.",
+     "bonneReponse": false,
+     "feedback": "faux. L'organisation se choisit à 2, s'applique aux 2 et se révise ; le contrôle s'impose par une voix. Permission exigée pour ses propres dépenses, comptes surveillés ou accès coupé, dépenses à justifier, argent qui limite les sorties ou les liens, travail empêché, revenus confisqués : ce n'est jamais de la gestion, dans aucun des 2 sens. Le 3919 et le 17 existent pour ça."
+    },
+    {
+     "id": "PJC.6.S2.E5",
+     "type": "tri",
+     "consigne": "Classe chaque situation : organisation choisie, ou signal de contrôle économique ?",
+     "categories": [
+      "Organisation choisie",
+      "Signal de contrôle économique"
+     ],
+     "items": [
+      {
+       "texte": "« On a décidé ensemble d'un budget commun, et on le revoit en janvier. »",
+       "categorie": 0
+      },
+      {
+       "texte": "Devoir montrer ses tickets et justifier chaque dépense personnelle.",
+       "categorie": 1
+      },
+      {
+       "texte": "Chacun garde un compte à soi : c'était le choix des 2.",
+       "categorie": 0
+      },
+      {
+       "texte": "Ne pas avoir accès aux comptes du foyer, malgré ses demandes répétées.",
+       "categorie": 1
+      },
+      {
+       "texte": "« On s'est mis d'accord : au-delà d'un montant convenu, on s'en parle avant, dans les 2 sens. »",
+       "categorie": 0
+      },
+      {
+       "texte": "L'argent donné au compte-gouttes pour empêcher des sorties.",
+       "categorie": 1
+      }
+     ],
+     "feedback": "la différence ne tient jamais au modèle : elle tient aux 3 tests : choisi par les 2, appliqué aux 2, rediscutable."
+    }
+   ],
+   "memo": {
+    "id": "PJC.6.F2",
+    "texte": "mémo garde-fou. Organiser l'argent se choisit à 2, s'applique aux 2 et se révise. Permission exigée, comptes surveillés ou coupés, dépenses à justifier, sorties ou liens limités par l'argent, travail empêché, revenus confisqués : c'est du contrôle économique, dans les 2 sens, jamais de la gestion. Le 3919 (anonyme, gratuit, 24 heures sur 24) et le 17."
+   },
+   "action": {
+    "declencheur": "au prochain moment où un réflexe d'argent (le tien ou celui d'en face) se manifeste.",
+    "action": "remplace mentalement l'étiquette par une hypothèse : « qu'est-ce que ce réflexe protégerait ? » Note ta réponse en 1 phrase, au conditionnel.",
+    "variante": "si le moment est doux, la question de l'histoire peut s'offrir à «p» : « c'était comment, l'argent, chez toi ? »",
+    "varianteBis": "pose-toi la question pour toi-même : ton propre réflexe, son histoire. Se comprendre soi est la moitié de la conversation à venir.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, la méthode entre en scène : la conversation d'argent dans l'ordre qui marche. Indice : les chiffres passent en dernier, et ça change tout."
+  },
+  {
+   "numero": 3,
+   "titre": "la conversation d'argent à la méthode",
+   "rappels": [
+    {
+     "id": "PJC.6.S3.R1",
+     "type": "qcm",
+     "question": "La question qui démine une dispute de montant ?",
+     "options": [
+      "combien ça coûte, exactement ?",
+      "« qu'est-ce que ça protège ou permet pour toi ? » : elle descend du chiffre à la fonction, et personne n'a tort d'avoir sa fonction",
+      "qui a dépensé le plus ce mois-ci ?"
+     ],
+     "bonneReponse": 1,
+     "feedback": "du chiffre à la fonction.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "PJC.6.S3.R2",
+     "type": "qcm",
+     "question": "La frontière de la session 2 ?",
+     "options": [
+      "organiser l'argent, c'est toujours un peu contrôler",
+      "l'organisation se choisit à 2, s'applique aux 2 et se révise ; ce qui s'impose à une voix est un signal de contrôle",
+      "c'est à celui qui gagne le plus de décider"
+     ],
+     "bonneReponse": 1,
+     "feedback": "le 3919 et le 17 existent pour ça.",
+     "contexte": "Hier."
+    }
+   ],
+   "fiche": {
+    "titre": "les chiffres en dernier",
+    "resume": "Ta méthode du niveau 5 s'applique à l'argent presque telle quelle, avec 1 règle propre au terrain : **les chiffres arrivent en dernier**. Commencer par les montants, c'est marchander des surfaces avant d'avoir su ce qu'on cherchait. L'ordre qui marche :\n\n1. **Poser le choix ouvert, et sa taille** : « on parle de l'organisation des courses », pas « on parle de tout l'argent ». Un sujet à la fois, le plus petit possible.\n\n2. **Les fonctions d'abord**, en reformulant celle d'en face avant de donner la tienne : « qu'est-ce que ça doit protéger ou permettre pour toi ? »\n\n3. **Les noyaux en fonctions, courts, et les marges larges**. Un noyau d'argent se formule en fonction, pas en montant : « il me faut de quoi voir venir », « il me faut une part sans comptes à rendre ». Le montant exact est déjà une option : il se discute au temps suivant.\n\n4. **L'option d'essai, chiffres compris** : c'est ici, et seulement ici, que les montants entrent, au service des fonctions.\n\n5. **La révision datée**, tenue même par beau temps.",
+    "contenu": "Pourquoi le noyau d'argent se formule-t-il en fonction plutôt qu'en montant ? Parce qu'un montant défendu comme un noyau transforme la conversation en siège : il ne peut que tomber ou tenir. Une fonction posée comme noyau ouvre plusieurs chemins chiffrés : « de quoi voir venir » peut se loger de bien des façons, et l'option d'essai cherchera laquelle, à 2. La fonction dit ce qui compte ; le chiffre reste un moyen, révisable.\n\nEt le blocage, parce qu'il arrive sur ce terrain plus qu'ailleurs : fonctions dites, noyaux posés, et aucune option ne semble loger les 2. Tu connais la vérification : décision ouverte, ou irréductible qui s'est déguisé ? Les histoires d'argent fabriquent des irréductibles parfaitement dignes. S'il en est un : rangement en paix, aménagement outillé, comme au niveau 4. Et souvent, l'essai daté suffit à sortir du face-à-face : on n'a pas tranché qui a raison, on a essayé 2 mois, et l'expérience a répondu mieux que le débat."
+   },
+   "exercices": [
+    {
+     "id": "PJC.6.S3.E1",
+     "type": "qcm",
+     "question": "Dans une conversation d'argent à la méthode, les chiffres arrivent :",
+     "options": [
+      "en premier : c'est le sujet, autant être concret",
+      "en dernier : d'abord le choix ouvert, les fonctions, les noyaux ; les montants entrent au moment des options, au service des fonctions",
+      "jamais : on ne parle pas de montants dans un couple",
+      "quand le ton monte"
+     ],
+     "bonneReponse": 1,
+     "feedback": "commencer par les chiffres, c'est marchander des surfaces avant d'avoir su ce qu'on cherchait : l'ordre fait la conversation."
+    },
+    {
+     "id": "PJC.6.S3.E2",
+     "type": "qcm",
+     "question": "La conversation sur les abonnements commence par la liste des montants, et s'enlise : chacun défend ses lignes, ligne après ligne. Le meilleur mouvement :",
+     "options": [
+      "trier les lignes par prix et couper en partant du haut",
+      "remonter d'un étage : « qu'est-ce que ces abonnements protègent ou permettent pour toi ? » Une fois les fonctions dites, certaines lignes nourrissent quelque chose, d'autres plus rien : le tri se fait presque seul",
+      "chacun garde ses lignes et paie les siennes, fin de la discussion",
+      "tout couper pour repartir de 0"
+     ],
+     "bonneReponse": 1,
+     "feedback": "le tri par prix coupe parfois ce qui nourrit le plus, la séparation sèche peut être une option mais pas un réflexe de fuite, le grand soir décide sous le coup. Les fonctions d'abord."
+    },
+    {
+     "id": "PJC.6.S3.E3",
+     "type": "association",
+     "consigne": "Associe chaque temps de la méthode à sa version argent.",
+     "gauche": [
+      "Poser le choix ouvert, et sa taille.",
+      "Les fonctions d'abord.",
+      "Les noyaux en fonctions.",
+      "L'option d'essai datée."
+     ],
+     "droite": [
+      "« Il me faut de quoi voir venir » : court, sans montant, le chiffre viendra après.",
+      "« On parle de l'organisation des courses, pas de tout l'argent d'un coup. »",
+      "« On essaie comme ça 2 mois, chiffres posés, et on refait le point. »",
+      "« Qu'est-ce que ça doit protéger ou permettre pour toi ? », reformulé avant de répondre."
+     ],
+     "paires": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     "feedback": "la méthode n'a pas changé : elle a juste appris où ranger les chiffres."
+    },
+    {
+     "id": "PJC.6.S3.E4",
+     "type": "qcm_multi",
+     "question": "Qu'est-ce qui caractérise un noyau d'argent bien posé ? Plusieurs réponses possibles.",
+     "options": [
+      "Il se formule en fonction, pas en montant.",
+      "Il est court : les doigts d'1 main suffisent, souvent 1 seul.",
+      "Il fixe un chiffre précis et définitif.",
+      "Il laisse de larges marges autour.",
+      "Il se dit sans se justifier entièrement : la fonction suffit.",
+      "Il s'impose à la voix d'en face."
+     ],
+     "bonnesReponses": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "feedback": "le chiffre définitif transforme la conversation en siège, et rien ne s'impose : le noyau se déclare pour soi, celui d'en face se demande."
+    },
+    {
+     "id": "PJC.6.S3.E5",
+     "type": "auto_positionnement",
+     "question": "Photo 2 de ce niveau. Sur le sujet d'argent de ta photo d'entrée (ou un autre en cours), ta part :",
+     "options": [
+      "Prête : ma fonction et mon noyau sont clairs, en mots, sans montants.",
+      "En cours : je cherche avec le test, élément par élément.",
+      "Emmêlée : fonctions et montants se mélangent encore, et je le vois maintenant.",
+      "Pas commencée, et c'est là que j'en suis, sans dette."
+     ],
+     "feedbacksParOption": [
+      "ta part préparée est la moitié du travail, et une moitié claire change la conversation avant qu'elle commence.",
+      "le test travaille : « si je lâche ça, je me perds, ou ça m'agace ? » vaut pour l'argent comme pour le reste.",
+      "voir le mélange, c'est déjà démêler. Astuce : écris ta fonction sans aucun chiffre, le chiffre reviendra à sa place tout seul.",
+      "le sujet est chargé, et ton rythme est le bon. La session 5 offrira un cadre qui rend le premier pas plus simple."
+     ],
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "PJC.6.F3",
+    "texte": "la conversation d'argent : choix ouvert et petit, fonctions reformulées, noyaux en fonctions (jamais en montants), option d'essai chiffres compris, révision datée. Les chiffres arrivent en dernier : l'ordre fait la conversation."
+   },
+   "action": {
+    "declencheur": "demain, au premier temps calme, avec le sujet de ta photo d'entrée ou un sujet d'argent courant.",
+    "action": "écris ta part en 3 lignes : ta fonction, ton noyau en fonction (ou « aucun, cette fois »), ta marge. Aucun chiffre dans les 2 premières lignes.",
+    "variante": "si un petit sujet d'argent s'ouvre avec «p», tente l'ordre de la méthode : la question des fonctions avant tout montant.",
+    "varianteBis": "tes 3 lignes tiennent prêtes. La caisse reste fermée : cette part préparée ne sert jamais de pièce à conviction.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, la question que tout le monde pose : les comptes, communs ou séparés ? Réponse du programme : ni l'un ni l'autre, et les 2. Tu vas voir pourquoi c'est la seule réponse honnête."
+  },
+  {
+   "numero": 4,
+   "titre": "l'organisation sans modèle",
+   "rappels": [
+    {
+     "id": "PJC.6.S4.R1",
+     "type": "qcm",
+     "question": "La règle des chiffres, dans la conversation d'argent ?",
+     "options": [
+      "les chiffres d'abord, tout de suite",
+      "ils arrivent en dernier, au moment des options, au service des fonctions ; un noyau d'argent se formule en fonction, jamais en montant",
+      "on ne cite jamais de chiffre"
+     ],
+     "bonneReponse": 1,
+     "feedback": "l'ordre fait la conversation.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "PJC.6.S4.R2",
+     "type": "qcm",
+     "question": "Que fait-on si aucune option ne loge les 2 noyaux d'argent ?",
+     "options": [
+      "on force celui qui gagne le moins à céder",
+      "on vérifie d'abord si un irréductible s'est déguisé en décision : les histoires d'argent en fabriquent de parfaitement dignes",
+      "on abandonne la conversation"
+     ],
+     "bonneReponse": 1,
+     "feedback": "rangement en paix, aménagement outillé.",
+     "contexte": "Hier."
+    }
+   ],
+   "fiche": {
+    "titre": "aucun bon modèle, 3 propriétés",
+    "resume": "La question que tout le monde pose : comptes communs ou séparés ? Voici la seule réponse honnête du programme : **il n'existe pas de bon modèle**. Tout commun, tout séparé, mixte : les 3 se valent, et chacun protège un couple quelque part pendant qu'il en abîmerait un autre.\n\nCe qui fait la qualité d'une organisation, ce n'est jamais la formule : ce sont **3 propriétés**. La **transparence choisie** : chacun sait ce qui relève du commun, et cette visibilité se choisit, elle ne s'impose pas. La **voix des 2 sur le commun** : ce qui engage les 2 se décide à 2, quel que soit qui gagne quoi. La **révision possible** : l'organisation est un essai daté, pas un verdict éternel : elle se revoit quand la vie change.\n\nSi tu as suivi Confiance et soutien, tu as réglé au niveau 7 tes curseurs de transparence : ce qui se partage, ce qui reste à soi, en choix gradué et jamais en dû. Ces curseurs ont une version finances, et c'est exactement la première propriété. Si tu ne l'as pas suivie, cette phrase suffit.\n\nEt l'**asymétrie de revenus**, présente dans la plupart des couples : elle est digne, elle se nomme sans procès, et elle ne crée pas de hiérarchie. **La contribution n'est pas la valeur**, et l'écart de revenus ne fait pas un écart de voix.",
+    "contenu": "Pourquoi le programme refuse-t-il de recommander un modèle, alors que tant de sources en promeuvent un ? Parce que le modèle qui marche est celui dont les fonctions des 2 voix sont nourries, et les fonctions varient : une histoire qui a besoin d'une part à soi respire dans le mixte ou le séparé, une qui a besoin de tout voir venir respire dans le commun. Certains couples partagent à parts égales, d'autres en proportion, d'autres autrement : aucune formule n'est la bonne. La bonne est celle que les 2 voix ont choisie, comprennent, et peuvent réviser : le processus fait la qualité, jamais la formule.\n\nL'asymétrie mérite son mot de pratique : la question n'est jamais « qui gagne plus » mais « est-ce que les 2 voix pèsent pareil sur le commun ». Quand la voix qui gagne moins s'autocensure (ne plus oser proposer, s'excuser de dépenser), une usure s'installe sans dire son nom : la nommer tôt, comme une donnée et non comme une faute, la désamorce. Le restaurant, les cadeaux, les invitations : tout se choisit aussi, à 2 voix, en essai daté."
+   },
+   "exercices": [
+    {
+     "id": "PJC.6.S4.E1",
+     "type": "vrai_faux",
+     "affirmation": "Il existe une bonne organisation des comptes, que les couples solides finissent par adopter.",
+     "bonneReponse": false,
+     "feedback": "faux. Tout commun, tout séparé, mixte : aucun modèle n'est le bon en soi, chacun protège des couples et en abîmerait d'autres. La qualité tient aux 3 propriétés : transparence choisie, voix des 2 sur le commun, révision possible."
+    },
+    {
+     "id": "PJC.6.S4.E2",
+     "type": "qcm",
+     "question": "L'écart de revenus s'est creusé entre vous, et au restaurant, la voix qui gagne moins n'ose plus proposer : le malaise s'installe sans mots. Le meilleur mouvement :",
+     "options": [
+      "ne rien dire : le temps arrangera les choses",
+      "nommer l'asymétrie sans procès, comme une donnée digne : « nos revenus sont différents, et j'aimerais qu'on choisisse ensemble comment on fait, pour que ça pèse pareil sur nos 2 voix. »",
+      "que la voix qui gagne plus décide, c'est logique",
+      "arrêter les restaurants"
+     ],
+     "bonneReponse": 1,
+     "feedback": "le silence laisse l'usure s'installer, la logique du plus gros revenu transforme un écart de chiffres en écart de voix, l'évitement rétrécit la vie. La contribution n'est pas la valeur."
+    },
+    {
+     "id": "PJC.6.S4.E3",
+     "type": "remise_en_ordre",
+     "consigne": "Remets dans l'ordre les 4 gestes d'une organisation revisitée à 2.",
+     "items": [
+      "Choisir la forme en essai daté : celle qui loge les fonctions des 2.",
+      "Nommer ce qui relève du commun : la transparence se choisit.",
+      "Poser la date de révision, et la tenir.",
+      "Dire les fonctions des 2 sur ce commun."
+     ],
+     "ordreCorrect": [
+      1,
+      3,
+      0,
+      2
+     ],
+     "feedback": "d'abord le périmètre, puis le sens, puis la forme, puis le rendez-vous : la méthode, appliquée à l'organisation elle-même."
+    },
+    {
+     "id": "PJC.6.S4.E4",
+     "type": "association",
+     "consigne": "Associe chaque propriété à ce qu'elle garantit, et repère l'intruse.",
+     "gauche": [
+      "La transparence choisie.",
+      "La voix des 2 sur le commun.",
+      "La révision possible.",
+      "L'uniformité."
+     ],
+     "droite": [
+      "Ce qui engage les 2 se décide à 2, quel que soit qui gagne quoi.",
+      "L'organisation est un essai daté, jamais un verdict : elle bouge quand la vie bouge.",
+      "Chacun sait ce qui relève du commun, et personne ne l'impose.",
+      "Faire comme les autres couples : aucune propriété ne l'exige, c'est l'intruse."
+     ],
+     "paires": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "feedback": "les 3 propriétés se moquent du modèle : elles jugent le processus."
+    },
+    {
+     "id": "PJC.6.S4.E5",
+     "type": "qcm",
+     "question": "La contribution au commun et la valeur de la personne :",
+     "options": [
+      "vont ensemble : qui apporte plus pèse plus",
+      "sont 2 choses distinctes : l'écart de revenus est une donnée digne, à organiser à 2 voix, jamais une hiérarchie. Aucun montant ne mesure une place dans le couple",
+      "se compensent par les tâches ménagères, automatiquement",
+      "ne doivent jamais être discutées"
+     ],
+     "bonneReponse": 1,
+     "feedback": "la compensation par les tâches est une organisation possible parmi d'autres, jamais un automatisme : elle se choisit à 2, comme tout le reste. Et le sujet se discute : c'est même le programme de la semaine."
+    }
+   ],
+   "memo": {
+    "id": "PJC.6.F4",
+    "texte": "aucun modèle de comptes n'est le bon : tout commun, tout séparé, mixte se valent. 3 propriétés font la qualité : transparence choisie, voix des 2 sur le commun, révision possible. La contribution n'est pas la valeur."
+   },
+   "action": {
+    "declencheur": "demain, au premier temps calme, seul avec tes notes.",
+    "action": "passe votre organisation actuelle (même implicite) aux 3 tests : choisie par les 2 ? les 2 voix sur le commun ? révisable ? Note tes 3 réponses, en hypothèses.",
+    "variante": "si un test répond « je ne sais plus si on l'a vraiment choisie », c'est une belle phrase à offrir telle quelle à «p» : ça ouvre sans accuser.",
+    "varianteBis": "tes 3 réponses rejoignent ta part préparée. Rien à réparer aujourd'hui : on observe, la caisse fermée.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, l'outil qui change tout sur ce terrain : le rendez-vous d'argent. Court, à date fixe, et surtout : quand il ne se passe rien. La semaine se termine en beauté."
+  },
+  {
+   "numero": 5,
+   "titre": "le rendez-vous d'argent",
+   "rappels": [
+    {
+     "id": "PJC.6.S5.R1",
+     "type": "qcm",
+     "question": "Les 3 propriétés d'une organisation de qualité ?",
+     "options": [
+      "un modèle moderne, une application, des virements automatiques",
+      "la transparence choisie, la voix des 2 sur le commun, la révision possible",
+      "l'égalité parfaite des contributions"
+     ],
+     "bonneReponse": 1,
+     "feedback": "le modèle (tout commun, tout séparé, mixte) est libre : c'est le processus qui fait la qualité.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "PJC.6.S5.R2",
+     "type": "qcm",
+     "question": "Que remplace l'hypothèse sur un réflexe d'argent ?",
+     "options": [
+      "la question du montant exact",
+      "le verdict (« radin », « dépensier ») : sous chaque réflexe, une stratégie qui a protégé quelque chose, écoutée avec « c'était comment, l'argent, chez toi ? »",
+      "rien, il faut trancher"
+     ],
+     "bonneReponse": 1,
+     "feedback": "l'hypothèse rouvre ce que l'étiquette ferme.",
+     "contexte": "Retour à la session 2."
+    }
+   ],
+   "fiche": {
+    "titre": "le rendez-vous d'argent, à froid",
+    "resume": "Voici l'outil qui change le terrain pour de bon : le **rendez-vous d'argent**. Court, régulier, à date fixe, et surtout : **à froid, jamais en crise**. Le meilleur moment pour parler d'argent, c'est quand il ne se passe rien.\n\nSa structure tient en 4 morceaux : la **photo** (où on en est, sans procès ni surprise), les **décisions du moment** (à la méthode : fonctions, noyaux, option, date), ce qui **attend** (les sujets qu'on range, dits et datés, pour la prochaine fois), et la **date suivante**, posée avant de se lever.\n\nCe qu'il remplace : les conversations d'argent par surprise, déclenchées par une facture, un ticket, un solde, au pire moment, en pleine charge, quand les fonctions n'ont aucune chance de se dire. Un sujet qui a son rendez-vous cesse de squatter tous les autres moments.\n\nSi tu as suivi le niveau 2 de cette dimension, tu reconnais la silhouette : un rituel, avec une fonction de filet, et le test du manque s'y appliquera un jour. Ton rituel témoin, lui, continue sa vie de son côté : celui-ci s'ajoute, il ne remplace rien.\n\nLa suite, maintenant. Le niveau 7 t'attend pour les grands caps : ces choix qui engagent des années, et que ta méthode déjà rodée rend traversables.",
+    "contenu": "Pourquoi la date fixe désamorce-t-elle autant ? Parce que la charge d'un sujet vient en partie de son imprévisibilité : quand l'argent peut surgir à tout moment, chaque ticket est une menace de conversation. Avec un rendez-vous, la semaine respire : « on en parle samedi » n'est plus une esquive, c'est une vraie réponse datée. Et le rendez-vous tenu par beau temps muscle le geste pour les saisons difficiles : on ne découvre pas la conversation d'argent le jour où elle fait mal.\n\nLe démarrage réaliste, pour finir : ne décrète pas un rituel mensuel à vie ce soir. Propose 1 seul rendez-vous d'essai, court, daté, avec les 4 morceaux, et à la fin, décidez s'il devient régulier : l'essai daté appliqué à l'outil lui-même. La version solo est complète et précieuse : préparer sa part (sa photo, sa fonction, son noyau en fonction), et se fixer à soi un point court régulier : une part au clair change déjà tout ce qui suit."
+   },
+   "exercices": [
+    {
+     "id": "PJC.6.S5.E1",
+     "type": "tri",
+     "consigne": "Classe chaque moment : bon moment pour une conversation d'argent, ou mauvais ?",
+     "categories": [
+      "Bon moment",
+      "Mauvais moment"
+     ],
+     "items": [
+      {
+       "texte": "Le rendez-vous posé samedi matin, au calme.",
+       "categorie": 0
+      },
+      {
+       "texte": "À la réception d'une facture, à chaud.",
+       "categorie": 1
+      },
+      {
+       "texte": "Le point court prévu au calendrier depuis 2 semaines.",
+       "categorie": 0
+      },
+      {
+       "texte": "En pleine dispute sur un tout autre sujet.",
+       "categorie": 1
+      },
+      {
+       "texte": "À la date convenue, chacun sa part préparée.",
+       "categorie": 0
+      },
+      {
+       "texte": "Au moment de payer, en public.",
+       "categorie": 1
+      }
+     ],
+     "feedback": "le point commun des bons : la date existait avant l'émotion. C'est toute la différence entre parler d'argent et se le jeter."
+    },
+    {
+     "id": "PJC.6.S5.E2",
+     "type": "remise_en_ordre",
+     "consigne": "Remets dans l'ordre les 4 morceaux d'un rendez-vous d'argent.",
+     "items": [
+      "Les décisions du moment, à la méthode : fonctions, noyaux, option, date.",
+      "La date suivante, posée avant de se lever.",
+      "La photo : où on en est, sans procès ni surprise.",
+      "Ce qui attend : les sujets rangés, dits et datés, pour la prochaine fois."
+     ],
+     "ordreCorrect": [
+      2,
+      0,
+      3,
+      1
+     ],
+     "feedback": "la photo ouvre (personne ne découvre rien en route), les décisions au centre, le rangement explicite, la date qui referme : le rendez-vous se termine en se promettant."
+    },
+    {
+     "id": "PJC.6.S5.E3",
+     "type": "qcm",
+     "question": "Une facture imprévue tombe un mardi soir de semaine chargée, et l'envie monte de tout mettre à plat maintenant, une bonne fois. Le meilleur mouvement :",
+     "options": [
+      "tout mettre à plat maintenant : l'énergie est là",
+      "traiter l'urgence seule (la facture), et poser une date proche pour le reste : « on regarde tout ça samedi, au calme ? » Le rendez-vous protège la conversation que la surprise abîmerait",
+      "payer sans rien dire et ruminer",
+      "décider que les factures, ce sera toujours l'autre"
+     ],
+     "bonneReponse": 1,
+     "feedback": "le grand soir à chaud fait parler la charge plus que les fonctions, le silence nourrit l'addition, la délégation décrétée est une fausse décision. L'urgence se traite, le sens se donne rendez-vous."
+    },
+    {
+     "id": "PJC.6.S5.E4",
+     "type": "qcm",
+     "question": "Pourquoi le rendez-vous d'argent à date fixe désamorce-t-il le terrain ?",
+     "options": [
+      "parce qu'il limite le temps de parole de chacun",
+      "parce qu'un sujet qui a son rendez-vous cesse de squatter tous les autres moments : la charge baisse quand la date existe, et le geste se muscle par beau temps",
+      "parce qu'il évite d'avoir à décider",
+      "parce qu'il rend les désaccords impossibles"
+     ],
+     "bonneReponse": 1,
+     "feedback": "il ne supprime ni les décisions ni les désaccords : il leur donne un cadre où les fonctions peuvent se dire, et il rend à la semaine sa légèreté."
+    },
+    {
+     "id": "PJC.6.S5.E5",
+     "type": "auto_positionnement",
+     "question": "Photo 3 de ce niveau, la dernière. Après cette semaine, devant l'argent à 2, tu te sens :",
+     "options": [
+      "En appui : les fonctions sous les chiffres, je les vois, et j'ai un outil.",
+      "En chemin : la méthode s'installe, sujet par sujet, à mon rythme.",
+      "En douceur nécessaire : le terrain reste sensible, et j'avance avec précaution.",
+      "En clarté sur nous : je comprends mieux nos réflexes et nos histoires, et c'est déjà beaucoup."
+     ],
+     "feedbacksParOption": [
+      "l'appui plus l'outil, c'est la combinaison complète : le rendez-vous d'essai n'attend que sa date.",
+      "sujet par sujet est exactement la bonne échelle : ce terrain se gagne petit, comme les décisions.",
+      "la précaution honore la charge du terrain. Le rendez-vous d'essai peut être minuscule : 10 minutes, 1 sujet, et ce sera déjà une première.",
+      "comprendre les histoires est le socle de tout le reste : les conversations qui viendront partiront de plus haut."
+     ],
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "PJC.6.F5",
+    "texte": "le rendez-vous d'argent : court, régulier, à froid, jamais en crise. 4 morceaux : la photo, les décisions à la méthode, ce qui attend, la date suivante. Le meilleur moment pour parler d'argent : quand il ne se passe rien."
+   },
+   "action": {
+    "declencheur": "dans les 7 prochains jours, au moment calme de ton choix.",
+    "action": "propose 1 premier rendez-vous d'argent d'essai : court, daté, avec les 4 morceaux, sur 1 seul sujet pour commencer. Puis note 1 phrase : ce que le cadre a changé, ou pas.",
+    "variante": "la proposition peut être toute légère : « on se fait un petit point samedi, 20 minutes, juste sur les courses ? »",
+    "varianteBis": "prépare ta part (ta photo, ta fonction, ton noyau en fonction) et fixe-toi un point court à toi, daté. Une part au clair compte entière, et le prochain niveau viendra vérifier ce pari.",
+    "varianteBisLabel": "Variante solo",
+    "saisie": {
+     "id": "PJC.6.S5.PRED",
+     "etiquette": "Ton premier rendez-vous d'argent d'essai (ce que le cadre a changé)",
+     "placeholder": "1 rendez-vous d'argent d'essai propose cette semaine (court, date, 4 morceaux, 1 sujet), et en 1 phrase ce que le cadre a change, ou pas."
+    }
+   }
+  }
+ ],
+ "quiz": {
+  "seuil": 7,
+  "questions": [
+   {
+    "id": "PJC.6.Q1",
+    "type": "qcm",
+    "question": "Les disputes d'argent portent le plus souvent :",
+    "options": [
+     "sur des montants mal calculés",
+     "sur les fonctions sous les chiffres : sécurité, liberté, appartenance, transmission. Le montant est le messager, pas le message",
+     "sur la personne qui gagne le moins",
+     "sur des malentendus bancaires"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "PJC.6.Q2",
+    "type": "qcm",
+    "question": "« Radin » et « dépensier » sont, au sens de ce niveau :",
+    "options": [
+     "des constats utiles pour se répartir les rôles",
+     "des verdicts qui figent des stratégies apprises : sous chaque réflexe d'argent, une histoire qui a protégé quelque chose, et l'hypothèse rouvre ce que l'étiquette ferme",
+     "des traits de caractère innés",
+     "des mots sans importance"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "PJC.6.Q3",
+    "type": "vrai_faux",
+    "affirmation": "Devoir demander la permission pour ses propres dépenses est une organisation de couple comme une autre.",
+    "bonneReponse": false
+   },
+   {
+    "id": "PJC.6.Q4",
+    "type": "qcm",
+    "question": "Dans une conversation d'argent à la méthode, l'ordre juste :",
+    "options": [
+     "les chiffres, puis les explications, puis les excuses",
+     "le choix ouvert et petit, les fonctions reformulées, les noyaux en fonctions, l'option d'essai chiffres compris, la révision datée",
+     "les reproches, puis les chiffres",
+     "n'importe lequel, tant qu'on est calme"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "PJC.6.Q5",
+    "type": "qcm",
+    "question": "Un noyau d'argent bien posé se formule :",
+    "options": [
+     "en montant précis et définitif",
+     "en fonction : « de quoi voir venir », « une part sans comptes à rendre ». Le montant est déjà une option : il se discute au temps des options",
+     "en pourcentage du revenu",
+     "en comparaison avec d'autres couples"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "PJC.6.Q6",
+    "type": "qcm",
+    "question": "Les 3 propriétés d'une organisation d'argent de qualité :",
+    "options": [
+     "un modèle moderne, une application de suivi, des virements automatiques",
+     "la transparence choisie, la voix des 2 sur le commun, la révision possible : le modèle (tout commun, tout séparé, mixte) reste libre",
+     "l'égalité parfaite des contributions",
+     "la discrétion : moins on en parle, mieux c'est"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "PJC.6.Q7",
+    "type": "vrai_faux",
+    "affirmation": "L'écart de revenus crée naturellement un écart de voix sur les décisions communes.",
+    "bonneReponse": false
+   },
+   {
+    "id": "PJC.6.Q8",
+    "type": "qcm",
+    "question": "Le rendez-vous d'argent :",
+    "options": [
+     "une longue mise à plat annuelle de tous les sujets",
+     "court, régulier, à froid, jamais en crise : la photo, les décisions à la méthode, ce qui attend, la date suivante",
+     "une conversation à avoir dès qu'une facture surprend",
+     "un outil réservé aux couples en difficulté"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "PJC.6.Q9",
+    "type": "qcm",
+    "question": "La formule complète de l'essai daté :",
+    "options": [
+     "une option, et on verra bien",
+     "une option + une durée + un rendez-vous de révision, tenu même par beau temps",
+     "une option validée par la personne la plus concernée",
+     "une option définitive, pour ne plus y revenir"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "PJC.6.Q10",
+    "type": "qcm",
+    "question": "La fonction d'une envie, posée au niveau 3, désigne :",
+    "options": [
+     "son coût en temps et en argent",
+     "ce que l'envie protège ou promet : la sécurité, la liberté, l'appartenance, la transmission. Le rêve sous la position, et cette semaine, la fonction sous le chiffre",
+     "son utilité pratique au quotidien",
+     "la probabilité qu'elle se réalise"
+    ],
+    "bonneReponse": 1
+   }
+  ],
+  "messageValidation": "7 sur 10 ou mieux : le terrain le plus chargé est devenu praticable. Tu sais entendre les fonctions sous les chiffres, lire les réflexes comme des histoires, mener la conversation dans l'ordre qui marche, juger une organisation à ses 3 propriétés plutôt qu'à son modèle, et tu tiens l'outil qui change tout : le rendez-vous à froid, jamais en crise. Tu connais aussi la frontière, et c'est peut-être le plus important de la semaine. Le niveau 7 t'attend pour les grands caps : ces choix qui engagent des années, et que ta méthode déjà rodée rend traversables. À très vite.",
+  "messageEchec": "6 sur 10 ou moins : aucun souci, et sur ce terrain-là, aucune surprise : c'est le plus chargé du programme, et il se digère par passages. Relis 2 fiches : la session 2 (les histoires et la frontière) et la session 3 (la conversation dans l'ordre), à elles 2 elles portent l'essentiel du quiz. Et si tu peux, prépare simplement ta part sur 1 sujet (fonction, noyau en fonction, marge) avant de retenter : le terrain s'apprivoise mieux par le geste que par la mémoire. Quand tu te sens ⟨prête|prêt⟩, le quiz t'attend."
+ },
+ "sources": [
+  "John Gottman : la recherche sur les conflits d'argent comme conflits de sens, qui fonde l'idee pivot du niveau : sous les disputes de montants, des significations en desaccord (la securite, la liberte, le statut), et c'est en faisant parler ces significations que les couples avancent.",
+  "Daniel Kahneman : la recherche sur le poids psychologique des pertes, qui eclaire la charge du terrain : une depense pese plus lourd qu'un gain equivalent dans l'experience vecue, et ce poids varie selon les histoires de chacun.",
+  "William Doherty : les travaux sur les rituels intentionnels, qui fondent la session 5 : un rendez-vous court, regulier et choisi transforme un sujet charge en terrain praticable."
+ ],
+ "special": null
+}
