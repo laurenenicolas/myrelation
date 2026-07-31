@@ -1,0 +1,990 @@
+{
+ "id": "PJC.8",
+ "dimension": "projet_commun",
+ "niveau": 8,
+ "titre": "la charge et les rôles",
+ "phase": "co-creer",
+ "sessions": [
+  {
+   "numero": 1,
+   "titre": "les 3 couches de la charge",
+   "rappelsTitre": "Depuis le niveau 7",
+   "rappels": [
+    {
+     "id": "PJC.8.S1.R1",
+     "type": "qcm",
+     "question": "L'idée pivot du niveau 7 ?",
+     "options": [
+      "il faut trancher les caps vite",
+      "le pire ennemi d'un grand cap n'est pas le désaccord, c'est le silence qui attend que ça se règle tout seul",
+      "un cap se décide seul, puis s'annonce"
+     ],
+     "bonneReponse": 1,
+     "feedback": "un cap se parle des années avant de se décider.",
+     "contexte": "Ces 3 questions réactivent le niveau 7. Si tu découvres le programme, elles suffisent."
+    },
+    {
+     "id": "PJC.8.S1.R2",
+     "type": "qcm",
+     "question": "Le geste d'ouverture ?",
+     "options": [
+      "une grande conversation qui règle tout",
+      "1 phrase en petite dose, qui n'exige rien : « j'aimerais qu'un jour on se parle de X, pas ce soir, pas pour décider »",
+      "un ultimatum doux"
+     ],
+     "bonneReponse": 1,
+     "feedback": "ouvrir n'engage qu'à ne plus laisser le cap au silence.",
+     "contexte": "Depuis le niveau 7."
+    },
+    {
+     "id": "PJC.8.S1.R3",
+     "type": "qcm",
+     "question": "L'horizon daté qui respire ?",
+     "options": [
+      "une deadline pour forcer la décision",
+      "une date pour y voir plus clair, pas pour trancher, révisable à 2 sans procès",
+      "un report sans fin"
+     ],
+     "bonneReponse": 1,
+     "feedback": "elle n'interdit que le silence sans fin.",
+     "contexte": "Depuis le niveau 7."
+    },
+    {
+     "id": "PJC.8.S1.P1",
+     "type": "auto_positionnement",
+     "kicker": "Vérification de ta prédiction",
+     "rappelStockage": {
+      "exerciceId": "PJC.7.S5.PRED",
+      "etiquette": "Ton geste d'ouverture du niveau 7 (ce cap t'appartient)",
+      "repli": "Si tu commences ici : pas de pari à vérifier, la semaine démarre directement. Les 15 rappels te donnent l'essentiel des niveaux passés."
+     },
+     "question": "Le pari du niveau 7 : poser le geste d'ouverture sur ton cap le plus silencieux (ou le plus mûr), en petite dose, et noter 1 phrase sur l'effet. La version solo (la phrase écrite et le rêve sous le cap, sans transmission) comptait entière. Où en es-tu ? Aucun contenu ne sera cité ici : ce cap t'appartient.",
+     "options": [
+      "Fait, la phrase est notée",
+      "Fait en partie, ou écrit sans transmettre",
+      "Pas encore"
+     ],
+     "feedbacksParOption": [
+      "chapeau. Un silence de moins, et le cap vit maintenant à sa bonne vitesse.",
+      "ça compte pleinement. Une ouverture prête est à moitié faite, et elle n'expire pas.",
+      "permis, sans date limite. Certains gestes attendent leur moment doux, et le programme ne le choisira jamais à ta place."
+     ],
+     "stocke": true
+    }
+   ],
+   "fiche": {
+    "titre": "le visible, l'invisible, la charge mentale",
+    "resume": "La charge d'une vie à 2 a **3 couches**. Le **visible** : ce qui se voit fait (le repas cuisiné, la lessive étendue, la poubelle sortie). L'**invisible** : ce qui ne se voit que quand ça manque (le stock refait, le rendez-vous pris, le cadeau pensé). Et la **charge mentale** : **anticiper, planifier, retenir**. Le travail de tête qui continue même quand l'autre exécute, la vigie qui ne dort jamais tout à fait.\n\nEt voici le cadre qui rend l'audit possible : **sans procès, sur le mécanisme**. L'histoire a distribué vos rôles : l'enfance, les modèles reçus, les habitudes des premières semaines devenues loi sans vote. **Personne ne les a choisis en conscience.** La meilleure nouvelle du niveau : ce qui n'a pas été choisi peut l'être, enfin.\n\nLe coupable, cette semaine, s'appelle le mécanisme. Jamais une personne. C'est la condition pour regarder sans se blesser.",
+    "contenu": "Promesse tenue : à la fin du niveau 7, une promesse t'attendait, « Le niveau 8 t'attend pour la charge et les rôles : qui porte quoi dans votre vie à 2, regardé ensemble et rééquilibré sans procès. » Nous y sommes, et ce niveau ouvre la phase co-créer : la dernière du programme. Si tu commences ton parcours ici : bienvenue, ce niveau est un point d'entrée complet. Les 15 rappels de la semaine te donnent l'essentiel des niveaux passés, et le thème du jour se vit sans prérequis.\n\nPourquoi l'invisible pèse-t-il plus lourd que le visible ? Parce qu'il ne laisse pas de preuve : la personne qui le porte semble « ne rien faire de spécial », et c'est précisément le signe qu'elle fait tout le reste. La charge mentale, elle, ne se compte même pas en tâches : c'est un poste de chef de projet permanent, y compris pendant le repos, y compris quand l'autre « aide beaucoup » : aider, c'est encore laisser à l'autre l'anticipation, la planification et la mémoire.\n\nLe révélateur le plus honnête est l'absence : le week-end où la personne qui porte s'absente, tout ce qui « marchait sans bruit » s'arrête, et la répartition réelle se photographie. Un mot de soin pour finir : si l'une des voix est au bord de l'épuisement, l'audit attendra. Le soin d'abord, un professionnel de santé si besoin : on ne renégocie pas depuis le fond de la fatigue."
+   },
+   "exercices": [
+    {
+     "id": "PJC.8.S1.E1",
+     "type": "qcm",
+     "question": "Une voix s'absente 3 jours. Au retour : frigo vide, rendez-vous manqué, et cette phrase, sincère : « je ne savais pas qu'il y avait tout ça. » La lecture la plus juste :",
+     "options": [
+      "la preuve qu'on ne peut compter sur personne",
+      "l'absence a rendu l'invisible visible : ce n'est le procès de personne, c'est la photo la plus honnête de la répartition réelle, et elle vaut de l'or pour la suite",
+      "un hasard de mauvaise semaine",
+      "une raison de ne plus jamais s'absenter"
+     ],
+     "bonneReponse": 1,
+     "feedback": "la photo de l'absence remplace 100 débats : elle montre sans accuser ce que la vigie portait."
+    },
+    {
+     "id": "PJC.8.S1.E2",
+     "type": "qcm",
+     "question": "La charge mentale, c'est :",
+     "options": [
+      "le stress au travail qu'on ramène à la maison",
+      "anticiper, planifier, retenir : le travail de tête qui continue même quand l'autre exécute",
+      "faire beaucoup de tâches dans la journée",
+      "être perfectionniste sur le ménage"
+     ],
+     "bonneReponse": 1,
+     "feedback": "elle ne se compte pas en tâches : c'est la vigie, qui fatigue même immobile."
+    },
+    {
+     "id": "PJC.8.S1.E3",
+     "type": "tri",
+     "consigne": "Classe chaque élément : couche visible, ou couche invisible et mentale ?",
+     "categories": [
+      "Couche visible",
+      "Couche invisible et mentale"
+     ],
+     "items": [
+      {
+       "texte": "Le repas cuisiné ce soir.",
+       "categorie": 0
+      },
+      {
+       "texte": "Savoir qu'il ne reste qu'1 paquet de pâtes.",
+       "categorie": 1
+      },
+      {
+       "texte": "La lessive étendue.",
+       "categorie": 0
+      },
+      {
+       "texte": "Penser au cadeau de dimanche depuis mardi.",
+       "categorie": 1
+      },
+      {
+       "texte": "Le rendez-vous médical pris, retenu, rappelé.",
+       "categorie": 1
+      },
+      {
+       "texte": "La poubelle sortie.",
+       "categorie": 0
+      }
+     ],
+     "feedback": "la colonne invisible ne laisse pas de preuve : elle ne se voit que quand elle manque."
+    },
+    {
+     "id": "PJC.8.S1.E4",
+     "type": "association",
+     "consigne": "Associe chaque phrase à ce qu'elle révèle.",
+     "gauche": [
+      "« Tu n'as qu'à demander, je le fais à chaque fois que tu demandes. »",
+      "« Personne n'a choisi ça : l'histoire l'a distribué. »",
+      "« Je fais tout ici. »",
+      "« Chez moi, c'était comme ça. »"
+     ],
+     "droite": [
+      "Le mécanisme : la phrase qui permet de regarder sans se blesser.",
+      "L'héritage : un modèle reçu, pas un choix fait, et donc re-choisissable.",
+      "L'exécution sans la charge : demander, c'est encore anticiper, planifier, retenir.",
+      "Un ressenti réel dit en verdict : à traduire en blocs pour devenir discutable."
+     ],
+     "paires": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "feedback": "la première phrase est la plus piégeuse : elle est de bonne foi, et elle laisse toute la vigie en face."
+    },
+    {
+     "id": "PJC.8.S1.E5",
+     "type": "auto_positionnement",
+     "question": "Photo 1 de ce niveau. La répartition, vue de ton côté :",
+     "options": [
+      "Globalement fluide, et re-choisie de temps en temps.",
+      "Inégale et discutable : on peut en parler.",
+      "Inégale et silencieuse : on n'en parle pas encore.",
+      "Je ne sais pas : c'est justement ce que l'audit va me dire."
+     ],
+     "feedbacksParOption": [
+      "la semaine te donnera les mots de ce qui marche, et le rendez-vous qui l'entretient.",
+      "belle position de départ : l'audit transformera le discutable en blocs précis.",
+      "le silence des rôles ressemble à celui des caps : il durcit. La semaine ouvre en douceur, sans procès.",
+      "réponse d'une grande honnêteté : la charge invisible est invisible aussi pour soi."
+     ],
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "PJC.8.F1",
+    "texte": "3 couches : le visible, l'invisible, la charge mentale (anticiper, planifier, retenir). Le cadre : sans procès, sur le mécanisme : l'histoire a distribué les rôles, personne ne les a choisis en conscience, et ce qui n'a pas été choisi peut l'être enfin."
+   },
+   "action": {
+    "declencheur": "ce soir, au premier moment calme, pour toi.",
+    "action": "note 3 choses invisibles portées chez vous cette semaine, par toi ou par l'autre voix : entraîne l'œil à voir la couche qui ne laisse pas de preuve.",
+    "variante": "rien à ouvrir avec «p» aujourd'hui : l'audit aura son cadre en session 3.",
+    "varianteBis": "ta liste reste à toi. Voir l'invisible est le premier geste : tout le reste en découle.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, la question qui fâche et la réponse qui apaise : comment se mesure l'équité ? Indice : pas en minutes, et le tableau de comptage va prendre un coup."
+  },
+  {
+   "numero": 2,
+   "titre": "l'équité, en charge et en liberté",
+   "rappels": [
+    {
+     "id": "PJC.8.S2.R1",
+     "type": "qcm",
+     "question": "Les 4 étages de la carte du nous ?",
+     "options": [
+      "les mots, les gestes, les cadeaux, le temps",
+      "les rituels, les rôles, les buts, les symboles",
+      "le passé, le présent, le futur, les projets"
+     ],
+     "bonneReponse": 1,
+     "feedback": "cette semaine outille enfin l'étage des rôles, resté en friche pour beaucoup de couples.",
+     "contexte": "Niveau 1."
+    },
+    {
+     "id": "PJC.8.S2.R2",
+     "type": "qcm",
+     "question": "La phrase du niveau 6 sur la contribution ?",
+     "options": [
+      "qui contribue le plus décide le plus",
+      "la contribution n'est pas la valeur : personne ne pèse plus dans le couple parce que sa part se voit davantage",
+      "il faut tout compter à parts égales"
+     ],
+     "bonneReponse": 1,
+     "feedback": "elle vaut pour les euros, et elle vaut pour les heures.",
+     "contexte": "Niveau 6."
+    },
+    {
+     "id": "PJC.8.S2.R3",
+     "type": "qcm",
+     "question": "La fonction sous la position, au niveau 3 ?",
+     "options": [
+      "le coût de l'envie",
+      "ce qu'une position doit protéger ou permettre, qui se demande : sous un rôle tenu ou refusé aussi",
+      "la probabilité que ça marche"
+     ],
+     "bonneReponse": 1,
+     "feedback": "sous chaque position vit une fonction.",
+     "contexte": "Niveau 3."
+    }
+   ],
+   "fiche": {
+    "titre": "l'équité ne se mesure pas en minutes",
+    "resume": "L'idée pivot du niveau, à garder mot pour mot : **l'équité ne se mesure pas en minutes, elle se mesure en charge portée et en liberté ressentie, et elle se renégocie, jamais elle ne se constate une fois pour toutes.**\n\nPourquoi pas les minutes ? Parce que 2 heures de tâches choisies, faites à son rythme, pèsent souvent moins que 30 minutes de charge subie sous contrainte. Et parce que le vrai marqueur est la **liberté ressentie** : pouvoir s'absenter 1 semaine sans tout préparer, pouvoir être malade sans que tout s'arrête, pouvoir ne pas y penser.\n\nD'où le **piège d'excès** de la semaine, et c'est un piège de bonne volonté : le tableau qui compte les minutes de chacun. Il transforme la maison en audit permanent, chaque geste en créance, et le couple en 2 comptables adverses. **La bonne réponse est de ne pas appliquer l'outil.** Tu entres en phase co-créer : savoir ranger un outil est désormais une compétence à part entière.\n\nEt la **caisse fermée**, règle absolue : l'audit de la charge ne produit jamais de registre de griefs. On ne facture pas le passé : on organise la saison qui vient.",
+    "contenu": "Ce que les minutes ratent tient en 3 écarts : l'écart entre exécuter et porter (exécuter se chronomètre, porter ne s'arrête pas) ; l'écart entre choisi et subi (la même tâche change de poids selon qu'on l'a prise ou reçue) ; l'écart entre à son rythme et sous contrainte (cuisiner en musique le samedi et remplir un dossier en pause déjeuner n'habitent pas la même vie). Le chrono écrase ces 3 écarts : il rend égales des choses qui ne le sont pas.\n\nAlors comment mesurer, s'il faut bien un instrument ? Par le ressenti, re-demandé : « cette saison, qu'est-ce qui te pèse, et où respires-tu ? » C'est moins précis qu'un tableau et beaucoup plus juste, parce que la charge est une expérience, pas une durée. La question se repose de temps en temps, et c'est exactement ce que dit la fin de l'idée pivot : l'équité se renégocie, jamais elle ne se constate une fois pour toutes."
+   },
+   "exercices": [
+    {
+     "id": "PJC.8.S2.E1",
+     "type": "vrai_faux",
+     "affirmation": "2 heures de tâches choisies, faites à son rythme, pèsent forcément plus que 30 minutes de charge subie.",
+     "bonneReponse": false,
+     "feedback": "faux. L'équité ne se mesure pas en minutes : la charge portée et la liberté ressentie pèsent plus lourd que le chrono, et c'est toute l'idée pivot de la semaine."
+    },
+    {
+     "id": "PJC.8.S2.E2",
+     "type": "qcm",
+     "question": "Pleins de bonne volonté, vous avez créé un tableau partagé qui compte les minutes de chacun. 3 semaines plus tard : plus de disputes qu'avant, et chaque geste est devenu une créance. Le mouvement juste :",
+     "options": [
+      "améliorer le tableau : ajouter des coefficients de pénibilité",
+      "ranger le tableau : la comptabilité à la minute transforme la maison en audit permanent et détruit ce qu'elle mesure. La bonne réponse est de ne pas appliquer l'outil, et de revenir au ressenti re-demandé",
+      "tenir le tableau en secret, chacun de son côté",
+      "continuer : la vérité des chiffres finira par apaiser"
+     ],
+     "bonneReponse": 1,
+     "feedback": "bienvenue en co-créer : certains outils se rangent, et le savoir est une force. Raffiner le tableau ne fait qu'aggraver, le tenir en secret empire en silence, s'entêter confond précision et justesse."
+    },
+    {
+     "id": "PJC.8.S2.E3",
+     "type": "association",
+     "consigne": "Associe chaque situation à ce que le chrono en rate.",
+     "gauche": [
+      "Cuisiner le samedi en écoutant sa musique.",
+      "Remplir l'administratif sous échéance, en pause déjeuner.",
+      "Être la seule tête qui retient les dates de toute la famille.",
+      "Pouvoir partir 1 semaine sans rien préparer pour l'autre voix."
+     ],
+     "droite": [
+      "La charge sans minutes : invisible au chrono, épuisante en vrai.",
+      "La liberté ressentie : le vrai marqueur de l'équité.",
+      "Des minutes légères : choisies, à son rythme.",
+      "Des minutes lourdes : subies, sous contrainte."
+     ],
+     "paires": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "feedback": "le chrono donnerait tort à la mauvaise personne."
+    },
+    {
+     "id": "PJC.8.S2.E4",
+     "type": "remise_en_ordre",
+     "consigne": "Le sentiment d'injustice monte. Remets en ordre les 4 gestes qui le rendent utile.",
+     "items": [
+      "Faire le tour du bloc à 2, aux 4 verbes de la session 3.",
+      "Le dire en ressenti, pas en verdict : « je me sens en surcharge cette saison. »",
+      "Décider en douceur : transfert, statu quo choisi, ou pas encore daté.",
+      "Choisir 1 bloc précis à regarder, pas toute la vie d'un coup."
+     ],
+     "ordreCorrect": [
+      1,
+      3,
+      0,
+      2
+     ],
+     "feedback": "le ressenti ouvre, le bloc cadre, l'audit éclaire, la décision libère : et aucun registre nulle part."
+    },
+    {
+     "id": "PJC.8.S2.E5",
+     "type": "qcm",
+     "question": "Le registre de griefs (la liste datée de tout ce que l'autre n'a pas fait) :",
+     "options": [
+      "utile : les faits sont les faits",
+      "interdit par principe : l'audit regarde la saison qui vient, il ne facture jamais le passé. Un tort ancien peut se réparer ailleurs ; l'audit, lui, organise la suite",
+      "acceptable si on le garde pour soi",
+      "nécessaire pour négocier en position de force"
+     ],
+     "bonneReponse": 1,
+     "feedback": "la caisse fermée du niveau 6 vaut ici mot pour mot : aucun registre, jamais. La position de force n'est pas une catégorie du couple."
+    }
+   ],
+   "memo": {
+    "id": "PJC.8.F2",
+    "texte": "l'équité ne se mesure pas en minutes : charge portée et liberté ressentie. Le tableau à la minute détruit ce qu'il mesure : la bonne réponse est de ne pas s'en servir. Et la caisse fermée : jamais de registre de griefs, on organise la suite, on ne facture pas le passé."
+   },
+   "action": {
+    "declencheur": "demain, au premier temps calme.",
+    "action": "réponds pour toi aux 2 questions du ressenti : « cette saison, qu'est-ce qui me pèse ? » et « où est-ce que je respire ? » 2 phrases, sans chiffres.",
+    "variante": "si l'échange s'y prête, offre tes 2 phrases à «p» et demande les siennes : le ressenti échangé vaut tous les tableaux.",
+    "varianteBis": "tes 2 phrases préparent l'audit de demain. Le ressenti d'en face se demandera, il ne se devine pas.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, l'audit lui-même : 4 verbes, 3 questions, 0 registre. Le tour des blocs qui montre tout sans juger personne."
+  },
+  {
+   "numero": 3,
+   "titre": "l'audit sans registre",
+   "rappels": [
+    {
+     "id": "PJC.8.S3.R1",
+     "type": "qcm",
+     "question": "La loi 1 du niveau 4 ?",
+     "options": [
+      "le verdict, une fois qu'on est sûr",
+      "l'hypothèse, jamais le verdict : « je crois que cette part est invisible, je me trompe ? » plutôt que « tu ne vois pas ce que je porte »",
+      "la preuve d'abord"
+     ],
+     "bonneReponse": 1,
+     "feedback": "sur les rôles aussi.",
+     "contexte": "Niveau 4."
+    },
+    {
+     "id": "PJC.8.S3.R2",
+     "type": "qcm",
+     "question": "Les 3 tests de la frontière, au niveau 6 ?",
+     "options": [
+      "ancien, écrit, signé",
+      "choisi par les 2, appliqué aux 2, rediscutable",
+      "moderne, rentable, rapide"
+     ],
+     "bonneReponse": 1,
+     "feedback": "ils valent pour l'argent, et ils valent pour les rôles.",
+     "contexte": "Niveau 6."
+    },
+    {
+     "id": "PJC.8.S3.R3",
+     "type": "qcm",
+     "question": "Le test du manque, au niveau 2 ?",
+     "options": [
+      "compter depuis combien de temps ça dure",
+      "un rituel se reconnaît à ce que son absence fait ressentir : la charge invisible se reconnaît pareil, à ce qui s'arrête quand la personne s'absente",
+      "demander l'avis des proches"
+     ],
+     "bonneReponse": 1,
+     "feedback": "l'absence est le révélateur.",
+     "contexte": "Niveau 2."
+    }
+   ],
+   "fiche": {
+    "titre": "le tour des blocs : 4 verbes, 3 questions",
+    "resume": "L'audit, en pratique, sans tableau et sans registre : **le tour des blocs**. Les blocs sont les grands morceaux de la vie commune : les repas, le linge, l'administratif, le lien social et la famille, la santé, le logement, le quotidien de l'argent. Pour chaque bloc, **4 verbes** : qui **anticipe**, qui **planifie**, qui **retient**, qui **exécute** ? En gestes observables, jamais en minutes.\n\nEt **3 questions** qui révèlent tout : qui y pense en premier ? qui le porte quand ça déborde ? qui pourrait partir 1 semaine sans laisser d'instructions ?\n\nLa phrase du mécanisme, à dire vraiment : **« l'histoire nous a distribué ça, on ne l'a pas choisi : on peut choisir maintenant. »** Elle transforme l'audit en projet commun, au lieu d'un tribunal.\n\nUne frontière, enfin, à connaître : une répartition inégale **qui se discute** est un chantier, et ce niveau est fait pour lui. Une répartition **imposée qui ne se discute pas** (tout le travail sur une voix, le travail extérieur empêché, aucune révision possible, du mépris ou des menaces quand le sujet s'ouvre) est un autre registre : les 3 tests du niveau 6 s'appliquent (choisi par les 2, appliqué aux 2, rediscutable), et le 3919 (anonyme, gratuit, 24 heures sur 24) comme le 17 existent pour ça.",
+    "contenu": "Pourquoi 3 questions battent-elles un tableau ? Parce qu'elles mesurent la bonne chose : le tableau compte des actes, les questions repèrent la vigie. « Qui y pense en premier » localise l'anticipation ; « qui porte quand ça déborde » localise le filet ; « qui peut partir sans instructions » localise la mémoire. 3 réponses, et la charge mentale a une adresse : aucun registre n'a été ouvert, aucun passé n'a été facturé.\n\nEt par quel bloc commencer, quand l'audit est fait ? 2 réponses pleinement valables, et c'est ta première vraie question de phase co-créer : le bloc le plus lourd (celui qui change la vie, et dont le soulagement motive toute la suite) ou le bloc le plus simple (celui qui apprend le geste du transfert entier à faible risque, et dont la réussite donne confiance). Soulager d'abord, ou apprendre d'abord : les 2 stratégies sont légitimes, et le choix appartient au couple."
+   },
+   "exercices": [
+    {
+     "id": "PJC.8.S3.E1",
+     "type": "qcm",
+     "question": "Les 3 questions qui révèlent la charge d'un bloc :",
+     "options": [
+      "qui va le plus vite, qui fait le mieux, qui aime le moins ça",
+      "qui y pense en premier, qui le porte quand ça déborde, qui pourrait partir 1 semaine sans laisser d'instructions",
+      "qui l'a fait hier, avant-hier, la semaine dernière",
+      "qui devrait le faire selon les familles"
+     ],
+     "bonneReponse": 1,
+     "feedback": "elles localisent l'anticipation, le filet et la mémoire : la vigie a une adresse, sans registre."
+    },
+    {
+     "id": "PJC.8.S3.E2",
+     "type": "tri",
+     "consigne": "Classe chaque phrase : audit sans procès, ou procès déguisé ?",
+     "categories": [
+      "Audit sans procès",
+      "Procès déguisé"
+     ],
+     "items": [
+      {
+       "texte": "« Sur le bloc repas, qui anticipe, en vrai ? »",
+       "categorie": 0
+      },
+      {
+       "texte": "« Donc tu avoues que tu ne fais rien. »",
+       "categorie": 1
+      },
+      {
+       "texte": "« L'histoire nous a distribué ça : on peut re-choisir. »",
+       "categorie": 0
+      },
+      {
+       "texte": "« Depuis 2019, j'ai la liste de tout ce que tu n'as pas fait. »",
+       "categorie": 1
+      },
+      {
+       "texte": "« Qui peut partir 1 semaine sans laisser d'instructions ? »",
+       "categorie": 0
+      },
+      {
+       "texte": "« On ne t'a rien appris chez toi. »",
+       "categorie": 1
+      }
+     ],
+     "feedback": "le verdict, le registre (interdit par la caisse fermée) et l'attaque d'héritage sont des procès : le mécanisme se nomme, il ne s'insulte pas."
+    },
+    {
+     "id": "PJC.8.S3.E3",
+     "type": "auto_positionnement",
+     "question": "L'audit est fait. 2 blocs ressortent : l'administratif, le plus lourd, qui épuise une voix ; les courses, le plus simple, facile à transférer. Par lequel commencer ? (2 réponses sont pleinement valables ici.)",
+     "options": [
+      "Les 2 en même temps, tant qu'on y est.",
+      "Le plus lourd : c'est lui qui change la vie, et le soulagement motive toute la suite.",
+      "Aucun : attendre que ça se tasse.",
+      "Le plus simple : il apprend le geste du transfert entier à faible risque, et la réussite donne confiance pour le reste."
+     ],
+     "feedbackCommun": "les 2 réponses valables (le plus lourd, le plus simple) honorent 2 stratégies légitimes : soulager d'abord, ou apprendre d'abord. Le choix se dit en 1 phrase à 2. C'est ça, la phase co-créer : le programme propose, vous composez. À éviter : tout attaquer en même temps (ça disperse), ou attendre que ça se tasse (ça rend le sujet au silence).",
+     "stocke": true
+    },
+    {
+     "id": "PJC.8.S3.E4",
+     "type": "qcm_multi",
+     "question": "Que vérifie la frontière entre répartition inégale et répartition imposée ? Plusieurs réponses possibles.",
+     "options": [
+      "Choisie par les 2.",
+      "Conforme à ce qui se fait ailleurs.",
+      "Appliquée aux 2 : personne n'est assigné d'avance.",
+      "Rentable en temps pour le foyer.",
+      "Rediscutable : la révision est possible, et demandée sans risque.",
+      "Un non qui dure quand le sujet s'ouvre est un signal."
+     ],
+     "bonnesReponses": [
+      0,
+      2,
+      4,
+      5
+     ],
+     "feedback": "les 3 tests du niveau 6, plus leur signal : l'inégalité qui se discute est un chantier ; l'imposée qui ne se discute pas relève d'un autre registre."
+    },
+    {
+     "id": "PJC.8.S3.E5",
+     "type": "auto_positionnement",
+     "question": "Photo 2 de ce niveau. Ton tour des blocs :",
+     "options": [
+      "Fait, et plus équilibré que je le croyais.",
+      "Fait, et le déséquilibre a maintenant des noms de blocs.",
+      "En cours : les 4 verbes changent mon regard jour après jour.",
+      "Pas encore : je choisis d'abord mon premier bloc, tranquillement."
+     ],
+     "feedbacksParOption": [
+      "belle découverte, et elle mérite d'être dite à voix haute : l'équilibre qui marche s'entretient en le nommant.",
+      "c'est exactement le but : un déséquilibre nommé en blocs devient négociable, là où « je fais tout » restait un cri.",
+      "le regard est l'outil : une fois les 4 verbes installés, l'invisible ne redevient jamais tout à fait invisible.",
+      "1 bloc suffit pour commencer, et le plus simple est un excellent premier choix."
+     ],
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "PJC.8.F3",
+    "texte": "par bloc, 4 verbes : anticiper, planifier, retenir, exécuter. Et 3 questions : qui y pense en premier, qui porte quand ça déborde, qui peut partir 1 semaine sans instructions. La phrase du mécanisme : l'histoire nous a distribué ça, on peut choisir maintenant."
+   },
+   "action": {
+    "declencheur": "demain, au premier temps calme, avec tes notes.",
+    "action": "fais le tour d'1 seul bloc, aux 4 verbes et aux 3 questions. 1 bloc, pas la maison entière : l'audit se mange par morceaux.",
+    "variante": "si l'échange s'y prête, propose le tour à «p» sur ce bloc, phrase du mécanisme en ouverture.",
+    "varianteBis": "ton tour solo prépare tout, et il reste à toi. La proposition à 2 viendra avec le pari.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, le geste qui change tout : confier un bloc en entier, mission comprise, et pourquoi la corvée surveillée n'a jamais allégé personne."
+  },
+  {
+   "numero": 4,
+   "titre": "le bloc entier",
+   "rappels": [
+    {
+     "id": "PJC.8.S4.R1",
+     "type": "qcm",
+     "question": "L'essai daté du niveau 5 ?",
+     "options": [
+      "une option imposée, sans retour",
+      "une option, une durée, une date de révision : la renégociation des rôles en est l'application la plus quotidienne (une saison, puis on en reparle)",
+      "une décision définitive"
+     ],
+     "bonneReponse": 1,
+     "feedback": "l'essai daté appliqué aux rôles.",
+     "contexte": "Niveau 5."
+    },
+    {
+     "id": "PJC.8.S4.R2",
+     "type": "qcm",
+     "question": "La loi 3 du niveau 4 ?",
+     "options": [
+      "la forme prime sur le sens",
+      "la forme sert le sens : un bloc peut se faire autrement et servir le même sens, la manière appartient à qui porte",
+      "il faut tout faire pareil"
+     ],
+     "bonneReponse": 1,
+     "feedback": "la manière appartient à qui porte.",
+     "contexte": "Niveau 4."
+    },
+    {
+     "id": "PJC.8.S4.R3",
+     "type": "qcm",
+     "question": "Le test des 2 oui du niveau 7 ?",
+     "options": [
+      "dire oui 2 fois pour être clair",
+      "« si je dis oui, c'est pour aller vers quoi, ou pour éviter quoi ? » Il vaut aussi pour accepter un bloc : un oui d'évitement se paie, même en lessives",
+      "obtenir le oui des 2 familles"
+     ],
+     "bonneReponse": 1,
+     "feedback": "l'évitement se paie, même en lessives.",
+     "contexte": "Niveau 7."
+    }
+   ],
+   "fiche": {
+    "titre": "confier la mission, pas la corvée surveillée",
+    "resume": "La renégociation tient en 3 règles. **Par saison** : jamais à vie, une saison puis révision : l'essai daté appliqué aux rôles. **En gestes observables** : « je prends le bloc repas jusqu'aux beaux jours » s'observe ; « je vais faire plus d'efforts » ne s'observe pas. **Par blocs entiers** : **confier la mission, pas la corvée surveillée.**\n\nLe transfert vrai emporte les 4 verbes : l'anticipation, la planification, la mémoire ET l'exécution. Avec 3 droits pour la voix qui prend : faire autrement, se tromper un peu, ne jamais subir de re-contrôle silencieux. Et 1 devoir pour la voix qui confie : **lâcher la manière**. Le standard se dit 1 fois, en 2 phrases, et ensuite la forme appartient à qui porte.\n\nLe piège symétrique du niveau : reprendre le bloc à la première imperfection. C'est le geste qui annule tout : le transfert meurt, et la leçon retenue en face est « à quoi bon ».",
+    "contenu": "Pourquoi la corvée surveillée n'allège-t-elle rien ? Regarde les 4 verbes : celui qui donne la liste, rappelle l'échéance et vérifie le résultat a gardé l'anticipation, la planification et la mémoire. Il a gagné un exécutant, il n'a pas perdu une charge : la vigie n'a pas changé de tête. C'est pour ça que tant de couples « où l'autre aide beaucoup » restent épuisés d'un seul côté : l'aide exécute, la mission pèse.\n\nEt le rendez-vous de saison, pour finir, qui porte la fin de l'idée pivot : 3 temps, à froid. Ce qui a pesé et ce qui a libéré, dit en ressenti. Les blocs à re-choisir, s'il y en a. La date du prochain. 20 minutes par saison suffisent, et c'est là, jamais avant, que l'imperfection d'un bloc se regarde : notée pour la révision, pas pour ce soir."
+   },
+   "exercices": [
+    {
+     "id": "PJC.8.S4.E1",
+     "type": "association",
+     "consigne": "Associe chaque formulation à son statut.",
+     "gauche": [
+      "« Je vais faire plus d'efforts. »",
+      "« Je prends le bloc repas en entier jusqu'aux beaux jours. »",
+      "« Fais les courses : voici la liste, et appelle-moi du magasin. »",
+      "« On refait le point au changement de saison. »"
+     ],
+     "droite": [
+      "La corvée surveillée : l'exécution bouge, la vigie reste.",
+      "La révision datée : ce qui rend le transfert respirable des 2 côtés.",
+      "L'invérifiable : ni bloc, ni geste, ni date : la bonne volonté sans prise.",
+      "Le transfert vrai : entier, observable, daté."
+     ],
+     "paires": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "feedback": "la 3e phrase est pleine de bonne foi, et elle garde les 3 verbes de tête à la maison d'origine."
+    },
+    {
+     "id": "PJC.8.S4.E2",
+     "type": "qcm",
+     "question": "Le bloc courses est « confié » depuis 2 semaines : liste imposée, rappels réguliers, vérification du ticket. La voix qui a confié est toujours aussi fatiguée. La lecture la plus juste :",
+     "options": [
+      "la voix qui a pris le bloc s'y prend mal",
+      "rien n'a été transféré : la corvée est déléguée, la mission est restée. Le transfert vrai emporte l'anticipation et les décisions, avec le droit de faire autrement",
+      "il faut une meilleure application de listes partagées",
+      "les courses sont un bloc intransférable"
+     ],
+     "bonneReponse": 1,
+     "feedback": "la fatigue le dit mieux que tout : la vigie n'a pas changé de tête. L'outil ne répare pas un transfert qui n'a pas eu lieu."
+    },
+    {
+     "id": "PJC.8.S4.E3",
+     "type": "remise_en_ordre",
+     "consigne": "Remets en ordre les 5 gestes d'un transfert vrai.",
+     "items": [
+      "Remettre l'anticipation et les décisions avec l'exécution.",
+      "Nommer le bloc entier, frontières comprises.",
+      "Réviser au rendez-vous de saison, pas avant.",
+      "Dire le standard 1 fois : ce qui compte vraiment, en 2 phrases.",
+      "Laisser faire autrement, imperfections comprises, sans re-contrôle silencieux."
+     ],
+     "ordreCorrect": [
+      1,
+      3,
+      0,
+      4,
+      2
+     ],
+     "feedback": "le cœur est de remettre l'anticipation et les décisions avec l'exécution : sans ce geste, on a délégué une corvée, pas confié une mission."
+    },
+    {
+     "id": "PJC.8.S4.E4",
+     "type": "vrai_faux",
+     "affirmation": "Si le bloc transféré est moins bien fait qu'avant, il faut le reprendre tout de suite.",
+     "bonneReponse": false,
+     "feedback": "faux. Reprendre à la première imperfection est le piège symétrique : il annule le transfert et enseigne « à quoi bon ». Le standard s'est dit 1 fois ; l'imperfection se regarde au rendez-vous de saison."
+    },
+    {
+     "id": "PJC.8.S4.E5",
+     "type": "tri",
+     "consigne": "Classe chaque geste : le transfert tient, ou il se défait ?",
+     "categories": [
+      "Le transfert tient",
+      "Il se défait"
+     ],
+     "items": [
+      {
+       "texte": "La voix qui a pris le bloc invente sa propre organisation.",
+       "categorie": 0
+      },
+      {
+       "texte": "« Ce n'est pas comme ça qu'on fait », dès la semaine 1.",
+       "categorie": 1
+      },
+      {
+       "texte": "Le rendez-vous de saison a lieu, même si tout va bien.",
+       "categorie": 0
+      },
+      {
+       "texte": "Les rappels quotidiens : « tu n'as pas oublié ? »",
+       "categorie": 1
+      },
+      {
+       "texte": "L'imperfection notée pour la révision, pas pour ce soir.",
+       "categorie": 0
+      },
+      {
+       "texte": "Le bloc repris sans un mot après un raté.",
+       "categorie": 1
+      }
+     ],
+     "feedback": "la manière reprise, le re-contrôle (la vigie n'a jamais quitté) et l'annulation silencieuse (pire que le raté) défont le transfert."
+    }
+   ],
+   "memo": {
+    "id": "PJC.8.F4",
+    "texte": "la renégociation : par saison, en gestes observables, par blocs entiers. Confier la mission, pas la corvée surveillée : le transfert vrai emporte l'anticipation, la voix qui prend a droit à sa manière, et la voix qui confie lâche la sienne. L'imperfection se regarde à la révision."
+   },
+   "action": {
+    "declencheur": "demain, au premier temps calme.",
+    "action": "repère chez vous 1 corvée surveillée (dans un sens ou dans l'autre : liste, rappels, vérification) et note ce que serait sa version bloc entier. Juste le voir, sans rien changer encore.",
+    "variante": "rien à proposer à «p» aujourd'hui : la proposition arrive avec le pari, cadrée et douce.",
+    "varianteBis": "ta note prépare le pari. Voir la différence entre corvée et mission, c'est déjà savoir négocier.",
+    "varianteBisLabel": "Variante solo"
+   },
+   "aDemain": "demain, la dernière session : la passerelle qui relie tes 8 niveaux, le pont vers les Langages d'amour, et le premier pari de la phase co-créer."
+  },
+  {
+   "numero": 5,
+   "titre": "la passerelle, et le premier transfert",
+   "rappels": [
+    {
+     "id": "PJC.8.S5.R1",
+     "type": "qcm",
+     "question": "La différence entre confier une mission et déléguer une corvée ?",
+     "options": [
+      "aucune, c'est pareil",
+      "la mission emporte les 4 verbes (anticiper, planifier, retenir, exécuter) ; la corvée surveillée déplace l'exécution et laisse la vigie où elle était",
+      "la corvée est plus complète"
+     ],
+     "bonneReponse": 1,
+     "feedback": "confier la mission, pas la corvée surveillée.",
+     "contexte": "Hier."
+    },
+    {
+     "id": "PJC.8.S5.R2",
+     "type": "qcm",
+     "question": "Les 4 fausses décisions du niveau 5 ?",
+     "options": [
+      "le oui, le non, le peut-être, le silence",
+      "le fait accompli, l'usure, le consensus mou, la délégation : les rôles connaissent surtout l'usure (un pli de rôle jamais re-choisi est une fausse décision qui dure)",
+      "la mer, la montagne, la ville, la campagne"
+     ],
+     "bonneReponse": 1,
+     "feedback": "la souplesse alterne, le pli ne tourne pas.",
+     "contexte": "Niveau 5."
+    },
+    {
+     "id": "PJC.8.S5.R3",
+     "type": "qcm",
+     "question": "L'idée pivot du niveau ?",
+     "options": [
+      "l'équité, c'est 50-50 sur tout, tout le temps",
+      "l'équité ne se mesure pas en minutes, elle se mesure en charge portée et en liberté ressentie, et elle se renégocie, jamais elle ne se constate une fois pour toutes",
+      "l'équité se prouve avec un bon tableau"
+     ],
+     "bonneReponse": 1,
+     "feedback": "charge portée et liberté ressentie, re-négociées.",
+     "contexte": "Retour à la session 2."
+    }
+   ],
+   "fiche": {
+    "titre": "la passerelle vers Co-créer",
+    "resume": "La fiche passerelle du niveau, pour relier tes 8 niveaux au terrain des rôles. La **carte** du niveau 1 : les rôles en étaient le 2e étage, souvent en friche : le voilà outillé. Les **rituels** du niveau 2 : le rendez-vous de saison est un rituel filet, et il se protège comme tel. Les **rêves** du niveau 3 : sous un rôle tenu ou refusé vit une fonction, qui se demande. Les **5 lois** du niveau 4 : l'hypothèse jamais le verdict, et la forme sert le sens : la manière appartient à qui porte. La **méthode** du niveau 5 : la renégociation est une décision à 2, avec son essai daté devenu saison. L'**argent** du niveau 6 : la contribution n'est pas la valeur, ni en euros ni en heures. Les **caps** du niveau 7 : chaque cap rebat les rôles, et la saison qui change tout se re-choisit, elle ne se constate pas.\n\nEt le pont de la semaine : si tu as suivi **Langages d'amour**, tu sais que les actes de service sont une langue à part entière. Un bloc pris en entier peut être un « je t'aime » dans cette langue, et le lire ainsi change la gratitude. Mais le garde-fou tient dans l'autre sens : ce n'est pas parce que porter est la langue d'une voix que la charge doit rester sur ses seules épaules : une langue d'amour n'est jamais une assignation. Si tu ne l'as pas suivie, ces 2 phrases suffisent.\n\nLa suite, maintenant. Le niveau 9 t'attend pour les directions qui divergent : ces écarts vrais qui restent après le travail bien fait, et la traversée qui ne force personne et n'efface personne.",
+    "contenu": "Un mot sur ce qui vient de changer, parce que tu viens de passer une porte : en phase co-créer, le programme propose et vous composez. Tu l'as vécu 2 fois cette semaine : un outil à ranger (le tableau), une question à 2 bonnes réponses (par quel bloc commencer). C'est le régime des 3 derniers niveaux : plus de nuances, plus de confiance, et des réponses qui t'appartiennent.\n\nLe pari de la semaine est le premier de cette phase, et il est tout en douceur : 1 bloc, 1 tour, 1 décision douce. Pas de grand soir de la répartition : le premier transfert réussi vaut mieux que 10 résolutions, et un statu quo re-choisi en conscience est aussi une victoire d'équité."
+   },
+   "exercices": [
+    {
+     "id": "PJC.8.S5.E1",
+     "type": "tri",
+     "consigne": "Classe chaque outil selon son rôle cette semaine : il sert à regarder, ou il sert à re-choisir ?",
+     "categories": [
+      "Il sert à regarder",
+      "Il sert à re-choisir"
+     ],
+     "items": [
+      {
+       "texte": "Les 4 verbes par bloc.",
+       "categorie": 0
+      },
+      {
+       "texte": "Les 3 questions (y penser, déborder, partir sans instructions).",
+       "categorie": 0
+      },
+      {
+       "texte": "L'essai daté devenu saison.",
+       "categorie": 1
+      },
+      {
+       "texte": "Le transfert en bloc entier.",
+       "categorie": 1
+      },
+      {
+       "texte": "La photo de l'absence : ce qui s'arrête quand une voix part.",
+       "categorie": 0
+      },
+      {
+       "texte": "Le rendez-vous de saison.",
+       "categorie": 1
+      }
+     ],
+     "feedback": "l'audit éclaire, la renégociation décide : dans cet ordre, et sans registre entre les 2."
+    },
+    {
+     "id": "PJC.8.S5.E2",
+     "type": "qcm",
+     "question": "Nouvelle saison : un poste qui change, une rentrée qui bouscule. L'ancienne répartition ne tient plus, chacun continue « comme avant », et la tension monte sans que personne n'ait tort. Le mouvement juste :",
+     "options": [
+      "tenir bon : ça va se tasser avec le temps",
+      "re-choisir plutôt que constater : la saison a changé, donc la répartition se renégocie : 1 tour des blocs touchés, et des rôles re-choisis pour cette saison-là. C'est la santé de l'équité, pas son échec",
+      "chercher qui a commencé à moins faire",
+      "tout redistribuer de zéro, ce week-end"
+     ],
+     "bonneReponse": 1,
+     "feedback": "la tension sans coupable est la signature d'une saison qui a changé sans re-choix : ni l'endurance, ni l'enquête, ni le grand soir ne la lèvent."
+    },
+    {
+     "id": "PJC.8.S5.E3",
+     "type": "qcm",
+     "question": "Le pont avec les Langages d'amour dit :",
+     "options": [
+      "que la voix dont la langue est le service doit logiquement porter plus",
+      "qu'un bloc pris en entier peut être un « je t'aime » dans la langue des actes de service, et que l'inverse tient aussi : une langue d'amour n'est jamais une assignation, la charge se renégocie quand même",
+      "que les langages d'amour ne concernent pas les tâches",
+      "que la gratitude dispense de rééquilibrer"
+     ],
+     "bonneReponse": 1,
+     "feedback": "les 2 phrases vont ensemble : lire l'amour dans le geste, et ne jamais s'en servir pour figer la répartition. Les 2 autres pentes sont le même piège."
+    },
+    {
+     "id": "PJC.8.S5.E4",
+     "type": "remise_en_ordre",
+     "consigne": "Remets en ordre les 4 gestes du pari.",
+     "items": [
+      "En faire le tour : 4 verbes, 3 questions, à 2 si l'échange s'y prête, en solo sinon.",
+      "Noter 1 phrase : ce que le tour a changé, ou pas.",
+      "Choisir 1 bloc, un seul.",
+      "Décider en douceur : transfert de saison, statu quo choisi, ou pas encore daté."
+     ],
+     "ordreCorrect": [
+      2,
+      0,
+      3,
+      1
+     ],
+     "feedback": "les 3 issues de la décision sont toutes valables : re-choisir le statu quo en conscience compte autant qu'un transfert."
+    },
+    {
+     "id": "PJC.8.S5.E5",
+     "type": "auto_positionnement",
+     "question": "Photo 3 de ce niveau, la première de la phase co-créer. À cette entrée, tu te sens :",
+     "options": [
+      "En appui : mes outils composent déjà entre eux.",
+      "En chantier : l'audit m'a ouvert du travail, et c'est un travail sain.",
+      "En douceur : j'avance bloc par bloc, à mon allure.",
+      "En observation : je regarde d'abord, je déciderai à la bonne saison."
+     ],
+     "feedbacksParOption": [
+      "la composition est le propre de cette phase : les 3 derniers niveaux vont te donner le meilleur terrain de jeu.",
+      "le chantier des rôles est celui qui change le quotidien le plus vite : bloc après bloc, sans grand soir.",
+      "l'allure douce est la bonne : un transfert réussi vaut 10 résolutions.",
+      "observer est déjà l'audit : les 4 verbes travaillent, même en silence."
+     ],
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "PJC.8.F5",
+    "texte": "l'équité se renégocie, jamais elle ne se constate une fois pour toutes : le rendez-vous de saison est sa santé. La passerelle : 7 niveaux d'outils au service d'un seul geste : re-choisir, saison après saison, ce que l'histoire avait distribué sans demander."
+   },
+   "action": {
+    "declencheur": "dans les 7 prochains jours, au moment calme de ton choix.",
+    "action": "choisis 1 bloc, fais-en le tour (4 verbes, 3 questions), et pose une décision douce : transfert de saison, statu quo choisi, ou pas encore daté. Note 1 phrase sur l'effet.",
+    "variante": "la phrase du mécanisme ouvre bien : « l'histoire nous a distribué ça, on ne l'a pas choisi : on peut choisir maintenant. »",
+    "varianteBis": "le tour solo d'1 bloc compte entier, avec la phrase que tu dirais pour le proposer. Sans bloc qui appelle : relis la passerelle et choisis l'outil que ta prochaine saison mérite.",
+    "varianteBisLabel": "Variante solo",
+    "saisie": {
+     "id": "PJC.8.S5.PRED",
+     "etiquette": "Ton tour d'1 bloc + décision douce (ce que ça a changé)",
+     "placeholder": "1 bloc dont tu as fait le tour cette semaine (4 verbes, 3 questions), la decision douce posee (transfert / statu quo choisi / pas encore date), et en 1 phrase ce que ca a change."
+    }
+   }
+  }
+ ],
+ "quiz": {
+  "seuil": 7,
+  "questions": [
+   {
+    "id": "PJC.8.Q1",
+    "type": "qcm",
+    "question": "Les 3 couches de la charge :",
+    "options": [
+     "le ménage, la cuisine, les courses",
+     "le visible, l'invisible, et la charge mentale : anticiper, planifier, retenir",
+     "le matin, le soir, le week-end",
+     "le physique, le financier, l'émotionnel"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "PJC.8.Q2",
+    "type": "qcm",
+    "question": "Le cadre qui rend l'audit possible :",
+    "options": [
+     "chacun prouve ce qu'il fait, preuves à l'appui",
+     "sans procès, sur le mécanisme : l'histoire a distribué les rôles, personne ne les a choisis en conscience, et ce qui n'a pas été choisi peut l'être enfin",
+     "un médiateur tranche qui a raison",
+     "on compare avec les couples autour"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "PJC.8.Q3",
+    "type": "qcm",
+    "question": "L'idée pivot du niveau :",
+    "options": [
+     "l'équité, c'est 50-50 sur tout, tout le temps",
+     "l'équité ne se mesure pas en minutes : charge portée et liberté ressentie, et elle se renégocie, jamais constatée une fois pour toutes",
+     "l'équité viendra toute seule avec l'amour",
+     "l'équité se prouve avec un bon tableau"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "PJC.8.Q4",
+    "type": "vrai_faux",
+    "affirmation": "Le tableau qui compte les minutes de chacun est le meilleur outil de l'équité.",
+    "bonneReponse": false
+   },
+   {
+    "id": "PJC.8.Q5",
+    "type": "qcm",
+    "question": "Les 3 questions qui localisent la charge d'un bloc :",
+    "options": [
+     "combien de temps, combien de fois, depuis quand",
+     "qui y pense en premier, qui le porte quand ça déborde, qui pourrait partir 1 semaine sans laisser d'instructions",
+     "qui aime ça, qui le fait bien, qui a le temps",
+     "qui le faisait chez ses parents"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "PJC.8.Q6",
+    "type": "qcm",
+    "question": "Confier un bloc, vraiment :",
+    "options": [
+     "donner la liste et vérifier le résultat",
+     "transférer la mission entière : anticipation, planification, mémoire et exécution, avec le droit de faire autrement : confier la mission, pas la corvée surveillée",
+     "répartir les sous-tâches à parts égales",
+     "le faire à tour de rôle 1 semaine sur 2"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "PJC.8.Q7",
+    "type": "vrai_faux",
+    "affirmation": "Une fois la répartition équilibrée, elle est acquise.",
+    "bonneReponse": false
+   },
+   {
+    "id": "PJC.8.Q8",
+    "type": "qcm",
+    "question": "Le registre de griefs :",
+    "options": [
+     "une base factuelle saine pour négocier",
+     "interdit par la caisse fermée : l'audit organise la saison qui vient, il ne facture jamais le passé",
+     "utile si on ne le montre pas",
+     "obligatoire pour être pris au sérieux"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "PJC.8.Q9",
+    "type": "qcm",
+    "question": "Le test des 2 oui :",
+    "options": [
+     "dire oui 2 fois pour être bien compris",
+     "« si je dis oui, c'est pour aller vers quoi, ou pour éviter quoi ? » : le oui d'approche construit, le oui d'évitement se paie en années, et il mérite d'être dit avant d'être signé",
+     "obtenir le oui des 2 familles",
+     "un oui pour l'essai, un oui pour de vrai"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "PJC.8.Q10",
+    "type": "qcm",
+    "question": "La question du noyau, au niveau 5 :",
+    "options": [
+     "« qu'est-ce qui me ferait plaisir ? »",
+     "« je me perds, ou ça m'agace ? » : le noyau est ce qui te ferait te perdre, et les vrais noyaux tiennent sur les doigts d'1 main",
+     "« qui a raison sur ce point ? »",
+     "« qu'est-ce qui se fait d'habitude ? »"
+    ],
+    "bonneReponse": 1
+   }
+  ],
+  "messageValidation": "7 sur 10 ou mieux : consolidation réussie, et la phase co-créer est ouverte. Tu sais voir les 3 couches de la charge, auditer sans procès ni registre, mesurer l'équité là où elle se joue vraiment, et renégocier par blocs entiers, saison après saison. Tu as aussi appris le geste le plus co-créer qui soit : ranger un outil quand il abîme ce qu'il mesure. Le niveau 9 t'attend pour les directions qui divergent : ces écarts vrais qui restent après le travail bien fait, et la traversée qui ne force personne et n'efface personne. À très vite.",
+  "messageEchec": "6 sur 10 ou moins : aucun souci, une consolidation brasse 8 niveaux, c'est beaucoup. Relis 2 fiches : la session 2 (l'idée pivot, le piège du tableau, la caisse fermée) et la session 4 (le bloc entier contre la corvée surveillée), elles portent l'essentiel. Et si tu peux, fais simplement le tour d'1 bloc aux 4 verbes : ce niveau s'ancre par les mains plus que par la relecture. Quand tu te sens ⟨prête|prêt⟩, le quiz t'attend."
+ },
+ "sources": [
+  "Monique Haicault : le concept de charge mentale, la gestion simultanee et invisible des 2 spheres de vie, qui fonde la 3e couche du niveau : anticiper, planifier, retenir est un travail a part entiere, distinct de l'execution et le plus souvent invisible.",
+  "John Gottman : les travaux sur le partage du travail domestique dans la vie des couples, qui relient la repartition vecue comme juste a la qualite du lien : ce n'est pas le volume qui predit la satisfaction, c'est le sentiment que la repartition est vue, parlee et ajustable.",
+  "Gary Chapman : les langages d'amour, dont les actes de service, qui fondent le pont de la session 5 : un geste domestique peut etre une declaration dans cette langue, sans jamais devenir une assignation."
+ ],
+ "special": null
+}
