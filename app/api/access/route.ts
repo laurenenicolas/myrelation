@@ -34,7 +34,7 @@ import { NextResponse, type NextRequest } from 'next/server';
  *
  * Pour le changer : édite cette ligne, commit, push.
  */
-const FALLBACK_CODE = 'Kfn7Lp3a';
+const FALLBACK_CODE = 'mylovelab2026';
 
 const COOKIE_NAME = 'mll-access';
 const COOKIE_VALUE = 'ok';
@@ -42,10 +42,13 @@ const COOKIE_VALUE = 'ok';
 const COOKIE_MAX_AGE_SECONDS = 60 * 60 * 24 * 7;
 
 export async function POST(req: NextRequest) {
-  // Priorité à la variable d'env Vercel si définie ; sinon fallback hardcodé.
-  // Comme ça ça marche out-of-the-box dès le push, sans config Vercel,
-  // et reste customisable par variable d'env pour ceux qui préfèrent.
-  const expected = (process.env.ACCESS_CODE || FALLBACK_CODE).trim();
+  // Le mot de passe est piloté UNIQUEMENT par la constante FALLBACK_CODE
+  // ci-dessus (source unique de vérité). On ignore volontairement une
+  // éventuelle variable d'env ACCESS_CODE : une valeur avait été posée sur
+  // Vercel puis oubliée, ce qui rendait le mot de passe imprévisible. Pour
+  // le changer désormais : édite FALLBACK_CODE, commit, push. (Pour revenir
+  // au pilotage par variable d'env, remettre `process.env.ACCESS_CODE || `.)
+  const expected = FALLBACK_CODE.trim();
 
   let body: unknown;
   try {

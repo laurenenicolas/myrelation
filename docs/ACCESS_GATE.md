@@ -6,10 +6,19 @@ fermée avant le lancement public.
 ## 🔑 Mot de passe actuel
 
 ```
-Kfn7Lp3a
+mylovelab2026
 ```
 
 Défini dans `app/api/access/route.ts`, constante `FALLBACK_CODE`.
+Comparaison insensible à la casse et aux espaces (donc `MyLoveLab2026`
+marche aussi). Sert pour la gate du site ET pour la page `/programme/demo`.
+
+> ⚠️ Note (août 2026) : une variable d'env `ACCESS_CODE` avait été posée sur
+> Vercel avec une valeur oubliée, ce qui écrasait le mot de passe du code et
+> le rendait imprévisible. Le code ignore désormais cette variable et se base
+> uniquement sur `FALLBACK_CODE`. Tu peux supprimer `ACCESS_CODE` dans les
+> Environment Variables de Vercel (elle ne sert plus à rien). Pour revenir un
+> jour au pilotage par variable d'env, voir le commentaire dans `route.ts`.
 
 ## Comment changer le mot de passe (option simple ✅)
 
