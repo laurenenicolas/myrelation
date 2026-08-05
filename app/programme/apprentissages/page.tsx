@@ -14,23 +14,37 @@ export default function ApprentissagesPage() {
   const favs = useProgrammeStore((s) => s.memoFavorites);
   const toggleFavorite = useProgrammeStore((s) => s.toggleFavorite);
   const hasCompletedQuiz = useProgrammeStore((s) => s.hasCompletedQuiz);
+  const progress = useProgrammeStore((s) => s.progress);
 
   if (!hydrated) return <div style={{ minHeight: '100vh', background: '#FFF8F0' }} />;
   if (!hasCompletedQuiz) return <QuizGateScreen />;
 
-  // Récolter tous les mémos disponibles
+  // Récolter uniquement les mémos des sessions RÉELLEMENT FAITES : une fiche
+  // n'apparaît ici qu'une fois sa session terminée (et donc son mémo vu au
+  // moins une fois). On n'affiche jamais les débuts de toutes les dimensions.
   const memos: {
+    dimLabel: string;
     dimColor: string;
     dimDeep: string;
+    theme: string; // titre thématique lisible de la fiche (ex "la boussole")
     memo: NonNullable<
       typeof program.communication.niveaux[number]['sessions']
     >[number]['memo'];
   }[] = [];
   for (const dim of Object.values(program)) {
+    const done = progress[dim.key]?.sessionsDone ?? [];
     for (const lvl of dim.niveaux) {
       if (!lvl.sessions) continue;
       for (const s of lvl.sessions) {
-        if (s.memo) memos.push({ dimColor: dim.color, dimDeep: dim.deep, memo: s.memo });
+        if (s.memo && done.includes(s.id)) {
+          memos.push({
+            dimLabel: dim.label,
+            dimColor: dim.color,
+            dimDeep: dim.deep,
+            theme: s.title ?? '',
+            memo: s.memo,
+          });
+        }
       }
     }
   }
@@ -128,10 +142,27 @@ export default function ApprentissagesPage() {
                       fontWeight: 600,
                       letterSpacing: '0.04em',
                       textTransform: 'uppercase',
+                      paddingRight: 26,
                     }}
                   >
-                    {memo.tag}
+                    {m.dimLabel}
                   </div>
+                  {m.theme ? (
+                    <div
+                      style={{
+                        fontFamily:
+                          'var(--font-display), Manrope, ui-sans-serif, system-ui, sans-serif',
+                        fontSize: 16,
+                        marginTop: 3,
+                        fontWeight: 700,
+                        letterSpacing: '-0.01em',
+                        lineHeight: 1.15,
+                        paddingRight: 26,
+                      }}
+                    >
+                      {genderize(m.theme, profile)}
+                    </div>
+                  ) : null}
                   {memo.texte ? (
                     /* Mémo v2 : texte unique verbatim du contenu markdown */
                     <p
