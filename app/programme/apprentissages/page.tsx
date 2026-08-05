@@ -7,6 +7,13 @@ import { program } from '../lib/program';
 import { genderize } from '../lib/accord';
 import styles from '../programme.module.css';
 
+/**
+ * Affichage : met une majuscule à la première lettre (les titres de fiches
+ * et les textes de mémos sont stockés en minuscule dans le contenu). On ne
+ * touche qu'à l'affichage, jamais au contenu source.
+ */
+const cap = (s: string): string => (s ? s.charAt(0).toUpperCase() + s.slice(1) : s);
+
 export default function ApprentissagesPage() {
   const [hydrated, setHydrated] = useState(false);
   useEffect(() => setHydrated(true), []);
@@ -160,7 +167,7 @@ export default function ApprentissagesPage() {
                         paddingRight: 26,
                       }}
                     >
-                      {genderize(m.theme, profile)}
+                      {cap(genderize(m.theme, profile))}
                     </div>
                   ) : null}
                   {memo.texte ? (
@@ -174,7 +181,7 @@ export default function ApprentissagesPage() {
                         paddingRight: 26,
                       }}
                     >
-                      {genderize(memo.texte, profile)}
+                      {cap(genderize(memo.texte, profile))}
                     </p>
                   ) : (
                     <>
@@ -189,7 +196,7 @@ export default function ApprentissagesPage() {
                           letterSpacing: '-0.01em',
                         }}
                       >
-                        {genderize(memo.title, profile)}
+                        {cap(genderize(memo.title, profile))}
                       </div>
                       <div style={{ marginBottom: 10 }}>
                         <b
