@@ -28,7 +28,9 @@ $Canonical = $Canonical.TrimEnd('/')
 function Get-Raw($url) {
   $req = [System.Net.HttpWebRequest]::Create($url)
   $req.AllowAutoRedirect = $false
-  $req.UserAgent = 'Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)'
+  # UA navigateur classique : un faux Googlebot depuis une IP non-Google peut
+  # déclencher la protection anti-bot de Vercel (403).
+  $req.UserAgent = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0 Safari/537.36 mylovelab-seo-check'
   $req.Headers['Cache-Control'] = 'no-cache'
   $req.Timeout = 30000
   try { $resp = $req.GetResponse() } catch [System.Net.WebException] {

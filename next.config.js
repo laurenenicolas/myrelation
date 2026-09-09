@@ -19,23 +19,6 @@ const nextConfig = {
   images: {
     formats: ['image/avif', 'image/webp'],
   },
-  async rewrites() {
-    return [
-      // Clean URLs pour les pages statiques (sans le .html)
-      {
-        source: '/mentions-legales',
-        destination: '/mentions-legales.html',
-      },
-      {
-        source: '/politique-confidentialite',
-        destination: '/politique-confidentialite.html',
-      },
-      {
-        source: '/contact',
-        destination: '/contact.html',
-      },
-    ];
-  },
 };
 
 module.exports = nextConfig;

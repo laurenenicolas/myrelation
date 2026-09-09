@@ -1,0 +1,27 @@
+import Link from 'next/link';
+
+/** Pied de page des pages secondaires (contact, pages légales). */
+export function SiteFooter() {
+  return (
+    <footer className="py-12 bg-warm border-t border-black/5 mt-12">
+      <div className="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row gap-6 sm:gap-3 items-start sm:items-center justify-between text-sm text-ink-soft">
+        <p>© 2026 My Love Lab.</p>
+        <div className="flex flex-wrap gap-5">
+          <Link href="/test" className="hover:text-brand">Le test</Link>
+          <Link href="/programme" className="hover:text-brand">Le programme</Link>
+          <Link href="/mentions-legales" className="hover:text-brand">Mentions légales</Link>
+          <Link href="/politique-confidentialite" className="hover:text-brand">Confidentialité</Link>
+          <Link href="/contact" className="hover:text-brand">Contact</Link>
+          <a href="https://instagram.com/mylovelab.co" target="_blank" rel="noopener noreferrer" aria-label="Instagram MyLoveLab" className="hover:text-brand inline-flex items-center gap-1.5">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5" />
+              <circle cx="12" cy="12" r="4" />
+              <circle cx="17.5" cy="6.5" r="0.9" fill="currentColor" stroke="none" />
+            </svg>
+            Instagram
+          </a>
+        </div>
+      </div>
+    </footer>
+  );
+}
