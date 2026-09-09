@@ -125,7 +125,7 @@ export function Landing() {
         {/* HERO */}
         <section className="hero-bg relative overflow-hidden">
           <div className="max-w-7xl mx-auto px-5 sm:px-8 pt-4 pb-8 lg:pt-8 lg:pb-12">
-            <div className="grid lg:grid-cols-12 gap-10 items-start">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
               <div className="lg:col-span-7 text-center lg:text-left">
                 <h1 className="hero-h1 font-serif text-[26px] sm:text-[60px] lg:text-[80px] leading-[1.15] sm:leading-[1.0] font-bold text-balance reveal" style={{ letterSpacing: '-0.02em', paddingTop: 8, overflowWrap: 'break-word', wordBreak: 'break-word', hyphens: 'auto' }}>
                   Tu veux savoir où en est <em className="text-brand">vraiment</em>{' '}ton couple&nbsp;?</h1>
@@ -251,7 +251,7 @@ export function Landing() {
               <p className="mt-5 text-lg text-ink-soft leading-relaxed text-pretty reveal">Le test n'est qu'un début. Derrière, un vrai suivi guidé : des actions du jour à tester à deux, des niveaux à faire monter, des fiches à collectionner, et de nouveaux modules qui arrivent au fil de la bêta.</p>
             </div>
 
-            <div className="mt-16 grid md:grid-cols-3 gap-6 reveal">
+            <div className="mt-16 grid grid-cols-1 md:grid-cols-3 gap-6 reveal">
               <article className="step-card relative overflow-hidden">
                 <div className="relative">
                   <div className="flex items-center gap-3">
@@ -305,7 +305,7 @@ export function Landing() {
               <h2 className="mt-3 font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-balance reveal" style={{ letterSpacing: '-0.03em' }}>Ce que vise le parcours guidé.</h2>
               <p className="mt-5 text-lg text-ink-soft leading-relaxed reveal">L'objectif d'un accompagnement guidé sur MyLoveLab, faire avancer ta relation étape par étape.</p>
             </div>
-            <div className="mt-14 grid md:grid-cols-2 gap-6 reveal">
+            <div className="mt-14 grid grid-cols-1 md:grid-cols-2 gap-6 reveal">
               <div className="bg-white rounded-3xl p-8 border border-black/5 shadow-md">
                 <div className="flex items-center justify-between">
                   <span className="badge bg-warm-darker text-ink-soft">Au démarrage</span>
@@ -345,7 +345,7 @@ export function Landing() {
               <p className="mt-5 text-lg text-ink-soft leading-relaxed text-pretty reveal">Notre test combine les grands piliers de la psychologie du couple, validés par des décennies de recherche clinique et longitudinale.</p>
             </div>
 
-            <div className="mt-14 grid md:grid-cols-3 gap-6 reveal">
+            <div className="mt-14 grid grid-cols-1 md:grid-cols-3 gap-6 reveal">
               <article className="bg-white rounded-3xl p-7 border border-black/5 shadow-sm">
                 <div className="flex items-center gap-3">
                   <div className="w-12 h-12 rounded-2xl bg-brand/10 flex items-center justify-center text-brand">
@@ -429,7 +429,7 @@ export function Landing() {
 
         {/* FOOTER */}
         <footer className="py-16 bg-warm border-t border-black/5">
-          <div className="max-w-7xl mx-auto px-5 sm:px-8 grid md:grid-cols-4 gap-10">
+          <div className="max-w-7xl mx-auto px-5 sm:px-8 grid grid-cols-1 md:grid-cols-4 gap-10">
             <div className="md:col-span-2">
               <Link href="/" className="brand-mark">
                 <Image src="/logo.png" alt="MyLoveLab" width={40} height={40} className="brand-logo" />

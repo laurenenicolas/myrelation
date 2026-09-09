@@ -3,6 +3,9 @@
  *  Les couleurs et variables viennent de app/globals.css.
  * ============================================================ */
 
+/* Garde-fou : rien ne déborde horizontalement (clip ≠ hidden : ne casse pas le sticky header). */
+.lp { overflow-x: clip; }
+
 .lp h1, .lp h2, .lp h3, .lp h4, .lp .font-serif {
   font-family: var(--font-body), 'Roboto', ui-sans-serif, system-ui, sans-serif;
   letter-spacing: -0.025em;
@@ -12,6 +15,8 @@
 /* Hero marquee, under CTA */
 .hero-marquee {
   position: relative;
+  width: 100%;
+  min-width: 0;
   max-width: 560px;
   margin: 0 auto;
   overflow: hidden;
