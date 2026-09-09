@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { TestClient } from './TestClient';
+import { TestSeoContent } from './TestSeoContent';
 
 const TITLE = 'Test de compatibilité couple en 15 minutes';
 const DESCRIPTION =
@@ -15,8 +16,15 @@ export const metadata: Metadata = {
 
 /**
  * Page /test. Le questionnaire adaptatif est un composant client
- * (TestClient) ; ce wrapper serveur porte les métadonnées SEO.
+ * (TestClient) ; ce wrapper serveur porte les métadonnées SEO et le contenu
+ * rendu côté serveur (TestSeoContent), affiché tant que le test n'a pas démarré.
  */
 export default function TestPage() {
-  return <TestClient />;
+  return (
+    <div id="top">
+      <TestClient>
+        <TestSeoContent />
+      </TestClient>
+    </div>
+  );
 }

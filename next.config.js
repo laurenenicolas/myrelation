@@ -11,20 +11,16 @@ const nextConfig = {
         destination: 'https://www.mylovelab.fr/:path*',
         permanent: true,
       },
-      // L'ancienne adresse de la home renvoie vers la racine (308).
-      // Pas de boucle avec le rewrite ci-dessous : les rewrites sont internes
-      // et ne repassent pas par les redirections.
+      // L'ancienne adresse de la home (fichier statique, migré dans
+      // app/page.tsx en septembre 2026) renvoie vers la racine (308).
       { source: '/landing.html', destination: '/', permanent: true },
     ];
   },
+  images: {
+    formats: ['image/avif', 'image/webp'],
+  },
   async rewrites() {
     return [
-      // La home est servie à / (URL canonique) depuis le fichier statique.
-      // Transitoire : à retirer quand landing.html sera migré dans app/page.tsx.
-      {
-        source: '/',
-        destination: '/landing.html',
-      },
       // Clean URLs pour les pages statiques (sans le .html)
       {
         source: '/mentions-legales',

@@ -25,7 +25,7 @@ export function WindowChrome({ children }: { children: React.ReactNode }) {
       <header className={styles.appHeader}>
         <div className={styles.appHeaderInner}>
           <a
-            href="/landing.html"
+            href="/"
             className={styles.brandLink}
             aria-label="Retour à l'accueil MyLoveLab"
             style={{ display: 'inline-flex', alignItems: 'center' }}

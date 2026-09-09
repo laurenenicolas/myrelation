@@ -33,7 +33,7 @@ export function QuizHeader({
         style={{ height: isCompact ? 60 : 68 }}
       >
         <Link
-          href="/landing.html"
+          href="/"
           aria-label="MyLoveLab, retour à l'accueil"
           style={{ display: 'inline-flex', alignItems: 'center' }}
         >

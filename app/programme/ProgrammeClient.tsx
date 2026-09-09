@@ -5,7 +5,12 @@ import { WindowChrome } from './components/WindowChrome';
 import { AccueilView } from './components/views/AccueilView';
 import { QuizGateScreen } from './components/QuizGateScreen';
 
-export function ProgrammeClient() {
+/**
+ * Accueil du programme (client). `children` = contenu SSR de la page
+ * (ProgrammeSeoContent), rendu sous l'écran "fais d'abord le test" tant que
+ * le visiteur n'a pas de profil.
+ */
+export function ProgrammeClient({ children }: { children?: React.ReactNode }) {
   const [hydrated, setHydrated] = useState(false);
   const hasCompletedQuiz = useProgrammeStore((s) => s.hasCompletedQuiz);
 
@@ -14,11 +19,21 @@ export function ProgrammeClient() {
   }, []);
 
   if (!hydrated) {
-    return <div style={{ minHeight: '100vh', background: '#FFF8F0' }} />;
+    return (
+      <>
+        <div style={{ minHeight: '100vh', background: '#FFF8F0' }} />
+        {children}
+      </>
+    );
   }
 
   if (!hasCompletedQuiz) {
-    return <QuizGateScreen />;
+    return (
+      <>
+        <QuizGateScreen />
+        {children}
+      </>
+    );
   }
 
   return (

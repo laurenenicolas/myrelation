@@ -446,10 +446,10 @@ export function ResultsScreen() {
           </button>
           <div>
             <Link
-              href="/landing.html"
+              href="/"
               className="text-sm text-[#5A5A5A] hover:text-[#E63E5C] underline underline-offset-4"
             >
-              ← Retour à la landing
+              ← Retour à l&apos;accueil
             </Link>
           </div>
         </div>

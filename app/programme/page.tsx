@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { ProgrammeClient } from './ProgrammeClient';
+import { ProgrammeSeoContent } from './ProgrammeSeoContent';
 
 const TITLE = 'Programme couple : 7 dimensions, 10 niveaux';
 const DESCRIPTION =
@@ -15,8 +16,14 @@ export const metadata: Metadata = {
 
 /**
  * Page /programme. L'accueil du programme est un composant client
- * (ProgrammeClient) ; ce wrapper serveur porte les métadonnées SEO.
+ * (ProgrammeClient) ; ce wrapper serveur porte les métadonnées SEO et le
+ * contenu rendu côté serveur (ProgrammeSeoContent), affiché aux visiteurs
+ * qui n'ont pas encore de profil.
  */
 export default function ProgrammePage() {
-  return <ProgrammeClient />;
+  return (
+    <ProgrammeClient>
+      <ProgrammeSeoContent />
+    </ProgrammeClient>
+  );
 }

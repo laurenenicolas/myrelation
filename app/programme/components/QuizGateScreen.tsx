@@ -38,7 +38,7 @@ export function QuizGateScreen() {
           }}
         >
           <Link
-            href="/landing.html"
+            href="/"
             aria-label="Retour à l'accueil MyLoveLab"
             style={{ display: 'inline-flex', alignItems: 'center', textDecoration: 'none' }}
           >
@@ -89,7 +89,8 @@ export function QuizGateScreen() {
             Ton programme
           </span>
 
-          <h1
+          {/* h2 : le h1 de /programme est rendu côté serveur (ProgrammeSeoContent) */}
+          <h2
             className="mlb-gate-title"
             style={{
               marginTop: 16,
@@ -104,7 +105,7 @@ export function QuizGateScreen() {
             }}
           >
             Fais d&apos;abord le test pour débloquer ton programme
-          </h1>
+          </h2>
 
           <p
             className="mlb-gate-desc"
@@ -171,7 +172,7 @@ export function QuizGateScreen() {
             </Link>
 
             <Link
-              href="/landing.html"
+              href="/"
               style={{
                 fontSize: 14,
                 color: '#5A5A5A',
