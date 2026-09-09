@@ -23,8 +23,10 @@ export async function generateMetadata({
   const profile = getProfileById(profileId);
   if (!profile) return { title: 'Portrait introuvable', robots: { index: false } };
 
+  const [styleKey] = profileId.split('_') as [AttachmentStyle];
+  const styleName = attachmentStyles[styleKey]?.name?.toLowerCase();
   const title = `${profile.name} : portrait relationnel`;
-  const description = profile.tagline;
+  const description = `${profile.tagline}. Un des 24 portraits relationnels MyLoveLab : attachement ${styleName}, forces, points de vigilance et compatibilités.`;
   const path = `/test/portrait/${profileId}`;
   return {
     title,

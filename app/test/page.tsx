@@ -3,7 +3,7 @@ import { TestClient } from './TestClient';
 
 const TITLE = 'Test de compatibilité couple en 15 minutes';
 const DESCRIPTION =
-  "Passe le test MyLoveLab : communication, attachement, langages de l'amour, conflits, intimité, confiance, projet commun. Résultat immédiat et confidentiel.";
+  "Passe le test MyLoveLab : communication, attachement, langages de l'amour, conflits, intimité, confiance, projet commun. Résultat immédiat, confidentiel.";
 
 export const metadata: Metadata = {
   title: TITLE,
