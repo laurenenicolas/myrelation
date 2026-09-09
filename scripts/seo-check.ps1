@@ -1,4 +1,4 @@
-<#
+﻿<#
 .SYNOPSIS
   Audit SEO express de MyLoveLab, à lancer après chaque déploiement.
 
@@ -14,12 +14,16 @@
   .\scripts\seo-check.ps1 -Base https://myrelation-git-ma-branche-laurenenicolas-projects.vercel.app
 #>
 param(
+  # Hôte à auditer (prod ou preview Vercel).
   [string]$Base = 'https://www.mylovelab.fr',
+  # Hôte canonique attendu dans les balises canonical et le sitemap (toujours la prod).
+  [string]$Canonical = 'https://www.mylovelab.fr',
   [string[]]$Pages = @('/', '/test', '/programme', '/contact', '/mentions-legales', '/politique-confidentialite', '/test/portrait/secure_builder')
 )
 
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 $Base = $Base.TrimEnd('/')
+$Canonical = $Canonical.TrimEnd('/')
 
 function Get-Raw($url) {
   $req = [System.Net.HttpWebRequest]::Create($url)
@@ -40,9 +44,11 @@ function Flag($ok, $label) { if ($ok) { "OK  $label" } else { "!!  $label" } }
 
 Write-Host "`n=== Audit SEO $Base — $(Get-Date -Format 'yyyy-MM-dd HH:mm') ===`n"
 
-# --- Redirections de base ---
-$apex = Get-Raw ($Base -replace '://www\.', '://')
-Write-Host (Flag ($apex.code -eq 308) "apex → www : $($apex.code) $($apex.location)  (attendu 308)")
+# --- Redirections de base (apex uniquement en prod) ---
+if ($Base -match '://www\.') {
+  $apex = Get-Raw ($Base -replace '://www\.', '://')
+  Write-Host (Flag ($apex.code -eq 308) "apex → www : $($apex.code) $($apex.location)  (attendu 308)")
+}
 $legacy = Get-Raw "$Base/landing.html"
 Write-Host (Flag ($legacy.code -eq 308 -and $legacy.location -eq '/') "/landing.html → / : $($legacy.code) $($legacy.location)  (attendu 308)")
 
@@ -77,7 +83,8 @@ foreach ($p in $Pages) {
   if ($r.code -ne 200) { continue }
   Write-Host (Flag ($title.Length -gt 0 -and $title.Length -le 60) "title ($($title.Length)) : $title")
   Write-Host (Flag ($desc.Length -gt 0 -and $desc.Length -le 155) "description ($($desc.Length))")
-  Write-Host (Flag ($canon -and $canon.StartsWith($Base)) "canonical : $canon")
+  $expectedCanon = if ($p -eq '/') { $Canonical } else { "$Canonical$p" }
+  Write-Host (Flag ($canon.TrimEnd('/') -eq $expectedCanon) "canonical : $canon")
   Write-Host (Flag ($h1 -eq 1) "h1 : $h1")
   Write-Host (Flag ($words -ge 300) "mots servis : $words")
   Write-Host (Flag ($ld -contains 'Organization') "JSON-LD : $($ld -join ', ')")
@@ -85,7 +92,7 @@ foreach ($p in $Pages) {
   Write-Host (Flag ($extScripts.Count -eq 0 -and -not $extFonts) "externes : scripts=$($extScripts.Count) googleFonts=$extFonts")
   if ($robotsMeta) { Write-Host "    robots meta : $robotsMeta" }
   if ($locs -and ($p -ne '/mentions-legales') -and ($p -ne '/politique-confidentialite')) {
-    $inMap = $locs -contains "$Base$p" -or ($p -eq '/' -and ($locs -contains "$Base/" -or $locs -contains $Base))
+    $inMap = $locs -contains "$Canonical$p" -or ($p -eq '/' -and ($locs -contains "$Canonical/" -or $locs -contains $Canonical))
     Write-Host (Flag $inMap "présent dans le sitemap")
   }
 }
