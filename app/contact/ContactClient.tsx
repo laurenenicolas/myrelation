@@ -1,17 +1,25 @@
 'use client';
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
-import { useSearchParams } from 'next/navigation';
 
 /**
  * Page contact : hero + boutons, formulaire dans une modale (envoi via
  * formsubmit.co, redirection vers /contact?sent=1 en cas de succès).
  * Repris de l'ancien public/contact.html.
+ *
+ * Le paramètre ?sent=1 est lu après montage (pas via useSearchParams) pour
+ * que le hero et son h1 soient rendus côté serveur.
  */
 export function ContactClient() {
-  const params = useSearchParams();
-  const sent = params.get('sent') === '1';
+  const [sent, setSent] = useState(false);
   const [open, setOpen] = useState(false);
+
+  useEffect(() => {
+    if (new URLSearchParams(window.location.search).get('sent') === '1') {
+      setSent(true);
+      window.scrollTo({ top: 0 });
+    }
+  }, []);
   const [files, setFiles] = useState<string[]>([]);
   const [sending, setSending] = useState(false);
   const firstFieldRef = useRef<HTMLInputElement>(null);

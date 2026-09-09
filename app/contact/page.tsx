@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import { Suspense } from 'react';
 import Link from 'next/link';
 import { SiteHeader } from '../../components/site/SiteHeader';
 import { SiteFooter } from '../../components/site/SiteFooter';
@@ -26,10 +25,7 @@ export default function ContactPage() {
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M19 12H5m0 0 5 5m-5-5 5-5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/></svg>
           Retour à l&apos;accueil
         </Link>
-        {/* useSearchParams (état ?sent=1) impose une frontière Suspense */}
-        <Suspense fallback={null}>
-          <ContactClient />
-        </Suspense>
+        <ContactClient />
       </main>
       <SiteFooter />
     </div>
