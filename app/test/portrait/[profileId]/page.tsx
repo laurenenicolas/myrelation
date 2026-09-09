@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import {
@@ -11,6 +12,27 @@ import { PortraitPersonalization } from './PortraitPersonalization';
 
 export function generateStaticParams() {
   return profiles.map((p) => ({ profileId: p.id }));
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ profileId: string }>;
+}): Promise<Metadata> {
+  const { profileId } = await params;
+  const profile = getProfileById(profileId);
+  if (!profile) return { title: 'Portrait introuvable', robots: { index: false } };
+
+  const title = `${profile.name} : portrait relationnel`;
+  const description = profile.tagline;
+  const path = `/test/portrait/${profileId}`;
+  return {
+    title,
+    description,
+    alternates: { canonical: path },
+    openGraph: { title, description, url: path },
+    twitter: { title, description },
+  };
 }
 
 // Mapping EN (RelationalPattern type) → FR (CSS tokens --p-*)

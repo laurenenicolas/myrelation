@@ -3,8 +3,11 @@ import { NextResponse, type NextRequest } from 'next/server';
 /**
  * POST /api/access
  * Reçoit { code: string } et compare au mot de passe d'accès.
- * Si OK, set un cookie HttpOnly qui sera vérifié par le middleware
- * pour autoriser l'accès au site.
+ *
+ * Depuis le 9 septembre 2026, le site est public : la gate (middleware +
+ * page /access) a été supprimée. Cette route ne sert plus qu'à déverrouiller
+ * la page testeur /programme/demo. Le cookie posé n'est plus lu par personne
+ * mais reste inoffensif.
  *
  * Le mot de passe N'EST JAMAIS exposé côté client : la comparaison se
  * fait uniquement côté serveur, et la réponse JSON ne dit que "ok" ou
@@ -87,17 +90,8 @@ export async function POST(req: NextRequest) {
 }
 
 /**
- * GET /api/access — health check léger qui dit juste si la gate est
- * active. Pratique pour debug ; ne révèle jamais le code lui-même.
+ * GET /api/access — health check léger. Ne révèle jamais le code lui-même.
  */
 export async function GET() {
-  // La gate est toujours configurée maintenant (fallback hardcodé garantit
-  // qu'il y a TOUJOURS un mot de passe valide à comparer).
-  const usingEnvVar = Boolean(process.env.ACCESS_CODE);
-  const gateOff = process.env.ACCESS_GATE === 'off';
-  return NextResponse.json({
-    configured: true,
-    usingEnvVar,
-    gateActive: !gateOff,
-  });
+  return NextResponse.json({ configured: true, gateActive: false });
 }

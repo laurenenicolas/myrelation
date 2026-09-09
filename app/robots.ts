@@ -1,0 +1,29 @@
+import type { MetadataRoute } from 'next';
+
+/**
+ * robots.txt — généré par Next à /robots.txt.
+ *
+ * On bloque uniquement ce qui n'a aucun intérêt à être indexé : l'API et les
+ * espaces personnels du programme (rendus côté client, sans contenu pour
+ * Google). Jamais /_next/ ni les CSS/JS : Google en a besoin pour rendre les
+ * pages.
+ */
+export default function robots(): MetadataRoute.Robots {
+  return {
+    rules: [
+      {
+        userAgent: '*',
+        allow: '/',
+        disallow: [
+          '/api/',
+          '/programme/demo',
+          '/programme/parcours',
+          '/programme/profil',
+          '/programme/apprentissages',
+        ],
+      },
+    ],
+    sitemap: 'https://www.mylovelab.fr/sitemap.xml',
+    host: 'https://www.mylovelab.fr',
+  };
+}

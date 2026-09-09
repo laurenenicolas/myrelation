@@ -1,35 +1,22 @@
-﻿'use client';
-import { useEffect, useState } from 'react';
-import { useQuizStore } from './lib/store';
-import { IntroScreen } from './components/screens/IntroScreen';
-import { QuizScreen } from './components/screens/QuizScreen';
-import { CalculatingScreen } from './components/screens/CalculatingScreen';
-import { ResultsScreen } from './components/screens/ResultsScreen';
+import type { Metadata } from 'next';
+import { TestClient } from './TestClient';
 
+const TITLE = 'Test de compatibilité couple en 15 minutes';
+const DESCRIPTION =
+  "Passe le test MyLoveLab : communication, attachement, langages de l'amour, conflits, intimité, confiance, projet commun. Résultat immédiat et confidentiel.";
+
+export const metadata: Metadata = {
+  title: TITLE,
+  description: DESCRIPTION,
+  alternates: { canonical: '/test' },
+  openGraph: { title: TITLE, description: DESCRIPTION, url: '/test' },
+  twitter: { title: TITLE, description: DESCRIPTION },
+};
+
+/**
+ * Page /test. Le questionnaire adaptatif est un composant client
+ * (TestClient) ; ce wrapper serveur porte les métadonnées SEO.
+ */
 export default function TestPage() {
-  const phase = useQuizStore((s) => s.phase);
-  const [hydrated, setHydrated] = useState(false);
-
-  useEffect(() => {
-    setHydrated(true);
-  }, []);
-
-  if (!hydrated) {
-    return (
-      <div className="min-h-screen" style={{ background: '#FFF8F0' }} aria-hidden="true" />
-    );
-  }
-
-  switch (phase) {
-    case 'intro':
-      return <IntroScreen />;
-    case 'quiz':
-      return <QuizScreen />;
-    case 'calculating':
-      return <CalculatingScreen />;
-    case 'results':
-      return <ResultsScreen />;
-    default:
-      return <IntroScreen />;
-  }
+  return <TestClient />;
 }

@@ -1,29 +1,22 @@
-'use client';
-import { useEffect, useState } from 'react';
-import { useProgrammeStore } from './lib/store';
-import { WindowChrome } from './components/WindowChrome';
-import { AccueilView } from './components/views/AccueilView';
-import { QuizGateScreen } from './components/QuizGateScreen';
+import type { Metadata } from 'next';
+import { ProgrammeClient } from './ProgrammeClient';
 
-export default function ProgrammeHome() {
-  const [hydrated, setHydrated] = useState(false);
-  const hasCompletedQuiz = useProgrammeStore((s) => s.hasCompletedQuiz);
+const TITLE = 'Programme couple : 7 dimensions, 10 niveaux';
+const DESCRIPTION =
+  'Une session guidée de 8 minutes par jour, choisie selon ton profil et tes scores. Leçons, exercices à deux, quiz et niveaux, dimension par dimension.';
 
-  useEffect(() => {
-    setHydrated(true);
-  }, []);
+export const metadata: Metadata = {
+  title: TITLE,
+  description: DESCRIPTION,
+  alternates: { canonical: '/programme' },
+  openGraph: { title: TITLE, description: DESCRIPTION, url: '/programme' },
+  twitter: { title: TITLE, description: DESCRIPTION },
+};
 
-  if (!hydrated) {
-    return <div style={{ minHeight: '100vh', background: '#FFF8F0' }} />;
-  }
-
-  if (!hasCompletedQuiz) {
-    return <QuizGateScreen />;
-  }
-
-  return (
-    <WindowChrome>
-      <AccueilView />
-    </WindowChrome>
-  );
+/**
+ * Page /programme. L'accueil du programme est un composant client
+ * (ProgrammeClient) ; ce wrapper serveur porte les métadonnées SEO.
+ */
+export default function ProgrammePage() {
+  return <ProgrammeClient />;
 }
