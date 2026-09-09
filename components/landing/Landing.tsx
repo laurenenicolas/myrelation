@@ -128,8 +128,7 @@ export function Landing() {
             <div className="grid lg:grid-cols-12 gap-10 items-start">
               <div className="lg:col-span-7 text-center lg:text-left">
                 <h1 className="hero-h1 font-serif text-[26px] sm:text-[60px] lg:text-[80px] leading-[1.15] sm:leading-[1.0] font-bold text-balance reveal" style={{ letterSpacing: '-0.02em', paddingTop: 8, overflowWrap: 'break-word', wordBreak: 'break-word', hyphens: 'auto' }}>
-                  Tu veux savoir où en est <em className="text-brand">vraiment</em> ton couple&nbsp;?
-                </h1>
+                  Tu veux savoir où en est <em className="text-brand">vraiment</em>{' '}ton couple&nbsp;?</h1>
                 <p className="mt-7 text-lg sm:text-xl text-ink-soft max-w-xl lg:max-w-xl mx-auto lg:mx-0 leading-relaxed reveal" style={{ textAlign: 'justify', textAlignLast: 'left', textWrap: 'pretty' }}>Un test adaptatif de 15 minutes. Tu reçois un rapport complet et personnalisé sur 7 dimensions, ton archétype relationnel parmi 24 profils, et un plan d'action concret pour la suite.</p>
                 <div className="mt-9 flex flex-col sm:flex-row gap-3 justify-center lg:justify-start reveal">
                   <Link href="/test" className="btn-primary">
