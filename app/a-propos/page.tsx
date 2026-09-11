@@ -7,7 +7,7 @@ import '../../components/site/site.css';
 
 const TITLE = 'Qui est derrière MyLoveLab';
 const DESCRIPTION =
-  'Laurène et Jules, en couple depuis sept ans. Pourquoi on a construit un test de couple sérieux et un programme pour avancer à deux, sans attendre un thérapeute.';
+  'Laurène et Jules, en couple depuis sept ans. Pourquoi on a construit un test de couple sérieux et un programme pour avancer à deux.';
 
 export const metadata: Metadata = {
   title: TITLE,

@@ -7,7 +7,7 @@ import '../../components/site/site.css';
 
 const TITLE = 'La méthode : Gottman, attachement, Sue Johnson';
 const DESCRIPTION =
-  'Sur quoi reposent le test et le programme : recherche de Gottman, théorie de l’attachement et échelle ECR-R, thérapie centrée sur les émotions de Sue Johnson.';
+  'Sur quoi reposent le test et le programme : recherche de Gottman, théorie de l’attachement (ECR-R), thérapie centrée sur les émotions de Sue Johnson.';
 
 export const metadata: Metadata = {
   title: TITLE,
