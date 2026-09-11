@@ -96,8 +96,8 @@ export function TestSeoContent() {
           Le test s&apos;appuie sur trois piliers de la psychologie du couple. La méthode Gottman pour la communication et les conflits : plus de 50 ans d&apos;observation de couples, les quatre cavaliers, les tentatives de réparation, complétés par les travaux de Joel et al. (PNAS, 2020) sur les prédicteurs de la qualité relationnelle. La théorie de l&apos;attachement, de Bowlby et Ainsworth à Hazan et Shaver, avec l&apos;échelle ECR-R (Fraley, Waller et Brennan, 2000) pour mesurer ton style, et l&apos;approche EFT de Sue Johnson pour la réparation du lien. Enfin, les 5 langages de l&apos;amour de Gary Chapman, la théorie triangulaire de Sternberg, le modèle du désir réactif d&apos;Esther Perel et le coping dyadique de Bodenmann pour l&apos;affection, l&apos;intimité et le soutien mutuel.
         </SeoP>
         <p className="text-[15px]">
-          <Link href="/#science" className="text-[#E63E5C] font-medium hover:underline">
-            En savoir plus sur la science derrière le test
+          <Link href="/methode" className="text-[#E63E5C] font-medium hover:underline">
+            Lire la méthode complète et les références
           </Link>
         </p>
       </div>

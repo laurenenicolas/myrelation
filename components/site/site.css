@@ -28,6 +28,22 @@
 .site-header .brand-word { font-weight: 700; font-size: 18px; letter-spacing: -0.04em; color: #2A2A2A; line-height: 1; }
 .site-header .brand-word .accent { color: #E63E5C; font-weight: 800; }
 
+/* Pages éditoriales (à propos, méthode) */
+.kicker-small {
+  display: inline-block; font-size: 11px; font-weight: 600;
+  letter-spacing: 0.18em; text-transform: uppercase; color: #E63E5C;
+}
+.prose-mll p { font-size: 16.5px; line-height: 1.7; color: #2A2A2A; margin-bottom: 16px; }
+.prose-mll h2 { font-size: 24px; margin-top: 40px; margin-bottom: 14px; letter-spacing: -0.02em; }
+.prose-mll a { color: #E63E5C; text-decoration: underline; text-underline-offset: 3px; }
+.prose-mll em { font-style: italic; }
+.prose-mll .references { padding-left: 22px; }
+.prose-mll .references li { font-size: 14px; line-height: 1.55; color: #5A5A5A; margin-bottom: 8px; }
+@media (max-width: 640px) {
+  .prose-mll p { font-size: 15.5px; line-height: 1.65; }
+  .prose-mll h2 { font-size: 20px; margin-top: 30px; }
+}
+
 /* Pages légales */
 .legal-content h2 {
   font-size: 22px;

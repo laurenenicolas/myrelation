@@ -80,6 +80,11 @@ export function ProgrammeSeoContent() {
           Les mêmes dimensions que celles mesurées par le test, travaillées avec les outils de la recherche en psychologie du couple : la méthode Gottman pour la communication et les conflits, la thérapie centrée sur les émotions de Sue Johnson pour l&apos;attachement, les 5 langages de l&apos;amour de Gary Chapman, les travaux d&apos;Esther Perel sur le désir, le coping dyadique de Bodenmann pour le soutien.
         </SeoP>
         <SeoList items={dimensionsMeta.map((d) => ({ title: d.label, text: DIMENSION_TEXT[d.key] }))} />
+        <p className="text-[15px]">
+          <Link href="/methode" className="text-[#E63E5C] font-medium hover:underline">
+            Lire la méthode complète et les références
+          </Link>
+        </p>
       </div>
 
       <div className="space-y-5">

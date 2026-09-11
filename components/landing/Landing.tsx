@@ -381,7 +381,7 @@ export function Landing() {
             </div>
 
             <div className="mt-12 text-center reveal">
-              <Link href="/test" className="inline-flex items-center gap-2 text-sm font-medium text-brand hover:underline">
+              <Link href="/methode" className="inline-flex items-center gap-2 text-sm font-medium text-brand hover:underline">
                 Lire notre méthodologie complète
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 12h14m0 0-5-5m5 5-5 5" stroke="currentColor" strokeWidth="2" strokeLinecap="round"/></svg>
               </Link>
@@ -459,6 +459,8 @@ export function Landing() {
             <div>
               <p className="text-xs uppercase tracking-widest text-ink-soft font-semibold">À propos</p>
               <ul className="mt-4 space-y-2.5 text-sm">
+                <li><Link href="/a-propos" className="hover:text-brand">Qui sommes-nous</Link></li>
+                <li><Link href="/methode" className="hover:text-brand">La méthode</Link></li>
                 <li><Link href="/mentions-legales" className="hover:text-brand">Mentions légales</Link></li>
                 <li><Link href="/politique-confidentialite" className="hover:text-brand">Confidentialité</Link></li>
                 <li><Link href="/contact" className="hover:text-brand">Contact</Link></li>

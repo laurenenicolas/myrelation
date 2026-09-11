@@ -18,7 +18,7 @@ param(
   [string]$Base = 'https://www.mylovelab.fr',
   # Hôte canonique attendu dans les balises canonical et le sitemap (toujours la prod).
   [string]$Canonical = 'https://www.mylovelab.fr',
-  [string[]]$Pages = @('/', '/test', '/programme', '/contact', '/mentions-legales', '/politique-confidentialite', '/test/portrait/secure_builder')
+  [string[]]$Pages = @('/', '/test', '/programme', '/methode', '/a-propos', '/contact', '/mentions-legales', '/politique-confidentialite', '/test/portrait/secure_builder')
 )
 
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
