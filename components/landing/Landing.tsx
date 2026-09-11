@@ -354,7 +354,7 @@ export function Landing() {
                   <span className="badge bg-brand/10 text-brand">Pilier 1</span>
                 </div>
                 <h3 className="mt-5 font-serif text-2xl font-bold leading-tight" style={{ letterSpacing: '-0.025em' }}>Pilier 1, communication et conflits, méthode Gottman</h3>
-                <p className="mt-2 text-sm text-ink-soft leading-relaxed" style={{ textAlign: 'justify', textAlignLast: 'left', textWrap: 'pretty' }}>Plus de 50 ans d'observation de couples au Gottman Institute : les quatre cavaliers, les tentatives de réparation, les schémas qui prédisent la stabilité d'un couple. Complété par l'étude de Joel et al. (PNAS, 2020) sur 11 196 couples.</p>
+                <p className="mt-2 text-sm text-ink-soft leading-relaxed" style={{ textAlign: 'justify', textAlignLast: 'left', textWrap: 'pretty' }}>Plus de 50 ans d'observation de couples au Gottman Institute : les quatre cavaliers, les tentatives de réparation, les schémas qui prédisent la stabilité d'un couple. Complété par l'étude de Joel et al. (PNAS, 2020) sur 11&nbsp;196 couples.</p>
               </article>
 
               <article className="bg-white rounded-3xl p-7 border border-black/5 shadow-sm">
