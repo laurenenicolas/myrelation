@@ -52,7 +52,7 @@ export default function AProposPage() {
             MyLoveLab, c’est Laurène et Jules. On est en couple depuis sept ans. Sept ans de hauts, de bas, et de moments où ça a bien failli s’arrêter pour de bon.
           </p>
           <p>
-            On s’est mis ensemble quand on était étudiants, et on vit encore aujourd’hui une relation à distance. Concrètement, ça veut dire pas de moyens pour se payer un thérapeute de couple, une distance qui complique encore plus l’idée d’en voir un à deux, et surtout tout ce qui bloque avant même de pousser la porte : la peur d’être jugés, le sentiment que « ce n’est pas si grave », et le fait de ne pas savoir par où commencer.
+            On s’est mis ensemble au lycée, et on vit encore aujourd’hui une relation à distance. Concrètement, ça veut dire pas de moyens pour se payer un thérapeute de couple, une distance qui complique encore plus l’idée d’en voir un à deux, et surtout tout ce qui bloque avant même de pousser la porte : la peur d’être jugés, le sentiment que « ce n’est pas si grave », et le fait de ne pas savoir par où commencer.
           </p>
           <p>
             Alors on a appris par nous-mêmes. On a lu, beaucoup. On a essayé des choses à deux, on s’est trompés, on a recommencé. Et à force, on a compris pas mal de choses sur ce qui fait tenir un couple, et sur ce qui l’use sans qu’on s’en rende compte.
@@ -73,11 +73,6 @@ export default function AProposPage() {
           </p>
           <p>
             Tout ça de manière anonyme, sans inscription pour le test, et pensé pour tous les couples, quelles que soient l’orientation et l’identité de genre.
-          </p>
-
-          <h2>Ce que MyLoveLab n’est pas</h2>
-          <p>
-            Ce n’est pas une thérapie de couple, et ça ne prétend pas la remplacer. Ce n’est pas un diagnostic clinique. Et ce n’est pas un tribunal : le test ne juge pas ta relation, il t’aide à voir plus clair. Si ta relation traverse une crise grave, ou si tu te sens en danger, un professionnel reste la bonne porte.
           </p>
 
           <h2>Nous écrire</h2>
