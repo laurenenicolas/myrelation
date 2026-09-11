@@ -74,7 +74,7 @@ foreach ($p in $Pages) {
   $canon = [regex]::Match($head, 'rel="canonical" href="([^"]*)"').Groups[1].Value
   $robotsMeta = [regex]::Match($head, 'name="robots" content="([^"]*)"').Groups[1].Value
   $h1 = ([regex]::Matches($h, '<h1[\s>]')).Count
-  $ld = [regex]::Matches($h, '"@type":"(\w+)"') | ForEach-Object { $_.Groups[1].Value } | Where-Object { $_ -in 'Organization', 'WebSite', 'FAQPage', 'Article', 'BreadcrumbList', 'Product', 'WebApplication' } | Sort-Object -Unique
+  $ld = [regex]::Matches($h, '"@type":"(\w+)"') | ForEach-Object { $_.Groups[1].Value } | Where-Object { $_ -in 'Organization', 'WebSite', 'FAQPage', 'Article', 'BreadcrumbList', 'Product', 'WebApplication', 'AboutPage', 'WebPage' } | Sort-Object -Unique
   $imgs = [regex]::Matches($h, '<img[^>]*>') | ForEach-Object { $_.Value }
   $noAlt = ($imgs | Where-Object { $_ -notmatch '\salt=' }).Count
   $extScripts = [regex]::Matches($h, '<script[^>]*src="(https?://[^"]+)"') | ForEach-Object { $_.Groups[1].Value } | Where-Object { $_ -notmatch [regex]::Escape($Base) }
