@@ -262,7 +262,7 @@ export function Landing() {
                     <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M9 11h6M9 7h6M9 15h4" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"/><rect x="4" y="3" width="16" height="18" rx="2.5" stroke="currentColor" strokeWidth="1.8"/></svg>
                   </div>
                   <h3 className="mt-5 font-serif text-2xl font-bold leading-tight" style={{ letterSpacing: '-0.025em' }}>Tu fais le test</h3>
-                  <p className="mt-3 text-ink-soft leading-relaxed">Un test adaptatif dont les questions <strong className="text-ink">s'ajustent en temps réel</strong> à tes réponses. Fondé sur la recherche clinique (Gottman, Joel 2020, échelle d'attachement ECR-R). Pause possible à tout moment.</p>
+                  <p className="mt-3 text-ink-soft leading-relaxed">Un test adaptatif dont les questions <strong className="text-ink">s'ajustent en temps réel</strong> à tes réponses. Fondé sur la recherche clinique. Pause possible à tout moment.</p>
                 </div>
               </article>
 
@@ -276,7 +276,7 @@ export function Landing() {
                     <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0Z" stroke="currentColor" strokeWidth="1.8"/><path d="M12 7v5l3 2" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"/></svg>
                   </div>
                   <h3 className="mt-5 font-serif text-2xl font-bold leading-tight" style={{ letterSpacing: '-0.025em' }}>Tu reçois ton rapport</h3>
-                  <p className="mt-3 text-ink-soft leading-relaxed">Un score global sur 100, tes 7 dimensions analysées en profondeur, ton archétype parmi 24 portraits relationnels, ton style d'attachement, ton <strong className="text-ink">niveau de départ</strong> sur chaque dimension et tes angles morts.</p>
+                  <p className="mt-3 text-ink-soft leading-relaxed">Un score global sur 100, tes 7 dimensions analysées, ton archétype parmi 24 portraits, ton style d'attachement et tes <strong className="text-ink">angles morts</strong>.</p>
                 </div>
               </article>
 
@@ -290,7 +290,7 @@ export function Landing() {
                     <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M4 12h4l3-7 4 14 3-7h2" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"/></svg>
                   </div>
                   <h3 className="mt-5 font-serif text-2xl font-bold leading-tight" style={{ letterSpacing: '-0.025em' }}>Tu progresses</h3>
-                  <p className="mt-3 text-ink-soft leading-relaxed">Des sessions courtes chaque jour : des rappels, une fiche claire, des exercices, une action ciblée à tester dans ta journée, et des quiz de validation qui débloquent les niveaux suivants. Tu fais monter tes niveaux dimension par dimension, à travers trois phases : <strong className="text-ink">comprendre, pratiquer, co-créer</strong>.</p>
+                  <p className="mt-3 text-ink-soft leading-relaxed">Des sessions courtes chaque jour : une fiche claire, des exercices, une action à tester dans ta journée, et des quiz qui débloquent la suite. Tu progresses dimension par dimension : <strong className="text-ink">comprendre, pratiquer, co-créer</strong>.</p>
                 </div>
               </article>
             </div>
@@ -354,7 +354,7 @@ export function Landing() {
                   <span className="badge bg-brand/10 text-brand">Pilier 1</span>
                 </div>
                 <h3 className="mt-5 font-serif text-2xl font-bold leading-tight" style={{ letterSpacing: '-0.025em' }}>Pilier 1, communication et conflits, méthode Gottman</h3>
-                <p className="mt-2 text-sm text-ink-soft leading-relaxed" style={{ textAlign: 'justify', textAlignLast: 'left', textWrap: 'pretty' }}>Plus de 50 ans d'observation de couples au Gottman Institute. Les quatre cavaliers, la maison de la relation, les tentatives de réparation, et les schémas d'interaction fortement liés à la stabilité du couple. Complété par les travaux de Joel et al. (PNAS, 2020) sur les prédicteurs de la qualité relationnelle en machine learning.</p>
+                <p className="mt-2 text-sm text-ink-soft leading-relaxed" style={{ textAlign: 'justify', textAlignLast: 'left', textWrap: 'pretty' }}>Plus de 50 ans d'observation de couples au Gottman Institute : les quatre cavaliers, les tentatives de réparation, les schémas qui prédisent la stabilité d'un couple. Complété par l'étude de Joel et al. (PNAS, 2020) sur 11 196 couples.</p>
               </article>
 
               <article className="bg-white rounded-3xl p-7 border border-black/5 shadow-sm">
@@ -365,7 +365,7 @@ export function Landing() {
                   <span className="badge bg-brand/10 text-brand">Pilier 2</span>
                 </div>
                 <h3 className="mt-5 font-serif text-2xl font-bold leading-tight" style={{ letterSpacing: '-0.025em' }}>Pilier 2, attachement et sécurité</h3>
-                <p className="mt-2 text-sm text-ink-soft leading-relaxed" style={{ textAlign: 'justify', textAlignLast: 'left', textWrap: 'pretty' }}>Bowlby, Ainsworth, Hazan et Shaver. L'échelle ECR-R (Fraley, Waller et Brennan 2000, d'après Brennan, Clark et Shaver) pour mesurer ton style d'attachement, sécure, anxieux, évitant ou désorganisé. Et l'approche EFT de Sue Johnson pour la réparation du lien.</p>
+                <p className="mt-2 text-sm text-ink-soft leading-relaxed" style={{ textAlign: 'justify', textAlignLast: 'left', textWrap: 'pretty' }}>Bowlby, Ainsworth, Hazan et Shaver. L'échelle ECR-R pour mesurer ton style d'attachement : sécure, anxieux, évitant ou désorganisé. Et l'approche EFT de Sue Johnson pour réparer le lien.</p>
               </article>
 
               <article className="bg-white rounded-3xl p-7 border border-black/5 shadow-sm">
@@ -376,7 +376,7 @@ export function Landing() {
                   <span className="badge bg-brand/10 text-brand">Pilier 3</span>
                 </div>
                 <h3 className="mt-5 font-serif text-2xl font-bold leading-tight" style={{ letterSpacing: '-0.025em' }}>Pilier 3, langages d'amour, intimité et lien au quotidien</h3>
-                <p className="mt-2 text-sm text-ink-soft leading-relaxed" style={{ textAlign: 'justify', textAlignLast: 'left', textWrap: 'pretty' }}>Les 5 langages de Gary Chapman pour comprendre comment vous donnez et recevez l'amour. La théorie triangulaire de Sternberg pour cartographier intimité, passion et engagement. Esther Perel et le modèle du désir réactif pour l'intimité et le désir. Et le coping dyadique de Bodenmann pour le soutien mutuel.</p>
+                <p className="mt-2 text-sm text-ink-soft leading-relaxed" style={{ textAlign: 'justify', textAlignLast: 'left', textWrap: 'pretty' }}>Les 5 langages de l'amour de Chapman, la théorie triangulaire de Sternberg, Esther Perel sur le désir, et le coping dyadique de Bodenmann pour le soutien mutuel.</p>
               </article>
             </div>
 
