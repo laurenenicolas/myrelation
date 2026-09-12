@@ -330,6 +330,7 @@ details.faq .answer { margin-top: 14px; color: var(--text-secondary); line-heigh
 .dim-chip-name { font-weight: 700; font-size: 15px; letter-spacing: -0.01em; color: var(--chip-deep, #2A2A2A); }
 .dim-chip-line { font-size: 13px; line-height: 1.45; color: #5A5A5A; }
 .dim-chip-all {
+  flex-direction: row; gap: 8px;
   justify-content: center; align-items: center; text-align: center;
   background: #fff; border: 1.5px dashed rgba(230,62,92,0.4);
   font-weight: 600; font-size: 14px; color: var(--brand-accent);

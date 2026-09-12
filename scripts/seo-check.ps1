@@ -44,7 +44,7 @@ function Get-Raw($url) {
 
 function Flag($ok, $label) { if ($ok) { "OK  $label" } else { "!!  $label" } }
 
-Write-Output"`n=== Audit SEO $Base — $(Get-Date -Format 'yyyy-MM-dd HH:mm') ===`n"
+Write-Output "`n=== Audit SEO $Base — $(Get-Date -Format 'yyyy-MM-dd HH:mm') ===`n"
 
 # --- Redirections de base (apex uniquement en prod) ---
 if ($Base -match '://www\.') {
@@ -81,7 +81,7 @@ foreach ($p in $Pages) {
   $extFonts = ($h -match 'fonts\.googleapis\.com')
   $titles[$title] = ($titles[$title] + 1)
 
-  Write-Output"`n$p  [$($r.code)$(if ($r.location) { " → $($r.location)" })]"
+  Write-Output "`n$p  [$($r.code)$(if ($r.location) { " → $($r.location)" })]"
   if ($r.code -ne 200) { continue }
   Write-Output(Flag ($title.Length -gt 0 -and $title.Length -le 60) "title ($($title.Length)) : $title")
   Write-Output(Flag ($desc.Length -gt 0 -and $desc.Length -le 155) "description ($($desc.Length))")
@@ -92,7 +92,7 @@ foreach ($p in $Pages) {
   Write-Output(Flag ($ld -contains 'Organization') "JSON-LD : $($ld -join ', ')")
   Write-Output(Flag ($noAlt -eq 0) "images : $($imgs.Count), sans alt : $noAlt")
   Write-Output(Flag ($extScripts.Count -eq 0 -and -not $extFonts) "externes : scripts=$($extScripts.Count) googleFonts=$extFonts")
-  if ($robotsMeta) { Write-Output"    robots meta : $robotsMeta" }
+  if ($robotsMeta) { Write-Output "    robots meta : $robotsMeta" }
   if ($locs -and ($p -ne '/mentions-legales') -and ($p -ne '/politique-confidentialite')) {
     $inMap = $locs -contains "$Canonical$p" -or ($p -eq '/' -and ($locs -contains "$Canonical/" -or $locs -contains $Canonical))
     Write-Output(Flag $inMap "présent dans le sitemap")
@@ -101,10 +101,10 @@ foreach ($p in $Pages) {
 
 # --- Doublons de title ---
 $dups = $titles.GetEnumerator() | Where-Object { $_.Value -gt 1 }
-Write-Output""
+Write-Output ""
 Write-Output(Flag (-not $dups) "titles uniques$(if ($dups) { ' — doublons : ' + (($dups | ForEach-Object { $_.Key }) -join ' | ') })")
 
 # --- 404 ---
 $nf = Get-Raw "$Base/page-qui-nexiste-pas-$(Get-Random)"
 Write-Output(Flag ($nf.code -eq 404 -and $nf.body -match 'introuvable') "404 personnalisée en français : $($nf.code)")
-Write-Output""
+Write-Output ""

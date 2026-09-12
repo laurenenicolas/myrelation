@@ -413,7 +413,7 @@ export function Landing() {
               <h2 className="mt-3 font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-balance reveal" style={{ letterSpacing: '-0.03em' }}>
                 Sept dimensions, et de quoi les comprendre.
               </h2>
-              <p className="mt-5 text-lg text-ink-soft leading-relaxed text-pretty reveal">Chaque dimension du test a sa page : ce qu'elle recouvre, les signes que ça coince, ce que dit la recherche et comment le programme la travaille. Et sur le blog, un sujet à la fois, avec un exercice à faire ce soir.</p>
+              <p className="mt-5 text-lg text-ink-soft leading-relaxed text-pretty reveal">Chaque dimension du test a sa page : les signes que ça coince, ce que dit la recherche, comment on la travaille. Et sur le blog, un sujet à la fois, avec un exercice à faire ce soir.</p>
             </div>
 
             <ul className="mt-12 grid grid-cols-2 md:grid-cols-4 gap-3 reveal" aria-label="Les 7 dimensions du couple">
