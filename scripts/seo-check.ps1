@@ -18,7 +18,7 @@ param(
   [string]$Base = 'https://www.mylovelab.fr',
   # Hôte canonique attendu dans les balises canonical et le sitemap (toujours la prod).
   [string]$Canonical = 'https://www.mylovelab.fr',
-  [string[]]$Pages = @('/', '/test', '/programme', '/methode', '/a-propos', '/dimensions', '/dimensions/communication', '/dimensions/conflits', '/dimensions/attachement', '/dimensions/langages-de-l-amour', '/dimensions/intimite', '/dimensions/confiance', '/dimensions/projet-commun', '/blog', '/blog/test-de-couple-a-quoi-ca-sert', '/blog/couple-anxieux-evitant', '/blog/on-se-dispute-tout-le-temps', '/blog/exercices-therapie-de-couple-maison', '/blog/baisse-de-desir-couple', '/blog/style-d-attachement-les-4-styles', '/contact', '/mentions-legales', '/politique-confidentialite', '/test/portrait/secure_builder')
+  [string[]]$Pages = @('/', '/test', '/programme', '/methode', '/a-propos', '/dimensions', '/dimensions/communication', '/dimensions/conflits', '/dimensions/attachement', '/dimensions/langages-de-l-amour', '/dimensions/intimite', '/dimensions/confiance', '/dimensions/projet-commun', '/blog', '/blog/test-de-couple-a-quoi-ca-sert', '/blog/couple-anxieux-evitant', '/blog/on-se-dispute-tout-le-temps', '/blog/exercices-therapie-de-couple-maison', '/blog/baisse-de-desir-couple', '/blog/style-d-attachement-les-4-styles', '/blog/langage-de-l-amour-de-son-partenaire', '/blog/therapie-de-couple-prix-duree', '/blog/on-ne-se-parle-plus-dans-le-couple', '/contact', '/mentions-legales', '/politique-confidentialite', '/test/portrait/secure_builder')
 )
 
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12

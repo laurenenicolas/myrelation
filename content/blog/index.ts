@@ -5,6 +5,9 @@ import { onSeDisputeToutLeTemps } from './on-se-dispute-tout-le-temps';
 import { exercicesTherapieDeCoupleMaison } from './exercices-therapie-de-couple-maison';
 import { baisseDeDesirCouple } from './baisse-de-desir-couple';
 import { styleDAttachement4Styles } from './style-d-attachement-4-styles';
+import { cinqLangagesPartenaire } from './5-langages-de-l-amour-partenaire';
+import { therapieDeCouplePrix } from './therapie-de-couple-prix';
+import { onNeSeParlePlus } from './on-ne-se-parle-plus';
 
 export type { BlogPost, Block } from './types';
 
@@ -16,6 +19,9 @@ export const blogPosts: BlogPost[] = [
   exercicesTherapieDeCoupleMaison,
   baisseDeDesirCouple,
   styleDAttachement4Styles,
+  cinqLangagesPartenaire,
+  therapieDeCouplePrix,
+  onNeSeParlePlus,
 ];
 
 export function getBlogPost(slug: string): BlogPost | undefined {
