@@ -15,7 +15,7 @@ import '../../components/site/site.css';
 
 const TITLE = 'Relation toxique : les signes, qui appeler';
 const DESCRIPTION =
-  'Comment savoir si mon couple est toxique : les signes qui doivent alerter, la différence entre conflit et violence, et les numéros à appeler. Sans test à vendre.';
+  'Comment savoir si mon couple est toxique : les signes qui alertent, la différence conflit / violence, et qui appeler. Sans test à vendre.';
 
 export const metadata: Metadata = {
   title: TITLE,

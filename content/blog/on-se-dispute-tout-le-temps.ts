@@ -4,7 +4,7 @@ export const onSeDisputeToutLeTemps: BlogPost = {
   slug: 'on-se-dispute-tout-le-temps',
   metaTitle: 'On se dispute tout le temps mais on s’aime',
   metaDescription:
-    'On se dispute tout le temps, souvent pour rien, mais on s’aime : ce n’est pas la fréquence qui abîme un couple. Les 4 cavaliers de Gottman et leurs antidotes.',
+    'On se dispute tout le temps, pour rien, mais on s’aime : ce n’est pas la fréquence qui abîme un couple. Les 4 cavaliers de Gottman et leurs antidotes.',
   h1: 'On se dispute tout le temps mais on s’aime : pourquoi, et comment sortir du cycle',
   lead:
     'Se disputer tout le temps, souvent pour rien, et s’aimer quand même : ce n’est pas une contradiction. Les couples qui durent ne se disputent pas moins que les autres. Ce qui les distingue, c’est ce qui se passe pendant la dispute, et après. John Gottman a identifié quatre comportements qui prédisent une séparation bien mieux que la fréquence des désaccords. Voici lesquels, et leurs antidotes.',
