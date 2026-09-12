@@ -43,7 +43,7 @@ export default function MentionsLegalesPage() {
 
           <h2>Propriété intellectuelle</h2>
           <p>
-            L&apos;ensemble des contenus présents sur le site My Love Lab (textes, visuels, logo, méthodologie, questionnaires, portraits relationnels) est la propriété exclusive de l&apos;éditeur et est protégé par le droit de la propriété intellectuelle. Toute reproduction ou réutilisation, totale ou partielle, sans autorisation écrite préalable, est interdite.
+            L&apos;ensemble des contenus présents sur le site MyLoveLab (textes, visuels, logo, méthodologie, questionnaires, portraits relationnels) est la propriété exclusive de l&apos;éditeur et est protégé par le droit de la propriété intellectuelle. Toute reproduction ou réutilisation, totale ou partielle, sans autorisation écrite préalable, est interdite.
           </p>
         </div>
       </main>

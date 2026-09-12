@@ -630,7 +630,7 @@ export function AccueilView() {
             margin: '0 auto 22px',
           }}
         >
-          On prépare la version complète de My Love Lab. Inscris-toi à la bêta pour être
+          On prépare la version complète de MyLoveLab. Inscris-toi à la bêta pour être
           parmi les premiers prévenus au lancement, et si tu as quelques minutes, ton avis
           nous aide énormément à l&apos;améliorer.
         </p>

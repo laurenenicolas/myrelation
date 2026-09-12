@@ -347,7 +347,7 @@ export function ResultsScreen() {
               Envie d&apos;aller plus loin&nbsp;?
             </h3>
             <p className="text-[15px] text-[#5A5A5A] leading-relaxed max-w-lg mx-auto">
-              On prépare la version complète de My Love Lab. Inscris-toi à la bêta pour
+              On prépare la version complète de MyLoveLab. Inscris-toi à la bêta pour
               être parmi les premiers prévenus au lancement, et si tu as quelques minutes,
               ton avis nous aide énormément à l&apos;améliorer.
             </p>

@@ -2,15 +2,15 @@ import type { BlogPost } from './types';
 
 export const onNeSeParlePlus: BlogPost = {
   slug: 'on-ne-se-parle-plus-dans-le-couple',
-  metaTitle: 'On ne se parle plus : rétablir la communication',
+  metaTitle: 'On ne se parle plus depuis 1 semaine : que faire',
   metaDescription:
-    'Pourquoi un couple arrête de se parler sans cesser de s’aimer, et comment rétablir la communication quand chacun a renoncé.',
-  h1: 'On ne se parle plus : rétablir la communication quand chacun a renoncé',
+    'On ne se parle plus depuis une semaine, deux, un mois : ce que la durée du silence change, et par quelle petite conversation recommencer ce soir.',
+  h1: 'On ne se parle plus depuis une semaine, deux, un mois : que faire ce soir',
   lead:
-    '« On ne se parle plus » veut rarement dire qu’on n’a plus rien à se dire. Ça veut dire que dire les choses a coûté trop cher, trop de fois, et que chacun a appris à se taire pour se protéger. Ce silence se défait, mais pas par une grande conversation : par des petites, dans un ordre précis.',
+    '« On ne se parle plus » veut rarement dire qu’on n’a plus rien à se dire. Ça veut dire que dire les choses a coûté trop cher, trop de fois, et que chacun a appris à se taire pour se protéger. Qu’il dure depuis une semaine après une dispute ou depuis des mois, ce silence se défait, mais pas par une grande conversation : par des petites, dans un ordre précis.',
   dimension: 'communication',
   related: ['exercices-therapie-de-couple-maison', 'on-se-dispute-tout-le-temps'],
-  keyword: 'on ne se parle plus dans le couple',
+  keyword: 'on ne se parle plus depuis 1 semaine',
   published: '2026-09-14',
   updated: '2026-09-14',
   readingMinutes: 8,
@@ -25,6 +25,17 @@ export const onNeSeParlePlus: BlogPost = {
       type: 'p',
       text:
         'Sous ce silence, deux mécanismes que la recherche connaît bien. Le premier est **l’illusion de transparence**, décrite par Thomas Gilovich en 1998 : nous croyons que ce que nous ressentons se voit. Ton « ça va » fatigué te semble crier « j’ai besoin d’aide », et l’autre entend « ça va ». Puis vient la phrase qui empoisonne : « tu aurais dû le voir ». Le second, c’est que les messages qui comptent le plus sont ceux qui se disent le moins. « Tu rentres encore tard » transporte souvent « tu me manques » ; « fais comme tu veux » transporte « j’aimerais compter dans cette décision ». Plus l’enjeu est grand, plus le message se protège, et plus il est facile de le rater.',
+    },
+    { type: 'h2', text: 'Une semaine, deux semaines, un mois : ce que la durée change' },
+    {
+      type: 'p',
+      text:
+        'Le silence n’a pas le même sens selon son âge. **Depuis une semaine**, après une dispute, c’est presque toujours un bras de fer : chacun attend que l’autre fasse le premier pas, et chacun lit le silence de l’autre comme la preuve qu’il ne tient pas à réparer. Gottman appelle « tentatives de réparation » les petits gestes qui rouvrent la porte : un message banal, une main sur l’épaule, un café posé sans un mot. Ce qui compte n’est pas qui avait raison, mais qui en fait une, et si l’autre la reçoit. À ce stade, une phrase suffit souvent, à condition qu’elle ne rouvre pas le sujet de la dispute.',
+    },
+    {
+      type: 'p',
+      text:
+        '**Depuis deux semaines**, le silence est en train de devenir une règle : on a réorganisé ses journées autour, on se croise sans se cogner, on parle aux enfants ou aux amis à la place. La grande conversation devient de plus en plus tentante, et de plus en plus risquée. **Depuis un mois ou plus**, on est en général dans la logistique pure, et la question n’est plus « qui fait le premier pas » mais « est-ce qu’on sait encore se parler ». C’est là que l’ordre décrit plus bas compte : on recommence par les conversations les plus petites, jamais par la plus grosse.',
     },
     { type: 'h2', text: '« On n’a plus rien à se dire » : la carte périmée' },
     {

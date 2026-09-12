@@ -5,7 +5,7 @@ export function SiteFooter() {
   return (
     <footer className="py-12 bg-warm border-t border-black/5 mt-12">
       <div className="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row gap-6 sm:gap-3 items-start sm:items-center justify-between text-sm text-ink-soft">
-        <p>© 2026 My Love Lab.</p>
+        <p>© 2026 MyLoveLab.</p>
         <div className="flex flex-wrap gap-5">
           <Link href="/test" className="hover:text-brand">Le test</Link>
           <Link href="/programme" className="hover:text-brand">Le programme</Link>

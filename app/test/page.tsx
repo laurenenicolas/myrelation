@@ -2,9 +2,9 @@ import type { Metadata } from 'next';
 import { TestClient } from './TestClient';
 import { TestSeoContent } from './TestSeoContent';
 
-const TITLE = 'Test de compatibilité couple en 15 minutes';
+const TITLE = 'Test de couple à faire à deux, en 15 minutes';
 const DESCRIPTION =
-  "Passe le test MyLoveLab : communication, attachement, langages de l'amour, conflits, intimité, confiance, projet commun. Résultat immédiat, confidentiel.";
+  "Test de compatibilité couple fondé sur la recherche, pas un calcul de pourcentage : 7 dimensions, attachement, 24 portraits. À deux, seul·e ou à distance.";
 
 export const metadata: Metadata = {
   title: TITLE,
