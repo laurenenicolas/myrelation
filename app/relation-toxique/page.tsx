@@ -106,7 +106,7 @@ export default function RelationToxiquePage() {
         <span className="kicker-small">Ressources</span>
         <h1 className="text-3xl sm:text-4xl mt-3 mb-4 text-balance">Relation toxique : les signes à reconnaître, et qui appeler</h1>
         <p className="dim-lead mb-8">
-          Cette page ne vend rien. Pas de test à la fin, pas de programme. Si tu es ici parce que tu as tapé « test couple toxique » ou « comment savoir si mon couple est toxique », voici ce qu’on peut te dire honnêtement, et où trouver des personnes formées pour t’aider.
+          Cette page ne vend rien. Pas de test à la fin, pas de programme. Que tu sois arrivé·e ici par une recherche, par un lien du site ou parce qu’un proche te l’a envoyée, voici ce qu’on peut te dire honnêtement sur ce qu’est une relation toxique, et où trouver des personnes formées pour t’aider.
         </p>
 
         <aside className="rounded-2xl border border-brand/30 bg-brand/5 p-5 sm:p-6 mb-10" aria-label="Numéros d’urgence">
