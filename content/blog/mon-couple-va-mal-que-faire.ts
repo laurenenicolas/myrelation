@@ -45,7 +45,7 @@ export const monCoupleVaMal: BlogPost = {
     {
       type: 'p',
       text:
-        'Ce qui abîme, alors ? Un petit nombre de comportements précis, que Gottman a appelés les quatre cavaliers : la critique qui attaque la personne, la défensive, le mépris, et le mur de silence. Le mépris, surtout : c’est le meilleur prédicteur de séparation que la recherche ait trouvé. Si, en ce moment, l’un de vous lève les yeux au ciel, ricane, corrige l’autre devant les gens ou parle de lui comme d’un enfant, c’est là que se joue l’urgence. On les décrit un par un, avec leurs antidotes, dans l’article sur les disputes qui reviennent tout le temps.',
+        'Ce qui abîme, alors ? Un petit nombre de comportements précis, que Gottman a appelés les quatre cavaliers : la critique qui attaque la personne, la défensive, le mépris, et le mur de silence. Le mépris, surtout : c’est le meilleur prédicteur de séparation que la recherche ait trouvé. Si, en ce moment, l’un de vous lève les yeux au ciel, ricane, corrige l’autre devant les gens ou parle de lui comme d’un enfant, c’est là que se joue l’urgence. On les décrit un par un, avec leurs antidotes, dans [l’article sur les disputes qui reviennent tout le temps](/blog/on-se-dispute-tout-le-temps).',
     },
     { type: 'h2', text: 'Trois choses à ne pas faire ce soir' },
     {
@@ -103,7 +103,7 @@ export const monCoupleVaMal: BlogPost = {
     {
       type: 'p',
       text:
-        'Deux limites, à dire honnêtement. Un seul des deux peut relancer la danse ; un seul ne peut pas la porter pour toujours. Si, après des semaines d’efforts visibles, l’autre ne fait aucun pas, cette absence de pas est une information à entendre, pas un défaut de ta méthode. Et si l’autre refuse toute conversation depuis longtemps tout en gardant le contrôle sur tes sorties, ton argent ou tes relations, ce n’est plus un problème de couple qui bat de l’aile : lis la page sur la relation toxique, elle est faite pour ça.',
+        'Deux limites, à dire honnêtement. Un seul des deux peut relancer la danse ; un seul ne peut pas la porter pour toujours. Si, après des semaines d’efforts visibles, l’autre ne fait aucun pas, cette absence de pas est une information à entendre, pas un défaut de ta méthode. Et si l’autre refuse toute conversation depuis longtemps tout en gardant le contrôle sur tes sorties, ton argent ou tes relations, ce n’est plus un problème de couple qui bat de l’aile : lis [la page sur la relation toxique](/relation-toxique), elle est faite pour ça.',
     },
     { type: 'h2', text: 'Quand il faut de l’aide, et vite' },
     {

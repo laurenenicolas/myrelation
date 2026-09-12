@@ -89,7 +89,7 @@ export const monCoupleVaDurer: BlogPost = {
     {
       type: 'p',
       text:
-        'Si tu as reconnu de bons signaux, tant mieux, et ce n’est pas une raison de ne rien faire : les couples qui durent sont ceux qui entretiennent, pas ceux qui ont été bien servis au départ. Si tu as reconnu des mauvais signaux, relis la liste : chacun est un comportement, et chacun a un antidote connu. La critique se remplace par la plainte ciblée. La défensive par l’acceptation d’une part de responsabilité. Le mépris par une culture de l’appréciation, exprimée à voix haute. Le mur de silence par une pause annoncée et une reprise datée. On les détaille dans l’article sur les disputes. Et le signal du récit, celui de votre histoire, tu peux le tester ce soir.',
+        'Si tu as reconnu de bons signaux, tant mieux, et ce n’est pas une raison de ne rien faire : les couples qui durent sont ceux qui entretiennent, pas ceux qui ont été bien servis au départ. Si tu as reconnu des mauvais signaux, relis la liste : chacun est un comportement, et chacun a un antidote connu. La critique se remplace par la plainte ciblée. La défensive par l’acceptation d’une part de responsabilité. Le mépris par une culture de l’appréciation, exprimée à voix haute. Le mur de silence par une pause annoncée et une reprise datée. On les détaille dans [l’article sur les disputes](/blog/on-se-dispute-tout-le-temps). Et le signal du récit, celui de votre histoire, tu peux le tester ce soir.',
     },
     {
       type: 'exercise',
@@ -107,7 +107,7 @@ export const monCoupleVaDurer: BlogPost = {
     {
       type: 'p',
       text:
-        'Aucun signal, même le mépris, n’est un verdict : des couples reviennent de loin quand les deux s’y mettent. Ce qui doit alerter, c’est le cumul, et la durée : du mépris installé, aucune réparation qui aboutit depuis des mois, et l’un des deux qui a déjà commencé à partir dans sa tête. Là, la question n’est plus « est-ce qu’on va durer », c’est « est-ce qu’on va chercher de l’aide maintenant ou dans un an ». Un thérapeute de couple ou un conseiller conjugal travaille précisément sur ces signaux. Et si ce que tu ressens n’est pas de l’inquiétude mais de la peur, si tu marches sur des œufs, si tu es surveillé·e ou rabaissé·e, la question n’est plus celle de cet article : lis la page sur la relation toxique, elle est faite pour ça, et le 3919 répond gratuitement, jour et nuit.',
+        'Aucun signal, même le mépris, n’est un verdict : des couples reviennent de loin quand les deux s’y mettent. Ce qui doit alerter, c’est le cumul, et la durée : du mépris installé, aucune réparation qui aboutit depuis des mois, et l’un des deux qui a déjà commencé à partir dans sa tête. Là, la question n’est plus « est-ce qu’on va durer », c’est « est-ce qu’on va chercher de l’aide maintenant ou dans un an ». Un thérapeute de couple ou un conseiller conjugal travaille précisément sur ces signaux. Et si ce que tu ressens n’est pas de l’inquiétude mais de la peur, si tu marches sur des œufs, si tu es surveillé·e ou rabaissé·e, la question n’est plus celle de cet article : lis [la page sur la relation toxique](/relation-toxique), elle est faite pour ça, et le 3919 répond gratuitement, jour et nuit.',
     },
   ],
   faq: [
