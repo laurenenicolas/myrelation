@@ -3,6 +3,9 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { LandingHeader } from './LandingHeader';
 import { LandingEffects } from './LandingEffects';
+import { dimensionPages, getDimensionPage } from '../../content/dimensions';
+import { blogPosts } from '../../content/blog';
+import { getDimensionMeta } from '../../app/programme/data/dimensions';
 import './landing.css';
 
 /**
@@ -94,6 +97,19 @@ export const FAQ = [
     a: "C'est justement là que c'est utile. Le but n'est pas de juger ta relation, mais de te donner des angles clairs et des actions concrètes pour avancer. Tu décides ce que tu en fais, à ton rythme. Le test ne remplace pas une thérapie de couple.",
   },
 ];
+
+/** Une ligne d'accroche par dimension pour la section « Comprendre son couple ». */
+const DIM_TAGLINES: Record<string, string> = {
+  'communication': 'Dire, écouter, se sentir compris',
+  'conflits': 'Se disputer sans se blesser',
+  'attachement': 'Sécure, anxieux, évitant : et toi ?',
+  'langages-de-l-amour': "Ce qui te fait te sentir aimé·e",
+  'intimite': 'Le désir, la tendresse, le corps',
+  'confiance': "Pouvoir compter l'un sur l'autre",
+  'projet-commun': 'Où vous allez, ensemble',
+};
+
+const LATEST_POSTS = [...blogPosts].sort((a, b) => (a.published < b.published ? 1 : -1)).slice(0, 3);
 
 const RADAR_LABELS: { name: string; score: string; x: number; y: number; anchor: 'start' | 'middle' | 'end' }[] = [
   { name: 'Communication', score: '68', x: 200, y: 64, anchor: 'middle' },
@@ -386,6 +402,64 @@ export function Landing() {
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 12h14m0 0-5-5m5 5-5 5" stroke="currentColor" strokeWidth="2" strokeLinecap="round"/></svg>
               </Link>
             </div>
+          </div>
+        </section>
+
+        {/* COMPRENDRE SON COUPLE : 7 dimensions + derniers articles */}
+        <section id="comprendre" className="py-12 lg:py-16 bg-warm-dark/40">
+          <div className="max-w-6xl mx-auto px-5 sm:px-8">
+            <div className="text-center max-w-3xl mx-auto">
+              <span className="kicker reveal">Comprendre son couple</span>
+              <h2 className="mt-3 font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-balance reveal" style={{ letterSpacing: '-0.03em' }}>
+                Sept dimensions, et de quoi les comprendre.
+              </h2>
+              <p className="mt-5 text-lg text-ink-soft leading-relaxed text-pretty reveal">Chaque dimension du test a sa page : ce qu'elle recouvre, les signes que ça coince, ce que dit la recherche et comment le programme la travaille. Et sur le blog, un sujet à la fois, avec un exercice à faire ce soir.</p>
+            </div>
+
+            <ul className="mt-12 grid grid-cols-2 md:grid-cols-4 gap-3 reveal" aria-label="Les 7 dimensions du couple">
+              {dimensionPages.map((d) => {
+                const m = getDimensionMeta(d.key);
+                const vars = { background: m?.tint ?? '#fff', '--chip-deep': m?.deep ?? '#2A2A2A' } as React.CSSProperties;
+                return (
+                  <li key={d.slug}>
+                    <Link href={`/dimensions/${d.slug}`} className="dim-chip" style={vars}>
+                      <span className="dim-chip-name">{d.name}</span>
+                      <span className="dim-chip-line">{DIM_TAGLINES[d.slug]}</span>
+                    </Link>
+                  </li>
+                );
+              })}
+              <li>
+                <Link href="/dimensions" className="dim-chip dim-chip-all">
+                  Voir les 7 dimensions
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m0 0-5-5m5 5-5 5" stroke="currentColor" strokeWidth="2" strokeLinecap="round"/></svg>
+                </Link>
+              </li>
+            </ul>
+
+            <div className="mt-14 flex items-end justify-between gap-4 reveal">
+              <h3 className="font-serif text-2xl sm:text-3xl font-bold leading-tight" style={{ letterSpacing: '-0.025em' }}>Les derniers articles du blog</h3>
+              <Link href="/blog" className="inline-flex items-center gap-1.5 text-sm font-medium text-brand hover:underline whitespace-nowrap">
+                Tous les articles
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m0 0-5-5m5 5-5 5" stroke="currentColor" strokeWidth="2" strokeLinecap="round"/></svg>
+              </Link>
+            </div>
+            <ul className="mt-6 grid grid-cols-1 md:grid-cols-3 gap-4 reveal">
+              {LATEST_POSTS.map((p) => {
+                const dim = getDimensionPage(p.dimension);
+                const m = dim ? getDimensionMeta(dim.key) : undefined;
+                const vars = { '--chip-deep': m?.deep ?? '#E63E5C' } as React.CSSProperties;
+                return (
+                  <li key={p.slug}>
+                    <Link href={`/blog/${p.slug}`} className="post-card" style={vars}>
+                      <span className="post-card-dim">{dim ? dim.name : 'Le blog'}</span>
+                      <span className="post-card-title">{p.h1}</span>
+                      <span className="post-card-meta">{p.readingMinutes} min de lecture</span>
+                    </Link>
+                  </li>
+                );
+              })}
+            </ul>
           </div>
         </section>
 
