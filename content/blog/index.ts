@@ -2,11 +2,21 @@ import type { BlogPost } from './types';
 import { testDeCouple } from './test-de-couple';
 import { coupleAnxieuxEvitant } from './couple-anxieux-evitant';
 import { onSeDisputeToutLeTemps } from './on-se-dispute-tout-le-temps';
+import { exercicesTherapieDeCoupleMaison } from './exercices-therapie-de-couple-maison';
+import { baisseDeDesirCouple } from './baisse-de-desir-couple';
+import { styleDAttachement4Styles } from './style-d-attachement-4-styles';
 
 export type { BlogPost, Block } from './types';
 
 /** Tous les articles publiés. La liste /blog les trie par date. */
-export const blogPosts: BlogPost[] = [testDeCouple, coupleAnxieuxEvitant, onSeDisputeToutLeTemps];
+export const blogPosts: BlogPost[] = [
+  testDeCouple,
+  coupleAnxieuxEvitant,
+  onSeDisputeToutLeTemps,
+  exercicesTherapieDeCoupleMaison,
+  baisseDeDesirCouple,
+  styleDAttachement4Styles,
+];
 
 export function getBlogPost(slug: string): BlogPost | undefined {
   return blogPosts.find((p) => p.slug === slug);
