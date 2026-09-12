@@ -6,6 +6,7 @@ import { SiteHeader } from '../../../components/site/SiteHeader';
 import { SiteFooter } from '../../../components/site/SiteFooter';
 import { SeoFaq } from '../../../components/seo/SeoSection';
 import { dimensionPages, getDimensionPage, type DimensionPage } from '../../../content/dimensions';
+import { postsForDimension } from '../../../content/blog';
 import { getDimensionMeta } from '../../programme/data/dimensions';
 import '../../../components/site/site.css';
 
@@ -37,6 +38,7 @@ export default async function DimensionPageRoute({ params }: { params: Promise<{
   const tint = meta?.tint ?? '#FFF1F4';
   const related = d.related.map((s) => getDimensionPage(s)).filter((x): x is DimensionPage => Boolean(x));
   const dimVars = { '--dim-deep': deep, '--dim-tint': tint } as React.CSSProperties;
+  const posts = postsForDimension(d.slug);
 
   const article = {
     '@context': 'https://schema.org',
@@ -136,6 +138,15 @@ export default async function DimensionPageRoute({ params }: { params: Promise<{
           <p>
             Le test mesure cette dimension avec les six autres. Passe-le pour connaître ton score, ton niveau de départ et le premier niveau du programme qui te concerne.
           </p>
+          {posts.length > 0 ? (
+            <ul className="blog-list">
+              {posts.map((p) => (
+                <li key={p.slug}>
+                  <Link href={`/blog/${p.slug}`}>{p.h1}</Link>
+                </li>
+              ))}
+            </ul>
+          ) : null}
         </article>
 
         <div className="mt-10 flex flex-col sm:flex-row gap-3">

@@ -455,6 +455,7 @@ export function Landing() {
                 <li><Link href="/test" className="hover:text-brand">Le test de couple</Link></li>
                 <li><Link href="/programme" className="hover:text-brand">Le programme</Link></li>
                 <li><Link href="/dimensions" className="hover:text-brand">Les 7 dimensions</Link></li>
+                <li><Link href="/blog" className="hover:text-brand">Le blog</Link></li>
               </ul>
             </div>
             <div>
