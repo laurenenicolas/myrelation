@@ -7,7 +7,7 @@ export const intimite: DimensionPage = {
   shortName: 'Intimité',
   metaTitle: 'Perte de désir dans le couple : comprendre, agir',
   metaDescription:
-    'Perte de désir dans le couple, routine, envie qui ne vient plus : ce que dit la recherche (Basson, Perel, Nagoski) et comment retrouver de la proximité sans pression.',
+    'Perte de désir dans le couple, routine, envie qui ne vient plus : ce que dit la recherche (Basson, Perel, Nagoski) et comment retrouver la proximité.',
   h1: 'Perte de désir et intimité dans le couple : comprendre, mesurer, progresser',
   lead:
     'La proximité physique et émotionnelle, le désir, et la capacité à en parler sans gêne. Une dimension où presque tout le monde se trompe de diagnostic.',

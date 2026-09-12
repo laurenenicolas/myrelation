@@ -7,7 +7,7 @@ export const confiance: DimensionPage = {
   shortName: 'Confiance',
   metaTitle: 'Reconstruire la confiance dans le couple',
   metaDescription:
-    'Reconstruire la confiance dans le couple, gérer la jalousie, soutenir sans tomber à côté : de quoi est faite la confiance, ce que dit la recherche, comment elle se répare.',
+    'Reconstruire la confiance dans le couple, gérer la jalousie, soutenir sans tomber à côté : ce que dit la recherche, et comment ça se répare.',
   h1: 'Confiance et soutien dans le couple : comprendre, reconstruire, progresser',
   lead:
     'Le sentiment de pouvoir compter sur l’autre, sans doute permanent ni surveillance. Et la manière dont vous faites équipe face aux coups durs.',

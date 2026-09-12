@@ -4,7 +4,7 @@ export const sauverOuPartir: BlogPost = {
   slug: 'sauver-son-couple-ou-partir',
   metaTitle: 'Sauver son couple ou partir : comment décider',
   metaDescription:
-    'Rester ou partir ? Ce que dit la recherche sur les couples malheureux qui restent, les questions qui aident à décider, et ce qu’aucun test ne tranchera à ta place.',
+    'Rester ou partir ? Ce que dit la recherche sur ceux qui restent, les questions qui aident vraiment à décider, et ce qu’aucun test ne tranchera.',
   h1: 'Sauver son couple ou partir : comment décider quand on ne sait plus',
   lead:
     'C’est la question qu’on tape la nuit, et qu’on ne pose à personne. Cet article ne te dira pas quoi faire : personne ne le peut, et ce serait malhonnête. Il te donne ce que la recherche permet de dire sur ceux qui restent et ceux qui partent, les questions qui aident vraiment à décider, et une façon de ne pas décider seul·e dans ta tête.',

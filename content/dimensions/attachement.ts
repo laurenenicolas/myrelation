@@ -7,7 +7,7 @@ export const attachement: DimensionPage = {
   shortName: 'Attachement',
   metaTitle: 'Style d’attachement amoureux et couple',
   metaDescription:
-    'Style d’attachement amoureux : sécure, anxieux, évitant, désorganisé. Ce que ton style change dans ton couple, ce que dit la recherche, comment la sécurité se gagne.',
+    'Style d’attachement amoureux : sécure, anxieux, évitant, désorganisé. Ce que ton style change dans ton couple, et comment la sécurité se gagne.',
   h1: 'Le style d’attachement amoureux dans le couple : comprendre, mesurer, progresser',
   lead:
     'Comment tu réagis quand le lien semble incertain : ton style d’attachement, ton alarme, et la sécurité qui se construit, geste par geste, avec ton ou ta partenaire.',

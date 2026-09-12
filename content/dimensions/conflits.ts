@@ -7,7 +7,7 @@ export const conflits: DimensionPage = {
   shortName: 'Conflits',
   metaTitle: 'Conflit couple : que faire, comment réparer',
   metaDescription:
-    'Conflit dans le couple, que faire ? Ce que dit la recherche, comment arrêter une dispute qui dégénère, réparer après, et apprivoiser les désaccords qui reviennent.',
+    'Conflit dans le couple, que faire ? Comment arrêter une dispute qui dégénère, réparer après, et apprivoiser les désaccords qui reviennent.',
   h1: 'Les conflits dans le couple : que faire, comment réparer, progresser',
   lead:
     'Ce qui se passe pendant une dispute, et surtout après. Les couples qui durent ne se disputent pas moins que les autres : ils traversent et réparent mieux.',
