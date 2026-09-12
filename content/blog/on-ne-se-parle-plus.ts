@@ -4,7 +4,7 @@ export const onNeSeParlePlus: BlogPost = {
   slug: 'on-ne-se-parle-plus-dans-le-couple',
   metaTitle: 'On ne se parle plus : rétablir la communication',
   metaDescription:
-    'Pourquoi un couple arrête de se parler sans arrêter de s’aimer, ce que le silence protège, et comment rétablir la communication quand chacun a renoncé : par les petites conversations.',
+    'Pourquoi un couple arrête de se parler sans cesser de s’aimer, et comment rétablir la communication quand chacun a renoncé.',
   h1: 'On ne se parle plus : rétablir la communication quand chacun a renoncé',
   lead:
     '« On ne se parle plus » veut rarement dire qu’on n’a plus rien à se dire. Ça veut dire que dire les choses a coûté trop cher, trop de fois, et que chacun a appris à se taire pour se protéger. Ce silence se défait, mais pas par une grande conversation : par des petites, dans un ordre précis.',

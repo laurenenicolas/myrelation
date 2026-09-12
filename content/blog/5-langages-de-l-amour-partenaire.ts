@@ -2,9 +2,9 @@ import type { BlogPost } from './types';
 
 export const cinqLangagesPartenaire: BlogPost = {
   slug: 'langage-de-l-amour-de-son-partenaire',
-  metaTitle: 'Les 5 langages de l’amour : celui de ton partenaire',
+  metaTitle: 'Le langage de l’amour de ton partenaire',
   metaDescription:
-    'Les 5 langages de l’amour, ce que la recherche en dit vraiment, et trois façons de repérer celui de ton partenaire sans lui demander : ce qu’il donne, ce qui le remplit, ce qu’il réclame.',
+    'Les 5 langages de l’amour, ce que la recherche en dit vraiment, et trois façons de repérer celui de ton partenaire sans lui demander.',
   h1: 'Les 5 langages de l’amour : comment savoir celui de ton partenaire sans lui demander',
   lead:
     'Deux personnes peuvent s’aimer sincèrement et se sentir seules chacune de leur côté, parce que l’amour circule sur un canal que l’autre ne lit pas. Voici les cinq langages, ce que la recherche valide et corrige, et trois postes d’observation pour repérer celui de ton partenaire, sans questionnaire et sans lui demander.',

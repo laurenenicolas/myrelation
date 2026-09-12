@@ -2,9 +2,9 @@ import type { BlogPost } from './types';
 
 export const therapieDeCouplePrix: BlogPost = {
   slug: 'therapie-de-couple-prix-duree',
-  metaTitle: 'Thérapie de couple : prix, durée, et avant d’y aller',
+  metaTitle: 'Thérapie de couple : prix, durée, alternatives',
   metaDescription:
-    'Combien coûte une thérapie de couple, combien de temps ça dure, comment choisir un thérapeute, quand y aller, et ce qu’on peut déjà faire avant, ou en attendant.',
+    'Combien coûte une thérapie de couple, combien de temps ça dure, comment choisir un thérapeute, et ce qu’on peut déjà faire avant, ou en attendant.',
   h1: 'Thérapie de couple : prix, durée, et ce qu’on peut faire avant d’y aller',
   lead:
     'Une thérapie de couple coûte cher, prend du temps, et beaucoup de couples n’y vont pas pour ces raisons-là, ou parce que pousser la porte est déjà une épreuve. Voici ce qu’il faut savoir sur le prix, la durée, le choix du thérapeute, les signaux qui disent qu’il est temps, et ce qu’on peut déjà faire avant, ou en attendant.',

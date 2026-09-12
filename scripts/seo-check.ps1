@@ -44,22 +44,22 @@ function Get-Raw($url) {
 
 function Flag($ok, $label) { if ($ok) { "OK  $label" } else { "!!  $label" } }
 
-Write-Host "`n=== Audit SEO $Base — $(Get-Date -Format 'yyyy-MM-dd HH:mm') ===`n"
+Write-Output"`n=== Audit SEO $Base — $(Get-Date -Format 'yyyy-MM-dd HH:mm') ===`n"
 
 # --- Redirections de base (apex uniquement en prod) ---
 if ($Base -match '://www\.') {
   $apex = Get-Raw ($Base -replace '://www\.', '://')
-  Write-Host (Flag ($apex.code -eq 308) "apex → www : $($apex.code) $($apex.location)  (attendu 308)")
+  Write-Output(Flag ($apex.code -eq 308) "apex → www : $($apex.code) $($apex.location)  (attendu 308)")
 }
 $legacy = Get-Raw "$Base/landing.html"
-Write-Host (Flag ($legacy.code -eq 308 -and $legacy.location -eq '/') "/landing.html → / : $($legacy.code) $($legacy.location)  (attendu 308)")
+Write-Output(Flag ($legacy.code -eq 308 -and $legacy.location -eq '/') "/landing.html → / : $($legacy.code) $($legacy.location)  (attendu 308)")
 
 # --- robots.txt / sitemap.xml ---
 $robots = Get-Raw "$Base/robots.txt"
-Write-Host (Flag ($robots.code -eq 200 -and $robots.body -match 'Sitemap:') "robots.txt : $($robots.code), référence le sitemap")
+Write-Output(Flag ($robots.code -eq 200 -and $robots.body -match 'Sitemap:') "robots.txt : $($robots.code), référence le sitemap")
 $sitemap = Get-Raw "$Base/sitemap.xml"
 $locs = [regex]::Matches($sitemap.body, '<loc>(.*?)</loc>') | ForEach-Object { $_.Groups[1].Value }
-Write-Host (Flag ($sitemap.code -eq 200 -and $locs.Count -gt 0) "sitemap.xml : $($sitemap.code), $($locs.Count) URLs")
+Write-Output(Flag ($sitemap.code -eq 200 -and $locs.Count -gt 0) "sitemap.xml : $($sitemap.code), $($locs.Count) URLs")
 
 # --- Pages ---
 $titles = @{}
@@ -81,30 +81,30 @@ foreach ($p in $Pages) {
   $extFonts = ($h -match 'fonts\.googleapis\.com')
   $titles[$title] = ($titles[$title] + 1)
 
-  Write-Host "`n$p  [$($r.code)$(if ($r.location) { " → $($r.location)" })]"
+  Write-Output"`n$p  [$($r.code)$(if ($r.location) { " → $($r.location)" })]"
   if ($r.code -ne 200) { continue }
-  Write-Host (Flag ($title.Length -gt 0 -and $title.Length -le 60) "title ($($title.Length)) : $title")
-  Write-Host (Flag ($desc.Length -gt 0 -and $desc.Length -le 155) "description ($($desc.Length))")
+  Write-Output(Flag ($title.Length -gt 0 -and $title.Length -le 60) "title ($($title.Length)) : $title")
+  Write-Output(Flag ($desc.Length -gt 0 -and $desc.Length -le 155) "description ($($desc.Length))")
   $expectedCanon = if ($p -eq '/') { $Canonical } else { "$Canonical$p" }
-  Write-Host (Flag ($canon.TrimEnd('/') -eq $expectedCanon) "canonical : $canon")
-  Write-Host (Flag ($h1 -eq 1) "h1 : $h1")
-  Write-Host (Flag ($words -ge 300) "mots servis : $words")
-  Write-Host (Flag ($ld -contains 'Organization') "JSON-LD : $($ld -join ', ')")
-  Write-Host (Flag ($noAlt -eq 0) "images : $($imgs.Count), sans alt : $noAlt")
-  Write-Host (Flag ($extScripts.Count -eq 0 -and -not $extFonts) "externes : scripts=$($extScripts.Count) googleFonts=$extFonts")
-  if ($robotsMeta) { Write-Host "    robots meta : $robotsMeta" }
+  Write-Output(Flag ($canon.TrimEnd('/') -eq $expectedCanon) "canonical : $canon")
+  Write-Output(Flag ($h1 -eq 1) "h1 : $h1")
+  Write-Output(Flag ($words -ge 300) "mots servis : $words")
+  Write-Output(Flag ($ld -contains 'Organization') "JSON-LD : $($ld -join ', ')")
+  Write-Output(Flag ($noAlt -eq 0) "images : $($imgs.Count), sans alt : $noAlt")
+  Write-Output(Flag ($extScripts.Count -eq 0 -and -not $extFonts) "externes : scripts=$($extScripts.Count) googleFonts=$extFonts")
+  if ($robotsMeta) { Write-Output"    robots meta : $robotsMeta" }
   if ($locs -and ($p -ne '/mentions-legales') -and ($p -ne '/politique-confidentialite')) {
     $inMap = $locs -contains "$Canonical$p" -or ($p -eq '/' -and ($locs -contains "$Canonical/" -or $locs -contains $Canonical))
-    Write-Host (Flag $inMap "présent dans le sitemap")
+    Write-Output(Flag $inMap "présent dans le sitemap")
   }
 }
 
 # --- Doublons de title ---
 $dups = $titles.GetEnumerator() | Where-Object { $_.Value -gt 1 }
-Write-Host ""
-Write-Host (Flag (-not $dups) "titles uniques$(if ($dups) { ' — doublons : ' + (($dups | ForEach-Object { $_.Key }) -join ' | ') })")
+Write-Output""
+Write-Output(Flag (-not $dups) "titles uniques$(if ($dups) { ' — doublons : ' + (($dups | ForEach-Object { $_.Key }) -join ' | ') })")
 
 # --- 404 ---
 $nf = Get-Raw "$Base/page-qui-nexiste-pas-$(Get-Random)"
-Write-Host (Flag ($nf.code -eq 404 -and $nf.body -match 'introuvable') "404 personnalisée en français : $($nf.code)")
-Write-Host ""
+Write-Output(Flag ($nf.code -eq 404 -and $nf.body -match 'introuvable') "404 personnalisée en français : $($nf.code)")
+Write-Output""
