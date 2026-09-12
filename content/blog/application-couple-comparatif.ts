@@ -4,7 +4,7 @@ export const applicationCoupleComparatif: BlogPost = {
   slug: 'application-couple-comparatif',
   metaTitle: 'Application couple : le comparatif honnête',
   metaDescription:
-    'Zenlove, Paired, Lasting, Gottman, MyLoveLab : ce que chaque application de couple fait bien, pour qui, et ce qu’aucune ne fera à votre place. Un comparatif sans tableau truqué.',
+    'Zenlove, Paired, Lasting, Gottman, MyLoveLab : ce que chaque application de couple fait bien, pour qui, et ce qu’aucune ne fera à votre place.',
   h1: 'Application couple : comparatif honnête des applis françaises et étrangères',
   lead:
     'Il existe une dizaine d’applications sérieuses pour prendre soin de son couple, et elles ne font pas la même chose. Voici ce que les principales proposent, d’après leurs propres sites, ce que chacune fait bien, pour qui, et ce qu’aucune application, la nôtre comprise, ne fera à votre place.',

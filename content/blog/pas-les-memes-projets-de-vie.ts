@@ -4,7 +4,7 @@ export const pasLesMemesProjetsDeVie: BlogPost = {
   slug: 'pas-les-memes-projets-de-vie',
   metaTitle: 'Pas les mêmes projets de vie : comment en parler',
   metaDescription:
-    'Enfant, ville, carrière, engagement : quand vous ne voulez pas la même chose, comment en parler sans que ça finisse en rupture, et reconnaître une vraie divergence.',
+    'Enfant, ville, carrière : quand vous ne voulez pas la même chose, comment en parler sans que ça finisse en rupture, et reconnaître une vraie divergence.',
   h1: 'Pas les mêmes projets de vie : comment en parler sans que ça finisse en rupture',
   lead:
     'L’un veut un enfant, l’autre pas encore. L’une veut partir, l’autre s’ancrer. Ce genre d’écart fait peur, alors on le laisse en silence en espérant qu’il se règle tout seul. Il ne se règle jamais tout seul. Voici comment l’ouvrir, le découper, lui donner du temps sans le laisser pourrir, et reconnaître le moment où c’est une vraie divergence.',

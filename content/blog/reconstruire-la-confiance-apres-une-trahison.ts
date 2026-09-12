@@ -4,7 +4,7 @@ export const reconstruireLaConfiance: BlogPost = {
   slug: 'reconstruire-la-confiance-apres-une-trahison',
   metaTitle: 'Reconstruire la confiance après une trahison',
   metaDescription:
-    'Après une trahison, la confiance ne s’entame pas, elle se brise. Les étapes qui marchent : traverser les vagues, expier, se réaccorder, se rattacher, et une victoire redéfinie.',
+    'Après une trahison, la confiance ne s’entame pas, elle se brise. Les étapes qui marchent : traverser les vagues, expier, se réaccorder, se rattacher.',
   h1: 'Reconstruire la confiance après une trahison : les étapes qui marchent',
   lead:
     'Une trahison majeure ne se reconnaît pas à un catalogue, elle se reconnaît à son effet : le sol se dérobe, l’histoire du couple se réécrit d’un coup, et la confiance ne s’entame pas, elle se brise. Il existe un chemin, plus long que la simple réparation, et il ne mène pas forcément là où on croit. Voici ses étapes, et ce qui compte vraiment au bout.',
