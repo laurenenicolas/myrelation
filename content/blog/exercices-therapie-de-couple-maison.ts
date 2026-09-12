@@ -4,7 +4,7 @@ export const exercicesTherapieDeCoupleMaison: BlogPost = {
   slug: 'exercices-therapie-de-couple-maison',
   metaTitle: '7 exercices de thérapie de couple à la maison',
   metaDescription:
-    'Sept exercices de couple issus de la recherche, à faire chez soi, en dix minutes : écouter, reformuler, faire une pause, débriefer une dispute, entretenir le lien.',
+    'Sept exercices de couple issus de la recherche, à faire chez soi : écouter, reformuler, faire une pause, débriefer une dispute, entretenir le lien.',
   h1: 'Exercices de thérapie de couple à faire à la maison : 7 exercices issus de la recherche',
   lead:
     'On n’a pas toujours les moyens, le temps ou l’envie d’aller voir un thérapeute. Bonne nouvelle : une bonne partie de ce qui se travaille en séance repose sur des gestes précis, observables et apprenables. En voici sept, tirés de la recherche, chacun faisable ce soir en moins de dix minutes.',

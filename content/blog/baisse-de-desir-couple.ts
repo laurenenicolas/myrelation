@@ -2,9 +2,9 @@ import type { BlogPost } from './types';
 
 export const baisseDeDesirCouple: BlogPost = {
   slug: 'baisse-de-desir-couple',
-  metaTitle: 'Baisse de désir dans le couple : ce que Perel a compris',
+  metaTitle: 'Baisse de désir : ce que Perel a compris',
   metaDescription:
-    'Pourquoi le désir s’endort dans les couples qui s’aiment, ce qu’Esther Perel, Basson et Nagoski ont compris, et ce qui le ravive vraiment, sans pression ni compteur.',
+    'Pourquoi le désir s’endort dans les couples qui s’aiment, ce que Perel, Basson et Nagoski ont compris, et ce qui le ravive vraiment, sans pression.',
   h1: 'Baisse de désir dans le couple : ce qu’Esther Perel a compris avant tout le monde',
   lead:
     'Le désir qui baisse dans un couple qui s’aime n’est presque jamais une panne d’amour. C’est le résultat d’un paradoxe que la vie à deux réussie fabrique toute seule, et de quelques freins qu’on ne voit pas. Voici ce que la recherche en dit, et ce qui le ravive vraiment.',

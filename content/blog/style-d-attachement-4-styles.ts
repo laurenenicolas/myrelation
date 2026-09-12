@@ -4,7 +4,7 @@ export const styleDAttachement4Styles: BlogPost = {
   slug: 'style-d-attachement-les-4-styles',
   metaTitle: 'Style d’attachement : les 4 styles en couple',
   metaDescription:
-    'Sécure, anxieux, évitant, désorganisé : d’où viennent les 4 styles d’attachement, comment reconnaître le tien, ce qu’il change en couple, et pourquoi il n’est pas un verdict.',
+    'Sécure, anxieux, évitant, désorganisé : d’où viennent les 4 styles, comment reconnaître le tien, ce qu’il change en couple, et pourquoi ce n’est pas une case.',
   h1: 'Quel est ton style d’attachement ? Les 4 styles et ce qu’ils changent en couple',
   lead:
     'Ton style d’attachement, c’est la manière dont ton système réagit quand le lien semble incertain : un message sans réponse, un ton plus sec, un besoin d’air après un moment proche. Voici d’où viennent les quatre styles, comment reconnaître le tien, ce qu’il change dans ton couple, et pourquoi ce n’est pas une case.',
