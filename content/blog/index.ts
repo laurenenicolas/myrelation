@@ -8,6 +8,9 @@ import { styleDAttachement4Styles } from './style-d-attachement-4-styles';
 import { cinqLangagesPartenaire } from './5-langages-de-l-amour-partenaire';
 import { therapieDeCouplePrix } from './therapie-de-couple-prix';
 import { onNeSeParlePlus } from './on-ne-se-parle-plus';
+import { reconstruireLaConfiance } from './reconstruire-la-confiance-apres-une-trahison';
+import { pasLesMemesProjetsDeVie } from './pas-les-memes-projets-de-vie';
+import { applicationCoupleComparatif } from './application-couple-comparatif';
 
 export type { BlogPost, Block } from './types';
 
@@ -22,6 +25,9 @@ export const blogPosts: BlogPost[] = [
   cinqLangagesPartenaire,
   therapieDeCouplePrix,
   onNeSeParlePlus,
+  reconstruireLaConfiance,
+  pasLesMemesProjetsDeVie,
+  applicationCoupleComparatif,
 ];
 
 export function getBlogPost(slug: string): BlogPost | undefined {
