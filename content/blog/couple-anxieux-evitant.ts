@@ -4,7 +4,7 @@ export const coupleAnxieuxEvitant: BlogPost = {
   slug: 'couple-anxieux-evitant',
   metaTitle: 'Couple anxieux et évitant : pourquoi ça s’épuise',
   metaDescription:
-    'Attachement anxieux et évitant en couple : pourquoi ça s’attire, pourquoi ça s’épuise, le cycle poursuite-retrait, et ce qui marche vraiment pour en sortir à deux.',
+    'Attachement anxieux et évitant en couple : pourquoi ça s’attire, pourquoi ça s’épuise, le cycle poursuite-retrait, et ce qui marche pour en sortir.',
   h1: 'Attachement anxieux et évitant en couple : pourquoi ça s’attire, et pourquoi ça s’épuise',
   lead:
     'L’un relance, l’autre s’éloigne, et plus l’un relance, plus l’autre s’éloigne. Ce n’est pas une question de sentiments, c’est une machine à deux. Voici comment elle fonctionne, pourquoi elle est si fréquente, et ce qui permet d’en sortir sans que personne ne devienne quelqu’un d’autre.',

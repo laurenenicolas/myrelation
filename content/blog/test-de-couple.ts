@@ -4,7 +4,7 @@ export const testDeCouple: BlogPost = {
   slug: 'test-de-couple-a-quoi-ca-sert',
   metaTitle: 'Test de couple : à quoi ça sert vraiment',
   metaDescription:
-    'À quoi sert un test de couple, comment reconnaître un test sérieux d’un quiz de magazine, ce qu’il peut mesurer et ce qu’il ne peut pas, et quoi faire des résultats.',
+    'À quoi sert un test de couple, comment reconnaître un test sérieux d’un quiz, ce qu’il peut mesurer et ce qu’il ne peut pas, et quoi faire des résultats.',
   h1: 'Test de couple : à quoi ça sert vraiment, et lesquels sont sérieux',
   lead:
     'Un test de couple sert à mettre des mots, et parfois des chiffres, sur ce que tu sens confusément. Il ne dit pas si votre couple va durer, et ceux qui le prétendent ne sont pas sérieux. Voici ce qu’un bon test peut te donner, comment le reconnaître, et quoi faire du résultat.',

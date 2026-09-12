@@ -4,7 +4,7 @@ export const onSeDisputeToutLeTemps: BlogPost = {
   slug: 'on-se-dispute-tout-le-temps',
   metaTitle: 'On se dispute tout le temps : les 4 cavaliers',
   metaDescription:
-    'Se disputer souvent n’est pas ce qui abîme un couple. Les 4 cavaliers de Gottman, ce qui prédit vraiment une rupture, et les antidotes à appliquer dans la minute.',
+    'Se disputer souvent n’abîme pas un couple. Les 4 cavaliers de Gottman, ce qui prédit vraiment une rupture, et les antidotes à appliquer dans la minute.',
   h1: 'On se dispute tout le temps : les 4 cavaliers de Gottman expliqués simplement',
   lead:
     'Les couples qui durent ne se disputent pas moins que les autres. Ce qui les distingue, c’est ce qui se passe pendant la dispute, et après. John Gottman a identifié quatre comportements qui prédisent une séparation bien mieux que la fréquence des désaccords. Voici lesquels, et leurs antidotes.',

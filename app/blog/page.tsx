@@ -10,7 +10,7 @@ import '../../components/site/site.css';
 
 const TITLE = 'Le blog MyLoveLab : comprendre son couple';
 const DESCRIPTION =
-  'Des articles sur ce qui fait tenir un couple : communication, disputes, attachement, désir, confiance. Ce que dit la recherche, et un exercice à faire ce soir.';
+  'Ce qui fait tenir un couple : communication, disputes, attachement, désir, confiance. Ce que dit la recherche, et un exercice à faire ce soir.';
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
