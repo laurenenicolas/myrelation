@@ -44,6 +44,52 @@
   .prose-mll h2 { font-size: 20px; margin-top: 30px; }
 }
 
+/* Pages dimension */
+.dim-hero { border-radius: 22px; padding: 28px 26px; margin-bottom: 32px; }
+.dim-lead { margin-top: 14px; font-size: 17px; line-height: 1.55; color: #2A2A2A; }
+.dim-updated { margin-top: 12px; font-size: 12.5px; color: #5A5A5A; }
+.dim-signs { list-style: none; padding: 0; display: grid; gap: 10px; }
+.dim-signs li {
+  position: relative; padding: 12px 14px 12px 40px; background: #fff;
+  border: 1px solid rgba(42,42,42,0.08); border-radius: 14px;
+  font-size: 15.5px; line-height: 1.5;
+}
+.dim-signs li::before {
+  content: ""; position: absolute; left: 16px; top: 19px;
+  width: 10px; height: 10px; border-radius: 50%; background: var(--dim-deep, #E63E5C);
+}
+.dim-levels { list-style: none; padding: 0; display: grid; gap: 8px; }
+.dim-levels li { display: flex; gap: 12px; align-items: flex-start; font-size: 15px; line-height: 1.55; }
+.dim-levels .dim-level-n {
+  flex-shrink: 0; width: 28px; height: 28px; border-radius: 50%;
+  background: var(--dim-tint, #FFF1F4); color: var(--dim-deep, #E63E5C);
+  font-weight: 700; font-size: 13px; display: inline-flex; align-items: center; justify-content: center;
+  margin-top: 1px;
+}
+.dim-exercise {
+  margin: 28px 0; padding: 22px 24px; background: #fff;
+  border-radius: 18px; border-left: 4px solid #E63E5C; border-top: 1px solid rgba(42,42,42,0.06);
+  border-right: 1px solid rgba(42,42,42,0.06); border-bottom: 1px solid rgba(42,42,42,0.06);
+}
+.dim-exercise h3 { font-size: 19px; margin: 8px 0 8px; letter-spacing: -0.015em; }
+.dim-exercise p { font-size: 15.5px; margin-bottom: 10px; }
+.dim-exercise ol { padding-left: 20px; }
+.dim-exercise ol li { font-size: 15.5px; line-height: 1.55; margin-bottom: 6px; }
+.dim-exercise-note { font-size: 13.5px !important; color: #5A5A5A !important; font-style: italic; margin-top: 8px; }
+.dim-card {
+  display: flex; flex-direction: column; gap: 6px; height: 100%;
+  padding: 18px 18px; border-radius: 16px; background: #fff;
+  border: 1px solid rgba(42,42,42,0.08); text-decoration: none; color: #2A2A2A;
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.dim-card:hover { transform: translateY(-2px); box-shadow: 0 14px 30px -20px rgba(42,42,42,0.3); }
+.dim-card-name { font-weight: 700; font-size: 16px; letter-spacing: -0.01em; }
+.dim-card-lead { font-size: 13.5px; line-height: 1.5; color: #5A5A5A; }
+@media (max-width: 640px) {
+  .dim-hero { padding: 20px 18px; }
+  .dim-lead { font-size: 15.5px; }
+}
+
 /* Pages légales */
 .legal-content h2 {
   font-size: 22px;

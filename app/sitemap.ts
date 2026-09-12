@@ -1,5 +1,6 @@
 import type { MetadataRoute } from 'next';
 import { profiles } from './test/lib/quiz-data';
+import { dimensionPages } from '../content/dimensions';
 
 const base = 'https://www.mylovelab.fr';
 
@@ -22,6 +23,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/contact`, lastModified: now, changeFrequency: 'yearly', priority: 0.3 },
   ];
 
+  // Les 7 pages dimension (pages piliers) + leur hub.
+  const dimensions: MetadataRoute.Sitemap = [
+    { url: `${base}/dimensions`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
+    ...dimensionPages.map((d) => ({
+      url: `${base}/dimensions/${d.slug}`,
+      lastModified: new Date(d.updated),
+      changeFrequency: 'monthly' as const,
+      priority: 0.8,
+    })),
+  ];
+
   // Les 24 portraits relationnels : pages statiques rendues côté serveur.
   const portraits: MetadataRoute.Sitemap = profiles.map((p) => ({
     url: `${base}/test/portrait/${p.id}`,
@@ -30,5 +42,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }));
 
-  return [...statics, ...portraits];
+  return [...statics, ...dimensions, ...portraits];
 }

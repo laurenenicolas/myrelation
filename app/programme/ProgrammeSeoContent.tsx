@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { dimensionsMeta } from './data/dimensions';
 import type { DimensionKey } from './lib/types';
+import { dimensionSlugForKey } from '../../content/dimensions';
 import {
   SeoSection,
   SeoH1,
@@ -79,10 +80,19 @@ export function ProgrammeSeoContent() {
         <SeoP>
           Les mêmes dimensions que celles mesurées par le test, travaillées avec les outils de la recherche en psychologie du couple : la méthode Gottman pour la communication et les conflits, la thérapie centrée sur les émotions de Sue Johnson pour l&apos;attachement, les 5 langages de l&apos;amour de Gary Chapman, les travaux d&apos;Esther Perel sur le désir, le coping dyadique de Bodenmann pour le soutien.
         </SeoP>
-        <SeoList items={dimensionsMeta.map((d) => ({ title: d.label, text: DIMENSION_TEXT[d.key] }))} />
+        <SeoList
+          items={dimensionsMeta.map((d) => {
+            const slug = dimensionSlugForKey(d.key);
+            return { title: d.label, text: DIMENSION_TEXT[d.key], href: slug ? `/dimensions/${slug}` : undefined };
+          })}
+        />
         <p className="text-[15px]">
+          <Link href="/dimensions" className="text-[#E63E5C] font-medium hover:underline">
+            Voir les 7 dimensions en détail
+          </Link>
+          {' · '}
           <Link href="/methode" className="text-[#E63E5C] font-medium hover:underline">
-            Lire la méthode complète et les références
+            Lire la méthode et les références
           </Link>
         </p>
       </div>

@@ -47,12 +47,20 @@ export function SeoP({ children }: { children: React.ReactNode }) {
   return <p className="text-[16px] leading-relaxed text-[#5A5A5A]">{children}</p>;
 }
 
-export function SeoList({ items }: { items: { title: string; text: string }[] }) {
+export function SeoList({ items }: { items: { title: string; text: string; href?: string }[] }) {
   return (
     <ul className="grid sm:grid-cols-2 gap-3">
       {items.map((it) => (
         <li key={it.title} className="bg-white rounded-2xl p-5 border border-black/5">
-          <p className="font-semibold text-[15px]">{it.title}</p>
+          <p className="font-semibold text-[15px]">
+            {it.href ? (
+              <Link href={it.href} className="hover:text-[#E63E5C] underline underline-offset-4 decoration-black/15">
+                {it.title}
+              </Link>
+            ) : (
+              it.title
+            )}
+          </p>
           <p className="mt-1 text-[14px] leading-relaxed text-[#5A5A5A]">{it.text}</p>
         </li>
       ))}

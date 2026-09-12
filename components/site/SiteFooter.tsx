@@ -9,6 +9,7 @@ export function SiteFooter() {
         <div className="flex flex-wrap gap-5">
           <Link href="/test" className="hover:text-brand">Le test</Link>
           <Link href="/programme" className="hover:text-brand">Le programme</Link>
+          <Link href="/dimensions" className="hover:text-brand">Les 7 dimensions</Link>
           <Link href="/methode" className="hover:text-brand">La méthode</Link>
           <Link href="/a-propos" className="hover:text-brand">À propos</Link>
           <Link href="/mentions-legales" className="hover:text-brand">Mentions légales</Link>

@@ -77,6 +77,11 @@ export function TestSeoContent() {
           Chaque dimension reçoit un score sur 100 et un niveau de départ. C&apos;est ce qui permet ensuite au programme de te proposer des sessions adaptées à ta situation, pas un parcours générique.
         </SeoP>
         <SeoList items={DIMENSIONS.map((d) => ({ title: dimensionFullLabels[d.id], text: d.text }))} />
+        <p className="text-[15px]">
+          <Link href="/dimensions" className="text-[#E63E5C] font-medium hover:underline">
+            Comprendre chaque dimension en détail
+          </Link>
+        </p>
       </div>
 
       <div className="space-y-5">

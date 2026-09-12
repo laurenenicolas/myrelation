@@ -18,7 +18,7 @@ param(
   [string]$Base = 'https://www.mylovelab.fr',
   # Hôte canonique attendu dans les balises canonical et le sitemap (toujours la prod).
   [string]$Canonical = 'https://www.mylovelab.fr',
-  [string[]]$Pages = @('/', '/test', '/programme', '/methode', '/a-propos', '/contact', '/mentions-legales', '/politique-confidentialite', '/test/portrait/secure_builder')
+  [string[]]$Pages = @('/', '/test', '/programme', '/methode', '/a-propos', '/dimensions', '/dimensions/communication', '/dimensions/conflits', '/dimensions/attachement', '/dimensions/langages-de-l-amour', '/dimensions/intimite', '/dimensions/confiance', '/dimensions/projet-commun', '/contact', '/mentions-legales', '/politique-confidentialite', '/test/portrait/secure_builder')
 )
 
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
@@ -74,7 +74,7 @@ foreach ($p in $Pages) {
   $canon = [regex]::Match($head, 'rel="canonical" href="([^"]*)"').Groups[1].Value
   $robotsMeta = [regex]::Match($head, 'name="robots" content="([^"]*)"').Groups[1].Value
   $h1 = ([regex]::Matches($h, '<h1[\s>]')).Count
-  $ld = [regex]::Matches($h, '"@type":"(\w+)"') | ForEach-Object { $_.Groups[1].Value } | Where-Object { $_ -in 'Organization', 'WebSite', 'FAQPage', 'Article', 'BreadcrumbList', 'Product', 'WebApplication', 'AboutPage', 'WebPage' } | Sort-Object -Unique
+  $ld = [regex]::Matches($h, '"@type":"(\w+)"') | ForEach-Object { $_.Groups[1].Value } | Where-Object { $_ -in 'Organization', 'WebSite', 'FAQPage', 'Article', 'BreadcrumbList', 'Product', 'WebApplication', 'AboutPage', 'WebPage', 'CollectionPage' } | Sort-Object -Unique
   $imgs = [regex]::Matches($h, '<img[^>]*>') | ForEach-Object { $_.Value }
   $noAlt = ($imgs | Where-Object { $_ -notmatch '\salt=' }).Count
   $extScripts = [regex]::Matches($h, '<script[^>]*src="(https?://[^"]+)"') | ForEach-Object { $_.Groups[1].Value } | Where-Object { $_ -notmatch [regex]::Escape($Base) }
