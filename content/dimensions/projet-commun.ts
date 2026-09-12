@@ -5,9 +5,9 @@ export const projetCommun: DimensionPage = {
   key: 'projet_commun',
   name: 'Projet commun',
   shortName: 'Projet',
-  metaTitle: 'Projet de couple : comprendre, décider à deux, progresser',
+  metaTitle: 'Projet de couple : décider à deux, avancer',
   metaDescription:
-    'Pas les mêmes projets de vie, décisions qui bloquent, argent, charge mentale : ce qui fait le « nous » d’un couple, ce que dit la recherche, et comment décider à deux sans que l’un s’efface.',
+    'Pas les mêmes projets de vie, décisions qui bloquent, argent, charge mentale : ce qui fait le « nous », et comment décider à deux sans que l’un s’efface.',
   h1: 'Le projet commun dans le couple : comprendre, mesurer, progresser',
   lead:
     'La vision commune, les décisions prises à deux, et l’avenir que vous construisez. Une dimension qui ne commence pas par un grand projet, mais par du sens partagé dans l’ordinaire.',

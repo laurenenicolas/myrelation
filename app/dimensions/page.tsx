@@ -9,7 +9,7 @@ import '../../components/site/site.css';
 
 const TITLE = 'Les 7 dimensions du couple';
 const DESCRIPTION =
-  'Communication, conflits, attachement, langages d’amour, intimité, confiance, projet commun : les 7 dimensions que le test MyLoveLab mesure et que le programme travaille.';
+  'Communication, conflits, attachement, langages d’amour, intimité, confiance, projet commun : ce que le test mesure et ce que le programme travaille.';
 
 export const metadata: Metadata = {
   title: TITLE,

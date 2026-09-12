@@ -5,9 +5,9 @@ export const confiance: DimensionPage = {
   key: 'confiance',
   name: 'Confiance et soutien',
   shortName: 'Confiance',
-  metaTitle: 'Confiance dans le couple : comprendre, progresser',
+  metaTitle: 'Confiance dans le couple : jalousie, soutien',
   metaDescription:
-    'Jalousie, manque de confiance, soutien qui tombe à côté, confiance à reconstruire : de quoi est faite la confiance, ce que dit la recherche, et comment elle se répare.',
+    'Jalousie, soutien qui tombe à côté, confiance à reconstruire : de quoi est faite la confiance, ce que dit la recherche, et comment elle se répare.',
   h1: 'La confiance et le soutien dans le couple : comprendre, mesurer, progresser',
   lead:
     'Le sentiment de pouvoir compter sur l’autre, sans doute permanent ni surveillance. Et la manière dont vous faites équipe face aux coups durs.',

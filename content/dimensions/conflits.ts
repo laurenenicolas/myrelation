@@ -5,9 +5,9 @@ export const conflits: DimensionPage = {
   key: 'gestion_conflits',
   name: 'Gestion des conflits',
   shortName: 'Conflits',
-  metaTitle: 'Gérer les conflits dans le couple : comprendre, progresser',
+  metaTitle: 'Conflits dans le couple : gérer et réparer',
   metaDescription:
-    'On se dispute tout le temps ? Ce que la recherche dit des couples qui durent, comment arrêter une dispute qui dégénère, réparer après, et apprivoiser les désaccords qui reviennent.',
+    'On se dispute tout le temps ? Ce que dit la recherche, comment arrêter une dispute qui dégénère, réparer après, et apprivoiser les désaccords.',
   h1: 'Les conflits dans le couple : comprendre, mesurer, progresser',
   lead:
     'Ce qui se passe pendant une dispute, et surtout après. Les couples qui durent ne se disputent pas moins que les autres : ils traversent et réparent mieux.',

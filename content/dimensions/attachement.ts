@@ -5,9 +5,9 @@ export const attachement: DimensionPage = {
   key: 'attachement_securite',
   name: 'Attachement et sécurité',
   shortName: 'Attachement',
-  metaTitle: 'Style d’attachement en couple : comprendre, progresser',
+  metaTitle: 'Style d’attachement en couple : comprendre',
   metaDescription:
-    'Sécure, anxieux, évitant, désorganisé : ce que ton style d’attachement change dans ton couple, ce que dit la recherche, et comment la sécurité se gagne à deux.',
+    'Sécure, anxieux, évitant, désorganisé : ce que ton style change dans ton couple, ce que dit la recherche, et comment la sécurité se gagne.',
   h1: 'L’attachement dans le couple : comprendre, mesurer, progresser',
   lead:
     'Comment tu réagis quand le lien semble incertain : ton style d’attachement, ton alarme, et la sécurité qui se construit, geste par geste, avec ton ou ta partenaire.',

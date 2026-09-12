@@ -5,9 +5,9 @@ export const communication: DimensionPage = {
   key: 'communication',
   name: 'Communication et écoute',
   shortName: 'Communication',
-  metaTitle: 'Communication dans le couple : comprendre, progresser',
+  metaTitle: 'Communication dans le couple : mieux se parler',
   metaDescription:
-    'Pourquoi on ne se parle plus, ce que dit la recherche de Gottman sur les couples qui durent, et comment retrouver une vraie communication à deux, étape par étape.',
+    'Pourquoi on ne se parle plus, ce que dit la recherche de Gottman, et comment retrouver une vraie communication à deux, étape par étape.',
   h1: 'La communication dans le couple : comprendre, mesurer, progresser',
   lead:
     'La façon dont vous vous parlez, vous écoutez, et abordez les sujets qui fâchent. C’est la dimension que les couples citent en premier quand ça coince, et celle qui s’apprend le plus vite.',
