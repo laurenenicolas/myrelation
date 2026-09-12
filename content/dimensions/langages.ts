@@ -5,10 +5,10 @@ export const langages: DimensionPage = {
   key: 'langages_amour',
   name: 'Langages d’amour',
   shortName: 'Langages',
-  metaTitle: 'Langages de l’amour : lire, parler, progresser',
+  metaTitle: 'Test langage de l’amour : les 5 langages',
   metaDescription:
-    'Les 5 langages de l’amour, ce que la recherche en dit, comment repérer celui de ton partenaire et parler une langue qui n’est pas la tienne.',
-  h1: 'Les langages d’amour dans le couple : comprendre, mesurer, progresser',
+    'Test et explication des 5 langages de l’amour en couple : ce que la recherche en dit, comment repérer celui de ton partenaire et parler une langue qui n’est pas la tienne.',
+  h1: 'Les langages d’amour dans le couple : test, comprendre, progresser',
   lead:
     'Deux personnes peuvent s’aimer sincèrement et se sentir seules chacune de leur côté. Le plus souvent, l’amour ne manque pas : il circule sur un canal que l’autre ne lit pas.',
   intro: [

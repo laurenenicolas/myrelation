@@ -11,6 +11,9 @@ import { onNeSeParlePlus } from './on-ne-se-parle-plus';
 import { reconstruireLaConfiance } from './reconstruire-la-confiance-apres-une-trahison';
 import { pasLesMemesProjetsDeVie } from './pas-les-memes-projets-de-vie';
 import { applicationCoupleComparatif } from './application-couple-comparatif';
+import { monCoupleVaMal } from './mon-couple-va-mal-que-faire';
+import { monCoupleVaDurer } from './est-ce-que-mon-couple-va-durer';
+import { sauverOuPartir } from './sauver-son-couple-ou-partir';
 
 export type { BlogPost, Block } from './types';
 
@@ -28,6 +31,9 @@ export const blogPosts: BlogPost[] = [
   reconstruireLaConfiance,
   pasLesMemesProjetsDeVie,
   applicationCoupleComparatif,
+  monCoupleVaMal,
+  monCoupleVaDurer,
+  sauverOuPartir,
 ];
 
 export function getBlogPost(slug: string): BlogPost | undefined {
