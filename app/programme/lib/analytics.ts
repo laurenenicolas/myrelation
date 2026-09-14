@@ -1,7 +1,7 @@
-'use client';
+﻿'use client';
 
 /**
- * Événements GA4 du programme — métriques de rétention du produit.
+ * Événements GA4 du programme, métriques de rétention du produit.
  * gtag est chargé par public/cookie-consent.js (GA4 G-CE0CDHM7KM).
  * Si gtag n'est pas présent (consentement refusé, adblock, SSR), no-op.
  */

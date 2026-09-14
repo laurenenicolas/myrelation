@@ -1,4 +1,4 @@
-/* ============================================================================
+﻿/* ============================================================================
  * scoring-context.ts
  * ----------------------------------------------------------------------------
  * Module central de pondération CONTEXTUELLE du scoring.
@@ -30,7 +30,7 @@ import type { Answer, DimensionId } from './types';
 import type { RelationshipPhase } from './duration';
 
 /* ---------------------------------------------------------------------------
- * 1. DISTANCE — contexte de cohabitation
+ * 1. DISTANCE, contexte de cohabitation
  * -------------------------------------------------------------------------*/
 
 /**
@@ -125,7 +125,7 @@ const COHAB_QUESTION_MODIFIERS: Record<
     distance_monthly: 0,
     distance_rare: 0,
   },
-  // Q25 : qualité intimité physique — reste pertinente à distance,
+  // Q25 : qualité intimité physique, reste pertinente à distance,
   // mais forcément moins fréquente. Poids réduit mais non nul.
   Q25: {
     distance_frequent: 0.8,
@@ -165,7 +165,7 @@ export function getDistanceWeightFactor(
 }
 
 /* ---------------------------------------------------------------------------
- * 2. PHASE — coefficients de durée par dimension
+ * 2. PHASE, coefficients de durée par dimension
  * -------------------------------------------------------------------------*/
 
 /**

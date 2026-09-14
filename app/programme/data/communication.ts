@@ -1,9 +1,9 @@
-import type { LevelData } from '../lib/types';
+﻿import type { LevelData } from '../lib/types';
 
 const CAV = ['Critique', 'Mépris', 'Défensive', 'Repli'];
 
 /**
- * Dimension Communication et écoute — 10 niveaux.
+ * Dimension Communication et écoute, 10 niveaux.
  * Niveau 1 entièrement rédigé, niveaux 2-10 indexés (à compléter ultérieurement).
  * Contenu extrait verbatim de la maquette myrelation_webapp 5.html.
  */

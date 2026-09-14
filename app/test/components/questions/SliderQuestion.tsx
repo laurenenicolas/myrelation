@@ -1,10 +1,10 @@
-'use client';
+﻿'use client';
 import { useState } from 'react';
 import type { Question, Answer } from '../../lib/types';
 
 /**
  * v9 : poignée bien visible (rond saillant avec ombre).
- * Démarre en état non touché (—). Validation possible sur la valeur centrale.
+ * Démarre en état non touché (, ). Validation possible sur la valeur centrale.
  * Tap direct sur graduation 0-10 autorisé.
  */
 export function SliderQuestion({
@@ -43,7 +43,7 @@ export function SliderQuestion({
             touched ? 'text-[#E63E5C]' : 'text-[#C4BDB3]'
           }`}
         >
-          {touched ? value : '—'}
+          {touched ? value : '–'}
         </div>
         <div className="text-[11px] uppercase tracking-widest text-[#5A5A5A] mt-2 font-medium">
           {touched ? `sur ${max}` : 'pas encore choisi'}

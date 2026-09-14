@@ -1,4 +1,4 @@
-import type { MetadataRoute } from 'next';
+﻿import type { MetadataRoute } from 'next';
 import { profiles } from './test/lib/quiz-data';
 import { dimensionPages } from '../content/dimensions';
 import { blogPosts } from '../content/blog';
@@ -6,7 +6,7 @@ import { blogPosts } from '../content/blog';
 const base = 'https://www.mylovelab.fr';
 
 /**
- * sitemap.xml — généré par Next à /sitemap.xml.
+ * sitemap.xml, généré par Next à /sitemap.xml.
  *
  * Ne liste que les pages publiques qui existent réellement. Les pages légales
  * sont volontairement absentes (indexées quand même, aucune valeur de

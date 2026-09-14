@@ -1,4 +1,4 @@
-import { NextResponse, type NextRequest } from 'next/server';
+﻿import { NextResponse, type NextRequest } from 'next/server';
 
 /**
  * POST /api/access
@@ -11,7 +11,7 @@ import { NextResponse, type NextRequest } from 'next/server';
  *
  * Le mot de passe N'EST JAMAIS exposé côté client : la comparaison se
  * fait uniquement côté serveur, et la réponse JSON ne dit que "ok" ou
- * "invalid" — pas plus.
+ * "invalid", pas plus.
  *
  * ============================================================
  * 🔑 POUR CHANGER LE MOT DE PASSE
@@ -33,7 +33,7 @@ import { NextResponse, type NextRequest } from 'next/server';
 /**
  * Mot de passe de secours, utilisé si la variable d'environnement
  * ACCESS_CODE n'est pas configurée sur Vercel. Pour la phase de test
- * fermée. Pas une vraie protection — quiconque lit le repo le voit.
+ * fermée. Pas une vraie protection, quiconque lit le repo le voit.
  *
  * Pour le changer : édite cette ligne, commit, push.
  */
@@ -90,7 +90,7 @@ export async function POST(req: NextRequest) {
 }
 
 /**
- * GET /api/access — health check léger. Ne révèle jamais le code lui-même.
+ * GET /api/access, health check léger. Ne révèle jamais le code lui-même.
  */
 export async function GET() {
   return NextResponse.json({ configured: true, gateActive: false });

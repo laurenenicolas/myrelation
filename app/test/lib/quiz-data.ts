@@ -1,4 +1,4 @@
-import quizJson from '../data/quiz.json';
+﻿import quizJson from '../data/quiz.json';
 import profilesJson from '../data/profiles.json';
 import type {
   AdaptiveBranch,
@@ -79,7 +79,7 @@ export const dimensionFullLabels: Record<DimensionId, string> = {
   soutien_coregulation: 'Soutien + équipe',
 };
 
-// Couleur principale par dimension (pastel) — identité visuelle (dots, accents, jauges)
+// Couleur principale par dimension (pastel), identité visuelle (dots, accents, jauges)
 export const dimensionColors: Record<DimensionId, string> = {
   communication: '#B5D4DD',
   affection_appreciation: '#F5C2A0',
@@ -93,7 +93,7 @@ export const dimensionColors: Record<DimensionId, string> = {
 // Alias pour rétro-compat
 export const dimensionColorsPrimary = dimensionColors;
 
-// Couleurs deep par dimension — utilisées UNIQUEMENT pour le texte (contraste)
+// Couleurs deep par dimension, utilisées UNIQUEMENT pour le texte (contraste)
 export const dimensionColorsDeep: Record<DimensionId, string> = {
   communication: '#5A8B97',
   affection_appreciation: '#B87555',

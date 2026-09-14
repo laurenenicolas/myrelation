@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 import { useMemo } from 'react';
 import { useRouter } from 'next/navigation';
 import { useProgrammeStore } from '../../lib/store';
@@ -264,7 +264,7 @@ export function AccueilView() {
             </div>
           </div>
 
-          {/* 7 dimensions avec vrais scores — cliquer lance directement
+          {/* 7 dimensions avec vrais scores, cliquer lance directement
               la prochaine session jouable de la dimension */}
           <div className={styles.card}>
             <h3>Tes 7 dimensions</h3>

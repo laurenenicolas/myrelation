@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
 import type { Answer } from './types';
@@ -27,8 +27,7 @@ interface QuizState {
 }
 
 /**
- * v9 : la séquence de base exclut Q3 et Q4 du flow normal du quiz —
- * elles sont posées sur l'écran d'intro. Mais leurs réponses sont stockées
+ * v9 : la séquence de base exclut Q3 et Q4 du flow normal du quiz, * elles sont posées sur l'écran d'intro. Mais leurs réponses sont stockées
  * comme n'importe quelle autre réponse.
  */
 function buildBaseSequence(): string[] {

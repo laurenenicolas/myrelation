@@ -1,10 +1,10 @@
-'use client';
+﻿'use client';
 import { useState } from 'react';
 import type { Question, Answer } from '../../lib/types';
 
 /**
  * Question texte sur une seule ligne. Utilisée pour les prénoms (utilisateur, partenaire).
- * Valide la réponse à chaque frappe — le bouton Continuer du QuizScreen s'active
+ * Valide la réponse à chaque frappe, le bouton Continuer du QuizScreen s'active
  * dès qu'il y a au moins un caractère non vide.
  */
 export function TextInputQuestion({

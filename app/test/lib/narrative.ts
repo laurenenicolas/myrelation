@@ -1,8 +1,8 @@
-/* ============================================================================
+﻿/* ============================================================================
  * narrative.ts
  * ----------------------------------------------------------------------------
  * Variations narratives du portrait à partir des `toneHints` (cf.
- * portrait-tone.ts). Ce module est strictement TEXTUEL — il ne touche jamais
+ * portrait-tone.ts). Ce module est strictement TEXTUEL, il ne touche jamais
  * au calcul des scores.
  *
  * Il sert à :
@@ -12,7 +12,7 @@
  *   - approfondir la lecture de la phase de durée avec un ton adapté
  *
  * Chaque helper retourne soit une string (à afficher), soit null
- * (rien à afficher dans ce cas — la section disparaît silencieusement).
+ * (rien à afficher dans ce cas, la section disparaît silencieusement).
  * ==========================================================================*/
 
 import type { PortraitToneHintsData } from './types';
@@ -34,17 +34,17 @@ export function getIntroSubtitle(toneHints: PortraitToneHintsData | undefined): 
   }
   switch (toneHints.toneRegister) {
     case 'casual_warm':
-      return "T'es pas qu'un seul portrait, t'es un mélange unique. Voilà tes portraits dominants — clique sur chacun pour voir ce qu'il révèle de toi.";
+      return "T'es pas qu'un seul portrait, t'es un mélange unique. Voilà tes portraits dominants, clique sur chacun pour voir ce qu'il révèle de toi.";
     case 'mature_warm':
       return "Vous n'êtes pas réductible à un seul portrait. C'est un mélange singulier qui vous décrit. Voici vos portraits dominants, à explorer un par un.";
     case 'grounded':
     default:
-      return "Tu n'es pas qu'un seul portrait, tu es un mélange unique. Voici tes portraits dominants — clique sur chacun pour le découvrir en détail.";
+      return "Tu n'es pas qu'un seul portrait, tu es un mélange unique. Voici tes portraits dominants, clique sur chacun pour le découvrir en détail.";
   }
 }
 
 /* ---------------------------------------------------------------------------
- * 2. Bannière écart d'âge — n'apparaît que si pertinent
+ * 2. Bannière écart d'âge, n'apparaît que si pertinent
  * -------------------------------------------------------------------------*/
 
 export type AgeGapBanner = {
@@ -86,7 +86,7 @@ export function getAgeGapBanner(
 }
 
 /* ---------------------------------------------------------------------------
- * 3. Bannière distance — nuance contextuelle pour les couples à distance
+ * 3. Bannière distance, nuance contextuelle pour les couples à distance
  * -------------------------------------------------------------------------*/
 
 export type DistanceBanner = {
@@ -118,7 +118,7 @@ export function getDistanceBanner(
     case 'distance_monthly':
       return {
         title: 'Couple à distance, rencontres mensuelles',
-        body: `Vous vous retrouvez une à deux fois par mois en vrai. À ce rythme, beaucoup de questions classiques sur la vie quotidienne perdent leur pertinence — elles ont été retirées ou très allégées dans ton calcul. Les dimensions qui comptent pour vous : la qualité de la communication à distance, la confiance, l'engagement, la capacité à se sentir reliés malgré l'éloignement.`,
+        body: `Vous vous retrouvez une à deux fois par mois en vrai. À ce rythme, beaucoup de questions classiques sur la vie quotidienne perdent leur pertinence, elles ont été retirées ou très allégées dans ton calcul. Les dimensions qui comptent pour vous : la qualité de la communication à distance, la confiance, l'engagement, la capacité à se sentir reliés malgré l'éloignement.`,
       };
     case 'distance_rare':
       return {
@@ -150,9 +150,9 @@ export function getPhaseToneSuffix(
 
   if (phase === 'lune_de_miel') {
     if (toneRegister === 'casual_warm') {
-      return "C'est l'âge d'or des fondations. Ce que vous installez maintenant — façon de communiquer, de se respecter, de réparer — va vraiment compter pour la suite.";
+      return "C'est l'âge d'or des fondations. Ce que vous installez maintenant, façon de communiquer, de se respecter, de réparer, va vraiment compter pour la suite.";
     }
-    return "Cette phase est précieuse : c'est celle où se posent les fondations. Ce qui s'installe maintenant — façon de dialoguer, de réparer, de respecter — devient le terreau des années suivantes.";
+    return "Cette phase est précieuse : c'est celle où se posent les fondations. Ce qui s'installe maintenant, façon de dialoguer, de réparer, de respecter, devient le terreau des années suivantes.";
   }
 
   // longue_duree
@@ -160,13 +160,13 @@ export function getPhaseToneSuffix(
     return "Un couple qui dure à ce stade a déjà traversé beaucoup. Ce qui compte ici n'est plus l'intensité, c'est la profondeur. Ton analyse en tient compte.";
   }
   if (toneRegister === 'casual_warm') {
-    return "Vous êtes ensemble depuis longtemps. Ce qui rend un couple solide à ce stade, c'est plus la profondeur que l'intensité — et ton test en tient compte dans la lecture.";
+    return "Vous êtes ensemble depuis longtemps. Ce qui rend un couple solide à ce stade, c'est plus la profondeur que l'intensité, et ton test en tient compte dans la lecture.";
   }
   return "À ce stade de la relation, ce qui compte le plus n'est plus l'intensité passionnelle mais la profondeur du compagnonnage. Ton analyse est calibrée en conséquence.";
 }
 
 /* ---------------------------------------------------------------------------
- * 5. Helper portrait — note d'âge spécifique pour la page portrait
+ * 5. Helper portrait, note d'âge spécifique pour la page portrait
  * -------------------------------------------------------------------------*/
 
 /**
@@ -182,9 +182,9 @@ export function getPortraitAgeAdaptation(
   if (!toneHints) return null;
   switch (toneHints.userBracket) {
     case 'young_adult':
-      return "À ton âge, ce portrait se vit souvent dans les premiers vrais engagements. Les schémas qu'il décrit ne sont pas figés — c'est précisément le moment où tu peux décider lesquels garder et lesquels transformer.";
+      return "À ton âge, ce portrait se vit souvent dans les premiers vrais engagements. Les schémas qu'il décrit ne sont pas figés, c'est précisément le moment où tu peux décider lesquels garder et lesquels transformer.";
     case 'adult':
-      return "Tu es dans une phase où la vie pro, les projets concrets et le couple s'imbriquent. Ce portrait éclaire ta manière d'arbitrer entre les trois — et où tu peux gagner en clarté.";
+      return "Tu es dans une phase où la vie pro, les projets concrets et le couple s'imbriquent. Ce portrait éclaire ta manière d'arbitrer entre les trois, et où tu peux gagner en clarté.";
     case 'mid_life':
       return "À ce stade de vie, ce portrait prend souvent une couleur particulière : la charge logistique, les enfants éventuels, les questions de sens. Garde en tête que les patterns décrits peuvent se rejouer différemment dans cette saison.";
     case 'mature':

@@ -6,7 +6,7 @@ import { QuizHeader } from '../QuizHeader';
 
 /**
  * v9 : intro fusionnée avec Q3 (genre) et Q4 (config couple).
- * Pas d'écran "Commencer" intermédiaire — l'utilisateur choisit
+ * Pas d'écran "Commencer" intermédiaire, l'utilisateur choisit
  * son genre puis sa config, et le quiz démarre directement.
  */
 export function IntroScreen() {

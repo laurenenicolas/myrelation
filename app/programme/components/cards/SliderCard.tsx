@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 import { useState } from 'react';
 import type { SliderCard as TCard, UserProfile } from '../../lib/types';
 import { genderize } from '../../lib/accord';
@@ -21,7 +21,7 @@ export function SliderCard({
       <h2 className={styles.q}>{genderize(card.q, profile)}</h2>
 
       <div className={styles.slider}>
-        <span className={styles.val}>{touched ? value : '—'}</span>
+        <span className={styles.val}>{touched ? value : '–'}</span>
         <input
           type="range"
           min={0}

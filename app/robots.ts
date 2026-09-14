@@ -1,7 +1,7 @@
-import type { MetadataRoute } from 'next';
+﻿import type { MetadataRoute } from 'next';
 
 /**
- * robots.txt — généré par Next à /robots.txt.
+ * robots.txt, généré par Next à /robots.txt.
  *
  * On bloque uniquement ce qui n'a aucun intérêt à être indexé : l'API et les
  * espaces personnels du programme (rendus côté client, sans contenu pour

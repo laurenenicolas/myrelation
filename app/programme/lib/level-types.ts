@@ -1,5 +1,5 @@
-/**
- * Types du moteur de niveau v2 — schéma générique pour les 420 sessions.
+﻿/**
+ * Types du moteur de niveau v2, schéma générique pour les 420 sessions.
  *
  * Un niveau = 1 fichier JSON dans content/<dimension>/niveau-<n>.json.
  * Le lecteur (SessionPlayerV2) joue n'importe quel niveau à partir de ce
@@ -215,7 +215,7 @@ export type QuizV2 = {
 };
 
 /**
- * Écran de fin de dimension — déclenché à la validation du quiz du
+ * Écran de fin de dimension, déclenché à la validation du quiz du
  * niveau 10. Composant standard répliqué pour les 7 dimensions : seul
  * le contenu ci-dessous change (sceau, titre décerné, stats, pont).
  * Le copy commun (titre "Dimension complétée.", collection des sceaux,

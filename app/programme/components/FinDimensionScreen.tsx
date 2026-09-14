@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 import { useMemo, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import type { FinDimensionSpec } from '../lib/level-types';
@@ -10,7 +10,7 @@ import { genderize, capitalizeFirst } from '../lib/accord';
 import { DimensionIcon } from './DimensionIcon';
 
 /**
- * Écran de fin de dimension — composant standard, déclenché à la
+ * Écran de fin de dimension, composant standard, déclenché à la
  * validation du quiz du niveau 10 (spécification COM.10).
  *
  * Séquence : confettis + sceau → "Dimension complétée." → le chemin
@@ -43,7 +43,7 @@ const SOFT = '#6B6259';
 const GRIS = '#9A9088';
 
 /* ---------------------------------------------------------------------------
- * Génération d'images (diplôme + story) — Canvas natif, aucune dépendance.
+ * Génération d'images (diplôme + story), Canvas natif, aucune dépendance.
  * -------------------------------------------------------------------------*/
 
 function cssFont(varName: string, fallback: string): string {

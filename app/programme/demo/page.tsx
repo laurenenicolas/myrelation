@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 import { useEffect, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { useProgrammeStore, type QuizResultsBridge } from '../lib/store';
@@ -6,7 +6,7 @@ import { program } from '../lib/program';
 import type { DimensionKey } from '../lib/types';
 
 /**
- * Mode testeur — page cachée /programme/demo.
+ * Mode testeur, page cachée /programme/demo.
  *
  * Permet d'activer un profil de démonstration complet (comme si le quiz
  * venait d'être terminé) sans refaire le test à chaque fois. Protégé par

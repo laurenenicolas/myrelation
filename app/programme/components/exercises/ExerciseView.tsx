@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 import { useMemo, useState } from 'react';
 import type {
   Exercice,
@@ -294,7 +294,7 @@ function QcmMultiView({
 }
 
 /* ---------------------------------------------------------------------------
- * Tri en 2 catégories — item par item, tapable au pouce
+ * Tri en 2 catégories, item par item, tapable au pouce
  * -------------------------------------------------------------------------*/
 
 function TriView({
@@ -479,7 +479,7 @@ function AssociationView({
 }
 
 /* ---------------------------------------------------------------------------
- * Remise en ordre — tap dans l'ordre
+ * Remise en ordre, tap dans l'ordre
  * -------------------------------------------------------------------------*/
 
 function RemiseEnOrdreView({
@@ -541,7 +541,7 @@ function RemiseEnOrdreView({
 }
 
 /* ---------------------------------------------------------------------------
- * Auto-positionnement — pas de bonne réponse, feedback qui éclaire
+ * Auto-positionnement, pas de bonne réponse, feedback qui éclaire
  * -------------------------------------------------------------------------*/
 
 function AutoPositionnementView({

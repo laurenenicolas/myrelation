@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 import { useMemo, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import type {
@@ -27,7 +27,7 @@ import {
 import styles from '../programme.module.css';
 
 /**
- * Lecteur de session v2 — moteur générique du programme.
+ * Lecteur de session v2, moteur générique du programme.
  *
  * Joue n'importe quelle session d'un niveau JSON (schéma level-types.ts) :
  *   - sessions 1-5 : météo → rappels → fiche → exercices → mémo → action
@@ -876,7 +876,7 @@ export function SessionPlayerV2({
 }
 
 /* ---------------------------------------------------------------------------
- * Fiche de cours — version condensée par défaut, "En savoir plus" déplie
+ * Fiche de cours, version condensée par défaut, "En savoir plus" déplie
  * le contenu complet (verbatim). Si pas de résumé, contenu complet direct.
  * -------------------------------------------------------------------------*/
 
@@ -892,7 +892,7 @@ function FicheView({
   const showFull = !hasResume || expanded;
 
   // Note : les sources scientifiques (fiche.source) restent dans les
-  // données mais ne sont plus affichées ici — une rubrique dédiée du
+  // données mais ne sont plus affichées ici, une rubrique dédiée du
   // site les regroupera. La fiche parle avec la voix de MyLoveLab.
   return (
     <div>
@@ -973,7 +973,7 @@ function ExpandLink({
 }
 
 /* ---------------------------------------------------------------------------
- * Météo relationnelle — 5 réponses, jamais bloquante
+ * Météo relationnelle, 5 réponses, jamais bloquante
  * -------------------------------------------------------------------------*/
 
 function MeteoPicker({
@@ -1040,7 +1040,7 @@ function QuizQuestionView({
 }
 
 /* ---------------------------------------------------------------------------
- * Rappel d'une réponse stockée ("l'app te le remontre") — composant
+ * Rappel d'une réponse stockée ("l'app te le remontre"), composant
  * prédiction, spécifié au niveau ATT.1. Retrouve l'exercice par son
  * identifiant stable dans le niveau courant et affiche l'option choisie.
  * Repli gracieux : rien ne s'affiche si la réponse n'existe pas, le texte
@@ -1138,7 +1138,7 @@ function StoredAnswerRecall({
 }
 
 /* ---------------------------------------------------------------------------
- * Saisie libre de l'action (prédiction) — stockée durablement sous son
+ * Saisie libre de l'action (prédiction), stockée durablement sous son
  * identifiant stable, enregistrée à la frappe, jamais bloquante.
  * -------------------------------------------------------------------------*/
 
@@ -1196,7 +1196,7 @@ function ActionSaisie({
 }
 
 /* ---------------------------------------------------------------------------
- * Case "faite" de l'action du jour — optionnelle, non bloquante
+ * Case "faite" de l'action du jour, optionnelle, non bloquante
  * -------------------------------------------------------------------------*/
 
 function ActionDoneToggle({

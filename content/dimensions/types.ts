@@ -1,4 +1,4 @@
-import type { DimensionKey } from '../../app/programme/lib/types';
+﻿import type { DimensionKey } from '../../app/programme/lib/types';
 
 /**
  * Page pilier publique d'une dimension (/dimensions/<slug>).
@@ -20,15 +20,15 @@ export type DimensionPage = {
   h1: string;
   /** Chapô sous le h1 */
   lead: string;
-  /** « Ce que recouvre cette dimension » — paragraphes */
+  /** « Ce que recouvre cette dimension », paragraphes */
   intro: string[];
-  /** « Les signes que ça coince » — 6 à 8 situations concrètes */
+  /** « Les signes que ça coince », 6 à 8 situations concrètes */
   signs: string[];
-  /** « Ce que dit la recherche » — paragraphes citant auteurs et travaux */
+  /** « Ce que dit la recherche », paragraphes citant auteurs et travaux */
   research: string[];
   /** Références complètes (auteur, titre, année) */
   references: string[];
-  /** « Comment MyLoveLab la mesure » — paragraphes */
+  /** « Comment MyLoveLab la mesure », paragraphes */
   measure: string[];
   programme: {
     intro: string;

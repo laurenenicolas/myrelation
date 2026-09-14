@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import JsonLd from '../../../components/JsonLd';
@@ -114,7 +114,7 @@ export default async function DimensionPageRoute({ params }: { params: Promise<{
             {d.programme.levels.map((l) => (
               <li key={l.n}>
                 <span className="dim-level-n">{l.n}</span>
-                <span><strong>{l.title}</strong> — {l.line}</span>
+                <span><strong>{l.title}</strong>, {l.line}</span>
               </li>
             ))}
           </ol>

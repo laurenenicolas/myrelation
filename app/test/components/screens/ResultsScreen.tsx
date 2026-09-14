@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 import Link from 'next/link';
 import { useMemo } from 'react';
 import { useRouter } from 'next/navigation';
@@ -334,7 +334,7 @@ export function ResultsScreen() {
           </p>
         </section>
 
-        {/* Beta CTA — invitation à s'inscrire à la bêta + collecter un avis */}
+        {/* Beta CTA, invitation à s'inscrire à la bêta + collecter un avis */}
         <section className="rounded-3xl bg-white border border-[#E8E2DA] p-6 sm:p-8 text-center space-y-5">
           <div className="space-y-3">
             <span className="inline-block text-[11px] font-semibold uppercase tracking-[0.18em] text-[#E63E5C]">

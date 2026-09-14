@@ -1,4 +1,4 @@
-import type {
+﻿import type {
   Answer,
   AttachmentScores,
   CoupleConfiguration,
@@ -388,7 +388,7 @@ export function calculateRedFlags(answers: Record<string, Answer>): RedFlags {
     for (const k of answers.Q43.selected) raw += w[k] ?? 0;
   }
 
-  // Q7B betrayal status (formerly Q44 — moved to context block in v9)
+  // Q7B betrayal status (formerly Q44, moved to context block in v9)
   if (answers.Q7B?.key) {
     const w: Record<string, number> = {
       never: 0,

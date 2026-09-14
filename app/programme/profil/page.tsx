@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 import { useEffect, useState } from 'react';
 import { WindowChrome } from '../components/WindowChrome';
 import { QuizGateScreen } from '../components/QuizGateScreen';
@@ -12,7 +12,7 @@ const ATTACHMENT_LABELS: Record<string, string> = {
   disorganized: 'Désorganisé',
 };
 
-// Pattern color tokens — aligned with globals.css --p-*
+// Pattern color tokens, aligned with globals.css --p-*
 const PATTERN_COLORS: Record<string, { primary: string; tint: string; deep: string }> = {
   giver:       { primary: '#F0D89C', tint: '#FBF3DC', deep: '#8A6F2E' },
   protector:   { primary: '#B0C3DE', tint: '#ECF1F8', deep: '#46618F' },

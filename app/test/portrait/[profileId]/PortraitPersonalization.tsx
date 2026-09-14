@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import { useEffect, useState } from 'react';
 import { useQuizStore } from '../../lib/store';
@@ -40,7 +40,7 @@ export function PortraitPersonalization({
   const branchesTriggered = useQuizStore((s) => s.branchesTriggered);
 
   // Hydratation : on attend que le client soit prêt pour éviter le mismatch
-  // SSR/CSR. La page reste fonctionnelle sans ce bloc — il s'ajoute juste si
+  // SSR/CSR. La page reste fonctionnelle sans ce bloc, il s'ajoute juste si
   // les données sont là.
   const [hydrated, setHydrated] = useState(false);
   useEffect(() => {
