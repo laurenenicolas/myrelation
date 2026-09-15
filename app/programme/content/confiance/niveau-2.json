@@ -1,830 +1,725 @@
 {
- "id": "CFS.2",
- "dimension": "confiance",
- "niveau": 2,
- "titre": "les micro-moments",
- "phase": "comprendre",
- "sessions": [
-  {
-   "numero": 1,
-   "titre": "les moments invisibles",
-   "rappels": [
+  "id": "CFS.2",
+  "dimension": "confiance",
+  "niveau": 2,
+  "titre": "les micro-moments",
+  "phase": "comprendre",
+  "sessions": [
     {
-     "id": "CFS.2.S1.R1",
-     "type": "qcm",
-     "question": "Quand le mot confiance t'écrase, le réflexe appris consiste à :",
-     "options": [
-      "le remplacer par le nom d'une brique précise",
-      "l'écrire en majuscules",
-      "attendre que ça passe"
-     ],
-     "bonneReponse": 0,
-     "feedback": "la précision transforme l'accusation en chantier. Ce réflexe reste ton socle pour tout ce qui vient.",
-     "contexte": "Niveau 1."
-    },
-    {
-     "id": "CFS.2.S1.R2",
-     "type": "qcm",
-     "question": "La seconde porte du coffre-fort, souvent oubliée, protège :",
-     "options": [
-      "les mots de passe du couple",
-      "les secrets des tiers, ceux qu'on tient devant l'autre",
-      "les souvenirs d'enfance"
-     ],
-     "bonneReponse": 1,
-     "feedback": "la façon de traiter les confidences des autres devant l'autre annonce le sort des vôtres. Un coffre-fort se voit de l'extérieur.",
-     "contexte": "Niveau 1."
-    },
-    {
-     "id": "CFS.2.S1.R3",
-     "type": "vrai_faux",
-     "affirmation": "La générosité d'interprétation rend un verdict définitif sur les intentions de l'autre.",
-     "bonneReponse": false,
-     "feedback": "faux. C'est une hypothèse par défaut, mise à jour dès que les faits parlent. Garde-la sous la main, elle va beaucoup servir dans les silences de ce niveau.",
-     "contexte": "Niveau 1."
-    },
-    {
-     "id": "CFS.2.S1.P1",
-     "type": "auto_positionnement",
-     "kicker": "Vérification de ta prédiction",
-     "rappelStockage": {
-      "exerciceId": "CFS.1.S5.PRED",
-      "etiquette": "Ton pari du niveau 1 (attraper le moment où ta brique sensible se joue)",
-      "repli": "Si tu commences la dimension à ce niveau : bienvenue, il n'y a pas de pari à vérifier. En 1 phrase, le moment le plus récent où la confiance s'est jouée entre vous. Garde-la, elle servira dès la session 5."
-     },
-     "question": "Ton pari du niveau 1 : attraper le moment où ta brique sensible se joue, et le noter en 1 phrase. Où en es-tu ? (Si tu commences la dimension ici : bienvenue. Note plutôt, en 1 phrase, le moment le plus récent où la confiance s'est jouée entre vous.)",
-     "options": [
-      "Notée en direct",
-      "Repérée après coup",
-      "Pas d'occasion cette semaine"
-     ],
-     "feedbacksParOption": [
-      "superbe. Tu as fait la chose la plus difficile de ce niveau avant même de le commencer. Garde ta phrase, elle va éclairer ta session 5.",
-      "pleinement valable. L'après-coup, c'est déjà de l'observation, et ce niveau t'explique exactement pourquoi le direct est si difficile à attraper.",
-      "très bien aussi. Certaines semaines ne convoquent pas ta brique, et un pari sans occasion n'est pas un pari perdu. Si tu veux, nomme maintenant le moment le plus récent où la confiance s'est jouée entre vous."
-     ],
-     "stocke": true
-    }
-   ],
-   "fiche": {
-    "titre": "le moment charnière",
-    "resume": "La confiance ne grossit pas à coups de déclarations. Elle se fabrique dans des instants minuscules, les **moments charnières**, et leur anatomie tient en 3 temps. D'abord **le signal** : une invitation discrète, presque toujours déguisée en banalité, un tu sais quoi, une cuillère tendue, une main posée. Ensuite **le choix** : tu as quelques secondes pour répondre, et ce choix se joue souvent sans toi, en pilote automatique. Enfin **la trace** : aucune réponse isolée ne décide de rien, mais les réponses répétées écrivent quelque chose, un climat, une évidence, le réflexe de se tourner l'un vers l'autre ou pas. Pourquoi ces moments sont-ils invisibles ? Parce que le signal ne dit jamais son enjeu, et parce que l'importance ne se voit qu'en cumul. Une précision capitale avant d'aller plus loin : on aiguise le regard, on ne **compte pas les points**. La trace est un climat, pas un carnet.",
-    "contenu": "Promesse tenue : le niveau 1 se terminait sur ces mots, « Au niveau 2, tu découvres les moments de quelques secondes où la confiance se fait ou se rate sans bruit, et tu apprends à les attraper au vol. » Nous y sommes.\n\nPourquoi les grandes preuves pèsent-elles moins qu'on croit ? Parce qu'elles sont rares, préparées, et ambiguës : on peut réussir un anniversaire et traverser sans les voir tous les mardis ordinaires. Les moments charnières, eux, arrivent des dizaines de fois par semaine, sans mise en scène, et c'est justement leur banalité qui les rend fiables : personne ne joue un rôle dans une cuisine à 19 h. C'est là que la confiance va chercher ses informations, dans ce que tu fais quand rien ne semble en jeu. Bonne nouvelle : il n'y a rien à réussir pour l'instant. Toute cette semaine commence par une seule compétence, voir les moments passer. Le reste, les réponses, les rattrapages, la fenêtre d'entraînement, arrive session après session."
-   },
-   "exercices": [
-    {
-     "id": "CFS.2.S1.E1",
-     "type": "vrai_faux",
-     "affirmation": "La confiance d'un couple se construit surtout dans les grandes occasions préparées.",
-     "bonneReponse": false,
-     "feedback": "faux. Elle se construit dans des instants de quelques secondes, répétés sans mise en scène. Les grandes occasions révèlent le climat, elles le fabriquent rarement."
-    },
-    {
-     "id": "CFS.2.S1.E2",
-     "type": "association",
-     "consigne": "Associe chaque temps du moment charnière à sa définition.",
-     "gauche": [
-      "le signal",
-      "le choix",
-      "la trace",
-      "le moment charnière"
-     ],
-     "droite": [
-      "quelques secondes pour répondre, souvent en pilote automatique",
-      "l'instant minuscule où la confiance se fait ou se rate",
-      "une invitation discrète, déguisée en banalité",
-      "ce que les réponses répétées finissent par écrire"
-     ],
-     "paires": [
-      [
-       0,
-       2
+      "numero": 1,
+      "titre": "les moments invisibles",
+      "rappels": [
+        {
+          "id": "CFS.2.S1.R1",
+          "type": "qcm",
+          "question": "Quand le mot confiance te pèse, le réflexe appris au niveau 1, c'est :",
+          "options": [
+            "le remplacer par le nom d'une brique précise",
+            "l'écrire en majuscules",
+            "attendre que ça passe"
+          ],
+          "bonneReponse": 0,
+          "feedback": "la précision transforme l'accusation en chantier. Ce réflexe reste ta base pour toute la suite.",
+          "contexte": "Niveau 1."
+        },
+        {
+          "id": "CFS.2.S1.R2",
+          "type": "qcm",
+          "question": "La seconde porte du coffre-fort, celle qu'on oublie souvent, protège :",
+          "options": [
+            "les mots de passe du couple",
+            "les secrets des autres, ceux qu'on garde devant l'autre",
+            "les souvenirs d'enfance"
+          ],
+          "bonneReponse": 1,
+          "feedback": "la façon dont chacun traite les confidences des autres annonce le sort des vôtres. Un coffre-fort se voit de l'extérieur.",
+          "contexte": "Niveau 1."
+        },
+        {
+          "id": "CFS.2.S1.R3",
+          "type": "vrai_faux",
+          "affirmation": "La générosité d'interprétation donne un verdict définitif sur les intentions de l'autre.",
+          "bonneReponse": false,
+          "feedback": "faux. C'est une hypothèse par défaut, qu'on met à jour dès que les faits parlent. Garde-la sous la main, elle va beaucoup servir dans les silences de ce niveau.",
+          "contexte": "Niveau 1."
+        },
+        {
+          "id": "CFS.2.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Vérification de ta prédiction",
+          "rappelStockage": {
+            "exerciceId": "CFS.1.S5.PRED",
+            "etiquette": "Ton pari du niveau 1 (attraper le moment où ta brique sensible se joue)",
+            "repli": "Si tu commences la dimension à ce niveau : bienvenue, il n'y a pas de pari à vérifier. Note en 1 phrase le moment le plus récent où la confiance s'est jouée entre vous. Garde-la, elle servira dès la session 5."
+          },
+          "question": "Ton pari du niveau 1 : attraper le moment où ta brique sensible se joue, et le noter en 1 phrase. Où en es-tu ? (Si tu commences la dimension ici : bienvenue. Note plutôt, en 1 phrase, le moment le plus récent où la confiance s'est jouée entre vous.)",
+          "options": [
+            "Notée en direct",
+            "Repérée après coup",
+            "Pas d'occasion cette semaine"
+          ],
+          "feedbacksParOption": [
+            "bravo. Tu as fait la chose la plus difficile de ce niveau avant même de le commencer. Garde ta phrase, elle va éclairer ta session 5.",
+            "c'est tout à fait valable. Repérer après coup, c'est déjà observer, et ce niveau t'explique pourquoi le direct est si difficile à attraper.",
+            "très bien aussi. Certaines semaines ne font pas apparaître ta brique, et un pari sans occasion n'est pas un pari perdu. Si tu veux, nomme maintenant le moment le plus récent où la confiance s'est jouée entre vous."
+          ],
+          "stocke": true
+        }
       ],
-      [
-       1,
-       0
+      "fiche": {
+        "titre": "le moment charnière",
+        "resume": "La confiance ne grandit pas à coups de déclarations. Elle se fabrique dans des instants minuscules, les **moments charnières**, en 3 temps. **Le signal**, une invitation discrète déguisée en banalité ; **le choix**, quelques secondes pour répondre, souvent en pilote automatique ; **la trace**, ce que les réponses répétées finissent par écrire. Ces moments passent inaperçus parce que leur poids ne se voit qu'en cumul. Et on ne **compte pas les points**.",
+        "contenu": "Promesse tenue : le niveau 1 se terminait sur ces mots, « Au niveau 2, tu découvres les moments de quelques secondes où la confiance se fait ou se rate sans bruit, et tu apprends à les attraper au vol. » Nous y sommes.\n\nUn moment charnière a 3 temps. D'abord **le signal** : une invitation discrète, presque toujours déguisée en banalité, un \"tu sais quoi\", une cuillère tendue, une main posée. Ensuite **le choix** : tu as quelques secondes pour répondre, et ce choix se fait souvent sans toi, en pilote automatique. Enfin **la trace** : aucune réponse isolée ne décide de rien, mais les réponses répétées écrivent quelque chose, un climat, une évidence, le réflexe de se tourner l'un vers l'autre ou pas. Ces moments sont invisibles pour 2 raisons : le signal ne dit jamais son enjeu, et son importance ne se voit qu'en cumul.\n\nPourquoi les grandes preuves pèsent-elles moins qu'on croit ? Parce qu'elles sont rares, préparées et ambiguës : on peut réussir un anniversaire et passer à côté de tous les mardis ordinaires. Les moments charnières, eux, arrivent des dizaines de fois par semaine, sans mise en scène. C'est justement leur banalité qui les rend fiables : personne ne joue un rôle dans une cuisine à 19 h. La confiance va chercher ses informations là, dans ce que tu fais quand rien ne semble en jeu.\n\nUne précision importante avant d'aller plus loin : on entraîne son regard, on ne **compte pas les points**. La trace est un climat, pas un carnet. Et bonne nouvelle : il n'y a rien à réussir pour l'instant. Toute la semaine commence par une seule compétence, voir les moments passer. Le reste, les réponses, les rattrapages, la fenêtre d'entraînement, arrive session après session."
+      },
+      "exercices": [
+        {
+          "id": "CFS.2.S1.E1",
+          "type": "vrai_faux",
+          "affirmation": "La confiance d'un couple se construit surtout dans les grandes occasions préparées.",
+          "bonneReponse": false,
+          "feedback": "faux. Elle se construit dans des instants de quelques secondes, répétés sans mise en scène. Les grandes occasions montrent le climat, elles le fabriquent rarement."
+        },
+        {
+          "id": "CFS.2.S1.E2",
+          "type": "association",
+          "consigne": "Associe chaque temps du moment charnière à sa définition.",
+          "gauche": [
+            "le signal",
+            "le choix",
+            "la trace",
+            "le moment charnière"
+          ],
+          "droite": [
+            "quelques secondes pour répondre, souvent en pilote automatique",
+            "l'instant minuscule où la confiance se fait ou se rate",
+            "une invitation discrète, déguisée en banalité",
+            "ce que les réponses répétées finissent par écrire"
+          ],
+          "paires": [[0, 2], [1, 0], [2, 3], [3, 1]],
+          "feedback": "signal, choix, trace : tu sais maintenant décomposer ce qui, hier encore, ressemblait à du vide entre 2 vraies activités."
+        },
+        {
+          "id": "CFS.2.S1.E3",
+          "type": "qcm",
+          "question": "Pourquoi ces moments passent-ils si facilement inaperçus ?",
+          "options": [
+            "parce qu'ils n'ont aucune importance réelle",
+            "parce que le signal se déguise en banalité et que l'enjeu ne se voit qu'en cumul",
+            "parce qu'ils n'arrivent que dans les couples en difficulté"
+          ],
+          "bonneReponse": 1,
+          "feedback": "un instant isolé semble anodin, et il l'est presque. C'est la répétition qui écrit, et c'est pour ça qu'on peut rater l'essentiel en croyant ne rien rater."
+        },
+        {
+          "id": "CFS.2.S1.E4",
+          "type": "qcm",
+          "question": "Que vient-il de se passer ?",
+          "options": [
+            "rien de spécial, une phrase comme une autre",
+            "un moment charnière vient de s'ouvrir : une banalité qui attend une réponse",
+            "une critique déguisée sur ton retard"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le signal ne dira jamais \"je suis important\". Il ressemble à du bruit de cuisine, et il pose pourtant sa vraie question. La suite du niveau t'apprend quoi en faire, même les soirs où tu n'as plus d'énergie.",
+          "contexte": "Tu rentres, les bras chargés, très ⟨fatiguée|fatigué⟩. Depuis la cuisine, «p» lance : \"tu sais quoi, il m'est arrivé un truc dingue aujourd'hui\"."
+        },
+        {
+          "id": "CFS.2.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Photo 1 du fil rouge. Quand un signal tombe au mauvais moment, ta réponse par défaut, honnêtement, c'est plutôt :",
+          "options": [
+            "je me tourne quand même, au moins un instant",
+            "je remets à plus tard, et j'y reviens",
+            "je laisse filer sans même le voir",
+            "je m'agace malgré moi"
+          ],
+          "feedbacksParOption": [
+            "je me tourne quand même : ton pilote automatique travaille déjà pour vous. Ce niveau va l'affiner.",
+            "je remets et j'y reviens : tu tiens peut-être déjà la réponse la plus sous-estimée du niveau. La session 3 lui donne un nom.",
+            "je laisse filer sans le voir : merci pour ton honnêteté. C'est le cas le plus fréquent, et le plus facile à corriger.",
+            "je m'agace malgré moi : le voir, c'est déjà l'adoucir. La session 3 met des mots précis sur ce réflexe et sur ce qu'il coûte."
+          ],
+          "stocke": true
+        }
       ],
-      [
-       2,
-       3
+      "memo": {
+        "id": "CFS.2.F1",
+        "texte": "la confiance ne grandit pas dans les grandes preuves mais dans des instants de quelques secondes : un signal, un choix, une trace. Le moment le plus important de ta journée est sans doute celui que tu n'as pas encore vu."
+      },
+      "action": {
+        "declencheur": "quand j'entends aujourd'hui un \"tu sais quoi\", un \"regarde\", un \"devine\", ou n'importe quelle banalité qui semble attendre quelque chose.",
+        "action": "je me dis en silence \"c'est un moment\", et je choisis ma réponse en conscience, quelle qu'elle soit.",
+        "variante": "ce soir, racontez-vous chacun 1 moment charnière repéré dans la journée, le vôtre ou celui d'un autre couple.",
+        "varianteBis": "note en 1 phrase le signal le plus discret que tu as vu passer aujourd'hui.",
+        "varianteBisLabel": "Variante solo"
+      },
+      "aDemain": "demain, tu règles ton radar : le catalogue des déguisements que prennent les signaux."
+    },
+    {
+      "numero": 2,
+      "titre": "les signaux déguisés",
+      "rappels": [
+        {
+          "id": "CFS.2.S2.R1",
+          "type": "qcm",
+          "question": "Les 3 temps d'un moment charnière, dans l'ordre, c'est :",
+          "options": [
+            "le signal, le choix, la trace",
+            "la dispute, la pause, la réparation",
+            "l'intention, la preuve, le verdict"
+          ],
+          "bonneReponse": 0,
+          "feedback": "3 temps, quelques secondes. Aujourd'hui, on s'installe sur le premier : apprendre à voir les signaux.",
+          "contexte": "Hier."
+        },
+        {
+          "id": "CFS.2.S2.R2",
+          "type": "vrai_faux",
+          "affirmation": "Les moments charnières annoncent clairement leur importance quand ils arrivent.",
+          "bonneReponse": false,
+          "feedback": "faux. Ils se déguisent en banalités, et leur poids ne se voit qu'en cumul. D'où l'intérêt d'un radar, qu'on règle aujourd'hui."
+        }
       ],
-      [
-       3,
-       1
-      ]
-     ],
-     "feedback": "signal, choix, trace : tu viens d'apprendre à décomposer ce qui, hier encore, passait pour du vide entre 2 vraies activités."
-    },
-    {
-     "id": "CFS.2.S1.E3",
-     "type": "qcm",
-     "question": "Pourquoi ces moments passent-ils si facilement inaperçus ?",
-     "options": [
-      "parce qu'ils n'ont aucune importance réelle",
-      "parce que le signal se déguise en banalité et que l'enjeu ne se voit qu'en cumul",
-      "parce qu'ils n'arrivent que dans les couples en difficulté"
-     ],
-     "bonneReponse": 1,
-     "feedback": "un instant isolé semble anodin, et il l'est presque. C'est la répétition qui écrit, et c'est pour ça qu'on peut rater l'essentiel en croyant ne rien rater."
-    },
-    {
-     "id": "CFS.2.S1.E4",
-     "type": "qcm",
-     "question": "Que vient-il de se passer ?",
-     "options": [
-      "rien de spécial, une phrase comme une autre",
-      "un moment charnière vient de s'ouvrir : une banalité qui attend une réponse",
-      "une critique déguisée de ton retard"
-     ],
-     "bonneReponse": 1,
-     "feedback": "le signal ne dira jamais je suis important. Il ressemble à du bruit de cuisine, et il pose pourtant sa vraie question. Le reste du niveau t'apprend quoi en faire, y compris les soirs où tu n'as plus d'essence.",
-     "contexte": "Tu rentres, les bras chargés, la fatigue au plafond. Depuis la cuisine, «p» lance : tu sais quoi, il m'est arrivé un truc dingue aujourd'hui."
-    },
-    {
-     "id": "CFS.2.S1.E5",
-     "type": "auto_positionnement",
-     "question": "Photo 1 du fil rouge. Quand un signal tombe au mauvais moment, ta réponse par défaut, en toute honnêteté, c'est plutôt :",
-     "options": [
-      "je me tourne quand même, au moins un instant",
-      "je remets à plus tard, et j'y reviens",
-      "je laisse filer sans même le voir",
-      "je m'agace malgré moi"
-     ],
-     "feedbacksParOption": [
-      "je me tourne quand même : ton pilote automatique travaille déjà pour vous, ce niveau va l'affiner.",
-      "je remets et j'y reviens : tu tiens peut-être déjà la réponse la plus sous-estimée du niveau, la session 3 lui donne un nom.",
-      "je laisse filer sans le voir : merci pour l'honnêteté, c'est le cas le plus répandu, et le plus réparable.",
-      "je m'agace malgré moi : le voir, c'est déjà l'adoucir. La session 3 met des mots exacts sur ce réflexe et sur son coût."
-     ],
-     "stocke": true
-    }
-   ],
-   "memo": {
-    "id": "CFS.2.F1",
-    "texte": "la confiance ne grandit pas dans les grandes preuves mais dans des instants de quelques secondes : un signal, un choix, une trace. Et le plus important de ta journée est sans doute celui que tu n'as pas encore vu."
-   },
-   "action": {
-    "declencheur": "quand j'entends aujourd'hui un tu sais quoi, un regarde, un devine, ou n'importe quelle banalité qui semble attendre quelque chose.",
-    "action": "je me dis en silence c'est un moment, et je choisis ma réponse en conscience, quelle qu'elle soit.",
-    "variante": "ce soir, racontez-vous chacun 1 moment charnière repéré dans la journée, le vôtre ou celui d'un autre couple.",
-    "varianteBis": "note en 1 phrase le signal le plus discret que tu as vu passer aujourd'hui.",
-    "varianteBisLabel": "Variante solo"
-   },
-   "aDemain": "demain, tu montes ton radar : le catalogue des déguisements que prennent les signaux."
-  },
-  {
-   "numero": 2,
-   "titre": "les signaux déguisés",
-   "rappels": [
-    {
-     "id": "CFS.2.S2.R1",
-     "type": "qcm",
-     "question": "L'anatomie d'un moment charnière, dans l'ordre, c'est :",
-     "options": [
-      "le signal, le choix, la trace",
-      "la dispute, la pause, la réparation",
-      "l'intention, la preuve, le verdict"
-     ],
-     "bonneReponse": 0,
-     "feedback": "3 temps, quelques secondes. Aujourd'hui, on s'installe sur le premier : apprendre à voir les signaux.",
-     "contexte": "Hier."
-    },
-    {
-     "id": "CFS.2.S2.R2",
-     "type": "vrai_faux",
-     "affirmation": "Les moments charnières annoncent clairement leur importance quand ils arrivent.",
-     "bonneReponse": false,
-     "feedback": "faux. Ils se déguisent en banalités, et leur poids ne se voit qu'en cumul. D'où l'intérêt d'un radar, qu'on règle maintenant."
-    }
-   ],
-   "fiche": {
-    "titre": "le radar à signaux",
-    "resume": "Un signal de connexion ressemble rarement à une demande. Il ressemble à une **banalité qui attend quelque chose**. Le catalogue des déguisements est vaste et tu vas le reconnaître immédiatement : la **phrase-perche** (tu sais quoi, devine, il m'est arrivé un truc), l'**objet tendu** (regarde ça, goûte, écoute), le **geste** (la main posée, le café gardé, le soupir qui espère une question), l'**invitation minuscule** (viens voir, tu dors ?). Sous chacun de ces déguisements, la même question se pose tout bas : **est-ce que je peux compter sur toi, là, maintenant ?** C'est pour ça que ta réponse pèse toujours plus que le sujet : personne n'a réellement besoin que tu regardes ce nuage. Ce qui se joue, c'est de savoir si tendre une perche vers toi est une bonne idée. Répondre au **signal**, pas au sujet : voilà le réglage du radar.",
-    "contenu": "Pourquoi ce déguisement permanent ? Parce qu'il protège. Une banalité ignorée blesse moins qu'une demande refusée : en habillant sa perche en remarque anodine, chacun se garde une sortie honorable. C'est élégant, et c'est piégeux, parce que le signal devient facile à rater de bonne foi. Autre subtilité : chaque personne a son dialecte. Chez certains, le signal est sonore et fréquent ; chez d'autres, c'est un silence qui s'approche, une présence qui s'attarde dans la pièce. Plus quelqu'un est discret, plus ses perches sont courtes, et plus elles coûtent à tendre. Dernier réglage, hérité du niveau 1 : ton radar produit des hypothèses, jamais des verdicts. Tout n'est pas un signal, et un doute se vérifie avec des faits, pas avec un procès d'intention."
-   },
-   "exercices": [
-    {
-     "id": "CFS.2.S2.E1",
-     "type": "qcm",
-     "question": "Tu connais les bids, ces petites tentatives de connexion du quotidien. Vus depuis cette dimension, chaque bid pose tout bas une question. Laquelle ?",
-     "options": [
-      "est-ce que tu m'aimes plus que tout au monde ?",
-      "est-ce que je peux compter sur toi, là, maintenant ?",
-      "est-ce que tu as fini ta journée ?"
-     ],
-     "bonneReponse": 1,
-     "feedback": "un bid, c'est une perche minuscule tendue vers toi. Les Langages d'amour t'ont appris à les remarquer ; ici, tu découvres ce qu'ils fabriquent : chaque réponse dépose ou retire un peu de confiance.",
-     "contexte": "Pont avec Langages d'amour, niveau 5 (aucun prérequis)."
-    },
-    {
-     "id": "CFS.2.S2.E2",
-     "type": "qcm",
-     "question": "«p» prépare le dîner et te tend une cuillère de sauce : goûte, dis-moi s'il manque un truc. Tu es en plein défilement sur ton téléphone. Le signal, ici, c'est quoi ?",
-     "options": [
-      "une urgence culinaire qui exige ton expertise",
-      "une perche minuscule : l'invitation à entrer dans le moment",
-      "un reproche déguisé sur ton téléphone"
-     ],
-     "bonneReponse": 1,
-     "feedback": "la sauce se porte très bien sans toi. Ce qui se tend, c'est une porte d'entrée dans la soirée. Goûter, c'est répondre au signal ; juger la sauce, c'est répondre au sujet."
-    },
-    {
-     "id": "CFS.2.S2.E3",
-     "type": "tri",
-     "consigne": "Classe chaque phrase : signal probable, ou simple information ?",
-     "categories": [
-      "Signal probable",
-      "Simple information"
-     ],
-     "items": [
-      {
-       "texte": "devine qui j'ai croisé ce midi",
-       "categorie": 0
+      "fiche": {
+        "titre": "le radar à signaux",
+        "resume": "Un signal de connexion ressemble rarement à une demande. Il ressemble à une **banalité qui attend quelque chose** : une phrase-perche, un objet tendu, un geste, une invitation minuscule. Sous chaque déguisement, la même question se pose tout bas : **est-ce que je peux compter sur toi, là, maintenant ?** C'est pour ça que ta réponse pèse plus que le sujet. Le réglage du radar : répondre au **signal**, pas au sujet.",
+        "contenu": "Le catalogue des déguisements est large, et tu vas le reconnaître tout de suite. La **phrase-perche** : \"tu sais quoi\", \"devine\", \"il m'est arrivé un truc\". L'**objet tendu** : \"regarde ça\", \"goûte\", \"écoute\". Le **geste** : la main posée, le café gardé, le soupir qui espère une question. L'**invitation minuscule** : \"viens voir\", \"tu dors ?\". Sous chacun de ces déguisements, la même question se pose tout bas : est-ce que je peux compter sur toi, là, maintenant ? Personne n'a vraiment besoin que tu regardes ce nuage. Ce qui se joue, c'est de savoir si tendre une perche vers toi est une bonne idée.\n\nPourquoi ce déguisement permanent ? Parce qu'il protège. Une banalité ignorée blesse moins qu'une demande refusée : en habillant sa perche en remarque anodine, chacun se garde une sortie honorable. C'est élégant, et c'est piégeux, parce que le signal devient facile à rater de bonne foi.\n\nAutre subtilité : chaque personne a son propre langage. Chez certains, le signal est sonore et fréquent. Chez d'autres, c'est un silence qui s'approche, une présence qui reste dans la pièce. Plus quelqu'un est discret, plus ses perches sont courtes, et plus elles lui coûtent à tendre.\n\nDernier réglage, hérité du niveau 1 : ton radar produit des hypothèses, jamais des verdicts. Tout n'est pas un signal, et un doute se vérifie avec des faits, pas avec un procès d'intention."
       },
-      {
-       "texte": "le loyer passe demain sur le compte",
-       "categorie": 1
+      "exercices": [
+        {
+          "id": "CFS.2.S2.E1",
+          "type": "qcm",
+          "question": "Tu connais les tentatives de connexion, ces petites perches du quotidien. Vues depuis cette dimension, chacune pose tout bas une question. Laquelle ?",
+          "options": [
+            "est-ce que tu m'aimes plus que tout au monde ?",
+            "est-ce que je peux compter sur toi, là, maintenant ?",
+            "est-ce que tu as fini ta journée ?"
+          ],
+          "bonneReponse": 1,
+          "feedback": "une tentative de connexion, c'est une perche minuscule tendue vers toi. Les Langages d'amour t'ont appris à les remarquer. Ici, tu découvres ce qu'elles fabriquent : chaque réponse dépose ou retire un peu de confiance.",
+          "contexte": "Pont avec Langages d'amour, niveau 5 (aucun prérequis)."
+        },
+        {
+          "id": "CFS.2.S2.E2",
+          "type": "qcm",
+          "question": "«p» prépare le dîner et te tend une cuillère de sauce : \"goûte, dis-moi s'il manque un truc\". Tu es en train de faire défiler ton téléphone. Le signal, ici, c'est quoi ?",
+          "options": [
+            "une urgence en cuisine qui exige ton avis d'expert",
+            "une perche minuscule : l'invitation à entrer dans le moment",
+            "un reproche déguisé sur ton téléphone"
+          ],
+          "bonneReponse": 1,
+          "feedback": "la sauce se porte très bien sans toi. Ce qui se tend, c'est une porte d'entrée dans la soirée. Goûter, c'est répondre au signal ; juger la sauce, c'est répondre au sujet."
+        },
+        {
+          "id": "CFS.2.S2.E3",
+          "type": "tri",
+          "consigne": "Classe chaque phrase : signal probable, ou simple information ?",
+          "categories": [
+            "Signal probable",
+            "Simple information"
+          ],
+          "items": [
+            { "texte": "devine qui j'ai croisé ce midi", "categorie": 0 },
+            { "texte": "le loyer passe demain sur le compte", "categorie": 1 },
+            { "texte": "regarde ce nuage, on dirait un dragon", "categorie": 0 },
+            { "texte": "je t'ai gardé du café", "categorie": 0 },
+            { "texte": "la réunion est décalée à 15 h", "categorie": 1 },
+            { "texte": "\"tu dors ?\", dit tout bas dans le noir", "categorie": 0 }
+          ],
+          "feedback": "le signal attend quelque chose de toi, l'information non. Dans le doute, pose-toi la question du radar : est-ce qu'une réponse de 10 secondes ferait une différence ? Si oui, c'est probablement une perche."
+        },
+        {
+          "id": "CFS.2.S2.E4",
+          "type": "qcm_multi",
+          "question": "Coche tout ce qui décrit bien un signal de connexion.",
+          "options": [
+            "il se déguise en banalité",
+            "il annonce toujours son importance",
+            "il peut être un objet tendu, un geste, un silence qui s'approche",
+            "il pose tout bas une question de confiance",
+            "il exige une réponse enthousiaste immédiate"
+          ],
+          "bonnesReponses": [0, 2, 3],
+          "feedback": "ni annonce, ni exigence d'enthousiasme : un signal demande une présence, pas une performance. C'est ce qui le rend accessible, même les jours sans énergie."
+        },
+        {
+          "id": "CFS.2.S2.E5",
+          "type": "vrai_faux",
+          "affirmation": "Le déguisement des signaux est une protection : une banalité ignorée blesse moins qu'une demande refusée.",
+          "bonneReponse": true,
+          "feedback": "vrai. Chacun s'habille d'anodin pour garder une sortie honorable. Ton radar sert exactement à ça : voir la perche sous la banalité, sans obliger l'autre à se découvrir."
+        }
+      ],
+      "memo": {
+        "id": "CFS.2.F2",
+        "texte": "un signal de connexion se déguise en banalité : une phrase-perche, un objet tendu, un geste, un silence qui s'approche. Réponds au signal, pas au sujet. La question posée tout bas, c'est : est-ce que je peux compter sur toi, là, maintenant ?"
       },
-      {
-       "texte": "regarde ce nuage, on dirait un dragon",
-       "categorie": 0
+      "action": {
+        "declencheur": "quand une banalité qui attend quelque chose passe près de moi aujourd'hui.",
+        "action": "je réponds au signal, pas au sujet : je me tourne vraiment, même 10 secondes.",
+        "variante": "tends toi-même 1 perche minuscule dans la journée, une photo, une anecdote, un \"goûte ça\", pour sentir le moment de l'autre côté.",
+        "varianteBis": "note les 2 déguisements que prennent le plus souvent les signaux chez vous.",
+        "varianteBisLabel": "Variante solo"
       },
-      {
-       "texte": "je t'ai gardé du café",
-       "categorie": 0
+      "aDemain": "demain, le cœur du niveau : les 3 réponses possibles à un signal, et ce qu'elles coûtent vraiment."
+    },
+    {
+      "numero": 3,
+      "titre": "les 3 réponses",
+      "rappels": [
+        {
+          "id": "CFS.2.S3.R1",
+          "type": "qcm",
+          "question": "Un signal de connexion ressemble le plus souvent à :",
+          "options": [
+            "une déclaration solennelle",
+            "une banalité qui attend quelque chose",
+            "une critique voilée"
+          ],
+          "bonneReponse": 1,
+          "feedback": "phrase-perche, objet tendu, geste, silence qui s'approche. Ton radar est réglé, on passe aux réponses.",
+          "contexte": "Hier."
+        },
+        {
+          "id": "CFS.2.S3.R2",
+          "type": "vrai_faux",
+          "affirmation": "Sous son déguisement, chaque signal pose tout bas la question : est-ce que je peux compter sur toi, là, maintenant ?",
+          "bonneReponse": true,
+          "feedback": "vrai. C'est pour ça que la réponse pèse plus que le sujet. Voyons maintenant les 3 réponses possibles."
+        }
+      ],
+      "fiche": {
+        "titre": "se tourner vers, se détourner, se retourner contre",
+        "resume": "Face à un signal, il n'y a que 3 réponses. **Se tourner vers** : répondre au signal, même 10 secondes. **Se détourner** : laisser passer, le plus souvent par distraction, rarement hostile, jamais neutre. **Se retourner contre** : répondre par l'agacement, le sarcasme ou la leçon, la réponse la plus chère. Et le **pas maintenant tenu** appartient à la première famille : c'est se tourner vers l'autre, en différé.",
+        "contenu": "**Se tourner vers**, c'est répondre au signal, même petitement. 10 secondes de vraie présence suffisent souvent : un regard levé, une question, goûter la sauce. **Se détourner**, c'est laisser passer, le plus souvent par distraction : l'écran, la fatigue, la tête ailleurs. C'est rarement hostile, et ce n'est jamais neutre. Pour la personne qui a tendu la perche, l'effet est le même que si le signal n'avait pas existé. **Se retourner contre**, c'est accueillir la perche par l'agacement, le sarcasme ou la leçon : \"tu choisis maintenant pour me raconter ça ?\". C'est la réponse la plus chère, parce qu'elle punit la tentative elle-même.\n\nUne découverte précieuse : le **pas maintenant tenu** appartient à la première famille. Dire honnêtement que le moment tombe mal, donner un rendez-vous précis, et le tenir sans qu'on te le rappelle, c'est se tourner vers l'autre, en différé.\n\nPourquoi la distraction use-t-elle plus que le désaccord ? Parce qu'un désaccord répond : il prend la perche au sérieux, même pour la contester. La distraction, elle, annule : pendant quelques secondes, la personne qui a tendu la main n'existe pas. Personne ne s'en formalise sur un épisode, et personne ne résiste à des années d'épisodes. C'est l'usure silencieuse dont on parlait au début du niveau : pas de crise, pas de dispute, juste des perches qui tombent dans le vide et qui, un jour, ne sont plus tendues.\n\nUn mot sérieux, enfin, sur la 3e réponse. Si le \"se retourner contre\" est devenu le climat, si la moquerie et le mépris accueillent la moindre perche, si tendre la main fait peur, ce n'est plus un chantier de micro-moments. Le 3919, anonyme et gratuit, existe pour en parler, et le 17 en cas d'urgence."
       },
-      {
-       "texte": "la réunion est décalée à 15 h",
-       "categorie": 1
+      "exercices": [
+        {
+          "id": "CFS.2.S3.E1",
+          "type": "qcm",
+          "question": "Sur la route, «p» baisse la radio : \"j'ai repensé à un truc bizarre au boulot\". Tu conduis, et la circulation demande toute ton attention. Laquelle de ces réponses se tourne vers «p» ?",
+          "options": [
+            "\"hmm\", les yeux sur la route, l'esprit déjà ailleurs",
+            "\"raconte, je t'écoute en conduisant\", ou : \"attends le prochain feu, je veux t'écouter pour de vrai\"",
+            "\"là, tout de suite, avec cette circulation, sérieusement ?\""
+          ],
+          "bonneReponse": 1,
+          "feedback": "les 2 versions répondent au signal, l'une en direct, l'autre en différé assumé. Le \"hmm\" se détourne, la 3e se retourne contre. Même volant, 3 trajets très différents."
+        },
+        {
+          "id": "CFS.2.S3.E2",
+          "type": "qcm",
+          "question": "Dans la vraie vie, se détourner ressemble le plus souvent à :",
+          "options": [
+            "un refus argumenté et frontal",
+            "un \"hmm\" distrait, les yeux sur un écran",
+            "une porte qui claque"
+          ],
+          "bonneReponse": 1,
+          "feedback": "c'est bien le problème : ça ne ressemble à rien. Ni méchanceté, ni décision, juste une absence de quelques secondes. C'est pour ça qu'on peut user beaucoup sans rien faire de mal."
+        },
+        {
+          "id": "CFS.2.S3.E3",
+          "type": "remise_en_ordre",
+          "consigne": "Remets dans l'ordre le pas maintenant qui se tourne vers l'autre.",
+          "items": [
+            "donner un rendez-vous précis : 2 minutes, ou après ce créneau",
+            "dire honnêtement que le moment tombe mal",
+            "répondre alors au signal, pas seulement au sujet",
+            "tenir le rendez-vous sans qu'on te le rappelle"
+          ],
+          "ordreCorrect": [1, 0, 3, 2],
+          "feedback": "l'honnêteté ouvre, le rendez-vous engage, et le tenir sans rappel fait toute la valeur. Tu remarques que ce petit protocole ressemble déjà à de la fiabilité ? Le niveau 3 t'attend."
+        },
+        {
+          "id": "CFS.2.S3.E4",
+          "type": "vrai_faux",
+          "affirmation": "Se détourner est, la plupart du temps, un geste hostile et volontaire.",
+          "bonneReponse": false,
+          "feedback": "faux. C'est presque toujours de la distraction. Rarement hostile, jamais neutre : c'est cette nuance qui rend ce niveau si utile, parce qu'on peut corriger une distraction, pas une intention qu'on n'a jamais eue."
+        },
+        {
+          "id": "CFS.2.S3.E5",
+          "type": "auto_positionnement",
+          "question": "Photo 2 du fil rouge. Quand tu te détournes d'un signal, c'est surtout à cause de :",
+          "options": [
+            "l'écran et l'attention déjà prise",
+            "la fatigue, plus d'énergie en fin de journée",
+            "l'agacement du moment",
+            "la peur de la conversation qui pourrait suivre"
+          ],
+          "feedbacksParOption": [
+            "l'écran : de loin le plus fréquent. La session 5 te proposera une focale très concrète.",
+            "la fatigue : ta réponse différée existe. Le pas maintenant tenu est fait exactement pour tes soirées vides.",
+            "l'agacement : le nommer, c'est déjà le désarmer à moitié. Le rattrapage de demain va t'aider.",
+            "la peur de la suite : belle lucidité. Le niveau 4 ouvrira cette porte en douceur, à ton rythme."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "CFS.2.F3",
+        "texte": "3 réponses possibles à un signal : se tourner vers, se détourner, se retourner contre. Et un pas maintenant honnête, avec un rendez-vous précis tenu sans rappel, c'est se tourner vers l'autre, en différé."
       },
-      {
-       "texte": "tu dors ? dit tout bas dans le noir",
-       "categorie": 0
+      "action": {
+        "declencheur": "quand un signal tombe au mauvais moment aujourd'hui, les mains prises, la tête pleine.",
+        "action": "je dis que le moment tombe mal, je donne un rendez-vous précis, et je le tiens sans qu'on me le rappelle.",
+        "variante": "ce soir, demande à «p» à quel moment de la journée une perche est passée près de toi sans que tu la voies.",
+        "varianteBis": "note ton pas maintenant du jour, et coche mentalement le rendez-vous une fois tenu.",
+        "varianteBisLabel": "Variante solo"
+      },
+      "aDemain": "demain, la bonne nouvelle du niveau : rater un moment, ce n'est pas le perdre, si tu sais revenir."
+    },
+    {
+      "numero": 4,
+      "titre": "le retour après coup",
+      "rappels": [
+        {
+          "id": "CFS.2.S4.R1",
+          "type": "qcm",
+          "question": "Laquelle de ces réponses ne fait pas partie des 3 réponses possibles à un signal ?",
+          "options": [
+            "se tourner vers",
+            "se détourner",
+            "se justifier"
+          ],
+          "bonneReponse": 2,
+          "feedback": "le trio, c'est se tourner vers, se détourner, se retourner contre. La justification arrive souvent après coup, et tu vas voir aujourd'hui qu'il existe mieux.",
+          "contexte": "Hier."
+        },
+        {
+          "id": "CFS.2.S4.R2",
+          "type": "vrai_faux",
+          "affirmation": "Un pas maintenant honnête, avec un rendez-vous précis tenu sans rappel, compte comme se détourner.",
+          "bonneReponse": false,
+          "feedback": "faux. C'est se tourner vers, en différé. Tenir le rendez-vous sans rappel fait toute la valeur du geste."
+        }
+      ],
+      "fiche": {
+        "titre": "le rattrapage",
+        "resume": "Tu vas rater des moments, comme tout le monde. La bonne nouvelle : un moment raté n'écrit rien de définitif, parce que **le retour après coup décide de la trace**. Le rattrapage, c'est le se tourner vers différé, de ta propre initiative. Il est **léger**, sans cérémonie ; **précis**, il nomme le moment exact ; **rapide de préférence, jamais périmé**. C'est la responsabilité en version micro : un **j'ai**, pas un \"oui mais\".",
+        "contenu": "Tu vas rater des moments. Tout le monde en rate, même avec le meilleur radar du monde, et c'est la bonne nouvelle du niveau : un moment raté n'écrit rien de définitif, parce que **le retour après coup décide de la trace**. Le rattrapage, c'est le se tourner vers différé, de ta propre initiative : \"tout à l'heure, tu voulais me montrer un truc, montre-moi maintenant\".\n\nSes 3 qualités. **Léger** : pas de cérémonie, pas de grand pardon pour un \"hmm\" distrait. **Précis** : il nomme le moment exact, ce qui prouve que tu l'as vu. **Rapide de préférence, jamais périmé** : ce soir vaut mieux que demain, et demain vaut infiniment mieux que jamais. Tu reconnais au passage une brique du niveau 1 : la responsabilité, en version micro. Pas de plaidoirie, pas de \"oui mais j'étais fatigué\", juste un **j'ai** : \"j'ai zappé ton histoire tout à l'heure, je veux la vraie version\".\n\nPourquoi le rattrapage pèse-t-il presque autant que l'instant lui-même ? Parce qu'il montre quelque chose que la réponse en direct ne montre pas : ton radar continue de tourner après coup. Rater puis revenir prouve que l'autre compte hors du moment, quand plus rien ne le réclame. Beaucoup de couples solides ne sont pas des couples qui ratent peu, ce sont des couples qui reviennent bien.\n\nUne frontière, pour finir : le rattrapage soigne les micro-détournements du quotidien. Ce qui laisse une vraie marque, la promesse importante ratée, la confidence répétée, demande une grammaire complète de réparation, et elle a son niveau entier, le niveau 8. Ici, on répare léger, à hauteur de moments. Et on balaie devant son propre radar : le rattrapage se pratique, il ne s'exige pas de «p»."
+      },
+      "exercices": [
+        {
+          "id": "CFS.2.S4.E1",
+          "type": "qcm_multi",
+          "question": "Coche les qualités d'un bon rattrapage.",
+          "options": [
+            "léger, sans cérémonie",
+            "précis : il nomme le moment exact",
+            "solennel, avec de longues excuses",
+            "rapide de préférence, mais jamais périmé",
+            "conditionné à un rattrapage en retour"
+          ],
+          "bonnesReponses": [0, 1, 3],
+          "feedback": "la solennité écrase un micro-moment, et la condition rouvre une comptabilité. Un rattrapage réussi tient en 1 phrase et ne demande rien en échange."
+        },
+        {
+          "id": "CFS.2.S4.E2",
+          "type": "qcm",
+          "question": "Hier soir, sur le canapé, «p» a tendu le téléphone pour te montrer une vidéo. Tu as répondu \"hmm\" sans lever les yeux. Ce matin, ça te revient. Le rattrapage qui tient la route, c'est :",
+          "options": [
+            "faire comme si de rien n'était, c'est du passé",
+            "\"hier tu voulais me montrer un truc et j'étais ailleurs : montre-moi maintenant\"",
+            "présenter des excuses solennelles sur ton rapport aux écrans"
+          ],
+          "bonneReponse": 1,
+          "feedback": "léger, précis, pas périmé. La vidéo n'a probablement aucune importance, et c'est exactement pour ça que ton retour en a beaucoup : il ne reste que le signal."
+        },
+        {
+          "id": "CFS.2.S4.E3",
+          "type": "association",
+          "consigne": "Associe chaque phrase du lendemain à ce qu'elle fabrique.",
+          "gauche": [
+            "\"tout à l'heure tu disais qu'il t'était arrivé un truc : raconte\"",
+            "\"t'avais qu'à le dire plus fort\"",
+            "\"oui oui, je t'écoutais\"",
+            "\"j'ai zappé ton histoire, je veux la vraie version\""
+          ],
+          "droite": [
+            "le détournement maquillé",
+            "un tournant différé",
+            "la responsabilité version micro",
+            "la faute renvoyée"
+          ],
+          "paires": [[0, 1], [1, 3], [2, 0], [3, 2]],
+          "feedback": "4 lendemains pour le même moment raté. Un seul rouvre la porte sans procès : celui qui nomme le moment et qui assume, sans plaidoirie."
+        },
+        {
+          "id": "CFS.2.S4.E4",
+          "type": "qcm",
+          "question": "Pourquoi le rattrapage pèse-t-il presque autant que l'instant lui-même ?",
+          "options": [
+            "parce qu'il efface le moment raté des mémoires",
+            "parce qu'il prouve que ton radar tourne encore après coup : l'autre compte hors du moment",
+            "parce qu'il évite d'avoir à se tourner vers l'autre en direct"
+          ],
+          "bonneReponse": 1,
+          "feedback": "revenir quand plus rien ne le réclame, c'est l'information la plus rassurante qui existe sur ton attention. Rater puis bien revenir vaut souvent mieux que réussir distraitement."
+        },
+        {
+          "id": "CFS.2.S4.E5",
+          "type": "tri",
+          "consigne": "Classe chaque situation : rattrapage léger, ou grammaire de réparation du niveau 8 ?",
+          "categories": [
+            "Rattrapage léger",
+            "Grammaire de réparation (niveau 8)"
+          ],
+          "items": [
+            { "texte": "un \"hmm\" distrait devant une vidéo hier soir", "categorie": 0 },
+            { "texte": "une confidence répétée à quelqu'un d'autre", "categorie": 1 },
+            { "texte": "un \"regarde le ciel\" manqué en promenade", "categorie": 0 },
+            { "texte": "une promesse importante ratée qui laisse une marque", "categorie": 1 },
+            { "texte": "une anecdote de boulot zappée dans la voiture", "categorie": 0 },
+            { "texte": "un rendez-vous d'anniversaire oublié", "categorie": 1 }
+          ],
+          "feedback": "à chaque taille d'accroc son outil. Le rattrapage soigne les micro-détournements ; ce qui laisse une marque t'attend au niveau 8, avec une grammaire complète."
+        }
+      ],
+      "memo": {
+        "id": "CFS.2.F4",
+        "texte": "rater un moment n'écrit rien de définitif : le retour après coup décide de la trace. Un bon rattrapage est léger, précis, jamais périmé, et il commence par \"j'ai\", pas par \"oui mais\"."
+      },
+      "action": {
+        "declencheur": "quand je réalise, ce soir ou demain matin, que j'ai laissé passer un signal.",
+        "action": "je reviens dessus en 1 phrase légère qui nomme le moment : \"tout à l'heure, tu voulais me montrer un truc, montre-moi\".",
+        "variante": "si «p» tente un rattrapage vers toi aujourd'hui, accueille-le simplement, sans ressortir le moment raté.",
+        "varianteBis": "note le moment raté et le rattrapage fait, côte à côte. Tu verras vite lequel des 2 pèse le plus.",
+        "varianteBisLabel": "Variante solo"
+      },
+      "aDemain": "demain, tu choisis ta fenêtre : le moment témoin qui va t'entraîner jusqu'au bout de la dimension."
+    },
+    {
+      "numero": 5,
+      "titre": "ton moment témoin",
+      "rappels": [
+        {
+          "id": "CFS.2.S5.R1",
+          "type": "qcm",
+          "question": "Ce qui décide de la trace d'un moment raté, c'est :",
+          "options": [
+            "la gravité du sujet manqué",
+            "le retour après coup",
+            "le nombre de moments réussis avant"
+          ],
+          "bonneReponse": 1,
+          "feedback": "léger, précis, jamais périmé. Le rattrapage, c'est l'assurance de ton radar.",
+          "contexte": "Hier."
+        },
+        {
+          "id": "CFS.2.S5.R2",
+          "type": "vrai_faux",
+          "affirmation": "Les signaux se déguisent en banalités parce qu'une banalité ignorée blesse moins qu'une demande refusée.",
+          "bonneReponse": true,
+          "feedback": "vrai. Le déguisement est une protection. Ton radar sait maintenant voir la perche sous l'anodin, il ne reste plus qu'à lui donner un terrain d'entraînement.",
+          "contexte": "Retour à la session 2."
+        }
+      ],
+      "fiche": {
+        "titre": "la fenêtre d'entraînement",
+        "resume": "Vouloir attraper tous les moments, c'est le meilleur moyen de n'en attraper aucun. Tu choisis une **focale** : ton **moment témoin**, là où, chez vous, la confiance se joue le plus souvent. 3 critères : **récurrent**, **précis** (un lieu, une heure, un geste) et **à ta portée**. C'est ta fenêtre d'entraînement pour la dimension. Les règles : on s'y observe soi, on ne teste pas «p», et on ne **compte pas les points**.",
+        "contenu": "Pour bien choisir ton moment témoin, 3 critères. **Récurrent** : il revient plusieurs fois par semaine. **Précis** : un lieu, une heure, un geste, le retour à la maison vers 19 h, la cuisine du dîner, le canapé du soir. **À ta portée** : ce qui s'y entraîne, c'est ta réponse à toi. À quoi il sert : c'est ta fenêtre d'entraînement pour toute la dimension, le terrain où ta brique sensible respire, et il te suivra jusqu'aux pactes du niveau 10. Les règles du témoin ne se négocient pas : on s'y **observe soi**, on ne teste pas «p», on ne guette personne, et on ne **compte pas les points**. Une fenêtre éclaire, elle ne surveille pas.\n\nPourquoi une seule fenêtre ? Parce que l'attention est une ressource limitée : 1 moment net vaut mieux que 10 moments flous, et ce que tu apprends dans ta fenêtre déborde tout seul sur le reste de la semaine. Si aucun moment récurrent ne te saute aux yeux, prends le retour à la maison par défaut : c'est le carrefour le plus fréquenté des couples qui vivent ensemble, celui où les perches et les fatigues se croisent. Si vous vivez à distance ou en horaires décalés, la fenêtre peut être un appel du soir ou un trajet partagé. Et si ton moment témoin implique un écran, commence par le tien : c'est la seule partie du décor qui t'obéit.\n\nDernier mot : la fenêtre n'est pas un examen hebdomadaire de votre couple, c'est un endroit où ton regard s'entraîne. Les jours sans, elle reste une fenêtre, pas un tribunal.\n\nLa promesse du niveau 3 : Au niveau 3, tu passes la fiabilité au microscope : pourquoi les petites paroles tenues pèsent plus lourd que les grandes preuves, et comment promettre moins pour tenir mieux."
+      },
+      "exercices": [
+        {
+          "id": "CFS.2.S5.E1",
+          "type": "remise_en_ordre",
+          "consigne": "Remets dans l'ordre le choix d'un moment témoin.",
+          "items": [
+            "le rendre précis : un lieu, une heure, un geste",
+            "repérer le moment récurrent où ça se joue le plus chez vous",
+            "décider de l'observer 1 semaine, sans rien tester",
+            "vérifier qu'il est à ta portée : ce qui s'y entraîne, c'est ta réponse"
+          ],
+          "ordreCorrect": [1, 0, 3, 2],
+          "feedback": "récurrent, précis, à ta portée, observé sans test : ta fenêtre est posée dans les règles, et elle va servir longtemps."
+        },
+        {
+          "id": "CFS.2.S5.E2",
+          "type": "qcm",
+          "question": "Matin de retard. «p» tourne dans l'appartement : \"quelqu'un a vu mes clés ?\". Tu as ton café dans une main, et 2 options dans l'autre. Le se tourner vers minimal, ici, c'est :",
+          "options": [
+            "soupirer : \"comme d'habitude...\"",
+            "lever les yeux 10 secondes : \"regarde la coupelle de l'entrée, je crois les avoir vues là\"",
+            "continuer ton café, chacun sa bataille"
+          ],
+          "bonneReponse": 1,
+          "feedback": "10 secondes, et le moment est gagné. Le soupir se retourne contre, le café se détourne. Les matins pressés sont pleins de moments témoins : courts, récurrents, révélateurs."
+        },
+        {
+          "id": "CFS.2.S5.E3",
+          "type": "vrai_faux",
+          "affirmation": "Le moment témoin sert à vérifier chaque semaine la réaction de «p».",
+          "bonneReponse": false,
+          "feedback": "faux. La fenêtre t'entraîne toi. On y observe des situations et sa propre réponse, jamais une personne. Tester ou guetter abîmerait exactement ce que tu cherches à faire grandir."
+        },
+        {
+          "id": "CFS.2.S5.E4",
+          "type": "association",
+          "consigne": "Associe chaque moment témoin possible à son signal typique.",
+          "gauche": [
+            "le retour à la maison",
+            "la cuisine du soir",
+            "le trajet à 2",
+            "le canapé du soir"
+          ],
+          "droite": [
+            "la radio qu'on baisse pour parler",
+            "le \"tu sais quoi\" lancé depuis l'entrée",
+            "le téléphone tendu, \"regarde ça\"",
+            "la cuillère tendue à goûter"
+          ],
+          "paires": [[0, 1], [1, 3], [2, 0], [3, 2]],
+          "feedback": "tu viens de relire ta semaine de scènes en une seule carte. Chacune peut devenir ta fenêtre : choisis celle qui revient le plus souvent chez vous."
+        },
+        {
+          "id": "CFS.2.S5.E5",
+          "type": "auto_positionnement",
+          "kicker": "Verdict du fil rouge",
+          "question": "Verdict du fil rouge : votre moment témoin, celui où la confiance se joue le plus souvent chez vous, c'est :",
+          "options": [
+            "le retour à la maison",
+            "les repas et la cuisine",
+            "les trajets et les sorties",
+            "le soir, canapé et écrans",
+            "le matin pressé"
+          ],
+          "feedbacksParOption": [
+            "le retour à la maison : le carrefour le plus fréquenté, là où tes perches et tes fatigues se croisent chaque jour.",
+            "les repas et la cuisine : un terrain riche en signaux. La cuillère tendue n'a pas fini de te parler.",
+            "les trajets et les sorties : dans une voiture, les perches s'entendent bien. Belle fenêtre.",
+            "le soir, canapé et écrans : la fenêtre la plus exigeante et la plus payante. Commence par ton écran à toi.",
+            "le matin pressé : des moments courts et révélateurs, parfaits pour 10 secondes bien placées."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "CFS.2.F5",
+        "texte": "ton moment témoin est ta fenêtre d'entraînement : récurrent, précis, à ta portée, observé 1 semaine sans rien tester. On y entraîne son regard, on n'y compte pas les points."
+      },
+      "action": {
+        "declencheur": "quand mon moment témoin arrive cette semaine.",
+        "action": "je tente 1 fois le se tourner vers en direct, ou le rattrapage si je le rate, et je note en 1 phrase ce que ça a changé.",
+        "variante": "dimanche, lisez-vous vos phrases de la semaine, sans débat, juste pour voir.",
+        "varianteBis": "garde ta phrase précieusement, elle ouvre le niveau 3.",
+        "varianteBisLabel": "Variante solo",
+        "saisie": {
+          "id": "CFS.2.S5.PRED",
+          "etiquette": "Ton pari pour le niveau 3",
+          "placeholder": "Ce qu'a changé mon se tourner vers (ou mon rattrapage) dans le moment témoin, noté en 1 phrase : tenté en direct, rattrapé après coup, ou le moment ne s'est pas présenté"
+        }
       }
-     ],
-     "feedback": "le signal attend quelque chose de toi, l'information non. Dans le doute, la question du radar tranche : est-ce qu'une réponse de 10 secondes ferait une différence ? Si oui, c'est probablement une perche."
-    },
-    {
-     "id": "CFS.2.S2.E4",
-     "type": "qcm_multi",
-     "question": "Coche tout ce qui décrit bien un signal de connexion.",
-     "options": [
-      "il se déguise en banalité",
-      "il annonce toujours son importance",
-      "il peut être un objet tendu, un geste, un silence qui s'approche",
-      "il pose tout bas une question de confiance",
-      "il exige une réponse enthousiaste immédiate"
-     ],
-     "bonnesReponses": [
-      0,
-      2,
-      3
-     ],
-     "feedback": "ni annonce, ni exigence d'enthousiasme : un signal demande une présence, pas une performance. C'est ce qui le rend accessible même les jours sans essence."
-    },
-    {
-     "id": "CFS.2.S2.E5",
-     "type": "vrai_faux",
-     "affirmation": "Le déguisement des signaux est une protection : une banalité ignorée blesse moins qu'une demande refusée.",
-     "bonneReponse": true,
-     "feedback": "vrai. Chacun s'habille d'anodin pour garder une sortie honorable. Ton radar sert exactement à ça : voir la perche sous la banalité, sans obliger l'autre à se découvrir."
     }
-   ],
-   "memo": {
-    "id": "CFS.2.F2",
-    "texte": "un signal de connexion se déguise en banalité : une phrase-perche, un objet tendu, un geste, un silence qui s'approche. Réponds au signal, pas au sujet : la question posée tout bas est est-ce que je peux compter sur toi, là, maintenant."
-   },
-   "action": {
-    "declencheur": "quand une banalité qui attend quelque chose passe près de moi aujourd'hui.",
-    "action": "je réponds au signal, pas au sujet : je me tourne vraiment, même 10 secondes.",
-    "variante": "tends toi-même 1 perche minuscule dans la journée, une photo, une anecdote, un goûte ça, pour sentir le moment depuis l'autre rive.",
-    "varianteBis": "note les 2 déguisements préférés des signaux chez vous, ceux que tu croises le plus souvent.",
-    "varianteBisLabel": "Variante solo"
-   },
-   "aDemain": "demain, le cœur du niveau : les 3 réponses possibles à un signal, et leur vrai coût."
-  },
-  {
-   "numero": 3,
-   "titre": "les 3 réponses",
-   "rappels": [
-    {
-     "id": "CFS.2.S3.R1",
-     "type": "qcm",
-     "question": "Un signal de connexion ressemble le plus souvent à :",
-     "options": [
-      "une déclaration solennelle",
-      "une banalité qui attend quelque chose",
-      "une critique voilée"
-     ],
-     "bonneReponse": 1,
-     "feedback": "phrase-perche, objet tendu, geste, silence qui s'approche. Ton radar est réglé, on passe aux réponses.",
-     "contexte": "Hier."
-    },
-    {
-     "id": "CFS.2.S3.R2",
-     "type": "vrai_faux",
-     "affirmation": "Sous son déguisement, chaque signal pose tout bas la question : est-ce que je peux compter sur toi, là, maintenant ?",
-     "bonneReponse": true,
-     "feedback": "vrai. Et c'est pour ça que la réponse pèse plus que le sujet. Voyons maintenant les 3 réponses possibles."
-    }
-   ],
-   "fiche": {
-    "titre": "se tourner vers, se détourner, se retourner contre",
-    "resume": "Face à un signal, il n'existe que 3 réponses. **Se tourner vers** : répondre au signal, même petitement. 10 secondes de vraie présence suffisent souvent, un regard levé, une question, un goûter la sauce. **Se détourner** : laisser passer, le plus souvent par distraction, écran, fatigue, tête ailleurs. C'est rarement hostile, et ce n'est jamais neutre : pour la personne qui a tendu la perche, l'effet est le même que si le signal n'existait pas. **Se retourner contre** : accueillir la perche par l'agacement, le sarcasme ou la leçon, tu choisis maintenant pour me raconter ça ? C'est la réponse la plus chère payée, parce qu'elle punit la tentative elle-même. Et une découverte précieuse : le **pas maintenant tenu** appartient à la première famille. Dire honnêtement que le moment tombe mal, donner un rendez-vous précis, et le tenir sans qu'on te le rappelle, c'est se tourner vers l'autre, en différé.",
-    "contenu": "Pourquoi la distraction use-t-elle plus que le désaccord ? Parce qu'un désaccord répond : il prend la perche au sérieux, même pour la contester. La distraction, elle, annule : pendant quelques secondes, la personne qui a tendu la main n'existe pas. Personne ne s'en formalise sur un épisode, et personne ne résiste à des années d'épisodes. C'est l'érosion silencieuse du début de ce niveau : pas de crise, pas de dispute, juste des perches qui tombent dans le vide et qui, un jour, cessent d'être tendues. Un mot sérieux, enfin, sur la 3e réponse : si le se retourner contre est devenu le climat, si la moquerie et le mépris accueillent la moindre perche, si tendre la main fait peur, ce n'est plus un chantier de micro-moments. Le 3919, anonyme et gratuit, existe pour en parler, et le 17 en cas d'urgence."
-   },
-   "exercices": [
-    {
-     "id": "CFS.2.S3.E1",
-     "type": "qcm",
-     "question": "Sur la route, «p» baisse la radio : j'ai repensé à un truc bizarre au boulot. Tu conduis, et la circulation demande une vraie attention. Laquelle de ces réponses se tourne vers «p» ?",
-     "options": [
-      "hmm, les yeux sur la route, l'esprit déjà ailleurs",
-      "raconte, je t'écoute en conduisant, ou : attends le prochain feu, je veux t'écouter pour de vrai",
-      "là tout de suite, avec cette circulation, sérieusement ?"
-     ],
-     "bonneReponse": 1,
-     "feedback": "les 2 versions répondent au signal, l'une en direct, l'autre en différé assumé. Le hmm se détourne, la 3e se retourne contre. Même volant, 3 trajets très différents."
-    },
-    {
-     "id": "CFS.2.S3.E2",
-     "type": "qcm",
-     "question": "Dans la vraie vie, se détourner ressemble le plus souvent à :",
-     "options": [
-      "un refus argumenté et frontal",
-      "un hmm distrait, les yeux sur un écran",
-      "une porte qui claque"
-     ],
-     "bonneReponse": 1,
-     "feedback": "c'est bien le problème : ça ne ressemble à rien. Ni méchanceté, ni décision, juste une absence de quelques secondes. C'est pour ça qu'on peut éroder beaucoup en ne faisant rien de mal."
-    },
-    {
-     "id": "CFS.2.S3.E3",
-     "type": "remise_en_ordre",
-     "consigne": "Remets dans l'ordre le pas maintenant qui se tourne vers l'autre.",
-     "items": [
-      "donner un rendez-vous précis : 2 minutes, ou après ce créneau",
-      "dire honnêtement que le moment tombe mal",
-      "répondre alors au signal, pas seulement au sujet",
-      "tenir le rendez-vous sans qu'on te le rappelle"
-     ],
-     "ordreCorrect": [
-      1,
-      0,
-      3,
-      2
-     ],
-     "feedback": "l'honnêteté ouvre, le rendez-vous engage, la tenue sans rappel fait toute la valeur. Tu remarqueras que ce petit protocole ressemble déjà à de la fiabilité : le niveau 3 t'attend au tournant."
-    },
-    {
-     "id": "CFS.2.S3.E4",
-     "type": "vrai_faux",
-     "affirmation": "Se détourner est, la plupart du temps, un geste hostile et volontaire.",
-     "bonneReponse": false,
-     "feedback": "faux. C'est presque toujours de la distraction. Rarement hostile, jamais neutre : la nuance exacte qui rend ce niveau si utile, parce qu'on peut corriger une distraction, pas une intention qu'on n'a jamais eue."
-    },
-    {
-     "id": "CFS.2.S3.E5",
-     "type": "auto_positionnement",
-     "question": "Photo 2 du fil rouge. Quand tu te détournes d'un signal, c'est surtout à cause de :",
-     "options": [
-      "l'écran et l'attention déjà prise",
-      "la fatigue, plus d'essence en fin de journée",
-      "l'agacement du moment",
-      "la peur de la conversation qui pourrait suivre"
-     ],
-     "feedbacksParOption": [
-      "l'écran : le plus répandu de loin, et la session 5 te proposera une focale très concrète.",
-      "la fatigue : ta réponse différée existe, le pas maintenant tenu est fait exactement pour tes soirées vides.",
-      "l'agacement : le nommer, c'est déjà le désarmer à moitié, et le rattrapage de demain t'ira bien.",
-      "la peur de la suite : belle lucidité. Le niveau 4 ouvrira cette porte en douceur, à ton rythme."
-     ],
-     "stocke": true
-    }
-   ],
-   "memo": {
-    "id": "CFS.2.F3",
-    "texte": "3 réponses possibles à un signal : se tourner vers, se détourner, se retourner contre. Et un pas maintenant honnête, avec un rendez-vous précis tenu sans rappel, se tourne vers l'autre, en différé."
-   },
-   "action": {
-    "declencheur": "quand un signal tombe au mauvais moment aujourd'hui, mains prises, tête pleine.",
-    "action": "je dis que le moment tombe mal, je donne un rendez-vous précis, et je le tiens sans qu'on me le rappelle.",
-    "variante": "ce soir, demande à «p» le moment de la journée où une perche est passée près de toi sans que tu la voies.",
-    "varianteBis": "note ton pas maintenant du jour et coche mentalement le rendez-vous une fois tenu.",
-    "varianteBisLabel": "Variante solo"
-   },
-   "aDemain": "demain, la bonne nouvelle du niveau : rater un moment n'est pas le perdre, si tu sais revenir."
-  },
-  {
-   "numero": 4,
-   "titre": "le retour après coup",
-   "rappels": [
-    {
-     "id": "CFS.2.S4.R1",
-     "type": "qcm",
-     "question": "Laquelle de ces réponses ne fait pas partie des 3 réponses possibles à un signal ?",
-     "options": [
-      "se tourner vers",
-      "se détourner",
-      "se justifier"
-     ],
-     "bonneReponse": 2,
-     "feedback": "le trio, c'est se tourner vers, se détourner, se retourner contre. La justification, elle, arrive souvent après coup, et tu vas voir aujourd'hui qu'il existe mieux.",
-     "contexte": "Hier."
-    },
-    {
-     "id": "CFS.2.S4.R2",
-     "type": "vrai_faux",
-     "affirmation": "Un pas maintenant honnête, avec un rendez-vous précis tenu sans rappel, compte comme se détourner.",
-     "bonneReponse": false,
-     "feedback": "faux. C'est se tourner vers, en différé. La tenue du rendez-vous sans rappel fait toute la valeur du geste."
-    }
-   ],
-   "fiche": {
-    "titre": "le rattrapage",
-    "resume": "Tu vas rater des moments. Tout le monde en rate, même avec le meilleur radar du monde, et c'est la bonne nouvelle du niveau : un moment raté n'écrit rien de définitif, parce que **le retour après coup décide de la trace**. Le rattrapage, c'est le se tourner vers différé de ta propre initiative : tout à l'heure, tu voulais me montrer un truc, montre-moi maintenant. Ses 3 qualités : **léger**, pas de cérémonie, pas de grand pardon pour un hmm distrait ; **précis**, il nomme le moment exact, ce qui prouve que tu l'as vu ; **rapide de préférence, jamais périmé**, ce soir vaut mieux que demain, et demain vaut infiniment mieux que jamais. Tu reconnais au passage une brique du niveau 1 : la responsabilité, en version micro. Pas de plaidoirie, pas de oui mais j'étais fatigué, juste un **j'ai** : j'ai zappé ton histoire tout à l'heure, je veux la vraie version.",
-    "contenu": "Pourquoi le rattrapage pèse-t-il presque autant que l'instant lui-même ? Parce qu'il révèle quelque chose que la réponse en direct ne montre pas : ton radar continue de tourner après coup. Rater puis revenir prouve que l'autre compte hors du moment, quand plus rien ne le réclame. Beaucoup de couples solides ne sont pas des couples qui ratent peu, ce sont des couples qui reviennent bien. Une frontière, pour finir : le rattrapage soigne les micro-détournements du quotidien. Ce qui laisse une vraie marque, la promesse importante ratée, la confidence répétée, relève d'une grammaire complète de réparation, et elle a son niveau entier, le niveau 8. Ici, on répare léger, à hauteur de moments. Et on balaie devant son propre radar : le rattrapage se pratique, il ne s'exige pas de «p»."
-   },
-   "exercices": [
-    {
-     "id": "CFS.2.S4.E1",
-     "type": "qcm_multi",
-     "question": "Coche les qualités d'un bon rattrapage.",
-     "options": [
-      "léger, sans cérémonie",
-      "précis : il nomme le moment exact",
-      "solennel, avec de longues excuses",
-      "rapide de préférence, mais jamais périmé",
-      "conditionné à un rattrapage en retour"
-     ],
-     "bonnesReponses": [
-      0,
-      1,
-      3
-     ],
-     "feedback": "la solennité écrase un micro-moment, et la condition rouvre une comptabilité. Un rattrapage réussi tient en 1 phrase et ne demande rien en échange."
-    },
-    {
-     "id": "CFS.2.S4.E2",
-     "type": "qcm",
-     "question": "Hier soir, canapé, «p» a tendu le téléphone pour te montrer une vidéo. Tu as répondu hmm sans lever les yeux. Ce matin, ça te revient. Le rattrapage qui tient la route, c'est :",
-     "options": [
-      "faire comme si de rien, c'est du passé",
-      "hier tu voulais me montrer un truc et j'étais ailleurs : montre-moi maintenant",
-      "présenter des excuses solennelles sur ton rapport aux écrans"
-     ],
-     "bonneReponse": 1,
-     "feedback": "léger, précis, pas périmé. La vidéo n'a probablement aucune importance, et c'est exactement pour ça que ton retour en a beaucoup : il ne reste que le signal."
-    },
-    {
-     "id": "CFS.2.S4.E3",
-     "type": "association",
-     "consigne": "Associe chaque phrase du lendemain à ce qu'elle fabrique.",
-     "gauche": [
-      "tout à l'heure tu disais qu'il t'était arrivé un truc : raconte",
-      "t'avais qu'à le dire plus fort",
-      "oui oui, je t'écoutais",
-      "j'ai zappé ton histoire, je veux la vraie version"
-     ],
-     "droite": [
-      "le détournement maquillé",
-      "un tournant différé",
-      "la responsabilité version micro",
-      "la faute renvoyée"
-     ],
-     "paires": [
-      [
-       0,
-       1
-      ],
-      [
-       1,
-       3
-      ],
-      [
-       2,
-       0
-      ],
-      [
-       3,
-       2
-      ]
-     ],
-     "feedback": "4 lendemains pour le même moment raté. Un seul rouvre la porte sans procès : celui qui nomme et qui assume, sans plaidoirie."
-    },
-    {
-     "id": "CFS.2.S4.E4",
-     "type": "qcm",
-     "question": "Pourquoi le rattrapage pèse-t-il presque autant que l'instant lui-même ?",
-     "options": [
-      "parce qu'il efface le moment raté des mémoires",
-      "parce qu'il prouve que ton radar tourne encore après coup : l'autre compte hors du moment",
-      "parce qu'il évite d'avoir à se tourner vers l'autre en direct"
-     ],
-     "bonneReponse": 1,
-     "feedback": "revenir quand plus rien ne le réclame, c'est l'information la plus rassurante qui existe sur ton attention. Rater puis revenir bien vaut souvent mieux que réussir distraitement."
-    },
-    {
-     "id": "CFS.2.S4.E5",
-     "type": "tri",
-     "consigne": "Classe chaque situation : rattrapage léger, ou grammaire de réparation du niveau 8 ?",
-     "categories": [
-      "Rattrapage léger",
-      "Grammaire de réparation (niveau 8)"
-     ],
-     "items": [
-      {
-       "texte": "un hmm distrait devant une vidéo hier soir",
-       "categorie": 0
-      },
-      {
-       "texte": "une confidence répétée à un tiers",
-       "categorie": 1
-      },
-      {
-       "texte": "un regarde le ciel manqué en promenade",
-       "categorie": 0
-      },
-      {
-       "texte": "une promesse importante ratée qui laisse une marque",
-       "categorie": 1
-      },
-      {
-       "texte": "une anecdote de boulot zappée dans la voiture",
-       "categorie": 0
-      },
-      {
-       "texte": "un rendez-vous d'anniversaire oublié",
-       "categorie": 1
-      }
-     ],
-     "feedback": "à chaque taille d'accroc son outil. Le rattrapage soigne les micro-détournements ; ce qui laisse une marque t'attend au niveau 8, avec une grammaire complète."
-    }
-   ],
-   "memo": {
-    "id": "CFS.2.F4",
-    "texte": "rater un moment n'écrit rien de définitif : le retour après coup décide de la trace. Un bon rattrapage est léger, précis, jamais périmé, et il commence par j'ai, pas par oui mais."
-   },
-   "action": {
-    "declencheur": "quand je réalise, ce soir ou demain matin, avoir laissé passer un signal.",
-    "action": "je reviens dessus en 1 phrase légère qui nomme le moment : tout à l'heure tu voulais me montrer un truc, montre-moi.",
-    "variante": "si «p» tente un rattrapage vers toi aujourd'hui, accueille-le simplement, sans ressortir le moment raté.",
-    "varianteBis": "note le moment raté et le rattrapage fait, côte à côte. Tu verras vite lequel des 2 pèse le plus.",
-    "varianteBisLabel": "Variante solo"
-   },
-   "aDemain": "demain, tu choisis ta fenêtre : le moment témoin qui va t'entraîner jusqu'au bout de la dimension."
-  },
-  {
-   "numero": 5,
-   "titre": "ton moment témoin",
-   "rappels": [
-    {
-     "id": "CFS.2.S5.R1",
-     "type": "qcm",
-     "question": "Ce qui décide de la trace d'un moment raté, c'est :",
-     "options": [
-      "la gravité du sujet manqué",
-      "le retour après coup",
-      "le nombre de moments réussis avant"
-     ],
-     "bonneReponse": 1,
-     "feedback": "léger, précis, jamais périmé. Le rattrapage est l'assurance de ton radar.",
-     "contexte": "Hier."
-    },
-    {
-     "id": "CFS.2.S5.R2",
-     "type": "vrai_faux",
-     "affirmation": "Les signaux se déguisent en banalités parce qu'une banalité ignorée blesse moins qu'une demande refusée.",
-     "bonneReponse": true,
-     "feedback": "vrai. Le déguisement est une protection. Ton radar sait maintenant voir la perche sous l'anodin, il ne reste qu'à lui donner un terrain d'entraînement.",
-     "contexte": "Retour à la session 2."
-    }
-   ],
-   "fiche": {
-    "titre": "la fenêtre d'entraînement",
-    "resume": "Vouloir attraper tous les moments de la semaine, c'est le meilleur moyen de n'en attraper aucun. On choisit une **focale** : ton **moment témoin**, le moment récurrent où, chez vous, la confiance se fait ou se rate le plus souvent. Pour bien le choisir, 3 critères : **récurrent**, il revient plusieurs fois par semaine ; **précis**, un lieu, une heure, un geste, le retour à la maison vers 19 h, la cuisine du dîner, le canapé du soir ; **à ta portée**, ce qui s'y entraîne, c'est ta réponse à toi. À quoi il sert : c'est ta fenêtre d'entraînement pour toute la dimension, le terrain où ta brique sensible respire, et il te suivra jusqu'aux pactes du niveau 10. Les règles du témoin, non négociables : on s'y **observe soi**, on ne teste pas «p», on ne guette personne, et on ne **compte pas les points**. Une fenêtre éclaire, elle ne surveille pas.",
-    "contenu": "Pourquoi une seule fenêtre ? Parce que l'attention est une ressource courte : 1 moment net vaut mieux que 10 moments flous, et la compétence gagnée dans ta fenêtre déborde toute seule sur le reste de la semaine. Si aucun moment récurrent ne te saute aux yeux, prends le retour à la maison par défaut : c'est le carrefour le plus fréquenté des couples qui vivent ensemble, celui où les perches et les fatigues se croisent. Si votre vie est à distance ou à horaires décalés, la fenêtre peut être un appel du soir ou un trajet partagé. Et si ton moment témoin implique un écran, commence par le tien : c'est la seule part du décor qui t'obéit. Dernier mot : la fenêtre n'est pas un examen hebdomadaire de votre couple, c'est un endroit où ton regard s'entraîne. Les jours sans, elle reste une fenêtre, pas un tribunal.\n\nLa promesse du niveau 3 : Au niveau 3, tu passes la fiabilité au microscope : pourquoi les petites paroles tenues pèsent plus lourd que les grandes preuves, et comment promettre moins pour tenir mieux."
-   },
-   "exercices": [
-    {
-     "id": "CFS.2.S5.E1",
-     "type": "remise_en_ordre",
-     "consigne": "Remets dans l'ordre le choix d'un moment témoin.",
-     "items": [
-      "le rendre précis : un lieu, une heure, un geste",
-      "repérer le moment récurrent où ça se joue le plus chez vous",
-      "décider de l'observer 1 semaine, sans rien tester",
-      "vérifier qu'il est à ta portée : ce qui s'y entraîne, c'est ta réponse"
-     ],
-     "ordreCorrect": [
-      1,
-      0,
-      3,
-      2
-     ],
-     "feedback": "récurrent, précis, à ta portée, observé sans test : ta fenêtre est posée dans les règles, et elle va servir longtemps."
-    },
-    {
-     "id": "CFS.2.S5.E2",
-     "type": "qcm",
-     "question": "Matin de retard. «p» tourne dans l'appartement : quelqu'un a vu mes clés ? Tu as ton café dans une main et 2 options dans la seconde. Le se tourner vers minimal, ici, c'est :",
-     "options": [
-      "soupirer : comme d'habitude...",
-      "lever les yeux 10 secondes : regarde la coupelle de l'entrée, je crois les avoir vues là",
-      "continuer ton café, chacun sa bataille"
-     ],
-     "bonneReponse": 1,
-     "feedback": "10 secondes, et le moment est gagné. Le soupir se retourne contre, le café se détourne. Les matins pressés sont des mines de moments témoins : courts, récurrents, révélateurs."
-    },
-    {
-     "id": "CFS.2.S5.E3",
-     "type": "vrai_faux",
-     "affirmation": "Le moment témoin sert à vérifier chaque semaine la réaction de «p».",
-     "bonneReponse": false,
-     "feedback": "faux. La fenêtre t'entraîne toi. On y observe des situations et sa propre réponse, jamais une personne. Tester ou guetter abîmerait exactement ce que tu cherches à faire grandir."
-    },
-    {
-     "id": "CFS.2.S5.E4",
-     "type": "association",
-     "consigne": "Associe chaque moment témoin candidat à son signal typique.",
-     "gauche": [
-      "le retour à la maison",
-      "la cuisine du soir",
-      "le trajet à 2",
-      "le canapé du soir"
-     ],
-     "droite": [
-      "la radio qu'on baisse pour parler",
-      "le tu sais quoi lancé depuis l'entrée",
-      "le téléphone tendu, regarde ça",
-      "la cuillère tendue à goûter"
-     ],
-     "paires": [
-      [
-       0,
-       1
-      ],
-      [
-       1,
-       3
-      ],
-      [
-       2,
-       0
-      ],
-      [
-       3,
-       2
-      ]
-     ],
-     "feedback": "tu viens de relire ta semaine de scènes en une seule carte. Chacune peut devenir ta fenêtre : choisis celle qui revient le plus souvent chez vous."
-    },
-    {
-     "id": "CFS.2.S5.E5",
-     "type": "auto_positionnement",
-     "kicker": "Verdict du fil rouge",
-     "question": "Verdict du fil rouge : votre moment témoin, celui où la confiance se joue le plus souvent chez vous, c'est :",
-     "options": [
-      "le retour à la maison",
-      "les repas et la cuisine",
-      "les trajets et les sorties",
-      "le soir, canapé et écrans",
-      "le matin pressé"
-     ],
-     "feedbacksParOption": [
-      "le retour à la maison : le carrefour le plus fréquenté, tes perches et tes fatigues s'y croisent chaque jour.",
-      "les repas et la cuisine : un terrain généreux en signaux, la cuillère tendue n'a pas fini de te parler.",
-      "les trajets et les sorties : les habitacles rendent les perches audibles, belle fenêtre.",
-      "le soir, canapé et écrans : la fenêtre la plus exigeante et la plus rentable, commence par ton écran à toi.",
-      "le matin pressé : des moments courts et révélateurs, parfaits pour des 10 secondes bien placées."
-     ],
-     "stocke": true
-    }
-   ],
-   "memo": {
-    "id": "CFS.2.F5",
-    "texte": "ton moment témoin est ta fenêtre d'entraînement : récurrent, précis, à ta portée, observé 1 semaine sans rien tester. On y aiguise son regard, on n'y compte pas les points."
-   },
-   "action": {
-    "declencheur": "quand mon moment témoin arrive cette semaine.",
-    "action": "je tente 1 fois le se tourner vers en direct, ou le rattrapage si je le rate, et je note en 1 phrase ce que ça a changé.",
-    "variante": "dimanche, lisez-vous vos phrases de la semaine, sans débat, juste pour voir.",
-    "varianteBis": "garde ta phrase précieusement, elle ouvre le niveau 3.",
-    "varianteBisLabel": "Variante solo",
-    "saisie": {
-     "id": "CFS.2.S5.PRED",
-     "etiquette": "Ton pari pour le niveau 3",
-     "placeholder": "Ce qu'a changé mon se tourner vers (ou mon rattrapage) dans le moment témoin, noté en 1 phrase : tenté en direct, rattrapé après coup, ou le moment ne s'est pas présenté"
-    }
-   }
-  }
- ],
- "quiz": {
-  "seuil": 7,
-  "questions": [
-   {
-    "id": "CFS.2.Q1",
-    "type": "qcm",
-    "question": "La confiance d'un couple se construit surtout :",
-    "options": [
-     "dans les grandes occasions préparées",
-     "dans des choix de quelques secondes, répétés au quotidien",
-     "dans les déclarations solennelles"
-    ],
-    "bonneReponse": 1
-   },
-   {
-    "id": "CFS.2.Q2",
-    "type": "qcm",
-    "question": "L'anatomie d'un moment charnière, c'est :",
-    "options": [
-     "le signal, le choix, la trace",
-     "la preuve, le doute, le verdict",
-     "l'attente, la dispute, la réparation"
-    ],
-    "bonneReponse": 0
-   },
-   {
-    "id": "CFS.2.Q3",
-    "type": "vrai_faux",
-    "affirmation": "Un signal de connexion annonce clairement son importance.",
-    "bonneReponse": false
-   },
-   {
-    "id": "CFS.2.Q4",
-    "type": "qcm",
-    "question": "Dans la vraie vie, se détourner ressemble le plus souvent à :",
-    "options": [
-     "un refus frontal",
-     "un hmm distrait, les yeux ailleurs",
-     "une longue explication"
-    ],
-    "bonneReponse": 1
-   },
-   {
-    "id": "CFS.2.Q5",
-    "type": "qcm",
-    "question": "La réponse la plus chère payée face à un signal, c'est :",
-    "options": [
-     "se retourner contre : accueillir la perche par l'agacement ou la moquerie",
-     "se détourner par fatigue",
-     "demander 2 minutes"
-    ],
-    "bonneReponse": 0
-   },
-   {
-    "id": "CFS.2.Q6",
-    "type": "qcm",
-    "question": "Promenade du soir. «p» s'arrête et pointe le ciel : regarde ce rose. Le se tourner vers minimal, c'est :",
-    "options": [
-     "continuer à marcher en lâchant un oui oui",
-     "t'arrêter 10 secondes et regarder vraiment",
-     "répondre qu'il faut avancer"
-    ],
-    "bonneReponse": 1
-   },
-   {
-    "id": "CFS.2.Q7",
-    "type": "vrai_faux",
-    "affirmation": "Un pas maintenant honnête, avec un rendez-vous précis tenu sans rappel, compte comme se détourner.",
-    "bonneReponse": false
-   },
-   {
-    "id": "CFS.2.Q8",
-    "type": "qcm",
-    "question": "Quand un moment est raté, ce qui décide de la trace, c'est :",
-    "options": [
-     "la gravité du sujet manqué",
-     "le retour après coup, léger et précis",
-     "le temps qui passe"
-    ],
-    "bonneReponse": 1
-   },
-   {
-    "id": "CFS.2.Q9",
-    "type": "qcm",
-    "question": "Ta brique sensible, identifiée au niveau 1, est avant tout :",
-    "options": [
-     "le point faible définitif de votre couple",
-     "l'endroit précis où ta confiance peut grandir le plus vite",
-     "une preuve à présenter à «p»"
-    ],
-    "bonneReponse": 1
-   },
-   {
-    "id": "CFS.2.Q10",
-    "type": "vrai_faux",
-    "affirmation": "La générosité d'interprétation consiste à choisir l'histoire la plus généreuse compatible avec les faits, puis à la mettre à jour quand les faits parlent.",
-    "bonneReponse": true
-   }
   ],
-  "messageValidation": "bravo, niveau 2 validé. Te voilà ⟨équipée|équipé⟩ d'un radar que peu de gens possèdent : tu vois désormais les moments passer, tu connais les 3 réponses et leur coût, et tu sais revenir après coup. Ta fenêtre est posée, ton pari de la semaine est lancé dans ton moment témoin. Au niveau 3, tu passes la fiabilité au microscope : pourquoi les petites paroles tenues pèsent plus lourd que les grandes preuves, et comment promettre moins pour tenir mieux.",
-  "messageEchec": "pas encore 7 sur 10, et rien de grave : ce niveau apprend à voir de l'invisible, ça demande souvent 2 passages. Relis la fiche de la session 2 pour le radar à signaux et celle de la session 3 pour les 3 réponses, puis reviens quand tu te sens ⟨prête|prêt⟩. Les moments, eux, continueront de passer, et c'est très bien : il t'en faudra."
- },
- "sources": [
-  "John Gottman, What Makes Love Last : les sliding door moments, ces instants charnieres ou l'on se tourne vers l'autre, s'en detourne ou se retourne contre, et leur role central dans la construction de la confiance.",
-  "Janice Driver et John Gottman, Daily marital interactions and positive affect during marital conflict among newlywed couples, Family Process (2004) : l'observation des tentatives de connexion du quotidien et des reponses qui leur sont faites.",
-  "John Gottman, The Science of Trust : la confiance comme trace cumulative des interactions ordinaires, construite par la repetition des petits choix plutot que par les declarations."
- ],
- "special": null
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "CFS.2.Q1",
+        "type": "qcm",
+        "question": "La confiance d'un couple se construit surtout :",
+        "options": [
+          "dans les grandes occasions préparées",
+          "dans des choix de quelques secondes, répétés au quotidien",
+          "dans les déclarations solennelles"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "CFS.2.Q2",
+        "type": "qcm",
+        "question": "Les 3 temps d'un moment charnière, c'est :",
+        "options": [
+          "le signal, le choix, la trace",
+          "la preuve, le doute, le verdict",
+          "l'attente, la dispute, la réparation"
+        ],
+        "bonneReponse": 0
+      },
+      {
+        "id": "CFS.2.Q3",
+        "type": "vrai_faux",
+        "affirmation": "Un signal de connexion annonce clairement son importance.",
+        "bonneReponse": false
+      },
+      {
+        "id": "CFS.2.Q4",
+        "type": "qcm",
+        "question": "Dans la vraie vie, se détourner ressemble le plus souvent à :",
+        "options": [
+          "un refus frontal",
+          "un \"hmm\" distrait, les yeux ailleurs",
+          "une longue explication"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "CFS.2.Q5",
+        "type": "qcm",
+        "question": "La réponse la plus chère face à un signal, c'est :",
+        "options": [
+          "se retourner contre : accueillir la perche par l'agacement ou la moquerie",
+          "se détourner par fatigue",
+          "demander 2 minutes"
+        ],
+        "bonneReponse": 0
+      },
+      {
+        "id": "CFS.2.Q6",
+        "type": "qcm",
+        "question": "Promenade du soir. «p» s'arrête et montre le ciel : \"regarde ce rose\". Le se tourner vers minimal, c'est :",
+        "options": [
+          "continuer à marcher en lâchant un \"oui oui\"",
+          "t'arrêter 10 secondes et regarder vraiment",
+          "répondre qu'il faut avancer"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "CFS.2.Q7",
+        "type": "vrai_faux",
+        "affirmation": "Un pas maintenant honnête, avec un rendez-vous précis tenu sans rappel, compte comme se détourner.",
+        "bonneReponse": false
+      },
+      {
+        "id": "CFS.2.Q8",
+        "type": "qcm",
+        "question": "Quand un moment est raté, ce qui décide de la trace, c'est :",
+        "options": [
+          "la gravité du sujet manqué",
+          "le retour après coup, léger et précis",
+          "le temps qui passe"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "CFS.2.Q9",
+        "type": "qcm",
+        "question": "Ta brique sensible, repérée au niveau 1, est avant tout :",
+        "options": [
+          "le point faible définitif de votre couple",
+          "l'endroit précis où ta confiance peut grandir le plus vite",
+          "une preuve à présenter à «p»"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "CFS.2.Q10",
+        "type": "vrai_faux",
+        "affirmation": "La générosité d'interprétation consiste à choisir l'histoire la plus généreuse compatible avec les faits, puis à la mettre à jour quand les faits parlent.",
+        "bonneReponse": true
+      }
+    ],
+    "messageValidation": "bravo, niveau 2 validé. Te voilà ⟨équipée|équipé⟩ d'un radar que peu de gens possèdent : tu vois désormais les moments passer, tu connais les 3 réponses et leur coût, et tu sais revenir après coup. Ta fenêtre est posée, ton pari de la semaine est lancé dans ton moment témoin. Au niveau 3, tu passes la fiabilité au microscope : pourquoi les petites paroles tenues pèsent plus lourd que les grandes preuves, et comment promettre moins pour tenir mieux.",
+    "messageEchec": "pas encore 7 sur 10, et rien de grave : ce niveau apprend à voir l'invisible, ça demande souvent 2 passages. Relis la fiche de la session 2 pour le radar à signaux et celle de la session 3 pour les 3 réponses, puis reviens quand tu te sens ⟨prête|prêt⟩. Les moments, eux, continueront de passer, et c'est très bien : il t'en faudra."
+  },
+  "sources": [
+    "John Gottman, What Makes Love Last : les sliding door moments, ces instants charnieres ou l'on se tourne vers l'autre, s'en detourne ou se retourne contre, et leur role central dans la construction de la confiance.",
+    "Janice Driver et John Gottman, Daily marital interactions and positive affect during marital conflict among newlywed couples, Family Process (2004) : l'observation des tentatives de connexion du quotidien et des reponses qui leur sont faites.",
+    "John Gottman, The Science of Trust : la confiance comme trace cumulative des interactions ordinaires, construite par la repetition des petits choix plutot que par les declarations."
+  ],
+  "special": null
 }

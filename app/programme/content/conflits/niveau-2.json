@@ -1,856 +1,856 @@
 {
- "id": "GDC.2",
- "dimension": "gestion_conflits",
- "niveau": 2,
- "titre": "l'anatomie d'une dispute",
- "phase": "comprendre",
- "sessions": [
-  {
-   "numero": 1,
-   "titre": "ta dispute est un film qui rejoue",
-   "rappels": [
+  "id": "GDC.2",
+  "dimension": "gestion_conflits",
+  "niveau": 2,
+  "titre": "l'anatomie d'une dispute",
+  "phase": "comprendre",
+  "sessions": [
     {
-     "id": "GDC.2.S1.R1",
-     "type": "vrai_faux",
-     "affirmation": "La pensée claire arrive avant la vague du corps.",
-     "bonneReponse": false,
-     "feedback": "faux. L'ordre est déclencheur, vague du corps, pensée automatique, réflexe. Le corps a toujours un temps d'avance sur la volonté.",
-     "contexte": "Retour au niveau 1. Dans les 10 premières secondes d'une dispute."
-    },
-    {
-     "id": "GDC.2.S1.R2",
-     "type": "qcm",
-     "question": "Ce qui abîme un couple, ce n'est pas son style de dispute, c'est :",
-     "options": [
-      "le volume sonore des désaccords",
-      "le déséquilibre du style ou le mésassortiment des 2 pentes",
-      "la fréquence des frictions",
-      "le fait d'avoir un style tout court"
-     ],
-     "bonneReponse": 1,
-     "feedback": "flamber, discuter, éviter : les 3 pentes peuvent faire des couples heureux. C'est le déséquilibre interne ou le duo mal assorti qui use.",
-     "contexte": "Toujours du niveau 1."
-    },
-    {
-     "id": "GDC.2.S1.R3",
-     "type": "qcm",
-     "question": "« je suis comme ça, il faut faire avec » : cette phrase relève de quel usage du profil ?",
-     "options": [
-      "la carte, qui sert à prévoir",
-      "la cage, qui sert à s'excuser",
-      "ni l'un ni l'autre, c'est un simple constat"
-     ],
-     "bonneReponse": 1,
-     "feedback": "la carte du niveau 1 permet de voir venir ses dérapages. La cage transforme la même connaissance en excuse. Ce niveau va se servir de ta carte, pas de ta cage."
-    },
-    {
-     "id": "GDC.2.S1.P1",
-     "type": "auto_positionnement",
-     "kicker": "Vérification de ta prédiction",
-     "rappelStockage": {
-      "exerciceId": "GDC.1.S5.PRED",
-      "etiquette": "Ton pari du niveau 1",
-      "repli": "Repense au pari que tu avais posé en fin de niveau 1 : voir ton réflexe dominant pendant une friction, après coup, ou pas du tout."
-     },
-     "question": "Au niveau 1, tu avais parié sur ta capacité à surprendre ton réflexe dominant en direct, pendant une friction. Verdict ?",
-     "options": [
-      "Je l'ai vu pendant, en direct, au moment où il se mettait en place",
-      "Je l'ai reconnu après coup, en y repensant à froid",
-      "Je ne l'ai pas vu, ou aucune vraie friction ne s'est présentée"
-     ],
-     "feedbacksParOption": [
-      "le voir en direct dès la 1re semaine est rare : ton observatoire est déjà installé.",
-      "c'est le chemin normal : la lucidité arrive en différé avant de remonter vers le direct.",
-      "c'est aussi une information : le film va trop vite pour l'œil nu, ce niveau le passe donc au ralenti."
-     ],
-     "stocke": true
-    }
-   ],
-   "fiche": {
-    "titre": "ta dispute est un film qui rejoue",
-    "resume": "Voici ce que révèle l'observation des couples : leurs disputes ne sont pas variées, elles sont **répétitives**. Le sujet change, le lave-vaisselle un jour, le budget le lendemain, mais le **scénario** reste le même : mêmes rôles, mêmes répliques, même trajectoire, même fin. Vous ne vivez pas 30 disputes par mois, vous rejouez 1 seule dispute sous des costumes différents. C'est une excellente nouvelle : un film qui rejoue est un film qu'on peut apprendre par cœur, donc voir venir. Ce niveau te donne la méthode du **ralenti** : découper le film en 4 **actes**. L'**étincelle**, le mot ou le geste qui lance tout. La **montée**, où chaque réplique ajoute à la précédente. Le **débordement**, où les corps saturent et où plus rien d'utile ne se dit. Et l'**après**, ce qui reste une fois l'orage passé. Ta dispute témoin sera le film étudié toute la semaine : à la fin, tu en connaîtras chaque image. Si tu ne l'as pas encore choisie, prends votre désaccord le plus récent et nomme-le maintenant : le ralenti fonctionne sur n'importe quel film.",
-    "contenu": "Pourquoi le scénario rejoue-t-il si fidèlement ? Parce qu'une dispute n'est pas un échange d'arguments, c'est un enchaînement de réactions, et vos réactions à chacun sont stables : ta carte du niveau 1 te l'a montré pour toi, et «p» a la sienne. Quand 2 mécaniques stables se rencontrent, elles produisent la même chorégraphie à chaque fois.\n\nLa méthode du ralenti a une exigence : on travaille à froid, sur le film d'hier, jamais en plein tournage, car personne n'analyse un match pendant qu'il le joue. Cette semaine, tu revois donc des scènes passées, image par image, sans chercher à mieux te disputer en direct.\n\nUn mot sur l'acte 4, l'après. Tu vas apprendre à le repérer, pas encore à le jouer : la réparation est un art complet qui aura son niveau entier plus loin dans la dimension. D'ici là, observe simplement ce que vos disputes laissent derrière elles."
-   },
-   "exercices": [
-    {
-     "id": "GDC.2.S1.E1",
-     "type": "remise_en_ordre",
-     "consigne": "Remets dans l'ordre les 4 actes du film d'une dispute, tels que tu viens de les découvrir.",
-     "items": [
-      "le débordement",
-      "l'étincelle",
-      "l'après",
-      "la montée"
-     ],
-     "ordreCorrect": [
-      1,
-      3,
-      0,
-      2
-     ],
-     "feedback": "toutes les disputes ne vont pas jusqu'au débordement : mais l'ordre des actes, lui, ne change jamais."
-    },
-    {
-     "id": "GDC.2.S1.E2",
-     "type": "qcm",
-     "question": "La phrase monte. Vous avez déjà eu cette dispute, sur d'autres achats, d'autres montants. Quelle lecture fait de toi quelqu'un qui regarde le film plutôt que quelqu'un qui le subit ?",
-     "options": [
-      "cette fois c'est différent, le montant est trop gros",
-      "le scénario connu se met en place, je peux déjà prévoir les 3 prochaines répliques",
-      "il n'y a aucun lien avec les fois précédentes",
-      "le vrai problème est le montant, pas le scénario"
-     ],
-     "bonneReponse": 1,
-     "feedback": "le montant varie, le scénario non. Reconnaître le film au moment où il démarre, c'est la compétence que ce niveau installe.",
-     "contexte": "En consultant le relevé de compte commun, tu découvres un achat important que «p» ne t'a jamais mentionné."
-    },
-    {
-     "id": "GDC.2.S1.E3",
-     "type": "vrai_faux",
-     "affirmation": "Changer de sujet de dispute change la dispute.",
-     "bonneReponse": false,
-     "feedback": "faux. Le sujet est le costume, le scénario est le corps. Tant que le scénario reste le même, le lave-vaisselle, le budget ou les horaires produisent la même chorégraphie."
-    },
-    {
-     "id": "GDC.2.S1.E4",
-     "type": "qcm",
-     "question": "Pourquoi la répétitivité de vos disputes est-elle une bonne nouvelle ?",
-     "options": [
-      "parce qu'elle prouve que le problème est unique et simple",
-      "parce qu'un scénario qui rejoue peut s'apprendre par cœur, donc se voir venir",
-      "parce qu'elle montre que rien ne peut changer",
-      "parce qu'elle désigne la personne responsable"
-     ],
-     "bonneReponse": 1,
-     "feedback": "on ne réécrit pas un film jamais vu en entier. La répétition t'offre des dizaines de projections du même scénario : autant de séances d'entraînement."
-    },
-    {
-     "id": "GDC.2.S1.E5",
-     "type": "auto_positionnement",
-     "question": "Fil rouge du niveau, d'instinct (le ralenti de la semaine viendra vérifier). Dans ta dispute témoin, situe d'abord où est selon toi le vrai problème (l'étincelle, la montée, le débordement, ou l'après). Puis, la question clé : le moment de bascule, l'instant où elle cesse de parler du sujet, tu le situerais où ?",
-     "options": [
-      "Dès l'étincelle, presque immédiatement",
-      "Dans les 1res répliques de la montée",
-      "Au sommet, juste avant le débordement",
-      "Aucune idée pour l'instant"
-     ],
-     "feedbackCommun": "pas de bonne réponse : ta réponse est enregistrée, le verdict de la session 5 la confrontera au film reconstitué.",
-     "stocke": true
-    }
-   ],
-   "memo": {
-    "id": "GDC.2.F1",
-    "texte": "vous ne vivez pas 30 disputes, vous rejouez 1 scénario sous des costumes différents. Le film a 4 actes : l'étincelle, la montée, le débordement, l'après. Un scénario connu par cœur est un scénario qu'on voit venir, et ta dispute témoin est le film à l'affiche toute la semaine."
-   },
-   "action": {
-    "declencheur": "ce soir, dans un moment calme, 5 minutes pour toi.",
-    "action": "rejoue par écrit la dernière occurrence de ta dispute témoin en la découpant en 4 actes, 1 ligne par acte : l'étincelle, la 1re réplique de la montée, le sommet atteint, et ce qui restait le lendemain.",
-    "variante": "propose à «p» de faire le même découpage chacun de son côté, puis comparez vos 2 films : les écarts entre vos versions sont aussi instructifs que les actes eux-mêmes.",
-    "varianteBis": "note aussi le costume du jour (le sujet apparent) et demande-toi quel autre sujet aurait produit le même film.",
-    "varianteBisLabel": "Variante solo"
-   },
-   "aDemain": "demain, on zoome sur l'acte 1 : tu vas découvrir que la phrase qui met le feu n'est presque jamais ce qui brûle."
-  },
-  {
-   "numero": 2,
-   "titre": "l'étincelle n'est pas l'incendie",
-   "rappels": [
-    {
-     "id": "GDC.2.S2.R1",
-     "type": "qcm",
-     "question": "Parmi ces 4 actes, lequel vient en 2e position dans le film d'une dispute ?",
-     "options": [
-      "le débordement",
-      "la montée",
-      "l'après",
-      "le terrain"
-     ],
-     "bonneReponse": 1,
-     "feedback": "étincelle, montée, débordement, après : la montée est le 2e acte, celui où chaque réplique ajoute à la précédente.",
-     "contexte": "Hier."
-    },
-    {
-     "id": "GDC.2.S2.R2",
-     "type": "vrai_faux",
-     "affirmation": "Puisque le scénario rejoue, la meilleure stratégie est de l'analyser en direct, en pleine dispute.",
-     "bonneReponse": false,
-     "feedback": "faux. Le ralenti se travaille à froid, sur le film d'hier. En direct, tu auras bientôt bien mieux à faire de ce moment-là : c'est tout l'objet du niveau 3."
-    }
-   ],
-   "fiche": {
-    "titre": "l'étincelle n'est pas l'incendie",
-    "resume": "Zoom sur l'acte 1. Ce qui lance ta dispute témoin, la remarque sur l'heure, le soupir, l'objet mal rangé, c'est l'**étincelle** : l'allumette du jour. Mais une allumette ne brûle que ce qui est inflammable. Sous l'étincelle, il y a le **terrain** : la fatigue, la faim, le stress du travail, les tensions accumulées de la semaine, tout ce qui fait qu'aujourd'hui la maison prend feu là où la même phrase, dimanche dernier, avait glissé. Et sous le terrain, il y a la **cause** : le besoin touché, celui que tu as appris à lire au niveau 1 sous les reproches. 3 étages, donc, et une conclusion qui change tout : quand vous débattez de l'étincelle, « je n'ai pas soupiré », « si, tu as soupiré », vous vous disputez sur l'allumette pendant que l'incendie, lui, se nourrit ailleurs. Dernière pièce de l'acte 1 : tes **allumettes favorites**. Chaque dispute témoin a ses 2 ou 3 étincelles récurrentes, étonnamment fidèles : les connaître, c'est savoir où regarder quand ça craque.",
-    "contenu": "Le terrain mérite qu'on s'y arrête. Un couple qui se dispute un mardi soir à 19h30, ventre vide, après 2 semaines chargées, ne se dispute pas seulement à cause d'un soupir : il se dispute parce que le réservoir de chacun est plein. Lire le terrain avant de lire l'étincelle, c'est souvent comprendre la moitié de la dispute avant qu'elle commence.\n\nPont direct avec ce que la dimension Attachement et sécurité appelle ton système d'alarme : chacun porte des déclencheurs personnels, des boutons sensibles installés bien avant la relation, qui font qu'un mot anodin pour l'un est une allumette pour l'autre. Tes allumettes favorites ne sont donc pas le hasard : elles visent, sans le savoir, tes boutons à toi.\n\nAttention enfin au piège de l'étage unique : conclure « ce n'est pas le soupir, c'est ma fatigue » et s'arrêter là. Le terrain explique l'inflammabilité, il ne dissout pas la cause. Si le même besoin est touché dispute après dispute, la fatigue n'est que le vent : le combustible t'attend à l'étage du besoin, et la dimension y reviendra."
-   },
-   "exercices": [
-    {
-     "id": "GDC.2.S2.E1",
-     "type": "qcm_multi",
-     "question": "Repère tout ce qui relève du terrain. Plusieurs réponses attendues.",
-     "contexte": "Mardi soir, 19h40, vous rentrez à peine. « tu aurais pu me prévenir pour ce soir », et c'est parti.",
-     "options": [
-      "la journée de travail tendue de chacun",
-      "la phrase « tu aurais pu répondre à mon message »",
-      "le repas pas encore pris",
-      "la discussion d'il y a 3 jours restée en suspens",
-      "le besoin de compter pour l'autre"
-     ],
-     "bonnesReponses": [
-      0,
-      2,
-      3
-     ],
-     "feedback": "la phrase est l'étincelle, le besoin est la cause. Le terrain, c'est tout ce qui rendait la soirée inflammable avant même le 1er mot."
-    },
-    {
-     "id": "GDC.2.S2.E2",
-     "type": "qcm",
-     "question": "Chacun porte un système d'alarme aux déclencheurs personnels, hérités de son histoire propre. Appliqué à l'acte 1, cela explique le mieux pourquoi :",
-     "options": [
-      "toutes les allumettes fonctionnent sur tout le monde",
-      "tes allumettes favorites visent tes boutons sensibles à toi, et celles de «p» ne sont pas les mêmes",
-      "le terrain n'a aucune importance",
-      "les disputes sont impossibles à prévoir"
-     ],
-     "bonneReponse": 1,
-     "feedback": "une allumette n'est jamais universelle : elle est calibrée sur l'histoire de la personne qu'elle enflamme, et vos 2 listes ne se ressemblent donc pas.",
-     "contexte": "Pont avec la dimension Attachement et sécurité."
-    },
-    {
-     "id": "GDC.2.S2.E3",
-     "type": "qcm",
-     "question": "Tu sens la phrase « tu comptes dormir un jour ? » se former. En mode ralenti, quel est l'étage le plus utile à identifier avant qu'elle sorte ?",
-     "options": [
-      "l'étincelle : la lumière de l'écran, 3e allumage",
-      "le terrain : ta journée épuisante et le réveil à 6h qui approche",
-      "la cause : ton besoin de préserver ce moment de repos à 2",
-      "les 3 étages en même temps, sinon rien"
-     ],
-     "bonneReponse": 1,
-     "feedback": "à cet instant précis, voir ton propre terrain (épuisement, réveil qui approche) est ce qui explique le mieux pourquoi cette lumière, ce soir, est une allumette. La cause viendra à froid.",
-     "contexte": "23h15. Tu éteins, sur le point de dormir. L'écran de «p» se rallume une 3e fois, la lumière balaie le plafond."
-    },
-    {
-     "id": "GDC.2.S2.E4",
-     "type": "association",
-     "consigne": "Associe chaque élément de cette dispute récurrente à son étage.",
-     "gauche": [
-      "« encore les poubelles, évidemment »",
-      "la semaine de garde des neveux qui a épuisé tout le monde",
-      "le besoin de pouvoir compter sur ce qui est convenu",
-      "le sac de tri resté au milieu de l'entrée"
-     ],
-     "droite": [
-      "le terrain",
-      "une étincelle",
-      "la cause",
-      "une autre étincelle"
-     ],
-     "paires": [
-      [
-       0,
-       1
+      "numero": 1,
+      "titre": "ta dispute est un film qui rejoue",
+      "rappels": [
+        {
+          "id": "GDC.2.S1.R1",
+          "type": "vrai_faux",
+          "affirmation": "La pensée claire arrive avant la vague du corps.",
+          "bonneReponse": false,
+          "feedback": "faux. L'ordre est : déclencheur, vague du corps, pensée automatique, réflexe. Le corps a toujours un temps d'avance sur la volonté.",
+          "contexte": "Retour au niveau 1, dans les 10 premières secondes d'une dispute."
+        },
+        {
+          "id": "GDC.2.S1.R2",
+          "type": "qcm",
+          "question": "Ce qui abîme un couple, ce n'est pas son style de dispute, c'est :",
+          "options": [
+            "le volume sonore des désaccords",
+            "le déséquilibre du style ou le mésassortiment des 2 pentes",
+            "la fréquence des frictions",
+            "le fait d'avoir un style tout court"
+          ],
+          "bonneReponse": 1,
+          "feedback": "flamber, discuter, éviter : les 3 pentes peuvent faire des couples heureux. C'est le déséquilibre interne ou le duo mal assorti qui use.",
+          "contexte": "Toujours du niveau 1."
+        },
+        {
+          "id": "GDC.2.S1.R3",
+          "type": "qcm",
+          "question": "« je suis comme ça, il faut faire avec » : cette phrase relève de quel usage du profil ?",
+          "options": [
+            "la carte, qui sert à prévoir",
+            "la cage, qui sert à s'excuser",
+            "ni l'un ni l'autre, c'est un simple constat"
+          ],
+          "bonneReponse": 1,
+          "feedback": "la carte du niveau 1 permet de voir venir ses dérapages. La cage transforme la même connaissance en excuse. Ce niveau va se servir de ta carte, pas de ta cage."
+        },
+        {
+          "id": "GDC.2.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Vérification de ta prédiction",
+          "rappelStockage": {
+            "exerciceId": "GDC.1.S5.PRED",
+            "etiquette": "Ton pari du niveau 1",
+            "repli": "Repense au pari que tu avais posé en fin de niveau 1 : voir ton réflexe dominant pendant une friction, après coup, ou pas du tout."
+          },
+          "question": "Au niveau 1, tu avais parié sur ta capacité à surprendre ton réflexe dominant en direct, pendant une friction. Verdict ?",
+          "options": [
+            "Je l'ai vu pendant, en direct, au moment où il se mettait en place",
+            "Je l'ai reconnu après coup, en y repensant à froid",
+            "Je ne l'ai pas vu, ou aucune vraie friction ne s'est présentée"
+          ],
+          "feedbacksParOption": [
+            "le voir en direct dès la 1re semaine est rare : ton poste d'observation est déjà en place.",
+            "c'est le chemin normal : on le voit d'abord après coup, puis de plus en plus tôt.",
+            "c'est aussi une information : le film va trop vite pour l'œil nu, ce niveau le passe donc au ralenti."
+          ],
+          "stocke": true
+        }
       ],
-      [
-       1,
-       0
+      "fiche": {
+        "titre": "ta dispute est un film qui rejoue",
+        "resume": "Des chercheurs l'ont observé : les disputes d'un couple sont **répétitives**. Le sujet change, mais le **scénario** reste le même : mêmes rôles, mêmes répliques, même fin. Vous rejouez 1 seule dispute sous des costumes différents. Bonne nouvelle : un film qui rejoue, on peut l'apprendre par cœur, donc le voir venir. Ce niveau te donne la méthode du **ralenti** : découper le film en 4 **actes**, l'**étincelle**, la **montée**, le **débordement** et l'**après**.",
+        "contenu": "Les 4 actes, dans l'ordre. **L'étincelle** : le mot ou le geste qui lance tout. **La montée** : chaque réplique ajoute à la précédente. **Le débordement** : les corps saturent et plus rien d'utile ne se dit. **L'après** : ce qui reste une fois l'orage passé. Ta dispute témoin sera le film étudié toute la semaine : à la fin, tu en connaîtras chaque image. Si tu ne l'as pas encore choisie, prends votre désaccord le plus récent et nomme-le maintenant : le ralenti fonctionne sur n'importe quel film.\n\nPourquoi le scénario rejoue-t-il si fidèlement ? Parce qu'une dispute n'est pas un échange d'arguments, c'est un enchaînement de réactions, et vos réactions à chacun sont stables : ta carte du niveau 1 te l'a montré pour toi, et «p» a la sienne. Quand 2 mécaniques stables se rencontrent, elles produisent la même chorégraphie à chaque fois.\n\nLa méthode du ralenti a une exigence : on travaille à froid, sur le film d'hier, jamais en pleine dispute, parce que personne n'analyse un match pendant qu'il le joue. Cette semaine, tu revois donc des scènes passées, image par image, sans chercher à mieux te disputer en direct.\n\nUn mot sur l'acte 4, l'après. Tu vas apprendre à le repérer, pas encore à le jouer : la réparation est un savoir-faire complet qui aura son niveau entier plus loin dans la dimension. D'ici là, observe simplement ce que vos disputes laissent derrière elles."
+      },
+      "exercices": [
+        {
+          "id": "GDC.2.S1.E1",
+          "type": "remise_en_ordre",
+          "consigne": "Remets dans l'ordre les 4 actes du film d'une dispute, tels que tu viens de les découvrir.",
+          "items": [
+            "le débordement",
+            "l'étincelle",
+            "l'après",
+            "la montée"
+          ],
+          "ordreCorrect": [
+            1,
+            3,
+            0,
+            2
+          ],
+          "feedback": "toutes les disputes ne vont pas jusqu'au débordement, mais l'ordre des actes, lui, ne change jamais."
+        },
+        {
+          "id": "GDC.2.S1.E2",
+          "type": "qcm",
+          "question": "Le ton monte. Vous avez déjà eu cette dispute, sur d'autres achats, d'autres montants. Quelle lecture fait de toi quelqu'un qui regarde le film plutôt que quelqu'un qui le subit ?",
+          "options": [
+            "cette fois c'est différent, le montant est trop gros",
+            "le scénario connu se met en place, je peux déjà prévoir les 3 prochaines répliques",
+            "il n'y a aucun lien avec les fois précédentes",
+            "le vrai problème est le montant, pas le scénario"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le montant varie, le scénario non. Reconnaître le film au moment où il démarre, c'est la compétence que ce niveau installe.",
+          "contexte": "En regardant le relevé du compte commun, tu découvres un achat important dont «p» ne t'a jamais parlé."
+        },
+        {
+          "id": "GDC.2.S1.E3",
+          "type": "vrai_faux",
+          "affirmation": "Changer de sujet de dispute change la dispute.",
+          "bonneReponse": false,
+          "feedback": "faux. Le sujet est le costume, le scénario est le corps. Tant que le scénario reste le même, le lave-vaisselle, le budget ou les horaires produisent la même chorégraphie."
+        },
+        {
+          "id": "GDC.2.S1.E4",
+          "type": "qcm",
+          "question": "Pourquoi la répétition de vos disputes est-elle une bonne nouvelle ?",
+          "options": [
+            "parce qu'elle prouve que le problème est unique et simple",
+            "parce qu'un scénario qui rejoue peut s'apprendre par cœur, donc se voir venir",
+            "parce qu'elle montre que rien ne peut changer",
+            "parce qu'elle désigne la personne responsable"
+          ],
+          "bonneReponse": 1,
+          "feedback": "on ne réécrit pas un film qu'on n'a jamais vu en entier. La répétition t'offre des dizaines de projections du même scénario : autant de séances d'entraînement."
+        },
+        {
+          "id": "GDC.2.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Fil rouge du niveau, d'instinct (le ralenti de la semaine viendra vérifier). Dans ta dispute témoin, situe d'abord où est selon toi le vrai problème (l'étincelle, la montée, le débordement ou l'après). Puis la question clé : le moment de bascule, l'instant où elle cesse de parler du sujet, tu le situerais où ?",
+          "options": [
+            "Dès l'étincelle, presque immédiatement",
+            "Dans les 1res répliques de la montée",
+            "Au sommet, juste avant le débordement",
+            "Aucune idée pour l'instant"
+          ],
+          "feedbackCommun": "pas de bonne réponse : ta réponse est enregistrée, et le verdict de la session 5 la comparera au film reconstitué.",
+          "stocke": true
+        }
       ],
-      [
-       2,
-       2
-      ],
-      [
-       3,
-       3
-      ]
-     ],
-     "feedback": "une même dispute peut avoir plusieurs allumettes ; elle n'a en général qu'1 cause, et c'est elle qui la fait revenir."
+      "memo": {
+        "id": "GDC.2.F1",
+        "texte": "vous ne vivez pas 30 disputes, vous rejouez 1 scénario sous des costumes différents. Le film a 4 actes : l'étincelle, la montée, le débordement, l'après. Un scénario connu par cœur est un scénario qu'on voit venir, et ta dispute témoin est le film à l'affiche toute la semaine."
+      },
+      "action": {
+        "declencheur": "ce soir, dans un moment calme, 5 minutes pour toi.",
+        "action": "rejoue par écrit la dernière fois où ta dispute témoin a eu lieu, en la découpant en 4 actes, 1 ligne par acte : l'étincelle, la 1re réplique de la montée, le sommet atteint, et ce qui restait le lendemain.",
+        "variante": "propose à «p» de faire le même découpage chacun de son côté, puis comparez vos 2 films : les écarts entre vos versions en disent autant que les actes eux-mêmes.",
+        "varianteBis": "note aussi le costume du jour (le sujet apparent) et demande-toi quel autre sujet aurait produit le même film.",
+        "varianteBisLabel": "Variante solo"
+      },
+      "aDemain": "demain, on zoome sur l'acte 1 : tu vas découvrir que la phrase qui met le feu n'est presque jamais ce qui brûle."
     },
     {
-     "id": "GDC.2.S2.E5",
-     "type": "vrai_faux",
-     "affirmation": "Si tu identifies le terrain (fatigue, stress, accumulation), la cause n'a plus d'importance.",
-     "bonneReponse": false,
-     "feedback": "faux. Le terrain explique pourquoi ça prend feu aujourd'hui, la cause pourquoi ça prend feu tout court : traiter l'un sans jamais regarder l'autre laisse la dispute revenir."
-    }
-   ],
-   "memo": {
-    "id": "GDC.2.F2",
-    "texte": "l'acte 1 a 3 étages : l'étincelle (l'allumette du jour), le terrain (ce qui rend la maison inflammable), la cause (le besoin touché). Débattre de l'allumette pendant que l'incendie se nourrit ailleurs est le piège classique. Et ta dispute témoin a ses allumettes favorites : connais-les."
-   },
-   "action": {
-    "declencheur": "la prochaine pique ou contrariété avec «p», même minuscule, aujourd'hui ou demain.",
-    "action": "avant toute réponse, fais l'inventaire silencieux du terrain en 3 points : fatigue, faim ou stress, accumulation de la semaine, et compte ce qui est présent.",
-    "variante": "ce soir, à froid, listez ensemble les 3 allumettes favorites de votre dispute témoin, sur le ton du jeu : vous les connaissez déjà tous les 2 par cœur.",
-    "varianteBis": "reprends ton découpage d'hier et ajoute les 3 étages sous l'acte 1 : l'allumette, l'état du terrain, le besoin touché.",
-    "varianteBisLabel": "Variante solo"
-   },
-   "aDemain": "demain, l'acte 2 : comment 2 personnes qui ne veulent pas d'escalade la fabriquent quand même, barreau par barreau."
-  },
-  {
-   "numero": 3,
-   "titre": "l'escalade se construit à 2",
-   "rappels": [
-    {
-     "id": "GDC.2.S3.R1",
-     "type": "qcm",
-     "question": "Dans l'acte 1, l'étage que tout le monde oublie et qui règle l'inflammabilité du jour :",
-     "options": [
-      "l'étincelle",
-      "le terrain",
-      "la cause",
-      "le costume"
-     ],
-     "bonneReponse": 1,
-     "feedback": "le terrain : fatigue, faim, stress, accumulation, l'étage qui décide si l'allumette prend.",
-     "contexte": "Hier."
+      "numero": 2,
+      "titre": "l'étincelle n'est pas l'incendie",
+      "rappels": [
+        {
+          "id": "GDC.2.S2.R1",
+          "type": "qcm",
+          "question": "Parmi ces 4 actes, lequel vient en 2e position dans le film d'une dispute ?",
+          "options": [
+            "le débordement",
+            "la montée",
+            "l'après",
+            "le terrain"
+          ],
+          "bonneReponse": 1,
+          "feedback": "étincelle, montée, débordement, après : la montée est le 2e acte, celui où chaque réplique ajoute à la précédente.",
+          "contexte": "Hier."
+        },
+        {
+          "id": "GDC.2.S2.R2",
+          "type": "vrai_faux",
+          "affirmation": "Puisque le scénario rejoue, la meilleure stratégie est de l'analyser en direct, en pleine dispute.",
+          "bonneReponse": false,
+          "feedback": "faux. Le ralenti se travaille à froid, sur le film d'hier. En direct, tu auras bientôt bien mieux à faire de ce moment-là : c'est tout l'objet du niveau 3."
+        }
+      ],
+      "fiche": {
+        "titre": "l'étincelle n'est pas l'incendie",
+        "resume": "Zoom sur l'acte 1. Ce qui lance ta dispute témoin, la remarque, le soupir, l'objet mal rangé, c'est l'**étincelle**. Sous l'étincelle, il y a le **terrain** (fatigue, faim, stress, tensions accumulées), et sous le terrain, la **cause** : le besoin touché. Quand vous débattez de l'étincelle, vous vous disputez sur l'allumette pendant que l'incendie se nourrit ailleurs. Chaque dispute témoin a ses **allumettes favorites** : connais-les.",
+        "contenu": "Une allumette ne brûle que ce qui est inflammable. C'est pour ça que la même phrase met le feu aujourd'hui alors qu'elle avait glissé dimanche dernier : le terrain n'était pas le même. La cause, elle, c'est le besoin touché, celui que tu as appris à lire sous les reproches au niveau 1. 3 étages, donc, et une conclusion qui change tout : quand vous débattez de l'étincelle, « je n'ai pas soupiré », « si, tu as soupiré », l'incendie, lui, se nourrit ailleurs. Dernière pièce de l'acte 1 : tes allumettes favorites. Chaque dispute témoin a ses 2 ou 3 étincelles récurrentes, étonnamment fidèles. Les connaître, c'est savoir où regarder quand ça craque.\n\nLe terrain mérite qu'on s'y arrête. Un couple qui se dispute un mardi soir à 19h30, ventre vide, après 2 semaines chargées, ne se dispute pas seulement à cause d'un soupir : il se dispute parce que le réservoir de chacun est plein. Lire le terrain avant de lire l'étincelle, c'est souvent comprendre la moitié de la dispute avant qu'elle commence.\n\nPont direct avec ce que la dimension Attachement et sécurité appelle ton système d'alarme : chacun porte des déclencheurs personnels, des boutons sensibles installés bien avant la relation, qui font qu'un mot anodin pour l'un est une allumette pour l'autre. Tes allumettes favorites ne sont donc pas le fruit du hasard : elles visent, sans le savoir, tes boutons à toi.\n\nAttention enfin au piège de l'étage unique : conclure « ce n'est pas le soupir, c'est ma fatigue » et s'arrêter là. Le terrain explique pourquoi ça prend feu, il ne fait pas disparaître la cause. Si le même besoin est touché dispute après dispute, la fatigue n'est que le vent : le combustible t'attend à l'étage du besoin, et la dimension y reviendra."
+      },
+      "exercices": [
+        {
+          "id": "GDC.2.S2.E1",
+          "type": "qcm_multi",
+          "question": "Repère tout ce qui relève du terrain. Plusieurs réponses attendues.",
+          "contexte": "Mardi soir, 19h40, vous rentrez à peine. « tu aurais pu me prévenir pour ce soir », et c'est parti.",
+          "options": [
+            "la journée de travail tendue de chacun",
+            "la phrase « tu aurais pu répondre à mon message »",
+            "le repas pas encore pris",
+            "la discussion d'il y a 3 jours restée en suspens",
+            "le besoin de compter pour l'autre"
+          ],
+          "bonnesReponses": [
+            0,
+            2,
+            3
+          ],
+          "feedback": "la phrase est l'étincelle, le besoin est la cause. Le terrain, c'est tout ce qui rendait la soirée inflammable avant même le 1er mot."
+        },
+        {
+          "id": "GDC.2.S2.E2",
+          "type": "qcm",
+          "question": "Chacun porte un système d'alarme avec ses déclencheurs personnels, hérités de sa propre histoire. Appliqué à l'acte 1, cela explique surtout pourquoi :",
+          "options": [
+            "toutes les allumettes fonctionnent sur tout le monde",
+            "tes allumettes favorites visent tes boutons sensibles à toi, et celles de «p» ne sont pas les mêmes",
+            "le terrain n'a aucune importance",
+            "les disputes sont impossibles à prévoir"
+          ],
+          "bonneReponse": 1,
+          "feedback": "une allumette n'est jamais universelle : elle est réglée sur l'histoire de la personne qu'elle enflamme, et vos 2 listes ne se ressemblent donc pas.",
+          "contexte": "Pont avec la dimension Attachement et sécurité."
+        },
+        {
+          "id": "GDC.2.S2.E3",
+          "type": "qcm",
+          "question": "Tu sens la phrase « tu comptes dormir un jour ? » se former. En mode ralenti, quel est l'étage le plus utile à repérer avant qu'elle sorte ?",
+          "options": [
+            "l'étincelle : la lumière de l'écran, 3e allumage",
+            "le terrain : ta journée épuisante et le réveil à 6h qui approche",
+            "la cause : ton besoin de préserver ce moment de repos à 2",
+            "les 3 étages en même temps, sinon rien"
+          ],
+          "bonneReponse": 1,
+          "feedback": "à cet instant précis, voir ton propre terrain (épuisement, réveil qui approche) est ce qui explique le mieux pourquoi cette lumière, ce soir, est une allumette. La cause viendra à froid.",
+          "contexte": "23h15. Tu éteins, sur le point de dormir. L'écran de «p» se rallume une 3e fois, la lumière balaie le plafond."
+        },
+        {
+          "id": "GDC.2.S2.E4",
+          "type": "association",
+          "consigne": "Associe chaque élément de cette dispute récurrente à son étage.",
+          "gauche": [
+            "« encore les poubelles, évidemment »",
+            "la semaine de garde des neveux qui a épuisé tout le monde",
+            "le besoin de pouvoir compter sur ce qui est convenu",
+            "le sac de tri resté au milieu de l'entrée"
+          ],
+          "droite": [
+            "le terrain",
+            "une étincelle",
+            "la cause",
+            "une autre étincelle"
+          ],
+          "paires": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "feedback": "une même dispute peut avoir plusieurs allumettes. Elle n'a en général qu'1 cause, et c'est elle qui la fait revenir."
+        },
+        {
+          "id": "GDC.2.S2.E5",
+          "type": "vrai_faux",
+          "affirmation": "Si tu identifies le terrain (fatigue, stress, accumulation), la cause n'a plus d'importance.",
+          "bonneReponse": false,
+          "feedback": "faux. Le terrain explique pourquoi ça prend feu aujourd'hui, la cause pourquoi ça prend feu tout court. Traiter l'un sans jamais regarder l'autre laisse la dispute revenir."
+        }
+      ],
+      "memo": {
+        "id": "GDC.2.F2",
+        "texte": "l'acte 1 a 3 étages : l'étincelle (l'allumette du jour), le terrain (ce qui rend la maison inflammable), la cause (le besoin touché). Débattre de l'allumette pendant que l'incendie se nourrit ailleurs est le piège classique. Et ta dispute témoin a ses allumettes favorites : connais-les."
+      },
+      "action": {
+        "declencheur": "la prochaine pique ou contrariété avec «p», même toute petite, aujourd'hui ou demain.",
+        "action": "avant toute réponse, fais en silence l'inventaire du terrain en 3 points : fatigue, faim ou stress, accumulation de la semaine, et compte ce qui est présent.",
+        "variante": "ce soir, à froid, listez ensemble les 3 allumettes favorites de votre dispute témoin, sur le ton du jeu : vous les connaissez déjà tous les 2 par cœur.",
+        "varianteBis": "reprends ton découpage d'hier et ajoute les 3 étages sous l'acte 1 : l'allumette, l'état du terrain, le besoin touché.",
+        "varianteBisLabel": "Variante solo"
+      },
+      "aDemain": "demain, l'acte 2 : comment 2 personnes qui ne veulent pas d'escalade la fabriquent quand même, barreau par barreau."
     },
     {
-     "id": "GDC.2.S3.R2",
-     "type": "vrai_faux",
-     "affirmation": "Chaque personne a ses propres allumettes favorites, calibrées sur ses boutons sensibles, et la liste de «p» ne ressemble pas à la tienne.",
-     "bonneReponse": true,
-     "feedback": "vrai. Une allumette n'est jamais universelle. C'est le pont vu hier avec le système d'alarme de la dimension Attachement et sécurité."
-    }
-   ],
-   "fiche": {
-    "titre": "l'escalade se construit à 2",
-    "resume": "Acte 2, la montée. Voici son secret de fabrication : une **escalade** est une œuvre à 2. Personne ne la veut, et pourtant chacun la construit, parce que chaque réplique répond au **ton** de la précédente plutôt qu'à son contenu, en ajoutant un cran. Toi tu montes d'un cran parce que «p» vient de monter d'un cran, et en face c'est exactement pareil : de barreau en barreau, l'échelle se fabrique toute seule, sans architecte. Dans cette montée, 3 **accélérateurs** font des dégâts hors catégorie. La **généralisation** : « toujours », « jamais », qui transforme un fait d'aujourd'hui en procès permanent. L'**élargissement du dossier** : ressortir les griefs des semaines passées, si bien qu'on se retrouve à se disputer sur 6 sujets à la fois. Le **changement de cible** : glisser du comportement à la personne, de « tu n'as pas prévenu » à « tu es égoïste ». Aucun des 3 n'est un argument : ce sont des marches d'escalier, et chacune rend la redescente plus longue. Le renversement à retenir : puisque l'escalade se construit à 2, elle peut se défaire à 1. Un barreau auquel personne ne répond par un barreau reste une marche sans suite.",
-    "contenu": "Pourquoi riposte-t-on au ton plutôt qu'au contenu ? Parce que ton alarme du niveau 1 ne lit pas les arguments, elle lit la menace. Quand la voix d'en face monte, ton corps enregistre une attaque et ton réflexe répond à l'attaque, pas à la phrase. Résultat : 2 personnes peuvent escalader violemment tout en étant d'accord sur le fond, et ne s'en apercevoir que le lendemain.\n\nLes 3 accélérateurs méritent chacun leur radiographie. La généralisation est le plus sournois, parce qu'elle se présente comme une preuve (« ce n'est pas la 1re fois ») alors qu'elle change la nature du procès : on ne juge plus un fait, on juge une personne entière, et personne ne peut plaider coupable d'être entièrement défaillant. L'élargissement du dossier a un effet mécanique : chaque grief ajouté est une dispute de plus à mener en même temps, donc aucune ne peut aboutir. Le changement de cible, enfin, est celui qui laisse des traces : un comportement peut changer, une personne attaquée dans ce qu'elle est ne peut que se défendre.\n\nPrécision importante : repérer les accélérateurs n'est pas un sport de tir sur «p». Tu les verras des 2 côtés, et l'observation la plus rentable sera de surprendre les tiens : les seuls barreaux que tu peux retirer de l'échelle. La carte, pas la cage : le repérer sert à le désamorcer, pas à s'en excuser."
-   },
-   "exercices": [
+      "numero": 3,
+      "titre": "l'escalade se construit à 2",
+      "rappels": [
+        {
+          "id": "GDC.2.S3.R1",
+          "type": "qcm",
+          "question": "Dans l'acte 1, l'étage que tout le monde oublie et qui règle l'inflammabilité du jour :",
+          "options": [
+            "l'étincelle",
+            "le terrain",
+            "la cause",
+            "le costume"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le terrain : fatigue, faim, stress, accumulation. C'est l'étage qui décide si l'allumette prend.",
+          "contexte": "Hier."
+        },
+        {
+          "id": "GDC.2.S3.R2",
+          "type": "vrai_faux",
+          "affirmation": "Chaque personne a ses propres allumettes favorites, réglées sur ses boutons sensibles, et la liste de «p» ne ressemble pas à la tienne.",
+          "bonneReponse": true,
+          "feedback": "vrai. Une allumette n'est jamais universelle. C'est le pont vu hier avec le système d'alarme de la dimension Attachement et sécurité."
+        }
+      ],
+      "fiche": {
+        "titre": "l'escalade se construit à 2",
+        "resume": "Acte 2, la montée. Une **escalade** se construit à 2 : personne ne la veut, et pourtant chacun ajoute un cran, parce que chaque réplique répond au **ton** de la précédente, pas à son contenu. 3 **accélérateurs** aggravent tout : la **généralisation** (« toujours », « jamais »), l'**élargissement du dossier** (les vieux griefs) et le **changement de cible** (passer du comportement à la personne). Et puisque l'escalade se construit à 2, elle peut se défaire à 1.",
+        "contenu": "Toi, tu montes d'un cran parce que «p» vient de monter d'un cran, et en face c'est exactement pareil : barreau après barreau, l'échelle se fabrique toute seule, sans architecte. Pourquoi répond-on au ton plutôt qu'au contenu ? Parce que ton alarme du niveau 1 ne lit pas les arguments, elle lit la menace. Quand la voix d'en face monte, ton corps enregistre une attaque et ton réflexe répond à l'attaque, pas à la phrase. Résultat : 2 personnes peuvent s'emporter violemment tout en étant d'accord sur le fond, et ne s'en apercevoir que le lendemain.\n\nLes 3 accélérateurs méritent chacun un examen. **La généralisation** est la plus sournoise, parce qu'elle se présente comme une preuve (« ce n'est pas la 1re fois ») alors qu'elle change la nature du procès : on ne juge plus un fait, on juge une personne entière, et personne ne peut plaider coupable d'être entièrement défaillant. **L'élargissement du dossier** a un effet mécanique : chaque grief ajouté est une dispute de plus à mener en même temps, donc aucune ne peut aboutir. **Le changement de cible**, enfin, est celui qui laisse des traces : un comportement peut changer, une personne attaquée dans ce qu'elle est ne peut que se défendre. Aucun des 3 n'est un argument : ce sont des marches d'escalier, et chacune rend la redescente plus longue. Un barreau auquel personne ne répond par un barreau reste une marche sans suite.\n\nPrécision importante : repérer les accélérateurs, ce n'est pas un jeu de tir sur «p». Tu les verras des 2 côtés, et l'observation la plus utile sera de surprendre les tiens : les seuls barreaux que tu peux retirer de l'échelle. La carte, pas la cage : les repérer sert à les désamorcer, pas à s'en excuser."
+      },
+      "exercices": [
+        {
+          "id": "GDC.2.S3.E1",
+          "type": "tri",
+          "consigne": "Classe ces 6 répliques selon qu'elles ajoutent ou non un barreau à l'escalade.",
+          "categories": [
+            "Elle ajoute un barreau",
+            "Elle n'en ajoute pas"
+          ],
+          "items": [
+            {
+              "texte": "« de toute façon tu n'écoutes jamais »",
+              "categorie": 0
+            },
+            {
+              "texte": "« je te parle du dîner de ce soir, pas du reste »",
+              "categorie": 1
+            },
+            {
+              "texte": "« et pendant qu'on y est, parlons de samedi dernier »",
+              "categorie": 0
+            },
+            {
+              "texte": "« attends, je reformule ce que je voulais dire »",
+              "categorie": 1
+            },
+            {
+              "texte": "« tu es vraiment de mauvaise foi »",
+              "categorie": 0
+            },
+            {
+              "texte": "« on n'est pas d'accord sur ce point précis »",
+              "categorie": 1
+            }
+          ],
+          "feedback": "les phrases sans barreau ne sont pas des capitulations : elles maintiennent le désaccord sans monter d'un cran. C'est toute la différence entre tenir sa position et hausser l'échelle."
+        },
+        {
+          "id": "GDC.2.S3.E2",
+          "type": "association",
+          "consigne": "Associe chaque réplique à son accélérateur.",
+          "gauche": [
+            "« tu ne penses qu'à toi, c'est ta nature »",
+            "« et le week-end dernier, et les courses, et ta mère »",
+            "« tu oublies toujours, absolument toujours »",
+            "« donc si je comprends bien, madame ou monsieur ne daigne pas prévenir »"
+          ],
+          "droite": [
+            "la généralisation",
+            "le changement de cible",
+            "l'élargissement du dossier",
+            "le sarcasme, un cousin du changement de cible qui attaque la personne par l'ironie"
+          ],
+          "paires": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "feedback": "le sarcasme n'était pas dans la liste des 3 : retiens-le comme un accélérateur déguisé, il monte l'échelle en souriant."
+        },
+        {
+          "id": "GDC.2.S3.E3",
+          "type": "remise_en_ordre",
+          "consigne": "Remets dans l'ordre cette montée type en 5 barreaux, du 1er au dernier.",
+          "items": [
+            "« tu es vraiment égoïste » (changement de cible)",
+            "« tu n'as pas pris le pain » (l'étincelle, constat sec)",
+            "« et l'assurance, et le cadeau de ta sœur, c'est toujours moi » (élargissement)",
+            "« évidemment, tu ne penses jamais à rien » (généralisation)",
+            "« ah parce que toi tu ne rates jamais rien peut-être ? » (riposte au ton)"
+          ],
+          "ordreCorrect": [
+            1,
+            4,
+            3,
+            2,
+            0
+          ],
+          "feedback": "regarde le trajet : parti d'un pain, le film se termine sur un procès de personne, sans qu'aucun des 2 l'ait voulu. Chacun n'a fait que répondre au barreau précédent."
+        },
+        {
+          "id": "GDC.2.S3.E4",
+          "type": "qcm",
+          "question": "Sur le trajet du retour, «p» lâche d'un ton sec : « tu avais l'air de bien t'amuser ». Tu te sens ⟨accusée|accusé⟩ et la riposte monte : « on ne peut plus parler à personne maintenant ? » Que vient-il de se passer, au ralenti ?",
+          "options": [
+            "tu as répondu au contenu de la phrase, calmement",
+            "tu as répondu au ton par un cran de plus : le 2e barreau vient d'être posé",
+            "tu as désamorcé l'escalade",
+            "il ne s'est rien passé d'important"
+          ],
+          "bonneReponse": 1,
+          "feedback": "la phrase de «p» posait le 1er barreau, ta riposte au ton pose le 2e. À cet instant, personne n'a encore parlé du vrai sujet, et l'échelle a déjà 2 marches.",
+          "contexte": "Soirée chez des amis : tu as passé un long moment à côté de quelqu'un que tu venais de rencontrer, conversation animée, rires."
+        },
+        {
+          "id": "GDC.2.S3.E5",
+          "type": "auto_positionnement",
+          "question": "Fil rouge du niveau, point de mi-parcours. Pense aux montées de ta dispute témoin. Ton accélérateur favori, celui qui sort tout seul quand ça monte ? (Note aussi à part ton barreau d'entrée : au quart de tour dès la 1re réplique, au 2e ou 3e barreau, ou tard, après avoir longtemps encaissé.)",
+          "options": [
+            "La généralisation, « toujours », « jamais »",
+            "L'élargissement du dossier, les griefs qui s'invitent",
+            "Le changement de cible, du comportement à la personne",
+            "Le sarcasme, l'attaque en souriant"
+          ],
+          "feedbackCommun": "pas de bonne réponse : les seuls barreaux que tu peux retirer de l'échelle sont les tiens. Ta réponse est enregistrée et servira au film complet de la session 5.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "GDC.2.F3",
+        "texte": "l'escalade se construit à 2 : chaque réplique répond au ton, pas au contenu, et ajoute un barreau. Les 3 accélérateurs, généralisation, élargissement du dossier, changement de cible, sont des marches, pas des arguments. Et puisque l'échelle se construit à 2, elle peut se défaire à 1 : un barreau sans réponse reste une marche sans suite."
+      },
+      "action": {
+        "declencheur": "la prochaine discussion qui s'anime, avec «p» ou avec n'importe qui, au travail, en famille, aujourd'hui ou demain.",
+        "action": "compte les barreaux en silence. Mission unique : repérer 1 généralisation, 1 élargissement ou 1 changement de cible en direct, chez l'autre ou chez toi.",
+        "variante": "à froid, raconte à «p» ton accélérateur favori repéré aujourd'hui, en parlant de toi : « moi, quand ça monte, je fais ça ». Rien à demander en retour, c'est un partage, pas un contrat.",
+        "varianteBis": "reprends la dernière montée de ta dispute témoin et repère les barreaux qui ne contenaient aucune information nouvelle, juste une réponse au volume.",
+        "varianteBisLabel": "Variante solo"
+      },
+      "aDemain": "demain, l'acte 3 : le débordement, ce moment où ton corps coupe le son et où continuer à parler ne produit plus rien."
+    },
     {
-     "id": "GDC.2.S3.E1",
-     "type": "tri",
-     "consigne": "Classe ces 6 répliques selon qu'elles ajoutent ou non un barreau à l'escalade.",
-     "categories": [
-      "Elle ajoute un barreau",
-      "Elle n'en ajoute pas"
-     ],
-     "items": [
-      {
-       "texte": "« de toute façon tu n'écoutes jamais »",
-       "categorie": 0
+      "numero": 4,
+      "titre": "le débordement, quand le corps coupe le son",
+      "rappels": [
+        {
+          "id": "GDC.2.S4.R1",
+          "type": "qcm",
+          "question": "Parmi ces 4 propositions, laquelle n'est pas un des 3 accélérateurs d'escalade ?",
+          "options": [
+            "la généralisation, « toujours », « jamais »",
+            "l'élargissement du dossier",
+            "la reformulation, « attends, je redis ce que je voulais dire »",
+            "le changement de cible"
+          ],
+          "bonneReponse": 2,
+          "feedback": "la reformulation n'ajoute aucun barreau, elle en retire presque. Les 3 accélérateurs : généralisation, élargissement du dossier, changement de cible, plus le sarcasme en version déguisée.",
+          "contexte": "Hier."
+        },
+        {
+          "id": "GDC.2.S4.R2",
+          "type": "vrai_faux",
+          "affirmation": "Puisque l'escalade se construit à 2, un barreau auquel personne ne répond par un barreau reste une marche sans suite.",
+          "bonneReponse": true,
+          "feedback": "vrai. C'est le renversement de la session 3 : l'échelle se fabrique à 2, donc elle peut se défaire à 1."
+        }
+      ],
+      "fiche": {
+        "titre": "le débordement, quand le corps coupe le son",
+        "resume": "Acte 3. Quand la montée dure, ton corps finit par ne plus suivre : c'est la **submersion**, cœur qui cogne, pensées en boucle, mots d'en face qui deviennent un bruit. L'alarme du niveau 1 est la sonnerie du départ, la submersion est le **disjoncteur**. Passé ce seuil, une règle sans exception : **continuer aggrave**, quel que soit le sujet. Chacun a ses **signes de submersion** : les apprendre, c'est voir l'acte 3 commencer.",
+        "contenu": "Ton cerveau inondé ne peut physiquement plus écouter, ni nuancer, ni trouver le mot juste : il ne sait plus que se défendre. D'où l'idée surprenante du jour : le moment où tu tiens le plus à finir la discussion, « on règle ça maintenant », est exactement celui où elle ne peut plus rien produire. Ce que tu prends pour de la persévérance, c'est du carburant sur le feu. Tes signes de submersion à toi sont fidèles : les apprendre par cœur, c'est savoir lire le moment où l'acte 3 commence, chez toi comme chez «p».\n\nÀ quoi ressemble la submersion de l'intérieur ? Souvent à un paradoxe : tu entends encore les mots, mais tu ne peux plus rien en faire. Certains la vivent en accélération : voix qui monte, phrases qui se bousculent, besoin physique de bouger. D'autres en fermeture : le regard qui se fixe, les réponses en 3 lettres, l'envie de quitter la pièce qui devient énorme. Les 2 visages sont le même état. Et il est contagieux : un corps submergé finit presque toujours par embarquer l'autre, parce que son volume et sa vitesse deviennent le terrain d'en face.\n\nLe mythe à démonter s'appelle « on finit cette discussion ». Il repose sur une idée fausse : que la discussion existe encore. Passé le disjoncteur, il n'y a plus de discussion, seulement 2 systèmes de défense qui échangent des munitions. Ce qui se dit dans cet état n'engage à rien de vrai et abîme quand même : les phrases de l'acte 3 sont celles qu'on regrette à l'acte 4. S'arrêter, ce n'est donc pas perdre le fil, c'est constater qu'il n'y a plus de fil.\n\nReste la vraie question : s'arrêter comment sans fuir, revenir quand sans rien perdre ? C'est précisément l'outil du niveau 3, la pause structurée, qui n'a rien d'une porte qui claque. Cette semaine, ta mission s'arrête avant : voir la marée monter, chez toi d'abord. 1 précision qui compte, enfin : la submersion est de la saturation, pas de la peur. Si ce que tu ressens face à «p» est de la peur, ce n'est plus une dispute : la violence n'est pas un conflit. Le 3919 (gratuit, anonyme) et le 17 en cas de danger immédiat sont les bonnes adresses."
       },
-      {
-       "texte": "« je te parle du dîner de ce soir, pas du reste »",
-       "categorie": 1
+      "exercices": [
+        {
+          "id": "GDC.2.S4.E1",
+          "type": "qcm",
+          "question": "Les arguments tournent en rond, tu réalises que tu viens de relire 3 fois le même avis sans en retenir un mot. «p» continue de parler, tu entends la voix comme à travers une vitre, et une seule pensée occupe tout : « je ne vais pas lâcher ». Au ralenti, où en es-tu dans le film ?",
+          "options": [
+            "en pleine montée, encore en état d'écouter et de nuancer",
+            "dans l'acte 3 : la submersion est là, continuer ne produira plus rien",
+            "à l'étincelle, tout reste à jouer",
+            "dans l'après, l'orage est passé"
+          ],
+          "bonneReponse": 1,
+          "feedback": "relire sans retenir, entendre sans écouter, et le « je ne vais pas lâcher » qui remplace le sujet : le disjoncteur a sauté. Le choix de la destination attendra un cerveau disponible.",
+          "contexte": "Vous comparez 2 destinations pour cet été depuis 40 minutes."
+        },
+        {
+          "id": "GDC.2.S4.E2",
+          "type": "vrai_faux",
+          "affirmation": "Une fois la submersion atteinte, il est encore possible de bien argumenter si le sujet est vraiment important.",
+          "bonneReponse": false,
+          "feedback": "faux. L'importance du sujet ne rouvre pas un cerveau inondé, elle augmente juste la pression. Passé le seuil, continuer aggrave, sans exception : c'est une limite du corps, pas une question de volonté."
+        },
+        {
+          "id": "GDC.2.S4.E3",
+          "type": "qcm",
+          "question": "Quelle est la différence entre l'alarme du niveau 1 et la submersion de cette session ?",
+          "options": [
+            "aucune, ce sont 2 mots pour la même chose",
+            "l'alarme est la sonnerie du départ, la submersion est le disjoncteur qui coupe l'écoute",
+            "l'alarme est plus grave que la submersion",
+            "la submersion arrive avant l'alarme"
+          ],
+          "bonneReponse": 1,
+          "feedback": "avec l'alarme, tu peux encore choisir. Avec la submersion, il n'y a plus rien à choisir tant que le corps n'est pas redescendu."
+        },
+        {
+          "id": "GDC.2.S4.E4",
+          "type": "tri",
+          "consigne": "Classe ces signes selon qu'ils indiquent une submersion ou un simple désaccord encore discutable.",
+          "categories": [
+            "Signe probable de submersion",
+            "Simple désaccord discutable"
+          ],
+          "items": [
+            {
+              "texte": "tu réponds en 3 mots, le regard fixé sur un point de la pièce",
+              "categorie": 0
+            },
+            {
+              "texte": "tu n'es pas d'accord et tu expliques pourquoi, posément",
+              "categorie": 1
+            },
+            {
+              "texte": "la même phrase tourne en boucle dans ta tête pendant que l'autre parle",
+              "categorie": 0
+            },
+            {
+              "texte": "tu demandes une précision sur ce qui vient d'être dit",
+              "categorie": 1
+            },
+            {
+              "texte": "ton envie de quitter la pièce devient physique, presque irrésistible",
+              "categorie": 0
+            },
+            {
+              "texte": "tu proposes un autre angle sur le sujet",
+              "categorie": 1
+            }
+          ],
+          "feedback": "le désaccord est une position, la submersion est un état. On peut débattre d'une position, pas d'un état."
+        },
+        {
+          "id": "GDC.2.S4.E5",
+          "type": "association",
+          "consigne": "Associe chaque phrase intérieure à ce qu'elle révèle de l'acte 3.",
+          "gauche": [
+            "« je ne vais pas lâcher, pas cette fois »",
+            "« je n'entends plus que le volume, plus les mots »",
+            "« si je pars maintenant, j'ai perdu »",
+            "« on la finit, cette discussion, même jusqu'à 3h du matin »"
+          ],
+          "droite": [
+            "le mythe de la persévérance : confondre continuer et avancer",
+            "la défense qui a remplacé le sujet",
+            "la preuve que l'écoute est coupée, le disjoncteur a sauté",
+            "la peur que s'arrêter soit une défaite, alors qu'il n'y a plus de match"
+          ],
+          "paires": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          "feedback": "les 4 phrases racontent la même scène : la discussion est finie, seule la défense parle encore."
+        }
+      ],
+      "memo": {
+        "id": "GDC.2.F4",
+        "texte": "la submersion est le disjoncteur : passé ce seuil, continuer aggrave, quel que soit le contenu et quelle que soit l'importance du sujet. L'alarme ouvre le film, la submersion le ferme. Tes signes à toi sont fidèles : les connaître, c'est voir l'acte 3 commencer au lieu de le découvrir au réveil."
       },
-      {
-       "texte": "« et pendant qu'on y est, parlons de samedi dernier »",
-       "categorie": 0
+      "action": {
+        "declencheur": "la prochaine montée forte, avec «p» ou ailleurs, aujourd'hui ou dans les jours qui viennent.",
+        "action": "repère ton signe de submersion à toi, celui qui annonce le disjoncteur, et nomme-le en silence : « la marée ». Rien d'autre à faire : juste le voir arriver.",
+        "variante": "ce soir, à froid, échangez vos signes de submersion : « moi, quand je sature, ça ressemble à ça ». Connaître le signe de «p» évitera bientôt de le lire comme de l'indifférence.",
+        "varianteBis": "repense à la dernière fois où ta dispute témoin est allée jusqu'à l'acte 3 et note ce que vous avez dit après le disjoncteur : combien de ces phrases pensais-tu vraiment ?",
+        "varianteBisLabel": "Variante solo"
       },
-      {
-       "texte": "« attends, je reformule ce que je voulais dire »",
-       "categorie": 1
+      "aDemain": "demain, la pièce maîtresse du niveau : le moment de bascule, l'instant précis où ta dispute cesse de parler du sujet."
+    },
+    {
+      "numero": 5,
+      "titre": "le moment de bascule",
+      "rappels": [
+        {
+          "id": "GDC.2.S5.R1",
+          "type": "vrai_faux",
+          "affirmation": "Une fois le seuil de submersion franchi, continuer la discussion aggrave la situation, sans exception.",
+          "bonneReponse": true,
+          "feedback": "vrai. Le disjoncteur ne se discute pas, il se constate : on attend que le corps redescende.",
+          "contexte": "Hier."
+        },
+        {
+          "id": "GDC.2.S5.R2",
+          "type": "qcm",
+          "question": "Quand le réservoir du terrain est plein (fatigue, stress, accumulation), que se passe-t-il ?",
+          "options": [
+            "les étincelles perdent leur pouvoir",
+            "la même étincelle prend beaucoup plus vite que d'habitude",
+            "la cause disparaît",
+            "rien, le terrain ne joue aucun rôle"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le terrain règle l'inflammabilité du jour : réservoir plein, l'allumette prend à coup sûr. La même phrase enflamme donc un soir chargé et glisse un matin tranquille."
+        }
+      ],
+      "fiche": {
+        "titre": "le moment de bascule",
+        "resume": "Dans chaque dispute, il y a un instant où le **sujet** disparaît : on parlait du rangement, et soudain on parle de vous 2, d'avoir **raison**, d'être ⟨respectée|respecté⟩. C'est le **moment de bascule**. Il ne se joue pas au sommet, mais tout en bas, dans les 1res répliques de la montée. Après lui, chacun défend sa **place**, et une place ne se négocie pas. Et la bascule laisse 4 **indices**, toujours les mêmes.",
+        "contenu": "Voici la pièce que le niveau t'a promise. Avant la bascule, la discussion peut encore aboutir : elle porte sur du négociable. Après, plus personne ne parle du lave-vaisselle : chacun défend sa place, et une place ne se négocie pas au milieu d'un salon. Tout ce qui suit la bascule, accélérateurs, escalade, submersion, n'est plus de la discussion : c'est de la **défense** déguisée en discussion. Et la bascule se joue bien avant que le volume monte, dans les cris de l'acte 3 on ne fait qu'en subir les conséquences. Bonne nouvelle : ses indices se repèrent à l'œil nu une fois qu'on les connaît.\n\nLes 4 indices de bascule, à apprendre comme des panneaux de signalisation. Les répliques n'apportent plus d'information nouvelle : chacun répète sa position plus fort ou plus sec. Le « tu » remplace le « je » : les phrases ne décrivent plus ce qu'on vit mais ce que l'autre est. Le passé entre dans la pièce : un grief d'il y a 3 semaines ou 3 ans s'invite dans une histoire de ce matin. Le canal change d'un coup : le volume monte brusquement ou le silence tombe d'un bloc. 1 seul indice suffit à soupçonner la bascule, 2 la confirment presque toujours.\n\nPourquoi la bascule arrive-t-elle si tôt ? À cause de ce que tu sais depuis le niveau 1 : ton réflexe part avant ta réflexion. Dès que l'alarme lit une menace sur ta place, être ⟨jugée|jugé⟩, ne pas compter, être ⟨traitée|traité⟩ injustement, le réflexe prend les commandes. Et le réflexe ne défend jamais un point de vue, il défend une personne. La bascule, c'est le moment exact où ton réflexe devient le porte-parole. Quand le passé entre dans la pièce, c'est souvent qu'une blessure plus ancienne parle à travers la dispute du jour : la dimension y consacrera un niveau entier. Retiens juste que cet indice-là mérite toujours d'être noté.\n\nQue faire d'une bascule repérée ? Cette semaine, rien d'autre que la voir : c'est déjà énorme, parce que voir la bascule au moment où elle se produit, c'est voir la dernière sortie avant l'autoroute. Le geste qui utilise cette sortie, s'arrêter proprement, se calmer, revenir, est exactement ce que le niveau 3 t'apprendra. Le ralenti d'abord, le volant ensuite.\n\nPromesse pour le niveau 3 : au niveau 3, tu apprendras quoi faire de ce moment de bascule : demander une vraie pause, la traverser sans ruminer, et revenir à l'heure convenue, pour que s'arrêter ne soit plus jamais fuir."
       },
-      {
-       "texte": "« tu es vraiment de mauvaise foi »",
-       "categorie": 0
+      "exercices": [
+        {
+          "id": "GDC.2.S5.E1",
+          "type": "vrai_faux",
+          "affirmation": "Le moment de bascule se situe généralement au sommet de la dispute, au moment des éclats.",
+          "bonneReponse": false,
+          "feedback": "faux. Il se joue tout en bas, dans les 1res répliques de la montée. Les éclats de l'acte 3 n'en sont que la conséquence, bien plus tard."
+        },
+        {
+          "id": "GDC.2.S5.E2",
+          "type": "remise_en_ordre",
+          "consigne": "Reconstitue le film complet d'une dispute témoin type, de la 1re image à la dernière.",
+          "items": [
+            "les accélérateurs entrent en rafale, généralisations et vieux dossiers",
+            "le réservoir du terrain est plein depuis des jours",
+            "la bascule : le sujet disparaît, chacun défend sa place",
+            "l'étincelle part, une allumette favorite comme d'habitude",
+            "la submersion coupe l'écoute, plus rien d'utile ne se dit",
+            "la 1re riposte répond au ton, l'échelle commence"
+          ],
+          "ordreCorrect": [
+            1,
+            3,
+            5,
+            2,
+            0,
+            4
+          ],
+          "feedback": "regarde où se loge la bascule : image 4 sur 6, juste après la 1re riposte, bien avant les éclats."
+        },
+        {
+          "id": "GDC.2.S5.E3",
+          "type": "qcm",
+          "question": "« tu aurais pu me demander », dis-tu. « c'est mieux comme ça, tu verras. » Et toi : « ce n'est pas la question, tu décides toujours sans moi. » Au ralenti, que vient-il de se passer dans ta dernière réplique ?",
+          "options": [
+            "rien, la discussion porte encore sur l'étagère",
+            "2 indices de bascule viennent de s'allumer : le « tu » qui décrit l'autre, et le « toujours » qui fait entrer le passé",
+            "la submersion est déjà là",
+            "c'est l'étincelle du film"
+          ],
+          "bonneReponse": 1,
+          "feedback": "en 1 réplique, le sujet a quitté l'étagère : il s'agit maintenant de qui décide dans ce couple. La bascule vient d'avoir lieu, à voix basse, très loin des cris.",
+          "contexte": "Tu rentres et tu découvres que «p» a réorganisé toute l'étagère du salon sans t'en parler : tes affaires ont changé de place."
+        },
+        {
+          "id": "GDC.2.S5.E4",
+          "type": "qcm",
+          "question": "Après le moment de bascule, que défend chacun, au fond ?",
+          "options": [
+            "sa version des faits du jour",
+            "sa place : avoir raison, être ⟨entendue|entendu⟩, ne pas céder",
+            "le sujet initial, avec plus d'énergie",
+            "rien, la dispute n'a plus d'objet"
+          ],
+          "bonneReponse": 1,
+          "feedback": "on ne répond pas à une place avec des faits. Le sujet initial, lui, attend sagement qu'on revienne le chercher à froid."
+        },
+        {
+          "id": "GDC.2.S5.E5",
+          "type": "auto_positionnement",
+          "kicker": "Verdict du fil rouge",
+          "rappelStockage": {
+            "exerciceId": "GDC.2.S1.E5",
+            "etiquette": "Ta supposition du jour 1",
+            "repli": "Repense à l'endroit où tu situais le moment de bascule au tout début de la semaine, d'instinct."
+          },
+          "question": "Reprends le film complet que tu viens de reconstituer et pense aux dernières fois où ta dispute témoin a vraiment eu lieu. Le moment de bascule, tu le situes maintenant où ? (Puis compare avec ta supposition du jour 1 : juste, affinée, ou bien plus tôt que tu ne le croyais.)",
+          "options": [
+            "Dès l'étincelle, presque immédiatement",
+            "Dans les 1res répliques de la montée",
+            "Au milieu de la montée, quand les accélérateurs entrent",
+            "Juste avant le débordement"
+          ],
+          "feedbackCommun": "les 3 issues se valent : confirmer, affiner ou découvrir, c'est gagner les 3 fois. Ton verdict est enregistré et servira de point d'appui au niveau 3.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "GDC.2.F5",
+        "texte": "chaque dispute a son moment de bascule : l'instant où le sujet disparaît et où chacun défend sa place. Il se joue tout en bas du film, aux 1res répliques, et il laisse 4 indices : plus d'information nouvelle, le « tu » qui remplace le « je », le passé qui entre dans la pièce, le canal qui change d'un coup. Voir la bascule, c'est voir la dernière sortie avant l'autoroute."
       },
-      {
-       "texte": "« on n'est pas d'accord sur ce point précis »",
-       "categorie": 1
+      "action": {
+        "declencheur": "d'ici 7 jours, une friction se présentera sans doute, avec «p» ou autour de toi. C'est la matière normale d'une vie à 2.",
+        "action": "mission unique, repérer le moment de bascule en direct : l'instant où la discussion cesse de parler du sujet. Aide-toi des 4 indices, 1 suffit pour soupçonner, 2 confirment. Pose ton pari maintenant, il sera vérifié au début du niveau 3 : tu verras la bascule pendant, tu la reconnaîtras après coup en repensant au film, ou tu ne la verras pas cette fois. Les 3 issues t'apprendront quelque chose de différent, et aucune n'est un échec.",
+        "variante": "partage avec «p» la découverte du niveau en 1 phrase : « nos disputes basculent bien plus tôt que je croyais », et raconte où tu situes désormais la bascule de votre dispute témoin.",
+        "varianteBis": "reprends tes réponses enregistrées de la semaine, jour 1, jour 3 et aujourd'hui, et écris 1 phrase qui commence par « notre dispute témoin bascule au moment où ».",
+        "varianteBisLabel": "Variante solo",
+        "saisie": {
+          "id": "GDC.2.S5.PRED",
+          "etiquette": "Ton pari pour le niveau 3",
+          "placeholder": "Je verrai la bascule pendant / je la reconnaîtrai après coup / pas cette fois"
+        }
       }
-     ],
-     "feedback": "les phrases sans barreau ne sont pas des capitulations : elles maintiennent le désaccord sans monter d'un cran, toute la différence entre tenir sa position et hausser l'échelle."
-    },
-    {
-     "id": "GDC.2.S3.E2",
-     "type": "association",
-     "consigne": "Associe chaque réplique à son accélérateur.",
-     "gauche": [
-      "« tu ne penses qu'à toi, c'est ta nature »",
-      "« et le week-end dernier, et les courses, et ta mère »",
-      "« tu oublies toujours, absolument toujours »",
-      "« donc si je comprends bien, madame ou monsieur ne daigne pas prévenir »"
-     ],
-     "droite": [
-      "la généralisation",
-      "le changement de cible",
-      "l'élargissement du dossier",
-      "le sarcasme, un cousin du changement de cible qui attaque la personne par l'ironie"
-     ],
-     "paires": [
-      [
-       0,
-       1
-      ],
-      [
-       1,
-       2
-      ],
-      [
-       2,
-       0
-      ],
-      [
-       3,
-       3
-      ]
-     ],
-     "feedback": "le sarcasme n'était pas dans la liste des 3 : retiens-le comme un accélérateur déguisé, il monte l'échelle en souriant."
-    },
-    {
-     "id": "GDC.2.S3.E3",
-     "type": "remise_en_ordre",
-     "consigne": "Remets dans l'ordre cette montée type en 5 barreaux, du 1er au dernier.",
-     "items": [
-      "« tu es vraiment égoïste » (changement de cible)",
-      "« tu n'as pas pris le pain » (l'étincelle, constat sec)",
-      "« et l'assurance, et le cadeau de ta sœur, c'est toujours moi » (élargissement)",
-      "« évidemment, tu ne penses jamais à rien » (généralisation)",
-      "« ah parce que toi tu ne rates jamais rien peut-être ? » (riposte au ton)"
-     ],
-     "ordreCorrect": [
-      1,
-      4,
-      3,
-      2,
-      0
-     ],
-     "feedback": "regarde le trajet : parti d'un pain, le film se termine sur un procès de personne, sans qu'aucun des 2 acteurs l'ait voulu : chacun n'a fait que répondre au barreau précédent."
-    },
-    {
-     "id": "GDC.2.S3.E4",
-     "type": "qcm",
-     "question": "Sur le trajet du retour, «p» lâche d'un ton sec : « tu avais l'air de bien t'amuser ». Tu te sens ⟨accusée|accusé⟩ et la riposte monte : « on ne peut plus parler à personne maintenant ? » Que vient-il de se passer, au ralenti ?",
-     "options": [
-      "tu as répondu au contenu de la phrase, calmement",
-      "tu as répondu au ton par un cran de plus : le 2e barreau vient d'être posé",
-      "tu as désamorcé l'escalade",
-      "il ne s'est rien passé d'important"
-     ],
-     "bonneReponse": 1,
-     "feedback": "la phrase de «p» posait le 1er barreau, ta riposte au ton pose le 2e. À cet instant, personne n'a encore parlé du vrai sujet, et l'échelle a déjà 2 marches.",
-     "contexte": "Soirée chez des amis : tu as passé un long moment à côté de quelqu'un que tu venais de rencontrer, conversation animée, rires."
-    },
-    {
-     "id": "GDC.2.S3.E5",
-     "type": "auto_positionnement",
-     "question": "Fil rouge du niveau, donnée de mi-parcours. Pense aux montées de ta dispute témoin. Ton accélérateur favori, celui qui sort tout seul quand ça monte ? (Note aussi à part ton barreau d'entrée : au quart de tour dès la 1re réplique, au 2e ou 3e barreau, ou tard après avoir longtemps absorbé.)",
-     "options": [
-      "La généralisation, « toujours », « jamais »",
-      "L'élargissement du dossier, les griefs qui s'invitent",
-      "Le changement de cible, du comportement à la personne",
-      "Le sarcasme, l'attaque en souriant"
-     ],
-     "feedbackCommun": "pas de bonne réponse : les seuls barreaux que tu peux retirer de l'échelle sont les tiens. Ta réponse est enregistrée et servira au film complet de la session 5.",
-     "stocke": true
     }
-   ],
-   "memo": {
-    "id": "GDC.2.F3",
-    "texte": "l'escalade est une œuvre à 2 : chaque réplique répond au ton, pas au contenu, et ajoute un barreau. Les 3 accélérateurs, généralisation, élargissement du dossier, changement de cible, sont des marches, pas des arguments. Et puisque l'échelle se construit à 2, elle peut se défaire à 1 : un barreau sans réponse reste une marche sans suite."
-   },
-   "action": {
-    "declencheur": "la prochaine discussion qui s'anime, avec «p» ou avec n'importe qui, au travail, en famille, aujourd'hui ou demain.",
-    "action": "compte les barreaux en silence. Mission unique : repérer 1 généralisation, 1 élargissement ou 1 changement de cible en direct, chez l'autre ou chez toi.",
-    "variante": "à froid, raconte à «p» ton accélérateur favori identifié aujourd'hui, en te désignant toi : « moi, quand ça monte, je fais ça ». Rien à demander en retour, c'est un partage, pas un contrat.",
-    "varianteBis": "reprends la dernière montée de ta dispute témoin et surligne mentalement les barreaux qui ne contenaient aucune information nouvelle, juste une réponse au volume.",
-    "varianteBisLabel": "Variante solo"
-   },
-   "aDemain": "demain, l'acte 3 : le débordement, ce moment où ton corps coupe le son et où continuer à parler ne produit plus rien."
-  },
-  {
-   "numero": 4,
-   "titre": "le débordement, quand le corps coupe le son",
-   "rappels": [
-    {
-     "id": "GDC.2.S4.R1",
-     "type": "qcm",
-     "question": "Parmi ces 4 propositions, laquelle n'est pas un des 3 accélérateurs d'escalade ?",
-     "options": [
-      "la généralisation, « toujours », « jamais »",
-      "l'élargissement du dossier",
-      "la reformulation, « attends, je redis ce que je voulais dire »",
-      "le changement de cible"
-     ],
-     "bonneReponse": 2,
-     "feedback": "la reformulation n'ajoute aucun barreau, elle en retire presque. Les 3 accélérateurs : généralisation, élargissement du dossier, changement de cible, plus le sarcasme en version déguisée.",
-     "contexte": "Hier."
-    },
-    {
-     "id": "GDC.2.S4.R2",
-     "type": "vrai_faux",
-     "affirmation": "Puisque l'escalade se construit à 2, un barreau auquel personne ne répond par un barreau reste une marche sans suite.",
-     "bonneReponse": true,
-     "feedback": "vrai. C'est le renversement de la session 3 : l'échelle se fabrique à 2, donc elle peut se défaire à 1."
-    }
-   ],
-   "fiche": {
-    "titre": "le débordement, quand le corps coupe le son",
-    "resume": "Acte 3. Quand la montée dure, il arrive un point où ton corps ne suit plus : c'est la **submersion**. Le cœur cogne, les pensées tournent en boucle ou se figent, les mots d'en face deviennent un bruit auquel tu ne réponds plus qu'en bloc. Ne la confonds pas avec l'alarme du niveau 1 : l'alarme est la sonnerie du départ, la submersion est le **disjoncteur**. Passé ce seuil, une règle sans exception : **continuer aggrave**, quel que soit le contenu. Ton cerveau inondé ne peut physiquement plus écouter, ni nuancer, ni trouver le mot juste : il ne sait plus que se défendre. D'où la contre-intuition du jour : le moment où tu tiens le plus à finir la discussion, « on règle ça maintenant », est exactement celui où elle ne peut plus rien produire. Ce que tu prends pour de la persévérance est du carburant sur le feu. Chacun a ses **signes de submersion** à lui : les tiens sont fidèles, et les apprendre par cœur, c'est savoir lire le moment où l'acte 3 commence, chez toi comme chez «p».",
-    "contenu": "À quoi ressemble la submersion de l'intérieur ? Souvent à un paradoxe : tu entends encore les mots, mais tu ne peux plus rien en faire. Certains la vivent en accélération, voix qui monte, phrases qui se bousculent, besoin physique de bouger. D'autres en fermeture : le regard qui se fixe, les réponses en 3 lettres, l'envie de quitter la pièce qui devient assourdissante. Les 2 visages sont la même marée. Et elle est contagieuse : un corps submergé finit presque toujours par embarquer l'autre, parce que son volume et sa vitesse deviennent le terrain d'en face.\n\nLe mythe à démonter s'appelle « on finit cette discussion ». Il repose sur une idée fausse : que la discussion existe encore. Passé le disjoncteur, il n'y a plus de discussion, seulement 2 systèmes de défense qui échangent des munitions. Ce qui se dit dans cet état n'engage à rien de vrai et abîme quand même : les phrases d'acte 3 sont celles qu'on regrette à l'acte 4. S'arrêter n'est donc pas perdre le fil, c'est constater qu'il n'y a plus de fil.\n\nReste la vraie question : s'arrêter comment sans fuir, revenir quand sans rien perdre ? C'est précisément l'outil du niveau 3, la pause structurée, qui n'a rien d'une porte qui claque. Cette semaine, ta mission s'arrête avant : voir la marée monter, chez toi d'abord. 1 clarification qui compte, enfin : la submersion est de la saturation, pas de la peur. Si ce que tu ressens face à «p» est de la peur, ce n'est plus une dispute, et le début de ce niveau t'a rappelé vers qui te tourner."
-   },
-   "exercices": [
-    {
-     "id": "GDC.2.S4.E1",
-     "type": "qcm",
-     "question": "Les arguments tournent en rond, tu réalises que tu viens de relire 3 fois le même avis sans en retenir un mot. «p» continue de parler, tu entends la voix comme à travers une vitre, et une seule pensée occupe tout : « je ne vais pas lâcher ». Au ralenti, où en es-tu dans le film ?",
-     "options": [
-      "en pleine montée, encore en état d'écouter et de nuancer",
-      "dans l'acte 3 : la submersion est là, continuer ne produira plus rien",
-      "à l'étincelle, tout reste à jouer",
-      "dans l'après, l'orage est passé"
-     ],
-     "bonneReponse": 1,
-     "feedback": "relire sans retenir, entendre sans écouter, et le « je ne vais pas lâcher » qui remplace le sujet : le disjoncteur a sauté. Le vote pour la destination attendra un cerveau disponible.",
-     "contexte": "Vous comparez 2 destinations pour cet été depuis 40 minutes."
-    },
-    {
-     "id": "GDC.2.S4.E2",
-     "type": "vrai_faux",
-     "affirmation": "Une fois la submersion atteinte, il est encore possible de bien argumenter si le sujet est vraiment important.",
-     "bonneReponse": false,
-     "feedback": "faux. L'importance du sujet ne rouvre pas un cerveau inondé, elle augmente juste la pression. Passé le seuil, continuer aggrave, sans exception : une limite physiologique, pas une question de volonté."
-    },
-    {
-     "id": "GDC.2.S4.E3",
-     "type": "qcm",
-     "question": "Quelle est la différence entre l'alarme du niveau 1 et la submersion de cette session ?",
-     "options": [
-      "aucune, ce sont 2 mots pour la même chose",
-      "l'alarme est la sonnerie du départ, la submersion est le disjoncteur qui coupe l'écoute",
-      "l'alarme est plus grave que la submersion",
-      "la submersion arrive avant l'alarme"
-     ],
-     "bonneReponse": 1,
-     "feedback": "avec l'alarme, tu peux encore choisir ; avec la submersion, il n'y a plus rien à choisir tant que le corps n'est pas redescendu."
-    },
-    {
-     "id": "GDC.2.S4.E4",
-     "type": "tri",
-     "consigne": "Classe ces signes selon qu'ils indiquent une submersion ou un simple désaccord encore discutable.",
-     "categories": [
-      "Signe probable de submersion",
-      "Simple désaccord discutable"
-     ],
-     "items": [
-      {
-       "texte": "tu réponds en 3 mots, le regard fixé sur un point de la pièce",
-       "categorie": 0
-      },
-      {
-       "texte": "tu n'es pas d'accord et tu expliques pourquoi, posément",
-       "categorie": 1
-      },
-      {
-       "texte": "la même phrase tourne en boucle dans ta tête pendant que l'autre parle",
-       "categorie": 0
-      },
-      {
-       "texte": "tu demandes une précision sur ce qui vient d'être dit",
-       "categorie": 1
-      },
-      {
-       "texte": "ton envie de quitter la pièce devient physique, presque irrésistible",
-       "categorie": 0
-      },
-      {
-       "texte": "tu proposes un autre angle sur le sujet",
-       "categorie": 1
-      }
-     ],
-     "feedback": "le désaccord est une position, la submersion est un état. On peut débattre d'une position, pas d'un état."
-    },
-    {
-     "id": "GDC.2.S4.E5",
-     "type": "association",
-     "consigne": "Associe chaque phrase intérieure à ce qu'elle révèle de l'acte 3.",
-     "gauche": [
-      "« je ne vais pas lâcher, pas cette fois »",
-      "« je n'entends plus que le volume, plus les mots »",
-      "« si je pars maintenant, j'ai perdu »",
-      "« on la finit, cette discussion, même jusqu'à 3h du matin »"
-     ],
-     "droite": [
-      "le mythe de la persévérance : confondre continuer et avancer",
-      "la défense qui a remplacé le sujet",
-      "la preuve que l'écoute est coupée, le disjoncteur a sauté",
-      "la peur que s'arrêter soit une défaite, alors qu'il n'y a plus de match"
-     ],
-     "paires": [
-      [
-       0,
-       1
-      ],
-      [
-       1,
-       2
-      ],
-      [
-       2,
-       3
-      ],
-      [
-       3,
-       0
-      ]
-     ],
-     "feedback": "les 4 phrases racontent la même scène : la discussion est finie, seule la défense parle encore."
-    }
-   ],
-   "memo": {
-    "id": "GDC.2.F4",
-    "texte": "la submersion est le disjoncteur : passé ce seuil, continuer aggrave, quel que soit le contenu et quelle que soit l'importance du sujet. L'alarme ouvre le film, la submersion le ferme. Tes signes à toi sont fidèles : les connaître, c'est voir l'acte 3 commencer au lieu de le découvrir au réveil."
-   },
-   "action": {
-    "declencheur": "la prochaine montée forte, avec «p» ou ailleurs, aujourd'hui ou dans les jours qui viennent.",
-    "action": "repère ton signe de submersion à toi, celui qui annonce le disjoncteur, et nomme-le en silence : « la marée ». Rien d'autre à faire : juste le voir arriver.",
-    "variante": "ce soir, à froid, échangez vos signes de submersion : « moi, quand je sature, ça ressemble à ça ». Connaître le signe de «p» évitera bientôt de le lire comme de l'indifférence.",
-    "varianteBis": "repense à la dernière fois où ta dispute témoin est allée jusqu'à l'acte 3 et note ce que vous avez dit après le disjoncteur : combien de ces phrases pensais-tu vraiment ?",
-    "varianteBisLabel": "Variante solo"
-   },
-   "aDemain": "demain, la pièce maîtresse du niveau : le moment de bascule, l'instant précis où ta dispute cesse de parler du sujet."
-  },
-  {
-   "numero": 5,
-   "titre": "le moment de bascule",
-   "rappels": [
-    {
-     "id": "GDC.2.S5.R1",
-     "type": "vrai_faux",
-     "affirmation": "Une fois le seuil de submersion franchi, continuer la discussion aggrave la situation, sans exception.",
-     "bonneReponse": true,
-     "feedback": "vrai. Le disjoncteur ne se plaide pas, il se constate : on attend que le corps redescende.",
-     "contexte": "Hier."
-    },
-    {
-     "id": "GDC.2.S5.R2",
-     "type": "qcm",
-     "question": "Quand le réservoir du terrain est plein (fatigue, stress, accumulation), que se passe-t-il ?",
-     "options": [
-      "les étincelles perdent leur pouvoir",
-      "la même étincelle prend beaucoup plus vite que d'habitude",
-      "la cause disparaît",
-      "rien, le terrain ne joue aucun rôle"
-     ],
-     "bonneReponse": 1,
-     "feedback": "le terrain règle l'inflammabilité du jour : réservoir plein, allumette reine. La même phrase enflamme donc un soir chargé et glisse un matin tranquille."
-    }
-   ],
-   "fiche": {
-    "titre": "le moment de bascule",
-    "resume": "Voici la pièce que le niveau t'a promise. Dans chaque dispute, il existe un instant précis où le **sujet** disparaît : on parlait du relevé de compte, des vacances ou du rangement, et soudain on parle de vous 2, d'avoir **raison**, d'être ⟨respectée|respecté⟩, de ne pas céder. C'est le **moment de bascule**. Avant lui, la discussion peut encore aboutir : elle porte encore sur du négociable. Après lui, plus personne ne parle du lave-vaisselle : chacun défend sa **place**, et une place ne se négocie pas au milieu d'un salon. La découverte qui change tout : la bascule ne se joue pas au sommet du film, dans les cris de l'acte 3. Elle se joue tout en bas, dans les 1res répliques de la montée, bien avant que le volume ne monte. Tout ce qui suit la bascule, accélérateurs, escalade, submersion, n'est plus de la discussion : c'est de la **défense** en costume de discussion. Bonne nouvelle : la bascule laisse des **indices**, toujours les mêmes, et ils se repèrent à l'œil nu une fois qu'on les connaît.",
-    "contenu": "Les 4 indices de bascule, à apprendre comme des panneaux de signalisation. Les répliques cessent d'apporter de l'information nouvelle : chacun répète sa position plus fort ou plus sec. Le « tu » remplace le « je » : les phrases cessent de décrire ce qu'on vit pour décrire ce que l'autre est. Le passé entre dans la pièce : un grief d'il y a 3 semaines ou 3 ans s'invite dans une histoire de ce matin. Le canal change brutalement : le volume monte d'un coup ou le silence tombe d'un bloc. 1 seul indice suffit à suspecter la bascule, 2 la confirment presque toujours.\n\nPourquoi la bascule arrive-t-elle si tôt ? À cause de ce que tu sais depuis le niveau 1 : ton réflexe part avant ta réflexion. Dès que l'alarme lit une menace sur ta place, être ⟨jugée|jugé⟩, ne pas compter, être ⟨traitée|traité⟩ injustement, le réflexe prend les commandes, et le réflexe ne défend jamais un point de vue, il défend une personne. La bascule, c'est le moment exact où ton réflexe devient le porte-parole. Quand le passé entre dans la pièce, c'est souvent qu'une blessure plus ancienne parle à travers la dispute du jour : la dimension y consacrera un niveau entier, retiens juste que cet indice-là mérite toujours d'être noté.\n\nQue faire d'une bascule repérée ? Cette semaine, rien d'autre que la voir : c'est déjà immense, parce que voir la bascule au moment où elle se produit, c'est voir la dernière sortie avant l'autoroute. Le geste qui utilise cette sortie, s'arrêter proprement, se réguler, revenir, est exactement ce que le niveau 3 t'apprendra. Le ralenti d'abord, le volant ensuite.\n\nPromesse pour le niveau 3 : au niveau 3, tu apprendras quoi faire de ce moment de bascule : demander une vraie pause, la traverser sans ruminer, et revenir à l'heure convenue, pour que s'arrêter ne soit plus jamais fuir."
-   },
-   "exercices": [
-    {
-     "id": "GDC.2.S5.E1",
-     "type": "vrai_faux",
-     "affirmation": "Le moment de bascule se situe généralement au sommet de la dispute, au moment des éclats.",
-     "bonneReponse": false,
-     "feedback": "faux. Il se joue tout en bas, dans les 1res répliques de la montée ; les éclats de l'acte 3 n'en sont que la conséquence, longtemps après."
-    },
-    {
-     "id": "GDC.2.S5.E2",
-     "type": "remise_en_ordre",
-     "consigne": "Reconstitue le film complet d'une dispute témoin type, de la 1re image à la dernière.",
-     "items": [
-      "les accélérateurs entrent en rafale, généralisations et vieux dossiers",
-      "le réservoir du terrain est plein depuis des jours",
-      "la bascule : le sujet disparaît, chacun défend sa place",
-      "l'étincelle part, une allumette favorite comme d'habitude",
-      "la submersion coupe l'écoute, plus rien d'utile ne se dit",
-      "la 1re riposte répond au ton, l'échelle commence"
-     ],
-     "ordreCorrect": [
-      1,
-      3,
-      5,
-      2,
-      0,
-      4
-     ],
-     "feedback": "regarde où se loge la bascule : image 4 sur 6, juste après la 1re riposte, bien avant les éclats."
-    },
-    {
-     "id": "GDC.2.S5.E3",
-     "type": "qcm",
-     "question": "« tu aurais pu me demander », dis-tu. « c'est mieux comme ça, tu verras. » Et toi : « ce n'est pas la question, tu décides toujours sans moi. » Au ralenti, que vient-il de se passer dans ta dernière réplique ?",
-     "options": [
-      "rien, la discussion porte encore sur l'étagère",
-      "2 indices de bascule viennent de s'allumer : le « tu » qui décrit l'autre, et le « toujours » qui fait entrer le passé",
-      "la submersion est déjà là",
-      "c'est l'étincelle du film"
-     ],
-     "bonneReponse": 1,
-     "feedback": "en 1 réplique, le sujet a quitté l'étagère : il s'agit maintenant de qui décide dans ce couple. La bascule vient d'avoir lieu, à voix basse, très loin des cris.",
-     "contexte": "Tu rentres et tu découvres que «p» a réorganisé toute l'étagère du salon sans t'en parler : tes affaires ont changé de place."
-    },
-    {
-     "id": "GDC.2.S5.E4",
-     "type": "qcm",
-     "question": "Après le moment de bascule, que défend chacun, au fond ?",
-     "options": [
-      "sa version des faits du jour",
-      "sa place : avoir raison, être ⟨entendue|entendu⟩, ne pas céder",
-      "le sujet initial, avec plus d'énergie",
-      "rien, la dispute n'a plus d'objet"
-     ],
-     "bonneReponse": 1,
-     "feedback": "on ne répond pas à une place avec des faits. Le sujet initial, lui, attend sagement qu'on revienne le chercher à froid."
-    },
-    {
-     "id": "GDC.2.S5.E5",
-     "type": "auto_positionnement",
-     "kicker": "Verdict du fil rouge",
-     "rappelStockage": {
-      "exerciceId": "GDC.2.S1.E5",
-      "etiquette": "Ta supposition du jour 1",
-      "repli": "Repense à l'endroit où tu situais le moment de bascule au tout début de la semaine, d'instinct."
-     },
-     "question": "Reprends le film complet que tu viens de reconstituer et pense aux dernières occurrences réelles de ta dispute témoin. Le moment de bascule, tu le situes maintenant où ? (Puis compare avec ta supposition du jour 1 : juste, affinée, ou bien plus tôt que tu ne le croyais.)",
-     "options": [
-      "Dès l'étincelle, presque immédiatement",
-      "Dans les 1res répliques de la montée",
-      "Au milieu de la montée, quand les accélérateurs entrent",
-      "Juste avant le débordement"
-     ],
-     "feedbackCommun": "les 3 issues se valent : confirmer, affiner ou découvrir, c'est gagner les 3 fois. Ton verdict est enregistré et servira de point d'appui au niveau 3.",
-     "stocke": true
-    }
-   ],
-   "memo": {
-    "id": "GDC.2.F5",
-    "texte": "chaque dispute a son moment de bascule : l'instant où le sujet disparaît et où chacun défend sa place. Il se joue tout en bas du film, aux 1res répliques, et il laisse 4 indices : plus d'information nouvelle, le « tu » qui remplace le « je », le passé qui entre dans la pièce, le canal qui change d'un coup. Voir la bascule, c'est voir la dernière sortie avant l'autoroute."
-   },
-   "action": {
-    "declencheur": "d'ici 7 jours, une friction se présentera probablement, avec «p» ou autour de toi. C'est la matière normale d'une vie à 2.",
-    "action": "mission unique, repérer le moment de bascule en direct : l'instant où la discussion cesse de parler du sujet. Aide-toi des 4 indices, 1 suffit pour suspecter, 2 confirment. Pose ton pari maintenant, il sera vérifié au début du niveau 3 : tu verras la bascule pendant, tu la reconnaîtras après coup en repensant au film, ou tu ne la verras pas cette fois. Les 3 issues t'apprendront quelque chose de différent, et aucune n'est un échec.",
-    "variante": "partage avec «p» la découverte du niveau en 1 phrase : « nos disputes basculent bien plus tôt que je croyais », et raconte où tu situes désormais la bascule de votre dispute témoin.",
-    "varianteBis": "reprends tes réponses stockées de la semaine, jour 1, jour 3 et aujourd'hui, et écris 1 phrase qui commence par « notre dispute témoin bascule au moment où ».",
-    "varianteBisLabel": "Variante solo",
-    "saisie": {
-     "id": "GDC.2.S5.PRED",
-     "etiquette": "Ton pari pour le niveau 3",
-     "placeholder": "Je verrai la bascule pendant / je la reconnaîtrai après coup / pas cette fois"
-    }
-   }
-  }
- ],
- "quiz": {
-  "seuil": 7,
-  "questions": [
-   {
-    "id": "GDC.2.Q1",
-    "type": "qcm",
-    "question": "Pourquoi dit-on que vous ne vivez pas 30 disputes mais que vous rejouez 1 scénario ?",
-    "options": [
-     "parce que le sujet des disputes ne change jamais",
-     "parce que rôles, répliques et trajectoire restent les mêmes sous des costumes différents",
-     "parce que toutes les disputes durent le même temps",
-     "parce qu'une dispute par mois suffit"
-    ],
-    "bonneReponse": 1
-   },
-   {
-    "id": "GDC.2.Q2",
-    "type": "vrai_faux",
-    "affirmation": "Changer de sujet de dispute suffit à changer la dispute.",
-    "bonneReponse": false
-   },
-   {
-    "id": "GDC.2.Q3",
-    "type": "qcm",
-    "question": "La même remarque déclenche un incendie un soir de semaine chargée et glisse sans effet un matin reposé. Quel étage de l'acte 1 explique le mieux cette différence ?",
-    "options": [
-     "l'étincelle",
-     "le terrain",
-     "la cause",
-     "le hasard"
-    ],
-    "bonneReponse": 1
-   },
-   {
-    "id": "GDC.2.Q4",
-    "type": "qcm",
-    "question": "« tu oublies toujours tout », « et pendant qu'on y est, samedi dernier », « le problème, c'est toi » : ces 3 répliques illustrent, dans l'ordre :",
-    "options": [
-     "la généralisation, l'élargissement du dossier, le changement de cible",
-     "3 arguments valables",
-     "le terrain, l'étincelle, la cause",
-     "3 tentatives de réparation"
-    ],
-    "bonneReponse": 0
-   },
-   {
-    "id": "GDC.2.Q5",
-    "type": "vrai_faux",
-    "affirmation": "L'escalade se construit à 2, donc elle peut se défaire à 1 : un barreau auquel personne ne répond par un barreau reste une marche sans suite.",
-    "bonneReponse": true
-   },
-   {
-    "id": "GDC.2.Q6",
-    "type": "qcm",
-    "question": "Passé le seuil de submersion, que vaut la règle « on finit cette discussion » ?",
-    "options": [
-     "c'est la preuve d'un couple qui ne lâche rien",
-     "elle aggrave, sans exception : il n'y a plus de discussion, seulement 2 défenses",
-     "elle fonctionne si le sujet est vraiment important",
-     "elle raccourcit la dispute"
-    ],
-    "bonneReponse": 1
-   },
-   {
-    "id": "GDC.2.Q7",
-    "type": "qcm",
-    "question": "Parmi ces signes, lequel est un indice de bascule ?",
-    "options": [
-     "chacun apporte une information nouvelle à chaque réplique",
-     "le « je » domine les phrases",
-     "un grief d'il y a 3 semaines s'invite dans une histoire de ce matin",
-     "le ton reste stable du début à la fin"
-    ],
-    "bonneReponse": 2
-   },
-   {
-    "id": "GDC.2.Q8",
-    "type": "qcm",
-    "question": "Après le moment de bascule, la dispute parle de quoi ?",
-    "options": [
-     "toujours du sujet initial, mais plus fort",
-     "de vous 2 : avoir raison, être entendu, ne pas céder sa place",
-     "du terrain",
-     "de rien, elle s'arrête"
-    ],
-    "bonneReponse": 1
-   },
-   {
-    "id": "GDC.2.Q9",
-    "type": "qcm",
-    "question": "Quand l'alarme sonne, les 5 réflexes, attaquer, te justifier, te taire, fuir, apaiser à tout prix, sont avant tout :",
-    "options": [
-     "des traits de caractère définitifs",
-     "des protections apprises, chacune gardant un besoin précieux",
-     "des choix posés et réfléchis",
-     "des preuves de ce qu'on ressent pour l'autre"
-    ],
-    "bonneReponse": 1
-   },
-   {
-    "id": "GDC.2.Q10",
-    "type": "qcm",
-    "question": "Marcher exactement à l'inverse du manuel familial hérité, c'est :",
-    "options": [
-     "s'en être libéré définitivement",
-     "le suivre encore, en version inversée",
-     "une garantie de couple apaisé",
-     "impossible en pratique"
-    ],
-    "bonneReponse": 1
-   }
   ],
-  "messageValidation": "niveau 2 validé. Tu sais désormais lire ta dispute témoin comme un film : 4 actes, 3 étages sous l'étincelle, 3 accélérateurs dans la montée, le disjoncteur de la submersion, et surtout le moment de bascule localisé, tout en bas, là où personne ne pensait à le chercher. Au niveau 3, tu apprendras quoi faire de ce moment de bascule : demander une vraie pause, la traverser sans ruminer, et revenir à l'heure convenue, pour que s'arrêter ne soit plus jamais fuir.",
-  "messageEchec": "pas encore, et c'est une information utile plutôt qu'un problème : l'anatomie s'apprend en plusieurs passages, comme tout ralenti. Relis les fiches des sessions 2, 3 et 4, laisse reposer 1 journée, puis retente le quiz. Tu seras vite ⟨prête|prêt⟩ à valider, et ce film que tu sais maintenant lire portera tous les outils des niveaux suivants."
- },
- "sources": [
-  "Gottman, J. et Levenson, R. : les disputes comme séquences répétitives et prévisibles, l'escalade par réciprocité négative et la submersion physiologique (flooding), travaux d'observation des interactions de couple.",
-  "Markman, H., Stanley, S. et Blumberg, S. : les accélérateurs d'escalade (généralisation, élargissement du dossier, glissement du comportement vers la personne), programme PREP de prévention des conflits.",
-  "Levine, A. et Heller, R. : la vulgarisation de la théorie de l'attachement adulte (le système d'alarme et les déclencheurs personnels), en rappel de la dimension Attachement et sécurité.",
-  "Wile, D. et Gottman, J. : le moment de bascule comme passage du désaccord de contenu à la défense identitaire, travaux sur les conversations de conflit.",
-  "Gollwitzer, P. : les intentions d'implémentation, arrière-plan du format des actions du jour."
- ],
- "special": null
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "GDC.2.Q1",
+        "type": "qcm",
+        "question": "Pourquoi dit-on que vous ne vivez pas 30 disputes mais que vous rejouez 1 scénario ?",
+        "options": [
+          "parce que le sujet des disputes ne change jamais",
+          "parce que rôles, répliques et trajectoire restent les mêmes sous des costumes différents",
+          "parce que toutes les disputes durent le même temps",
+          "parce qu'une dispute par mois suffit"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "GDC.2.Q2",
+        "type": "vrai_faux",
+        "affirmation": "Changer de sujet de dispute suffit à changer la dispute.",
+        "bonneReponse": false
+      },
+      {
+        "id": "GDC.2.Q3",
+        "type": "qcm",
+        "question": "La même remarque déclenche un incendie un soir de semaine chargée et glisse sans effet un matin reposé. Quel étage de l'acte 1 explique le mieux cette différence ?",
+        "options": [
+          "l'étincelle",
+          "le terrain",
+          "la cause",
+          "le hasard"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "GDC.2.Q4",
+        "type": "qcm",
+        "question": "« tu oublies toujours tout », « et pendant qu'on y est, samedi dernier », « le problème, c'est toi » : ces 3 répliques illustrent, dans l'ordre :",
+        "options": [
+          "la généralisation, l'élargissement du dossier, le changement de cible",
+          "3 arguments valables",
+          "le terrain, l'étincelle, la cause",
+          "3 tentatives de réparation"
+        ],
+        "bonneReponse": 0
+      },
+      {
+        "id": "GDC.2.Q5",
+        "type": "vrai_faux",
+        "affirmation": "L'escalade se construit à 2, donc elle peut se défaire à 1 : un barreau auquel personne ne répond par un barreau reste une marche sans suite.",
+        "bonneReponse": true
+      },
+      {
+        "id": "GDC.2.Q6",
+        "type": "qcm",
+        "question": "Passé le seuil de submersion, que vaut la règle « on finit cette discussion » ?",
+        "options": [
+          "c'est la preuve d'un couple qui ne lâche rien",
+          "elle aggrave, sans exception : il n'y a plus de discussion, seulement 2 défenses",
+          "elle fonctionne si le sujet est vraiment important",
+          "elle raccourcit la dispute"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "GDC.2.Q7",
+        "type": "qcm",
+        "question": "Parmi ces signes, lequel est un indice de bascule ?",
+        "options": [
+          "chacun apporte une information nouvelle à chaque réplique",
+          "le « je » domine les phrases",
+          "un grief d'il y a 3 semaines s'invite dans une histoire de ce matin",
+          "le ton reste stable du début à la fin"
+        ],
+        "bonneReponse": 2
+      },
+      {
+        "id": "GDC.2.Q8",
+        "type": "qcm",
+        "question": "Après le moment de bascule, la dispute parle de quoi ?",
+        "options": [
+          "toujours du sujet initial, mais plus fort",
+          "de vous 2 : avoir raison, être entendu, ne pas céder sa place",
+          "du terrain",
+          "de rien, elle s'arrête"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "GDC.2.Q9",
+        "type": "qcm",
+        "question": "Quand l'alarme sonne, les 5 réflexes, attaquer, te justifier, te taire, fuir, apaiser à tout prix, sont avant tout :",
+        "options": [
+          "des traits de caractère définitifs",
+          "des protections apprises, chacune gardant un besoin précieux",
+          "des choix posés et réfléchis",
+          "des preuves de ce qu'on ressent pour l'autre"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "GDC.2.Q10",
+        "type": "qcm",
+        "question": "Prendre le contre-pied exact du manuel familial hérité, c'est :",
+        "options": [
+          "s'en être libéré définitivement",
+          "le suivre encore, à l'envers",
+          "une garantie de couple apaisé",
+          "impossible en pratique"
+        ],
+        "bonneReponse": 1
+      }
+    ],
+    "messageValidation": "niveau 2 validé. Tu sais désormais lire ta dispute témoin comme un film : 4 actes, 3 étages sous l'étincelle, 3 accélérateurs dans la montée, le disjoncteur de la submersion, et surtout le moment de bascule localisé, tout en bas, là où personne ne pensait à le chercher. Au niveau 3, tu apprendras quoi faire de ce moment de bascule : demander une vraie pause, la traverser sans ruminer, et revenir à l'heure convenue, pour que s'arrêter ne soit plus jamais fuir.",
+    "messageEchec": "pas encore, et c'est une information utile plutôt qu'un problème : l'anatomie d'une dispute s'apprend en plusieurs passages, comme tout ralenti. Relis les fiches des sessions 2, 3 et 4, laisse passer 1 journée, puis retente le quiz. Tu seras vite ⟨prête|prêt⟩ à valider, et ce film que tu sais maintenant lire portera tous les outils des niveaux suivants."
+  },
+  "sources": [
+    "Gottman, J. et Levenson, R. : les disputes comme séquences répétitives et prévisibles, l'escalade par réciprocité négative et la submersion physiologique (flooding), travaux d'observation des interactions de couple.",
+    "Markman, H., Stanley, S. et Blumberg, S. : les accélérateurs d'escalade (généralisation, élargissement du dossier, glissement du comportement vers la personne), programme PREP de prévention des conflits.",
+    "Levine, A. et Heller, R. : la vulgarisation de la théorie de l'attachement adulte (le système d'alarme et les déclencheurs personnels), en rappel de la dimension Attachement et sécurité.",
+    "Wile, D. et Gottman, J. : le moment de bascule comme passage du désaccord de contenu à la défense identitaire, travaux sur les conversations de conflit.",
+    "Gollwitzer, P. : les intentions d'implémentation, arrière-plan du format des actions du jour."
+  ],
+  "special": null
 }

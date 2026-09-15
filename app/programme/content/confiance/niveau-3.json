@@ -1,817 +1,725 @@
 {
- "id": "CFS.3",
- "dimension": "confiance",
- "niveau": 3,
- "titre": "la fiabilité",
- "phase": "comprendre",
- "sessions": [
-  {
-   "numero": 1,
-   "titre": "le microscope",
-   "rappels": [
+  "id": "CFS.3",
+  "dimension": "confiance",
+  "niveau": 3,
+  "titre": "la fiabilité",
+  "phase": "comprendre",
+  "sessions": [
     {
-     "id": "CFS.3.S1.R1",
-     "type": "qcm",
-     "question": "La trace laissée par les moments charnières, c'est :",
-     "options": [
-      "un carnet de points à équilibrer",
-      "ce que les réponses répétées finissent par écrire : un climat",
-      "le souvenir des disputes évitées"
-     ],
-     "bonneReponse": 1,
-     "feedback": "la trace s'écrit par répétition, jamais par comptabilité. Ce niveau te montre l'encre principale : la parole tenue.",
-     "contexte": "Niveau 2."
-    },
-    {
-     "id": "CFS.3.S1.R2",
-     "type": "qcm",
-     "question": "Le pas maintenant qui se tourne vers l'autre exige :",
-     "options": [
-      "de s'excuser longuement d'être indisponible",
-      "l'honnêteté sur le moment, un rendez-vous précis, et sa tenue sans rappel",
-      "de promettre d'être disponible la prochaine fois"
-     ],
-     "bonneReponse": 1,
-     "feedback": "tu avais remarqué que ce petit protocole ressemblait à de la fiabilité ? Nous y voilà : tout ce niveau est son agrandissement.",
-     "contexte": "Niveau 2."
-    },
-    {
-     "id": "CFS.3.S1.R3",
-     "type": "vrai_faux",
-     "affirmation": "Quand un moment est raté, c'est le retour après coup qui décide de la trace.",
-     "bonneReponse": true,
-     "feedback": "vrai. Léger, précis, jamais périmé. Garde ce réflexe au chaud : il a un cousin côté paroles, tu le rencontres en session 4.",
-     "contexte": "Niveau 2."
-    },
-    {
-     "id": "CFS.3.S1.P1",
-     "type": "auto_positionnement",
-     "kicker": "Vérification de ta prédiction",
-     "rappelStockage": {
-      "exerciceId": "CFS.2.S5.PRED",
-      "etiquette": "Ton pari du niveau 2 (le se tourner vers dans ton moment témoin)",
-      "repli": "Si tu commences la dimension à ce niveau : bienvenue, il n'y a pas de pari à vérifier. En 1 phrase, la dernière parole tenue ou ratée entre vous, celle qui te vient spontanément. Garde-la, elle éclairera ta session 5."
-     },
-     "question": "Ton pari du niveau 2 : tenter 1 se tourner vers en direct dans ton moment témoin, ou le rattrapage, et noter en 1 phrase ce que ça a changé. Où en es-tu ? (Si tu commences la dimension ici : bienvenue. Note plutôt, en 1 phrase, la dernière parole tenue ou ratée entre vous.)",
-     "options": [
-      "Tenté en direct",
-      "Rattrapé après coup",
-      "Le moment témoin ne s'est pas présenté"
-     ],
-     "feedbacksParOption": [
-      "magnifique. Tu as pris ta fenêtre au sérieux, et ta phrase vaut de l'or : elle raconte ce que 10 secondes de présence fabriquent.",
-      "pleinement valable. Le retour après coup décide de la trace, tu l'as vécu au lieu de le réciter, c'est exactement le but.",
-      "très bien aussi. Certaines semaines déplacent les décors. Ta fenêtre reste posée, et ce niveau va la nourrir autrement, par les paroles."
-     ],
-     "stocke": true
-    }
-   ],
-   "fiche": {
-    "titre": "la parole comme unité de mesure",
-    "resume": "La fiabilité ne se mesure pas aux serments. Elle se mesure aux **petites paroles**, celles qui durent moins de 1 minute à prononcer : je te rappelle, je ramène le pain, j'y serai, je m'en occupe. Pourquoi elles, et pas les grandes preuves ? Parce qu'elles sont **fréquentes**, des dizaines d'occasions par semaine d'écrire la trace. **Vérifiables** : tenue ou pas, sans débat possible. Et **sans mise en scène** : personne ne joue un rôle en promettant le pain. La grande preuve, elle, est rare, préparée, ambiguë : on peut réussir un anniversaire et laisser filer tous les mardis ordinaires. Le lien avec le niveau 2 est direct : chaque petite parole tenue est un se tourner vers différé qui s'exécute, un signal honoré hors de l'instant. Cette semaine, tu chausses le **microscope** : tu regardes tes paroles de moins de 1 minute, et rien d'autre.",
-    "contenu": "Promesse tenue : le niveau 2 se terminait sur ces mots, « Au niveau 3, tu passes la fiabilité au microscope : pourquoi les petites paroles tenues pèsent plus lourd que les grandes preuves, et comment promettre moins pour tenir mieux. » Nous y sommes.\n\nIl y a une asymétrie à connaître : une parole ratée pèse plus lourd dans la mémoire qu'une parole tenue, parce que la déception marque davantage que le confort. Inutile de s'en indigner, autant jouer avec : mieux vaut empiler des paroles petites et sûres que viser des engagements spectaculaires et fragiles. C'est tout le programme de la semaine : demain, tu découvres les promesses que tu n'as jamais prononcées mais qu'on attend de toi. Puis tu désarmes le oui réflexe, le fournisseur officiel des paroles ratées. Puis tu apprends à renégocier une parole avant de la rater, et tu termines par le socle : la prévisibilité, cette idée semée depuis le début de la dimension, qui devient enfin un projet concret. Au bout : une parole qui vaut quelque chose, la tienne."
-   },
-   "exercices": [
-    {
-     "id": "CFS.3.S1.E1",
-     "type": "association",
-     "consigne": "Associe chaque caractéristique des petites paroles à ce qu'elle apporte.",
-     "gauche": [
-      "fréquentes",
-      "vérifiables",
-      "sans mise en scène",
-      "minuscules"
-     ],
-     "droite": [
-      "personne ne joue un rôle en promettant le pain",
-      "des dizaines d'occasions par semaine d'écrire la trace",
-      "faciles à tenir, donc faciles à empiler",
-      "tenue ou pas, sans débat possible"
-     ],
-     "paires": [
-      [
-       0,
-       1
+      "numero": 1,
+      "titre": "le microscope",
+      "rappels": [
+        {
+          "id": "CFS.3.S1.R1",
+          "type": "qcm",
+          "question": "La trace laissée par les moments charnières, c'est :",
+          "options": [
+            "un carnet de points à équilibrer",
+            "ce que les réponses répétées finissent par écrire : un climat",
+            "le souvenir des disputes évitées"
+          ],
+          "bonneReponse": 1,
+          "feedback": "la trace s'écrit par répétition, jamais par comptabilité. Ce niveau te montre son encre principale : la parole tenue.",
+          "contexte": "Niveau 2."
+        },
+        {
+          "id": "CFS.3.S1.R2",
+          "type": "qcm",
+          "question": "Le pas maintenant qui se tourne vers l'autre demande :",
+          "options": [
+            "de s'excuser longuement d'être indisponible",
+            "d'être honnête sur le moment, de donner un rendez-vous précis, et de le tenir sans rappel",
+            "de promettre d'être disponible la prochaine fois"
+          ],
+          "bonneReponse": 1,
+          "feedback": "tu avais remarqué que ce petit protocole ressemblait à de la fiabilité ? Nous y voilà : tout ce niveau est son agrandissement.",
+          "contexte": "Niveau 2."
+        },
+        {
+          "id": "CFS.3.S1.R3",
+          "type": "vrai_faux",
+          "affirmation": "Quand un moment est raté, c'est le retour après coup qui décide de la trace.",
+          "bonneReponse": true,
+          "feedback": "vrai. Léger, précis, jamais périmé. Garde ce réflexe au chaud : il a un cousin côté paroles, tu le rencontres en session 4.",
+          "contexte": "Niveau 2."
+        },
+        {
+          "id": "CFS.3.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Vérification de ta prédiction",
+          "rappelStockage": {
+            "exerciceId": "CFS.2.S5.PRED",
+            "etiquette": "Ton pari du niveau 2 (le se tourner vers dans ton moment témoin)",
+            "repli": "Si tu commences la dimension à ce niveau : bienvenue, il n'y a pas de pari à vérifier. Note en 1 phrase la dernière parole tenue ou ratée entre vous, celle qui te vient spontanément. Garde-la, elle éclairera ta session 5."
+          },
+          "question": "Ton pari du niveau 2 : tenter 1 se tourner vers en direct dans ton moment témoin, ou le rattrapage, et noter en 1 phrase ce que ça a changé. Où en es-tu ? (Si tu commences la dimension ici : bienvenue. Note plutôt, en 1 phrase, la dernière parole tenue ou ratée entre vous.)",
+          "options": [
+            "Tenté en direct",
+            "Rattrapé après coup",
+            "Le moment témoin ne s'est pas présenté"
+          ],
+          "feedbacksParOption": [
+            "magnifique. Tu as pris ta fenêtre au sérieux, et ta phrase est précieuse : elle raconte ce que 10 secondes de présence fabriquent.",
+            "c'est tout à fait valable. Le retour après coup décide de la trace : tu l'as vécu au lieu de le réciter, c'est exactement le but.",
+            "très bien aussi. Certaines semaines changent les décors. Ta fenêtre reste posée, et ce niveau va la nourrir autrement, par les paroles."
+          ],
+          "stocke": true
+        }
       ],
-      [
-       1,
-       3
+      "fiche": {
+        "titre": "la parole comme unité de mesure",
+        "resume": "La fiabilité ne se mesure pas aux serments. Elle se mesure aux **petites paroles**, celles qui prennent moins de 1 minute à dire : je te rappelle, je ramène le pain, j'y serai. Elles comptent parce qu'elles sont **fréquentes**, **vérifiables** et **sans mise en scène**. La grande preuve, elle, est rare, préparée, ambiguë. Cette semaine, tu prends le **microscope** : tu regardes tes paroles de moins de 1 minute, et rien d'autre.",
+        "contenu": "Promesse tenue : le niveau 2 se terminait sur ces mots, « Au niveau 3, tu passes la fiabilité au microscope : pourquoi les petites paroles tenues pèsent plus lourd que les grandes preuves, et comment promettre moins pour tenir mieux. » Nous y sommes.\n\nPourquoi les petites paroles, et pas les grandes preuves ? Parce qu'elles sont **fréquentes** : des dizaines d'occasions par semaine d'écrire la trace. **Vérifiables** : tenue ou pas, sans débat possible. Et **sans mise en scène** : personne ne joue un rôle en promettant le pain. La grande preuve, elle, est rare, préparée, ambiguë : on peut réussir un anniversaire et laisser filer tous les mardis ordinaires. Le lien avec le niveau 2 est direct : chaque petite parole tenue est un se tourner vers différé qui s'exécute, un signal honoré hors de l'instant.\n\nIl y a une asymétrie à connaître : une parole ratée pèse plus lourd dans la mémoire qu'une parole tenue, parce que la déception marque plus que le confort. Inutile de s'en indigner, autant faire avec : mieux vaut empiler des paroles petites et sûres que viser des engagements spectaculaires et fragiles.\n\nC'est tout le programme de la semaine. Demain, tu découvres les promesses que tu n'as jamais prononcées mais qu'on attend de toi. Puis tu désarmes le oui réflexe, le fournisseur officiel des paroles ratées. Puis tu apprends à renégocier une parole avant de la rater. Et tu termines par le socle : la prévisibilité, cette idée semée depuis le début de la dimension, qui devient enfin un projet concret. Au bout : une parole qui vaut quelque chose, la tienne."
+      },
+      "exercices": [
+        {
+          "id": "CFS.3.S1.E1",
+          "type": "association",
+          "consigne": "Associe chaque caractéristique des petites paroles à ce qu'elle apporte.",
+          "gauche": [
+            "fréquentes",
+            "vérifiables",
+            "sans mise en scène",
+            "minuscules"
+          ],
+          "droite": [
+            "personne ne joue un rôle en promettant le pain",
+            "des dizaines d'occasions par semaine d'écrire la trace",
+            "faciles à tenir, donc faciles à empiler",
+            "tenue ou pas, sans débat possible"
+          ],
+          "paires": [[0, 1], [1, 3], [2, 0], [3, 2]],
+          "feedback": "4 raisons pour lesquelles la confiance préfère le microscope au télescope. Le spectaculaire impressionne, le minuscule construit."
+        },
+        {
+          "id": "CFS.3.S1.E2",
+          "type": "qcm",
+          "question": "Pourquoi les grandes preuves pèsent-elles moins qu'on croit dans la confiance ?",
+          "options": [
+            "parce qu'elles coûtent trop cher",
+            "parce qu'elles sont rares, préparées et ambiguës",
+            "parce qu'elles ne font plaisir à personne"
+          ],
+          "bonneReponse": 1,
+          "feedback": "un grand geste peut vouloir dire mille choses. Un \"je te rappelle\" tenu n'en veut dire qu'une, et c'est sa force."
+        },
+        {
+          "id": "CFS.3.S1.E3",
+          "type": "vrai_faux",
+          "affirmation": "Une parole de moins de 1 minute, comme \"je ramène le pain\", est trop petite pour compter dans la confiance.",
+          "bonneReponse": false,
+          "feedback": "faux. C'est exactement l'inverse. Sa petitesse la rend fréquente, vérifiable et sincère : c'est le matériau de base de la trace."
+        },
+        {
+          "id": "CFS.3.S1.E4",
+          "type": "qcm",
+          "question": "Sur la liste des courses, l'article que «p» redemande depuis 3 semaines : le vrai savon, pas le premier prix. Tu pars au supermarché en disant : \"c'est noté\". Qu'est-ce qui se joue au rayon savon ?",
+          "options": [
+            "rien, c'est du savon",
+            "une petite parole vérifiable : l'endroit exact où la trace s'écrit",
+            "un test que «p» a organisé pour te piéger"
+          ],
+          "bonneReponse": 1,
+          "feedback": "personne ne parle de confiance au rayon savon, et c'est pour ça que tout s'y joue. Et non, ce n'est pas un test : c'est le quotidien qui écrit, sans intention cachée. Hypothèse, jamais verdict."
+        },
+        {
+          "id": "CFS.3.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Photo 1 du fil rouge. Ta parole la plus fragile en ce moment, celle qui glisse le plus souvent, c'est plutôt :",
+          "options": [
+            "les horaires annoncés : \"je rentre vers 19 h\", \"j'arrive dans 10 minutes\"",
+            "les tâches promises : \"je m'en occupe\", \"je le ferai\"",
+            "les rappels et réponses : \"je te rappelle\", \"je te redis\"",
+            "les présences : \"j'y serai\", \"je viens avec toi\""
+          ],
+          "feedbacksParOption": [
+            "les horaires : la session 5 est écrite pour toi. Le socle se construit la veille.",
+            "les tâches promises : demain, tu découvres le flou qui les fragilise, et le remède tient en 2 mots.",
+            "les rappels et réponses : la session 3 va te présenter ton fournisseur officiel, le oui réflexe.",
+            "les présences : la session 4 t'apprend à renégocier à temps. La parole vivante est ton alliée."
+          ],
+          "stocke": true
+        }
       ],
-      [
-       2,
-       0
+      "memo": {
+        "id": "CFS.3.F1",
+        "texte": "la fiabilité se mesure au microscope : des paroles de moins de 1 minute, fréquentes, vérifiables, sans mise en scène. C'est au rayon savon que la trace s'écrit, pas dans les grandes occasions."
+      },
+      "action": {
+        "declencheur": "quand une petite parole sort de ma bouche aujourd'hui, un \"je te rappelle\", un \"je ramène\", un \"j'y pense\".",
+        "action": "je la note dans ma tête comme une vraie parole, et je la tiens avant ce soir.",
+        "variante": "remercie «p» pour 1 petite parole tenue cette semaine, en la nommant précisément, sans rien demander en retour.",
+        "varianteBis": "liste tes paroles du jour dans tes notes, et coche celles que tu as tenues avant de dormir.",
+        "varianteBisLabel": "Variante solo"
+      },
+      "aDemain": "demain, les promesses que tu n'as jamais faites : celles qu'on attend quand même de toi."
+    },
+    {
+      "numero": 2,
+      "titre": "les promesses invisibles",
+      "rappels": [
+        {
+          "id": "CFS.3.S2.R1",
+          "type": "qcm",
+          "question": "L'unité de mesure de la fiabilité, c'est :",
+          "options": [
+            "le serment des grandes occasions",
+            "la petite parole du quotidien, fréquente et vérifiable",
+            "l'intention sincère, même non dite"
+          ],
+          "bonneReponse": 1,
+          "feedback": "minuscule, vérifiable, sans mise en scène. Aujourd'hui, on s'attaque aux paroles fantômes : celles que tu n'as jamais prononcées.",
+          "contexte": "Hier."
+        },
+        {
+          "id": "CFS.3.S2.R2",
+          "type": "vrai_faux",
+          "affirmation": "Les grandes preuves pèsent plus lourd dans la confiance que les mardis ordinaires.",
+          "bonneReponse": false,
+          "feedback": "faux. Rares, préparées, ambiguës : elles montrent le climat plus qu'elles ne le fabriquent. Les mardis, eux, écrivent."
+        }
       ],
-      [
-       3,
-       2
-      ]
-     ],
-     "feedback": "4 raisons pour lesquelles la confiance préfère le microscope au télescope. Le spectaculaire impressionne, le minuscule construit."
-    },
-    {
-     "id": "CFS.3.S1.E2",
-     "type": "qcm",
-     "question": "Pourquoi les grandes preuves pèsent-elles moins qu'on croit dans la confiance ?",
-     "options": [
-      "parce qu'elles coûtent trop cher",
-      "parce qu'elles sont rares, préparées et ambiguës",
-      "parce qu'elles ne font plaisir à personne"
-     ],
-     "bonneReponse": 1,
-     "feedback": "un grand geste peut vouloir dire mille choses. Un je te rappelle tenu n'en veut dire qu'une, et c'est sa force."
-    },
-    {
-     "id": "CFS.3.S1.E3",
-     "type": "vrai_faux",
-     "affirmation": "Une parole de moins de 1 minute, comme je ramène le pain, est trop petite pour compter dans la confiance.",
-     "bonneReponse": false,
-     "feedback": "faux. C'est exactement l'inverse. Sa petitesse la rend fréquente, vérifiable et sincère : le matériau de base de la trace."
-    },
-    {
-     "id": "CFS.3.S1.E4",
-     "type": "qcm",
-     "question": "Sur la liste des courses, l'article que «p» redemande depuis 3 semaines : le vrai savon, pas le premier prix. Tu pars au supermarché en disant : c'est noté. Qu'est-ce qui se joue au rayon savon ?",
-     "options": [
-      "rien, c'est du savon",
-      "une petite parole vérifiable : l'endroit exact où la trace s'écrit",
-      "un test que «p» a organisé pour te piéger"
-     ],
-     "bonneReponse": 1,
-     "feedback": "personne ne parle de confiance au rayon savon, et c'est pour ça que tout s'y joue. Et non, ce n'est pas un test : c'est le quotidien qui écrit, sans intention cachée. Hypothèse, jamais verdict."
-    },
-    {
-     "id": "CFS.3.S1.E5",
-     "type": "auto_positionnement",
-     "question": "Photo 1 du fil rouge. Ta parole la plus fragile en ce moment, celle qui glisse le plus souvent, c'est plutôt :",
-     "options": [
-      "les horaires annoncés : je rentre vers 19 h, j'arrive dans 10 minutes",
-      "les tâches promises : je m'en occupe, je le ferai",
-      "les rappels et réponses : je te rappelle, je te redis",
-      "les présences : j'y serai, je viens avec toi"
-     ],
-     "feedbacksParOption": [
-      "les horaires : la session 5 est écrite pour toi, le socle se construit la veille.",
-      "les tâches promises : demain, tu découvres le flou qui les fragilise, et le remède tient en 2 mots.",
-      "les rappels et réponses : la session 3 va te présenter ton fournisseur officiel, le oui réflexe.",
-      "les présences : la session 4 t'apprend à renégocier à temps, la parole vivante est ton alliée."
-     ],
-     "stocke": true
-    }
-   ],
-   "memo": {
-    "id": "CFS.3.F1",
-    "texte": "la fiabilité se mesure au microscope : des paroles de moins de 1 minute, fréquentes, vérifiables, sans mise en scène. C'est au rayon savon que la trace s'écrit, pas dans les grandes occasions."
-   },
-   "action": {
-    "declencheur": "quand une petite parole sort de ma bouche aujourd'hui, un je te rappelle, un je ramène, un j'y pense.",
-    "action": "je la note mentalement comme une vraie parole, et je la tiens avant ce soir.",
-    "variante": "remercie «p» pour 1 petite parole tenue cette semaine, en la nommant précisément, sans rien demander en retour.",
-    "varianteBis": "liste tes paroles du jour dans tes notes, et coche celles tenues avant de dormir.",
-    "varianteBisLabel": "Variante solo"
-   },
-   "aDemain": "demain, les promesses que tu n'as jamais faites : celles qu'on attend quand même de toi."
-  },
-  {
-   "numero": 2,
-   "titre": "les promesses invisibles",
-   "rappels": [
-    {
-     "id": "CFS.3.S2.R1",
-     "type": "qcm",
-     "question": "L'unité de mesure de la fiabilité, c'est :",
-     "options": [
-      "le serment des grandes occasions",
-      "la petite parole du quotidien, fréquente et vérifiable",
-      "l'intention sincère, même non dite"
-     ],
-     "bonneReponse": 1,
-     "feedback": "minuscule, vérifiable, sans mise en scène. Aujourd'hui, on s'attaque aux paroles fantômes : celles que tu n'as jamais prononcées.",
-     "contexte": "Hier."
-    },
-    {
-     "id": "CFS.3.S2.R2",
-     "type": "vrai_faux",
-     "affirmation": "Les grandes preuves pèsent plus lourd dans la confiance que les mardis ordinaires.",
-     "bonneReponse": false,
-     "feedback": "faux. Rares, préparées, ambiguës : elles révèlent le climat plus qu'elles ne le fabriquent. Les mardis, eux, écrivent."
-    }
-   ],
-   "fiche": {
-    "titre": "les 3 fabriques de promesses implicites",
-    "resume": "Le plus déroutant dans la fiabilité, c'est qu'on te reproche rarement ce que tu as promis. On te reproche ce que l'autre a **cru entendre**. Ces promesses invisibles sortent de 3 fabriques. **L'habitude** : ce que tu fais 3 samedis de suite devient un dû le 4e, sans qu'aucun mot n'ait été prononcé, le café monté, le message du midi, la main sur le siège passager. **Le flou** : je m'en occupe, t'inquiète, bientôt, chacun date ces mots à sa façon, et 2 calendriers différents finissent toujours par se cogner. **L'héritage** : ce que «p» attend parce que c'était l'usage avant, ailleurs, dans une autre histoire, et ce que toi tu attends pour les mêmes raisons, car l'implicite circule dans les 2 sens. Le remède tient en 2 mots : **rendre explicite**. Transformer le flou en parole **datée et dimensionnée** : je m'occupe du cadeau, je commande jeudi soir. Une parole datée peut se tenir. Un flou ne peut que décevoir quelqu'un, quelque part.",
-    "contenu": "Comment repérer tes implicites ? À la trace qu'ils laissent : les mais je croyais que, les déceptions sans promesse identifiable, les reproches qui te semblent injustes parce que, sincèrement, tu n'as jamais rien promis. C'est le signe qu'une habitude ou un flou a signé un contrat à ta place. L'inventaire va dans les 2 sens : tu portes des implicites, et tu en fais peser, ces attentes jamais formulées dont «p» ignore peut-être tout. Ni faute ni procès nulle part : des hypothèses à vérifier, jamais des verdicts. Et quand une habitude devient ambiguë, la question à froid désamorce tout, en invitation, jamais en tribunal : pour le samedi matin, tu comptes sur le café, ou c'est un bonus quand ça arrive ? 10 secondes de conversation, des mois de malentendus économisés."
-   },
-   "exercices": [
-    {
-     "id": "CFS.3.S2.E1",
-     "type": "qcm",
-     "question": "Depuis 1 mois, chaque samedi, tu montes le café au réveil. Ce samedi, grasse matinée pour toi. À 10 h, tu croises une mine déçue dans la cuisine. Aucune promesse n'a jamais été prononcée. Que s'est-il passé ?",
-     "options": [
-      "«p» exagère : rien n'a été promis, il n'y a rien à comprendre",
-      "une habitude est devenue une promesse implicite, et elle vient d'être ratée sans que tu le saches",
-      "une dispute vient de commencer, il faut se défendre"
-     ],
-     "bonneReponse": 1,
-     "feedback": "3 samedis ont signé un contrat que personne n'a lu. Ni tort ni raison ici : juste une fabrique d'implicite à repérer, et 1 question à froid pour la désamorcer."
-    },
-    {
-     "id": "CFS.3.S2.E2",
-     "type": "vrai_faux",
-     "affirmation": "On te reproche surtout ce que tu as explicitement promis.",
-     "bonneReponse": false,
-     "feedback": "faux. On te reproche ce que l'autre a cru entendre. C'est la meilleure raison du monde de dater et dimensionner tes paroles : l'explicite protège tout le monde."
-    },
-    {
-     "id": "CFS.3.S2.E3",
-     "type": "qcm",
-     "question": "Les 3 fabriques de promesses implicites sont :",
-     "options": [
-      "l'habitude, le flou, l'héritage",
-      "la fatigue, le hasard, la malchance",
-      "l'amour, le devoir, la politesse"
-     ],
-     "bonneReponse": 0,
-     "feedback": "ce que tu répètes, ce que tu laisses vague, ce qui vient d'avant. 3 fabriques, 1 seul remède : rendre explicite."
-    },
-    {
-     "id": "CFS.3.S2.E4",
-     "type": "tri",
-     "consigne": "Classe chaque phrase : parole datée et dimensionnée, ou flou qui fabrique de l'implicite ?",
-     "categories": [
-      "Parole datée et dimensionnée",
-      "Flou qui fabrique de l'implicite"
-     ],
-     "items": [
-      {
-       "texte": "je commande le cadeau jeudi soir",
-       "categorie": 0
+      "fiche": {
+        "titre": "les 3 fabriques de promesses implicites",
+        "resume": "On te reproche rarement ce que tu as promis. On te reproche ce que l'autre a **cru entendre**. Ces promesses invisibles sortent de 3 fabriques : **l'habitude**, ce qu'on fait 3 samedis devient un dû le 4e ; **le flou**, \"je m'en occupe\", \"bientôt\", que chacun date à sa façon ; **l'héritage**, ce qu'on attend parce que c'était l'usage avant. Le remède : **rendre explicite**, une parole **datée et dimensionnée**.",
+        "contenu": "Le plus déroutant dans la fiabilité, c'est qu'on te reproche rarement ce que tu as promis. On te reproche ce que l'autre a **cru entendre**. Ces promesses invisibles sortent de 3 fabriques. **L'habitude** : ce que tu fais 3 samedis de suite devient un dû le 4e, sans qu'aucun mot ait été prononcé, le café monté, le message du midi, la main sur le siège passager. **Le flou** : \"je m'en occupe\", \"t'inquiète\", \"bientôt\". Chacun date ces mots à sa façon, et 2 calendriers différents finissent toujours par se cogner. **L'héritage** : ce que «p» attend parce que c'était l'usage avant, ailleurs, dans une autre histoire, et ce que toi tu attends pour les mêmes raisons, parce que l'implicite circule dans les 2 sens.\n\nLe remède tient en 2 mots : **rendre explicite**. Transformer le flou en parole **datée et dimensionnée** : \"je m'occupe du cadeau, je commande jeudi soir\". Une parole datée peut se tenir. Un flou ne peut que décevoir quelqu'un, quelque part.\n\nComment repérer tes implicites ? À la trace qu'ils laissent : les \"mais je croyais que\", les déceptions sans promesse identifiable, les reproches qui te semblent injustes parce que, sincèrement, tu n'as jamais rien promis. C'est le signe qu'une habitude ou un flou a signé un contrat à ta place. L'inventaire va dans les 2 sens : tu portes des implicites, et tu en fais peser, ces attentes jamais formulées dont «p» ignore peut-être tout. Ni faute ni procès nulle part : des hypothèses à vérifier, jamais des verdicts.\n\nEt quand une habitude devient ambiguë, une question posée à froid désamorce tout, en invitation, jamais en tribunal : \"pour le samedi matin, tu comptes sur le café, ou c'est un bonus quand ça arrive ?\". 10 secondes de conversation, des mois de malentendus économisés."
       },
-      {
-       "texte": "je m'en occupe",
-       "categorie": 1
+      "exercices": [
+        {
+          "id": "CFS.3.S2.E1",
+          "type": "qcm",
+          "question": "Depuis 1 mois, chaque samedi, tu montes le café au réveil. Ce samedi, grasse matinée pour toi. À 10 h, tu croises une mine déçue dans la cuisine. Aucune promesse n'a jamais été prononcée. Que s'est-il passé ?",
+          "options": [
+            "«p» exagère : rien n'a été promis, il n'y a rien à comprendre",
+            "une habitude est devenue une promesse implicite, et elle vient d'être ratée sans que tu le saches",
+            "une dispute vient de commencer, il faut se défendre"
+          ],
+          "bonneReponse": 1,
+          "feedback": "3 samedis ont signé un contrat que personne n'a lu. Ni tort ni raison ici : juste une fabrique d'implicite à repérer, et 1 question à froid pour la désamorcer."
+        },
+        {
+          "id": "CFS.3.S2.E2",
+          "type": "vrai_faux",
+          "affirmation": "On te reproche surtout ce que tu as explicitement promis.",
+          "bonneReponse": false,
+          "feedback": "faux. On te reproche ce que l'autre a cru entendre. C'est la meilleure raison du monde de dater et dimensionner tes paroles : l'explicite protège tout le monde."
+        },
+        {
+          "id": "CFS.3.S2.E3",
+          "type": "qcm",
+          "question": "Les 3 fabriques de promesses implicites sont :",
+          "options": [
+            "l'habitude, le flou, l'héritage",
+            "la fatigue, le hasard, la malchance",
+            "l'amour, le devoir, la politesse"
+          ],
+          "bonneReponse": 0,
+          "feedback": "ce que tu répètes, ce que tu laisses vague, ce qui vient d'avant. 3 fabriques, 1 seul remède : rendre explicite."
+        },
+        {
+          "id": "CFS.3.S2.E4",
+          "type": "tri",
+          "consigne": "Classe chaque phrase : parole datée et dimensionnée, ou flou qui fabrique de l'implicite ?",
+          "categories": [
+            "Parole datée et dimensionnée",
+            "Flou qui fabrique de l'implicite"
+          ],
+          "items": [
+            { "texte": "je commande le cadeau jeudi soir", "categorie": 0 },
+            { "texte": "je m'en occupe", "categorie": 1 },
+            { "texte": "t'inquiète, c'est géré", "categorie": 1 },
+            { "texte": "je t'appelle après ma réunion de 14 h", "categorie": 0 },
+            { "texte": "on verra ça bientôt", "categorie": 1 },
+            { "texte": "je passe au pressing demain midi", "categorie": 0 }
+          ],
+          "feedback": "une parole datée peut se tenir ou se renégocier. Un flou, lui, sera daté par l'imagination de l'autre, et son calendrier est rarement le tien."
+        },
+        {
+          "id": "CFS.3.S2.E5",
+          "type": "qcm_multi",
+          "question": "Coche ce qui aide vraiment à désamorcer les promesses invisibles.",
+          "options": [
+            "repérer les \"mais je croyais que\" et les déceptions sans promesse identifiable",
+            "transformer un flou en parole datée et dimensionnée",
+            "poser à froid, en invitation, la question sur une habitude ambiguë",
+            "attendre que ça explose pour clarifier",
+            "se dire que l'autre n'avait qu'à demander"
+          ],
+          "bonnesReponses": [0, 1, 2],
+          "feedback": "l'explicite se construit à froid et en douceur. L'explosion et le chacun pour soi, eux, fabriquent la prochaine fournée d'implicites."
+        }
+      ],
+      "memo": {
+        "id": "CFS.3.F2",
+        "texte": "une promesse implicite naît d'une habitude, d'un flou ou d'un héritage. On te reproche rarement ce que tu as promis, presque toujours ce que l'autre a cru entendre. Le remède : dater et dimensionner."
       },
-      {
-       "texte": "t'inquiète, c'est géré",
-       "categorie": 1
+      "action": {
+        "declencheur": "quand je m'entends dire \"je m'en occupe\", \"t'inquiète\" ou \"bientôt\" aujourd'hui.",
+        "action": "je le transforme aussitôt en parole datée et dimensionnée, à voix haute.",
+        "variante": "pose à froid, en invitation, la question sur 1 habitude ambiguë entre vous : \"tu comptes dessus, ou c'est un bonus ?\".",
+        "varianteBis": "note 2 implicites que tu portes probablement, et 1 que tu fais peut-être peser. Des hypothèses, pas des verdicts.",
+        "varianteBisLabel": "Variante solo"
       },
-      {
-       "texte": "je t'appelle après ma réunion de 14 h",
-       "categorie": 0
+      "aDemain": "demain, le fournisseur officiel des paroles ratées : ton oui réflexe, et comment le désarmer."
+    },
+    {
+      "numero": 3,
+      "titre": "l'ennemi numéro 1, le oui réflexe",
+      "rappels": [
+        {
+          "id": "CFS.3.S3.R1",
+          "type": "qcm",
+          "question": "Une promesse implicite peut naître de :",
+          "options": [
+            "l'habitude, le flou ou l'héritage",
+            "la sincérité des sentiments",
+            "la durée du couple uniquement"
+          ],
+          "bonneReponse": 0,
+          "feedback": "3 fabriques silencieuses. Aujourd'hui, on remonte à la source de beaucoup de flous : le oui qui sort tout seul.",
+          "contexte": "Hier."
+        },
+        {
+          "id": "CFS.3.S3.R2",
+          "type": "vrai_faux",
+          "affirmation": "Dire \"je m'en occupe\" sans date protège la relation, parce que ça rassure sur le moment.",
+          "bonneReponse": false,
+          "feedback": "faux. Le flou rassure 1 minute et déçoit ensuite, parce que chacun le date à sa façon. La parole datée rassure 2 fois : maintenant, et le jour où elle se tient."
+        }
+      ],
+      "fiche": {
+        "titre": "promettre moins pour tenir mieux",
+        "resume": "Le **oui réflexe** sort tout seul, avant même d'avoir regardé ton agenda. Ses moteurs : faire **plaisir**, **clore** la conversation, éviter la déception d'un refus, et croire au **moi de demain** qui aura le temps. Chaque oui non tenu use la confiance. La solution : **promettre moins**, avec le **oui dimensionné**, le **oui daté** et le **non qui protège**. Être fiable commence par promettre moins, pas par tenir plus.",
+        "contenu": "Le oui réflexe sort tout seul, avant même que tu aies consulté ton agenda ou ton énergie. Ses moteurs sont connus : faire **plaisir** sur le moment, **clore** la conversation, éviter la petite déception d'un refus, et le plus discret de tous, l'**optimisme du futur** : le moi de demain aura sûrement le temps. Le problème, c'est le coût différé. Chaque oui non tenu use la confiance, pas comme une dette qu'on rembourse, comme un climat qui se dégrade.\n\nLa solution n'est pas de devenir un héros de la parole tenue. C'est de **promettre moins**. Le **oui dimensionné** : oui à une partie, \"dimanche matin je suis là 1 heure\". Le **oui daté** : \"oui, jeudi soir\". Et le **non qui protège** : un non honnête vaut mieux qu'un oui fantôme. C'est l'idée centrale du niveau, et elle surprend : être fiable commence par promettre moins, pas par tenir plus.\n\nLe sur-engagement se déguise en générosité, mais c'est une déception différée : le plaisir du oui est pour maintenant, la facture pour plus tard, et c'est la confiance qui la paie. Le non chaleureux, lui, s'apprend : il valide l'envie, donne le vrai périmètre, et laisse le non être un non, sans excuses en boucle. Attention à l'autre falaise : promettre moins ne veut pas dire ne s'engager à rien. Le \"peut-être\" permanent, le \"on verra\" systématique, privent le couple de tout socle, et la session 5 te montrera pourquoi ce socle compte tant.\n\nUn mot sérieux pour finir : si dire non te fait peur, si chaque refus se paie en punition, en froid organisé ou en représailles, ce n'est plus un chantier de fiabilité. Le 3919, anonyme et gratuit, existe pour en parler, et le 17 en cas d'urgence. Une parole libre est la condition de tout ce niveau."
       },
-      {
-       "texte": "on verra ça bientôt",
-       "categorie": 1
+      "exercices": [
+        {
+          "id": "CFS.3.S3.E1",
+          "type": "qcm",
+          "question": "Le moteur le plus discret du oui réflexe, c'est :",
+          "options": [
+            "la peur de la solitude",
+            "l'optimisme du futur : le moi de demain aura sûrement le temps",
+            "le goût du défi"
+          ],
+          "bonneReponse": 1,
+          "feedback": "on ne ment pas en disant oui, on croit sincèrement au moi de demain. Sauf que le moi de demain a exactement ta vie, et ton agenda."
+        },
+        {
+          "id": "CFS.3.S3.E2",
+          "type": "qcm",
+          "question": "Ton week-end est déjà plein à craquer. «p» demande : \"tu pourras m'aider pour l'étagère ce week-end ?\". Le oui est déjà dans ta bouche. La réponse qui protège ta parole, c'est :",
+          "options": [
+            "\"oui bien sûr\", et on verra bien",
+            "\"avec plaisir : dimanche matin je suis à toi 1 heure, le reste du week-end je ne peux pas\"",
+            "\"non, débrouille-toi\""
+          ],
+          "bonneReponse": 1,
+          "feedback": "la première fabrique un fantôme, la dernière jette l'envie avec le périmètre. Le oui dimensionné promet moins et tient tout : 1 heure réelle vaut mieux qu'un week-end imaginaire."
+        },
+        {
+          "id": "CFS.3.S3.E3",
+          "type": "qcm_multi",
+          "question": "Coche les formes du promettre moins.",
+          "options": [
+            "le oui à une partie : je peux faire ça, pas tout",
+            "le oui daté : oui, jeudi soir",
+            "le non honnête qui protège la parole",
+            "le oui automatique pour faire plaisir",
+            "le peut-être permanent"
+          ],
+          "bonnesReponses": [0, 1, 2],
+          "feedback": "dimensionner, dater, ou refuser franchement : 3 façons de garder une parole qui vaut quelque chose. Le oui automatique et le peut-être permanent sont les 2 falaises, chacune de son côté."
+        },
+        {
+          "id": "CFS.3.S3.E4",
+          "type": "remise_en_ordre",
+          "consigne": "Remets dans l'ordre le non chaleureux.",
+          "items": [
+            "offrir, si tu le peux, le périmètre réel : ce que tu peux tenir",
+            "valider l'envie ou le besoin de l'autre",
+            "dire clairement ce qui ne sera pas possible",
+            "laisser le non être un non, sans t'excuser en boucle"
+          ],
+          "ordreCorrect": [1, 2, 0, 3],
+          "feedback": "le non chaleureux commence par un oui à la personne, avant le non à la demande. C'est ce qui le rend audible, et c'est ce qui protège ta parole."
+        },
+        {
+          "id": "CFS.3.S3.E5",
+          "type": "auto_positionnement",
+          "question": "Photo 2 du fil rouge. Ton oui réflexe préféré, celui qui sort le plus souvent, sert surtout à :",
+          "options": [
+            "faire plaisir sur le moment",
+            "clore la conversation et passer à autre chose",
+            "éviter la déception ou la friction d'un refus",
+            "croire au moi de demain, qui aura le temps"
+          ],
+          "feedbacksParOption": [
+            "faire plaisir : ta générosité est réelle. Elle mérite juste un périmètre pour rester un cadeau.",
+            "clore la conversation : le oui express achète 1 minute de calme et vend la suite, tu viens de le voir.",
+            "éviter la friction : le non chaleureux est écrit pour toi. Il refuse la demande sans refuser la personne.",
+            "le moi de demain : bienvenue dans le club le plus peuplé du monde. La parole datée est ton antidote."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "CFS.3.F3",
+        "texte": "être fiable commence par promettre moins, pas par tenir plus : le oui dimensionné, le oui daté, le non chaleureux qui protège. Un non honnête rassure plus qu'un oui fantôme."
       },
-      {
-       "texte": "je passe au pressing demain midi",
-       "categorie": 0
+      "action": {
+        "declencheur": "quand un oui monte tout seul aujourd'hui, avant même d'avoir vérifié.",
+        "action": "je prends 3 secondes et je réponds dimensionné : ce que je peux vraiment, daté, ou un non chaleureux.",
+        "variante": "si «p» te demande quelque chose aujourd'hui, offre un périmètre réel plutôt qu'un oui automatique, et tiens-le.",
+        "varianteBis": "repère 1 oui fantôme encore en circulation, et décide : le dater, le dimensionner, ou le rendre.",
+        "varianteBisLabel": "Variante solo"
+      },
+      "aDemain": "demain, la parole vivante : comment renégocier avant de rater, au lieu de t'excuser après."
+    },
+    {
+      "numero": 4,
+      "titre": "renégocier avant de rater",
+      "rappels": [
+        {
+          "id": "CFS.3.S4.R1",
+          "type": "qcm",
+          "question": "Être fiable commence par :",
+          "options": [
+            "tenir plus, coûte que coûte",
+            "promettre moins : dimensionner, dater, ou refuser chaleureusement",
+            "éviter de s'engager sur quoi que ce soit"
+          ],
+          "bonneReponse": 1,
+          "feedback": "la parole vaut par son calibrage, pas par son volume. Aujourd'hui, on apprend quoi faire quand le réel bouge malgré tout.",
+          "contexte": "Hier."
+        },
+        {
+          "id": "CFS.3.S4.R2",
+          "type": "vrai_faux",
+          "affirmation": "Un oui dimensionné, une partie et une date, vaut moins qu'un grand oui enthousiaste.",
+          "bonneReponse": false,
+          "feedback": "faux. 1 heure réelle vaut mieux qu'un week-end imaginaire. L'enthousiasme fait plaisir 1 minute, le périmètre tenu rassure longtemps."
+        }
+      ],
+      "fiche": {
+        "titre": "la parole vivante",
+        "resume": "Même bien calibrée, une parole rencontre parfois le réel : la journée explose, le train saute. Tu as alors 2 options honnêtes : tenir, ou **renégocier avant l'échéance**. Renégocier tôt n'est pas rater, c'est tenir autrement, en 3 temps : **prévenir tôt**, **proposer** une alternative datée, **confirmer**. L'excuse arrive après l'échéance, la renégociation avant. Et un 3e outil, gratuit : l'**annonce**, dire ce qu'on fait, qui rend ta fiabilité **visible**.",
+        "contenu": "Même bien calibrée, une parole rencontre parfois le réel : la journée explose, le train saute, l'énergie s'effondre. Tu as alors 2 options honnêtes : tenir, ou **renégocier avant l'échéance**. Renégocier tôt n'est pas rater : c'est tenir autrement. La parole change de forme, pas de valeur. Le geste tient en 3 temps. **Prévenir tôt** : dès que tu sais, pas à l'heure dite. **Proposer** une alternative datée : \"demain 9 h au lieu de ce soir\". **Confirmer** : la nouvelle parole devient LA parole, et elle se tient. Toute la différence avec l'excuse est là : l'excuse arrive après l'échéance, la renégociation avant. Tu reconnais le cousin du rattrapage du niveau 2 : le rattrapage répare les signaux après coup, la renégociation protège les paroles avant l'échéance.\n\nIl existe un 3e outil, gratuit : l'**annonce**. Dire ce qu'on fait, \"je m'y mets\", \"c'est réservé\", \"c'est fait\", rend ta fiabilité **visible**. Une parole tenue en silence protège ; une parole tenue et annoncée construit.\n\nPourquoi repousse-t-on le message de renégociation alors qu'on sait déjà, à 16 h, que ça ne tiendra pas ? Par honte anticipée, et par espoir magique : peut-être que tout va rentrer dans l'ordre. Résultat, on échange un petit inconfort immédiat contre une vraie déception à l'heure dite, et le silence finit par coûter plus cher que la nouvelle. La règle est simple : dès que tu sais, l'autre sait. Un seuil à connaître aussi : renégocier 1 fois, c'est une parole vivante. Renégocier la même parole 3 fois, c'est un oui mal dimensionné au départ, retour à la session d'hier.\n\nDernier réglage sur l'annonce : informer n'est pas réclamer. Un \"c'est fait\" n'attend ni médaille ni merci, la caisse reste fermée. C'est un service rendu au climat : moins de doutes à gérer, moins de relances à faire, une parole qu'on voit vivre."
+      },
+      "exercices": [
+        {
+          "id": "CFS.3.S4.E1",
+          "type": "tri",
+          "consigne": "Classe chaque message : renégociation avant l'échéance, ou excuse après ?",
+          "categories": [
+            "Renégociation avant l'échéance",
+            "Excuse après"
+          ],
+          "items": [
+            { "texte": "16 h : la journée explose, je peux appeler le resto demain à 9 h plutôt que ce soir, ça te va ?", "categorie": 0 },
+            { "texte": "21 h : pardon, la réservation m'est complètement sortie de la tête", "categorie": 1 },
+            { "texte": "mardi : pour l'étagère de samedi, je ne pourrai pas tout faire, je te propose dimanche matin", "categorie": 0 },
+            { "texte": "dimanche soir : pardon pour l'étagère, on remet ça un jour", "categorie": 1 },
+            { "texte": "jeudi matin : je n'aurai pas le temps pour le pressing aujourd'hui, j'y passe demain midi", "categorie": 0 },
+            { "texte": "vendredi soir : ah oui, le pressing... trop tard pour aujourd'hui", "categorie": 1 }
+          ],
+          "feedback": "mêmes situations, mêmes imprévus, 2 destins pour ta parole. Avant l'échéance, elle reste vivante ; après, il ne reste qu'à ramasser."
+        },
+        {
+          "id": "CFS.3.S4.E2",
+          "type": "qcm",
+          "question": "Tu as promis d'appeler le restaurant avant ce soir pour réserver samedi. À 16 h, ta journée explose et tu sais déjà que tu n'appelleras pas. La suite qui protège ta parole, c'est :",
+          "options": [
+            "attendre ce soir, on ne sait jamais, tout peut rentrer dans l'ordre",
+            "prévenir maintenant : \"j'appelle demain à 9 h dès l'ouverture, ça marche ?\"",
+            "laisser filer, «p» finira bien par comprendre"
+          ],
+          "bonneReponse": 1,
+          "feedback": "l'espoir magique coûte la parole, le message de 16 h la sauve. Renégociée à temps, confirmée, tenue demain à 9 h : elle n'a jamais cessé d'être fiable."
+        },
+        {
+          "id": "CFS.3.S4.E3",
+          "type": "association",
+          "consigne": "Associe chaque phrase à ce qu'elle fabrique.",
+          "gauche": [
+            "\"c'est réservé pour samedi 20 h\"",
+            "\"je m'y mets, là, maintenant\"",
+            "\"je peux te tenir mardi au lieu de demain ?\"",
+            "\"oui oui, ça va se faire\""
+          ],
+          "droite": [
+            "la renégociation à temps",
+            "l'annonce qui clôt : la fiabilité rendue visible",
+            "le flou qui use",
+            "l'annonce d'exécution : la parole qu'on voit vivre"
+          ],
+          "paires": [[0, 1], [1, 3], [2, 0], [3, 2]],
+          "feedback": "3 phrases construisent, 1 seule use. L'annonce coûte 5 mots et économise des relances, des doutes et des soupirs des 2 côtés."
+        },
+        {
+          "id": "CFS.3.S4.E4",
+          "type": "vrai_faux",
+          "affirmation": "Prévenir à temps qu'on ne tiendra pas une parole est déjà un acte de fiabilité.",
+          "bonneReponse": true,
+          "feedback": "vrai. Dès que tu sais, l'autre sait : c'est la parole vivante. L'échec, ce n'est pas l'imprévu, c'est le silence qui l'accompagne jusqu'à l'heure dite."
+        },
+        {
+          "id": "CFS.3.S4.E5",
+          "type": "qcm",
+          "question": "Renégocier la même parole 3 fois de suite signale surtout :",
+          "options": [
+            "un manque de chance répété",
+            "un oui mal dimensionné au départ",
+            "une relation en danger"
+          ],
+          "bonneReponse": 1,
+          "feedback": "la parole vivante bouge 1 fois, pas en boucle. Quand la renégociation devient une habitude, le vrai chantier est en amont : promettre moins, mieux calibré."
+        }
+      ],
+      "memo": {
+        "id": "CFS.3.F4",
+        "texte": "renégocier avant l'échéance n'est pas rater : prévenir dès que tu sais, proposer une alternative datée, confirmer. L'excuse arrive après, la renégociation avant, et c'est toute la différence."
+      },
+      "action": {
+        "declencheur": "quand je sais, avant l'échéance, qu'une parole va glisser aujourd'hui.",
+        "action": "je préviens tout de suite, avec une alternative datée, sans attendre l'espoir magique.",
+        "variante": "tu l'as déjà croisée au niveau 2 : si un signal tombe mal aujourd'hui, ressers le pas maintenant avec un rendez-vous tenu. C'est le même muscle, côté moments.",
+        "varianteBis": "envoie le message de renégociation que tu repousses, à toi-même ou à la personne concernée, avant ce soir.",
+        "varianteBisLabel": "Variante solo"
+      },
+      "aDemain": "demain, le sommet du niveau : la prévisibilité, ce sol ferme sur lequel un couple peut danser."
+    },
+    {
+      "numero": 5,
+      "titre": "le socle prévisible",
+      "rappels": [
+        {
+          "id": "CFS.3.S5.R1",
+          "type": "qcm",
+          "question": "Renégocier une parole avant l'échéance, c'est :",
+          "options": [
+            "la rater avec de meilleures manières",
+            "la tenir autrement : elle change de forme, pas de valeur",
+            "gagner du temps en attendant que ça passe"
+          ],
+          "bonneReponse": 1,
+          "feedback": "prévenir tôt, proposer, confirmer. La parole vivante reste une parole, et elle arrive à l'heure de sa nouvelle échéance.",
+          "contexte": "Hier."
+        },
+        {
+          "id": "CFS.3.S5.R2",
+          "type": "vrai_faux",
+          "affirmation": "Dire \"je m'en occupe\", sans date, crée une promesse implicite que chacun date à sa façon.",
+          "bonneReponse": true,
+          "feedback": "vrai. 2 calendriers imaginaires finissent toujours par se cogner. La date partagée est le seul calendrier qui ne déçoit personne.",
+          "contexte": "Retour à la session 2."
+        }
+      ],
+      "fiche": {
+        "titre": "la prévisibilité, sol ferme du couple",
+        "resume": "Mets bout à bout tout le niveau, et tu obtiens un trésor discret : la **prévisibilité**. Savoir ce qui arrivera, les paroles tenues, les horaires vrais, et savoir ce qui n'arrivera **jamais**. Et voici ce qui surprend : la prévisibilité n'est pas l'ennemie de l'élan, elle en est la **condition**. On ne danse que sur un **sol ferme**. La surprise fait plaisir quand le socle tient, elle inquiète quand il tremble.",
+        "contenu": "La prévisibilité, c'est savoir ce qui arrivera : les paroles tenues, les horaires vrais, les habitudes fiables. Et savoir ce qui n'arrivera **jamais**, ces lignes sûres que vous avez posées depuis le début de la dimension, et avant elle. Si tu as suivi Gestion des conflits, tu as semé cette idée au niveau 9 : la prévisibilité fabrique la sécurité. Ici, elle devient un projet concret, construit parole après parole. Et voici ce qui surprend, au bout de la phase : la prévisibilité n'est pas l'ennemie de l'élan, elle en est la **condition**. On ne danse que sur un **sol ferme**. La surprise fait plaisir quand le socle tient ; la même surprise inquiète quand il tremble. Les couples qui improvisent le mieux sont ceux qui savent, sans y penser, que l'essentiel tiendra.\n\nPrévisible ne veut pas dire programmé. Le socle ne planifie pas ta vie, il porte l'imprévu choisi : la spontanéité est un luxe de la sécurité, pas son contraire. La prévisibilité se donne aussi en temps réel, et tu as déjà l'outil : le message d'avance quand ça glisse, cousin direct de la renégociation d'hier. Une heure vraie annoncée tôt vaut toujours mieux qu'une heure de politesse ratée.\n\nTe voilà au bout de la phase comprendre de la dimension : la grille des 7 briques au niveau 1, le radar à moments au niveau 2, le microscope à paroles ici. Tu sais maintenant voir la confiance en haute définition. Ce qui commence au niveau 4, c'est l'autre versant : la fabriquer activement, en commençant par le geste qui la fait naître. Ta photo d'entrée, ta brique sensible et ton moment témoin t'y attendent.\n\nLa promesse du niveau 4 : Au niveau 4, tu passes à la pratique avec le paradoxe le plus fécond de la dimension : la confiance ne précède pas la vulnérabilité, elle en naît, par petites doses choisies."
+      },
+      "exercices": [
+        {
+          "id": "CFS.3.S5.E1",
+          "type": "qcm_multi",
+          "question": "Coche ce que la prévisibilité apporte réellement.",
+          "options": [
+            "un sol ferme sur lequel la spontanéité devient possible",
+            "la fin des surprises agréables",
+            "savoir aussi ce qui n'arrivera jamais",
+            "l'économie des doutes, des relances et des vérifications",
+            "l'obligation de tout planifier"
+          ],
+          "bonnesReponses": [0, 2, 3],
+          "feedback": "le socle ne programme rien, il porte. C'est parce que l'essentiel tiendra que l'inattendu peut faire plaisir."
+        },
+        {
+          "id": "CFS.3.S5.E2",
+          "type": "remise_en_ordre",
+          "consigne": "Remets dans l'ordre la parole d'horaire qui tient.",
+          "items": [
+            "prévenir dès que ça glisse, pas à l'heure dite",
+            "annoncer une heure réaliste, pas une heure de politesse",
+            "arriver à la nouvelle heure",
+            "donner la nouvelle heure, précise"
+          ],
+          "ordreCorrect": [1, 0, 3, 2],
+          "feedback": "le socle se construit la veille, à l'annonce, et se sauve en cours de route, avec le message d'avance. L'heure de politesse, elle, n'est qu'un flou bien habillé."
+        },
+        {
+          "id": "CFS.3.S5.E3",
+          "type": "qcm",
+          "question": "Tu connais les 3 piliers ARE : être accessible, réactif, engagé. La fiabilité de ce niveau en est :",
+          "options": [
+            "le contraire prudent",
+            "la traduction en paroles : des piliers qu'on peut entendre et vérifier au quotidien",
+            "une version réservée aux débuts de relation"
+          ],
+          "bonneReponse": 1,
+          "feedback": "accessible, réactif, engagé, c'est la sécurité du lien vue de l'intérieur. La parole datée, tenue ou renégociée à temps, c'est la même sécurité, audible et vérifiable de l'extérieur.",
+          "contexte": "Pont avec Attachement et sécurité, niveau 5 (aucun prérequis)."
+        },
+        {
+          "id": "CFS.3.S5.E4",
+          "type": "qcm",
+          "question": "Départ prévu à 9 h pour le week-end chez vos amis, 2 h de route. Vendredi soir, tu sens que 9 h ne tiendra pas avec ce qu'il te reste à finir. Le réflexe socle, c'est :",
+          "options": [
+            "laisser 9 h affiché et voir samedi matin",
+            "annoncer vendredi soir la vraie heure, 10 h 30, et t'y tenir",
+            "ne rien dire, tout le monde part toujours en retard"
+          ],
+          "bonneReponse": 1,
+          "feedback": "10 h 30 vrai vaut mieux que 9 h poli. Le socle se construit la veille : une heure réaliste annoncée tôt, puis tenue, et le départ devient un plaisir au lieu d'une course."
+        },
+        {
+          "id": "CFS.3.S5.E5",
+          "type": "auto_positionnement",
+          "kicker": "Verdict du fil rouge",
+          "question": "Verdict du fil rouge. Ton chantier de fiabilité pour la semaine, celui qui changerait le plus de choses, c'est :",
+          "options": [
+            "promettre moins : dimensionner mes oui",
+            "dater mes flous : transformer les \"je m'en occupe\" en paroles datées",
+            "renégocier tôt : prévenir avant l'échéance, pas après",
+            "annoncer ce que je fais : rendre ma fiabilité visible"
+          ],
+          "feedbacksParOption": [
+            "promettre moins : le calibrage est la racine de tout le reste. Beau choix de fondation.",
+            "dater mes flous : le remède le plus rentable du niveau. 5 mots de plus par phrase, des malentendus en moins.",
+            "renégocier tôt : dès que tu sais, l'autre sait. Ta parole va devenir vivante cette semaine.",
+            "annoncer : la fiabilité invisible existait déjà chez toi. Tu vas juste allumer la lumière dessus."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "CFS.3.F5",
+        "texte": "la prévisibilité est le sol ferme sur lequel la spontanéité peut danser : des heures vraies, des paroles datées, un message d'avance dès que ça glisse. Le socle se construit la veille."
+      },
+      "action": {
+        "declencheur": "quand mon chantier choisi rencontre une parole réelle cette semaine.",
+        "action": "je l'applique 1 fois, un oui dimensionné, un flou daté, une renégociation à temps ou une annonce, et je note en 1 phrase ce que ça a fait.",
+        "variante": "dimanche, échangez vos phrases de la semaine, sans débat, juste pour voir.",
+        "varianteBis": "garde ta phrase précieusement, elle ouvre le niveau 4.",
+        "varianteBisLabel": "Variante solo",
+        "saisie": {
+          "id": "CFS.3.S5.PRED",
+          "etiquette": "Ton pari pour le niveau 4",
+          "placeholder": "Ce qu'a fait mon chantier de fiabilité appliqué 1 fois (oui dimensionné, flou daté, renégociation à temps ou annonce), noté en 1 phrase : appliqué et noté, appliqué et repéré après coup, ou pas d'occasion cette semaine"
+        }
       }
-     ],
-     "feedback": "une parole datée peut se tenir ou se renégocier. Un flou, lui, sera daté par l'imagination de l'autre, et son calendrier est rarement le tien."
-    },
-    {
-     "id": "CFS.3.S2.E5",
-     "type": "qcm_multi",
-     "question": "Coche ce qui aide vraiment à désamorcer les promesses invisibles.",
-     "options": [
-      "repérer les mais je croyais que et les déceptions sans promesse identifiable",
-      "transformer un flou en parole datée et dimensionnée",
-      "poser à froid, en invitation, la question sur une habitude ambiguë",
-      "attendre que ça explose pour clarifier",
-      "se dire que l'autre n'avait qu'à demander"
-     ],
-     "bonnesReponses": [
-      0,
-      1,
-      2
-     ],
-     "feedback": "l'explicite se construit à froid et en douceur. L'explosion et le chacun pour soi, eux, fabriquent la prochaine fournée d'implicites."
     }
-   ],
-   "memo": {
-    "id": "CFS.3.F2",
-    "texte": "une promesse implicite naît d'une habitude, d'un flou ou d'un héritage : on te reproche rarement ce que tu as promis, presque toujours ce que l'autre a cru entendre. Le remède : dater et dimensionner."
-   },
-   "action": {
-    "declencheur": "quand je m'entends dire je m'en occupe, t'inquiète ou bientôt aujourd'hui.",
-    "action": "je le transforme aussitôt en parole datée et dimensionnée, à voix haute.",
-    "variante": "pose à froid, en invitation, la question sur 1 habitude ambiguë entre vous : tu comptes dessus, ou c'est un bonus ?",
-    "varianteBis": "note 2 implicites que tu portes probablement, et 1 que tu fais peut-être peser. Hypothèses, pas verdicts.",
-    "varianteBisLabel": "Variante solo"
-   },
-   "aDemain": "demain, le fournisseur officiel des paroles ratées : ton oui réflexe, et comment le désarmer."
-  },
-  {
-   "numero": 3,
-   "titre": "l'ennemi numéro 1, le oui réflexe",
-   "rappels": [
-    {
-     "id": "CFS.3.S3.R1",
-     "type": "qcm",
-     "question": "Une promesse implicite peut naître de :",
-     "options": [
-      "l'habitude, le flou ou l'héritage",
-      "la sincérité des sentiments",
-      "la durée du couple uniquement"
-     ],
-     "bonneReponse": 0,
-     "feedback": "3 fabriques silencieuses. Aujourd'hui, on remonte à la source de beaucoup de flous : le oui qui sort tout seul.",
-     "contexte": "Hier."
-    },
-    {
-     "id": "CFS.3.S3.R2",
-     "type": "vrai_faux",
-     "affirmation": "Dire je m'en occupe sans date protège la relation, parce que ça rassure sur le moment.",
-     "bonneReponse": false,
-     "feedback": "faux. Le flou rassure 1 minute et déçoit ensuite, parce que chacun le date à sa façon. La parole datée rassure 2 fois : maintenant, et le jour où elle se tient."
-    }
-   ],
-   "fiche": {
-    "titre": "promettre moins pour tenir mieux",
-    "resume": "Le **oui réflexe** sort tout seul, avant même que tu aies consulté ton agenda ou ton énergie. Ses moteurs sont connus : faire **plaisir** sur le moment, **clore** la conversation, éviter la micro-déception d'un refus, et le plus discret de tous, l'**optimisme du futur** : le moi de demain aura sûrement le temps. Le problème, c'est le coût différé : chaque oui non tenu use la confiance, pas comme une dette qu'on rembourse, comme un climat qui se dégrade. La solution n'est pas de devenir un héros de la tenue de parole. C'est de **promettre moins** : le **oui dimensionné**, oui à une partie, dimanche matin je suis là 1 heure ; le **oui daté**, oui, jeudi soir ; et le **non qui protège**, un non honnête vaut mieux qu'un oui fantôme. Voilà la contre-intuitive centrale du niveau : être fiable commence par promettre moins, pas par tenir plus.",
-    "contenu": "Le sur-engagement se déguise en générosité, mais c'est un différé de déception : le plaisir du oui est pour maintenant, la facture pour plus tard, et c'est la confiance qui la paie. Le non chaleureux, lui, s'apprend : il valide l'envie, donne le vrai périmètre, et laisse le non être un non, sans excuses en boucle. Attention à l'autre falaise : promettre moins ne veut pas dire s'engager à rien. L'évitement d'engagement, le peut-être permanent, le on verra systématique, prive le couple de tout socle, et la session 5 te montrera pourquoi ce socle compte tant. Un mot sérieux pour finir : si dire non te fait peur, si chaque refus se paie en punition, en froid organisé ou en représailles, ce n'est plus un chantier de fiabilité. Le 3919, anonyme et gratuit, existe pour en parler, et le 17 en cas d'urgence. Une parole libre est la condition de tout ce niveau."
-   },
-   "exercices": [
-    {
-     "id": "CFS.3.S3.E1",
-     "type": "qcm",
-     "question": "Le moteur le plus discret du oui réflexe, c'est :",
-     "options": [
-      "la peur de la solitude",
-      "l'optimisme du futur : le moi de demain aura sûrement le temps",
-      "le goût du défi"
-     ],
-     "bonneReponse": 1,
-     "feedback": "on ne ment pas en disant oui, on croit sincèrement au moi de demain. Sauf que le moi de demain a exactement ta vie, et ton agenda."
-    },
-    {
-     "id": "CFS.3.S3.E2",
-     "type": "qcm",
-     "question": "Ton week-end est déjà plein à craquer. «p» demande : tu pourras m'aider pour l'étagère ce week-end ? Le oui est déjà dans ta bouche. La réponse qui protège ta parole, c'est :",
-     "options": [
-      "oui bien sûr, et on verra bien",
-      "carrément : dimanche matin je suis à toi 1 heure, le reste du week-end je ne peux pas",
-      "non, débrouille-toi"
-     ],
-     "bonneReponse": 1,
-     "feedback": "le premier fabrique un fantôme, le dernier jette l'envie avec le périmètre. Le oui dimensionné promet moins et tient tout : 1 heure réelle vaut mieux qu'un week-end imaginaire."
-    },
-    {
-     "id": "CFS.3.S3.E3",
-     "type": "qcm_multi",
-     "question": "Coche les formes du promettre moins.",
-     "options": [
-      "le oui à une partie : je peux faire ça, pas tout",
-      "le oui daté : oui, jeudi soir",
-      "le non honnête qui protège la parole",
-      "le oui automatique pour faire plaisir",
-      "le peut-être permanent"
-     ],
-     "bonnesReponses": [
-      0,
-      1,
-      2
-     ],
-     "feedback": "dimensionner, dater, ou refuser franchement : 3 façons de garder une parole qui vaut quelque chose. Le oui automatique et le peut-être permanent sont les 2 falaises, chacune de son côté."
-    },
-    {
-     "id": "CFS.3.S3.E4",
-     "type": "remise_en_ordre",
-     "consigne": "Remets dans l'ordre le non chaleureux.",
-     "items": [
-      "offrir, si tu le peux, le périmètre réel : ce que tu peux tenir",
-      "valider l'envie ou le besoin de l'autre",
-      "dire clairement ce qui ne sera pas possible",
-      "laisser le non être un non, sans t'excuser en boucle"
-     ],
-     "ordreCorrect": [
-      1,
-      2,
-      0,
-      3
-     ],
-     "feedback": "le non chaleureux commence par un oui à la personne, avant le non à la demande. C'est ce qui le rend audible, et c'est ce qui protège ta parole."
-    },
-    {
-     "id": "CFS.3.S3.E5",
-     "type": "auto_positionnement",
-     "question": "Photo 2 du fil rouge. Ton oui réflexe préféré, celui qui sort le plus souvent, sert surtout à :",
-     "options": [
-      "faire plaisir sur le moment",
-      "clore la conversation et passer à autre chose",
-      "éviter la déception ou la friction d'un refus",
-      "croire au moi de demain, qui aura le temps"
-     ],
-     "feedbacksParOption": [
-      "faire plaisir : ta générosité est réelle, elle mérite juste un périmètre pour rester un cadeau.",
-      "clore la conversation : le oui express achète 1 minute de calme et vend la suite, tu viens de le voir.",
-      "éviter la friction : le non chaleureux est écrit pour toi, il refuse la demande sans refuser la personne.",
-      "le moi de demain : bienvenue au club le plus peuplé du monde, la parole datée est ton antidote."
-     ],
-     "stocke": true
-    }
-   ],
-   "memo": {
-    "id": "CFS.3.F3",
-    "texte": "être fiable commence par promettre moins, pas par tenir plus : le oui dimensionné, le oui daté, le non chaleureux qui protège. Un non honnête rassure davantage qu'un oui fantôme."
-   },
-   "action": {
-    "declencheur": "quand un oui monte tout seul aujourd'hui, avant même d'avoir vérifié.",
-    "action": "je prends 3 secondes et je réponds dimensionné : ce que je peux vraiment, daté, ou un non chaleureux.",
-    "variante": "si «p» formule une demande aujourd'hui, offre un périmètre réel plutôt qu'un oui automatique, et tiens-le.",
-    "varianteBis": "repère 1 oui fantôme encore en circulation, et décide : le dater, le dimensionner, ou le rendre.",
-    "varianteBisLabel": "Variante solo"
-   },
-   "aDemain": "demain, la parole vivante : comment renégocier avant de rater, au lieu de t'excuser après."
-  },
-  {
-   "numero": 4,
-   "titre": "renégocier avant de rater",
-   "rappels": [
-    {
-     "id": "CFS.3.S4.R1",
-     "type": "qcm",
-     "question": "Être fiable commence par :",
-     "options": [
-      "tenir plus, coûte que coûte",
-      "promettre moins : dimensionner, dater, ou refuser chaleureusement",
-      "éviter de s'engager sur quoi que ce soit"
-     ],
-     "bonneReponse": 1,
-     "feedback": "la parole vaut par son calibrage, pas par son volume. Aujourd'hui, on apprend quoi faire quand le réel bouge malgré tout.",
-     "contexte": "Hier."
-    },
-    {
-     "id": "CFS.3.S4.R2",
-     "type": "vrai_faux",
-     "affirmation": "Un oui dimensionné, une partie et une date, vaut moins qu'un grand oui enthousiaste.",
-     "bonneReponse": false,
-     "feedback": "faux. 1 heure réelle vaut mieux qu'un week-end imaginaire. L'enthousiasme fait plaisir 1 minute, le périmètre tenu rassure longtemps."
-    }
-   ],
-   "fiche": {
-    "titre": "la parole vivante",
-    "resume": "Même bien calibrée, une parole rencontre parfois le réel : la journée explose, le train saute, l'énergie s'effondre. Tu as alors 2 options honnêtes, tenir, ou **renégocier avant l'échéance**. Renégocier tôt n'est pas rater : c'est tenir autrement, la parole change de forme, pas de valeur. Le geste tient en 3 temps : **prévenir tôt**, dès que tu sais, pas à l'heure dite ; **proposer** une alternative datée, demain 9 h au lieu de ce soir ; **confirmer**, la nouvelle parole devient LA parole, et elle se tient. Toute la différence avec l'excuse est là : l'excuse arrive après l'échéance, la renégociation avant. Tu reconnais le cousin du rattrapage du niveau 2 : le rattrapage répare l'après-coup des signaux, la renégociation protège l'avant-coup des paroles. Et il existe un 3e outil, gratuit : l'**annonce**. Dire ce qu'on fait, je m'y mets, c'est réservé, c'est fait, rend ta fiabilité **visible**. Une parole tenue en silence protège ; une parole tenue annoncée construit.",
-    "contenu": "Pourquoi repousse-t-on le message de renégociation alors qu'on sait déjà, à 16 h, que ça ne tiendra pas ? Par honte anticipée, et par espoir magique : peut-être que tout va rentrer. Résultat, on troque un petit inconfort immédiat contre une vraie déception à l'heure dite, et le silence finit par coûter plus cher que la nouvelle. La règle est simple : dès que tu sais, l'autre sait. Un seuil à connaître aussi : renégocier 1 fois, c'est une parole vivante ; renégocier la même parole 3 fois, c'est un oui mal dimensionné au départ, retour à la session d'hier. Dernier réglage sur l'annonce : informer n'est pas réclamer. Un c'est fait n'attend ni médaille ni merci, la caisse reste fermée. C'est un service rendu au climat : moins de doutes à gérer, moins de relances à formuler, une parole qu'on voit vivre."
-   },
-   "exercices": [
-    {
-     "id": "CFS.3.S4.E1",
-     "type": "tri",
-     "consigne": "Classe chaque message : renégociation avant l'échéance, ou excuse après ?",
-     "categories": [
-      "Renégociation avant l'échéance",
-      "Excuse après"
-     ],
-     "items": [
-      {
-       "texte": "16 h : la journée explose, je peux appeler le resto demain à 9 h plutôt que ce soir, ça te va ?",
-       "categorie": 0
-      },
-      {
-       "texte": "21 h : pardon, la réservation m'est complètement sortie de la tête",
-       "categorie": 1
-      },
-      {
-       "texte": "mardi : pour l'étagère de samedi, je ne pourrai pas tout faire, je te propose dimanche matin",
-       "categorie": 0
-      },
-      {
-       "texte": "dimanche soir : pardon pour l'étagère, on remet ça un jour",
-       "categorie": 1
-      },
-      {
-       "texte": "jeudi matin : je n'aurai pas le temps pour le pressing aujourd'hui, j'y passe demain midi",
-       "categorie": 0
-      },
-      {
-       "texte": "vendredi soir : ah oui, le pressing... trop tard pour aujourd'hui",
-       "categorie": 1
-      }
-     ],
-     "feedback": "mêmes situations, mêmes imprévus, 2 destins pour ta parole. Avant l'échéance, elle reste vivante ; après, il ne reste qu'à ramasser."
-    },
-    {
-     "id": "CFS.3.S4.E2",
-     "type": "qcm",
-     "question": "Tu as promis d'appeler le restaurant avant ce soir pour réserver samedi. À 16 h, ta journée explose et tu sais déjà que tu n'appelleras pas. La suite qui protège ta parole, c'est :",
-     "options": [
-      "attendre ce soir, on ne sait jamais, tout peut rentrer",
-      "prévenir maintenant : j'appelle demain à 9 h dès l'ouverture, ça marche ?",
-      "laisser filer, «p» finira bien par comprendre"
-     ],
-     "bonneReponse": 1,
-     "feedback": "l'espoir magique coûte la parole, le message de 16 h la sauve. Renégociée à temps, confirmée, tenue demain à 9 h : elle n'a jamais cessé d'être fiable."
-    },
-    {
-     "id": "CFS.3.S4.E3",
-     "type": "association",
-     "consigne": "Associe chaque phrase à ce qu'elle fabrique.",
-     "gauche": [
-      "c'est réservé pour samedi 20 h",
-      "je m'y mets, là, maintenant",
-      "je peux te tenir mardi au lieu de demain ?",
-      "oui oui, ça va se faire"
-     ],
-     "droite": [
-      "la renégociation à temps",
-      "l'annonce qui clôt : la fiabilité rendue visible",
-      "le flou qui use",
-      "l'annonce d'exécution : la parole qu'on voit vivre"
-     ],
-     "paires": [
-      [
-       0,
-       1
-      ],
-      [
-       1,
-       3
-      ],
-      [
-       2,
-       0
-      ],
-      [
-       3,
-       2
-      ]
-     ],
-     "feedback": "3 phrases construisent, 1 seule use. L'annonce coûte 5 mots et économise des relances, des doutes et des soupirs de part et d'autre."
-    },
-    {
-     "id": "CFS.3.S4.E4",
-     "type": "vrai_faux",
-     "affirmation": "Prévenir à temps qu'on ne tiendra pas une parole est déjà un acte de fiabilité.",
-     "bonneReponse": true,
-     "feedback": "vrai. Dès que tu sais, l'autre sait : c'est la parole vivante. L'échec, ce n'est pas l'imprévu, c'est le silence qui l'accompagne jusqu'à l'heure dite."
-    },
-    {
-     "id": "CFS.3.S4.E5",
-     "type": "qcm",
-     "question": "Renégocier la même parole 3 fois de suite signale surtout :",
-     "options": [
-      "un manque de chance répété",
-      "un oui mal dimensionné au départ",
-      "une relation en danger"
-     ],
-     "bonneReponse": 1,
-     "feedback": "la parole vivante bouge 1 fois, pas en boucle. Quand la renégociation devient un abonnement, le vrai chantier est en amont : promettre moins, mieux calibré."
-    }
-   ],
-   "memo": {
-    "id": "CFS.3.F4",
-    "texte": "renégocier avant l'échéance n'est pas rater : prévenir dès que tu sais, proposer une alternative datée, confirmer. L'excuse arrive après, la renégociation avant, et c'est toute la différence."
-   },
-   "action": {
-    "declencheur": "quand je sais, avant l'échéance, qu'une parole va glisser aujourd'hui.",
-    "action": "je préviens tout de suite, avec une alternative datée, sans attendre l'espoir magique.",
-    "variante": "variante déjà croisée au niveau 2 : si un signal tombe mal aujourd'hui, ressers le pas maintenant avec rendez-vous tenu. C'est le même muscle, côté moments.",
-    "varianteBis": "envoie-toi le message de renégociation que tu repousses, à toi ou à la personne concernée, avant ce soir.",
-    "varianteBisLabel": "Variante solo"
-   },
-   "aDemain": "demain, le sommet du niveau : la prévisibilité, ce sol ferme sur lequel un couple peut danser."
-  },
-  {
-   "numero": 5,
-   "titre": "le socle prévisible",
-   "rappels": [
-    {
-     "id": "CFS.3.S5.R1",
-     "type": "qcm",
-     "question": "Renégocier une parole avant l'échéance, c'est :",
-     "options": [
-      "la rater avec de meilleures manières",
-      "la tenir autrement : elle change de forme, pas de valeur",
-      "gagner du temps en attendant que ça passe"
-     ],
-     "bonneReponse": 1,
-     "feedback": "prévenir tôt, proposer, confirmer. La parole vivante reste une parole, et elle arrive à l'heure de sa nouvelle échéance.",
-     "contexte": "Hier."
-    },
-    {
-     "id": "CFS.3.S5.R2",
-     "type": "vrai_faux",
-     "affirmation": "Dire je m'en occupe, sans date, crée une promesse implicite que chacun date à sa façon.",
-     "bonneReponse": true,
-     "feedback": "vrai. 2 calendriers imaginaires finissent toujours par se cogner. La date partagée est le seul calendrier qui ne déçoit personne.",
-     "contexte": "Retour à la session 2."
-    }
-   ],
-   "fiche": {
-    "titre": "la prévisibilité, sol ferme du couple",
-    "resume": "Mets bout à bout tout le niveau, et tu obtiens un trésor discret : la **prévisibilité**. Savoir ce qui arrivera, les paroles tenues, les horaires vrais, les habitudes fiables. Et savoir ce qui n'arrivera **jamais**, ces lignes sûres que vous avez posées depuis le début de la dimension, et avant elle. Si tu as suivi Gestion des conflits, tu as semé cette idée au niveau 9 : la prévisibilité fabrique la sécurité. Ici, elle devient un projet concret, construit parole après parole. Et voici la contre-intuitive qui couronne la phase : la prévisibilité n'est pas l'ennemie de l'élan, elle en est la **condition**. On ne danse que sur un **sol ferme**. La surprise fait plaisir quand le socle tient ; la même surprise inquiète quand il tremble. Les couples qui improvisent le mieux sont ceux qui savent, sans y penser, que l'essentiel tiendra.",
-    "contenu": "Prévisible ne veut pas dire programmé. Le socle ne planifie pas ta vie, il porte l'imprévu choisi : la spontanéité est un luxe de la sécurité, pas son contraire. La prévisibilité se donne aussi en temps réel, et tu as déjà l'outil : le message d'avance quand ça glisse, cousin direct de la renégociation d'hier. Une heure vraie annoncée tôt vaut toujours mieux qu'une heure de politesse ratée. Te voilà au bout de la phase comprendre de la dimension : la grille des 7 briques au niveau 1, le radar à moments au niveau 2, le microscope à paroles ici. Tu sais désormais voir la confiance en haute définition. Ce qui commence au niveau 4, c'est l'autre versant : la fabriquer activement, en commençant par le geste qui la fait naître. Ta photo d'entrée, ta brique sensible et ton moment témoin t'y attendent.\n\nLa promesse du niveau 4 : Au niveau 4, tu passes à la pratique avec le paradoxe le plus fécond de la dimension : la confiance ne précède pas la vulnérabilité, elle en naît, par petites doses choisies."
-   },
-   "exercices": [
-    {
-     "id": "CFS.3.S5.E1",
-     "type": "qcm_multi",
-     "question": "Coche ce que la prévisibilité apporte réellement.",
-     "options": [
-      "un sol ferme sur lequel la spontanéité devient possible",
-      "la fin des surprises agréables",
-      "savoir aussi ce qui n'arrivera jamais",
-      "l'économie des doutes, des relances et des vérifications",
-      "l'obligation de tout planifier"
-     ],
-     "bonnesReponses": [
-      0,
-      2,
-      3
-     ],
-     "feedback": "le socle ne programme rien, il porte. C'est parce que l'essentiel tiendra que l'inattendu peut faire plaisir."
-    },
-    {
-     "id": "CFS.3.S5.E2",
-     "type": "remise_en_ordre",
-     "consigne": "Remets dans l'ordre la parole d'horaire qui tient.",
-     "items": [
-      "prévenir dès que ça glisse, pas à l'heure dite",
-      "annoncer une heure réaliste, pas une heure de politesse",
-      "arriver à la nouvelle heure",
-      "donner la nouvelle heure, précise"
-     ],
-     "ordreCorrect": [
-      1,
-      0,
-      3,
-      2
-     ],
-     "feedback": "le socle se construit la veille, à l'annonce, et se sauve en cours de route, au message d'avance. L'heure de politesse, elle, est un flou en costume."
-    },
-    {
-     "id": "CFS.3.S5.E3",
-     "type": "qcm",
-     "question": "Tu connais les 3 piliers ARE : être accessible, réactif, engagé. La fiabilité de ce niveau en est :",
-     "options": [
-      "le contraire prudent",
-      "la traduction en paroles : des piliers qu'on peut entendre et vérifier au quotidien",
-      "une version réservée aux débuts de relation"
-     ],
-     "bonneReponse": 1,
-     "feedback": "accessible, réactif, engagé, c'est la sécurité du lien vue de l'intérieur. La parole datée, tenue ou renégociée à temps, c'est la même sécurité, audible et vérifiable de l'extérieur.",
-     "contexte": "Pont avec Attachement et sécurité, niveau 5 (aucun prérequis)."
-    },
-    {
-     "id": "CFS.3.S5.E4",
-     "type": "qcm",
-     "question": "Départ prévu à 9 h pour le week-end chez vos amis, 2 h de route. Vendredi soir, tu sens que 9 h ne tiendra pas avec ce qu'il te reste à finir. Le réflexe socle, c'est :",
-     "options": [
-      "laisser 9 h affiché et voir samedi matin",
-      "annoncer vendredi soir la vraie heure, 10 h 30, et t'y tenir",
-      "ne rien dire, tout le monde part toujours en retard"
-     ],
-     "bonneReponse": 1,
-     "feedback": "10 h 30 vrai vaut mieux que 9 h poli. Le socle se construit la veille : une heure réaliste annoncée tôt, puis tenue, et le départ devient un plaisir au lieu d'une course."
-    },
-    {
-     "id": "CFS.3.S5.E5",
-     "type": "auto_positionnement",
-     "kicker": "Verdict du fil rouge",
-     "question": "Verdict du fil rouge. Ton chantier de fiabilité pour la semaine, celui qui changerait le plus de choses, c'est :",
-     "options": [
-      "promettre moins : dimensionner mes oui",
-      "dater mes flous : transformer les je m'en occupe en paroles datées",
-      "renégocier tôt : prévenir avant l'échéance, pas après",
-      "annoncer ce que je fais : rendre ma fiabilité visible"
-     ],
-     "feedbacksParOption": [
-      "promettre moins : le calibrage est la racine de tout le reste, beau choix de fondation.",
-      "dater mes flous : le remède le plus rentable du niveau, 5 mots de plus par phrase, des malentendus en moins.",
-      "renégocier tôt : dès que tu sais, l'autre sait : ta parole va devenir vivante cette semaine.",
-      "annoncer : la fiabilité invisible existait déjà chez toi, tu vas juste allumer la lumière dessus."
-     ],
-     "stocke": true
-    }
-   ],
-   "memo": {
-    "id": "CFS.3.F5",
-    "texte": "la prévisibilité est le sol ferme sur lequel la spontanéité peut danser : des heures vraies, des paroles datées, un message d'avance dès que ça glisse. Le socle se construit la veille."
-   },
-   "action": {
-    "declencheur": "quand mon chantier choisi rencontre une parole réelle cette semaine.",
-    "action": "je l'applique 1 fois, un oui dimensionné, un flou daté, une renégociation à temps ou une annonce, et je note en 1 phrase ce que ça a fait.",
-    "variante": "dimanche, échangez vos phrases de la semaine, sans débat, juste pour voir.",
-    "varianteBis": "garde ta phrase précieusement, elle ouvre le niveau 4.",
-    "varianteBisLabel": "Variante solo",
-    "saisie": {
-     "id": "CFS.3.S5.PRED",
-     "etiquette": "Ton pari pour le niveau 4",
-     "placeholder": "Ce qu'a fait mon chantier de fiabilité appliqué 1 fois (oui dimensionné, flou daté, renégociation à temps ou annonce), noté en 1 phrase : appliqué et noté, appliqué et repéré après coup, ou pas d'occasion cette semaine"
-    }
-   }
-  }
- ],
- "quiz": {
-  "seuil": 7,
-  "questions": [
-   {
-    "id": "CFS.3.Q1",
-    "type": "qcm",
-    "question": "L'unité de mesure de la fiabilité, c'est :",
-    "options": [
-     "le serment solennel",
-     "la petite parole du quotidien, fréquente et vérifiable",
-     "l'intention, même silencieuse"
-    ],
-    "bonneReponse": 1
-   },
-   {
-    "id": "CFS.3.Q2",
-    "type": "vrai_faux",
-    "affirmation": "On te reproche surtout ce que l'autre a cru entendre, pas ce que tu as explicitement promis.",
-    "bonneReponse": true
-   },
-   {
-    "id": "CFS.3.Q3",
-    "type": "qcm",
-    "question": "Les 3 fabriques de promesses implicites sont :",
-    "options": [
-     "l'habitude, le flou, l'héritage",
-     "la routine, la fatigue, l'oubli",
-     "le hasard, l'humeur, la météo"
-    ],
-    "bonneReponse": 0
-   },
-   {
-    "id": "CFS.3.Q4",
-    "type": "qcm",
-    "question": "Vous avez promis ensemble d'arroser les plantes des voisins partis en vacances. Mercredi, tu réalises que personne n'ira avant vendredi. Le réflexe fiabilité, c'est :",
-    "options": [
-     "espérer que «p» y pense de son côté",
-     "le dire à voix haute mercredi et caler qui passe jeudi",
-     "y aller vendredi en silence et n'en parler à personne"
-    ],
-    "bonneReponse": 1
-   },
-   {
-    "id": "CFS.3.Q5",
-    "type": "qcm",
-    "question": "Les formes du promettre moins sont :",
-    "options": [
-     "le oui à une partie, le oui daté, et le non chaleureux qui protège la parole",
-     "le oui automatique pour faire plaisir",
-     "le peut-être permanent, pour se garder toutes les portes",
-     "le grand oui enthousiaste, non daté"
-    ],
-    "bonneReponse": 0
-   },
-   {
-    "id": "CFS.3.Q6",
-    "type": "qcm",
-    "question": "Renégocier une parole avant l'échéance, c'est :",
-    "options": [
-     "la rater poliment",
-     "la tenir autrement, en la remettant à jour à temps",
-     "montrer qu'on ne peut pas compter sur toi"
-    ],
-    "bonneReponse": 1
-   },
-   {
-    "id": "CFS.3.Q7",
-    "type": "vrai_faux",
-    "affirmation": "La prévisibilité tue la spontanéité d'un couple.",
-    "bonneReponse": false
-   },
-   {
-    "id": "CFS.3.Q8",
-    "type": "qcm",
-    "question": "Renégocier la même parole 3 fois de suite signale surtout :",
-    "options": [
-     "de la malchance",
-     "un oui mal dimensionné au départ",
-     "un problème de mémoire"
-    ],
-    "bonneReponse": 1
-   },
-   {
-    "id": "CFS.3.Q9",
-    "type": "qcm",
-    "question": "Un signal de connexion se déguise le plus souvent en :",
-    "options": [
-     "déclaration solennelle",
-     "banalité qui attend quelque chose",
-     "reproche voilé"
-    ],
-    "bonneReponse": 1
-   },
-   {
-    "id": "CFS.3.Q10",
-    "type": "vrai_faux",
-    "affirmation": "L'intégrité se joue surtout sans témoin, dans les petits arrangements que personne ne vérifiera.",
-    "bonneReponse": true
-   }
   ],
-  "messageValidation": "bravo, niveau 3 validé, et avec lui toute la phase comprendre de la dimension. La grille des 7 briques, le radar à moments, le microscope à paroles : te voilà ⟨armée|armé⟩ d'une vision haute définition de la confiance, celle que très peu de couples prennent le temps d'acquérir. Ton chantier de la semaine est lancé, ta phrase t'attend. Au niveau 4, tu passes à la pratique avec le paradoxe le plus fécond de la dimension : la confiance ne précède pas la vulnérabilité, elle en naît, par petites doses choisies.",
-  "messageEchec": "pas encore 7 sur 10, et rien d'étonnant : ce niveau distingue des nuances fines, l'implicite, le dimensionné, le renégocié. Relis la fiche de la session 3 pour le promettre moins et celle de la session 4 pour la parole vivante, puis reviens quand tu te sens ⟨prête|prêt⟩. Tes paroles de la semaine, elles, continuent de compter, et c'est tant mieux : c'est ton terrain d'entraînement."
- },
- "sources": [
-  "John Gottman, The Science of Trust : la confiance construite par la fiabilite des petits engagements du quotidien, bien davantage que par les demonstrations exceptionnelles.",
-  "Brene Brown, Dare to Lead : la fiabilite comme composante de la confiance, dire ce qu'on fait et faire ce qu'on dit, en tenant compte de ses limites reelles au moment de s'engager.",
-  "John Rempel, John Holmes et Mark Zanna, Trust in close relationships (1985) : la previsibilite et la fiabilite comme premiers etages du jugement de confiance dans le couple.",
-  "Sue Johnson, Hold Me Tight : l'accessibilite, la reactivite et l'engagement comme piliers de la securite du lien, dont la parole tenue est la traduction quotidienne.",
-  "William Ury, The Power of a Positive No : dire non en protegeant a la fois la relation et la valeur de sa parole."
- ],
- "special": null
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "CFS.3.Q1",
+        "type": "qcm",
+        "question": "L'unité de mesure de la fiabilité, c'est :",
+        "options": [
+          "le serment solennel",
+          "la petite parole du quotidien, fréquente et vérifiable",
+          "l'intention, même silencieuse"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "CFS.3.Q2",
+        "type": "vrai_faux",
+        "affirmation": "On te reproche surtout ce que l'autre a cru entendre, pas ce que tu as explicitement promis.",
+        "bonneReponse": true
+      },
+      {
+        "id": "CFS.3.Q3",
+        "type": "qcm",
+        "question": "Les 3 fabriques de promesses implicites sont :",
+        "options": [
+          "l'habitude, le flou, l'héritage",
+          "la routine, la fatigue, l'oubli",
+          "le hasard, l'humeur, la météo"
+        ],
+        "bonneReponse": 0
+      },
+      {
+        "id": "CFS.3.Q4",
+        "type": "qcm",
+        "question": "Vous avez promis ensemble d'arroser les plantes des voisins partis en vacances. Mercredi, tu réalises que personne n'ira avant vendredi. Le réflexe fiabilité, c'est :",
+        "options": [
+          "espérer que «p» y pense de son côté",
+          "le dire à voix haute mercredi et caler qui passe jeudi",
+          "y aller vendredi en silence et n'en parler à personne"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "CFS.3.Q5",
+        "type": "qcm",
+        "question": "Les formes du promettre moins sont :",
+        "options": [
+          "le oui à une partie, le oui daté, et le non chaleureux qui protège la parole",
+          "le oui automatique pour faire plaisir",
+          "le peut-être permanent, pour se garder toutes les portes",
+          "le grand oui enthousiaste, non daté"
+        ],
+        "bonneReponse": 0
+      },
+      {
+        "id": "CFS.3.Q6",
+        "type": "qcm",
+        "question": "Renégocier une parole avant l'échéance, c'est :",
+        "options": [
+          "la rater poliment",
+          "la tenir autrement, en la remettant à jour à temps",
+          "montrer qu'on ne peut pas compter sur toi"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "CFS.3.Q7",
+        "type": "vrai_faux",
+        "affirmation": "La prévisibilité tue la spontanéité d'un couple.",
+        "bonneReponse": false
+      },
+      {
+        "id": "CFS.3.Q8",
+        "type": "qcm",
+        "question": "Renégocier la même parole 3 fois de suite signale surtout :",
+        "options": [
+          "de la malchance",
+          "un oui mal dimensionné au départ",
+          "un problème de mémoire"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "CFS.3.Q9",
+        "type": "qcm",
+        "question": "Un signal de connexion se déguise le plus souvent en :",
+        "options": [
+          "déclaration solennelle",
+          "banalité qui attend quelque chose",
+          "reproche voilé"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "CFS.3.Q10",
+        "type": "vrai_faux",
+        "affirmation": "L'intégrité se joue surtout sans témoin, dans les petits arrangements que personne ne vérifiera.",
+        "bonneReponse": true
+      }
+    ],
+    "messageValidation": "bravo, niveau 3 validé, et avec lui toute la phase comprendre de la dimension. La grille des 7 briques, le radar à moments, le microscope à paroles : te voilà ⟨armée|armé⟩ d'une vision haute définition de la confiance, celle que très peu de couples prennent le temps d'acquérir. Ton chantier de la semaine est lancé, ta phrase t'attend. Au niveau 4, tu passes à la pratique avec le paradoxe le plus fécond de la dimension : la confiance ne précède pas la vulnérabilité, elle en naît, par petites doses choisies.",
+    "messageEchec": "pas encore 7 sur 10, et rien d'étonnant : ce niveau distingue des nuances fines, l'implicite, le dimensionné, le renégocié. Relis la fiche de la session 3 pour le promettre moins et celle de la session 4 pour la parole vivante, puis reviens quand tu te sens ⟨prête|prêt⟩. Tes paroles de la semaine, elles, continuent de compter, et c'est tant mieux : c'est ton terrain d'entraînement."
+  },
+  "sources": [
+    "John Gottman, The Science of Trust : la confiance construite par la fiabilite des petits engagements du quotidien, bien davantage que par les demonstrations exceptionnelles.",
+    "Brene Brown, Dare to Lead : la fiabilite comme composante de la confiance, dire ce qu'on fait et faire ce qu'on dit, en tenant compte de ses limites reelles au moment de s'engager.",
+    "John Rempel, John Holmes et Mark Zanna, Trust in close relationships (1985) : la previsibilite et la fiabilite comme premiers etages du jugement de confiance dans le couple.",
+    "Sue Johnson, Hold Me Tight : l'accessibilite, la reactivite et l'engagement comme piliers de la securite du lien, dont la parole tenue est la traduction quotidienne.",
+    "William Ury, The Power of a Positive No : dire non en protegeant a la fois la relation et la valeur de sa parole."
+  ],
+  "special": null
 }

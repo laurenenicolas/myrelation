@@ -1,945 +1,786 @@
 {
- "id": "INT.4",
- "dimension": "intimite_desir",
- "niveau": 4,
- "titre": "tes accélérateurs et tes freins",
- "phase": "pratiquer",
- "sessions": [
-  {
-   "numero": 1,
-   "titre": "d'une phase à l'autre",
-   "rappels": [
+  "id": "INT.4",
+  "dimension": "intimite_desir",
+  "niveau": 4,
+  "titre": "tes accélérateurs et tes freins",
+  "phase": "pratiquer",
+  "sessions": [
     {
-     "id": "INT.4.S1.R1",
-     "type": "qcm",
-     "question": "Les 5 formes d'intimité (niveau 1), et ce qu'il disait de leur indépendance :",
-     "options": [
-      "émotionnelle, intellectuelle, expérientielle, physique, érotique : chaque forme est un étage à part, aucune ne se déduit des autres",
-      "5 formes qui vont toujours ensemble : riche sur l'une, riche sur toutes",
-      "3 formes principales et 2 secondaires, hiérarchisées",
-      "5 formes qui se remplacent l'une l'autre selon les saisons"
-     ],
-     "bonneReponse": 0,
-     "feedback": "5 étages indépendants : on peut être riche sur l'un et en jachère sur l'autre, et c'est la carte que la phase Pratiquer va outiller."
-    },
-    {
-     "id": "INT.4.S1.R2",
-     "type": "qcm",
-     "question": "La loi de la porte (niveau 1), en une phrase :",
-     "options": [
-      "l'intimité se mérite par des preuves régulières",
-      "l'intimité se propose et s'accueille, elle ne se réclame ni ne se force jamais",
-      "l'intimité se négocie à parts égales chaque semaine",
-      "l'intimité se réclame quand on y a droit"
-     ],
-     "bonneReponse": 1,
-     "feedback": "elle se propose et s'accueille, jamais elle ne se force : le socle de tout ce qui suit, y compris le desserrage de ce niveau."
-    },
-    {
-     "id": "INT.4.S1.R3",
-     "type": "qcm",
-     "question": "Les 2 chemins du désir (niveau 2) et la loi du cercle :",
-     "options": [
-      "le spontané (l'étincelle qui précède) et le réactif (l'appétit qui vient en mangeant), sans hiérarchie ; et dans le cercle, la sortie reste ouverte, aucun début n'engage une suite",
-      "le vrai désir est spontané, le réactif n'est qu'un rattrapage ; le cercle, lui, engage à aller au bout",
-      "un seul chemin, l'étincelle, et une fois entrée dans le cercle on va jusqu'au bout",
-      "le réactif est plus mûr que le spontané ; le cercle se referme dès le premier pas"
-     ],
-     "bonneReponse": 0,
-     "feedback": "2 portes sans hiérarchie, et une sortie qui reste ouverte à chaque pas : le socle de sécurité que ce niveau ne quitte jamais."
-    },
-    {
-     "id": "INT.4.S1.R4",
-     "type": "qcm",
-     "question": "Les 2 appétits (niveau 3), et ce qu'on fait de leur tension :",
-     "options": [
-      "l'amour se nourrit d'écart, le désir de proximité ; on tranche une fois pour toutes",
-      "les 2 se nourrissent de proximité ; la tension se résout définitivement",
-      "l'amour se nourrit de proximité, le désir d'écart ; la tension est structurelle et sans coupable, on règle la balance en continu",
-      "l'un des deux a forcément tort ; on choisit le bon et on renonce à l'autre"
-     ],
-     "bonneReponse": 2,
-     "feedback": "tension structurelle, aucun coupable : on ne la résout pas, on règle la balance en continu. Ce niveau ajoute les commandes fines."
-    },
-    {
-     "id": "INT.4.S1.R5",
-     "type": "qcm",
-     "question": "Le manque fabriqué face à l'air sain (niveau 3), on les reconnaît comment ?",
-     "options": [
-      "le manque fabriqué exige le secret pour fonctionner et brûle la confiance ; l'air sain se dit à voix haute et élargit la vie de chacun",
-      "les deux se ressemblent, impossible de les distinguer",
-      "l'air sain se cache, le manque fabriqué s'affiche fièrement",
-      "le manque fabriqué renforce la confiance, l'air sain l'abîme"
-     ],
-     "bonneReponse": 0,
-     "feedback": "le test du secret tranche : ce qui a besoin de se cacher fabrique du manque et brûle la confiance ; ce qui se dit à voix haute élargit la vie."
-    },
-    {
-     "id": "INT.4.S1.P1",
-     "type": "auto_positionnement",
-     "kicker": "Vérification de ta prédiction",
-     "rappelStockage": {
-      "exerciceId": "INT.3.S5.PRED",
-      "etiquette": "Ta prédiction du niveau 3",
-      "repli": "Repense à la dernière fois où tu as regardé «p» faire quelque chose sans intervenir, et à ce que ça t'a fait."
-     },
-     "question": "Au niveau 3, tu t'étais offert une distance moyenne (2 minutes à regarder «p» dans son élément) et tu avais prédit ton ressenti : un élan, une curiosité neuve, ou rien de particulier. Qu'est-ce que ça a donné ?",
-     "options": [
-      "Un élan est venu",
-      "Une curiosité neuve pour «p»",
-      "Rien de particulier"
-     ],
-     "feedbacksParOption": [
-      "tu as vu le mécanisme du paradoxe fonctionner en direct, l'écart qui se recreuse et le mouvement vers qui repart : c'est la plus belle validation du niveau 3.",
-      "c'est le premier étage de l'élan, ta carte de «p» vient de se rouvrir, et l'élan emprunte souvent cette porte-là.",
-      "information fidèle et précieuse : la distance moyenne est un réglage qui se cultive, pas un interrupteur, et ce niveau tombe à pic, il t'arme exactement pour ça."
-     ],
-     "stocke": true
-    }
-   ],
-   "fiche": {
-    "titre": "de la carte aux commandes",
-    "resume": "Arrête-toi une seconde : regarde le chemin. La phase Comprendre t'a donné 3 acquis. **La carte** (niveau 1) : l'intimité, c'est se laisser voir, en 5 formes indépendantes, avec une carte de «p» qui se périme et une question de version pour la mettre à jour. **Le moteur** (niveau 2) : ton désir a 2 chemins, le cercle s'ouvre par la disponibilité choisie, et ta photo du désir (profil de démarrage, porte d'entrée) est posée. **La tension** (niveau 3) : l'amour veut se blottir, le désir veut se tendre, et la balance se règle en continu. La phase Pratiquer commence ici, et **ta photo du désir est son point de départ officiel**. Voici la matière nouvelle, la plus utile de la dimension : ton système de désir a **2 pédales indépendantes**, un **accélérateur** (tout ce qui met ton système en route) et des **freins** (tout ce qui lui dit \"pas maintenant, pas sûr, pas comme ça\"). Indépendantes, ça veut dire qu'on peut appuyer sur les 2 en même temps : une envie réelle ET un frein enfoncé. D'où l'idée qui change tout : **une envie qui ne démarre pas, c'est rarement un moteur mort, c'est presque toujours un frein enfoncé**. On cherchait au mauvais endroit.",
-    "contenu": "Promesse tenue : le niveau 4 ouvre la phase pratique avec la carte la plus utile de toute la dimension : ton système d'accélérateurs et de freins. Tu vas découvrir pourquoi la plupart des pannes de désir sont des freins serrés plutôt qu'un moteur fatigué, et repartir avec ta carte personnelle pour agir dessus. Bienvenue dans la phase Pratiquer.\n\ncette bascule de regard est la plus rentable de toute la dimension. Face à un désir en berne, le réflexe courant est d'ajouter du stimulant : des idées neuves, des efforts, du spectaculaire. C'est appuyer plus fort sur l'accélérateur d'une voiture dont le frein à main est serré : du bruit, de l'usure, peu de mouvement, et une conclusion injuste (\"même ça, ça ne marche pas\"). La stratégie de ce niveau inverse l'ordre : chercher le frein d'abord, le desserrer, et souvent constater que l'accélérateur n'avait rien, qu'il attendait juste la place. Les 4 sessions qui viennent dressent ta carte : l'accélérateur, les freins, le contexte, puis l'assemblage et le premier geste."
-   },
-   "exercices": [
-    {
-     "id": "INT.4.S1.E1",
-     "type": "qcm",
-     "question": "Que signifie \"2 pédales indépendantes\" pour ton désir ?",
-     "options": [
-      "qu'il faut choisir une fois pour toutes entre accélérer et freiner",
-      "qu'une envie réelle et un frein enfoncé peuvent coexister au même moment",
-      "que l'accélérateur compte plus que les freins",
-      "que les freins finissent toujours par gagner"
-     ],
-     "bonneReponse": 1,
-     "feedback": "c'est le point qui explique des années de soirées confuses : \"j'avais envie, et pourtant rien ne venait\". Rien de contradictoire là-dedans : les 2 pédales étaient enfoncées en même temps. Lire ces soirées avec 2 pédales au lieu d'une, c'est remplacer un mystère décourageant par un problème soluble."
-    },
-    {
-     "id": "INT.4.S1.E2",
-     "type": "association",
-     "consigne": "Associe chaque acquis de la phase Comprendre à son usage dans la phase qui s'ouvre.",
-     "gauche": [
-      "La question de version (niveau 1)",
-      "Le cercle et sa sortie ouverte (niveau 2)",
-      "La balance proximité et air (niveau 3)",
-      "Les 2 pédales (nouveau)"
-     ],
-     "droite": [
-      "l'entrée sans pression : tout geste de cette phase respecte \"aucun début n'engage une suite\"",
-      "le tableau de bord de la phase Pratiquer : chercher le frein avant de pousser le moteur",
-      "l'outil pour connaître la carte de «p» sans jamais la décréter",
-      "la lecture d'ensemble : savoir de quel côté ça penche avant de choisir un geste"
-     ],
-     "paires": [
-      [
-       0,
-       2
+      "numero": 1,
+      "titre": "d'une phase à l'autre",
+      "rappels": [
+        {
+          "id": "INT.4.S1.R1",
+          "type": "qcm",
+          "question": "Les 5 formes d'intimité (niveau 1), et ce que le niveau disait de leur indépendance :",
+          "options": [
+            "Émotionnelle, intellectuelle, expérientielle, physique, érotique : chaque forme est un étage à part, aucune ne se déduit des autres",
+            "5 formes qui vont toujours ensemble : riche sur l'une, riche sur toutes",
+            "3 formes principales et 2 secondaires, par ordre d'importance",
+            "5 formes qui se remplacent l'une l'autre selon les saisons"
+          ],
+          "bonneReponse": 0,
+          "feedback": "5 étages indépendants : on peut être riche sur l'un et presque vide sur l'autre. C'est la carte que la phase Pratiquer va outiller."
+        },
+        {
+          "id": "INT.4.S1.R2",
+          "type": "qcm",
+          "question": "La loi de la porte (niveau 1), en une phrase :",
+          "options": [
+            "L'intimité se mérite par des preuves régulières",
+            "L'intimité se propose et s'accueille, elle ne se réclame ni ne se force jamais",
+            "L'intimité se négocie à parts égales chaque semaine",
+            "L'intimité se réclame quand on y a droit"
+          ],
+          "bonneReponse": 1,
+          "feedback": "elle se propose et s'accueille, elle ne se force jamais : c'est le socle de tout ce qui suit, y compris le desserrage de ce niveau."
+        },
+        {
+          "id": "INT.4.S1.R3",
+          "type": "qcm",
+          "question": "Les 2 chemins du désir (niveau 2) et la loi du cercle :",
+          "options": [
+            "Le spontané (l'étincelle qui précède) et le réactif (l'appétit qui vient en mangeant), sans hiérarchie ; et dans le cercle, la sortie reste ouverte, aucun début n'engage une suite",
+            "Le vrai désir est spontané, le réactif n'est qu'un rattrapage ; le cercle, lui, engage à aller au bout",
+            "Un seul chemin, l'étincelle, et une fois dans le cercle on va jusqu'au bout",
+            "Le réactif est plus mûr que le spontané ; le cercle se referme dès le premier pas"
+          ],
+          "bonneReponse": 0,
+          "feedback": "2 portes sans hiérarchie, et une sortie qui reste ouverte à chaque pas : le socle de sécurité que ce niveau ne quitte jamais."
+        },
+        {
+          "id": "INT.4.S1.R4",
+          "type": "qcm",
+          "question": "Les 2 appétits (niveau 3), et ce qu'on fait de leur tension :",
+          "options": [
+            "L'amour se nourrit d'écart, le désir de proximité ; on tranche une fois pour toutes",
+            "Les 2 se nourrissent de proximité ; la tension se résout définitivement",
+            "L'amour se nourrit de proximité, le désir d'écart ; la tension est structurelle et sans coupable, on règle la balance en continu",
+            "L'un des 2 a forcément tort ; on choisit le bon et on renonce à l'autre"
+          ],
+          "bonneReponse": 2,
+          "feedback": "tension structurelle, aucun coupable : on ne la résout pas, on règle la balance en continu. Ce niveau ajoute les commandes fines."
+        },
+        {
+          "id": "INT.4.S1.R5",
+          "type": "qcm",
+          "question": "Le manque fabriqué face à l'air sain (niveau 3) : comment les reconnaît-on ?",
+          "options": [
+            "Le manque fabriqué exige le secret pour fonctionner et brûle la confiance ; l'air sain se dit à voix haute et élargit la vie de chacun",
+            "Les 2 se ressemblent, impossible de les distinguer",
+            "L'air sain se cache, le manque fabriqué s'affiche fièrement",
+            "Le manque fabriqué renforce la confiance, l'air sain l'abîme"
+          ],
+          "bonneReponse": 0,
+          "feedback": "le test du secret tranche : ce qui a besoin de se cacher fabrique du manque et brûle la confiance ; ce qui se dit à voix haute élargit la vie."
+        },
+        {
+          "id": "INT.4.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Vérification de ta prédiction",
+          "rappelStockage": {
+            "exerciceId": "INT.3.S5.PRED",
+            "etiquette": "Ta prédiction du niveau 3",
+            "repli": "Repense à la dernière fois où tu as regardé «p» faire quelque chose sans intervenir, et à ce que ça t'a fait."
+          },
+          "question": "Au niveau 3, tu t'étais offert une distance moyenne (2 minutes à regarder «p» dans son élément) et tu avais prédit ton ressenti : un élan, une curiosité neuve, ou rien de particulier. Qu'est-ce que ça a donné ?",
+          "options": [
+            "Un élan est venu",
+            "Une curiosité neuve pour «p»",
+            "Rien de particulier"
+          ],
+          "feedbacksParOption": [
+            "tu as vu le mécanisme du paradoxe fonctionner en direct : l'écart qui se recreuse et le mouvement vers qui repart. C'est la plus belle validation du niveau 3.",
+            "c'est le premier étage de l'élan : ta carte de «p» vient de se rouvrir, et l'élan passe souvent par cette porte-là.",
+            "une information fidèle et précieuse : la distance moyenne est un réglage qui se cultive, pas un interrupteur. Et ce niveau tombe bien : il t'équipe exactement pour ça."
+          ],
+          "stocke": true
+        }
       ],
-      [
-       1,
-       0
+      "fiche": {
+        "titre": "de la carte aux commandes",
+        "resume": "La phase Comprendre t'a donné 3 acquis : **la carte** de l'intimité, **le moteur** du désir, et **la tension** entre amour et désir. La phase Pratiquer commence ici, avec ta photo du désir comme point de départ. Voici la matière nouvelle : ton désir a **2 pédales indépendantes**, un **accélérateur** et des **freins**. Une envie qui ne démarre pas, c'est rarement un moteur mort : c'est presque toujours **un frein enfoncé**.",
+        "contenu": "Promesse tenue : le niveau 4 ouvre la phase pratique avec la carte la plus utile de toute la dimension : ton système d'accélérateurs et de freins. Tu vas découvrir pourquoi la plupart des pannes de désir sont des freins serrés plutôt qu'un moteur fatigué, et repartir avec ta carte personnelle pour agir dessus. Bienvenue dans la phase Pratiquer.\n\nArrête-toi une seconde et regarde le chemin parcouru. La phase Comprendre t'a donné 3 acquis. **La carte** (niveau 1) : l'intimité, c'est se laisser voir, en 5 formes indépendantes, avec une carte de «p» qui se périme et une question de version pour la mettre à jour. **Le moteur** (niveau 2) : ton désir a 2 chemins, le cercle s'ouvre par la disponibilité choisie, et ta photo du désir (profil de démarrage, porte d'entrée) est posée. **La tension** (niveau 3) : l'amour veut se blottir, le désir veut se tendre, et la balance se règle en continu. La phase Pratiquer commence ici, et **ta photo du désir est son point de départ officiel**.\n\nVoici la matière nouvelle, la plus utile de la dimension : ton système de désir a **2 pédales indépendantes**. Un **accélérateur** : tout ce qui met ton système en route. Des **freins** : tout ce qui lui dit \"pas maintenant, pas sûr, pas comme ça\". Indépendantes, ça veut dire qu'on peut appuyer sur les 2 en même temps : une envie réelle ET un frein enfoncé. D'où l'idée qui change tout : **une envie qui ne démarre pas, c'est rarement un moteur mort, c'est presque toujours un frein enfoncé**. On cherchait au mauvais endroit.\n\nCe changement de regard est le plus rentable de toute la dimension. Face à un désir en berne, le réflexe courant est d'ajouter du stimulant : des idées neuves, des efforts, du spectaculaire. C'est appuyer plus fort sur l'accélérateur d'une voiture dont le frein à main est serré : du bruit, de l'usure, peu de mouvement, et une conclusion injuste (\"même ça, ça ne marche pas\"). La stratégie de ce niveau inverse l'ordre : chercher le frein d'abord, le desserrer, et souvent constater que l'accélérateur n'avait rien, qu'il attendait juste de la place. Les 4 sessions qui viennent dressent ta carte : l'accélérateur, les freins, le contexte, puis l'assemblage et le premier geste."
+      },
+      "exercices": [
+        {
+          "id": "INT.4.S1.E1",
+          "type": "qcm",
+          "question": "Que veut dire \"2 pédales indépendantes\" pour ton désir ?",
+          "options": [
+            "Qu'il faut choisir une fois pour toutes entre accélérer et freiner",
+            "Qu'une envie réelle et un frein enfoncé peuvent exister au même moment",
+            "Que l'accélérateur compte plus que les freins",
+            "Que les freins finissent toujours par gagner"
+          ],
+          "bonneReponse": 1,
+          "feedback": "c'est le point qui explique des années de soirées confuses : \"j'avais envie, et pourtant rien ne venait\". Rien de contradictoire : les 2 pédales étaient enfoncées en même temps. Lire ces soirées avec 2 pédales au lieu d'une, c'est remplacer un mystère décourageant par un problème qu'on peut résoudre."
+        },
+        {
+          "id": "INT.4.S1.E2",
+          "type": "association",
+          "consigne": "Associe chaque acquis de la phase Comprendre à son usage dans la phase qui s'ouvre.",
+          "gauche": [
+            "La question de version (niveau 1)",
+            "Le cercle et sa sortie ouverte (niveau 2)",
+            "La balance proximité et air (niveau 3)",
+            "Les 2 pédales (nouveau)"
+          ],
+          "droite": [
+            "L'entrée sans pression : tout geste de cette phase respecte \"aucun début n'engage une suite\"",
+            "Le tableau de bord de la phase Pratiquer : chercher le frein avant de pousser le moteur",
+            "L'outil pour connaître la carte de «p» sans jamais la décréter",
+            "La lecture d'ensemble : savoir de quel côté ça penche avant de choisir un geste"
+          ],
+          "paires": [[0, 2], [1, 0], [2, 3], [3, 1]],
+          "feedback": "rien de la phase Comprendre ne part à la retraite : la question de version, le cercle et la balance deviennent les outils de la phase Pratiquer. La nouveauté du jour, les 2 pédales, s'ajoute au tableau de bord. Elle ne remplace rien."
+        },
+        {
+          "id": "INT.4.S1.E3",
+          "type": "vrai_faux",
+          "affirmation": "Une envie qui ne démarre pas signale le plus souvent un moteur fatigué.",
+          "bonneReponse": false,
+          "feedback": "c'est presque toujours un frein enfoncé, et la différence n'est pas un détail. Un moteur fatigué pousse à forcer davantage (épuisant et vexant pour tout le monde). Un frein enfoncé pousse à chercher ce qui appuie dessus (précis et faisable). Même symptôme, 2 chantiers opposés, et le bon est le second dans la grande majorité des cas."
+        },
+        {
+          "id": "INT.4.S1.E4",
+          "type": "tri",
+          "consigne": "Première lecture avec tes nouvelles lunettes. Trie ces 6 situations : frein enfoncé, ou accélérateur peu nourri ?",
+          "categories": ["Frein enfoncé", "Accélérateur peu nourri"],
+          "items": [
+            { "texte": "L'envie était là, le message du travail à 22h l'a coupée net.", "categorie": 0 },
+            { "texte": "Vos soirées se ressemblent, écrans côte à côte, et rien ne te tente ni ne t'effleure.", "categorie": 1 },
+            { "texte": "Impossible de débrancher la liste des choses à faire, même au calme.", "categorie": 0 },
+            { "texte": "À l'hôtel, loin de tout, ça fonctionne toujours.", "categorie": 1 },
+            { "texte": "La chambre est glaciale depuis que le radiateur a lâché, et ton corps refuse de sortir du pyjama.", "categorie": 0 },
+            { "texte": "Aucun moment de complicité cette semaine : rien qui donne au système une raison de s'allumer.", "categorie": 1 }
+          ],
+          "feedback": "la 4e situation est la plus rusée : si ça marche toujours à l'hôtel, ce n'est pas que l'hôtel stimule ton accélérateur, c'est qu'il desserre tes freins (pas de liste, pas d'interruption possible). Preuve que ton système fonctionne très bien. La session 4 y reviendra. Les situations 2 et 6 décrivent un système en état de marche qu'on ne nourrit pas : c'est un autre chantier."
+        },
+        {
+          "id": "INT.4.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Repense à ta photo du désir du niveau 2 (ton profil de démarrage, ta porte d'entrée du cercle ; si tu ne l'as plus en tête, réponds à l'instinct). Ta panne type, quand l'envie ne vient pas, c'est plutôt ?",
+          "options": [
+            "Des freins serrés",
+            "Un accélérateur peu nourri",
+            "Les 2 à la fois",
+            "Je ne sais pas encore"
+          ],
+          "feedbackCommun": "c'est ton hypothèse d'entrée dans la phase Pratiquer, et toutes les réponses sont bonnes, y compris la dernière : les 4 sessions qui viennent sont exactement l'instrument de mesure qui te manque. Ta réponse est stockée, tu la retrouveras en session 5 pour donner ton verdict.",
+          "stocke": true
+        }
       ],
-      [
-       2,
-       3
-      ],
-      [
-       3,
-       1
-      ]
-     ],
-     "feedback": "rien de la phase Comprendre ne part à la retraite : la question de version, le cercle et la balance deviennent les outils de chantier de la phase Pratiquer. La nouveauté du jour, les 2 pédales, s'ajoute au tableau de bord, elle ne remplace rien."
+      "memo": {
+        "id": "INT.4.F1",
+        "texte": "Ton désir a 2 pédales indépendantes : un accélérateur et des freins. Une envie qui ne démarre pas, c'est rarement un moteur mort, presque toujours un frein enfoncé."
+      },
+      "action": {
+        "declencheur": "ce soir, en repensant à ta dernière soirée où l'envie n'est pas venue.",
+        "action": "relis-la avec les 2 pédales : qu'est-ce qui appuyait sur le frein ce soir-là ? Nomme-le, sans rien réparer encore.",
+        "variante": "raconte à «p» l'image des 2 pédales en 2 phrases, et demandez-vous lequel de vos freins fait le plus de bruit en ce moment.",
+        "varianteBis": "note 3 soirées récentes sans envie, et cherche le point commun côté frein.",
+        "varianteBisLabel": "Variante solo"
+      },
+      "aDemain": "demain, tu pars à la découverte de ton accélérateur, et tu vas voir qu'il fonctionne bien mieux que tu ne le crois."
     },
     {
-     "id": "INT.4.S1.E3",
-     "type": "vrai_faux",
-     "affirmation": "Une envie qui ne démarre pas signale le plus souvent un moteur fatigué.",
-     "bonneReponse": false,
-     "feedback": "c'est presque toujours un frein enfoncé, et la différence n'est pas un détail : un moteur fatigué invite à pousser plus fort (épuisant et vexant pour tout le monde), un frein enfoncé invite à chercher ce qui appuie dessus (précis et faisable). Même symptôme, 2 chantiers opposés, et le bon est le second dans la grande majorité des cas."
+      "numero": 2,
+      "titre": "ton accélérateur",
+      "rappels": [
+        {
+          "id": "INT.4.S2.R1",
+          "type": "qcm",
+          "question": "Que permettent de comprendre les 2 pédales indépendantes (session 1) ?",
+          "options": [
+            "Qu'il faut choisir entre l'accélérateur et le frein",
+            "Qu'une envie réelle et un frein enfoncé peuvent exister au même moment",
+            "Que les freins l'emportent toujours sur l'accélérateur",
+            "Que le désir se commande par la volonté"
+          ],
+          "bonneReponse": 1,
+          "feedback": "\"j'avais envie et rien ne venait\" n'est pas un mystère : c'est 2 pédales enfoncées en même temps."
+        },
+        {
+          "id": "INT.4.S2.R2",
+          "type": "qcm",
+          "question": "Une envie qui ne démarre pas (session 1) : on cherche d'abord où ?",
+          "options": [
+            "Côté accélérateur : il faut pousser plus fort",
+            "Nulle part, il faut attendre que ça passe",
+            "Côté freins : le moteur mort est rare, le frein enfoncé est la règle",
+            "Il n'y a rien à chercher, c'est un verdict sur le couple"
+          ],
+          "bonneReponse": 2,
+          "feedback": "chercher là d'abord évite de pousser un moteur qui n'a rien."
+        }
+      ],
+      "fiche": {
+        "titre": "il marche, il manque juste de place",
+        "resume": "Ton **accélérateur**, c'est tout ce qui dit à ton système \"c'est intéressant, mets-toi en route\" : des entrées sensorielles, mentales, relationnelles (se sentir ⟨désirée|désiré⟩) ou contextuelles. **Ta liste est personnelle** : elle s'observe, elle ne se devine pas. Ton accélérateur **fonctionne probablement très bien** : s'il se tait, c'est qu'il manque de place, pas de puissance. Il est fidèle à ta porte d'entrée du cercle. Cette semaine, tu apprends à le **connaître**.",
+        "contenu": "Ton **accélérateur**, c'est tout ce qui dit à ton système \"c'est intéressant, mets-toi en route\". Des entrées **sensorielles** (la peau après la douche, une voix, une odeur), **mentales** (un souvenir précis, une anticipation), **relationnelles** (se sentir ⟨désirée|désiré⟩, un compliment qui tombe sans prévenir, la complicité qui pétille), **contextuelles** (le \"on a le temps\" d'un matin libre, l'esprit enfin débranché).\n\n3 vérités à son sujet. 1 : **ta liste est personnelle**. Elle ne ressemble ni à celle de «p» ni à celle d'un magazine, et elle ne se devine pas : elle **s'observe** sur le terrain, comme tu as observé ton profil au niveau 2. 2 : ton accélérateur **fonctionne probablement très bien**. S'il se tait, c'est le plus souvent qu'il manque de conditions (la place, le calme, la sécurité), pas de puissance. 3 : il est **fidèle à ta porte d'entrée du cercle**. Ce qui te fait entrer volontiers dans un moment (la détente, le rire, la tendresse, les retrouvailles) nourrit presque toujours la même famille d'accélérateurs. Ta mission cette semaine n'est pas de le pousser : c'est de le **connaître**.\n\nObserver son accélérateur demande un petit changement de méthode : on ne part pas d'un catalogue pour cocher des cases, on part des moments réels où l'envie est venue, et on remonte le fil. Qu'y avait-il juste avant ? Quel état d'esprit, quel lieu, quelle interaction ? 3 ou 4 souvenirs suffisent souvent à faire apparaître un motif, et ce motif vaut tous les questionnaires. Méfie-toi au passage des accélérateurs supposés universels : les scénarios tout faits fonctionnent pour certaines personnes et laissent les autres de marbre, sans que ça veuille dire quoi que ce soit. Le seul expert de ton accélérateur, c'est l'observation de tes propres allumages."
+      },
+      "exercices": [
+        {
+          "id": "INT.4.S2.E1",
+          "type": "qcm",
+          "question": "Samedi, 8h30. Tu te réveilles doucement, la maison est silencieuse, «p» dort encore, et rien n'est prévu avant midi. Une envie pointe, tranquille, sans prévenir. Qu'est-ce qui l'a rendue possible ?",
+          "options": [
+            "Le hasard : ces choses-là ne s'expliquent pas",
+            "Un contexte qui a nourri l'accélérateur : l'esprit libre, le temps devant, aucun frein en vue",
+            "Le fait d'avoir bien dormi, uniquement",
+            "Rien : une envie du matin ne compte pas vraiment"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le sommeil (troisième réponse) fait partie du tableau, mais la vraie signature du moment, c'est l'espace : pas de liste qui tourne, pas d'horloge, pas d'interruption possible. Ton accélérateur parle dès qu'on lui laisse la place, et ce samedi matin vient de te montrer une de ses conditions préférées. Note-la : elle ira sur ta carte."
+        },
+        {
+          "id": "INT.4.S2.E2",
+          "type": "qcm",
+          "question": "Pourquoi ta liste d'accélérateurs ne peut-elle pas se deviner ?",
+          "options": [
+            "Parce qu'elle change toutes les semaines",
+            "Parce qu'elle est personnelle : elle se découvre en observant tes propres allumages, pas en consultant un catalogue",
+            "Parce qu'elle est trop compliquée pour être connue",
+            "Elle peut se deviner : les accélérateurs sont les mêmes pour tout le monde"
+          ],
+          "bonneReponse": 1,
+          "feedback": "les catalogues et les scénarios tout faits décrivent l'accélérateur moyen d'une personne qui n'existe pas. Le tien se lit dans tes moments réels : 3 ou 4 souvenirs d'allumage, un fil remonté, un motif qui apparaît. C'est plus artisanal qu'un questionnaire, et bien plus fiable."
+        },
+        {
+          "id": "INT.4.S2.E3",
+          "type": "association",
+          "consigne": "Associe chaque accélérateur à sa famille.",
+          "gauche": [
+            "La peau encore tiède après la douche du soir.",
+            "Un souvenir précis qui remonte sans prévenir dans la journée.",
+            "Un compliment de «p» qui tombe à un moment où tu ne t'y attendais pas.",
+            "Un matin sans montre, avec la sensation que le temps vous appartient à tous les 2."
+          ],
+          "droite": ["Mental", "Sensoriel", "Contextuel", "Relationnel"],
+          "paires": [[0, 1], [1, 0], [2, 3], [3, 2]],
+          "feedback": "4 familles, et probablement une dominante chez toi : sensorielle, mentale, relationnelle ou contextuelle. Repérer ta famille dominante affine ta carte : on ne nourrit pas un accélérateur relationnel avec des bougies, ni un accélérateur contextuel avec des compliments. La bonne famille d'abord, le bon geste ensuite."
+        },
+        {
+          "id": "INT.4.S2.E4",
+          "type": "vrai_faux",
+          "affirmation": "Si ton accélérateur était vraiment bon, il fonctionnerait dans n'importe quelles conditions.",
+          "bonneReponse": false,
+          "feedback": "aucun accélérateur ne fonctionne frein enfoncé, et ce n'est pas une question de qualité : c'est la mécanique du système. Juger son accélérateur sur ses performances des mauvais soirs, c'est juger un moteur avec le frein à main serré. La suite du niveau s'occupe justement du frein à main."
+        },
+        {
+          "id": "INT.4.S2.E5",
+          "type": "remise_en_ordre",
+          "consigne": "Remets dans l'ordre la méthode d'observation de ton accélérateur.",
+          "items": [
+            "Comparer avec 2 ou 3 autres souvenirs d'allumage.",
+            "Repérer un moment réel où l'envie est venue.",
+            "Formuler l'hypothèse : \"mon accélérateur aime...\".",
+            "La tester à la prochaine occasion, sans forcer.",
+            "Noter le contexte : le lieu, l'état d'esprit, ce qui venait de se passer."
+          ],
+          "ordreCorrect": [1, 4, 0, 2, 3],
+          "feedback": "remarque le dernier maillon : tester sans forcer. On vérifie une hypothèse en créant les conditions et en regardant ce qui vient, jamais en exigeant un résultat. L'accélérateur observé sous pression se tait, comme tout le reste du système. La méthode est la même qu'au niveau 2 : observer son fonctionnement, pas le juger."
+        }
+      ],
+      "memo": {
+        "id": "INT.4.F2",
+        "texte": "Ton accélérateur est personnel et il s'observe : remonte le fil de tes vrais allumages (sensoriel, mental, relationnel, contextuel). Il fonctionne bien, il manque juste souvent de place."
+      },
+      "action": {
+        "declencheur": "ce soir, au calme, 5 minutes pour toi.",
+        "action": "remonte le fil de 3 allumages réels (récents ou non) : qu'y avait-il juste avant ? Cherche le motif, et formule ton hypothèse : \"mon accélérateur aime...\".",
+        "variante": "proposez-vous le jeu à 2, chacun son fil, et partagez seulement ce que vous avez envie de partager.",
+        "varianteBis": "identifie ta famille dominante (sensorielle, mentale, relationnelle, contextuelle) et note un exemple précis de chaque allumage.",
+        "varianteBisLabel": "Variante solo"
+      },
+      "aDemain": "demain, la pièce maîtresse : tes freins, pourquoi ils ne sont pas tes ennemis, et comment on les desserre sans jamais se forcer."
     },
     {
-     "id": "INT.4.S1.E4",
-     "type": "tri",
-     "consigne": "Première lecture avec tes nouvelles lunettes. Trie ces 6 situations : frein enfoncé, ou accélérateur peu nourri ?",
-     "categories": [
-      "Frein enfoncé",
-      "Accélérateur peu nourri"
-     ],
-     "items": [
-      {
-       "texte": "L'envie était là, le message du travail à 22h l'a coupée net.",
-       "categorie": 0
+      "numero": 3,
+      "titre": "tes freins",
+      "rappels": [
+        {
+          "id": "INT.4.S3.R1",
+          "type": "qcm",
+          "question": "Ta liste d'accélérateurs (session 2), on la trouve comment ?",
+          "options": [
+            "En observant ses propres allumages réels : le fil remonté, le motif ; jamais en devinant ni en copiant un catalogue",
+            "En consultant un questionnaire générique fiable",
+            "En la déduisant de celle de «p»",
+            "Elle est la même pour tout le monde, inutile de la chercher"
+          ],
+          "bonneReponse": 0,
+          "feedback": "elle est personnelle : 3 ou 4 souvenirs d'allumage, un fil remonté, un motif qui apparaît."
+        },
+        {
+          "id": "INT.4.S3.R2",
+          "type": "qcm",
+          "question": "Face à une envie qui ne démarre pas (session 1), quelle est la stratégie de la dimension ?",
+          "options": [
+            "Stimuler d'abord avec des idées neuves, chercher les freins ensuite",
+            "Chercher le frein d'abord, le desserrer, et seulement ensuite penser à stimuler",
+            "Pousser l'accélérateur à fond jusqu'à ce que ça marche",
+            "Ne rien faire et attendre que ça revienne"
+          ],
+          "bonneReponse": 1,
+          "feedback": "pousser l'accélérateur avec le frein serré ne produit que du bruit et de l'usure."
+        }
+      ],
+      "fiche": {
+        "titre": "un système de sécurité, pas un sabotage",
+        "resume": "Tes **freins**, c'est tout ce qui dit à ton système \"pas maintenant, pas sûr, pas comme ça\". Ce ne sont pas des défauts : c'est **un système de sécurité**, qu'on écoute puis qu'on **desserre**, jamais en force. 2 familles : les **freins du moment** (fatigue, froid, interruptions) et les **freins de fond** (image de soi, pression, tension avec «p»). Trouver ton **frein numéro 1**, c'est savoir où agir en premier.",
+        "contenu": "Tes **freins**, c'est tout ce qui dit à ton système \"pas maintenant, pas sûr, pas comme ça\". Première vérité, la plus importante : **ce ne sont pas des défauts, c'est un système de sécurité**. Un frein s'enfonce parce qu'il protège quelque chose : ton repos, ta tranquillité, ton image, ta connexion à «p». On ne l'arrache pas, on ne passe pas en force (la loi de la porte et la sortie du cercle restent absolues) : on **l'écoute, puis on le desserre** par un geste concret.\n\nDeuxième vérité : les freins ont **2 familles**. Les **freins du moment** : la fatigue, la liste qui tourne dans la tête, le froid, la peur d'être ⟨interrompue|interrompu⟩, l'inconfort, le téléphone qui traîne à côté. Les **freins de fond** : le regard sur ton propre corps, la pression de réussir le moment, une tension non réglée avec «p», la peur du jugement. Les premiers se desserrent par des gestes simples (un verrou, un mode avion, une sieste). Les seconds demandent plus de douceur, et parfois plus de temps. Troisième vérité, la plus libératrice : **la plupart des gens ont un frein numéro 1** qui pèse plus que tous les autres. Le trouver, c'est savoir où agir en premier.\n\n2 précisions protègent ce chantier. La première : certains freins sont **physiologiques**. Un traitement, une contraception, une douleur, une santé mentale fragile en ce moment, une fatigue qui ne lâche jamais. Ceux-là ne se desserrent pas avec un verrou : ils se parlent avec un médecin ou un professionnel, tôt, simplement, sans drame. C'est un geste de soin, pas un aveu. La deuxième : la tension non réglée avec «p» fait partie des freins de fond les plus fréquents et les plus logiques (le système refuse de s'ouvrir là où quelque chose reste en travers), et sa boîte à outils vit ailleurs : la dimension Gestion des conflits pour la réparation, et le niveau 5 de cette dimension pour le terrain de sécurité qui détend les corps. Ici, on se contente de le nommer sur la carte : savoir qu'un frein s'appelle \"l'histoire de dimanche pas réglée\", c'est déjà la moitié du chemin."
       },
-      {
-       "texte": "Vos soirées se ressemblent, écrans côte à côte, et rien ne te tente ni ne t'effleure.",
-       "categorie": 1
+      "exercices": [
+        {
+          "id": "INT.4.S3.E1",
+          "type": "vrai_faux",
+          "affirmation": "Tes freins sont des défauts qu'il faut éliminer.",
+          "bonneReponse": false,
+          "feedback": "ce sont des protections qui font leur travail, parfois avec trop de zèle, jamais par sabotage. La nuance change tout : on ne fait pas la guerre à son système de sécurité, on lui montre que la situation est sûre, et il relâche. C'est exactement ça, desserrer."
+        },
+        {
+          "id": "INT.4.S3.E2",
+          "type": "tri",
+          "consigne": "Trie ces 6 freins : frein du moment, ou frein de fond ?",
+          "categories": ["Frein du moment", "Frein de fond"],
+          "items": [
+            { "texte": "La liste des choses à faire qui tourne en boucle au coucher.", "categorie": 0 },
+            { "texte": "Le regard sévère que tu poses sur ton propre corps ces derniers mois.", "categorie": 1 },
+            { "texte": "La chambre glaciale depuis que le radiateur a lâché.", "categorie": 0 },
+            { "texte": "La pression de réussir le moment, comme un examen à ne pas rater.", "categorie": 1 },
+            { "texte": "La peur d'être ⟨interrompue|interrompu⟩ à tout instant ce soir.", "categorie": 0 },
+            { "texte": "L'histoire de dimanche avec «p», toujours pas réglée.", "categorie": 1 }
+          ],
+          "feedback": "la distinction commande le geste : les freins du moment se desserrent souvent en une action (un verrou, une couverture, un téléphone en mode nuit). Les freins de fond demandent de la douceur et parfois d'autres outils (le 6e a les siens dans Gestion des conflits, le 2e et le 4e trouveront du renfort au niveau 5). Savoir dans quelle famille tu joues évite de traiter un frein de fond à coups de verrou."
+        },
+        {
+          "id": "INT.4.S3.E3",
+          "type": "qcm",
+          "question": "22h14. La soirée est douce, vous êtes bien, quelque chose flotte dans l'air. Ton téléphone s'allume : un message du travail, 3 lignes que tu lis malgré toi. L'envie retombe d'un coup. Que vient-il de se passer ?",
+          "options": [
+            "Ton désir est décidément trop fragile",
+            "Un frein du moment vient de s'enfoncer : la liste mentale s'est rallumée, et le système a fait son travail de protection",
+            "«p» a raté quelque chose",
+            "C'est la preuve qu'il ne fallait rien espérer ce soir"
+          ],
+          "bonneReponse": 1,
+          "feedback": "ton accélérateur n'a rien fait de mal, «p» non plus, et ton désir n'est pas fragile : un intrus a appuyé sur le frein, et le système a répondu exactement comme prévu. La bonne nouvelle : un frein identifié aussi précisément se desserre par un geste tout simple, et tu le connais déjà (le mode nuit a été inventé pour ça)."
+        },
+        {
+          "id": "INT.4.S3.E4",
+          "type": "qcm",
+          "question": "Que fait-on d'un frein, dans la stratégie de ce niveau ?",
+          "options": [
+            "On l'ignore et on pousse plus fort sur l'accélérateur",
+            "On se force à passer outre, pour ne pas le laisser gagner",
+            "On l'écoute (il protège quelque chose), puis on le desserre par un geste concret",
+            "On attend qu'il disparaisse tout seul"
+          ],
+          "bonneReponse": 2,
+          "feedback": "la deuxième réponse mérite un mot : se forcer contre un frein va contre la loi de la porte et la sortie du cercle, et ça apprend au système que ses protections ne sont pas respectées, ce qui les rend encore plus nerveuses. Écouter puis desserrer fait l'inverse : le système apprend que la situation est sûre, et il relâche de lui-même. C'est plus lent sur un soir, et plus rapide sur une vie."
+        },
+        {
+          "id": "INT.4.S3.E5",
+          "type": "auto_positionnement",
+          "question": "Ton frein numéro 1, celui qui pèse le plus en ce moment ?",
+          "options": [
+            "La charge et la liste qui tourne",
+            "La fatigue",
+            "La peur d'être ⟨interrompue|interrompu⟩",
+            "Le regard sur ton propre corps",
+            "La pression de réussir le moment",
+            "Une tension non réglée avec «p»"
+          ],
+          "autre": {
+            "label": "Un autre frein, que tu nommes"
+          },
+          "feedbackCommun": "le nommer, c'est déjà la moitié du chemin : un frein anonyme pèse partout, un frein nommé pèse à un endroit précis, et un endroit précis, ça se travaille. Ta réponse est stockée : la session 5 construira ton premier geste de desserrage exactement là-dessus.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "INT.4.F3",
+        "texte": "Tes freins sont un système de sécurité, pas un sabotage : on les écoute, puis on les desserre par un geste concret. 2 familles : ceux du moment (gestes simples) et ceux de fond (douceur et temps)."
       },
-      {
-       "texte": "Impossible de débrancher la liste des choses à faire, même au calme.",
-       "categorie": 0
+      "action": {
+        "declencheur": "ce soir, au moment où tu poses ta journée.",
+        "action": "passe en revue tes freins de la semaine et entoure mentalement ton numéro 1. Demande-toi ce qu'il protège, sans encore le corriger.",
+        "variante": "partagez chacun votre frein numéro 1, sans commentaire ni solution : juste le nommer à voix haute, et remercier l'autre de l'avoir dit.",
+        "varianteBis": "écris ton frein numéro 1 et, en dessous, ce qu'il protège. Garde la feuille pour la session 5.",
+        "varianteBisLabel": "Variante solo"
       },
-      {
-       "texte": "À l'hôtel, loin de tout, ça fonctionne toujours.",
-       "categorie": 1
+      "aDemain": "demain, tu découvres pourquoi le même geste peut allumer le samedi et freiner le mardi, et pourquoi la carte de «p» ne ressemble pas à la tienne."
+    },
+    {
+      "numero": 4,
+      "titre": "le contexte est roi",
+      "rappels": [
+        {
+          "id": "INT.4.S4.R1",
+          "type": "qcm",
+          "question": "Les 2 familles de freins (session 3), et ce que la distinction change ?",
+          "options": [
+            "Les vrais et les faux freins ; la distinction ne change rien au geste",
+            "Les freins du moment (gestes simples) et les freins de fond (douceur et parfois d'autres outils) : la famille commande le geste",
+            "Les physiques et les imaginaires ; seuls les physiques comptent",
+            "Les tiens et ceux de «p» ; on traite d'abord les tiens"
+          ],
+          "bonneReponse": 1,
+          "feedback": "la famille commande le geste : un verrou desserre un frein du moment, pas un frein de fond."
+        },
+        {
+          "id": "INT.4.S4.R2",
+          "type": "qcm",
+          "question": "Ton accélérateur se tait souvent (session 2). Par manque de quoi ?",
+          "options": [
+            "De puissance : il faudrait le muscler",
+            "De conditions, pas de puissance : il lui faut de la place, du calme, de la sécurité",
+            "D'envie sincère de ta part",
+            "De nouveauté : il s'ennuie"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le juger sur les mauvais soirs, c'est juger un moteur avec le frein à main serré."
+        }
+      ],
+      "fiche": {
+        "titre": "le même geste, 2 pédales",
+        "resume": "**Le contexte décide de la pédale.** Le même geste peut nourrir l'accélérateur un samedi et enfoncer un frein un mardi. Ce n'est pas de l'inconstance : c'est le contexte qui a changé (stress, lieu, fatigue, état de la relation). L'hôtel où \"ça marche toujours\" ne fait que desserrer les freins. La **carte de «p»** ne ressemble pas à la tienne : elle se demande avec la **question de version**, jamais par déduction.",
+        "contenu": "Voici la clé qui assemble tout : **le contexte décide de la pédale**. Le même geste, exactement le même, peut nourrir l'accélérateur un jour et enfoncer un frein le lendemain. Le baiser dans le cou : un frisson un samedi tranquille, un agacement un mardi en plein mail urgent. La même proposition : un élan un soir léger, un poids un soir de charge. **Ce n'est pas de l'inconstance**, ni chez toi ni chez «p» : c'est le contexte qui a changé de camp. Le contexte, au sens de ce niveau, c'est tout ce qui entoure le geste : le **niveau de stress**, le **lieu** et ses interruptions possibles, la **fatigue**, l'**état de la relation** cette semaine, la météo intérieure de chacun.\n\nD'où le mystère de l'hôtel, enfin résolu : si \"ça marche toujours\" là-bas, c'est que le contexte y desserre les freins en série (pas de liste sous les yeux, pas d'interruption possible, personne à côté), pas que la chambre a des pouvoirs. Et d'où la deuxième clé du jour : **la carte de «p» ne ressemble pas à la tienne**. Ses accélérateurs, ses freins, ses contextes sont à découvrir comme les tiens : par l'observation douce et la **question de version**, jamais par déduction depuis ta propre carte, jamais par verdict.\n\nLe contexte explique enfin un malentendu qui empoisonne des couples entiers : \"avec toi, ça ne marche plus, donc c'est toi le problème\" (ou sa version intérieure : \"c'est moi le problème\"). La plupart du temps, personne n'est le problème : le contexte du quotidien appuie sur des freins que le contexte des débuts, ou celui des vacances, laissait tranquilles. La conclusion pratique est encourageante : on ne peut pas toujours changer les gestes, on peut presque toujours travailler le contexte. Un point d'équité pour finir : ce travail se fait à 2. S'il repose sur une seule personne, il devient lui-même un frein, et le niveau 5 en fera un chantier central."
       },
-      {
-       "texte": "La chambre est glaciale depuis que le radiateur a lâché, et ton corps refuse de sortir du pyjama.",
-       "categorie": 0
+      "exercices": [
+        {
+          "id": "INT.4.S4.E1",
+          "type": "remise_en_ordre",
+          "consigne": "Le mystère de l'hôtel, pas à pas. Remets dans l'ordre ce qui s'y passe vraiment.",
+          "items": [
+            "L'esprit se libère : rien à surveiller, rien à anticiper.",
+            "Aucune liste sous les yeux, aucune tâche qui appelle depuis le couloir.",
+            "L'accélérateur, enfin seul en piste, fait ce qu'il a toujours su faire.",
+            "Les freins se relâchent un à un, sans effort.",
+            "Aucune interruption possible : la porte est fermée, le monde attendra."
+          ],
+          "ordreCorrect": [1, 4, 0, 3, 2],
+          "feedback": "relis la chaîne : l'hôtel ne stimule rien, il enlève. C'est la démonstration grandeur nature de la stratégie du niveau : quand les freins se desserrent, l'accélérateur n'a besoin de personne. La bonne nouvelle : une partie de cette chaîne se recrée à la maison, un frein à la fois."
+        },
+        {
+          "id": "INT.4.S4.E2",
+          "type": "qcm",
+          "question": "19h40. «p» rentre avec une journée lourde et décharge tout en vrac : la réunion, le mail, le collègue. Tu sens la soirée se tendre, et le frein \"tension dans l'air\" s'enfoncer doucement pour vous 2. Quel réflexe desserre le mieux la soirée ?",
+          "options": [
+            "Enchaîner directement sur ta propre journée, pour équilibrer",
+            "Proposer des solutions à chaque problème, une par une",
+            "Demander : \"tu veux des solutions, ou juste une oreille ?\" et offrir exactement ce qui est demandé",
+            "T'éclipser le temps que ça passe"
+          ],
+          "bonneReponse": 2,
+          "feedback": "si tu as suivi la dimension Communication et écoute, tu reconnais l'outil. Sinon, l'essentiel tient en une phrase : cette question évite de réparer quand l'autre cherche une oreille, et d'écouter sans agir quand l'autre attend de l'aide. Ici, elle gagne un deuxième pouvoir : une journée bien accueillie détend la soirée entière, et une soirée détendue est un contexte où plus aucun frein ne se serre pour rien. Bien écouter, c'est du desserrage qui ne dit pas son nom."
+        },
+        {
+          "id": "INT.4.S4.E3",
+          "type": "qcm_multi",
+          "question": "Coche tout ce qui fait partie du \"contexte\" au sens de ce niveau.",
+          "options": [
+            "Le niveau de stress du jour",
+            "Le lieu, et ses interruptions possibles",
+            "La fatigue de chacun",
+            "L'état de la relation cette semaine",
+            "La force de l'amour entre vous"
+          ],
+          "bonnesReponses": [0, 1, 2, 3],
+          "feedback": "la dernière est l'intruse, et pas par hasard : le niveau 3 t'a montré que l'amour et le désir sont 2 systèmes. Un contexte défavorable serre les freins des couples les plus amoureux du monde. C'est même ce qui rend le malentendu si cruel, et le chantier si plein d'espoir. On ne répare pas l'amour (il va bien) : on travaille le contexte."
+        },
+        {
+          "id": "INT.4.S4.E4",
+          "type": "association",
+          "consigne": "Le desserrage se joue aussi à 2. Associe chaque geste de «p» au frein qu'il desserre probablement chez toi.",
+          "gauche": [
+            "«p» prend en charge le dîner du jeudi pour te libérer une heure.",
+            "«p» glisse : \"va te coucher tôt ce soir, je gère le reste.\"",
+            "«p» pose enfin un verrou sur la porte de la chambre.",
+            "«p» revient vers toi : \"pour l'histoire de dimanche, j'aimerais qu'on la règle, on est bien ?\""
+          ],
+          "droite": [
+            "La fatigue",
+            "La peur d'être ⟨interrompue|interrompu⟩",
+            "La tension non réglée",
+            "La charge et la liste qui tourne"
+          ],
+          "paires": [[0, 3], [1, 0], [2, 1], [3, 2]],
+          "feedback": "remarque ce que ces 4 gestes ont en commun : aucun n'est sensuel, et tous travaillent pour le désir. C'est le visage concret du \"contexte à 2\" : chacun peut desserrer des freins chez l'autre, souvent mieux que l'autre ne le peut seul. Et l'inverse est vrai aussi : ta liste d'idées pour «p» commence ici."
+        },
+        {
+          "id": "INT.4.S4.E5",
+          "type": "qcm",
+          "question": "Comment connaître la carte d'accélérateurs et de freins de «p» ?",
+          "options": [
+            "En la déduisant de la tienne : vous vivez ensemble, elle doit ressembler",
+            "En observant avec douceur, et en demandant avec la question de version : \"et en ce moment, qu'est-ce qui te met en route, qu'est-ce qui te freine ?\"",
+            "En consultant un test générique en ligne",
+            "En te fiant aux clichés : ils existent pour une raison"
+          ],
+          "bonneReponse": 1,
+          "feedback": "déduire la carte de «p» de la tienne est le piège le plus tentant (première réponse) : vous partagez un toit, pas un système nerveux. Quant aux clichés (dernière réponse), le niveau 2 les a déjà renvoyés : les cartes varient plus à l'intérieur de chaque genre qu'entre les genres. Reste la méthode qui marche partout dans ce programme : l'hypothèse douce, la question de version, l'accueil sans corriger."
+        }
+      ],
+      "memo": {
+        "id": "INT.4.F4",
+        "texte": "Le contexte décide de la pédale : le même geste allume un samedi et freine un mardi. On ne peut pas toujours changer les gestes, on peut presque toujours travailler le contexte, et ça se fait à 2."
       },
-      {
-       "texte": "Aucun moment de complicité cette semaine : rien qui donne au système une raison de s'allumer.",
-       "categorie": 1
+      "action": {
+        "declencheur": "le prochain moment calme à 2 (un trajet, une marche, la fin d'un repas).",
+        "action": "pose à «p» la question de version des pédales : \"et en ce moment, qu'est-ce qui te met en route, et qu'est-ce qui te freine ?\" Accueille sans corriger, sans plaider, sans le prendre pour toi.",
+        "variante": "répondez chacun, et repartez avec un geste de desserrage à offrir à l'autre cette semaine.",
+        "varianteBis": "écris ton hypothèse sur le frein numéro 1 de «p», date-la, et note-la comme une hypothèse à vérifier.",
+        "varianteBisLabel": "Variante solo"
+      },
+      "aDemain": "demain, tu assembles ta carte et tu choisis le premier geste, celui qui n'aura probablement rien de sensuel."
+    },
+    {
+      "numero": 5,
+      "titre": "ta carte",
+      "rappels": [
+        {
+          "id": "INT.4.S5.R1",
+          "type": "qcm",
+          "question": "Qui décide de la pédale sur laquelle un geste appuie (session 4) ?",
+          "options": [
+            "Le geste lui-même : il appuie toujours au même endroit",
+            "L'humeur de «p», uniquement",
+            "Le contexte : le stress, le lieu et ses interruptions, la fatigue, l'état de la relation",
+            "Le hasard : ça ne s'explique pas"
+          ],
+          "bonneReponse": 2,
+          "feedback": "le même geste allume un samedi et freine un mardi, sans que personne soit inconstant."
+        },
+        {
+          "id": "INT.4.S5.R2",
+          "type": "qcm",
+          "question": "D'où sort ta liste d'accélérateurs (session 2) ?",
+          "options": [
+            "De l'observation de tes allumages réels, le fil remonté jusqu'au motif : elle est personnelle, elle ne se devine ni ne se copie",
+            "D'un catalogue universel valable pour tout le monde",
+            "De ce que «p» aime, par ressemblance",
+            "De tes intentions, pas de tes observations"
+          ],
+          "bonneReponse": 0,
+          "feedback": "elle est personnelle : elle ne se devine pas et ne se copie pas."
+        }
+      ],
+      "fiche": {
+        "titre": "desserrer d'abord, stimuler ensuite",
+        "resume": "Ta **carte** tient sur une petite feuille : tes 3 accélérateurs les plus fiables, tes freins repérés, ton **frein numéro 1**, et **un seul geste de desserrage** pour cette semaine. La stratégie de la dimension tient en 4 mots : **desserrer d'abord, stimuler ensuite**. La meilleure chose à faire pour ton désir cette semaine **n'a probablement rien de sensuel** : une sieste, un verrou, le mode nuit. Et desserrer n'est jamais se forcer.",
+        "contenu": "Ta **carte** tient sur une petite feuille, et elle est précieuse. Dessus : **tes 3 accélérateurs** les plus fiables (avec leur famille : sensoriel, mental, relationnel, contextuel), **tes freins** repérés (ceux du moment, ceux de fond), ton **frein numéro 1**, et **un geste de desserrage** choisi pour cette semaine. Un seul. La stratégie officielle de la dimension s'écrit en 4 mots : **desserrer d'abord, stimuler ensuite**.\n\nElle a une conséquence qui pique : **la meilleure chose à faire pour ton désir cette semaine n'a probablement rien de sensuel**. Une sieste. Un verrou. Le mode nuit à 21h30. Une tâche déléguée ou rendue. L'histoire de dimanche enfin réglée. Ces gestes-là ne ressemblent à rien sur le papier, et ils libèrent plus de place que n'importe quelle grande soirée, parce qu'un accélérateur qui a de la place n'a presque besoin de rien. Dernier rappel de sécurité, le même qu'à chaque étage : desserrer n'est jamais se forcer. La sortie du cercle reste ouverte, la porte reste une porte, et ta carte est un outil de liberté, pas un plan de production.\n\nGarde ta carte vivante plutôt que parfaite. Elle décrit ta saison, comme la photo du désir du niveau 2 : la charge bouge, les freins changent de place, un accélérateur s'endort et un autre se réveille, et la question de version vaut aussi face à toi-même. Si, en la dressant, tu découvres que les freins ne sont pas quelques points sur la carte mais le paysage entier, depuis longtemps, ne t'alarme pas et ne force rien : le niveau 9 est entièrement consacré aux traversées longues, en douceur, et un professionnel peut être un allié précieux dès maintenant si le poids est lourd. Pour tout le monde, la suite immédiate est plus douce : le niveau 5 s'occupe du terrain, cette sécurité qui détend les corps et qui transforme le desserrage en travail à 2.\n\nPromesse pour le niveau 5 : le niveau 5 t'apprend à préparer le terrain où le désir aime pousser : la sécurité émotionnelle qui détend les corps, les conditions concrètes qui changent tout, et la manière d'en faire une œuvre à 2 plutôt qu'une charge de plus."
+      },
+      "exercices": [
+        {
+          "id": "INT.4.S5.E1",
+          "type": "association",
+          "consigne": "Associe chaque situation de la semaine au bon réflexe de la carte.",
+          "gauche": [
+            "L'envie en berne depuis une dizaine de jours.",
+            "Une soirée entièrement libre samedi, aucun frein en vue.",
+            "Le message du travail qui s'invite chaque soir vers 22h.",
+            "L'envie de «p» en berne, et toi qui te poses des questions."
+          ],
+          "droite": [
+            "Un geste de desserrage précis : le mode nuit à heure fixe, décidé une fois pour toutes",
+            "Chercher le frein d'abord : lequel est enfoncé en ce moment ?",
+            "La question de version, jamais la déduction ni le verdict",
+            "Nourrir l'accélérateur : c'est exactement le soir pour ta famille dominante"
+          ],
+          "paires": [[0, 1], [1, 3], [2, 0], [3, 2]],
+          "feedback": "voilà ta carte en fonctionnement : le réflexe change selon la situation, mais l'ordre ne change jamais. Frein d'abord, accélérateur ensuite, et la carte de «p» se demande au lieu de se deviner. Si ces 4 réflexes te sont venus naturellement, le niveau est déjà en place."
+        },
+        {
+          "id": "INT.4.S5.E2",
+          "type": "tri",
+          "consigne": "Trie ces 6 gestes de la semaine : desserrage de frein, ou stimulation d'accélérateur ?",
+          "categories": ["Desserrage de frein", "Stimulation d'accélérateur"],
+          "items": [
+            { "texte": "La sieste du samedi, assumée et sans culpabilité.", "categorie": 0 },
+            { "texte": "Prendre ta douche avant la soirée plutôt qu'après, pour la peau tiède au bon moment.", "categorie": 1 },
+            { "texte": "Le verrou posé sur la porte de la chambre.", "categorie": 0 },
+            { "texte": "Le compliment précis glissé à «p» au moment où personne ne s'y attend.", "categorie": 1 },
+            { "texte": "Le téléphone en mode nuit à 21h30, décidé une fois pour toutes.", "categorie": 0 },
+            { "texte": "Aménager un vrai \"on a le temps\" : un matin sans montre ce week-end.", "categorie": 1 }
+          ],
+          "feedback": "les 2 colonnes sont légitimes, et l'ordre reste la règle : les gestes 1, 3 et 5 créent la place, les gestes 2, 4 et 6 la remplissent. Inverser l'ordre, c'est beaucoup d'efforts pour peu de résultat."
+        },
+        {
+          "id": "INT.4.S5.E3",
+          "type": "vrai_faux",
+          "affirmation": "La meilleure chose à faire pour ton désir cette semaine est forcément quelque chose de sensuel.",
+          "bonneReponse": false,
+          "feedback": "c'est probablement une sieste, un verrou, un mode nuit ou une conversation qui règle l'histoire de dimanche. Le désir ne se commande pas de front : il revient quand la place est faite, et la place se fait avec des gestes qui n'ont l'air de rien. C'est la signature de ce niveau : chercher l'efficace, pas le spectaculaire."
+        },
+        {
+          "id": "INT.4.S5.E4",
+          "type": "remise_en_ordre",
+          "consigne": "Remets dans l'ordre le protocole de ta carte pour la semaine.",
+          "items": [
+            "Observer l'effet sur ton système, en information, jamais en verdict.",
+            "Identifier ton frein numéro 1 (c'est fait : session 3).",
+            "Seulement ensuite, ajouter un geste côté accélérateur si tu en as envie.",
+            "Le poser cette semaine, sans en attendre un résultat immédiat.",
+            "Choisir un seul geste de desserrage, concret et faisable."
+          ],
+          "ordreCorrect": [1, 4, 3, 0, 2],
+          "feedback": "note les 2 maillons anti-pression : on pose le geste sans exiger de retour, et on observe en information. Un desserrage réussi ne se mesure pas à une envie sur commande : il se mesure à de la place gagnée. Le reste vient quand il vient."
+        },
+        {
+          "id": "INT.4.S5.E5",
+          "type": "auto_positionnement",
+          "rappelStockage": {
+            "exerciceId": "INT.4.S1.E5",
+            "etiquette": "Ton hypothèse de panne type (session 1)",
+            "repli": "Repense à l'hypothèse que tu avais posée en session 1 : des freins serrés, un accélérateur peu nourri, ou les 2 ?"
+          },
+          "question": "Reprends ton hypothèse de la session 1 et donne ton verdict : ta panne type (freins serrés, accélérateur peu nourri, les 2), ton frein numéro 1, et le geste de desserrage que tu choisis pour cette semaine. C'est ta carte officielle.",
+          "options": [
+            "Plutôt des freins serrés",
+            "Plutôt un accélérateur peu nourri",
+            "Les 2 à la fois"
+          ],
+          "feedbackCommun": "hypothèse confirmée ou déplacée, tu as gagné dans les 2 cas : tu sais maintenant où agir en premier, et c'est exactement ce que \"pratiquer\" veut dire. Ta carte est stockée : le niveau 5 s'appuiera dessus pour construire le terrain, et le niveau 9 saura la retrouver si un jour une traversée l'exige.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "INT.4.F5",
+        "texte": "Ta carte : 3 accélérateurs, ton frein numéro 1, un geste de desserrage. La stratégie de la dimension : desserrer d'abord, stimuler ensuite, et le meilleur geste de la semaine n'a souvent rien de sensuel."
+      },
+      "action": {
+        "declencheur": "dès demain, au moment le plus simple pour ton geste choisi.",
+        "action": "pose ton geste de desserrage du frein numéro 1, une fois, sans en attendre de retour. Et prédis maintenant son effet d'ici ta prochaine session : plus de disponibilité (la porte du cercle plus facile à pousser), un mieux diffus sans lien visible avec le désir, ou pas d'effet notable. Tu vérifieras ta prédiction au début du niveau 5, et les 3 issues sont des réussites. Plus de disponibilité, c'est le mécanisme freins et désir vu en direct. Un mieux diffus, c'est la signature normale d'un frein qui se desserre en silence : l'effet sur le désir arrive souvent avec du retard. Pas d'effet notable, c'est une information fidèle : certains freins demandent plusieurs gestes ou un autre angle, et le niveau 5 élargit justement la boîte à outils.",
+        "variante": "offre en plus à «p» le geste de desserrage repéré en session 4, sans l'annoncer comme un outil.",
+        "varianteBis": "note le geste, la date, et ce que tu observes 2 jours plus tard, en 1 ligne.",
+        "varianteBisLabel": "Variante solo",
+        "saisie": {
+          "id": "INT.4.S5.PRED",
+          "etiquette": "Ta prédiction pour le niveau 5",
+          "placeholder": "Je pose mon geste de desserrage et je prédis son effet : plus de disponibilité / un mieux diffus / pas d'effet notable"
+        }
       }
-     ],
-     "feedback": "la 4 est la plus rusée : si ça marche toujours à l'hôtel, ce n'est pas que l'hôtel stimule ton accélérateur, c'est qu'il desserre tes freins (pas de liste, pas d'interruption possible), preuve que ton système fonctionne très bien. La session 4 y reviendra. Les 2 et 6 décrivent un système en état de marche qu'on ne nourrit pas : autre chantier."
-    },
-    {
-     "id": "INT.4.S1.E5",
-     "type": "auto_positionnement",
-     "question": "Repense à ta photo du désir du niveau 2 (ton profil de démarrage, ta porte d'entrée du cercle ; si tu ne l'as plus en tête, réponds à l'instinct). Ta panne type, quand l'envie ne vient pas, c'est plutôt ?",
-     "options": [
-      "Des freins serrés",
-      "Un accélérateur peu nourri",
-      "Les 2 à la fois",
-      "Je ne sais pas encore"
-     ],
-     "feedbackCommun": "c'est ton hypothèse d'entrée dans la phase Pratiquer, et toutes les réponses sont de bonnes réponses, y compris la dernière : les 4 sessions qui viennent sont exactement l'instrument de mesure qui te manque. Ta réponse est stockée, tu la retrouveras en session 5 pour rendre ton verdict.",
-     "stocke": true
     }
-   ],
-   "memo": {
-    "id": "INT.4.F1",
-    "texte": "ton désir a 2 pédales indépendantes : un accélérateur et des freins. Une envie qui ne démarre pas, c'est rarement un moteur mort, presque toujours un frein enfoncé."
-   },
-   "action": {
-    "declencheur": "ce soir, en repensant à ta dernière soirée où l'envie n'est pas venue.",
-    "action": "relis-la avec les 2 pédales : qu'est-ce qui appuyait sur le frein ce soir-là ? Nomme-le, sans rien réparer encore.",
-    "variante": "raconte à «p» la métaphore des 2 pédales en 2 phrases, et demandez-vous lequel de vos freins est le plus bruyant en ce moment.",
-    "varianteBis": "note 3 soirées récentes sans envie, et cherche le point commun côté frein.",
-    "varianteBisLabel": "Variante solo"
-   },
-   "aDemain": "demain, tu pars à la découverte de ton accélérateur, et tu vas voir qu'il fonctionne bien mieux que tu ne le crois."
-  },
-  {
-   "numero": 2,
-   "titre": "ton accélérateur",
-   "rappels": [
-    {
-     "id": "INT.4.S2.R1",
-     "type": "qcm",
-     "question": "Que permettent de comprendre les 2 pédales indépendantes (session 1) ?",
-     "options": [
-      "qu'il faut choisir entre l'accélérateur et le frein",
-      "qu'une envie réelle et un frein enfoncé peuvent coexister au même moment",
-      "que les freins l'emportent toujours sur l'accélérateur",
-      "que le désir se commande par la volonté"
-     ],
-     "bonneReponse": 1,
-     "feedback": "\"j'avais envie et rien ne venait\" n'est pas un mystère : c'est 2 pédales enfoncées en même temps."
-    },
-    {
-     "id": "INT.4.S2.R2",
-     "type": "qcm",
-     "question": "Une envie qui ne démarre pas (session 1), on cherche d'abord où ?",
-     "options": [
-      "côté accélérateur : il faut pousser plus fort",
-      "nulle part, il faut attendre que ça passe",
-      "côté freins : le moteur mort est rare, le frein enfoncé est la règle",
-      "il n'y a rien à chercher, c'est un verdict sur le couple"
-     ],
-     "bonneReponse": 2,
-     "feedback": "chercher là d'abord évite de pousser un moteur qui n'a rien."
-    }
-   ],
-   "fiche": {
-    "titre": "il marche, il manque juste de place",
-    "resume": "Ton **accélérateur**, c'est tout ce qui dit à ton système \"c'est intéressant, mets-toi en route\" : des entrées **sensorielles** (la peau après la douche, une voix, une odeur), **mentales** (un souvenir précis, une anticipation), **relationnelles** (se sentir ⟨désirée|désiré⟩, un compliment qui tombe sans prévenir, la complicité qui pétille), **contextuelles** (le \"on a le temps\" d'un matin libre, l'esprit enfin débranché). 3 vérités à son sujet. 1 : **ta liste est personnelle**, elle ne ressemble ni à celle de «p» ni à celle d'un magazine, et elle ne se devine pas : elle **s'observe** sur le terrain, comme tu as observé ton profil au niveau 2. 2 : ton accélérateur **fonctionne probablement très bien** : s'il se tait, c'est le plus souvent qu'il manque de conditions (la place, le calme, la sécurité), pas de puissance. 3 : il est **fidèle à ta porte d'entrée du cercle** : ce qui te fait entrer volontiers dans un moment (la détente, le rire, la tendresse, les retrouvailles) nourrit presque toujours la même famille d'accélérateurs. Ta mission cette semaine n'est pas de le pousser : c'est de le **connaître**.",
-    "contenu": "observer son accélérateur demande un petit renversement de méthode : on ne part pas d'un catalogue pour cocher des cases, on part des moments réels où l'envie est venue, et on remonte le fil : qu'y avait-il juste avant ? Quel état d'esprit, quel lieu, quelle interaction ? 3 ou 4 souvenirs suffisent souvent à faire apparaître un motif, et ce motif vaut tous les questionnaires. Méfie-toi au passage des accélérateurs supposés universels : les scripts tout faits fonctionnent pour certaines personnes et laissent les autres de marbre, sans que ça signifie rien. Le seul expert de ton accélérateur, c'est l'observation de tes propres allumages."
-   },
-   "exercices": [
-    {
-     "id": "INT.4.S2.E1",
-     "type": "qcm",
-     "question": "Samedi, 8h30. Tu émerges doucement, la maison est silencieuse, «p» dort encore, et rien n'est prévu avant midi. Une envie pointe, tranquille, sans prévenir. Qu'est-ce qui l'a rendue possible ?",
-     "options": [
-      "le hasard : ces choses-là ne s'expliquent pas",
-      "un contexte qui a nourri l'accélérateur : l'esprit libre, le temps devant, aucun frein en vue",
-      "le fait d'avoir bien dormi, uniquement",
-      "rien : une envie du matin ne compte pas vraiment"
-     ],
-     "bonneReponse": 1,
-     "feedback": "le sommeil (réponse c) fait partie du tableau, mais la vraie signature du moment, c'est l'espace : pas de liste qui tourne, pas d'horloge, pas d'interruption possible. Ton accélérateur parle dès qu'on lui laisse la place, et ce samedi matin vient de te montrer une de ses conditions préférées. Note-la : elle ira sur ta carte."
-    },
-    {
-     "id": "INT.4.S2.E2",
-     "type": "qcm",
-     "question": "Pourquoi ta liste d'accélérateurs ne peut-elle pas se deviner ?",
-     "options": [
-      "parce qu'elle change toutes les semaines",
-      "parce qu'elle est personnelle : elle se découvre en observant tes propres allumages, pas en consultant un catalogue",
-      "parce qu'elle est trop compliquée pour être connue",
-      "elle peut se deviner : les accélérateurs sont les mêmes pour tout le monde"
-     ],
-     "bonneReponse": 1,
-     "feedback": "les catalogues et les scripts tout faits décrivent l'accélérateur moyen d'une personne qui n'existe pas. Le tien se lit dans tes moments réels : 3 ou 4 souvenirs d'allumage, un fil remonté, un motif qui apparaît. C'est plus artisanal qu'un questionnaire, et infiniment plus fiable."
-    },
-    {
-     "id": "INT.4.S2.E3",
-     "type": "association",
-     "consigne": "Associe chaque accélérateur à sa famille.",
-     "gauche": [
-      "La peau encore tiède après la douche du soir.",
-      "Un souvenir précis qui remonte sans prévenir dans la journée.",
-      "Un compliment de «p» qui tombe à un moment où tu ne t'y attendais pas.",
-      "Un matin sans montre, avec la sensation que le temps appartient à vous 2."
-     ],
-     "droite": [
-      "mental",
-      "sensoriel",
-      "contextuel",
-      "relationnel"
-     ],
-     "paires": [
-      [
-       0,
-       1
-      ],
-      [
-       1,
-       0
-      ],
-      [
-       2,
-       3
-      ],
-      [
-       3,
-       2
-      ]
-     ],
-     "feedback": "4 familles, et probablement une dominante chez toi : sensorielle, mentale, relationnelle ou contextuelle. Repérer ta famille dominante affine ta carte : on ne nourrit pas un accélérateur relationnel avec des bougies, ni un accélérateur contextuel avec des compliments. La bonne famille d'abord, le bon geste ensuite."
-    },
-    {
-     "id": "INT.4.S2.E4",
-     "type": "vrai_faux",
-     "affirmation": "Si ton accélérateur était vraiment bon, il fonctionnerait dans n'importe quelles conditions.",
-     "bonneReponse": false,
-     "feedback": "aucun accélérateur ne fonctionne frein enfoncé, et ce n'est pas une question de qualité : c'est la mécanique du système. Juger son accélérateur sur ses performances des mauvais soirs, c'est juger un moteur le frein à main serré. La suite du niveau s'occupe précisément du frein à main."
-    },
-    {
-     "id": "INT.4.S2.E5",
-     "type": "remise_en_ordre",
-     "consigne": "Remets dans l'ordre la méthode d'observation de ton accélérateur.",
-     "items": [
-      "Comparer avec 2 ou 3 autres souvenirs d'allumage.",
-      "Repérer un moment réel où l'envie est venue.",
-      "Formuler l'hypothèse : \"mon accélérateur aime...\".",
-      "La tester à la prochaine occasion, sans forcer.",
-      "Noter le contexte : le lieu, l'état d'esprit, ce qui venait de se passer."
-     ],
-     "ordreCorrect": [
-      1,
-      4,
-      0,
-      2,
-      3
-     ],
-     "feedback": "remarque le dernier maillon : tester sans forcer. On vérifie une hypothèse en créant les conditions et en regardant ce qui vient, jamais en exigeant un résultat : l'accélérateur observé sous pression se tait, comme tout le reste du système. La méthode est la même qu'au niveau 2 : observer son fonctionnement, pas le juger."
-    }
-   ],
-   "memo": {
-    "id": "INT.4.F2",
-    "texte": "ton accélérateur est personnel et il s'observe : remonte le fil de tes vrais allumages (sensoriel, mental, relationnel, contextuel). Il fonctionne bien, il manque juste souvent de place."
-   },
-   "action": {
-    "declencheur": "ce soir, au calme, 5 minutes pour toi.",
-    "action": "remonte le fil de 3 allumages réels (récents ou non) : qu'y avait-il juste avant ? Cherche le motif, et formule ton hypothèse : \"mon accélérateur aime...\".",
-    "variante": "proposez-vous le jeu à 2, chacun son fil, et partagez seulement ce que vous voulez partager.",
-    "varianteBis": "identifie ta famille dominante (sensorielle, mentale, relationnelle, contextuelle) et note un exemple précis de chaque allumage.",
-    "varianteBisLabel": "Variante solo"
-   },
-   "aDemain": "demain, la pièce maîtresse : tes freins, pourquoi ils ne sont pas tes ennemis, et comment on les desserre sans jamais se forcer."
-  },
-  {
-   "numero": 3,
-   "titre": "tes freins",
-   "rappels": [
-    {
-     "id": "INT.4.S3.R1",
-     "type": "qcm",
-     "question": "Ta liste d'accélérateurs (session 2), on la trouve comment ?",
-     "options": [
-      "en observant ses propres allumages réels : le fil remonté, le motif ; jamais en devinant ni en copiant un catalogue",
-      "en consultant un questionnaire générique fiable",
-      "en la déduisant de celle de «p»",
-      "elle est la même pour tout le monde, inutile de la chercher"
-     ],
-     "bonneReponse": 0,
-     "feedback": "elle est personnelle : 3 ou 4 souvenirs d'allumage, un fil remonté, un motif qui apparaît."
-    },
-    {
-     "id": "INT.4.S3.R2",
-     "type": "qcm",
-     "question": "Face à une envie qui ne démarre pas (session 1), quelle est la stratégie de la dimension ?",
-     "options": [
-      "stimuler d'abord avec des idées neuves, chercher les freins ensuite",
-      "chercher le frein d'abord, le desserrer, et seulement ensuite penser à stimuler",
-      "pousser l'accélérateur à fond jusqu'à ce que ça marche",
-      "ne rien faire et attendre que ça revienne"
-     ],
-     "bonneReponse": 1,
-     "feedback": "pousser l'accélérateur frein serré ne produit que du bruit et de l'usure."
-    }
-   ],
-   "fiche": {
-    "titre": "un système de sécurité, pas un sabotage",
-    "resume": "Tes **freins**, c'est tout ce qui dit à ton système \"pas maintenant, pas sûr, pas comme ça\". Et première vérité, la plus importante : **ce ne sont pas des défauts, c'est un système de sécurité**. Un frein s'enfonce parce qu'il protège quelque chose : ton repos, ta tranquillité, ton image, ta connexion à «p». On ne l'arrache pas, on ne passe pas en force (la loi de la porte et la sortie du cercle restent absolues) : on **l'écoute, puis on le desserre** par un geste concret. Deuxième vérité : les freins ont **2 familles**. Les **freins du moment** : la fatigue, la liste qui tourne dans la tête, le froid, la peur d'être ⟨interrompue|interrompu⟩, l'inconfort, le téléphone qui rôde. Les **freins de fond** : le regard sur ton propre corps, la pression de réussir le moment, une tension non réglée avec «p», la peur du jugement. Les premiers se desserrent par des gestes simples (un verrou, un mode avion, une sieste) ; les seconds demandent plus de douceur et parfois plus de temps. Troisième vérité, la plus libératrice : **la plupart des gens ont un frein numéro 1** qui pèse plus que tous les autres. Le trouver, c'est savoir où agir en premier.",
-    "contenu": "2 précisions protègent ce chantier. La première : certains freins sont **physiologiques**, un traitement, une contraception, une douleur, une santé mentale en travaux, une fatigue qui ne lâche jamais. Ceux-là ne se desserrent pas avec un verrou : ils se parlent avec un médecin ou un professionnel, tôt, simplement, et sans drame ; c'est un geste de soin, pas un aveu. La deuxième : la tension non réglée avec «p» compte parmi les freins de fond les plus fréquents et les plus logiques (le système refuse de s'ouvrir là où quelque chose reste en travers), et sa boîte à outils vit ailleurs : la dimension Gestion des conflits pour la réparation, et le niveau 5 de cette dimension pour le terrain de sécurité qui détend les corps. Ici, on se contente de le nommer sur la carte : savoir qu'un frein s'appelle \"l'histoire de dimanche pas réglée\" est déjà la moitié du chemin."
-   },
-   "exercices": [
-    {
-     "id": "INT.4.S3.E1",
-     "type": "vrai_faux",
-     "affirmation": "Tes freins sont des défauts qu'il faut éliminer.",
-     "bonneReponse": false,
-     "feedback": "ce sont des protections qui font leur travail, parfois avec trop de zèle, jamais par sabotage. La nuance change tout : on ne fait pas la guerre à son système de sécurité, on lui montre que la situation est sûre, et il relâche. C'est exactement ça, desserrer."
-    },
-    {
-     "id": "INT.4.S3.E2",
-     "type": "tri",
-     "consigne": "Trie ces 6 freins : frein du moment, ou frein de fond ?",
-     "categories": [
-      "Frein du moment",
-      "Frein de fond"
-     ],
-     "items": [
-      {
-       "texte": "La liste des choses à faire qui tourne en boucle au coucher.",
-       "categorie": 0
-      },
-      {
-       "texte": "Le regard sévère que tu poses sur ton propre corps ces derniers mois.",
-       "categorie": 1
-      },
-      {
-       "texte": "La chambre glaciale depuis que le radiateur a lâché.",
-       "categorie": 0
-      },
-      {
-       "texte": "La pression de réussir le moment, comme un examen à ne pas rater.",
-       "categorie": 1
-      },
-      {
-       "texte": "La peur d'être ⟨interrompue|interrompu⟩ à tout instant ce soir.",
-       "categorie": 0
-      },
-      {
-       "texte": "L'histoire de dimanche avec «p», toujours pas réglée.",
-       "categorie": 1
-      }
-     ],
-     "feedback": "la distinction commande le geste : les freins du moment se desserrent souvent en une action (un verrou, une couverture, un téléphone en mode nuit), les freins de fond demandent de la douceur et parfois d'autres outils (le 6 a les siens dans Gestion des conflits, le 2 et le 4 trouveront du renfort au niveau 5). Savoir dans quelle famille tu joues évite de traiter un frein de fond à coups de verrou."
-    },
-    {
-     "id": "INT.4.S3.E3",
-     "type": "qcm",
-     "question": "22h14. La soirée est douce, vous êtes bien, quelque chose flotte dans l'air. Ton téléphone s'allume : un message du travail, 3 lignes que tu lis malgré toi. L'envie retombe d'un coup. Que vient-il de se passer ?",
-     "options": [
-      "ton désir est décidément trop fragile",
-      "un frein du moment vient de s'enfoncer : la liste mentale s'est rallumée, et le système a fait son travail de protection",
-      "«p» a raté quelque chose",
-      "c'est la preuve qu'il ne fallait rien espérer ce soir"
-     ],
-     "bonneReponse": 1,
-     "feedback": "ton accélérateur n'a rien fait de mal, «p» non plus, et ton désir n'est pas fragile : un intrus a appuyé sur le frein, et le système a répondu exactement comme prévu. La bonne nouvelle : un frein identifié aussi précisément se desserre par un geste tout bête, et tu le connais déjà (le mode nuit a été inventé pour ça)."
-    },
-    {
-     "id": "INT.4.S3.E4",
-     "type": "qcm",
-     "question": "Que fait-on d'un frein, dans la stratégie de ce niveau ?",
-     "options": [
-      "on l'ignore et on pousse plus fort sur l'accélérateur",
-      "on se force à passer outre, pour ne pas le laisser gagner",
-      "on l'écoute (il protège quelque chose), puis on le desserre par un geste concret",
-      "on attend qu'il disparaisse tout seul"
-     ],
-     "bonneReponse": 2,
-     "feedback": "la réponse b mérite un mot : se forcer contre un frein viole la loi de la porte et la sortie du cercle, et elle apprend au système que ses protections ne sont pas respectées, ce qui les rend plus nerveuses encore. Écouter puis desserrer fait l'inverse : le système apprend que la situation est sûre, et il relâche de lui-même. C'est plus lent d'un soir, et plus rapide d'une vie."
-    },
-    {
-     "id": "INT.4.S3.E5",
-     "type": "auto_positionnement",
-     "question": "Ton frein numéro 1, celui qui pèse le plus en ce moment ?",
-     "options": [
-      "La charge et la liste qui tourne",
-      "La fatigue",
-      "La peur d'être ⟨interrompue|interrompu⟩",
-      "Le regard sur ton propre corps",
-      "La pression de réussir le moment",
-      "Une tension non réglée avec «p»"
-     ],
-     "autre": {
-      "label": "Un autre frein, que tu nommes"
-     },
-     "feedbackCommun": "le nommer, c'est déjà la moitié du chemin : un frein anonyme pèse partout, un frein nommé pèse à un endroit précis, et un endroit précis, ça se travaille. Ta réponse est stockée : la session 5 construira ton premier geste de desserrage exactement là-dessus.",
-     "stocke": true
-    }
-   ],
-   "memo": {
-    "id": "INT.4.F3",
-    "texte": "tes freins sont un système de sécurité, pas un sabotage : on les écoute, puis on les desserre par un geste concret. 2 familles : ceux du moment (gestes simples) et ceux de fond (douceur et temps)."
-   },
-   "action": {
-    "declencheur": "ce soir, au moment où tu poses ta journée.",
-    "action": "passe en revue tes freins de la semaine et entoure mentalement ton numéro 1. Demande-toi ce qu'il protège, sans encore le corriger.",
-    "variante": "partagez chacun votre frein numéro 1, sans commentaire ni solution : juste le nommer à voix haute, et remercier l'autre de l'avoir dit.",
-    "varianteBis": "écris ton frein numéro 1 et, en dessous, ce qu'il protège. Garde la feuille pour la session 5.",
-    "varianteBisLabel": "Variante solo"
-   },
-   "aDemain": "demain, tu découvres pourquoi le même geste peut allumer le samedi et freiner le mardi, et pourquoi la carte de «p» ne ressemble pas à la tienne."
-  },
-  {
-   "numero": 4,
-   "titre": "le contexte est roi",
-   "rappels": [
-    {
-     "id": "INT.4.S4.R1",
-     "type": "qcm",
-     "question": "Les 2 familles de freins (session 3), et ce que la distinction change ?",
-     "options": [
-      "les vrais et les faux freins ; la distinction ne change rien au geste",
-      "les freins du moment (gestes simples) et les freins de fond (douceur et parfois d'autres outils) : la famille commande le geste",
-      "les physiques et les imaginaires ; seuls les physiques comptent",
-      "les tiens et ceux de «p» ; on traite d'abord les tiens"
-     ],
-     "bonneReponse": 1,
-     "feedback": "la famille commande le geste : un verrou dessert un frein du moment, pas un frein de fond."
-    },
-    {
-     "id": "INT.4.S4.R2",
-     "type": "qcm",
-     "question": "Ton accélérateur se tait souvent (session 2). Par manque de quoi ?",
-     "options": [
-      "de puissance : il faudrait le muscler",
-      "de conditions, pas de puissance : il lui faut de la place, du calme, de la sécurité",
-      "d'envie sincère de ta part",
-      "de nouveauté : il s'ennuie"
-     ],
-     "bonneReponse": 1,
-     "feedback": "le juger sur les mauvais soirs, c'est juger un moteur frein à main serré."
-    }
-   ],
-   "fiche": {
-    "titre": "le même geste, 2 pédales",
-    "resume": "Voici la clé qui assemble tout : **le contexte décide de la pédale**. Le même geste, exactement le même, peut nourrir l'accélérateur un jour et enfoncer un frein le lendemain. Le baiser dans le cou : frisson un samedi tranquille, agacement un mardi en plein mail urgent. La même proposition : élan un soir léger, poids un soir de charge. **Ce n'est pas de l'inconstance**, ni chez toi ni chez «p» : c'est le contexte qui a changé de camp. Le contexte, au sens de ce niveau, c'est tout ce qui entoure le geste : le **niveau de stress**, le **lieu** et ses interruptions possibles, la **fatigue**, l'**état de la relation** cette semaine, la météo intérieure de chacun. D'où le mystère de l'hôtel, résolu : si \"ça marche toujours\" là-bas, c'est que le contexte y desserre les freins en série (pas de liste sous les yeux, pas d'interruption possible, personne à côté), pas que la chambre a des pouvoirs. Et d'où la deuxième clé du jour : **la carte de «p» ne ressemble pas à la tienne**. Ses accélérateurs, ses freins, ses contextes sont à découvrir comme les tiens : par l'observation douce et la **question de version**, jamais par déduction depuis ta propre carte, jamais par verdict.",
-    "contenu": "le contexte explique enfin un malentendu qui empoisonne des couples entiers : \"avec toi ça ne marche plus, donc c'est toi le problème\" (ou son miroir intérieur : \"c'est moi le problème\"). La plupart du temps, personne n'est le problème : le contexte du quotidien appuie sur des freins que le contexte des débuts, ou celui des vacances, laissait tranquilles. La conclusion pratique est enthousiasmante : on ne peut pas toujours changer les gestes, on peut presque toujours travailler le contexte. Un détail d'équité pour finir : ce travail est une œuvre à 2. S'il repose sur une seule personne, il devient lui-même un frein, et le niveau 5 en fera un chantier central."
-   },
-   "exercices": [
-    {
-     "id": "INT.4.S4.E1",
-     "type": "remise_en_ordre",
-     "consigne": "Le mystère de l'hôtel, pas à pas. Remets dans l'ordre ce qui s'y passe vraiment.",
-     "items": [
-      "L'esprit se libère : rien à surveiller, rien à anticiper.",
-      "Aucune liste sous les yeux, aucune tâche qui appelle depuis le couloir.",
-      "L'accélérateur, enfin seul en piste, fait ce qu'il a toujours su faire.",
-      "Les freins se relâchent un à un, sans effort.",
-      "Aucune interruption possible : la porte est fermée, le monde attendra."
-     ],
-     "ordreCorrect": [
-      1,
-      4,
-      0,
-      3,
-      2
-     ],
-     "feedback": "relis la chaîne : l'hôtel ne stimule rien, il enlève. C'est la démonstration grandeur nature de la stratégie du niveau : quand les freins se desserrent, l'accélérateur n'a besoin de personne. La bonne nouvelle : une partie de cette chaîne se recrée à la maison, un frein à la fois."
-    },
-    {
-     "id": "INT.4.S4.E2",
-     "type": "qcm",
-     "question": "19h40. «p» rentre avec une journée lourde et décharge en vrac : la réunion, le mail, le collègue. Tu sens la soirée se tendre, et le frein \"tension dans l'air\" s'enfoncer doucement pour vous 2. Quel réflexe desserre le mieux la soirée ?",
-     "options": [
-      "enchaîner directement sur ta propre journée, pour équilibrer",
-      "proposer des solutions à chaque problème, une par une",
-      "demander : \"tu veux des solutions, ou juste une oreille ?\" et offrir exactement ce qui est demandé",
-      "t'éclipser le temps que ça passe"
-     ],
-     "bonneReponse": 2,
-     "feedback": "si tu as suivi la dimension Communication et écoute, tu reconnais l'outil ; sinon, l'essentiel tient en une phrase : cette question évite de réparer quand l'autre cherche une oreille, et d'écouter passivement quand l'autre attend de l'aide. Ici, elle gagne un deuxième pouvoir : une décharge bien accueillie détend la soirée entière, et une soirée détendue est un contexte où plus aucun frein ne se serre pour rien. Écouter juste, c'est du desserrage qui ne dit pas son nom."
-    },
-    {
-     "id": "INT.4.S4.E3",
-     "type": "qcm_multi",
-     "question": "Coche tout ce qui fait partie du \"contexte\" au sens de ce niveau.",
-     "options": [
-      "le niveau de stress du jour",
-      "le lieu, et ses interruptions possibles",
-      "la fatigue de chacun",
-      "l'état de la relation cette semaine",
-      "la force de l'amour entre vous"
-     ],
-     "bonnesReponses": [
-      0,
-      1,
-      2,
-      3
-     ],
-     "feedback": "la e est l'intruse, et pas par hasard : le niveau 3 t'a montré que l'amour et le désir sont 2 systèmes. Un contexte défavorable serre les freins des couples les plus amoureux du monde : c'est même ce qui rend le malentendu si cruel, et le chantier si plein d'espoir. On ne répare pas l'amour (il va bien) : on travaille le contexte."
-    },
-    {
-     "id": "INT.4.S4.E4",
-     "type": "association",
-     "consigne": "Le desserrage se joue aussi à 2. Associe chaque geste de «p» au frein qu'il desserre probablement chez toi.",
-     "gauche": [
-      "«p» prend en charge le dîner du jeudi pour te libérer une heure.",
-      "«p» glisse : \"va te coucher tôt ce soir, je gère le reste.\"",
-      "«p» pose enfin un verrou sur la porte de la chambre.",
-      "«p» revient vers toi : \"pour l'histoire de dimanche, j'aimerais qu'on la règle, on est bien ?\""
-     ],
-     "droite": [
-      "la fatigue",
-      "la peur d'être ⟨interrompue|interrompu⟩",
-      "la tension non réglée",
-      "la charge et la liste qui tourne"
-     ],
-     "paires": [
-      [
-       0,
-       3
-      ],
-      [
-       1,
-       0
-      ],
-      [
-       2,
-       1
-      ],
-      [
-       3,
-       2
-      ]
-     ],
-     "feedback": "remarque ce que ces 4 gestes ont en commun : aucun n'est sensuel, et tous travaillent pour le désir. C'est le visage concret du \"contexte à 2\" : chacun peut desserrer des freins chez l'autre, souvent mieux que l'autre ne le peut seul. La réciproque est vraie : ta liste d'idées pour «p» commence ici."
-    },
-    {
-     "id": "INT.4.S4.E5",
-     "type": "qcm",
-     "question": "Comment connaître la carte d'accélérateurs et de freins de «p» ?",
-     "options": [
-      "en la déduisant de la tienne : vous vivez ensemble, elle doit ressembler",
-      "en observant avec douceur, et en demandant avec la question de version : \"et en ce moment, qu'est-ce qui te met en route, qu'est-ce qui te freine ?\"",
-      "en consultant un test générique en ligne",
-      "en te fiant aux clichés : ils existent pour une raison"
-     ],
-     "bonneReponse": 1,
-     "feedback": "la déduction depuis ta propre carte est le piège le plus tentant (réponse a) : vous partagez un toit, pas un système nerveux. Quant aux clichés (réponse d), le niveau 2 les a déjà congédiés : les cartes varient plus à l'intérieur de chaque genre qu'entre les genres. Reste la méthode qui marche partout dans ce programme : l'hypothèse douce, la question de version, l'accueil sans corriger."
-    }
-   ],
-   "memo": {
-    "id": "INT.4.F4",
-    "texte": "le contexte décide de la pédale : le même geste allume un samedi et freine un mardi. On ne peut pas toujours changer les gestes, on peut presque toujours travailler le contexte, et ça se fait à 2."
-   },
-   "action": {
-    "declencheur": "le prochain moment calme à 2 (un trajet, une marche, la fin d'un repas).",
-    "action": "pose à «p» la question de version des pédales : \"et en ce moment, qu'est-ce qui te met en route, et qu'est-ce qui te freine ?\" Accueille sans corriger, sans plaider, sans prendre pour toi.",
-    "variante": "répondez chacun, et repartez avec un geste de desserrage à offrir à l'autre cette semaine.",
-    "varianteBis": "écris ton hypothèse sur le frein numéro 1 de «p», date-la, et note-la comme hypothèse à vérifier.",
-    "varianteBisLabel": "Variante solo"
-   },
-   "aDemain": "demain, tu assembles ta carte, et tu choisis le premier geste, celui qui n'aura probablement rien de sensuel."
-  },
-  {
-   "numero": 5,
-   "titre": "ta carte",
-   "rappels": [
-    {
-     "id": "INT.4.S5.R1",
-     "type": "qcm",
-     "question": "Qui décide de la pédale sur laquelle un geste appuie (session 4) ?",
-     "options": [
-      "le geste lui-même : il appuie toujours au même endroit",
-      "l'humeur de «p», uniquement",
-      "le contexte : le stress, le lieu et ses interruptions, la fatigue, l'état de la relation",
-      "le hasard : ça ne s'explique pas"
-     ],
-     "bonneReponse": 2,
-     "feedback": "le même geste allume un samedi et freine un mardi, sans inconstance de personne."
-    },
-    {
-     "id": "INT.4.S5.R2",
-     "type": "qcm",
-     "question": "D'où sort ta liste d'accélérateurs (session 2) ?",
-     "options": [
-      "de l'observation de tes allumages réels, le fil remonté jusqu'au motif : elle est personnelle, elle ne se devine ni ne se copie",
-      "d'un catalogue universel valable pour tout le monde",
-      "de ce que «p» aime, par ressemblance",
-      "de tes intentions, pas de tes observations"
-     ],
-     "bonneReponse": 0,
-     "feedback": "elle est personnelle : elle ne se devine pas et ne se copie pas."
-    }
-   ],
-   "fiche": {
-    "titre": "desserrer d'abord, stimuler ensuite",
-    "resume": "Ta **carte** tient sur une petite feuille, et elle vaut de l'or. Dessus : **tes 3 accélérateurs** les plus fiables (avec leur famille : sensoriel, mental, relationnel, contextuel), **tes freins** repérés (ceux du moment, ceux de fond), ton **frein numéro 1**, et **un geste de desserrage** choisi pour cette semaine. Un seul. La stratégie officielle de la dimension s'écrit en 4 mots : **desserrer d'abord, stimuler ensuite**. Et elle a un corollaire qui pique : **la meilleure chose à faire pour ton désir cette semaine n'a probablement rien de sensuel**. Une sieste. Un verrou. Le mode nuit à 21h30. Une tâche déléguée ou rendue. L'histoire de dimanche enfin réglée. Ces gestes-là ne ressemblent à rien sur le papier, et ils libèrent plus de place que n'importe quel grand soir, parce qu'un accélérateur qui a de la place n'a presque besoin de rien. Dernier rappel de sécurité, le même qu'à chaque étage : desserrer n'est jamais se forcer. La sortie du cercle reste ouverte, la porte reste une porte, et ta carte est un outil de liberté, pas un plan de production.",
-    "contenu": "garde ta carte vivante plutôt que parfaite. Elle décrit ta saison, comme la photo du désir du niveau 2 : la charge bouge, les freins changent de place, un accélérateur s'endort et un autre se réveille, et la question de version vaut aussi face à toi-même. Si, en la dressant, tu découvres que les freins ne sont pas quelques points sur la carte mais le paysage entier, depuis longtemps, ne t'alarme pas et ne force rien : le niveau 9 est entièrement consacré aux traversées longues, en douceur, et un professionnel peut être un allié précieux dès maintenant si le poids est lourd. Pour tout le monde, la suite immédiate est plus douce : le niveau 5 s'occupe du terrain, cette sécurité qui détend les corps et qui transforme le desserrage en œuvre à 2.\n\nPromesse pour le niveau 5 : le niveau 5 t'apprend à préparer le terrain où le désir aime pousser : la sécurité émotionnelle qui détend les corps, les conditions concrètes qui changent tout, et la manière d'en faire une œuvre à 2 plutôt qu'une charge de plus."
-   },
-   "exercices": [
-    {
-     "id": "INT.4.S5.E1",
-     "type": "association",
-     "consigne": "Associe chaque situation de la semaine au bon réflexe de la carte.",
-     "gauche": [
-      "L'envie en berne depuis une dizaine de jours.",
-      "Une soirée entièrement libre samedi, aucun frein en vue.",
-      "Le message du travail qui s'invite chaque soir vers 22h.",
-      "L'envie de «p» en berne, et toi qui te poses des questions."
-     ],
-     "droite": [
-      "un geste de desserrage précis : le mode nuit à heure fixe, décidé une fois pour toutes",
-      "chercher le frein d'abord : lequel est enfoncé en ce moment ?",
-      "la question de version, jamais la déduction ni le verdict",
-      "nourrir l'accélérateur : c'est exactement le soir pour ta famille dominante"
-     ],
-     "paires": [
-      [
-       0,
-       1
-      ],
-      [
-       1,
-       3
-      ],
-      [
-       2,
-       0
-      ],
-      [
-       3,
-       2
-      ]
-     ],
-     "feedback": "voilà ta carte en fonctionnement : le réflexe change selon la situation, mais l'ordre ne change jamais : frein d'abord, accélérateur ensuite, et la carte de «p» se demande au lieu de se deviner. Si ces 4 réflexes te sont venus naturellement, le niveau est déjà en place."
-    },
-    {
-     "id": "INT.4.S5.E2",
-     "type": "tri",
-     "consigne": "Trie ces 6 gestes de la semaine : desserrage de frein, ou stimulation d'accélérateur ?",
-     "categories": [
-      "Desserrage de frein",
-      "Stimulation d'accélérateur"
-     ],
-     "items": [
-      {
-       "texte": "La sieste du samedi, assumée et sans culpabilité.",
-       "categorie": 0
-      },
-      {
-       "texte": "Prendre ta douche avant la soirée plutôt qu'après, pour la peau tiède au bon moment.",
-       "categorie": 1
-      },
-      {
-       "texte": "Le verrou posé sur la porte de la chambre.",
-       "categorie": 0
-      },
-      {
-       "texte": "Le compliment précis glissé à «p» au moment où personne ne s'y attend.",
-       "categorie": 1
-      },
-      {
-       "texte": "Le téléphone en mode nuit à 21h30, décidé une fois pour toutes.",
-       "categorie": 0
-      },
-      {
-       "texte": "Aménager un vrai \"on a le temps\" : un matin sans montre ce week-end.",
-       "categorie": 1
-      }
-     ],
-     "feedback": "les 2 colonnes sont légitimes, et l'ordre reste la règle : les gestes 1, 3 et 5 créent la place, les gestes 2, 4 et 6 la remplissent. Inverser l'ordre, c'est arroser une plante dont le pot n'a pas de terre : beaucoup d'efforts, peu de pousse."
-    },
-    {
-     "id": "INT.4.S5.E3",
-     "type": "vrai_faux",
-     "affirmation": "La meilleure chose à faire pour ton désir cette semaine est forcément quelque chose de sensuel.",
-     "bonneReponse": false,
-     "feedback": "c'est probablement une sieste, un verrou, un mode nuit ou une conversation qui règle l'histoire de dimanche. Le désir ne se commande pas de front : il revient quand la place est faite, et la place se fait avec des gestes qui n'ont l'air de rien. C'est la signature de ce niveau : chercher l'efficace, pas le spectaculaire."
-    },
-    {
-     "id": "INT.4.S5.E4",
-     "type": "remise_en_ordre",
-     "consigne": "Remets dans l'ordre le protocole de ta carte pour la semaine.",
-     "items": [
-      "Observer l'effet sur ton système, en information, jamais en verdict.",
-      "Identifier ton frein numéro 1 (c'est fait : session 3).",
-      "Seulement ensuite, ajouter un geste côté accélérateur si l'envie t'en dit.",
-      "Le poser cette semaine, sans en attendre un résultat immédiat.",
-      "Choisir un seul geste de desserrage, concret et faisable."
-     ],
-     "ordreCorrect": [
-      1,
-      4,
-      3,
-      0,
-      2
-     ],
-     "feedback": "note le c et le d, les 2 maillons anti-pression : on pose le geste sans exiger de retour, et on observe en information. Un desserrage réussi ne se mesure pas à une envie sur commande : il se mesure à de la place gagnée. Le reste vient quand il vient."
-    },
-    {
-     "id": "INT.4.S5.E5",
-     "type": "auto_positionnement",
-     "rappelStockage": {
-      "exerciceId": "INT.4.S1.E5",
-      "etiquette": "Ton hypothèse de panne type (session 1)",
-      "repli": "Repense à l'hypothèse que tu avais posée en session 1 : des freins serrés, un accélérateur peu nourri, ou les 2 ?"
-     },
-     "question": "Reprends ton hypothèse de la session 1 et rends ton verdict : ta panne type (freins serrés, accélérateur peu nourri, les 2), ton frein numéro 1, et le geste de desserrage que tu choisis pour cette semaine. C'est ta carte officielle.",
-     "options": [
-      "Plutôt des freins serrés",
-      "Plutôt un accélérateur peu nourri",
-      "Les 2 à la fois"
-     ],
-     "feedbackCommun": "hypothèse confirmée ou déplacée, tu as gagné dans les 2 cas : tu sais désormais où agir en premier, et c'est exactement ce que \"pratiquer\" veut dire. Ta carte est stockée : le niveau 5 s'appuiera dessus pour construire le terrain, et le niveau 9 saura la retrouver si un jour une traversée l'exige.",
-     "stocke": true
-    }
-   ],
-   "memo": {
-    "id": "INT.4.F5",
-    "texte": "ta carte : 3 accélérateurs, ton frein numéro 1, un geste de desserrage. La stratégie de la dimension : desserrer d'abord, stimuler ensuite, et le meilleur geste de la semaine n'a souvent rien de sensuel."
-   },
-   "action": {
-    "declencheur": "dès demain, au moment le plus simple pour ton geste choisi.",
-    "action": "pose ton geste de desserrage du frein numéro 1, une fois, sans en attendre de retour. Et prédis maintenant son effet d'ici ta prochaine session : plus de disponibilité (la porte du cercle plus facile à pousser), un mieux diffus sans lien visible avec le désir, ou pas d'effet notable. Tu vérifieras ta prédiction au début du niveau 5, et les 3 issues sont des réussites : plus de disponibilité, c'est le mécanisme freins et désir vu en direct ; un mieux diffus, c'est la signature normale d'un frein qui se desserre en silence, l'effet sur le désir arrive souvent avec du retard ; pas d'effet notable, c'est une information fidèle : certains freins demandent plusieurs gestes ou un autre angle, et le niveau 5 élargit précisément l'arsenal.",
-    "variante": "offre en plus à «p» le geste de desserrage repéré en session 4, sans l'annoncer comme un outil.",
-    "varianteBis": "note le geste, la date, et ce que tu observes 2 jours plus tard, en 1 ligne.",
-    "varianteBisLabel": "Variante solo",
-    "saisie": {
-     "id": "INT.4.S5.PRED",
-     "etiquette": "Ta prédiction pour le niveau 5",
-     "placeholder": "Je pose mon geste de desserrage et je prédis son effet : plus de disponibilité / un mieux diffus / pas d'effet notable"
-    }
-   }
-  }
- ],
- "quiz": {
-  "seuil": 7,
-  "questions": [
-   {
-    "id": "INT.4.Q1",
-    "type": "qcm",
-    "question": "les 2 pédales du désir, c'est :",
-    "options": [
-     "l'envie et la volonté",
-     "un accélérateur et des freins, indépendants l'un de l'autre",
-     "l'amour et le désir",
-     "le corps et l'esprit"
-    ],
-    "bonneReponse": 1
-   },
-   {
-    "id": "INT.4.Q2",
-    "type": "vrai_faux",
-    "affirmation": "Une panne de désir vient le plus souvent d'un moteur fatigué.",
-    "bonneReponse": false
-   },
-   {
-    "id": "INT.4.Q3",
-    "type": "qcm",
-    "question": "la stratégie officielle de la dimension :",
-    "options": [
-     "stimuler d'abord, on verra les freins plus tard",
-     "desserrer d'abord, stimuler ensuite",
-     "tout en même temps, pour maximiser les chances",
-     "attendre que ça revienne tout seul"
-    ],
-    "bonneReponse": 1
-   },
-   {
-    "id": "INT.4.Q4",
-    "type": "qcm",
-    "question": "tes freins sont :",
-    "options": [
-     "des défauts à éliminer",
-     "un système de sécurité qui protège quelque chose, à écouter puis à desserrer",
-     "des caprices sans logique",
-     "la preuve que quelque chose cloche chez toi"
-    ],
-    "bonneReponse": 1
-   },
-   {
-    "id": "INT.4.Q5",
-    "type": "vrai_faux",
-    "affirmation": "Le même geste produit le même effet quel que soit le contexte.",
-    "bonneReponse": false
-   },
-   {
-    "id": "INT.4.Q6",
-    "type": "qcm",
-    "question": "les 2 familles de freins :",
-    "options": [
-     "les vrais et les faux",
-     "ceux du moment (fatigue, liste, interruptions, inconfort) et ceux de fond (image de soi, pression, tension non réglée)",
-     "les physiques et les imaginaires",
-     "les tiens et ceux de «p»"
-    ],
-    "bonneReponse": 1
-   },
-   {
-    "id": "INT.4.Q7",
-    "type": "qcm",
-    "question": "pour connaître la carte de «p» :",
-    "options": [
-     "tu la déduis de la tienne",
-     "tu observes avec douceur et tu demandes avec la question de version, sans corriger la réponse",
-     "tu te fies aux généralités sur les hommes et les femmes",
-     "tu testes des choses sans rien dire et tu notes les réactions"
-    ],
-    "bonneReponse": 1
-   },
-   {
-    "id": "INT.4.Q8",
-    "type": "vrai_faux",
-    "affirmation": "Le geste le plus utile pour ton désir cette semaine est forcément sensuel.",
-    "bonneReponse": false
-   },
-   {
-    "id": "INT.4.Q9",
-    "type": "qcm",
-    "question": "le paradoxe amour et désir se gère comment, d'après le niveau 3 ?",
-    "options": [
-     "on le résout une bonne fois quand on a trouvé le réglage",
-     "on règle la balance proximité et air en continu, sans coupable",
-     "on choisit l'amour et on renonce au désir",
-     "on attend que ça passe"
-    ],
-    "bonneReponse": 1
-   },
-   {
-    "id": "INT.4.Q10",
-    "type": "qcm",
-    "question": "les 2 chemins du désir, d'après le niveau 2 :",
-    "options": [
-     "le vrai et le faux",
-     "le spontané (l'étincelle qui précède) et le réactif (l'appétit qui vient en mangeant), sans hiérarchie",
-     "le masculin et le féminin",
-     "le jeune et l'installé"
-    ],
-    "bonneReponse": 1
-   }
   ],
-  "messageValidation": "niveau 4 validé, et avec lui l'entrée dans la phase Pratiquer. Tu tiens la carte la plus utile de la dimension : les 2 pédales, tes accélérateurs, ton frein numéro 1, ton geste de la semaine, et la stratégie qui gouverne tout : desserrer d'abord, stimuler ensuite. Ta prédiction est posée. Et voici où tu vas : le niveau 5 t'apprend à préparer le terrain où le désir aime pousser : la sécurité émotionnelle qui détend les corps, les conditions concrètes qui changent tout, et la manière d'en faire une œuvre à 2 plutôt qu'une charge de plus.",
-  "messageEchec": "pas encore, et rien de grave : ce niveau installe une mécanique nouvelle, et les mécaniques s'apprivoisent en plusieurs passages. Tes 5 fiches mémo tiennent l'essentiel : les 2 pédales, l'accélérateur qui s'observe, les freins qui protègent, le contexte roi, et la stratégie desserrer d'abord. Relis-les tranquillement et retente quand tu te sens ⟨prête|prêt⟩ : ta carte ne se périme pas d'ici là."
- },
- "sources": [
-  "Janssen, E. et Bancroft, J. : le modèle du double contrôle (un système d'excitation, un système d'inhibition, indépendants et à sensibilités individuelles), socle de tout le niveau.",
-  "Nagoski, E. : la vulgarisation du modèle (accélérateur et freins), la primauté du contexte, la stratégie de desserrage avant stimulation, et la non-conformité des cartes individuelles aux scripts de genre, sessions 1 à 5.",
-  "Basson, R. : la continuité avec le modèle circulaire du niveau 2 (la disponibilité comme entrée, l'envie qui suit), arrière-plan de la session 2.",
-  "Graham, C., Sanders, S. et Milhausen, R. : les travaux d'inventaire des facteurs d'excitation et d'inhibition (la diversité des accélérateurs et des freins réels), sessions 2 et 3.",
-  "Gottman, J. : l'arrière-plan du frein \"tension non réglée\" (l'irrésolu qui ferme le système), session 3, renvoyé à la dimension Gestion des conflits.",
-  "Johnson, S. : la sécurité émotionnelle comme terrain, annoncée pour le niveau 5 sans être déployée ici."
- ],
- "special": null
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "INT.4.Q1",
+        "type": "qcm",
+        "question": "Les 2 pédales du désir, c'est :",
+        "options": [
+          "L'envie et la volonté",
+          "Un accélérateur et des freins, indépendants l'un de l'autre",
+          "L'amour et le désir",
+          "Le corps et l'esprit"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "INT.4.Q2",
+        "type": "vrai_faux",
+        "affirmation": "Une panne de désir vient le plus souvent d'un moteur fatigué.",
+        "bonneReponse": false
+      },
+      {
+        "id": "INT.4.Q3",
+        "type": "qcm",
+        "question": "La stratégie officielle de la dimension :",
+        "options": [
+          "Stimuler d'abord, on verra les freins plus tard",
+          "Desserrer d'abord, stimuler ensuite",
+          "Tout en même temps, pour maximiser les chances",
+          "Attendre que ça revienne tout seul"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "INT.4.Q4",
+        "type": "qcm",
+        "question": "Tes freins sont :",
+        "options": [
+          "Des défauts à éliminer",
+          "Un système de sécurité qui protège quelque chose, à écouter puis à desserrer",
+          "Des caprices sans logique",
+          "La preuve que quelque chose cloche chez toi"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "INT.4.Q5",
+        "type": "vrai_faux",
+        "affirmation": "Le même geste produit le même effet quel que soit le contexte.",
+        "bonneReponse": false
+      },
+      {
+        "id": "INT.4.Q6",
+        "type": "qcm",
+        "question": "Les 2 familles de freins :",
+        "options": [
+          "Les vrais et les faux",
+          "Ceux du moment (fatigue, liste, interruptions, inconfort) et ceux de fond (image de soi, pression, tension non réglée)",
+          "Les physiques et les imaginaires",
+          "Les tiens et ceux de «p»"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "INT.4.Q7",
+        "type": "qcm",
+        "question": "Pour connaître la carte de «p» :",
+        "options": [
+          "Tu la déduis de la tienne",
+          "Tu observes avec douceur et tu demandes avec la question de version, sans corriger la réponse",
+          "Tu te fies aux généralités sur les hommes et les femmes",
+          "Tu testes des choses sans rien dire et tu notes les réactions"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "INT.4.Q8",
+        "type": "vrai_faux",
+        "affirmation": "Le geste le plus utile pour ton désir cette semaine est forcément sensuel.",
+        "bonneReponse": false
+      },
+      {
+        "id": "INT.4.Q9",
+        "type": "qcm",
+        "question": "Le paradoxe amour et désir se gère comment, d'après le niveau 3 ?",
+        "options": [
+          "On le résout une bonne fois quand on a trouvé le réglage",
+          "On règle la balance proximité et air en continu, sans coupable",
+          "On choisit l'amour et on renonce au désir",
+          "On attend que ça passe"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "INT.4.Q10",
+        "type": "qcm",
+        "question": "Les 2 chemins du désir, d'après le niveau 2 :",
+        "options": [
+          "Le vrai et le faux",
+          "Le spontané (l'étincelle qui précède) et le réactif (l'appétit qui vient en mangeant), sans hiérarchie",
+          "Le masculin et le féminin",
+          "Le jeune et l'installé"
+        ],
+        "bonneReponse": 1
+      }
+    ],
+    "messageValidation": "niveau 4 validé, et avec lui l'entrée dans la phase Pratiquer. Tu tiens la carte la plus utile de la dimension : les 2 pédales, tes accélérateurs, ton frein numéro 1, ton geste de la semaine, et la stratégie qui gouverne tout : desserrer d'abord, stimuler ensuite. Ta prédiction est posée. Et voici où tu vas : le niveau 5 t'apprend à préparer le terrain où le désir aime pousser : la sécurité émotionnelle qui détend les corps, les conditions concrètes qui changent tout, et la manière d'en faire une œuvre à 2 plutôt qu'une charge de plus.",
+    "messageEchec": "Pas encore, et rien de grave : ce niveau installe une mécanique nouvelle, et ça s'apprivoise en plusieurs passages. Tes 5 fiches mémo tiennent l'essentiel : les 2 pédales, l'accélérateur qui s'observe, les freins qui protègent, le contexte roi, et la stratégie desserrer d'abord. Relis-les tranquillement et retente quand tu te sens ⟨prête|prêt⟩ : ta carte ne se périme pas d'ici là."
+  },
+  "sources": [
+    "Janssen, E. et Bancroft, J. : le modèle du double contrôle (un système d'excitation, un système d'inhibition, indépendants et à sensibilités individuelles), socle de tout le niveau.",
+    "Nagoski, E. : la vulgarisation du modèle (accélérateur et freins), la primauté du contexte, la stratégie de desserrage avant stimulation, et la non-conformité des cartes individuelles aux scripts de genre, sessions 1 à 5.",
+    "Basson, R. : la continuité avec le modèle circulaire du niveau 2 (la disponibilité comme entrée, l'envie qui suit), arrière-plan de la session 2.",
+    "Graham, C., Sanders, S. et Milhausen, R. : les travaux d'inventaire des facteurs d'excitation et d'inhibition (la diversité des accélérateurs et des freins réels), sessions 2 et 3.",
+    "Gottman, J. : l'arrière-plan du frein \"tension non réglée\" (l'irrésolu qui ferme le système), session 3, renvoyé à la dimension Gestion des conflits.",
+    "Johnson, S. : la sécurité émotionnelle comme terrain, annoncée pour le niveau 5 sans être déployée ici."
+  ],
+  "special": null
 }
