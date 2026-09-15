@@ -21,6 +21,15 @@ Demande de Laurène (14 sept. 2026) : rendre les 420 sessions plus naturelles, e
 - Les garde-fous : 3919 / 17, « la violence n'est pas un conflit », hypothèse ≠ verdict, « non » et « pas maintenant » sont des réponses complètes, orientation vers un professionnel. Le registre d'Intimité reste sensuel, jamais explicite.
 - Aucune statistique chiffrée ajoutée. Celles qui existent restent (ratio 5 pour 1 au niveau 6, ~2 conflits sur 3 en GDC.7).
 
+## Procédure de réécriture d'un niveau
+
+1. Lire ce guide, puis `app/programme/content/communication/niveau-1.json` (référence de style validée).
+2. Lire le fichier cible en entier (environ 700 lignes).
+3. Réécrire **chaque champ de texte visible** : titres de session et de fiche, `resume`, `contenu` (paragraphe par paragraphe), questions, affirmations, consignes, contextes, options, items, feedbacks, `feedbacksParOption`, `autre.label` et `autre.feedback`, mémos, actions (`declencheur`, `action`, `variante`, `varianteBis`), étiquettes, placeholders, `messageEchec`, et pour un niveau 10 les champs de `special`.
+4. Réécrire le fichier **complet** avec Write (JSON valide, UTF-8, indentation 2 espaces), jamais tronqué.
+5. Lancer `scripts/programme-check.ps1` et corriger jusqu'à zéro erreur.
+6. Ne jamais faire de commit : c'est la session principale qui vérifie et publie.
+
 ## Contrôle obligatoire
 
 ```powershell
