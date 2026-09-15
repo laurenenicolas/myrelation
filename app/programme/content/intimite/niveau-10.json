@@ -1,888 +1,759 @@
 {
- "id": "INT.10",
- "dimension": "intimite_desir",
- "niveau": 10,
- "titre": "votre laboratoire intime",
- "phase": "co-creer",
- "sessions": [
-  {
-   "numero": 1,
-   "titre": "le chemin parcouru",
-   "rappels": [
+  "id": "INT.10",
+  "dimension": "intimite_desir",
+  "niveau": 10,
+  "titre": "votre laboratoire intime",
+  "phase": "co-creer",
+  "sessions": [
     {
-     "id": "INT.10.S1.R1",
-     "type": "qcm",
-     "question": "Un désert (niveau 9), c'est un verdict sur l'amour ?",
-     "options": [
-      "oui : quand le désir se tait, l'amour s'en va",
-      "non, une saison avec des freins qui campent : le silence du désir parle rarement d'amour ; la lecture d'abord, les pas ensuite",
-      "oui, c'est la preuve d'une incompatibilité",
-      "c'est une anomalie qu'il faut forcer à finir"
-     ],
-     "bonneReponse": 1,
-     "feedback": "une saison, pas une sentence : on lit avant d'agir."
-    },
-    {
-     "id": "INT.10.S1.R2",
-     "type": "qcm",
-     "question": "Le désir se doit-il (niveau 9) ?",
-     "options": [
-      "oui, après un certain temps on se doit des choses",
-      "jamais : il se rencontre, il ne se rembourse pas ; le compteur se suspend à voix haute, et aucune tendresse n'est un acompte",
-      "seulement les jours de fête",
-      "oui, c'est le devoir conjugal"
-     ],
-     "bonneReponse": 1,
-     "feedback": "personne ne doit rien : c'est dans l'espace hors dette que le désir revient."
-    },
-    {
-     "id": "INT.10.S1.R3",
-     "type": "qcm",
-     "question": "La règle du geste sans suite (niveau 9) :",
-     "options": [
-      "escalader vite pour relancer la machine",
-      "annoncé à voix haute (« juste ça, promis ») et la promesse tenue : c'est elle qui désactive la dette et rouvre les portes",
-      "toucher sans rien dire, par surprise",
-      "un grand geste, rare et marquant"
-     ],
-     "bonneReponse": 1,
-     "feedback": "c'est parce qu'il ne mène nulle part qu'il rouvre tout."
-    },
-    {
-     "id": "INT.10.S1.P1",
-     "type": "auto_positionnement",
-     "kicker": "Vérification de ta prédiction",
-     "rappelStockage": {
-      "exerciceId": "INT.9.S5.PRED",
-      "etiquette": "Ta prédiction du niveau 9",
-      "repli": "Repense simplement à ton geste préféré de toute la dimension."
-     },
-     "question": "Au niveau 9, tu avais choisi ton geste (un geste sans suite ou ta porte si vous traversiez, un geste d'entretien sinon) et prédit son effet : un rapprochement perceptible, un moment doux sans plus, ou pas d'effet visible. Verdict ?",
-     "options": [
-      "Le rapprochement est venu",
-      "Un moment doux, sans plus",
-      "Rien de visible"
-     ],
-     "feedbacksParOption": [
-      "le chemin répond, et tu sais désormais exactement pourquoi.",
-      "c'est ce qu'un geste gratuit promettait, et c'est un dépôt.",
-      "information fidèle : les tendances comptent, jamais les soirées, et ce dernier niveau range justement la patience parmi vos outils."
-     ],
-     "stocke": true
-    }
-   ],
-   "fiche": {
-    "titre": "la dernière marche",
-    "resume": "Ce niveau ne t'apprend presque rien de neuf, et c'est voulu : **il assemble**. En 9 niveaux, tu as appris à lire le désir (le moteur, le cercle, la balance), à préparer son terrain, à rester ⟨entière|entier⟩ sous le regard, à raviver, à respirer, à traverser. La dernière marche fait 3 choses : elle **mesure le chemin** (ta toute première photo t'attend plus bas), elle pose la **culture** qui gouvernera toute la suite (le consentement enthousiaste, session 2), et elle construit **l'artefact final** : votre laboratoire intime, un objet simple et vivant qui contiendra vos outils élus, votre carte des curiosités, votre plan de traversée et votre rituel d'entretien. L'idée la plus importante de la session tient en une phrase : **le plus grand acquis n'est pas ce qui a changé entre vous, c'est ce que vous savez faire de ce qui arrive**. Les saisons continueront de venir : des trimestres saturés, des inédits, des déserts peut-être. La différence, c'est qu'elles ne vous trouveront plus démunis.",
-    "contenu": "Promesse tenue : le niveau 10 clôt la dimension : votre laboratoire intime. Tu vas y assembler tout ce que la dimension t'a appris en un système à vous, mesurer le chemin parcouru depuis ta toute première photo, et repartir avec un rituel qui gardera votre désir vivant, avec ou sans le programme. Bienvenue dans la dernière marche.\n\npourquoi « laboratoire » ? Parce qu'un laboratoire n'est ni un protocole ni un règlement : c'est un lieu où on observe avec curiosité, où on essaie petit, où l'erreur est une donnée et jamais une faute. C'est l'esprit exact de la dimension : des hypothèses plutôt que des verdicts, des gestes petits, gratuits et tenus, et la loi de la porte du tout premier niveau (proposer, accueillir, ne jamais forcer) comme règle du jeu. Et maintenant, la mesure promise : rouvre ta photo de départ, celle du niveau 1, ton « avant » officiel. Relis-la lentement. Ce qui a bougé n'est pas toujours spectaculaire : souvent, c'est une langue (vous savez vous dire), une paix (le non ne fait plus peur), une adresse (savoir où appuyer, où desserrer). C'est ça, le chemin. (Repli si la photo n'est pas disponible : décris de mémoire où vous en étiez il y a 10 niveaux, et compare.)"
-   },
-   "exercices": [
-    {
-     "id": "INT.10.S1.E1",
-     "type": "qcm",
-     "question": "À quoi sert ce dernier niveau ?",
-     "options": [
-      "à apprendre une dernière grande technique",
-      "à assembler : mesurer le chemin, poser la culture du oui qui a envie, et construire votre laboratoire intime",
-      "à passer un examen final",
-      "à vérifier que tout est devenu parfait"
-     ],
-     "bonneReponse": 1,
-     "feedback": "rien à réussir, rien à prouver : la dimension ne s'est jamais mesurée en performances. Elle se termine comme elle a vécu : des outils, une culture, et vous 2 aux commandes."
-    },
-    {
-     "id": "INT.10.S1.E2",
-     "type": "remise_en_ordre",
-     "consigne": "Remets dans l'ordre le voyage de la dimension, en 4 grandes étapes.",
-     "items": [
-      "Protéger et faire durer : l'équilibre, la respiration, les traversées.",
-      "Comprendre le désir : le moteur, le cercle, le paradoxe de la proximité.",
-      "Co-créer la suite : le laboratoire, sa culture, son rituel.",
-      "Cultiver le quotidien : le terrain, les dépôts, la vraie nouveauté."
-     ],
-     "ordreCorrect": [
-      1,
-      3,
-      0,
-      2
-     ],
-     "feedback": "comprendre, cultiver, protéger, co-créer : le voyage exact de tes 10 niveaux. Remarque la logique : on n'a jamais commencé par les gestes, on a commencé par la lecture, et chaque étape a rendu la suivante possible."
-    },
-    {
-     "id": "INT.10.S1.E3",
-     "type": "vrai_faux",
-     "affirmation": "Si des saisons difficiles reviennent après le programme, c'est que la dimension a échoué.",
-     "bonneReponse": false,
-     "feedback": "les saisons reviendront, c'est la vie des couples : la dimension n'a jamais promis un ciel fixe, elle a promis des outils pour tous les temps. Le plus grand acquis n'est pas ce qui a changé entre vous, c'est ce que vous savez faire de ce qui arrive."
-    },
-    {
-     "id": "INT.10.S1.E4",
-     "type": "association",
-     "consigne": "Associe chaque situation d'avenir à l'outil que la dimension t'a laissé.",
-     "gauche": [
-      "Un trimestre saturé s'annonce, le terrain va prendre cher.",
-      "Une routine douce s'installe, un peu trop douce.",
-      "Le désir se tait depuis des semaines, l'inquiétude monte.",
-      "L'un de vous 2 rentre d'une longue absence."
-     ],
-     "droite": [
-      "le rendez-vous inédit et la réserve d'idées : la vraie nouveauté se fabrique",
-      "le sas du soir et les dépôts : protéger les interstices avant qu'ils disparaissent",
-      "les 2 premières minutes : le retour appartient au lien, la logistique attendra",
-      "la lecture des saisons, puis le plan de traversée : une saison, pas un verdict"
-     ],
-     "paires": [
-      [
-       0,
-       1
+      "numero": 1,
+      "titre": "le chemin parcouru",
+      "rappels": [
+        {
+          "id": "INT.10.S1.R1",
+          "type": "qcm",
+          "question": "Un désert, est-ce un verdict sur l'amour ?",
+          "options": [
+            "oui : quand le désir se tait, l'amour s'en va",
+            "non, une saison avec des freins qui campent : le silence du désir parle rarement d'amour ; la lecture d'abord, les pas ensuite",
+            "oui, c'est la preuve d'une incompatibilité",
+            "c'est une anomalie qu'il faut forcer à finir"
+          ],
+          "bonneReponse": 1,
+          "feedback": "une saison, pas une sentence : on lit avant d'agir."
+        },
+        {
+          "id": "INT.10.S1.R2",
+          "type": "qcm",
+          "question": "Le désir se doit-il ?",
+          "options": [
+            "oui, après un certain temps on se doit des choses",
+            "jamais : il se rencontre, il ne se rembourse pas ; le compteur se suspend à voix haute, et aucune tendresse n'est un acompte",
+            "seulement les jours de fête",
+            "oui, c'est le devoir conjugal"
+          ],
+          "bonneReponse": 1,
+          "feedback": "personne ne doit rien : c'est dans l'espace hors dette que le désir revient."
+        },
+        {
+          "id": "INT.10.S1.R3",
+          "type": "qcm",
+          "question": "La règle du geste sans suite :",
+          "options": [
+            "escalader vite pour relancer la machine",
+            "annoncé à voix haute (« juste ça, promis ») et la promesse tenue : c'est elle qui désactive la dette et rouvre les portes",
+            "toucher sans rien dire, par surprise",
+            "un grand geste, rare et marquant"
+          ],
+          "bonneReponse": 1,
+          "feedback": "c'est parce qu'il ne mène nulle part qu'il rouvre tout."
+        },
+        {
+          "id": "INT.10.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Vérification de ta prédiction",
+          "rappelStockage": {
+            "exerciceId": "INT.9.S5.PRED",
+            "etiquette": "Ta prédiction du niveau 9",
+            "repli": "Repense simplement à ton geste préféré de toute la dimension."
+          },
+          "question": "Au niveau 9, tu avais choisi ton geste (un geste sans suite ou ta porte si vous traversiez, un geste d'entretien sinon) et prédit son effet : un rapprochement perceptible, un moment doux sans plus, ou pas d'effet visible. Verdict ?",
+          "options": [
+            "Le rapprochement est venu",
+            "Un moment doux, sans plus",
+            "Rien de visible"
+          ],
+          "feedbacksParOption": [
+            "le chemin répond, et tu sais désormais pourquoi.",
+            "c'est ce qu'un geste gratuit promettait : un dépôt.",
+            "une information fidèle : les tendances comptent, jamais les soirées, et ce dernier niveau range la patience parmi vos outils."
+          ],
+          "stocke": true
+        }
       ],
-      [
-       1,
-       0
-      ],
-      [
-       2,
-       3
-      ],
-      [
-       3,
-       2
-      ]
-     ],
-     "feedback": "4 futurs plausibles, 4 réponses déjà dans ta boîte : voilà ce que « mesurer le chemin » veut dire. La session 5 rangera tout ça dans le laboratoire, pour que le bon outil se trouve en 10 secondes le jour venu."
-    },
-    {
-     "id": "INT.10.S1.E5",
-     "type": "auto_positionnement",
-     "rappelStockage": {
-      "exerciceId": "INT.1.S5.E5",
-      "etiquette": "Ta photo de départ (niveau 1)",
-      "repli": "Décris de mémoire où vous en étiez il y a 10 niveaux, et compare avec aujourd'hui."
-     },
-     "question": "Photo de départ sous les yeux (ou de mémoire) : qu'est-ce qui a le plus bougé depuis le niveau 1 : votre langue commune, votre paix avec le non, votre adresse (savoir où appuyer, où desserrer), ou surtout ta lecture à toi ?",
-     "options": [
-      "Votre langue commune",
-      "Votre paix avec le non",
-      "Votre adresse (où appuyer, où desserrer)",
-      "Surtout ma lecture à moi"
-     ],
-     "feedbackCommun": "les 4 réponses sont des victoires, et la dernière autant que les autres : une personne qui lit mieux change déjà le système à elle seule. Ta réponse est stockée : elle ouvrira ton verdict de laboratoire en session 5, face à ta photo de départ.",
-     "stocke": true
-    }
-   ],
-   "memo": {
-    "id": "INT.10.F1",
-    "texte": "la dernière marche assemble : mesurer le chemin depuis la photo de départ, poser la culture du oui qui a envie, construire le laboratoire. Le plus grand acquis n'est pas ce qui a changé entre vous, c'est ce que vous savez faire de ce qui arrive."
-   },
-   "action": {
-    "declencheur": "ce soir, 10 minutes au calme.",
-    "action": "relis ta photo de départ (ou reconstitue-la de mémoire) et note 3 choses qui ont bougé : une dans votre langue, une dans vos gestes, une dans ta lecture à toi.",
-    "variante": "lisez vos photos de départ chacun de votre côté, puis échangez une seule phrase : « ce qui a le plus changé pour moi, c'est... »",
-    "varianteBis": "ajoute la chose qui n'a pas encore bougé, sans te juger : le laboratoire est fait pour elle aussi.",
-    "varianteBisLabel": "Variante solo"
-   },
-   "aDemain": "demain, le fronton du laboratoire : le consentement enthousiaste, ou pourquoi les couples où le non est facile sont ceux où les oui abondent."
-  },
-  {
-   "numero": 2,
-   "titre": "le oui qui a envie",
-   "rappels": [
-    {
-     "id": "INT.10.S2.R1",
-     "type": "qcm",
-     "question": "À quoi sert la dernière marche (session 1) ?",
-     "options": [
-      "à passer un dernier examen",
-      "à assembler : mesurer le chemin, poser la culture, construire le laboratoire ; rien à réussir, des outils et vous 2 aux commandes",
-      "à tout rendre parfait avant la fin",
-      "à apprendre une dernière grande technique"
-     ],
-     "bonneReponse": 1,
-     "feedback": "la dimension se termine comme elle a vécu : des outils, une culture, vous aux commandes."
-    },
-    {
-     "id": "INT.10.S2.R2",
-     "type": "qcm",
-     "question": "Le plus grand acquis de la dimension (session 1) ?",
-     "options": [
-      "ce qui a changé entre vous, mesuré en performances",
-      "pas ce qui a changé entre vous : ce que vous savez faire de ce qui arrive ; les saisons reviendront et ne vous trouveront plus démunis",
-      "avoir atteint un désir parfait et stable",
-      "ne plus jamais traverser de saison difficile"
-     ],
-     "bonneReponse": 1,
-     "feedback": "des outils pour tous les temps, pas un ciel fixe."
-    }
-   ],
-   "fiche": {
-    "titre": "le fronton du laboratoire",
-    "resume": "Avant d'assembler le laboratoire, il lui faut son **fronton** : la règle gravée au-dessus de la porte, celle qui gouverne tout ce qui entre. La voici : **on ne fait entrer au laboratoire que ce qui donne envie aux 2**. C'est le **consentement enthousiaste**, et c'est bien plus qu'une règle de sécurité : c'est une culture. La nuance : le consentement minimal demande « est-ce que ça va ? » (l'absence de non) ; la culture du laboratoire demande « est-ce que ça donne envie ? » (la présence d'un oui). **Un oui qui a envie, jamais un oui qui cède.** Tu reconnais le socle posé au tout premier niveau, la loi de la porte : proposer, accueillir, ne jamais forcer. La dimension entière a construit dessus : le cercle et sa sortie ouverte, le non accueilli comme un dépôt, la dette démontée. Le fronton en fait une culture quotidienne, avec ses 3 pratiques : **tout peut se proposer** (aucune curiosité n'est honteuse à dire), **tout peut se décliner** (le « pas pour moi » est une réponse complète, sans procès ni dette), et **le oui se vérifie à l'envie, pas au silence**. Et voici le paradoxe qui fait la richesse des couples qui vivent comme ça : **plus le non est facile, plus les oui sont nombreux**. Parce qu'un oui prononcé dans un espace où le non était possible est un vrai oui : il se donne plus souvent, et il vaut plus cher.",
-    "contenu": "d'où vient ce paradoxe ? De la mécanique que tu connais par cœur : la pression est le frein le plus lourd. Quand dire non coûte (une bouderie, une facture, une négociation), le système entier se crispe : on évite les situations où la question pourrait se poser, et les occasions fondent. Quand le non est accueilli avec chaleur, la proposition redevient légère, donc fréquente, donc les oui aussi. Ta photo du désir (niveau 2) et ta balance (niveau 3) racontent déjà votre version de cette mécanique : où en êtes-vous, chacun, entre l'élan et l'effort ? (Repli si ces données manquent : demande-toi simplement si ton dernier oui était une envie ou une concession.) Précision d'équité : la culture vaut dans les 2 sens et pour tous les registres, du baiser au projet du samedi. Et précision de sécurité, une dernière fois : un oui obtenu par usure, bouderie ou chantage n'est pas un oui, et si c'est un climat installé, la porte s'appelle un professionnel, tôt et sans drame."
-   },
-   "exercices": [
-    {
-     "id": "INT.10.S2.E1",
-     "type": "vrai_faux",
-     "affirmation": "Dans la culture du laboratoire, l'objectif est d'obtenir le moins de non possible.",
-     "bonneReponse": false,
-     "feedback": "l'objectif est que le non soit facile : c'est lui qui rend les oui vrais et nombreux. Un couple où le non coûte cher est un couple où les propositions se raréfient : le fronton protège exactement l'inverse."
-    },
-    {
-     "id": "INT.10.S2.E2",
-     "type": "association",
-     "consigne": "Associe chaque scène à ce qu'elle révèle du fronton.",
-     "gauche": [
-      "« Pas pour moi, ce soir. » Et la soirée reste douce, sans facture.",
-      "Un oui du bout des lèvres, pour éviter la déception d'en face.",
-      "« J'ai une idée un peu bête, je peux te la dire ? » Rires, et la proposition sort.",
-      "Vérifier l'envie dans les yeux avant de continuer, plutôt que l'absence de refus."
-     ],
-     "droite": [
-      "le oui qui cède : légal, mais hors culture, il fatigue le système",
-      "le non complet, accueilli : le fronton en action, et un dépôt au passage",
-      "le oui qui se vérifie à l'envie : la présence d'un élan, pas le silence",
-      "tout peut se proposer : la sécurité qui libère la parole"
-     ],
-     "paires": [
-      [
-       0,
-       1
-      ],
-      [
-       1,
-       0
-      ],
-      [
-       2,
-       3
-      ],
-      [
-       3,
-       2
-      ]
-     ],
-     "feedback": "la scène 2 mérite l'attention : personne n'a rien exigé, et pourtant le fronton est absent. La culture se joue moins dans les grandes limites que dans la qualité ordinaire des oui. C'est exigeant, et c'est ce qui rend un couple inusable."
-    },
-    {
-     "id": "INT.10.S2.E3",
-     "type": "qcm",
-     "question": "Pourquoi « plus le non est facile, plus les oui sont nombreux » ?",
-     "options": [
-      "ce n'est pas vrai, c'est l'inverse",
-      "parce qu'un non sans coût garde les propositions légères et fréquentes : le système se détend, et les vraies envies ont la place d'exister",
-      "parce que les gens disent oui par gratitude",
-      "par magie"
-     ],
-     "bonneReponse": 1,
-     "feedback": "c'est la mécanique des freins appliquée à la culture : la pression crispe, la sécurité détend. Tu l'as vue partout dans la dimension : le non accueilli du niveau 5, la sortie ouverte du niveau 2, la dette démontée du niveau 9. Le fronton en fait une loi de maison."
-    },
-    {
-     "id": "INT.10.S2.E4",
-     "type": "qcm",
-     "question": "«p» te propose quelque chose qui ne te dit rien du tout. Dans la culture du laboratoire, la meilleure réponse ?",
-     "options": [
-      "accepter quand même : c'est le geste qui compte",
-      "« pas pour moi, celle-là. Mais j'aime que tu proposes : continue. »",
-      "refuser en soupirant pour décourager la prochaine",
-      "faire semblant d'y réfléchir pendant des jours"
-     ],
-     "bonneReponse": 1,
-     "feedback": "le non complet qui protège la proposition : c'est le geste le plus précieux de la culture. Tu déclines la chose, tu célèbres l'élan : «p» repartira avec l'envie de proposer encore, et le laboratoire reste vivant. Un non bien accueilli d'un côté, bien formulé de l'autre : le fronton tient à ces 2 bouts."
-    },
-    {
-     "id": "INT.10.S2.E5",
-     "type": "remise_en_ordre",
-     "consigne": "Remets dans l'ordre la vie d'une proposition dans la culture du laboratoire.",
-     "items": [
-      "Le oui s'il a envie, ou le « pas pour moi » complet et sans facture.",
-      "L'idée se propose, librement, même un peu bête.",
-      "La suite : essai léger ou proposition suivante, le jeu continue.",
-      "L'accueil : merci pour l'élan, quelle que soit la réponse à venir."
-     ],
-     "ordreCorrect": [
-      1,
-      3,
-      0,
-      2
-     ],
-     "feedback": "proposer, accueillir, répondre, continuer : tu reconnais la loi de la porte du niveau 1, devenue culture complète. Note l'étape de l'accueil, souvent sautée : accueillir l'élan avant même de répondre à l'idée, c'est elle qui garde le laboratoire ouvert."
-    }
-   ],
-   "memo": {
-    "id": "INT.10.F2",
-    "texte": "le fronton du laboratoire : on n'y fait entrer que ce qui donne envie aux 2. Un oui qui a envie, jamais un oui qui cède ; tout peut se proposer, tout peut se décliner sans facture ; et plus le non est facile, plus les oui sont nombreux, et vrais."
-   },
-   "action": {
-    "declencheur": "à la prochaine proposition, dans un sens ou dans l'autre.",
-    "action": "joue le fronton : si tu proposes, accueille la réponse comme un dépôt quel qu'elle soit ; si tu réponds, vérifie ton envie avant ton réflexe, et offre un oui vrai ou un « pas pour moi » complet.",
-    "variante": "racontez-vous le fronton et adoptez-le à voix haute : « chez nous, on ne fait que ce qui donne envie aux 2. »",
-    "varianteBis": "repense à ton dernier oui qui cédait, sans te juger : note ce qu'un « pas pour moi » aurait changé.",
-    "varianteBisLabel": "Variante solo"
-   },
-   "aDemain": "demain, l'outil le plus joyeux du niveau : les conversations d'exploration, ou l'art de parler de tout ça loin du feu, en riant."
-  },
-  {
-   "numero": 3,
-   "titre": "les conversations d'exploration",
-   "rappels": [
-    {
-     "id": "INT.10.S3.R1",
-     "type": "qcm",
-     "question": "Le fronton du laboratoire (session 2) :",
-     "options": [
-      "le plus motivé décide",
-      "on n'y fait entrer que ce qui donne envie aux 2 : un oui qui a envie, jamais un oui qui cède, et le « pas pour moi » sans facture",
-      "tout se négocie à parts égales",
-      "l'important est d'éviter les non"
-     ],
-     "bonneReponse": 1,
-     "feedback": "la présence d'un élan, pas l'absence d'un refus."
-    },
-    {
-     "id": "INT.10.S3.R2",
-     "type": "qcm",
-     "question": "Pourquoi le non facile multiplie-t-il les oui (session 2) ?",
-     "options": [
-      "parce que les gens culpabilisent",
-      "parce qu'il garde les propositions légères et fréquentes : le système se détend, et les vraies envies ont la place d'exister",
-      "parce que le oui devient une politesse",
-      "ce n'est pas vrai, c'est l'inverse"
-     ],
-     "bonneReponse": 1,
-     "feedback": "la pression crispe, la sécurité détend : le paradoxe le plus rentable de la dimension."
-    }
-   ],
-   "fiche": {
-    "titre": "à froid et en riant",
-    "resume": "Comment un couple découvre-t-il ce qui donne envie aux 2 ? Pas en devinant, pas dans le feu du moment : en **conversant d'exploration**. C'est l'outil le plus joyeux de la dimension, et il a 2 règles d'or. **À froid** : loin de l'intimité elle-même, en marchant, en cuisinant, un dimanche : parce qu'à froid, le non ne blesse personne, le oui n'engage à rien tout de suite, et la parole est libre. **Avec légèreté** : le ton de la curiosité, pas du dossier : on explore des versions possibles de vous, on ne négocie pas un contrat. L'outil concret s'appelle la **carte des curiosités**, à 3 colonnes : **envie** (ce qui me tente vraiment), **curieux** (ce que j'aimerais peut-être explorer, sans certitude), **pas pour moi** (ma réponse complète, que moi seul peux rouvrir un jour). Chacun remplit sa carte de son côté, puis on compare au calme : les envies communes deviennent des idées de laboratoire, les curiosités communes des explorations légères possibles, et les « pas pour moi » deviennent des frontières respectées, sans discussion. Règle absolue héritée du fronton : **aucune curiosité n'est due**. Mettre « curieux » n'est pas promettre, comparer n'est pas négocier, et la carte de l'autre se reçoit comme un cadeau de confiance, jamais comme une liste de commandes.",
-    "contenu": "pourquoi la carte marche-t-elle mieux que les devinettes ? Parce que la dimension te l'a appris cent fois : les corps et les envies ne se lisent pas dans les pensées, ils se disent. C'est la cousine directe de la carte des langages, si tu as suivi la dimension Langages d'amour (sinon, l'essentiel en une phrase : chacun a sa façon préférée de recevoir l'attention, et la connaître vaut mieux que la deviner). 2 usages précieux de la conversation d'exploration. D'abord, c'est la maison naturelle de la **vérité différée** : si, au niveau 6, tu avais gardé pour plus tard une préférence jamais dite, la conversation à froid et légère est son moment idéal : une fenêtre, en douceur, jamais une facture, et seulement si tu le veux. Ensuite, c'est le fournisseur officiel du **rendez-vous inédit** : la colonne « curieux » croisée est une réserve d'idées à ciel ouvert. Dernier conseil : commencez petit et drôle (« danser dans le salon un samedi », « un bain à 2 sans téléphone ») : la carte n'est pas l'inventaire de l'extraordinaire, c'est le catalogue de vos versions possibles, des plus simples aux plus audacieuses."
-   },
-   "exercices": [
-    {
-     "id": "INT.10.S3.E1",
-     "type": "qcm",
-     "question": "Vous voulez essayer votre première conversation d'exploration. Le meilleur cadre ?",
-     "options": [
-      "au lit, dans le moment : c'est le sujet, autant le traiter sur place",
-      "en marchant dimanche, cartes remplies chacun de son côté avant, ton léger : « on compare nos réponses ? »",
-      "un soir de tension, pour crever l'abcès",
-      "par messages, en pleine réunion de «p»"
-     ],
-     "bonneReponse": 1,
-     "feedback": "à froid (le non ne blesse pas, le oui n'engage pas tout de suite) et en riant (la curiosité, pas le dossier) : les 2 règles d'or réunies. Le a est le contre-cadre exact : dans le moment, chaque mot pèse une tonne."
-    },
-    {
-     "id": "INT.10.S3.E2",
-     "type": "qcm",
-     "question": "En quoi la carte des curiosités est-elle cousine de la carte des langages ?",
-     "options": [
-      "elles n'ont rien à voir",
-      "même principe : les préférences ne se devinent pas, elles se disent : connaître la carte de l'autre vaut mieux que jouer aux devinettes",
-      "la carte des langages la remplace",
-      "les 2 servent à corriger l'autre"
-     ],
-     "bonneReponse": 1,
-     "feedback": "si tu as suivi Langages d'amour, tu reconnais le geste : demander plutôt que supposer. Sinon, l'essentiel : chacun a sa façon préférée de recevoir l'attention, et l'intimité obéit à la même loi : la connaissance déclarée bat la télépathie."
-    },
-    {
-     "id": "INT.10.S3.E3",
-     "type": "tri",
-     "consigne": "Trie ces 6 usages de la carte des curiosités : l'esprit du laboratoire, ou la dérive ?",
-     "categories": [
-      "L'esprit du laboratoire",
-      "La dérive"
-     ],
-     "items": [
-      {
-       "texte": "« Tu as mis curieux le mois dernier, donc ce soir on le fait. »",
-       "categorie": 1
+      "fiche": {
+        "titre": "la dernière marche",
+        "resume": "Ce niveau n'apprend presque rien de neuf : **il assemble**. Il fait 3 choses : il **mesure le chemin parcouru** depuis ta photo de départ, il pose la **culture** qui gouvernera la suite (le consentement enthousiaste, session 2), et il construit **votre laboratoire intime**, un objet simple qui rangera vos outils, votre carte et votre rituel. L'idée à retenir : le plus grand acquis, c'est ce que vous savez faire de ce qui arrive.",
+        "contenu": "Promesse tenue : le niveau 10 clôt la dimension : votre laboratoire intime. Tu vas y assembler tout ce que la dimension t'a appris en un système à vous, mesurer le chemin parcouru depuis ta toute première photo, et repartir avec un rituel qui gardera votre désir vivant, avec ou sans le programme. Bienvenue dans la dernière marche.\n\nPourquoi « laboratoire » ? Parce qu'un laboratoire n'est ni un protocole ni un règlement : c'est un lieu où on observe avec curiosité, où on essaie petit, où l'erreur est une information et jamais une faute. C'est exactement l'esprit de la dimension : des hypothèses plutôt que des verdicts, des gestes petits, gratuits et tenus, et la loi de la porte du tout premier niveau (proposer, accueillir, ne jamais forcer) comme règle du jeu. Et maintenant, la mesure promise : rouvre ta photo de départ, celle du niveau 1, ton « avant » officiel. Relis-la lentement. Ce qui a bougé n'est pas toujours spectaculaire : souvent, c'est une langue commune (vous savez vous dire), une paix (le non ne fait plus peur), une adresse (savoir où appuyer, où desserrer). C'est ça, le chemin. (Repli si la photo n'est pas disponible : décris de mémoire où vous en étiez il y a 10 niveaux, et compare.)"
       },
-      {
-       "texte": "Les « pas pour moi » comparés sans un mot de débat : frontières posées.",
-       "categorie": 0
+      "exercices": [
+        {
+          "id": "INT.10.S1.E1",
+          "type": "qcm",
+          "question": "À quoi sert ce dernier niveau ?",
+          "options": [
+            "à apprendre une dernière grande technique",
+            "à assembler : mesurer le chemin, poser la culture du oui qui a envie, et construire votre laboratoire intime",
+            "à passer un examen final",
+            "à vérifier que tout est devenu parfait"
+          ],
+          "bonneReponse": 1,
+          "feedback": "rien à réussir, rien à prouver : la dimension ne s'est jamais mesurée en performances. Elle se termine comme elle a vécu, avec des outils, une culture, et vous 2 aux commandes."
+        },
+        {
+          "id": "INT.10.S1.E2",
+          "type": "remise_en_ordre",
+          "consigne": "Remets dans l'ordre le voyage de la dimension, en 4 grandes étapes.",
+          "items": [
+            "Protéger et faire durer : l'équilibre, la respiration, les traversées.",
+            "Comprendre le désir : le moteur, le cercle, le paradoxe de la proximité.",
+            "Co-créer la suite : le laboratoire, sa culture, son rituel.",
+            "Cultiver le quotidien : le terrain, les dépôts, la vraie nouveauté."
+          ],
+          "ordreCorrect": [1, 3, 0, 2],
+          "feedback": "comprendre, cultiver, protéger, co-créer : le voyage exact de tes 10 niveaux. On n'a jamais commencé par les gestes, mais par la lecture, et chaque étape a rendu la suivante possible."
+        },
+        {
+          "id": "INT.10.S1.E3",
+          "type": "vrai_faux",
+          "affirmation": "Si des saisons difficiles reviennent après le programme, c'est que la dimension a échoué.",
+          "bonneReponse": false,
+          "feedback": "les saisons reviendront, c'est la vie des couples : la dimension n'a jamais promis un ciel fixe, elle a promis des outils pour tous les temps."
+        },
+        {
+          "id": "INT.10.S1.E4",
+          "type": "association",
+          "consigne": "Associe chaque situation d'avenir à l'outil que la dimension t'a laissé.",
+          "gauche": [
+            "Un trimestre saturé s'annonce, le terrain va prendre cher.",
+            "Une routine douce s'installe, un peu trop douce.",
+            "Le désir se tait depuis des semaines, l'inquiétude monte.",
+            "L'un de vous 2 rentre d'une longue absence."
+          ],
+          "droite": [
+            "le rendez-vous inédit et la réserve d'idées : la vraie nouveauté se fabrique",
+            "le sas du soir et les dépôts : protéger les interstices avant qu'ils disparaissent",
+            "les 2 premières minutes : le retour appartient au lien, la logistique attendra",
+            "la lecture des saisons, puis le plan de traversée : une saison, pas un verdict"
+          ],
+          "paires": [[0, 1], [1, 0], [2, 3], [3, 2]],
+          "feedback": "4 futurs plausibles, 4 réponses déjà dans ta boîte : voilà ce que veut dire mesurer le chemin. La session 5 rangera tout ça dans le laboratoire."
+        },
+        {
+          "id": "INT.10.S1.E5",
+          "type": "auto_positionnement",
+          "rappelStockage": {
+            "exerciceId": "INT.1.S5.E5",
+            "etiquette": "Ta photo de départ (niveau 1)",
+            "repli": "Décris de mémoire où vous en étiez il y a 10 niveaux, et compare avec aujourd'hui."
+          },
+          "question": "Photo de départ sous les yeux (ou de mémoire) : qu'est-ce qui a le plus bougé depuis le niveau 1 : votre langue commune, votre paix avec le non, votre adresse (savoir où appuyer, où desserrer), ou surtout ta lecture à toi ?",
+          "options": [
+            "Votre langue commune",
+            "Votre paix avec le non",
+            "Votre adresse (où appuyer, où desserrer)",
+            "Surtout ma lecture à moi"
+          ],
+          "feedbackCommun": "les 4 réponses sont des victoires, et la dernière autant que les autres : une personne qui lit mieux change déjà le système à elle seule. Ta réponse est stockée, elle ouvrira ton verdict de laboratoire en session 5.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "INT.10.F1",
+        "texte": "la dernière marche assemble : mesurer le chemin depuis la photo de départ, poser la culture du oui qui a envie, construire le laboratoire. Le plus grand acquis, ce n'est pas ce qui a changé entre vous : c'est ce que vous savez faire de ce qui arrive."
       },
-      {
-       "texte": "« J'ai une colonne envie un peu vide en ce moment, et c'est ma météo, pas une faute. »",
-       "categorie": 0
+      "action": {
+        "declencheur": "ce soir, 10 minutes au calme.",
+        "action": "relis ta photo de départ (ou reconstitue-la de mémoire) et note 3 choses qui ont bougé : une dans votre langue, une dans vos gestes, une dans ta lecture à toi.",
+        "variante": "lisez vos photos de départ chacun de votre côté, puis échangez une seule phrase : « ce qui a le plus changé pour moi, c'est... »",
+        "varianteBis": "ajoute la chose qui n'a pas encore bougé, sans te juger : le laboratoire est fait pour elle aussi.",
+        "varianteBisLabel": "Variante solo"
       },
-      {
-       "texte": "Ressortir la carte de l'autre pendant une dispute, comme pièce à conviction.",
-       "categorie": 1
+      "aDemain": "demain, le fronton du laboratoire : le consentement enthousiaste, ou pourquoi les couples où le non est facile sont ceux où les oui abondent."
+    },
+    {
+      "numero": 2,
+      "titre": "le oui qui a envie",
+      "rappels": [
+        {
+          "id": "INT.10.S2.R1",
+          "type": "qcm",
+          "question": "À quoi sert la dernière marche ?",
+          "options": [
+            "à passer un dernier examen",
+            "à assembler : mesurer le chemin, poser la culture, construire le laboratoire ; rien à réussir, des outils et vous 2 aux commandes",
+            "à tout rendre parfait avant la fin",
+            "à apprendre une dernière grande technique"
+          ],
+          "bonneReponse": 1,
+          "feedback": "la dimension se termine comme elle a vécu : des outils, une culture, vous aux commandes."
+        },
+        {
+          "id": "INT.10.S2.R2",
+          "type": "qcm",
+          "question": "Le plus grand acquis de la dimension ?",
+          "options": [
+            "ce qui a changé entre vous, mesuré en performances",
+            "pas ce qui a changé entre vous : ce que vous savez faire de ce qui arrive ; les saisons reviendront et ne vous trouveront plus démunis",
+            "avoir atteint un désir parfait et stable",
+            "ne plus jamais traverser de saison difficile"
+          ],
+          "bonneReponse": 1,
+          "feedback": "des outils pour tous les temps, pas un ciel fixe."
+        }
+      ],
+      "fiche": {
+        "titre": "le fronton du laboratoire",
+        "resume": "Le laboratoire a un **fronton** : la règle qui gouverne tout ce qui y entre. La voici : **on n'y fait entrer que ce qui donne envie aux 2**. C'est le **consentement enthousiaste** : pas juste l'absence de non, la présence d'un oui. Un **oui qui a envie**, jamais un oui qui cède. 3 règles : tout peut se proposer, tout peut se décliner sans facture, et plus le non est facile, plus les oui sont nombreux.",
+        "contenu": "D'où vient ce paradoxe ? De la mécanique que tu connais bien : la pression est le frein le plus lourd. Quand dire non coûte quelque chose (une bouderie, une dette, une négociation), tout le système se crispe : on évite les situations où la question pourrait se poser, et les occasions se raréfient. Quand le non est accueilli avec chaleur, la proposition redevient légère, donc fréquente, donc les oui aussi. Ta photo du désir (niveau 2) et ta balance (niveau 3) racontent déjà votre version de cette mécanique : où en êtes-vous, chacun, entre l'élan et l'effort ? (Repli si ces données manquent : demande-toi simplement si ton dernier oui était une envie ou une concession.) Une précision d'équité : cette culture vaut dans les 2 sens, et pour tous les registres, du baiser au projet du samedi. Et une précision de sécurité, une dernière fois : un oui obtenu par usure, bouderie ou chantage n'est pas un oui. Si c'est un climat installé, la porte s'appelle un professionnel, tôt et sans drame."
       },
-      {
-       "texte": "La colonne curieux croisée devient la réserve du prochain rendez-vous inédit.",
-       "categorie": 0
+      "exercices": [
+        {
+          "id": "INT.10.S2.E1",
+          "type": "vrai_faux",
+          "affirmation": "Dans la culture du laboratoire, l'objectif est d'obtenir le moins de non possible.",
+          "bonneReponse": false,
+          "feedback": "l'objectif est que le non soit facile : c'est lui qui rend les oui vrais et nombreux."
+        },
+        {
+          "id": "INT.10.S2.E2",
+          "type": "association",
+          "consigne": "Associe chaque scène à ce qu'elle révèle du fronton.",
+          "gauche": [
+            "« Pas pour moi, ce soir. » Et la soirée reste douce, sans facture.",
+            "Un oui du bout des lèvres, pour éviter la déception d'en face.",
+            "« J'ai une idée un peu bête, je peux te la dire ? » Rires, et la proposition sort.",
+            "Vérifier l'envie dans les yeux avant de continuer, plutôt que l'absence de refus."
+          ],
+          "droite": [
+            "le oui qui cède : légal, mais hors culture, il fatigue le système",
+            "le non complet, accueilli : le fronton en action, et un dépôt au passage",
+            "le oui qui se vérifie à l'envie : la présence d'un élan, pas le silence",
+            "tout peut se proposer : la sécurité qui libère la parole"
+          ],
+          "paires": [[0, 1], [1, 0], [2, 3], [3, 2]],
+          "feedback": "la scène 2 mérite l'attention : personne n'a rien exigé, et pourtant le fronton est absent. La culture se joue dans la qualité ordinaire des oui, pas dans les grandes limites."
+        },
+        {
+          "id": "INT.10.S2.E3",
+          "type": "qcm",
+          "question": "Pourquoi « plus le non est facile, plus les oui sont nombreux » ?",
+          "options": [
+            "ce n'est pas vrai, c'est l'inverse",
+            "parce qu'un non sans coût garde les propositions légères et fréquentes : le système se détend, et les vraies envies ont la place d'exister",
+            "parce que les gens disent oui par gratitude",
+            "par magie"
+          ],
+          "bonneReponse": 1,
+          "feedback": "la pression crispe, la sécurité détend : tu l'as vue partout dans la dimension, du non accueilli du niveau 5 à la dette démontée du niveau 9."
+        },
+        {
+          "id": "INT.10.S2.E4",
+          "type": "qcm",
+          "question": "«p» te propose quelque chose qui ne te dit rien du tout. Dans la culture du laboratoire, la meilleure réponse ?",
+          "options": [
+            "accepter quand même : c'est le geste qui compte",
+            "« pas pour moi, celle-là. Mais j'aime que tu proposes : continue. »",
+            "refuser en soupirant pour décourager la prochaine",
+            "faire semblant d'y réfléchir pendant des jours"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le non complet qui protège la proposition : c'est le geste le plus précieux de la culture. «p» repartira avec l'envie de proposer encore."
+        },
+        {
+          "id": "INT.10.S2.E5",
+          "type": "remise_en_ordre",
+          "consigne": "Remets dans l'ordre la vie d'une proposition dans la culture du laboratoire.",
+          "items": [
+            "Le oui s'il a envie, ou le « pas pour moi » complet et sans facture.",
+            "L'idée se propose, librement, même un peu bête.",
+            "La suite : essai léger ou proposition suivante, le jeu continue.",
+            "L'accueil : merci pour l'élan, quelle que soit la réponse à venir."
+          ],
+          "ordreCorrect": [1, 3, 0, 2],
+          "feedback": "proposer, accueillir, répondre, continuer : la loi de la porte du niveau 1, devenue culture complète. L'accueil, souvent sauté, c'est lui qui garde le laboratoire ouvert."
+        }
+      ],
+      "memo": {
+        "id": "INT.10.F2",
+        "texte": "le fronton du laboratoire : on n'y fait entrer que ce qui donne envie aux 2. Un oui qui a envie, jamais un oui qui cède ; tout peut se proposer, tout peut se décliner sans facture ; et plus le non est facile, plus les oui sont nombreux, et vrais."
       },
-      {
-       "texte": "Renégocier un « pas pour moi » toutes les semaines « au cas où ».",
-       "categorie": 1
+      "action": {
+        "declencheur": "à la prochaine proposition, dans un sens ou dans l'autre.",
+        "action": "joue le fronton : si tu proposes, accueille la réponse comme un dépôt, quelle qu'elle soit. Si tu réponds, vérifie ton envie avant ton réflexe, et offre un oui vrai ou un « pas pour moi » complet.",
+        "variante": "racontez-vous le fronton et adoptez-le à voix haute : « chez nous, on ne fait que ce qui donne envie aux 2. »",
+        "varianteBis": "repense à ton dernier oui qui cédait, sans te juger : note ce qu'un « pas pour moi » aurait changé.",
+        "varianteBisLabel": "Variante solo"
+      },
+      "aDemain": "demain, l'outil le plus joyeux du niveau : les conversations d'exploration, ou l'art de parler de tout ça loin du feu, en riant."
+    },
+    {
+      "numero": 3,
+      "titre": "les conversations d'exploration",
+      "rappels": [
+        {
+          "id": "INT.10.S3.R1",
+          "type": "qcm",
+          "question": "Le fronton du laboratoire :",
+          "options": [
+            "le plus motivé décide",
+            "on n'y fait entrer que ce qui donne envie aux 2 : un oui qui a envie, jamais un oui qui cède, et le « pas pour moi » sans facture",
+            "tout se négocie à parts égales",
+            "l'important est d'éviter les non"
+          ],
+          "bonneReponse": 1,
+          "feedback": "la présence d'un élan, pas l'absence d'un refus."
+        },
+        {
+          "id": "INT.10.S3.R2",
+          "type": "qcm",
+          "question": "Pourquoi le non facile multiplie-t-il les oui ?",
+          "options": [
+            "parce que les gens culpabilisent",
+            "parce qu'il garde les propositions légères et fréquentes : le système se détend, et les vraies envies ont la place d'exister",
+            "parce que le oui devient une politesse",
+            "ce n'est pas vrai, c'est l'inverse"
+          ],
+          "bonneReponse": 1,
+          "feedback": "la pression crispe, la sécurité détend : le paradoxe le plus rentable de la dimension."
+        }
+      ],
+      "fiche": {
+        "titre": "à froid et en riant",
+        "resume": "Comment un couple découvre-t-il ce qui donne envie aux 2 ? Pas en devinant, pas dans le feu du moment : en **conversant d'exploration**. C'est l'outil le plus joyeux de la dimension, et il a 2 règles d'or : à froid (loin de l'intimité elle-même) et avec légèreté (la curiosité, pas le dossier). L'outil concret : la **carte des curiosités**, à 3 colonnes (envie, curieux, pas pour moi). Règle absolue : **aucune curiosité n'est due**.",
+        "contenu": "Pourquoi la carte marche-t-elle mieux que les devinettes ? Parce que la dimension te l'a montré cent fois : les corps et les envies ne se lisent pas dans les pensées, ils se disent. C'est la cousine directe de la carte des langages, si tu as suivi la dimension Langages d'amour (sinon, l'essentiel : chacun a sa façon préférée de recevoir l'attention, et la connaître vaut mieux que la deviner).\n\n2 usages précieux de la conversation d'exploration. D'abord, c'est l'endroit naturel pour une **vérité différée** : si, au niveau 6, tu avais gardé pour plus tard une préférence jamais dite, la conversation à froid et légère est le bon moment, une fenêtre, jamais une facture, et seulement si tu le veux. Ensuite, c'est la source du **rendez-vous inédit** : la colonne « curieux » croisée est une réserve d'idées à ciel ouvert. Dernier conseil : commencez petit et drôle (« danser dans le salon un samedi », « un bain à 2 sans téléphone ») : la carte n'est pas l'inventaire de l'extraordinaire, c'est le catalogue de vos versions possibles, des plus simples aux plus audacieuses."
+      },
+      "exercices": [
+        {
+          "id": "INT.10.S3.E1",
+          "type": "qcm",
+          "question": "Vous voulez essayer votre première conversation d'exploration. Le meilleur cadre ?",
+          "options": [
+            "au lit, dans le moment : c'est le sujet, autant le traiter sur place",
+            "en marchant dimanche, cartes remplies chacun de son côté avant, ton léger : « on compare nos réponses ? »",
+            "un soir de tension, pour crever l'abcès",
+            "par messages, en pleine réunion de «p»"
+          ],
+          "bonneReponse": 1,
+          "feedback": "à froid (le non ne blesse pas) et en riant (la curiosité, pas le dossier) : les 2 règles d'or réunies. Le a est le contre-exemple exact : dans le moment, chaque mot pèse une tonne."
+        },
+        {
+          "id": "INT.10.S3.E2",
+          "type": "qcm",
+          "question": "En quoi la carte des curiosités est-elle cousine de la carte des langages ?",
+          "options": [
+            "elles n'ont rien à voir",
+            "même principe : les préférences ne se devinent pas, elles se disent : connaître la carte de l'autre vaut mieux que jouer aux devinettes",
+            "la carte des langages la remplace",
+            "les 2 servent à corriger l'autre"
+          ],
+          "bonneReponse": 1,
+          "feedback": "même principe que la carte des langages : les préférences se disent, elles ne se devinent pas. Connaître la carte de l'autre vaut toujours mieux que jouer aux devinettes."
+        },
+        {
+          "id": "INT.10.S3.E3",
+          "type": "tri",
+          "consigne": "Trie ces 6 usages de la carte des curiosités : l'esprit du laboratoire, ou la dérive ?",
+          "categories": ["L'esprit du laboratoire", "La dérive"],
+          "items": [
+            { "texte": "« Tu as mis curieux le mois dernier, donc ce soir on le fait. »", "categorie": 1 },
+            { "texte": "Les « pas pour moi » comparés sans un mot de débat : frontières posées.", "categorie": 0 },
+            { "texte": "« J'ai une colonne envie un peu vide en ce moment, et c'est ma météo, pas une faute. »", "categorie": 0 },
+            { "texte": "Ressortir la carte de l'autre pendant une dispute, comme pièce à conviction.", "categorie": 1 },
+            { "texte": "La colonne curieux croisée devient la réserve du prochain rendez-vous inédit.", "categorie": 0 },
+            { "texte": "Renégocier un « pas pour moi » toutes les semaines « au cas où ».", "categorie": 1 }
+          ],
+          "feedback": "les 3 dérives ont le même moteur : transformer une parole libre en obligation. Le jour où la carte devient un contrat, elle meurt, et la parole libre avec elle."
+        },
+        {
+          "id": "INT.10.S3.E4",
+          "type": "vrai_faux",
+          "affirmation": "La vérité différée du niveau 6, si elle existe, doit être dite pendant ce niveau.",
+          "bonneReponse": false,
+          "feedback": "rien n'est dû, pas même à un programme : le moment et le choix t'appartiennent entièrement. Une vérité offerte librement vaut toujours mieux qu'une vérité extraite."
+        },
+        {
+          "id": "INT.10.S3.E5",
+          "type": "auto_positionnement",
+          "question": "Ta future carte des curiosités, d'instinct : plutôt fournie en envies, plutôt riche en curiosités, plutôt structurée par tes « pas pour moi », ou encore floue ?",
+          "options": [
+            "Plutôt fournie en envies",
+            "Plutôt riche en curiosités",
+            "Plutôt structurée par mes « pas pour moi »",
+            "Encore floue"
+          ],
+          "feedbackCommun": "les 4 cartes sont de bonnes cartes : une colonne « envie » sobre est une météo, pas une faute, et des « pas pour moi » clairs sont un service rendu au couple. Ta réponse est stockée pour l'assemblage du laboratoire en session 5.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "INT.10.F3",
+        "texte": "la conversation d'exploration : à froid et en riant. La carte des curiosités : envie, curieux, pas pour moi, chacun la sienne, comparée au calme. Aucune curiosité n'est due, la carte est un cadeau de confiance, et la colonne curieux croisée nourrit vos inédits."
+      },
+      "action": {
+        "declencheur": "cette semaine, un moment léger, choisi par toi.",
+        "action": "remplis ta carte des curiosités, seul et sans te retenir : 3 colonnes, du plus simple au plus audacieux. Ne la montre pas encore, la session 5 lui donnera son cadre.",
+        "variante": "si l'envie est là des 2 côtés, proposez la comparaison en marchant : « et si on comparait nos cartes dimanche ? »",
+        "varianteBis": "note aussi la version de toi que ta carte dessine : c'est elle que le laboratoire va servir.",
+        "varianteBisLabel": "Variante solo"
+      },
+      "aDemain": "demain, la bonne nouvelle que personne n'annonce : votre intimité va changer, encore, et c'est exactement ce qu'on va célébrer."
+    },
+    {
+      "numero": 4,
+      "titre": "une intimité qui évolue",
+      "rappels": [
+        {
+          "id": "INT.10.S4.R1",
+          "type": "qcm",
+          "question": "Les 2 règles d'or de la conversation d'exploration :",
+          "options": [
+            "dans le moment et sérieusement",
+            "à froid (le non ne blesse pas, le oui n'engage pas tout de suite) et avec légèreté (la curiosité, pas le dossier) ; la carte : envie, curieux, pas pour moi",
+            "par surprise et par écrit",
+            "uniquement en cas de problème"
+          ],
+          "bonneReponse": 1,
+          "feedback": "loin du feu, la parole est libre : c'est le climat de la carte des curiosités."
+        },
+        {
+          "id": "INT.10.S4.R2",
+          "type": "qcm",
+          "question": "Un oui qui cède, c'est grave ?",
+          "options": [
+            "oui, c'est une faute à corriger",
+            "ce n'est pas une faute, c'est hors culture : il fatigue le système ; le fronton veut des oui qui ont envie, et des non sans facture",
+            "non, c'est même l'idéal du compromis",
+            "ça n'existe pas dans un couple qui s'aime"
+          ],
+          "bonneReponse": 1,
+          "feedback": "légal, mais hors culture : la qualité ordinaire des oui fait le couple inusable."
+        }
+      ],
+      "fiche": {
+        "titre": "le désir n'a pas d'âge d'or",
+        "resume": "Vérité simple : **votre intimité va changer, encore**. Les corps changent, les envies se déplacent, et celle d'aujourd'hui ne sera pas celle de demain. Beaucoup vivent ça comme une perte, en regardant en arrière. Le laboratoire regarde devant : **un désir qui change n'est pas un désir qui s'abîme**. Il demande juste de l'**entretien** : un rituel léger, avec 3 questions simples (la météo, le merci, l'envie).",
+        "contenu": "Un mot d'équilibre, parce que le zèle guette en fin de programme : **le laboratoire sert la vie, jamais l'inverse**. Le signe que tout va bien, c'est un rituel léger, attendu, parfois sauté sans drame, il reprend, voilà tout. Le signe d'un excès : tout mesurer, tout noter, tout ritualiser, plus une once de spontanéité. À ce stade, la meilleure façon d'utiliser les outils, c'est d'en poser la moitié. Souviens-toi de la règle des traversées : parfois, poser l'outil est l'outil. Reprends tes 4 verdicts d'entretien, avec un repli simple si l'un manque (une phrase de mémoire suffit) : la carte des freins (qu'est-ce qui campe ?), le verdict de terrain (le sol tient-il ?), la respiration (le mouvement vit-il ?), la traversée (le plan dort-il tranquille ?). Ces 4 réponses sont l'état des lieux exact que ton rituel va entretenir : rien de neuf à apprendre, tout à faire vivre."
+      },
+      "exercices": [
+        {
+          "id": "INT.10.S4.E1",
+          "type": "qcm_multi",
+          "question": "Coche tout ce qui relève d'une intimité évolutive bien vécue.",
+          "options": [
+            "« On n'a plus 25 ans, et franchement, c'est mieux : on se connaît. »",
+            "Comparer chaque saison à l'âge d'or supposé des débuts.",
+            "La carte des curiosités mise à jour quand une version de vous change.",
+            "Le rituel d'entretien qui saute l'été et reprend en septembre, sans excuse ni drame.",
+            "Considérer tout changement comme le début de la fin."
+          ],
+          "bonnesReponses": [0, 2, 3],
+          "feedback": "les intrus regardent en arrière ou en catastrophe : les 2 postures qui transforment une évolution normale en deuil. Le laboratoire regarde devant, vers des versions successives à découvrir."
+        },
+        {
+          "id": "INT.10.S4.E2",
+          "type": "association",
+          "consigne": "Associe chaque acquis d'entretien à la question qu'il continuera de poser au laboratoire.",
+          "gauche": [
+            "La carte des freins (niveau 4).",
+            "Le verdict de terrain (niveau 5).",
+            "Le verdict de respiration (niveau 8).",
+            "Le plan de traversée (niveau 9)."
+          ],
+          "droite": [
+            "le sol du quotidien tient-il : les interstices, le sas, les dépôts ?",
+            "qu'est-ce qui campe en ce moment, et qu'est-ce qu'on desserre en premier ?",
+            "le plan dort-il tranquille, prêt pour la première vraie saison ?",
+            "le mouvement vit-il : les jardins, les départs propres, les retours ?"
+          ],
+          "paires": [[0, 1], [1, 0], [2, 3], [3, 2]],
+          "feedback": "4 lectures, 4 étagères du laboratoire : rien de neuf à apprendre, tout à faire vivre. C'est exactement ce que ton rituel fera : reposer ces questions avant que les saisons ne les posent à ta place."
+        },
+        {
+          "id": "INT.10.S4.E3",
+          "type": "remise_en_ordre",
+          "consigne": "Remets dans l'ordre un rendez-vous du laboratoire réussi.",
+          "items": [
+            "L'envie : on ajuste un détail, ou on pioche dans la colonne curieux.",
+            "La météo : comment va notre désir en ce moment, sans note ni verdict.",
+            "On referme, léger : le laboratoire sert la vie, la soirée continue.",
+            "Le merci : ce qui nous a fait du bien depuis la dernière fois."
+          ],
+          "ordreCorrect": [1, 3, 0, 2],
+          "feedback": "météo, merci, envie, et on referme : 4 temps, 20 minutes au plus. On commence par lire, jamais par corriger, et on finit léger."
+        },
+        {
+          "id": "INT.10.S4.E4",
+          "type": "qcm",
+          "question": "Depuis la fin du programme, vous avez 11 outils affichés, 3 rituels par semaine, un carnet de bord quotidien, et la spontanéité a disparu. Que dit le laboratoire ?",
+          "options": [
+            "parfait : plus il y a d'outils actifs, mieux c'est",
+            "c'est le sur-laboratoire : la meilleure application des outils est d'en poser la moitié : un rituel léger suffit, le reste dort sur l'étagère jusqu'à sa saison",
+            "ajouter un 12e outil pour gérer les 11 autres",
+            "tout jeter, puisque ça déborde"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le piège d'excès du niveau, et il est tentant. Un laboratoire vivant est un laboratoire léger : un rituel, quelques outils choisis, le reste en réserve."
+        },
+        {
+          "id": "INT.10.S4.E5",
+          "type": "vrai_faux",
+          "affirmation": "Un couple dont l'intimité a changé plusieurs fois est un couple qui s'use.",
+          "bonneReponse": false,
+          "feedback": "c'est un couple vivant : les versions successives prouvent que le lien évolue avec les vies, pas contre elles."
+        }
+      ],
+      "memo": {
+        "id": "INT.10.F4",
+        "texte": "l'intimité évolue, et c'est une force : pas d'âge d'or, des versions successives à découvrir. L'entretien : un rituel léger (météo, merci, envie), les 4 lectures rangées sur l'étagère, et une garde contre le sur-laboratoire : il sert la vie, jamais l'inverse."
+      },
+      "action": {
+        "declencheur": "aujourd'hui, 5 minutes.",
+        "action": "fais ton état des lieux d'entretien en 4 questions : qu'est-ce qui campe (freins), le sol tient-il (terrain), le mouvement vit-il (respiration), le plan dort-il tranquille (traversée) ? Une phrase par réponse suffit.",
+        "variante": "posez-vous la question de la version : « notre intimité d'aujourd'hui, qu'est-ce qu'elle a de mieux que celle d'avant ? »",
+        "varianteBis": "note la version de votre intimité que tu sens venir, avec curiosité plutôt qu'avec crainte.",
+        "varianteBisLabel": "Variante solo"
+      },
+      "aDemain": "demain, la dernière session d'apprentissage de la dimension : on assemble votre laboratoire, pièce par pièce, et on écrit la dernière page."
+    },
+    {
+      "numero": 5,
+      "titre": "votre laboratoire intime",
+      "rappels": [
+        {
+          "id": "INT.10.S5.R1",
+          "type": "qcm",
+          "question": "Le rendez-vous du laboratoire, en 3 temps :",
+          "options": [
+            "bilan, reproches, résolutions",
+            "la météo (comment va notre désir), le merci (ce qui a fait du bien), l'envie (ce qu'on ajuste ou essaie) : léger, 20 minutes au plus, et on referme",
+            "comptes, scores, objectifs",
+            "il n'y a pas de format"
+          ],
+          "bonneReponse": 1,
+          "feedback": "lire d'abord, remercier avant d'ajuster, finir léger : un entretien, pas un conseil d'administration."
+        },
+        {
+          "id": "INT.10.S5.R2",
+          "type": "qcm",
+          "question": "Le fronton, mot pour mot :",
+          "options": [
+            "le plus motivé décide de ce qui entre",
+            "on ne fait entrer au laboratoire que ce qui donne envie aux 2 : un oui qui a envie, jamais un oui qui cède, et le « pas pour moi » sans facture",
+            "tout doit se mériter",
+            "on évite les non à tout prix"
+          ],
+          "bonneReponse": 1,
+          "feedback": "la présence d'un élan, pas l'absence d'un refus : la règle gravée au-dessus de la porte."
+        }
+      ],
+      "fiche": {
+        "titre": "l'assemblage",
+        "resume": "On assemble. Votre **laboratoire intime** est un objet simple, un carnet, quelques pages, peu importe le support. Il se construit en **moisson courte** : 20 à 30 minutes. Au sommet, le fronton recopié. Puis 5 rubriques : vos 3 outils élus, votre carte des curiosités, votre plan de traversée, votre rituel daté, et la **dernière page** : votre prédiction à 1 an. Version duo ou solo, c'est l'usage qui compte.",
+        "contenu": "2 conseils d'assemblage, et la dernière page. D'abord, résiste à l'exhaustivité : 3 outils élus, pas 11. Un laboratoire léger est un laboratoire qui vit, tu l'as vu à la session 4. Ensuite, date le premier rendez-vous avant de refermer le carnet : un rituel sans date est un vœu. Enfin, la dernière page, le plus beau geste de la dimension : votre **prédiction à 1 an**, écrite ensemble : « dans 1 an, si notre laboratoire vit, notre intimité ressemblera à... » Une phrase ou 3, les vôtres. Personne ne viendra la vérifier : ni le programme, ni un niveau suivant. C'est un rendez-vous que vous vous donnez, à la dernière page, dans 1 an : la passation est complète, le laboratoire est à vous.\n\nla dimension Intimité et désir se referme, et votre laboratoire reste ouvert : vous savez lire votre désir, préparer son terrain, le protéger, le raviver et traverser ses saisons. Ce n'est plus un mystère qui vous arrive, c'est un jardin que vous cultivez à 2, par tous les temps."
+      },
+      "exercices": [
+        {
+          "id": "INT.10.S5.E1",
+          "type": "association",
+          "consigne": "Associe chaque rubrique du laboratoire à sa fonction.",
+          "gauche": [
+            "Le fronton, recopié en toutes lettres.",
+            "Les 3 outils élus.",
+            "La colonne curieux croisée des 2 cartes.",
+            "La dernière page."
+          ],
+          "droite": [
+            "la réserve officielle de vos prochains inédits",
+            "la culture qui gouverne tout ce qui entre",
+            "votre prédiction à 1 an, transmise à vous 2, sans vérification extérieure",
+            "le choix qui garde le laboratoire léger : le reste dort sur l'étagère"
+          ],
+          "paires": [[0, 1], [1, 3], [2, 0], [3, 2]],
+          "feedback": "un fronton, des outils choisis, une réserve d'avenir, un rendez-vous à 1 an : ton laboratoire tient sur quelques pages, et c'est sa force."
+        },
+        {
+          "id": "INT.10.S5.E2",
+          "type": "tri",
+          "consigne": "Trie ces 6 gestes d'assemblage : le laboratoire qui vivra, ou celui qui prendra la poussière ?",
+          "categories": ["Le laboratoire qui vivra", "Celui qui prendra la poussière"],
+          "items": [
+            { "texte": "Le carnet à spirale posé sur l'étagère de la cuisine, à portée de main.", "categorie": 0 },
+            { "texte": "Un classeur de 40 pages avec sommaire, jamais rouvert.", "categorie": 1 },
+            { "texte": "Le premier rendez-vous daté avant de refermer : dimanche en 15, 2 cafés.", "categorie": 0 },
+            { "texte": "Attendre le carnet parfait pour commencer.", "categorie": 1 },
+            { "texte": "Les 3 outils élus écrits en première page, le reste en liste d'étagère.", "categorie": 0 },
+            { "texte": "Recopier tous les mémos des 10 niveaux, par acquit de conscience.", "categorie": 1 }
+          ],
+          "feedback": "la colonne qui vit a 3 qualités : accessible, daté, léger. La colonne qui meurt a toujours le même défaut, sous 3 formes : trop de volume, de perfectionnisme ou d'exhaustivité."
+        },
+        {
+          "id": "INT.10.S5.E3",
+          "type": "auto_positionnement",
+          "question": "Reste à choisir le format de votre rituel d'entretien. Cette question a 2 bonnes réponses, et la vôtre dépend de votre couple.",
+          "options": [
+            "Le mensuel posé : le premier dimanche du mois, 20 minutes, les 3 temps complets (météo, merci, envie)",
+            "L'hebdomadaire léger : 10 minutes le vendredi, juste la météo et un merci, l'envie quand elle vient"
+          ],
+          "feedbackCommun": "dernier exercice à 2 bonnes réponses de la dimension, et c'est un choix de tempérament, pas de vertu : couples de fond, mensuel complet ; couples de rythme, hebdomadaire léger. Changer de formule en route est permis.",
+          "stocke": true
+        },
+        {
+          "id": "INT.10.S5.E4",
+          "type": "vrai_faux",
+          "affirmation": "Pour clore dignement la dimension, le laboratoire doit être complet et définitif aujourd'hui.",
+          "bonneReponse": false,
+          "feedback": "un laboratoire définitif serait un laboratoire mort : le tien est fait pour évoluer avec vos versions. Aujourd'hui, il lui faut juste un fronton, 3 outils, une date et une dernière page."
+        },
+        {
+          "id": "INT.10.S5.E5",
+          "type": "auto_positionnement",
+          "rappelStockage": {
+            "exerciceId": "INT.10.S1.E5",
+            "etiquette": "Ton chemin parcouru (session 1)",
+            "repli": "Repense à ce qui avait le plus bougé depuis le niveau 1 : votre langue, votre paix avec le non, votre adresse, ou ta lecture."
+          },
+          "question": "Face à ta photo de départ, rends ton verdict de laboratoire : il est prêt et daté, prêt mais sans date encore, en construction cette semaine, ou en version solo pour commencer ?",
+          "options": [
+            "Prêt et daté",
+            "Prêt mais sans date encore",
+            "En construction cette semaine",
+            "En version solo pour commencer"
+          ],
+          "feedbackCommun": "les 4 verdicts closent dignement la dimension : un laboratoire solo qui commence vaut mieux qu'un laboratoire duo idéal qui attend, et une date se pose en 30 secondes. Ta réponse est stockée comme donnée finale de la dimension.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "INT.10.F5",
+        "texte": "le laboratoire : un fronton, 3 outils élus, la carte des curiosités, le plan de traversée qui dort, un rituel daté, et la prédiction à 1 an en dernière page. Moisson courte, support libre, versions duo et solo : c'est l'usage qui compte, et il est à vous."
+      },
+      "action": {
+        "declencheur": "cette semaine, 30 minutes à 2 si possible, sinon en solo.",
+        "action": "la moisson courte : assemble ton laboratoire (fronton, 3 outils élus, carte, plan, rituel daté), puis écrivez la dernière page : votre prédiction à 1 an, avec vos mots. Rendez-vous là-bas.",
+        "variante": "terminez par le rendez-vous inaugural du rituel, version courte : une météo, un merci, et refermez léger.",
+        "varianteBis": "construis ta version solo complète et glisses-y une invitation ouverte : le laboratoire accueillera «p» le jour venu, sans pression.",
+        "varianteBisLabel": "Variante solo"
       }
-     ],
-     "feedback": "les 3 dérives ont le même moteur : transformer une parole libre en engagement exigible. La carte est un cadeau de confiance : le jour où elle devient un contrat, elle meurt, et la parole libre avec elle. Aucune curiosité n'est due, jamais : c'est le fronton qui protège la carte."
-    },
-    {
-     "id": "INT.10.S3.E4",
-     "type": "vrai_faux",
-     "affirmation": "La vérité différée du niveau 6, si elle existe, doit être dite pendant ce niveau.",
-     "bonneReponse": false,
-     "feedback": "rien n'est dû, pas même à un programme : la conversation d'exploration est sa maison idéale (à froid, en douceur, comme une fenêtre), mais le moment et le choix t'appartiennent entièrement. Une vérité offerte librement vaut 100 fois une vérité extraite : c'est toute la culture de la dimension."
-    },
-    {
-     "id": "INT.10.S3.E5",
-     "type": "auto_positionnement",
-     "question": "Ta future carte des curiosités, d'instinct : plutôt fournie en envies, plutôt riche en curiosités, plutôt structurée par tes « pas pour moi », ou encore floue ?",
-     "options": [
-      "Plutôt fournie en envies",
-      "Plutôt riche en curiosités",
-      "Plutôt structurée par mes « pas pour moi »",
-      "Encore floue"
-     ],
-     "feedbackCommun": "les 4 cartes sont de bonnes cartes : une colonne « envie » sobre est une météo, pas une faute, et des « pas pour moi » clairs sont un service rendu au couple. Ta réponse est stockée : elle nourrira l'assemblage du laboratoire en session 5, où la carte trouvera sa place officielle.",
-     "stocke": true
     }
-   ],
-   "memo": {
-    "id": "INT.10.F3",
-    "texte": "la conversation d'exploration : à froid et en riant. La carte des curiosités : envie, curieux, pas pour moi : chacun la sienne, comparée au calme. Aucune curiosité n'est due, la carte est un cadeau de confiance, et la colonne curieux croisée nourrit vos inédits."
-   },
-   "action": {
-    "declencheur": "cette semaine, un moment léger, choisi par toi.",
-    "action": "remplis ta carte des curiosités, seul et sans autocensure : 3 colonnes, du plus simple au plus audacieux. Ne la montre pas encore : la session 5 lui donnera son cadre.",
-    "variante": "si l'envie est là des 2 côtés, proposez-vous la comparaison en marchant : « et si on comparait nos cartes dimanche ? »",
-    "varianteBis": "note aussi la version de toi que ta carte dessine : c'est elle que le laboratoire va servir.",
-    "varianteBisLabel": "Variante solo"
-   },
-   "aDemain": "demain, la bonne nouvelle que personne n'annonce : votre intimité va changer, encore, et c'est exactement ce qu'on va célébrer."
-  },
-  {
-   "numero": 4,
-   "titre": "une intimité qui évolue",
-   "rappels": [
-    {
-     "id": "INT.10.S4.R1",
-     "type": "qcm",
-     "question": "Les 2 règles d'or de la conversation d'exploration (session 3) :",
-     "options": [
-      "dans le moment et sérieusement",
-      "à froid (le non ne blesse pas, le oui n'engage pas tout de suite) et avec légèreté (la curiosité, pas le dossier) ; la carte : envie, curieux, pas pour moi",
-      "par surprise et par écrit",
-      "uniquement en cas de problème"
-     ],
-     "bonneReponse": 1,
-     "feedback": "loin du feu, la parole est libre : c'est le climat de la carte des curiosités."
-    },
-    {
-     "id": "INT.10.S4.R2",
-     "type": "qcm",
-     "question": "Un oui qui cède (session 2), c'est grave ?",
-     "options": [
-      "oui, c'est une faute à corriger",
-      "ce n'est pas une faute, c'est hors culture : il fatigue le système ; le fronton veut des oui qui ont envie, et des non sans facture",
-      "non, c'est même l'idéal du compromis",
-      "ça n'existe pas dans un couple qui s'aime"
-     ],
-     "bonneReponse": 1,
-     "feedback": "légal, mais hors culture : la qualité ordinaire des oui fait le couple inusable."
-    }
-   ],
-   "fiche": {
-    "titre": "le désir n'a pas d'âge d'or",
-    "resume": "Voici la vérité que ce niveau tient à te laisser : **votre intimité va changer, encore**. Les corps changent, les saisons de vie s'enchaînent, les envies se déplacent : celle de vos débuts n'existe plus, celle d'aujourd'hui ne sera pas celle de dans 10 ans. Beaucoup de couples vivent ça comme une érosion, en regardant en arrière : « ce n'est plus comme avant ». Le laboratoire regarde devant : **un désir qui change n'est pas un désir qui s'abîme, c'est un désir vivant**, et il n'y a pas d'âge d'or à regretter : il y a des versions successives de vous, chacune avec sa richesse propre à découvrir. C'est le sens profond du mot laboratoire : un lieu qui **évolue avec vous**. Concrètement, ça demande une seule chose : de l'**entretien**. Pas des grands chantiers : un **rituel régulier et léger**, le rendez-vous du laboratoire, où on se pose 3 questions simples : comment va notre désir en ce moment (la météo), qu'est-ce qui nous a fait du bien (le merci), qu'est-ce qu'on ajuste ou qu'on essaie (l'envie). La session 5 lui donnera sa forme. Et tes acquis d'entretien ont déjà leur étagère : la carte des freins, le verdict de terrain, la respiration, le plan de traversée : 4 lectures qui se rangent au laboratoire et ressortent quand leur saison revient.",
-    "contenu": "un mot d'équilibre, parce que le zèle du dernier niveau guette : **le laboratoire sert la vie, jamais l'inverse**. Le signe que tout va bien, c'est que le rituel est léger, attendu, parfois sauté sans drame (il reprend, voilà tout) ; le signe d'un excès : tout mesurer, tout noter, tout ritualiser, 11 outils affichés et plus une once de spontanéité : à ce stade, la meilleure application des outils est d'en poser la moitié. Souviens-toi de la règle des traversées : parfois, poser l'outil est l'outil. Et reprends tes 4 verdicts d'entretien, avec un repli simple si l'un manque (une phrase de mémoire suffit) : la carte des freins (qu'est-ce qui campe ?), le verdict de terrain (le sol tient-il ?), la respiration (le mouvement vit-il ?), la traversée (le plan dort-il tranquille ?). Ces 4 réponses sont l'état des lieux exact que ton rituel entretiendra : rien de neuf à apprendre, tout à faire vivre."
-   },
-   "exercices": [
-    {
-     "id": "INT.10.S4.E1",
-     "type": "qcm_multi",
-     "question": "Coche tout ce qui relève d'une intimité évolutive bien vécue.",
-     "options": [
-      "« On n'a plus 25 ans, et franchement, c'est mieux : on se connaît. »",
-      "Comparer chaque saison à l'âge d'or supposé des débuts.",
-      "La carte des curiosités mise à jour quand une version de vous change.",
-      "Le rituel d'entretien qui saute l'été et reprend en septembre, sans excuse ni drame.",
-      "Considérer tout changement comme le début de la fin."
-     ],
-     "bonnesReponses": [
-      0,
-      2,
-      3
-     ],
-     "feedback": "les intrus regardent en arrière (b) ou en catastrophe (e) : les 2 postures qui transforment une évolution normale en deuil. Le laboratoire regarde devant : des versions successives, chacune à découvrir. Et note le d : un rituel vivant se mesure à sa reprise, pas à sa perfection."
-    },
-    {
-     "id": "INT.10.S4.E2",
-     "type": "association",
-     "consigne": "Associe chaque acquis d'entretien à la question qu'il continuera de poser au laboratoire.",
-     "gauche": [
-      "La carte des freins (niveau 4).",
-      "Le verdict de terrain (niveau 5).",
-      "Le verdict de respiration (niveau 8).",
-      "Le plan de traversée (niveau 9)."
-     ],
-     "droite": [
-      "le sol du quotidien tient-il : les interstices, le sas, les dépôts ?",
-      "qu'est-ce qui campe en ce moment, et qu'est-ce qu'on desserre en premier ?",
-      "le plan dort-il tranquille, prêt pour la première vraie saison ?",
-      "le mouvement vit-il : les jardins, les départs propres, les retours ?"
-     ],
-     "paires": [
-      [
-       0,
-       1
-      ],
-      [
-       1,
-       0
-      ],
-      [
-       2,
-       3
-      ],
-      [
-       3,
-       2
-      ]
-     ],
-     "feedback": "4 lectures, 4 étagères du laboratoire : rien de neuf à apprendre, tout à faire vivre. C'est exactement ce que ton rituel d'entretien fera : reposer ces questions simples, à la bonne fréquence, avant que les saisons ne les posent à ta place."
-    },
-    {
-     "id": "INT.10.S4.E3",
-     "type": "remise_en_ordre",
-     "consigne": "Remets dans l'ordre un rendez-vous du laboratoire réussi.",
-     "items": [
-      "L'envie : on ajuste un détail, ou on pioche dans la colonne curieux.",
-      "La météo : comment va notre désir en ce moment, sans note ni verdict.",
-      "On referme, léger : le laboratoire sert la vie, la soirée continue.",
-      "Le merci : ce qui nous a fait du bien depuis la dernière fois."
-     ],
-     "ordreCorrect": [
-      1,
-      3,
-      0,
-      2
-     ],
-     "feedback": "météo, merci, envie, et on referme : 4 temps, 20 minutes au plus. Remarque l'ordre : on commence par lire (jamais par corriger), on remercie avant d'ajuster, et on finit léger. C'est un rendez-vous d'entretien, pas un conseil d'administration."
-    },
-    {
-     "id": "INT.10.S4.E4",
-     "type": "qcm",
-     "question": "Depuis la fin du programme, vous avez 11 outils affichés, 3 rituels par semaine, un carnet de bord quotidien, et la spontanéité a disparu. Que dit le laboratoire ?",
-     "options": [
-      "parfait : plus il y a d'outils actifs, mieux c'est",
-      "c'est le sur-laboratoire : la meilleure application des outils est d'en poser la moitié : un rituel léger suffit, le reste dort sur l'étagère jusqu'à sa saison",
-      "ajouter un 12e outil pour gérer les 11 autres",
-      "tout jeter, puisque ça déborde"
-     ],
-     "bonneReponse": 1,
-     "feedback": "le piège d'excès du niveau, et il est tentant : le zèle du bon élève. Un laboratoire vivant est un laboratoire léger : un rituel, quelques outils élus, le reste en réserve. Le d jette le bébé : on n'abandonne pas les outils, on les range. Le laboratoire sert la vie, jamais l'inverse."
-    },
-    {
-     "id": "INT.10.S4.E5",
-     "type": "vrai_faux",
-     "affirmation": "Un couple dont l'intimité a changé plusieurs fois est un couple qui s'use.",
-     "bonneReponse": false,
-     "feedback": "c'est un couple vivant : les versions successives sont la preuve que le lien évolue avec les vies, pas contre elles. L'usure, c'est l'immobilité qui la fabrique, tu le sais depuis le niveau 8. Le laboratoire existe précisément pour accompagner les versions, pas pour figer la meilleure."
-    }
-   ],
-   "memo": {
-    "id": "INT.10.F4",
-    "texte": "l'intimité évolue, et c'est une force : pas d'âge d'or, des versions successives à découvrir. L'entretien : un rituel léger (météo, merci, envie), les 4 lectures rangées sur l'étagère, et la garde contre le sur-laboratoire : le laboratoire sert la vie, jamais l'inverse."
-   },
-   "action": {
-    "declencheur": "aujourd'hui, 5 minutes.",
-    "action": "fais ton état des lieux d'entretien en 4 questions : qu'est-ce qui campe (freins), le sol tient-il (terrain), le mouvement vit-il (respiration), le plan dort-il tranquille (traversée) ? Une phrase par réponse suffit.",
-    "variante": "posez-vous la question de la version : « notre intimité d'aujourd'hui, qu'est-ce qu'elle a de mieux que celle d'avant ? »",
-    "varianteBis": "note la version de votre intimité que tu sens venir, avec curiosité plutôt qu'avec crainte.",
-    "varianteBisLabel": "Variante solo"
-   },
-   "aDemain": "demain, la dernière session d'apprentissage de la dimension : on assemble votre laboratoire, pièce par pièce, et on écrit la dernière page."
-  },
-  {
-   "numero": 5,
-   "titre": "votre laboratoire intime",
-   "rappels": [
-    {
-     "id": "INT.10.S5.R1",
-     "type": "qcm",
-     "question": "Le rendez-vous du laboratoire (session 4), en 3 temps :",
-     "options": [
-      "bilan, reproches, résolutions",
-      "la météo (comment va notre désir), le merci (ce qui a fait du bien), l'envie (ce qu'on ajuste ou essaie) : léger, 20 minutes au plus, et on referme",
-      "comptes, scores, objectifs",
-      "il n'y a pas de format"
-     ],
-     "bonneReponse": 1,
-     "feedback": "lire d'abord, remercier avant d'ajuster, finir léger : un entretien, pas un conseil d'administration."
-    },
-    {
-     "id": "INT.10.S5.R2",
-     "type": "qcm",
-     "question": "Le fronton (session 2), mot pour mot :",
-     "options": [
-      "le plus motivé décide de ce qui entre",
-      "on ne fait entrer au laboratoire que ce qui donne envie aux 2 : un oui qui a envie, jamais un oui qui cède, et le « pas pour moi » sans facture",
-      "tout doit se mériter",
-      "on évite les non à tout prix"
-     ],
-     "bonneReponse": 1,
-     "feedback": "la présence d'un élan, pas l'absence d'un refus : la règle gravée au-dessus de la porte."
-    }
-   ],
-   "fiche": {
-    "titre": "l'assemblage",
-    "resume": "Le moment est venu : on assemble. Votre **laboratoire intime** est un objet simple : un carnet, quelques pages, peu importe le support : c'est l'usage qui compte. Sa construction se fait en **moisson courte** : 20 à 30 minutes, pas un chantier. Au sommet, le **fronton**, recopié en toutes lettres : on ne fait entrer ici que ce qui donne envie aux 2. Puis 5 rubriques. **Vos 3 outils élus** : dans toute la panoplie de la dimension, les 3 que vous choisissez de garder actifs (les autres dorment sur l'étagère, prêts pour leur saison). **Votre carte des curiosités** : la tienne, celle de «p» quand elle viendra, et la colonne curieux croisée comme réserve d'inédits. **Votre plan de traversée** : recopié du niveau 9, qui dort tranquille. **Votre rituel d'entretien, daté** : le format choisi, le premier rendez-vous posé dans l'agenda. Et la **dernière page** : votre prédiction à 1 an, écrite à 2 (la session te guide plus bas). Le laboratoire existe en **version duo** (construit ensemble, le plus riche) et en **version solo**, tout aussi légitime : si «p» ne suit pas le programme, ton laboratoire à toi (tes outils, ta carte, ton rituel de lecture) influence déjà tout le système : tu l'as vérifié pendant 10 niveaux. Si tu as traversé d'autres dimensions, tu reconnais la famille : le laboratoire est le cousin de leurs chartes, et il vit très bien seul.",
-    "contenu": "2 conseils d'assemblage, et la dernière page. D'abord, résiste à l'exhaustivité : 3 outils élus, pas 11 : un laboratoire léger est un laboratoire qui vit (la session 4 t'a ⟨vaccinée|vacciné⟩). Ensuite, date le premier rendez-vous avant de refermer le carnet : un rituel sans date est un vœu. Enfin, la dernière page, le plus beau geste de la dimension : votre **prédiction à 1 an**, écrite ensemble : « dans 1 an, si notre laboratoire vit, notre intimité ressemblera à... » Une phrase ou 3, les vôtres. Personne ne viendra la vérifier : ni le programme, ni un niveau suivant. C'est un rendez-vous que vous vous donnez, à la dernière page, dans 1 an : la passation est complète, le laboratoire est à vous.\n\nla dimension Intimité et désir se referme, et votre laboratoire reste ouvert : vous savez lire votre désir, préparer son terrain, le protéger, le raviver et traverser ses saisons. Ce n'est plus un mystère qui vous arrive, c'est un jardin que vous cultivez à 2, par tous les temps."
-   },
-   "exercices": [
-    {
-     "id": "INT.10.S5.E1",
-     "type": "association",
-     "consigne": "Associe chaque rubrique du laboratoire à sa fonction.",
-     "gauche": [
-      "Le fronton, recopié en toutes lettres.",
-      "Les 3 outils élus.",
-      "La colonne curieux croisée des 2 cartes.",
-      "La dernière page."
-     ],
-     "droite": [
-      "la réserve officielle de vos prochains inédits",
-      "la culture qui gouverne tout ce qui entre",
-      "votre prédiction à 1 an, transmise à vous 2, sans vérification extérieure",
-      "le choix qui garde le laboratoire léger : le reste dort sur l'étagère"
-     ],
-     "paires": [
-      [
-       0,
-       1
-      ],
-      [
-       1,
-       3
-      ],
-      [
-       2,
-       0
-      ],
-      [
-       3,
-       2
-      ]
-     ],
-     "feedback": "un fronton, des outils choisis, une réserve d'avenir, un rendez-vous à 1 an : ton laboratoire tient sur quelques pages, et c'est sa force. Les grands systèmes meurent de leur poids : le tien s'ouvre souvent et se referme léger."
-    },
-    {
-     "id": "INT.10.S5.E2",
-     "type": "tri",
-     "consigne": "Trie ces 6 gestes d'assemblage : le laboratoire qui vivra, ou celui qui prendra la poussière ?",
-     "categories": [
-      "Le laboratoire qui vivra",
-      "Celui qui prendra la poussière"
-     ],
-     "items": [
-      {
-       "texte": "Le carnet à spirale posé sur l'étagère de la cuisine, à portée de main.",
-       "categorie": 0
-      },
-      {
-       "texte": "Un classeur de 40 pages avec sommaire, jamais rouvert.",
-       "categorie": 1
-      },
-      {
-       "texte": "Le premier rendez-vous daté avant de refermer : dimanche en 15, 2 cafés.",
-       "categorie": 0
-      },
-      {
-       "texte": "Attendre le carnet parfait pour commencer.",
-       "categorie": 1
-      },
-      {
-       "texte": "Les 3 outils élus écrits en première page, le reste en liste d'étagère.",
-       "categorie": 0
-      },
-      {
-       "texte": "Recopier tous les mémos des 10 niveaux, par acquit de conscience.",
-       "categorie": 1
-      }
-     ],
-     "feedback": "la colonne qui vit a 3 vertus : accessible, daté, léger. La colonne qui meurt a le même défaut sous 3 formes : le poids (du volume, du perfectionnisme, de l'exhaustivité). Ton laboratoire n'est pas une archive de la dimension : c'est son extrait vivant."
-    },
-    {
-     "id": "INT.10.S5.E3",
-     "type": "auto_positionnement",
-     "question": "Reste à choisir le format de votre rituel d'entretien. Cette question a 2 bonnes réponses, et la vôtre dépend de votre couple.",
-     "options": [
-      "Le mensuel posé : le premier dimanche du mois, 20 minutes, les 3 temps complets (météo, merci, envie)",
-      "L'hebdomadaire léger : 10 minutes le vendredi, juste la météo et un merci, l'envie quand elle vient"
-     ],
-     "feedbackCommun": "dernier exercice à 2 bonnes réponses de la dimension, et c'est un choix de tempérament, pas de vertu : couples de fond, mensuel complet ; couples de rythme, hebdomadaire léger ; et changer de formule en route est permis. Ne rien poser laisse le laboratoire sans pouls, et un bilan trimestriel de 2 heures le transforme en conseil d'administration : entre les 2, votre format vit déjà.",
-     "stocke": true
-    },
-    {
-     "id": "INT.10.S5.E4",
-     "type": "vrai_faux",
-     "affirmation": "Pour clore dignement la dimension, le laboratoire doit être complet et définitif aujourd'hui.",
-     "bonneReponse": false,
-     "feedback": "un laboratoire définitif serait un laboratoire mort : le tien est fait pour évoluer avec vos versions, c'est toute la leçon de la session 4. Aujourd'hui, il lui faut un fronton, 3 outils, une date et une dernière page : le reste est de la vie, et elle viendra."
-    },
-    {
-     "id": "INT.10.S5.E5",
-     "type": "auto_positionnement",
-     "rappelStockage": {
-      "exerciceId": "INT.10.S1.E5",
-      "etiquette": "Ton chemin parcouru (session 1)",
-      "repli": "Repense à ce qui avait le plus bougé depuis le niveau 1 : votre langue, votre paix avec le non, votre adresse, ou ta lecture."
-     },
-     "question": "Face à ta photo de départ, rends ton verdict de laboratoire : il est prêt et daté, prêt mais sans date encore, en construction cette semaine, ou en version solo pour commencer ?",
-     "options": [
-      "Prêt et daté",
-      "Prêt mais sans date encore",
-      "En construction cette semaine",
-      "En version solo pour commencer"
-     ],
-     "feedbackCommun": "les 4 verdicts closent dignement la dimension : un laboratoire solo qui commence vaut mieux qu'un laboratoire duo idéal qui attend, et une date se pose en 30 secondes. Ta réponse est stockée comme donnée finale de la dimension : elle dira au programme, et surtout à toi, comment cette histoire continue.",
-     "stocke": true
-    }
-   ],
-   "memo": {
-    "id": "INT.10.F5",
-    "texte": "le laboratoire : un fronton, 3 outils élus, la carte des curiosités, le plan de traversée qui dort, un rituel daté, et la prédiction à 1 an en dernière page. Moisson courte, support libre, versions duo et solo : c'est l'usage qui compte, et il est à vous."
-   },
-   "action": {
-    "declencheur": "cette semaine, 30 minutes à 2 si possible, sinon en solo.",
-    "action": "la moisson courte : assemble ton laboratoire (fronton, 3 outils élus, carte, plan, rituel daté), puis écrivez la dernière page : votre prédiction à 1 an, avec vos mots. Rendez-vous là-bas.",
-    "variante": "terminez par le rendez-vous inaugural du rituel, version courte : une météo, un merci, et refermez léger.",
-    "varianteBis": "construis ta version solo complète et glisses-y une invitation ouverte : le laboratoire accueillera «p» le jour venu, sans pression.",
-    "varianteBisLabel": "Variante solo"
-   }
-  }
- ],
- "quiz": {
-  "seuil": 7,
-  "questions": [
-   {
-    "id": "INT.10.Q1",
-    "type": "qcm",
-    "question": "le fronton du laboratoire :",
-    "options": [
-     "tout se négocie",
-     "on n'y fait entrer que ce qui donne envie aux 2 : un oui qui a envie, jamais un oui qui cède",
-     "le plus motivé décide",
-     "l'important est d'éviter les non"
-    ],
-    "bonneReponse": 1
-   },
-   {
-    "id": "INT.10.Q2",
-    "type": "vrai_faux",
-    "affirmation": "Plus le non est facile à dire, plus les oui sont nombreux.",
-    "bonneReponse": true
-   },
-   {
-    "id": "INT.10.Q3",
-    "type": "qcm",
-    "question": "les 2 règles d'or de la conversation d'exploration :",
-    "options": [
-     "tard le soir et sérieusement",
-     "à froid (loin du moment) et avec légèreté (la curiosité, pas le dossier)",
-     "par surprise et par écrit",
-     "uniquement en cas de problème"
-    ],
-    "bonneReponse": 1
-   },
-   {
-    "id": "INT.10.Q4",
-    "type": "vrai_faux",
-    "affirmation": "Une curiosité cochée sur la carte est une promesse.",
-    "bonneReponse": false
-   },
-   {
-    "id": "INT.10.Q5",
-    "type": "qcm",
-    "question": "une intimité qui change au fil des années :",
-    "options": [
-     "s'use",
-     "vit : pas d'âge d'or à regretter, des versions successives à découvrir",
-     "prouve un problème",
-     "doit être ramenée à celle des débuts"
-    ],
-    "bonneReponse": 1
-   },
-   {
-    "id": "INT.10.Q6",
-    "type": "qcm",
-    "question": "les 3 temps du rendez-vous du laboratoire :",
-    "options": [
-     "bilan, reproches, résolutions",
-     "la météo, le merci, l'envie : léger et on referme",
-     "comptes, scores, objectifs",
-     "il n'y a pas de format"
-    ],
-    "bonneReponse": 1
-   },
-   {
-    "id": "INT.10.Q7",
-    "type": "qcm",
-    "question": "11 outils affichés, 3 rituels par semaine, plus de spontanéité :",
-    "options": [
-     "l'excellence",
-     "le sur-laboratoire : on pose la moitié des outils : un rituel léger suffit, le reste dort jusqu'à sa saison",
-     "il manque un outil",
-     "la preuve que le programme a échoué"
-    ],
-    "bonneReponse": 1
-   },
-   {
-    "id": "INT.10.Q8",
-    "type": "vrai_faux",
-    "affirmation": "La prédiction de la dernière page sera vérifiée par le programme.",
-    "bonneReponse": false
-   },
-   {
-    "id": "INT.10.Q9",
-    "type": "qcm",
-    "question": "la dette, et son antidote (niveau 9) :",
-    "options": [
-     "une réalité à accepter",
-     "un compteur imaginaire qui transforme les tendresses en acomptes : on le suspend à voix haute, car le désir se rencontre, il ne se rembourse pas",
-     "un problème de l'autre",
-     "une bonne motivation"
-    ],
-    "bonneReponse": 1
-   },
-   {
-    "id": "INT.10.Q10",
-    "type": "qcm",
-    "question": "la loi de la porte, posée au tout premier niveau :",
-    "options": [
-     "fermer les portes à clé",
-     "proposer, accueillir, ne jamais forcer",
-     "toujours dire oui pour garder la porte ouverte",
-     "attendre que l'autre pousse la porte en premier"
-    ],
-    "bonneReponse": 1
-   }
   ],
-  "messageValidation": "niveau 10 validé, et avec lui la dimension entière : 10 niveaux, du premier escalier à votre laboratoire. Tu sais lire le désir, préparer son terrain, rester toi sous le regard, raviver, respirer, traverser, et maintenant co-créer la suite. Ton écran de fin t'attend, avec ton diplôme et ton sceau. Dernière chose que le programme te dira ici : la dimension Intimité et désir se referme, et votre laboratoire reste ouvert : vous savez lire votre désir, préparer son terrain, le protéger, le raviver et traverser ses saisons. Ce n'est plus un mystère qui vous arrive, c'est un jardin que vous cultivez à 2, par tous les temps.",
-  "messageEchec": "pas encore, et aucune importance au fond : la dimension est déjà en toi, il ne manque que la formalité. Relis tes 5 mémos (la dernière marche, le fronton, la carte, l'évolution, le laboratoire) et retente quand tu te sens ⟨prête|prêt⟩ : l'écran de fin ne partira pas sans toi."
- },
- "sources": [
-  "Nagoski, E. : la culture du consentement enthousiaste, le non sans coût qui détend le système, les freins et le contexte, socle des sessions 2 et 3.",
-  "Basson, R. : le cercle et l'entrée par disponibilité choisie, arrière-plan du fronton, session 2.",
-  "Perel, E. : les versions successives du couple et l'érotisme comme espace vivant, session 4.",
-  "Metz, B. et McCarthy, B. : le « suffisamment bon » contre l'âge d'or, la sexualité évolutive, session 4.",
-  "Gottman, J. : les rituels de connexion, fondement du rendez-vous d'entretien, sessions 4 et 5.",
-  "Chapman, G. : la carte des langages, rappel croisé de la session 3.",
-  "Synthèse de la dimension : l'architecture du laboratoire (fronton, moisson courte, versions duo et solo) est une synthèse propre au programme, assemblant les apports ci-dessus et les 9 niveaux précédents."
- ],
- "special": {
-  "type": "fin_dimension",
-  "sousTitre": "10 niveaux. Un laboratoire. Une langue à vous.",
-  "dimensionTitre": "Intimité et désir",
-  "titreDiplome": "⟨Experte|Expert⟩ en intimité et désir",
-  "statsDiplome": "60 sessions · 10 quiz validés · 1 laboratoire intime",
-  "pont": {
-   "texte": "Les saisons difficiles ont leur dimension : Gestion des conflits t'apprend à te disputer sans t'abîmer. Les autres dimensions du programme t'attendent quand tu voudras, et elles trouveront chez vous un terrain déjà préparé.",
-   "derniereLigne": "Votre laboratoire intime rejoint votre charte du couple : chaque dimension terminée y ajoute sa page."
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "INT.10.Q1",
+        "type": "qcm",
+        "question": "le fronton du laboratoire :",
+        "options": [
+          "tout se négocie",
+          "on n'y fait entrer que ce qui donne envie aux 2 : un oui qui a envie, jamais un oui qui cède",
+          "le plus motivé décide",
+          "l'important est d'éviter les non"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "INT.10.Q2",
+        "type": "vrai_faux",
+        "affirmation": "Plus le non est facile à dire, plus les oui sont nombreux.",
+        "bonneReponse": true
+      },
+      {
+        "id": "INT.10.Q3",
+        "type": "qcm",
+        "question": "les 2 règles d'or de la conversation d'exploration :",
+        "options": [
+          "tard le soir et sérieusement",
+          "à froid (loin du moment) et avec légèreté (la curiosité, pas le dossier)",
+          "par surprise et par écrit",
+          "uniquement en cas de problème"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "INT.10.Q4",
+        "type": "vrai_faux",
+        "affirmation": "Une curiosité cochée sur la carte est une promesse.",
+        "bonneReponse": false
+      },
+      {
+        "id": "INT.10.Q5",
+        "type": "qcm",
+        "question": "une intimité qui change au fil des années :",
+        "options": [
+          "s'use",
+          "vit : pas d'âge d'or à regretter, des versions successives à découvrir",
+          "prouve un problème",
+          "doit être ramenée à celle des débuts"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "INT.10.Q6",
+        "type": "qcm",
+        "question": "les 3 temps du rendez-vous du laboratoire :",
+        "options": [
+          "bilan, reproches, résolutions",
+          "la météo, le merci, l'envie : léger et on referme",
+          "comptes, scores, objectifs",
+          "il n'y a pas de format"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "INT.10.Q7",
+        "type": "qcm",
+        "question": "11 outils affichés, 3 rituels par semaine, plus de spontanéité :",
+        "options": [
+          "l'excellence",
+          "le sur-laboratoire : on pose la moitié des outils : un rituel léger suffit, le reste dort jusqu'à sa saison",
+          "il manque un outil",
+          "la preuve que le programme a échoué"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "INT.10.Q8",
+        "type": "vrai_faux",
+        "affirmation": "La prédiction de la dernière page sera vérifiée par le programme.",
+        "bonneReponse": false
+      },
+      {
+        "id": "INT.10.Q9",
+        "type": "qcm",
+        "question": "la dette, et son antidote (niveau 9) :",
+        "options": [
+          "une réalité à accepter",
+          "un compteur imaginaire qui transforme les tendresses en acomptes : on le suspend à voix haute, car le désir se rencontre, il ne se rembourse pas",
+          "un problème de l'autre",
+          "une bonne motivation"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "INT.10.Q10",
+        "type": "qcm",
+        "question": "la loi de la porte, posée au tout premier niveau :",
+        "options": [
+          "fermer les portes à clé",
+          "proposer, accueillir, ne jamais forcer",
+          "toujours dire oui pour garder la porte ouverte",
+          "attendre que l'autre pousse la porte en premier"
+        ],
+        "bonneReponse": 1
+      }
+    ],
+    "messageValidation": "niveau 10 validé, et avec lui la dimension entière : 10 niveaux, du premier escalier à votre laboratoire. Tu sais lire le désir, préparer son terrain, rester toi sous le regard, raviver, respirer, traverser, et maintenant co-créer la suite. Ton écran de fin t'attend, avec ton diplôme et ton sceau. Dernière chose que le programme te dira ici : la dimension Intimité et désir se referme, et votre laboratoire reste ouvert : vous savez lire votre désir, préparer son terrain, le protéger, le raviver et traverser ses saisons. Ce n'est plus un mystère qui vous arrive, c'est un jardin que vous cultivez à 2, par tous les temps.",
+    "messageEchec": "pas encore, et ça n'a pas grande importance au fond : la dimension est déjà en toi, il ne manque que la formalité. Relis tes 5 mémos (la dernière marche, le fronton, la carte, l'évolution, le laboratoire) et retente quand tu te sens ⟨prête|prêt⟩ : l'écran de fin ne partira pas sans toi."
+  },
+  "sources": [
+    "Nagoski, E. : la culture du consentement enthousiaste, le non sans coût qui détend le système, les freins et le contexte, socle des sessions 2 et 3.",
+    "Basson, R. : le cercle et l'entrée par disponibilité choisie, arrière-plan du fronton, session 2.",
+    "Perel, E. : les versions successives du couple et l'érotisme comme espace vivant, session 4.",
+    "Metz, B. et McCarthy, B. : le « suffisamment bon » contre l'âge d'or, la sexualité évolutive, session 4.",
+    "Gottman, J. : les rituels de connexion, fondement du rendez-vous d'entretien, sessions 4 et 5.",
+    "Chapman, G. : la carte des langages, rappel croisé de la session 3.",
+    "Synthèse de la dimension : l'architecture du laboratoire (fronton, moisson courte, versions duo et solo) est une synthèse propre au programme, assemblant les apports ci-dessus et les 9 niveaux précédents."
+  ],
+  "special": {
+    "type": "fin_dimension",
+    "sousTitre": "10 niveaux. Un laboratoire. Une langue à vous.",
+    "dimensionTitre": "Intimité et désir",
+    "titreDiplome": "⟨Experte|Expert⟩ en intimité et désir",
+    "statsDiplome": "60 sessions · 10 quiz validés · 1 laboratoire intime",
+    "pont": {
+      "texte": "Les saisons difficiles ont leur dimension : Gestion des conflits t'apprend à te disputer sans t'abîmer. Les autres dimensions du programme t'attendent quand tu voudras, et elles trouveront chez vous un terrain déjà préparé.",
+      "derniereLigne": "Votre laboratoire intime rejoint votre charte du couple : chaque dimension terminée y ajoute sa page."
+    }
   }
- }
 }
