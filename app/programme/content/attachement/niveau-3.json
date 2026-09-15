@@ -7,7 +7,7 @@
   "sessions": [
     {
       "numero": 1,
-      "titre": "tu ne verras jamais son système, seulement ses sorties",
+      "titre": "tu ne vois jamais son système, seulement ses sorties",
       "rappels": [
         {
           "id": "ATT.3.S1.R1",
@@ -20,7 +20,7 @@
             "Fuir, revenir, oublier"
           ],
           "bonneReponse": 1,
-          "feedback": "et cette fenêtre va prendre une importance nouvelle cette semaine : elle est la condition pour lire «p» correctement. On ne lit rien avec une alarme aux commandes."
+          "feedback": "et cette fenêtre compte encore plus cette semaine : sans elle, impossible de lire «p» correctement. Une alarme aux commandes lit toujours de travers."
         },
         {
           "id": "ATT.3.S1.R2",
@@ -33,14 +33,14 @@
             "\"Qu'est-ce que je gagne ?\""
           ],
           "bonneReponse": 1,
-          "feedback": "retiens-la précieusement : aujourd'hui, tu vas apprendre à l'entendre quand c'est «p» qui la pose sans la dire."
+          "feedback": "garde-la bien en tête : aujourd'hui, tu apprends à l'entendre quand c'est «p» qui la pose sans la dire."
         },
         {
           "id": "ATT.3.S1.R3",
           "type": "vrai_faux",
-          "affirmation": "Un doute qui surgit juste après un moment de grande complicité et se dissout 2 jours plus tard est probablement un doute de fond.",
+          "affirmation": "Un doute qui surgit juste après un moment de grande complicité et disparaît 2 jours plus tard est probablement un doute de fond.",
           "bonneReponse": false,
-          "feedback": "ce calendrier est la signature d'un extincteur. Le détecteur fonctionne aussi, tu vas le voir, quand c'est «p» qui prend de la distance après un rapprochement."
+          "feedback": "ce calendrier, c'est la signature d'un extincteur. Et le détecteur marche aussi quand c'est «p» qui prend de la distance après un rapprochement."
         },
         {
           "id": "ATT.3.S1.P1",
@@ -49,26 +49,26 @@
           "rappelStockage": {
             "exerciceId": "ATT.2.S5.PRED",
             "etiquette": "Ta prédiction du niveau 2",
-            "repli": "Repense au pari que tu avais fait en fin de niveau 2."
+            "repli": "Repense au pari que tu avais fait à la fin du niveau 2."
           },
           "question": "Alors, à la première vraie alerte : jusqu'où es-tu ⟨allée|allé⟩ ?",
           "options": [
-            "Aussi loin que prédit, voire plus loin",
-            "Moins loin que prédit : l'alarme a pris le volant avant",
+            "Aussi loin que prévu, voire plus loin",
+            "Moins loin que prévu : l'alarme a pris le volant avant",
             "L'occasion ne s'est pas présentée, ou je n'ai rien vu passer"
           ],
           "feedbacksParOption": [
-            "ta fenêtre s'ouvre déjà. Note bien ce que ça t'a demandé : c'est reproductible, et ce niveau va te donner une raison de plus de l'ouvrir : on ne lit l'autre qu'à travers une fenêtre ouverte.",
-            "c'est le scénario le plus fréquent, et il est précieux : tu sais maintenant où ta fenêtre se referme. L'après-coup a compté aussi, et la répétition fera le reste. Ce niveau t'offre une motivation nouvelle : une alarme au volant lit toujours l'autre de travers.",
-            "très bien : la semaine a été calme, ou le radar chauffe encore. Ce niveau déplace justement le projecteur : cette semaine, c'est le système de «p» que tu vas apprendre à regarder."
+            "ta fenêtre s'ouvre déjà. Note ce que ça t'a demandé, parce que tu peux le refaire. Et ce niveau te donne une raison de plus de l'ouvrir : on ne lit l'autre qu'avec une fenêtre ouverte.",
+            "c'est le cas le plus fréquent, et il est utile : tu sais maintenant où ta fenêtre se referme. L'après-coup compte aussi, et la répétition fera le reste. Ce niveau te donne une motivation de plus : une alarme au volant lit toujours l'autre de travers.",
+            "très bien : la semaine a été calme, ou ton radar se règle encore. Ce niveau change de sujet, justement : cette semaine, c'est le système de «p» que tu apprends à regarder."
           ],
           "stocke": true
         }
       ],
       "fiche": {
-        "titre": "tu ne verras jamais son système, seulement ses sorties",
-        "resume": "Promesse tenue : l'alarme de «p» existe aussi, et tu vas apprendre à lire ce que ses réactions protègent, sans jamais coller d'étiquette. Avant d'ouvrir le dictionnaire, une vérité d'optique : ton système, tu le vis de l'intérieur ; le système de «p», **tu n'en verras jamais que l'extérieur** : des gestes, des mots, des silences, jamais le film intérieur. Cette asymétrie porte un nom : **l'erreur fondamentale d'attribution**. Pour nos propres comportements, nous voyons le contexte (\"j'ai répondu sèchement parce que ma journée m'avait vidé\") ; pour ceux des autres, nous ne voyons que le geste, alors **nous lui inventons un caractère**. Même geste, deux explications, et la seconde est presque toujours la plus fausse et la plus douloureuse. D'où la règle d'or de tout ce niveau : **lire «p» n'est jamais observer un fait, c'est toujours formuler une hypothèse**.",
-        "contenu": "Promesse tenue : l'alarme de «p» existe aussi, avec d'autres capteurs et d'autres boutons, et tu vas apprendre à lire ce que ses réactions protègent, sans jamais coller d'étiquette.\n\nAvant d'ouvrir le dictionnaire, une vérité d'optique. Ton système, tu le vis de l'intérieur : tu sens la gorge se serrer, tu entends les scénarios, tu connais le contexte de chacune de tes réactions. Le système de «p», **tu n'en verras jamais que l'extérieur** : des gestes, des mots, des silences. **Jamais le film intérieur.**\n\nCette asymétrie porte un nom en psychologie sociale : **l'erreur fondamentale d'attribution** (Ross). Pour nos propres comportements, nous voyons le contexte : \"j'ai répondu sèchement parce que ma journée m'avait vidé\". Pour ceux des autres, nous ne voyons que le geste, alors **nous lui inventons un caractère** : \"«p» répond sèchement parce que «p» s'en fiche\". Même geste, deux explications, et la seconde est presque toujours la plus fausse et la plus douloureuse.\n\nD'où la règle d'or de tout ce niveau : **lire «p» n'est jamais observer un fait, c'est toujours formuler une hypothèse**. Ce niveau te donne le dictionnaire (session 2), la méthode de vérification (session 3), les interdits (session 4), et la question qui prépare la grande découverte du niveau 4 (session 5).",
+        "titre": "tu ne vois jamais son système, seulement ses sorties",
+        "resume": "Promesse tenue : l'alarme de «p» existe aussi, et tu vas apprendre à lire ce que ses réactions protègent, sans jamais coller d'étiquette. Ton système, tu le vis de l'intérieur. Celui de «p», **tu n'en vois que l'extérieur** : gestes, mots, silences. Là où le contexte manque, ton cerveau **invente un caractère** : c'est **l'erreur fondamentale d'attribution**. La règle du niveau : lire «p», **c'est formuler une hypothèse**, pas observer un fait.",
+        "contenu": "Promesse tenue : l'alarme de «p» existe aussi, avec d'autres capteurs et d'autres boutons, et tu vas apprendre à lire ce que ses réactions protègent, sans jamais coller d'étiquette.\n\nAvant d'ouvrir le dictionnaire, une chose à savoir sur ton regard. Ton système, tu le vis de l'intérieur : tu sens ta gorge se serrer, tu entends tes scénarios, tu connais le contexte de chacune de tes réactions. Le système de «p», **tu n'en verras jamais que l'extérieur** : des gestes, des mots, des silences. **Jamais le film intérieur.**\n\nCette différence porte un nom en psychologie : **l'erreur fondamentale d'attribution**. Pour nos propres gestes, on voit le contexte : \"j'ai répondu sèchement parce que ma journée m'avait vidé\". Pour les gestes des autres, on ne voit que le geste, alors **on lui invente un caractère** : \"«p» répond sèchement parce que «p» s'en fiche\". Même geste, deux explications, et la seconde est presque toujours la plus fausse et la plus douloureuse.\n\nD'où la règle d'or de tout ce niveau : **lire «p» n'est jamais observer un fait, c'est toujours formuler une hypothèse**. Ce niveau te donne le dictionnaire (session 2), la méthode pour vérifier (session 3), les interdits (session 4), et la question qui prépare la grande découverte du niveau 4 (session 5).",
         "source": "Sources : Ross (1977, l'erreur fondamentale d'attribution), Levine et Heller (Attached, lire le style de l'autre)."
       },
       "exercices": [
@@ -80,22 +80,22 @@
             "Croire que tout le monde nous ressemble",
             "Expliquer nos gestes par le contexte, et ceux des autres par leur caractère",
             "Oublier les anniversaires",
-            "Attribuer ses erreurs aux autres"
+            "Rejeter ses erreurs sur les autres"
           ],
           "bonneReponse": 1,
-          "feedback": "c'est un biais universel, pas un défaut personnel. Le connaître ne l'efface pas, mais il installe un réflexe salvateur : chaque fois que tu conclus au caractère de «p», demande-toi quel contexte tu ne vois pas."
+          "feedback": "tout le monde le fait, ce n'est pas un défaut personnel. Le connaître ne l'efface pas, mais ça installe un bon réflexe : chaque fois que tu conclus sur le caractère de «p», demande-toi quel contexte tu ne vois pas."
         },
         {
           "id": "ATT.3.S1.E2",
           "type": "vrai_faux",
           "affirmation": "Avec assez d'attention, on peut finir par observer directement ce qui se passe dans le système d'attachement de «p».",
           "bonneReponse": false,
-          "feedback": "on ne voit jamais que les sorties : gestes, mots, silences. L'intérieur reste une reconstruction. C'est pour ça que la lecture de l'autre s'exprime toujours en hypothèse, jamais en certitude, même après des années de vie commune."
+          "feedback": "on ne voit jamais que les sorties : gestes, mots, silences. L'intérieur, on le reconstruit. C'est pour ça que lire l'autre reste toujours une hypothèse, jamais une certitude, même après des années de vie commune."
         },
         {
           "id": "ATT.3.S1.E3",
           "type": "association",
-          "consigne": "Associe chaque situation à l'explication que le biais d'attribution produit spontanément.",
+          "consigne": "Associe chaque situation à l'explication qui vient toute seule avec le biais d'attribution.",
           "gauche": [
             "Tu réponds sèchement après une journée épuisante",
             "«p» répond sèchement après une journée que tu n'as pas vécue",
@@ -106,10 +106,10 @@
             "\"C'est la fatigue, ça arrive\"",
             "\"«p» ne fait aucun effort\"",
             "\"Je n'avais pas le choix, ma semaine a débordé\"",
-            "\"«p» ne priorise jamais notre couple\""
+            "\"«p» ne fait jamais passer notre couple en premier\""
           ],
           "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
-          "feedback": "remarque la mécanique : même geste, mais pour toi une circonstance, pour «p» un verdict. Le correctif tient en une question : \"si c'était moi, quel contexte j'invoquerais ?\". Ce n'est pas de la naïveté, c'est de l'équité de lecture."
+          "feedback": "regarde le mécanisme : même geste, mais pour toi une circonstance, pour «p» un verdict. Le correctif tient en une question : \"si c'était moi, quel contexte je donnerais ?\". Ce n'est pas de la naïveté, c'est lire les deux avec la même justesse."
         },
         {
           "id": "ATT.3.S1.E4",
@@ -118,12 +118,12 @@
           "question": "Au sens de cette session, que vient-il de se passer ?",
           "options": [
             "Tu as observé un fait : «p» a mauvais caractère",
-            "Ton cerveau a comblé un contexte invisible (monde, attente, contrariété au magasin ?) par un trait de caractère : c'est l'erreur d'attribution en direct",
+            "Ton cerveau a remplacé un contexte que tu ne vois pas (du monde, de l'attente, une contrariété au magasin ?) par un trait de caractère : c'est l'erreur d'attribution en direct",
             "Rien : les courses rendent tout le monde désagréable",
             "C'est la preuve que «p» te manque de respect"
           ],
           "bonneReponse": 1,
-          "feedback": "tu ne sauras peut-être jamais ce qui s'est passé au magasin, et c'est exactement le point : là où le contexte manque, le cerveau invente un caractère. La suite du niveau te donnera mieux à faire de ce moment qu'un verdict silencieux."
+          "feedback": "tu ne sauras peut-être jamais ce qui s'est passé au magasin, et c'est justement le point : là où le contexte manque, le cerveau invente un caractère. La suite du niveau te donne mieux à faire de ce moment qu'un verdict silencieux."
         },
         {
           "id": "ATT.3.S1.E5",
@@ -136,21 +136,21 @@
             "Un système qui se protège : \"quelque chose vient de faire sonner son alarme\""
           ],
           "feedbacksParOption": [
-            "la lentille caractère est la plus répandue, c'est l'erreur d'attribution en réglage d'usine. Bonne nouvelle : c'est une lentille, pas une vérité, et ce niveau t'en propose 2 autres à essayer.",
-            "la lentille intention est la plus douloureuse des 4 : elle transforme chaque geste de «p» en attaque. Elle mérite d'être examinée avec douceur : ce niveau va te montrer que la plupart des gestes qui blessent ne visent personne.",
-            "la lentille contexte est déjà un correctif puissant du biais d'attribution. Ce niveau va la préciser : quel genre de raison, et comment vérifier sans interroger.",
-            "tu parles déjà la langue du programme, et c'est un excellent point de départ. Attention seulement à ce que cette lentille reste une hypothèse : même la bonne théorie devient fausse quand elle se prend pour une certitude."
+            "la lentille caractère est la plus répandue : c'est l'erreur d'attribution par défaut. Bonne nouvelle : c'est une lentille, pas une vérité, et ce niveau t'en propose 2 autres à essayer.",
+            "la lentille intention est la plus douloureuse des 4 : elle transforme chaque geste de «p» en attaque. Regarde-la avec douceur : ce niveau va te montrer que la plupart des gestes qui blessent ne visent personne.",
+            "la lentille contexte corrige déjà bien le biais d'attribution. Ce niveau va la préciser : quel genre de raison, et comment vérifier sans faire passer un interrogatoire.",
+            "tu parles déjà la langue du programme, et c'est un très bon point de départ. Attention seulement : cette lentille doit rester une hypothèse. Même une bonne théorie devient fausse quand elle se prend pour une certitude."
           ],
           "stocke": true
         }
       ],
       "memo": {
         "id": "ATT.3.F1",
-        "texte": "Tu ne verras jamais le système de «p», seulement ses sorties : gestes, mots, silences. Là où le contexte manque, ton cerveau invente un caractère : lire l'autre, c'est toujours formuler une hypothèse."
+        "texte": "Tu ne verras jamais le système de «p», seulement ses sorties : gestes, mots, silences. Là où le contexte manque, ton cerveau invente un caractère. Lire l'autre, c'est toujours formuler une hypothèse."
       },
       "action": {
-        "declencheur": "la prochaine fois qu'une pensée-verdict sur «p» traverse (\"quel caractère\", \"aucun effort\", \"c'est fait exprès\").",
-        "action": "pose-toi la question d'équité : \"si c'était moi qui venais de faire ce geste, quel contexte j'invoquerais ?\". Tu n'es pas ⟨obligée|obligé⟩ de trouver la bonne réponse : formuler la question suffit à changer de lentille.",
+        "declencheur": "la prochaine fois qu'une pensée-verdict sur «p» te traverse (\"quel caractère\", \"aucun effort\", \"c'est fait exprès\").",
+        "action": "pose-toi la question d'équité : \"si c'était moi qui venais de faire ce geste, quel contexte je donnerais ?\". Tu n'es pas ⟨obligée|obligé⟩ de trouver la bonne réponse : poser la question suffit à changer de lentille.",
         "variante": "racontez-vous chacun une anecdote où quelqu'un vous a mal jugés sur un geste dont personne ne connaissait le contexte. Deux histoires, aucune analyse : juste sentir, ensemble, ce que ça fait d'être du mauvais côté de la lentille."
       },
       "aDemain": "Demain, le dictionnaire : comment traduire les silences, les relances et les distances de «p» en ce qu'ils protègent vraiment."
@@ -176,20 +176,20 @@
           "type": "vrai_faux",
           "affirmation": "Lire «p», c'est observer des faits.",
           "bonneReponse": false,
-          "feedback": "c'est formuler des hypothèses à partir de sorties visibles. La nuance fait toute la différence, et toute la suite du niveau."
+          "feedback": "c'est formuler des hypothèses à partir de ce qu'on voit. La nuance fait toute la différence, et toute la suite du niveau."
         }
       ],
       "fiche": {
         "titre": "ce qui te blesse chez «p» n'est presque jamais dirigé contre toi",
-        "resume": "Voici le dictionnaire, en 2 colonnes. **Volume monté** (la protestation chez «p») : relances en rafale, reproches tard le soir, guettage, piques, comptes tenus à voix haute. Traduction : **\"es-tu là pour moi ?\"**, et dessous, presque toujours la peur que le lien lâche. **Volume coupé** (la désactivation chez «p») : réponses qui raccourcissent, repli dans les activités ou les écrans, minimisation, besoin d'air pile après vos moments les plus proches. Traduction : **\"ce qui compte trop peut faire mal\"** : sous le silence, une protection, pas une indifférence. Et voici la phrase qui change la lecture de toutes les disputes à venir : **ces manœuvres sont pour son système, pas contre toi**. La distance de «p» parle de son alarme, pas de ta valeur. L'insistance de «p» parle de sa peur, pas de ta liberté. Attention, dernière ligne du dictionnaire : **traduire n'est pas excuser**.",
-        "contenu": "Voici le dictionnaire, en 2 colonnes, directement hérité de ce que tu as appris sur toi au niveau 2.\n\n**Volume monté** (la protestation chez «p») : relances et questions en rafale, reproches qui tombent tard le soir, guettage discret de tes horaires ou de ton téléphone posé là, piques, comptes tenus à voix haute. Traduction : **\"es-tu là pour moi ?\"**. Sous le volume, presque toujours la même émotion primaire : **la peur que le lien lâche**.\n\n**Volume coupé** (la désactivation chez «p») : des réponses qui raccourcissent, un repli dans les activités ou les écrans, la minimisation (\"c'est bon, c'est rien\"), un besoin d'air qui surgit pile après vos moments les plus proches, des projets qui restent flous. Traduction : **\"ce qui compte trop peut faire mal\"**. Sous le silence, **une protection, pas une indifférence**.\n\nEt voici la phrase qui change la lecture de toutes les disputes à venir, au cœur du travail de Levine et Heller : **ces manœuvres sont pour son système, pas contre toi**. La distance de «p» parle de son alarme, pas de ta valeur. L'insistance de «p» parle de sa peur, pas de ta liberté.\n\nAttention, dernière ligne du dictionnaire : **traduire n'est pas excuser**. Comprendre le moteur d'un geste ne le rend pas acceptable quand il te fait mal. La session 4 tiendra les deux bouts.",
+        "resume": "Le dictionnaire a 2 colonnes. **Volume monté** (la protestation chez «p») : relances, reproches tard le soir, piques, comptes tenus. Traduction : **\"es-tu là pour moi ?\"**. **Volume coupé** (la désactivation chez «p») : réponses courtes, repli, besoin d'air pile après vos moments proches. Traduction : **\"ce qui compte trop peut faire mal\"**. Dans les 2 cas, **ces manœuvres sont pour son système, pas contre toi**. Et **traduire n'est pas excuser**.",
+        "contenu": "Voici le dictionnaire, en 2 colonnes. Il vient directement de ce que tu as appris sur toi au niveau 2.\n\n**Volume monté** (la protestation chez «p») : relances et questions en rafale, reproches qui tombent tard le soir, coup d'œil discret sur tes horaires ou sur ton téléphone posé là, piques, comptes tenus à voix haute. Traduction : **\"es-tu là pour moi ?\"**. Sous le volume, presque toujours la même émotion de base : **la peur que le lien lâche**.\n\n**Volume coupé** (la désactivation chez «p») : des réponses qui raccourcissent, un repli dans les activités ou les écrans, la minimisation (\"c'est bon, c'est rien\"), un besoin d'air qui arrive pile après vos moments les plus proches, des projets qui restent flous. Traduction : **\"ce qui compte trop peut faire mal\"**. Sous le silence, **une protection, pas une indifférence**.\n\nEt voici la phrase qui change la lecture de toutes les disputes à venir, celle que la recherche sur l'attachement répète : **ces manœuvres sont pour son système, pas contre toi**. La distance de «p» parle de son alarme, pas de ta valeur. L'insistance de «p» parle de sa peur, pas de ta liberté.\n\nAttention, dernière ligne du dictionnaire : **traduire n'est pas excuser**. Comprendre le moteur d'un geste ne le rend pas acceptable quand il te fait mal. La session 4 tiendra les deux bouts.",
         "source": "Source : Levine et Heller (Attached, reconnaître le style de l'autre)."
       },
       "exercices": [
         {
           "id": "ATT.3.S2.E1",
           "type": "association",
-          "consigne": "Associe chaque sortie observable de «p» à ce qu'elle protège probablement.",
+          "consigne": "Associe chaque sortie visible de «p» à ce qu'elle protège probablement.",
           "gauche": [
             "«p» relance 3 fois dans la soirée pour savoir à quelle heure tu rentres",
             "«p» répond \"c'est bon, c'est rien\" avec un visage qui dit le contraire",
@@ -198,12 +198,12 @@
           ],
           "droite": [
             "Le besoin de ne pas montrer que quelque chose a touché",
-            "La peur que le lien lâche si le contact se distend",
+            "La peur que le lien lâche si le contact se relâche",
             "La peur de ne pas compter, restée sans réponse depuis mardi",
             "La protection contre un lien qui commence à compter très fort"
           ],
           "paires": [[0, 1], [1, 0], [2, 3], [3, 2]],
-          "feedback": "remarque que les 4 traductions parlent de «p», jamais de toi. C'est la constante du dictionnaire : les sorties d'un système d'attachement décrivent son état interne, pas la valeur de la personne en face."
+          "feedback": "remarque que les 4 traductions parlent de «p», jamais de toi. C'est la constante du dictionnaire : les sorties d'un système d'attachement décrivent son état, pas la valeur de la personne en face."
         },
         {
           "id": "ATT.3.S2.E2",
@@ -227,14 +227,14 @@
               "categorie": 1
             }
           ],
-          "feedback": "deux volumes, une seule alarme. Et souviens-toi du niveau 1 : un même geste isolé peut appartenir aux deux colonnes. C'est la répétition dans des contextes variés qui dessine la tendance, jamais l'épisode unique."
+          "feedback": "deux volumes, une seule alarme. Et souviens-toi du niveau 1 : un geste isolé peut appartenir aux deux colonnes. C'est la répétition, dans des contextes variés, qui dessine la tendance, jamais un seul épisode."
         },
         {
           "id": "ATT.3.S2.E3",
           "type": "vrai_faux",
           "affirmation": "Quand «p» prend de la distance, c'est une information sur ma valeur.",
           "bonneReponse": false,
-          "feedback": "c'est une information sur l'état de son système, très probablement sur une alarme gérée par extinction. La distance de «p» parle de son alarme, pas de ta valeur. Cette phrase mérite d'être relue les mauvais soirs."
+          "feedback": "c'est une information sur l'état de son système, très probablement une alarme gérée par extinction. La distance de «p» parle de son alarme, pas de ta valeur. Relis cette phrase les mauvais soirs."
         },
         {
           "id": "ATT.3.S2.E4",
@@ -243,12 +243,12 @@
           "question": "Ta lecture la plus juste, au sens de ce niveau ?",
           "options": [
             "«p» regrette la conversation : le projet est mort",
-            "Hypothèse d'extincteur : la conversation a fait monter l'intimité d'un cran, le système de «p» reprend de l'air ; le calendrier plaide dans ce sens, et ça reste une hypothèse à vérifier doucement",
+            "Hypothèse d'extincteur : la conversation a fait monter l'intimité d'un cran et le système de «p» reprend de l'air. Le calendrier va dans ce sens, et ça reste une hypothèse à vérifier doucement",
             "«p» a simplement un agenda chargé, il n'y a jamais rien à lire",
             "C'est le moment d'exiger une nouvelle conversation d'avenir, ce soir"
           ],
           "bonneReponse": 1,
-          "feedback": "note les 3 étages de la bonne réponse : la traduction (un extincteur probable), la preuve légère (le calendrier, ton détecteur du niveau 2 appliqué à «p»), et la modestie (hypothèse à vérifier). L'option d ferait exactement ce que l'alarme de «p» redoute : monter la pression au moment où le système cherche de l'air."
+          "feedback": "note les 3 étages de la bonne réponse : la traduction (un extincteur probable), l'indice léger (le calendrier, ton détecteur du niveau 2 appliqué à «p»), et la modestie (une hypothèse à vérifier). L'option d ferait exactement ce que l'alarme de «p» redoute : monter la pression au moment où son système cherche de l'air."
         },
         {
           "id": "ATT.3.S2.E5",
@@ -261,7 +261,7 @@
             "Que tu dois répondre dans la minute pour toujours"
           ],
           "bonnesReponses": [0, 2],
-          "feedback": "a et c sont des traductions ; b et d sont des verdicts ou des dettes. Et rappel de la frontière posée au niveau 2 : l'insistance qui devient surveillance (fouiller, exiger des comptes) n'est plus de la protestation, c'est du contrôle, et ce n'est jamais à toi de l'absorber."
+          "feedback": "a et c sont des traductions. b et d sont des verdicts ou des dettes. Et rappel de la frontière posée au niveau 2 : l'insistance qui devient surveillance (fouiller, exiger des comptes) n'est plus de la protestation, c'est du contrôle, et ce n'est jamais à toi de l'absorber."
         }
       ],
       "memo": {
@@ -270,10 +270,10 @@
       },
       "action": {
         "declencheur": "la prochaine sortie de «p» qui te pique ou te déroute (relance, silence, pique, distance).",
-        "action": "traduis-la intérieurement avec le dictionnaire : \"volume monté ou volume coupé ? qu'est-ce que ça protège, probablement ?\". Termine toujours ta traduction par le mot \"probablement\" : c'est lui qui la garde honnête.",
-        "variante": "montrez-vous mutuellement le dictionnaire des 2 volumes et demandez-vous, chacun pour soi : \"moi, sous stress, je monte le volume ou je le coupe ?\". Chacun ne répond que pour soi-même : c'est la règle d'or."
+        "action": "traduis-la dans ta tête avec le dictionnaire : \"volume monté ou volume coupé ? qu'est-ce que ça protège, probablement ?\". Termine toujours ta traduction par le mot \"probablement\" : c'est lui qui la garde honnête.",
+        "variante": "montrez-vous le dictionnaire des 2 volumes et demandez-vous, chacun pour soi : \"moi, sous stress, je monte le volume ou je le coupe ?\". Chacun ne répond que pour lui-même : c'est la règle d'or."
       },
-      "aDemain": "Demain, la seule méthode légitime pour vérifier une traduction : l'hypothèse douce, la phrase qui ouvre sans accuser."
+      "aDemain": "Demain, la seule bonne méthode pour vérifier une traduction : l'hypothèse douce, la phrase qui ouvre sans accuser."
     },
     {
       "numero": 3,
@@ -296,13 +296,13 @@
           "type": "vrai_faux",
           "affirmation": "Traduire un geste de «p» avec le dictionnaire suffit : pas besoin de vérifier.",
           "bonneReponse": false,
-          "feedback": "une traduction reste une hypothèse tant que «p» ne l'a pas confirmée. La méthode de vérification, c'est maintenant."
+          "feedback": "une traduction reste une hypothèse tant que «p» ne l'a pas confirmée. La méthode pour vérifier, c'est maintenant."
         }
       ],
       "fiche": {
-        "titre": "l'hypothèse douce, ou l'art de vérifier sans accuser",
-        "resume": "Tu as une traduction en tête. Comment savoir si elle est juste ? Pas en accusant, pas en analysant à voix haute, pas en attendant que ça passe. En posant **une hypothèse douce**. La forme est précise, et chaque mot compte : **une impression, puis une question ouverte**. \"J'ai l'impression qu'il y a autre chose là-dessous, je me trompe ?\". Les 3 règles d'usage : **à froid**, jamais en pleine tension, et jamais avec le vocabulaire technique (le mot \"alarme\" est pour toi, pas pour «p») ; **une hypothèse à la fois**, formulée sur un moment précis, pas sur \"toujours\" ni \"jamais\" ; **accueillir la réponse, toutes les réponses**, y compris le \"non, tout va bien\". L'idée contre-intuitive de la session : **une hypothèse démentie vaut autant qu'une hypothèse confirmée**, parce que la carte s'affine dans les 2 cas. **Le but n'a jamais été d'avoir raison. Le but est d'ouvrir une porte**, et de montrer à «p» qu'un regard attentif se pose, pas un microscope.",
-        "contenu": "Tu as une traduction en tête. Comment savoir si elle est juste ? Pas en accusant, pas en analysant à voix haute, pas en attendant que ça passe. En posant **une hypothèse douce**.\n\nLa forme est précise, et chaque mot compte : **une impression, puis une question ouverte**. \"J'ai l'impression qu'il y a autre chose là-dessous, je me trompe ?\". \"J'ai l'impression que la conversation de l'autre soir t'a remué, je me trompe ?\". Si tu as suivi la dimension Communication, tu as pratiqué cette phrase au niveau 8 : la voici au service de l'attachement. Sinon, te voilà avec l'un des outils les plus rentables du programme.\n\nLes 3 règles d'usage. Un : **à froid**, jamais en pleine tension, et jamais avec le vocabulaire technique (le mot \"alarme\" est pour toi, pas pour «p»). Deux : **une hypothèse à la fois**, formulée sur un moment précis, pas sur \"toujours\" ni \"jamais\". Trois : **accueillir la réponse, toutes les réponses**. Le \"oui\" ouvre une conversation. Le \"non, tout va bien\" est une réponse aussi : parfois l'hypothèse était fausse, parfois «p» dit simplement \"pas maintenant\", et c'est son droit.\n\nVoici l'idée contre-intuitive de la session : **une hypothèse démentie vaut autant qu'une hypothèse confirmée**, parce que la carte s'affine dans les 2 cas. **Le but n'a jamais été d'avoir raison. Le but est d'ouvrir une porte**, et de montrer à «p» qu'un regard attentif se pose, pas un microscope.",
+        "titre": "l'hypothèse douce, ou vérifier sans accuser",
+        "resume": "Tu as une traduction en tête. Pour savoir si elle est juste, tu poses **une hypothèse douce** : **une impression, puis une question ouverte**. \"J'ai l'impression qu'il y a autre chose là-dessous, je me trompe ?\". Trois règles : **à froid**, sans vocabulaire technique. **Une hypothèse à la fois**, sur un moment précis. **Accueillir toutes les réponses**, même le \"non\". **Le but n'est pas d'avoir raison, c'est d'ouvrir une porte.**",
+        "contenu": "Tu as une traduction en tête. Comment savoir si elle est juste ? Pas en accusant, pas en analysant à voix haute, pas en attendant que ça passe. En posant **une hypothèse douce**.\n\nLa forme est précise, et chaque mot compte : **une impression, puis une question ouverte**. \"J'ai l'impression qu'il y a autre chose là-dessous, je me trompe ?\". \"J'ai l'impression que la conversation de l'autre soir t'a remué, je me trompe ?\". Si tu as suivi la dimension Communication, tu as déjà pratiqué cette phrase au niveau 8 : la voici au service de l'attachement. Sinon, tu tiens l'un des outils les plus utiles du programme.\n\nLes 3 règles d'usage. Un : **à froid**, jamais en pleine tension, et jamais avec le vocabulaire technique (le mot \"alarme\" est pour toi, pas pour «p»). Deux : **une hypothèse à la fois**, sur un moment précis, pas sur \"toujours\" ni \"jamais\". Trois : **accueillir la réponse, toutes les réponses**. Le \"oui\" ouvre une conversation. Le \"non, tout va bien\" est une réponse aussi : parfois l'hypothèse était fausse, parfois «p» dit simplement \"pas maintenant\", et c'est son droit.\n\nL'idée surprenante de la session : **une hypothèse démentie vaut autant qu'une hypothèse confirmée**, parce que la carte s'affine dans les 2 cas. **Le but n'a jamais été d'avoir raison. Le but est d'ouvrir une porte**, et de montrer à «p» qu'un regard attentif se pose, pas un microscope.",
         "source": "Sources : Levine et Heller (Attached, la communication efficace), Rogers (la question qui ouvre) pour l'arrière-plan."
       },
       "exercices": [
@@ -317,7 +317,7 @@
             "Un long message écrit la nuit"
           ],
           "bonneReponse": 1,
-          "feedback": "l'impression assume que tu peux te tromper, la question rend le stylo à «p». C'est cette combinaison qui désarme : personne ne se défend contre quelqu'un qui demande à être corrigé."
+          "feedback": "l'impression admet que tu peux te tromper, la question rend la parole à «p». C'est cette combinaison qui désarme : personne ne se défend contre quelqu'un qui demande à être corrigé."
         },
         {
           "id": "ATT.3.S3.E2",
@@ -331,28 +331,28 @@
             "Poser l'hypothèse douce, une seule, sans vocabulaire technique"
           ],
           "ordreCorrect": [1, 3, 2, 4, 0],
-          "feedback": "remarque la place du moment calme : après la traduction, avant la parole. C'est l'étape que la plupart des gens sautent, et c'est elle qui décide de tout : la meilleure hypothèse du monde, posée en pleine tension, devient une accusation."
+          "feedback": "regarde la place du moment calme : après la traduction, avant la parole. C'est l'étape que la plupart des gens sautent, et c'est elle qui décide de tout : la meilleure hypothèse du monde, posée en pleine tension, devient une accusation."
         },
         {
           "id": "ATT.3.S3.E3",
           "type": "qcm",
-          "contexte": "Depuis quelques jours, «p» répond à côté et semble ailleurs pendant vos conversations du soir. Ce samedi, moment tranquille autour d'un café.",
+          "contexte": "Depuis quelques jours, «p» répond à côté et semble ailleurs pendant vos conversations du soir. Ce samedi, un moment tranquille autour d'un café.",
           "question": "Quelle formulation est une hypothèse douce ?",
           "options": [
             "\"Tu es en pleine désactivation depuis mardi, je le vois bien\"",
-            "\"Pourquoi tu m'écoutes plus le soir ?\"",
+            "\"Pourquoi tu ne m'écoutes plus le soir ?\"",
             "\"J'ai l'impression que quelque chose te prend la tête ces derniers soirs, je me trompe ?\"",
             "\"Si tu ne me parles pas, c'est que ça ne va plus entre nous\""
           ],
           "bonneReponse": 2,
-          "feedback": "a colle une étiquette technique, b accuse sous forme de question, d menace. La c fait les 3 gestes justes : un moment précis (\"ces derniers soirs\"), une impression assumée, et le stylo rendu à «p». Si tu as suivi la dimension Communication, tu reconnais l'hypothèse douce du niveau 8 : même phrase, nouveau service."
+          "feedback": "a colle une étiquette technique, b accuse sous forme de question, d menace. La c fait les 3 gestes justes : un moment précis (\"ces derniers soirs\"), une impression assumée, et la parole rendue à «p». Si tu as suivi la dimension Communication, tu reconnais l'hypothèse douce du niveau 8 : même phrase, nouvel usage."
         },
         {
           "id": "ATT.3.S3.E4",
           "type": "vrai_faux",
-          "affirmation": "Si «p» répond 'non non, tout va bien' à mon hypothèse, j'ai échoué.",
+          "affirmation": "Si «p» répond \"non non, tout va bien\" à mon hypothèse, j'ai échoué.",
           "bonneReponse": false,
-          "feedback": "trois lectures possibles, toutes utiles : l'hypothèse était fausse (la carte s'affine), ce n'est pas le moment pour «p» d'en parler (l'information vaut de l'or, et la porte reste ouverte), ou la réponse viendra plus tard, réchauffée par le fait que tu aies demandé sans forcer. Une hypothèse posée avec douceur ne rate jamais complètement."
+          "feedback": "trois lectures possibles, toutes utiles : l'hypothèse était fausse (la carte s'affine), ce n'est pas le moment pour «p» d'en parler (c'est une information précieuse, et la porte reste ouverte), ou la réponse viendra plus tard, parce que tu as demandé sans forcer. Une hypothèse posée avec douceur ne rate jamais complètement."
         },
         {
           "id": "ATT.3.S3.E5",
@@ -365,7 +365,7 @@
             "Quand vous êtes au calme tous les deux"
           ],
           "bonnesReponses": [0, 2],
-          "feedback": "a, parce qu'aucune lecture ne survit à 2 alarmes allumées : le kit du moment, c'est la pause, pas l'analyse. c, parce qu'une hypothèse posée pour gagner n'est plus une hypothèse, c'est une flèche : la session 4 t'en dira plus sur cette frontière."
+          "feedback": "a, parce qu'aucune lecture ne survit à 2 alarmes allumées : l'outil du moment, c'est la pause, pas l'analyse. c, parce qu'une hypothèse posée pour gagner n'est plus une hypothèse, c'est une attaque : la session 4 t'en dira plus sur cette frontière."
         }
       ],
       "memo": {
@@ -373,12 +373,12 @@
         "texte": "Une impression, une question ouverte, un moment calme : \"j'ai l'impression que..., je me trompe ?\". Une hypothèse démentie vaut une hypothèse confirmée : le but n'est pas d'avoir raison, c'est d'ouvrir une porte."
       },
       "action": {
-        "declencheur": "la prochaine traduction du dictionnaire qui reste accrochée en toi plus d'une journée.",
-        "action": "choisis un moment calme et pose ton hypothèse douce, une seule, avec tes mots : \"j'ai l'impression que [moment précis + impression], je me trompe ?\". Puis écoute la réponse jusqu'au bout, y compris si c'est un \"non\".",
-        "variante": "si le moment ne se présente pas ou si la relation traverse une zone où parler est difficile, écris l'hypothèse pour toi, datée. La relire dans une semaine t'apprendra presque autant : les hypothèses vieillissent, et leur vieillissement est une information.",
+        "declencheur": "la prochaine traduction du dictionnaire qui te reste en tête plus d'une journée.",
+        "action": "choisis un moment calme et pose ton hypothèse douce, une seule, avec tes mots : \"j'ai l'impression que [moment précis + impression], je me trompe ?\". Puis écoute la réponse jusqu'au bout, même si c'est un \"non\".",
+        "variante": "si le moment ne se présente pas, ou si parler est difficile en ce moment dans la relation, écris l'hypothèse pour toi, avec la date. La relire dans une semaine t'apprendra presque autant : une hypothèse vieillit, et sa façon de vieillir est une information.",
         "varianteLabel": "Variante solo"
       },
-      "aDemain": "Demain, la face sombre du savoir : les 3 usages de ce niveau qui abîment au lieu de réparer, et comment ne jamais y glisser."
+      "aDemain": "Demain, le revers du savoir : les 3 usages de ce niveau qui abîment au lieu de réparer, et comment ne jamais y glisser."
     },
     {
       "numero": 4,
@@ -406,8 +406,8 @@
       ],
       "fiche": {
         "titre": "le même savoir peut soigner ou blesser",
-        "resume": "Ce que tu apprends depuis 3 niveaux est puissant, et tout ce qui est puissant a un mode d'emploi. Les 3 usages interdits, dans l'ordre croissant de dégâts. **L'étiquette** (\"tu es en pleine désactivation, là\") : même exacte, surtout exacte, elle transforme ta loupe en tampon et ferme la conversation. **Le vocabulaire du programme est ta langue intérieure, jamais un verdict à voix haute.** **La lecture-arme** (\"c'est ton alarme qui parle, pas toi\") : elle disqualifie ce que «p» dit en le réduisant à un symptôme. **Utiliser la compréhension pour gagner est la pire trahison possible de ce programme, et la plus tentante.** **Le diagnostic permanent** : tout décoder, tout le temps, transforme le couple en laboratoire. Parfois une soirée maussade est juste une soirée maussade. Le garde-fou le plus sérieux : **tu n'es pas le thérapeute de «p»** : face à une vraie détresse, encourage, avec amour et sans diagnostic, une aide professionnelle. Et la phrase qui tient les 2 bouts : **comprendre ce qu'un geste protège ne t'oblige jamais à le trouver acceptable**.",
-        "contenu": "Ce que tu apprends depuis 3 niveaux est puissant. Et tout ce qui est puissant a un mode d'emploi. Voici **les 3 usages interdits**, dans l'ordre croissant de dégâts.\n\n**L'étiquette.** \"Tu es en pleine désactivation, là.\" Même exacte, surtout exacte, elle transforme ta loupe en tampon (tu connais le code depuis le niveau 1) et elle ferme la conversation qu'elle prétendait ouvrir. **Le vocabulaire du programme est ta langue intérieure, jamais un verdict à voix haute.**\n\n**La lecture-arme.** En plein désaccord : \"c'est ton alarme qui parle, pas toi.\" Cette phrase a l'air savante ; elle est dévastatrice. Elle **disqualifie ce que «p» dit en le réduisant à un symptôme** : «p» n'a plus le droit d'avoir raison, puisque tout ce qui sort de sa bouche est \"du système\". **Utiliser la compréhension pour gagner est la pire trahison possible de ce programme, et la plus tentante.**\n\n**Le diagnostic permanent.** Tout décoder, tout le temps, transforme le couple en laboratoire et l'amour en observation. Parfois une soirée maussade est juste une soirée maussade. **L'expert décode moins souvent, et vérifie toujours.**\n\nEt le garde-fou le plus sérieux : **tu n'es pas le thérapeute de «p»**. Si tu observes une vraie détresse (tristesse qui dure, angoisse qui envahit, propos qui inquiètent), la lecture juste n'est plus une hypothèse douce : c'est d'encourager, avec amour et sans diagnostic, **une aide professionnelle**.\n\nUne dernière chose, qui tient les 2 bouts : **comprendre ce qu'un geste protège ne t'oblige jamais à le trouver acceptable**. Tu peux voir la peur sous la pique de «p» et dire que la pique fait mal. Les 2 phrases tiennent ensemble, et c'est même comme ça qu'elles marchent le mieux.",
+        "resume": "Ce que tu apprends est puissant, et ça demande un mode d'emploi. Trois usages interdits. **L'étiquette** (\"tu es en pleine désactivation\") : même exacte, elle ferme la conversation. **La lecture-arme** (\"c'est ton alarme qui parle\") : elle réduit ce que «p» dit à un symptôme. **Le diagnostic permanent** : tout décoder, tout le temps. Et **tu n'es pas le thérapeute de «p»**. Enfin, **comprendre un geste ne t'oblige jamais à le trouver acceptable**.",
+        "contenu": "Ce que tu apprends depuis 3 niveaux est puissant. Et tout ce qui est puissant demande un mode d'emploi. Voici **les 3 usages interdits**, du moins grave au plus grave.\n\n**L'étiquette.** \"Tu es en pleine désactivation, là.\" Même exacte, surtout exacte, elle transforme ta loupe en tampon (tu connais le code depuis le niveau 1) et elle ferme la conversation qu'elle prétendait ouvrir. **Le vocabulaire du programme est ta langue intérieure, jamais un verdict à voix haute.**\n\n**La lecture-arme.** En plein désaccord : \"c'est ton alarme qui parle, pas toi.\" Cette phrase a l'air savante. Elle fait des dégâts. Elle **réduit ce que «p» dit à un symptôme** : «p» n'a plus le droit d'avoir raison, puisque tout ce qui sort de sa bouche est \"du système\". **Utiliser la compréhension pour gagner est la pire trahison possible de ce programme, et la plus tentante.**\n\n**Le diagnostic permanent.** Tout décoder, tout le temps, transforme le couple en laboratoire et l'amour en observation. Parfois une soirée maussade est juste une soirée maussade. **Plus on sait lire, moins on décode, et plus on vérifie.**\n\nEt le garde-fou le plus sérieux : **tu n'es pas le thérapeute de «p»**. Si tu observes une vraie détresse (une tristesse qui dure, une angoisse qui envahit, des propos qui inquiètent), la bonne lecture n'est plus une hypothèse douce. C'est d'encourager, avec amour et sans diagnostic, **une aide professionnelle**.\n\nUne dernière chose, qui tient les 2 bouts : **comprendre ce qu'un geste protège ne t'oblige jamais à le trouver acceptable**. Tu peux voir la peur sous la pique de «p» et dire que la pique fait mal. Les 2 phrases tiennent ensemble, et c'est même comme ça qu'elles marchent le mieux.",
         "source": "Source : Levine et Heller (Attached), sur l'usage de la connaissance des styles dans le couple."
       },
       "exercices": [
@@ -422,7 +422,7 @@
             "Le dictionnaire, la traduction, la vérification"
           ],
           "bonneReponse": 1,
-          "feedback": "retiens surtout leur point commun : les 3 utilisent un savoir vrai pour produire un effet faux. La justesse du contenu ne sauve jamais un mauvais usage."
+          "feedback": "retiens surtout leur point commun : les 3 utilisent un savoir vrai pour produire un effet faux. Un contenu juste ne sauve jamais un mauvais usage."
         },
         {
           "id": "ATT.3.S4.E2",
@@ -455,41 +455,41 @@
               "categorie": 0
             }
           ],
-          "feedback": "note la 6 : la lecture appliquée à soi-même, à voix haute, est le seul cas où le vocabulaire peut sortir sans danger. Se traduire soi-même désarme ; traduire l'autre à voix haute désarme rarement."
+          "feedback": "regarde la 6 : la lecture appliquée à soi-même, à voix haute, est le seul cas où le vocabulaire peut sortir sans danger. Se traduire soi-même désarme. Traduire l'autre à voix haute désarme rarement."
         },
         {
           "id": "ATT.3.S4.E3",
           "type": "qcm",
-          "contexte": "Désaccord tendu sur l'organisation de l'anniversaire d'un proche. «p» hausse le ton, ressort 2 vieux dossiers, et toi tu as ce niveau frais en tête. L'envie monte de lancer : \"c'est ton système d'alarme qui parle, pas toi\".",
+          "contexte": "Désaccord tendu sur l'organisation de l'anniversaire d'un proche. «p» hausse le ton, ressort 2 vieilles histoires, et toi tu as ce niveau tout frais en tête. L'envie monte de lancer : \"c'est ton système d'alarme qui parle, pas toi\".",
           "question": "Pourquoi est-ce précisément la pire option ?",
           "options": [
             "Parce que la phrase est fausse",
-            "Parce qu'elle disqualifie tout ce que «p» dit en le réduisant à un symptôme : «p» ne peut plus avoir raison sur rien, et le désaccord réel reste entier sous l'humiliation",
+            "Parce qu'elle réduit tout ce que «p» dit à un symptôme : «p» ne peut plus avoir raison sur rien, et le vrai désaccord reste entier sous l'humiliation",
             "Parce qu'il faudrait dire \"protestation\", le terme exact",
             "Parce qu'il ne faut jamais parler pendant un désaccord"
           ],
           "bonneReponse": 1,
-          "feedback": "la phrase est peut-être partiellement vraie, et c'est ce qui la rend toxique : on ne peut pas s'en défendre. En pleine tension, l'outil du moment n'est pas la lecture, c'est ta propre fenêtre (sentir, nommer, choisir), et au besoin une pause. La lecture attendra d'être utile."
+          "feedback": "la phrase est peut-être en partie vraie, et c'est ce qui la rend toxique : on ne peut pas s'en défendre. En pleine tension, l'outil du moment n'est pas la lecture, c'est ta propre fenêtre (sentir, nommer, choisir), et au besoin une pause. La lecture attendra d'être utile."
         },
         {
           "id": "ATT.3.S4.E4",
           "type": "vrai_faux",
           "affirmation": "Si je comprends ce que le geste de «p» protège, je dois l'accepter sans rien dire.",
           "bonneReponse": false,
-          "feedback": "comprendre et poser une limite tiennent ensemble. \"Je crois voir ce que ta pique protégeait, et elle m'a fait mal quand même\" est une phrase complète, honnête, et bien plus puissante que chacune de ses moitiés. La compréhension n'est pas une capitulation."
+          "feedback": "comprendre et poser une limite tiennent ensemble. \"Je crois voir ce que ta pique protégeait, et elle m'a fait mal quand même\" est une phrase complète, honnête, et bien plus forte que chacune de ses moitiés. Comprendre n'est pas céder."
         },
         {
           "id": "ATT.3.S4.E5",
           "type": "qcm",
-          "question": "Depuis plusieurs semaines, tu observes chez «p» une tristesse qui ne se lève pas, un sommeil en miettes et des phrases qui t'inquiètent sérieusement. La lecture juste, au sens de ce niveau ?",
+          "question": "Depuis plusieurs semaines, tu observes chez «p» une tristesse qui ne passe pas, un sommeil en miettes et des phrases qui t'inquiètent vraiment. La bonne lecture, au sens de ce niveau ?",
           "options": [
             "Multiplier les hypothèses douces jusqu'à trouver la bonne",
             "Appliquer le dictionnaire : c'est sûrement de la désactivation",
-            "Sortir du cadre de ce programme : encourager avec amour une aide professionnelle, sans poser de diagnostic, et rester présent",
+            "Sortir du cadre de ce programme : encourager avec amour une aide professionnelle, sans poser de diagnostic, et rester ⟨présente|présent⟩",
             "Attendre que ça passe pour ne pas déranger"
           ],
           "bonneReponse": 2,
-          "feedback": "ce programme lit des systèmes d'attachement, pas des détresses. Reconnaître la frontière est une preuve de lucidité, pas d'échec : \"je vois que c'est lourd en ce moment, et je crois que ça mérite mieux que mes hypothèses : est-ce qu'on cherche quelqu'un ensemble ?\" est peut-être la plus belle lecture de tout le niveau."
+          "feedback": "ce programme lit des systèmes d'attachement, pas des détresses. Reconnaître cette limite est une preuve de lucidité, pas d'échec. \"Je vois que c'est lourd en ce moment, et je crois que ça mérite mieux que mes hypothèses : est-ce qu'on cherche quelqu'un ensemble ?\" est peut-être la plus belle lecture de tout le niveau."
         }
       ],
       "memo": {
@@ -498,10 +498,10 @@
       },
       "action": {
         "declencheur": "la prochaine fois qu'une étiquette sur «p» te monte aux lèvres, dans ta tête ou à voix haute.",
-        "action": "Ton réflexe du niveau 1, le voilà qui revient, enrichi de tout ce que tu sais maintenant. La description en 2 temps du niveau 1 (le geste précis de «p», puis son effet sur toi), avec l'étage nouveau de ce niveau si le moment s'y prête : l'hypothèse douce en troisième temps. \"Tu as ressorti le dossier de mardi à 23h, ça m'a ⟨épuisée|épuisé⟩, et j'ai l'impression qu'il y avait une vraie question là-dessous, je me trompe ?\"",
+        "action": "ton réflexe du niveau 1 revient, enrichi de tout ce que tu sais maintenant. La description en 2 temps du niveau 1 (le geste précis de «p», puis son effet sur toi), plus l'étage nouveau de ce niveau si le moment s'y prête : l'hypothèse douce en troisième temps. \"Tu as ressorti le dossier de mardi à 23h, ça m'a ⟨épuisée|épuisé⟩, et j'ai l'impression qu'il y avait une vraie question là-dessous, je me trompe ?\"",
         "variante": "ressortez le code \"loupe, pas tampon\" du niveau 1 et ajoutez-lui un deuxième étage, valable dans les 2 sens : celui qui se traduit lui-même à voix haute (\"je crois que c'était ma protestation\") gagne le droit d'être entendu sans commentaire pendant 1 minute."
       },
-      "aDemain": "Demain, la dernière pièce de la phase Comprendre : le premier mouvement de «p», et l'annonce de ce que vos 2 mouvements fabriquent ensemble sans vous demander votre avis."
+      "aDemain": "Demain, la dernière pièce de la phase Comprendre : le premier mouvement de «p», et ce que vos 2 mouvements fabriquent ensemble sans vous demander votre avis."
     },
     {
       "numero": 5,
@@ -513,7 +513,7 @@
           "question": "\"C'est ton alarme qui parle, pas toi\", lancé en plein désaccord, est :",
           "options": [
             "Une hypothèse douce",
-            "Une lecture-arme : elle disqualifie ce que «p» dit en le réduisant à un symptôme",
+            "Une lecture-arme : elle réduit ce que «p» dit à un symptôme",
             "Un compliment",
             "La formulation recommandée par ce programme"
           ],
@@ -529,8 +529,8 @@
       ],
       "fiche": {
         "titre": "vos 2 premiers mouvements se répondent",
-        "resume": "Fais le compte de ce que tu tiens désormais : ton premier mouvement, ton alarme et ses 2 boutons, et la capacité de lire les sorties de «p» en hypothèses. Il ne manque qu'une pièce : **quand le lien devient incertain, quel est le premier mouvement de «p» ?** La méthode : **observer sur la durée** (jamais un geste isolé), dans des **contextes variés**, traduire avec le dictionnaire, et garder le mot **\"probablement\"** accroché à la conclusion. Pourquoi si importante ? Voici l'annonce : **vos 2 premiers mouvements ne sont pas indépendants. Ils se répondent.** Ton mouvement déclenche celui de «p», qui redéclenche le tien, qui amplifie le sien : dans la plupart des couples, les 2 systèmes forment **une machine à 2, parfaitement synchronisée, que personne n'a choisie ni construite exprès**. **Ni toi ni «p» n'êtes le problème : la machine, oui.** Au niveau 4, tu vas apprendre à la voir tourner en direct, à lui donner un nom, et à en faire **votre ennemi commun**.",
-        "contenu": "Fais le compte de ce que tu tiens désormais. Ton premier mouvement (niveau 1). Ton alarme, ses capteurs, ses 2 boutons (niveau 2). Et depuis cette semaine : la capacité de lire les sorties de «p» en hypothèses, sans étiquette. Il ne manque qu'une pièce, et c'est la question de cette session : **quand le lien devient incertain, quel est le premier mouvement de «p» ?**\n\nLa méthode, tu la connais déjà, il suffit de l'assembler : **observer sur la durée** (jamais un geste isolé, niveau 1), dans des **contextes variés**, traduire avec le dictionnaire (session 2), et garder le mot **\"probablement\"** accroché à la conclusion. Vers le rapprochement ? Vers l'éloignement ? Les 2 qui se disputent ? C'est une hypothèse de tendance, **la plus utile que tu formuleras dans toute cette dimension**.\n\nPourquoi si importante ? Voici l'annonce, et c'est Sue Johnson qui l'a montré mieux que personne : **vos 2 premiers mouvements ne sont pas indépendants. Ils se répondent.** Ton mouvement déclenche celui de «p», qui redéclenche le tien, qui amplifie le sien. Dans la plupart des couples, les 2 systèmes forment **une machine à 2, parfaitement synchronisée, que personne n'a choisie ni construite exprès**. **Ni toi ni «p» n'êtes le problème : la machine, oui.**\n\nAlors voici la promesse : ton premier mouvement et celui de «p» s'emboîtent comme 2 engrenages, ensemble ils forment un cycle qui a sa propre vie, et au niveau 4 tu vas apprendre à le voir tourner en direct, à lui donner un nom, et à en faire **votre ennemi commun** plutôt que de rester chacun celui de l'autre.",
+        "resume": "Il te manque une pièce : **quand le lien devient incertain, quel est le premier mouvement de «p» ?** La méthode : **observer sur la durée**, dans des **contextes variés**, traduire avec le dictionnaire, et garder le mot **\"probablement\"**. Pourquoi c'est si important ? Parce que **vos 2 premiers mouvements se répondent**. Ensemble, ils forment **une machine à 2** que personne n'a choisie. Ni toi ni «p» n'êtes le problème : la machine, oui.",
+        "contenu": "Fais le compte de ce que tu tiens maintenant. Ton premier mouvement (niveau 1). Ton alarme, ses capteurs, ses 2 boutons (niveau 2). Et depuis cette semaine : la capacité de lire les sorties de «p» en hypothèses, sans étiquette. Il ne manque qu'une pièce, et c'est la question de cette session : **quand le lien devient incertain, quel est le premier mouvement de «p» ?**\n\nLa méthode, tu la connais déjà, il suffit de l'assembler : **observer sur la durée** (jamais un geste isolé, niveau 1), dans des **contextes variés**, traduire avec le dictionnaire (session 2), et garder le mot **\"probablement\"** accroché à la conclusion. Vers le rapprochement ? Vers l'éloignement ? Les 2 qui se disputent ? C'est une hypothèse de tendance, **la plus utile de toute cette dimension**.\n\nPourquoi si importante ? Voici l'annonce, et la recherche sur les couples l'a bien montré : **vos 2 premiers mouvements ne sont pas indépendants. Ils se répondent.** Ton mouvement déclenche celui de «p», qui redéclenche le tien, qui amplifie le sien. Dans la plupart des couples, les 2 systèmes forment **une machine à 2, parfaitement synchronisée, que personne n'a choisie ni construite exprès**. **Ni toi ni «p» n'êtes le problème : la machine, oui.**\n\nAlors voici la promesse : ton premier mouvement et celui de «p» s'emboîtent comme 2 engrenages, ensemble ils forment un cycle qui a sa propre vie, et au niveau 4 tu vas apprendre à le voir tourner en direct, à lui donner un nom, et à en faire **votre ennemi commun** plutôt que de rester chacun celui de l'autre.",
         "source": "Sources : Sue Johnson (Serre-moi fort, les mouvements qui s'appellent), Levine et Heller (Attached)."
       },
       "exercices": [
@@ -545,12 +545,12 @@
             "Demander à ses amis"
           ],
           "bonneReponse": 1,
-          "feedback": "c'est le niveau 1 appliqué à «p» : la tendance se lit sur la durée, jamais sur l'épisode. Et la conclusion reste une hypothèse : «p» est la seule personne au monde à pouvoir la confirmer."
+          "feedback": "c'est le niveau 1 appliqué à «p» : la tendance se lit sur la durée, jamais sur un épisode. Et la conclusion reste une hypothèse : «p» est la seule personne au monde qui peut la confirmer."
         },
         {
           "id": "ATT.3.S5.E2",
           "type": "association",
-          "consigne": "Associe chaque faisceau d'indices à l'hypothèse de premier mouvement la plus raisonnable.",
+          "consigne": "Associe chaque groupe d'indices à l'hypothèse de premier mouvement la plus raisonnable.",
           "gauche": [
             "Relances quand tu tardes, besoin de reparler le soir même après une tension, questions quand tu sembles ailleurs",
             "Réponses qui raccourcissent sous tension, agenda qui se remplit après les rapprochements, \"c'est bon, c'est rien\" récurrent",
@@ -562,12 +562,12 @@
             "Hypothèse de rapprochement : le système monte probablement le volume"
           ],
           "paires": [[0, 2], [1, 0], [2, 1]],
-          "feedback": "remarque le mot \"probablement\" dans les 3 réponses : il n'est pas décoratif. Et remarque le faisceau : 3 indices, 3 contextes. Un seul de ces indices, isolé, n'aurait rien permis de conclure."
+          "feedback": "regarde le mot \"probablement\" dans les 3 réponses : il n'est pas décoratif. Et regarde le groupe d'indices : 3 indices, 3 contextes. Un seul de ces indices, isolé, n'aurait rien permis de conclure."
         },
         {
           "id": "ATT.3.S5.E3",
           "type": "qcm",
-          "contexte": "Tu repenses aux dernières semaines : «p» a raccourci ses réponses pendant sa grosse période au travail, a eu besoin d'une journée en solo de son côté après votre escapade la plus réussie de l'année, et a répondu \"on en parlera plus tard\" quand tu as abordé un sujet sensible un dimanche matin.",
+          "contexte": "Tu repenses aux dernières semaines : «p» a raccourci ses réponses pendant sa grosse période au travail, a eu besoin d'une journée en solo après votre escapade la plus réussie de l'année, et a répondu \"on en parlera plus tard\" quand tu as abordé un sujet sensible un dimanche matin.",
           "question": "Quelle conclusion est la bonne, au sens de ce niveau ?",
           "options": [
             "«p» ne t'aime plus : 3 preuves suffisent",
@@ -576,14 +576,14 @@
             "Il n'y a rien à conclure, jamais"
           ],
           "bonneReponse": 1,
-          "feedback": "3 indices, 3 contextes (le travail, l'intimité, le conflit), une tendance qui se dessine : c'est une hypothèse solide. Solide, et silencieuse : elle n'a pas vocation à être annoncée à «p», elle a vocation à changer ta lecture, dès maintenant, et à servir au niveau 4."
+          "feedback": "3 indices, 3 contextes (le travail, l'intimité, le conflit), une tendance qui se dessine : c'est une hypothèse solide. Solide, et silencieuse : elle n'a pas à être annoncée à «p». Elle sert à changer ta lecture, dès maintenant, et elle servira au niveau 4."
         },
         {
           "id": "ATT.3.S5.E4",
           "type": "vrai_faux",
           "affirmation": "Si le premier mouvement de «p» est l'opposé du mien, c'est le signe que nous sommes incompatibles.",
           "bonneReponse": false,
-          "feedback": "c'est même la configuration la plus répandue chez les couples qui consultent, et Sue Johnson en a fait le cœur de sa méthode : 2 mouvements opposés ne sont pas une incompatibilité, ce sont les 2 engrenages d'une machine qui s'ignore. Le niveau 4 s'appelle exactement comme ça."
+          "feedback": "c'est même la configuration la plus répandue chez les couples qui consultent, et des thérapeutes en ont fait le cœur de leur méthode : 2 mouvements opposés ne sont pas une incompatibilité, ce sont les 2 engrenages d'une machine qui s'ignore. Le niveau 4 s'appelle exactement comme ça."
         },
         {
           "id": "ATT.3.S5.E5",
@@ -606,8 +606,8 @@
       },
       "action": {
         "declencheur": "ce soir, au moment de fermer l'app.",
-        "action": "écris ton hypothèse en une phrase, avec le mot \"probablement\" dedans : \"quand le lien devient incertain, le premier mouvement de «p» est probablement [le rapprochement / l'éloignement / les 2 qui se disputent]\". Puis ta prédiction pour le niveau 4 : \"à la prochaine vraie tension entre nous, je prédis que je verrai [mon mouvement] et [celui de «p»] se déclencher l'un l'autre\". Le niveau 4 ouvrira là-dessus : c'est le rendez-vous le plus important de la dimension.",
-        "variante": "ne partagez PAS vos hypothèses l'un sur l'autre ce soir (tu sais pourquoi depuis la session 4). Partagez à la place vos auto-lectures : chacun dit son propre premier mouvement, celui du niveau 1. Si les 2 se dessinent déjà en engrenages, souriez : vous avez une semaine d'avance sur le niveau 4.",
+        "action": "écris ton hypothèse en une phrase, avec le mot \"probablement\" dedans : \"quand le lien devient incertain, le premier mouvement de «p» est probablement [le rapprochement / l'éloignement / les 2 qui se disputent]\". Puis ta prédiction pour le niveau 4 : \"à la prochaine vraie tension entre nous, je prédis que je verrai [mon mouvement] et [celui de «p»] se déclencher l'un l'autre\". Le niveau 4 s'ouvrira là-dessus : c'est le rendez-vous le plus important de la dimension.",
+        "variante": "ne partagez PAS vos hypothèses l'un sur l'autre ce soir (tu sais pourquoi depuis la session 4). Partagez plutôt vos auto-lectures : chacun dit son propre premier mouvement, celui du niveau 1. Si les 2 se dessinent déjà en engrenages, souriez : vous avez une semaine d'avance sur le niveau 4.",
         "rappelStockage": {
           "exerciceId": "ATT.1.S1.E5",
           "etiquette": "Ton premier mouvement (niveau 1)"
@@ -641,7 +641,7 @@
         "question": "Lire le système de «p», c'est :",
         "options": [
           "Observer des faits objectifs",
-          "Formuler des hypothèses à partir de sorties visibles : on ne voit jamais l'intérieur",
+          "Formuler des hypothèses à partir de ce qu'on voit : on ne voit jamais l'intérieur",
           "Deviner en fonction de son signe astrologique",
           "Impossible, donc inutile"
         ],
@@ -685,7 +685,7 @@
           "Est un échec de lecture",
           "Affine la carte autant qu'une hypothèse confirmée : le but n'a jamais été d'avoir raison",
           "Prouve que «p» ment",
-          "Doit être reposée immédiatement sous une autre forme"
+          "Doit être reposée tout de suite sous une autre forme"
         ],
         "bonneReponse": 1
       },
@@ -695,7 +695,7 @@
         "question": "\"Inutile de discuter : tout ce que tu dis, c'est ton alarme qui le dit.\" Cette phrase est :",
         "options": [
           "Une hypothèse douce bien formulée",
-          "Une lecture-arme : elle disqualifie ce que «p» dit en le réduisant à un symptôme",
+          "Une lecture-arme : elle réduit ce que «p» dit à un symptôme",
           "Le meilleur usage du programme",
           "Une preuve d'écoute active"
         ],
@@ -708,7 +708,7 @@
         "options": [
           "T'oblige à le trouver acceptable",
           "T'interdit d'en parler",
-          "Peut coexister avec une limite : \"je crois voir ce que ça protégeait, et ça m'a fait mal quand même\"",
+          "Peut aller avec une limite : \"je crois voir ce que ça protégeait, et ça m'a fait mal quand même\"",
           "Est réservé aux thérapeutes"
         ],
         "bonneReponse": 2
@@ -739,7 +739,7 @@
       }
     ],
     "messageValidation": "Niveau 3 validé, et avec lui toute la phase Comprendre : tu sais lire ton système de l'intérieur et celui de «p» de l'extérieur, en hypothèses, sans étiquette. Au niveau 4, la découverte qui change tout : ton premier mouvement et celui de «p» s'emboîtent comme 2 engrenages, ensemble ils forment un cycle qui a sa propre vie, et tu vas apprendre à le voir tourner en direct, à lui donner un nom, et à en faire votre ennemi commun plutôt que de rester chacun celui de l'autre. Ton hypothèse et ta prédiction de la session 5 sont exactement les pièces qu'il attend.",
-    "messageEchec": "Pas encore, et c'est compréhensible : lire l'autre sans étiquette est la compétence la plus fine de cette phase, celle qui demande le plus de nuance. Tes 5 fiches mémo tiennent toute la méthode. Relis-les tranquillement, puis retente quand tu veux : les questions t'attendront dans un ordre différent."
+    "messageEchec": "Pas encore, et c'est normal : lire l'autre sans étiquette est la compétence la plus fine de cette phase, celle qui demande le plus de nuance. Tes 5 fiches mémo tiennent toute la méthode. Relis-les tranquillement, puis retente quand tu veux : les questions t'attendront dans un ordre différent."
   },
   "special": null
 }
