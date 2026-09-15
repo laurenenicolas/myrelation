@@ -104,9 +104,13 @@ foreach ($dir in (Get-ChildItem "$root/app/programme/content" -Directory | Sort-
 
 $rows | Format-Table -AutoSize
 
-$done = @($rows | Where-Object { $_.Pct -ge 70 -and $_.Resumes -eq 0 -and $_.Auteurs -eq 0 -and $_.Tirets -eq 0 })
-$partial = @($rows | Where-Object { $_.Pct -ge 20 -and $_ -notin $done })
-$todo = @($rows | Where-Object { $_.Pct -lt 20 })
+# Critère : un niveau NON traité garde ses 5 resumes trop longs. Un niveau
+# traité en a 0, sans nom d'auteur ni tiret long. Le pourcentage de champs
+# réécrits n'est PAS un critère (la plupart des champs sont des options
+# courtes qui ne changent jamais : un niveau bien réécrit tourne à 15-32 %).
+$done = @($rows | Where-Object { $_.Resumes -eq 0 -and $_.Auteurs -eq 0 -and $_.Tirets -eq 0 })
+$partial = @($rows | Where-Object { $_.Resumes -gt 0 -and $_.Resumes -lt 5 })
+$todo = @($rows | Where-Object { $_.Resumes -ge 5 -or (($_.Auteurs -gt 0 -or $_.Tirets -gt 0) -and $_.Resumes -eq 0) })
 
 Write-Output ""
 Write-Output "TERMINES ($($done.Count)/$($rows.Count)) : $(($done | ForEach-Object { $_.Niveau }) -join ', ')"

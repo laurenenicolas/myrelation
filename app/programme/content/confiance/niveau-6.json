@@ -1,818 +1,818 @@
 {
- "id": "CFS.6",
- "dimension": "confiance",
- "niveau": 6,
- "titre": "la jalousie et les insécurités",
- "phase": "pratiquer",
- "sessions": [
-  {
-   "numero": 1,
-   "titre": "l'alarme et le messager",
-   "rappels": [
+  "id": "CFS.6",
+  "dimension": "confiance",
+  "niveau": 6,
+  "titre": "la jalousie et les insécurités",
+  "phase": "pratiquer",
+  "sessions": [
     {
-     "id": "CFS.6.S1.R1",
-     "type": "qcm",
-     "question": "La question d'aiguillage proposait 3 voies :",
-     "options": [
-      "le réconfort, les solutions, la présence",
-      "le passé, le présent, le futur",
-      "écouter, parler, attendre"
-     ],
-     "bonneReponse": 0,
-     "feedback": "5 secondes de question pour partir du bon quai. Elle va servir cette semaine dans un terrain plus délicat.",
-     "contexte": "Niveau 5."
-    },
-    {
-     "id": "CFS.6.S1.R2",
-     "type": "vrai_faux",
-     "affirmation": "Valider l'émotion de quelqu'un, c'est forcément être d'accord avec son analyse.",
-     "bonneReponse": false,
-     "feedback": "faux. On valide l'émotion, pas l'analyse. Retiens bien cette nuance : elle est au cœur de ce niveau, dans les 2 sens.",
-     "contexte": "Niveau 5."
-    },
-    {
-     "id": "CFS.6.S1.R3",
-     "type": "qcm",
-     "question": "La différence entre soutenir et prendre le volant, c'est :",
-     "options": [
-      "la quantité d'aide fournie",
-      "rendre capable plutôt que faire à la place",
-      "la vitesse d'exécution"
-     ],
-     "bonneReponse": 1,
-     "feedback": "et tu verras en session 4 ce que devient le volant quand il se prend sur toute une vie. Ce niveau trace la ligne.",
-     "contexte": "Niveau 5."
-    },
-    {
-     "id": "CFS.6.S1.P1",
-     "type": "auto_positionnement",
-     "kicker": "Vérification de ta prédiction",
-     "rappelStockage": {
-      "exerciceId": "CFS.5.S5.PRED",
-      "etiquette": "Ton pari du niveau 5 (appliquer 1 fois ton chantier de soutien)",
-      "repli": "Repense au chantier de soutien que tu avais choisi en fin de niveau 5 : la question d'aiguillage, valider avant d'aider, le soutien invisible, ou laisser le volant."
-     },
-     "question": "Ton pari du niveau 5 : appliquer 1 fois ton chantier de soutien et noter en 1 phrase ce que ça a produit. Où en es-tu ?",
-     "options": [
-      "Appliqué et noté",
-      "Appliqué, repéré après coup",
-      "Pas d'occasion cette semaine"
-     ],
-     "feedbacksParOption": [
-      "superbe. Ta phrase raconte un soutien parti du bon quai, ou un volant laissé : garde-la, c'est exactement le muscle qui va servir ici.",
-      "pleinement valable. Le geste a eu lieu, la conscience suit toujours avec un temps de retard au début.",
-      "très bien aussi. Ton chantier reste choisi, et les occasions de soutenir ne manquent jamais longtemps. Si tu veux, note la prochaine occasion probable en 1 phrase."
-     ],
-     "stocke": true
-    }
-   ],
-   "fiche": {
-    "titre": "l'alarme qui te veut du bien",
-    "resume": "Bienvenue dans le palier maîtrise, les niveaux 6 à 10. On commence par le terrain le plus intime : la **jalousie**. Ce n'est pas une preuve d'amour, c'est une **fausse monnaie** : elle mesure la **peur de perdre**, pas l'amour. C'est l'alarme de l'attachement qui sonne, et une alarme détecte la peur, jamais les mensonges. Cette semaine : **écouter le messager** sans lui obéir.",
-    "contenu": "Promesse tenue : le niveau 5 se terminait sur ces mots, « Au niveau 6, tu entres dans la maîtrise par la porte la plus délicate : comprendre ce que la jalousie essaie de te dire, et apaiser l'insécurité à sa source, sans jamais la nourrir de vérifications. » Nous y sommes.\n\nPourquoi l'alarme sonne-t-elle si fort chez certains et si tard chez d'autres ? Le volume s'est réglé dans l'histoire de chacun : le style d'attachement, les trahisons traversées, parfois bien avant ce couple. Comprendre son réglage aide énormément, à une condition : ne pas s'y réduire. La jalousie n'est pas une identité, je suis comme ça, c'est une météo intérieure qui se travaille, et ce niveau est exactement cet entraînement. Autre précision qui soulage : une alarme sensible n'est pas un défaut de fabrication, c'est un système de protection qui a appris à sur-réagir, souvent pour de bonnes raisons historiques. On ne le punit pas, on le rééduque. La semaine s'y emploie en 2 chantiers : démonter les histoires que le doute écrit, dès demain, puis désamorcer la boucle des vérifications, en session 3. Et si, en lisant tout ça, tu penses surtout à l'alarme de «p» plutôt qu'à la tienne : la session 4 t'est dédiée."
-   },
-   "exercices": [
-    {
-     "id": "CFS.6.S1.E1",
-     "type": "qcm",
-     "question": "La jalousie mesure :",
-     "options": [
-      "la quantité d'amour dans le couple",
-      "la peur de perdre, réglée par l'histoire de chacun",
-      "la probabilité réelle d'une trahison"
-     ],
-     "bonneReponse": 1,
-     "feedback": "ni thermomètre d'amour, ni détecteur de faits. C'est une alarme de peur, et une peur s'apaise, elle ne se prouve pas."
-    },
-    {
-     "id": "CFS.6.S1.E2",
-     "type": "qcm",
-     "question": "Sur le canapé, «p» rit en lisant un message, puis pose le téléphone sans rien dire. Quelque chose se serre en toi. La lecture juste de ce serrement, c'est :",
-     "options": [
-      "une preuve qu'il se passe quelque chose : ce rire cache un secret",
-      "une information sur mon alarme : ma peur sonne, écoutons le messager avant de conclure",
-      "un ordre de vérifier ce téléphone à la première occasion"
-     ],
-     "bonneReponse": 1,
-     "feedback": "le serrement est réel, et il parle de toi, pas du message. C'est le premier réflexe de la maîtrise : entendre l'alarme sans lui obéir ni la faire taire."
-    },
-    {
-     "id": "CFS.6.S1.E3",
-     "type": "vrai_faux",
-     "affirmation": "La jalousie est souvent le système d'alarme de l'attachement qui sonne : un détecteur de peur, pas un détecteur de mensonges.",
-     "bonneReponse": true,
-     "feedback": "vrai. L'essentiel du pont tient là : l'alarme signale un besoin de sécurité, jamais un fait établi. On écoute le messager, on ne condamne personne sur une sonnerie.",
-     "contexte": "Pont avec Attachement et sécurité, niveau 2 (aucun prérequis)."
-    },
-    {
-     "id": "CFS.6.S1.E4",
-     "type": "association",
-     "consigne": "Associe chaque phrase à ce qu'elle est vraiment.",
-     "gauche": [
-      "qui aime bien jalouse bien",
-      "je suis quelqu'un de jaloux, c'est comme ça",
-      "mon alarme sonne fort, mon histoire a réglé le volume",
-      "si l'alarme sonne, c'est qu'il y a le feu"
-     ],
-     "droite": [
-      "une lecture juste du messager",
-      "une fausse monnaie : la jalousie mesure la peur, pas l'amour",
-      "la confusion entre détecteur de peur et détecteur de faits",
-      "une identité figée, à troquer contre une météo qui se travaille"
-     ],
-     "paires": [
-      [
-       0,
-       1
+      "numero": 1,
+      "titre": "l'alarme et le messager",
+      "rappels": [
+        {
+          "id": "CFS.6.S1.R1",
+          "type": "qcm",
+          "question": "La question d'aiguillage proposait 3 voies :",
+          "options": [
+            "le réconfort, les solutions, la présence",
+            "le passé, le présent, le futur",
+            "écouter, parler, attendre"
+          ],
+          "bonneReponse": 0,
+          "feedback": "5 secondes de question pour partir du bon quai. Elle va servir cette semaine dans un terrain plus délicat.",
+          "contexte": "Niveau 5."
+        },
+        {
+          "id": "CFS.6.S1.R2",
+          "type": "vrai_faux",
+          "affirmation": "Valider l'émotion de quelqu'un, c'est forcément être d'accord avec son analyse.",
+          "bonneReponse": false,
+          "feedback": "faux. On valide l'émotion, pas l'analyse. Retiens bien cette nuance : elle est au cœur de ce niveau, dans les 2 sens.",
+          "contexte": "Niveau 5."
+        },
+        {
+          "id": "CFS.6.S1.R3",
+          "type": "qcm",
+          "question": "La différence entre soutenir et prendre le volant, c'est :",
+          "options": [
+            "la quantité d'aide fournie",
+            "rendre capable plutôt que faire à la place",
+            "la vitesse d'exécution"
+          ],
+          "bonneReponse": 1,
+          "feedback": "et tu verras en session 4 ce que devient le volant quand il se prend sur toute une vie. Ce niveau trace la ligne.",
+          "contexte": "Niveau 5."
+        },
+        {
+          "id": "CFS.6.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Vérification de ta prédiction",
+          "rappelStockage": {
+            "exerciceId": "CFS.5.S5.PRED",
+            "etiquette": "Ton pari du niveau 5 (appliquer 1 fois ton chantier de soutien)",
+            "repli": "Repense au chantier de soutien que tu avais choisi en fin de niveau 5 : la question d'aiguillage, valider avant d'aider, le soutien invisible, ou laisser le volant."
+          },
+          "question": "Ton pari du niveau 5 : appliquer 1 fois ton chantier de soutien et noter en 1 phrase ce que ça a produit. Où en es-tu ?",
+          "options": [
+            "Appliqué et noté",
+            "Appliqué, repéré après coup",
+            "Pas d'occasion cette semaine"
+          ],
+          "feedbacksParOption": [
+            "superbe. Ta phrase raconte un soutien parti du bon quai, ou un volant laissé : garde-la, c'est exactement le muscle qui va servir ici.",
+            "pleinement valable. Le geste a eu lieu, la conscience suit toujours avec un temps de retard au début.",
+            "très bien aussi. Ton chantier reste choisi, et les occasions de soutenir ne manquent jamais longtemps. Si tu veux, note la prochaine occasion probable en 1 phrase."
+          ],
+          "stocke": true
+        }
       ],
-      [
-       1,
-       3
-      ],
-      [
-       2,
-       0
-      ],
-      [
-       3,
-       2
-      ]
-     ],
-     "feedback": "4 phrases qu'on entend partout, 1 seule qui aide. Remarque la douceur de la bonne : elle ne juge ni l'alarme ni la personne, elle comprend le réglage."
-    },
-    {
-     "id": "CFS.6.S1.E5",
-     "type": "auto_positionnement",
-     "question": "Photo 1 du fil rouge. Ton déclencheur le plus fréquent, celui qui fait sonner l'alarme le plus souvent, c'est :",
-     "options": [
-      "les téléphones et les écrans : messages, rires, notifications",
-      "le passé : les histoires d'avant, les souvenirs évoqués",
-      "les absences et les heures : retards, silences, soirées qui s'étirent",
-      "les tiers : un prénom qui revient, une complicité nouvelle"
-     ],
-     "feedbacksParOption": [
-      "les écrans : le déclencheur le plus moderne et le plus fréquent, la session 3 va beaucoup te servir.",
-      "le passé : une alarme qui sonne sur des fantômes, la session 2 t'apprendra à trier ce qui existe de ce qui s'écrit.",
-      "les absences : le vide est la page préférée du cerveau romancier, tu vas apprendre à ne plus le laisser écrire seul.",
-      "les tiers : le déclencheur le plus social, et celui où l'hypothèse généreuse change le plus de choses."
-     ],
-     "stocke": true
-    }
-   ],
-   "memo": {
-    "id": "CFS.6.F1",
-    "texte": "la jalousie ne mesure pas l'amour, elle mesure la peur de perdre. C'est une alarme d'attachement : un détecteur de peur, jamais un détecteur de mensonges. Écoute le messager, n'obéis pas à l'alarme."
-   },
-   "action": {
-    "declencheur": "quand une vague de jalousie ou d'insécurité me traverse aujourd'hui, même minuscule.",
-    "action": "je la nomme, tiens, mon alarme, et je note le déclencheur exact en 1 phrase, sans rien faire d'autre.",
-    "variante": "ce soir, raconte à «p» 1 souvenir où votre couple s'est senti solide, juste pour le plaisir de le revisiter.",
-    "varianteBis": "garde ta phrase de déclencheur au chaud, elle servira dès demain.",
-    "varianteBisLabel": "Variante solo"
-   },
-   "aDemain": "demain, on ouvre l'atelier du cerveau romancier : les histoires que le doute écrit."
-  },
-  {
-   "numero": 2,
-   "titre": "les histoires du doute",
-   "rappels": [
-    {
-     "id": "CFS.6.S2.R1",
-     "type": "qcm",
-     "question": "La jalousie mesure :",
-     "options": [
-      "l'amour, le tien ou celui d'en face",
-      "la peur de perdre",
-      "la réalité des faits"
-     ],
-     "bonneReponse": 1,
-     "feedback": "une alarme de peur, réglée par l'histoire de chacun. Aujourd'hui : ce que cette alarme déclenche dans la tête.",
-     "contexte": "Hier."
-    },
-    {
-     "id": "CFS.6.S2.R2",
-     "type": "vrai_faux",
-     "affirmation": "L'alarme d'attachement est un détecteur de mensonges fiable.",
-     "bonneReponse": false,
-     "feedback": "faux. Elle détecte la peur, jamais les faits. D'où l'importance de ce qui vient : apprendre à trier."
-    }
-   ],
-   "fiche": {
-    "titre": "le cerveau romancier",
-    "resume": "Une vague de doute a 3 temps : un **déclencheur** petit et réel, un rire, un prénom, puis une histoire que le cerveau écrit vite, parce qu'il déteste les blancs. L'émotion qui suit est réelle, mais calibrée sur l'histoire, **pas sur le fait**. Pour trier : les **faits observables** d'un côté, l'histoire de l'autre, puis l'hypothèse la plus **généreuse** compatible avec les faits, jamais un verdict.",
-    "contenu": "Pourquoi les histoires sombres gagnent-elles par défaut ? Parce que le cerveau préfère se préparer au pire : un vieux réflexe de protection, précieux face aux dangers physiques, ruineux face aux blancs du quotidien. Le savoir change déjà la donne : ton premier scénario n'est pas le plus probable, c'est le plus protecteur, nuance immense. Deuxième précision : la générosité d'interprétation n'est pas de la naïveté. Elle exige d'être compatible avec les faits, et elle reste révisable : si des faits nouveaux arrivent, l'hypothèse s'ajuste. C'est exactement l'inverse du déni, qui refuse les faits, et du verdict, qui s'en passe. Dernière précision, importante : si ton tri laisse apparaître des faits concrets, précis et répétés, pas des impressions, des faits, alors ce n'est plus une histoire à apaiser, c'est une conversation directe à avoir, à visage découvert. Le niveau 8 t'équipera pour ces conversations-là. Ce niveau-ci s'occupe de l'immense majorité des vagues : celles où le roman dépasse les faits."
-   },
-   "exercices": [
-    {
-     "id": "CFS.6.S2.E1",
-     "type": "qcm",
-     "question": "Un prénom nouveau revient 3 fois cette semaine dans les récits de «p», un collègue de la nouvelle équipe. Ton cerveau a déjà ouvert un dossier. Le geste du niveau, c'est :",
-     "options": [
-      "considérer que la répétition prouve l'histoire : 3 fois, ce n'est pas un hasard",
-      "trier, le fait d'un côté, un prénom qui revient, l'histoire de l'autre, puis écrire l'hypothèse généreuse : une nouvelle équipe, un binôme de projet",
-      "lancer quelques questions-pièges au dîner pour recouper les versions"
-     ],
-     "bonneReponse": 1,
-     "feedback": "le fait tient en 5 mots, le dossier en 3 chapitres : tout le reste est du roman. L'hypothèse généreuse est d'ailleurs la plus probable : les nouvelles équipes fabriquent des prénoms nouveaux."
-    },
-    {
-     "id": "CFS.6.S2.E2",
-     "type": "qcm",
-     "question": "L'émotion d'une vague de doute est calibrée sur :",
-     "options": [
-      "le fait déclencheur, toujours",
-      "l'histoire écrite autour du fait",
-      "rien : elle est aléatoire"
-     ],
-     "bonneReponse": 1,
-     "feedback": "c'est pour ça qu'un détail peut déclencher une tempête. La tempête est réelle, le roman aussi : c'est leur lien qu'on apprend à voir."
-    },
-    {
-     "id": "CFS.6.S2.E3",
-     "type": "association",
-     "consigne": "Associe chaque élément à sa nature.",
-     "gauche": [
-      "un rire devant un écran",
-      "ce rire cache forcément quelque chose",
-      "l'histoire la plus généreuse compatible avec les faits",
-      "c'est certain, inutile d'en parler"
-     ],
-     "droite": [
-      "la générosité d'interprétation",
-      "un fait observable",
-      "un verdict déguisé",
-      "une histoire écrite"
-     ],
-     "paires": [
-      [
-       0,
-       1
-      ],
-      [
-       1,
-       3
-      ],
-      [
-       2,
-       0
-      ],
-      [
-       3,
-       2
-      ]
-     ],
-     "feedback": "repère le mot forcément : c'est la signature du roman. Les faits n'ont jamais besoin de forcément, ils se contentent d'exister."
-    },
-    {
-     "id": "CFS.6.S2.E4",
-     "type": "vrai_faux",
-     "affirmation": "Pendant une vague de doute, ton émotion est fausse et illégitime, puisque l'histoire l'est peut-être.",
-     "bonneReponse": false,
-     "feedback": "faux. L'émotion est toujours réelle et toujours légitime, on la valide, chez soi comme chez l'autre. C'est l'histoire qu'on interroge, jamais l'émotion qu'on nie."
-    },
-    {
-     "id": "CFS.6.S2.E5",
-     "type": "tri",
-     "consigne": "Classe chaque élément : fait observable, ou histoire écrite ?",
-     "categories": [
-      "Fait observable",
-      "Histoire écrite"
-     ],
-     "items": [
-      {
-       "texte": "une heure de retour plus tardive que prévu",
-       "categorie": 0
+      "fiche": {
+        "titre": "l'alarme qui te veut du bien",
+        "resume": "Bienvenue dans le palier maîtrise, les niveaux 6 à 10. On commence par le terrain le plus intime : la **jalousie**. Ce n'est pas une preuve d'amour, c'est une **fausse monnaie** : elle mesure la **peur de perdre**, pas l'amour. C'est l'alarme de l'attachement qui sonne, et une alarme détecte la peur, jamais les mensonges. Cette semaine : **écouter le messager** sans lui obéir.",
+        "contenu": "Promesse tenue : le niveau 5 se terminait sur ces mots, « Au niveau 6, tu entres dans la maîtrise par la porte la plus délicate : comprendre ce que la jalousie essaie de te dire, et apaiser l'insécurité à sa source, sans jamais la nourrir de vérifications. » Nous y sommes.\n\nPourquoi l'alarme sonne-t-elle si fort chez certains et si tard chez d'autres ? Le volume s'est réglé dans l'histoire de chacun : le style d'attachement, les trahisons traversées, parfois bien avant ce couple. Comprendre son réglage aide énormément, à une condition : ne pas s'y réduire. La jalousie n'est pas une identité, je suis comme ça, c'est une météo intérieure qui se travaille, et ce niveau est exactement cet entraînement. Autre précision qui soulage : une alarme sensible n'est pas un défaut de fabrication, c'est un système de protection qui a appris à sur-réagir, souvent pour de bonnes raisons historiques. On ne le punit pas, on le rééduque. La semaine s'y emploie en 2 chantiers : démonter les histoires que le doute écrit, dès demain, puis désamorcer la boucle des vérifications, en session 3. Et si, en lisant tout ça, tu penses surtout à l'alarme de «p» plutôt qu'à la tienne : la session 4 t'est dédiée."
       },
-      {
-       "texte": "il se passe forcément quelque chose",
-       "categorie": 1
+      "exercices": [
+        {
+          "id": "CFS.6.S1.E1",
+          "type": "qcm",
+          "question": "La jalousie mesure :",
+          "options": [
+            "la quantité d'amour dans le couple",
+            "la peur de perdre, réglée par l'histoire de chacun",
+            "la probabilité réelle d'une trahison"
+          ],
+          "bonneReponse": 1,
+          "feedback": "ni thermomètre d'amour, ni détecteur de faits. C'est une alarme de peur, et une peur s'apaise, elle ne se prouve pas."
+        },
+        {
+          "id": "CFS.6.S1.E2",
+          "type": "qcm",
+          "question": "Sur le canapé, «p» rit en lisant un message, puis pose le téléphone sans rien dire. Quelque chose se serre en toi. La lecture juste de ce serrement, c'est :",
+          "options": [
+            "une preuve qu'il se passe quelque chose : ce rire cache un secret",
+            "une information sur mon alarme : ma peur sonne, écoutons le messager avant de conclure",
+            "un ordre de vérifier ce téléphone à la première occasion"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le serrement est réel, et il parle de toi, pas du message. C'est le premier réflexe de la maîtrise : entendre l'alarme sans lui obéir ni la faire taire."
+        },
+        {
+          "id": "CFS.6.S1.E3",
+          "type": "vrai_faux",
+          "affirmation": "La jalousie est souvent le système d'alarme de l'attachement qui sonne : un détecteur de peur, pas un détecteur de mensonges.",
+          "bonneReponse": true,
+          "feedback": "vrai. L'essentiel du pont tient là : l'alarme signale un besoin de sécurité, jamais un fait établi. On écoute le messager, on ne condamne personne sur une sonnerie.",
+          "contexte": "Pont avec Attachement et sécurité, niveau 2 (aucun prérequis)."
+        },
+        {
+          "id": "CFS.6.S1.E4",
+          "type": "association",
+          "consigne": "Associe chaque phrase à ce qu'elle est vraiment.",
+          "gauche": [
+            "qui aime bien jalouse bien",
+            "je suis quelqu'un de jaloux, c'est comme ça",
+            "mon alarme sonne fort, mon histoire a réglé le volume",
+            "si l'alarme sonne, c'est qu'il y a le feu"
+          ],
+          "droite": [
+            "une lecture juste du messager",
+            "une fausse monnaie : la jalousie mesure la peur, pas l'amour",
+            "la confusion entre détecteur de peur et détecteur de faits",
+            "une identité figée, à troquer contre une météo qui se travaille"
+          ],
+          "paires": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          "feedback": "4 phrases qu'on entend partout, 1 seule qui aide. Remarque la douceur de la bonne : elle ne juge ni l'alarme ni la personne, elle comprend le réglage."
+        },
+        {
+          "id": "CFS.6.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Photo 1 du fil rouge. Ton déclencheur le plus fréquent, celui qui fait sonner l'alarme le plus souvent, c'est :",
+          "options": [
+            "les téléphones et les écrans : messages, rires, notifications",
+            "le passé : les histoires d'avant, les souvenirs évoqués",
+            "les absences et les heures : retards, silences, soirées qui s'étirent",
+            "les tiers : un prénom qui revient, une complicité nouvelle"
+          ],
+          "feedbacksParOption": [
+            "les écrans : le déclencheur le plus moderne et le plus fréquent, la session 3 va beaucoup te servir.",
+            "le passé : une alarme qui sonne sur des fantômes, la session 2 t'apprendra à trier ce qui existe de ce qui s'écrit.",
+            "les absences : le vide est la page préférée du cerveau romancier, tu vas apprendre à ne plus le laisser écrire seul.",
+            "les tiers : le déclencheur le plus social, et celui où l'hypothèse généreuse change le plus de choses."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "CFS.6.F1",
+        "texte": "la jalousie ne mesure pas l'amour, elle mesure la peur de perdre. C'est une alarme d'attachement : un détecteur de peur, jamais un détecteur de mensonges. Écoute le messager, n'obéis pas à l'alarme."
       },
-      {
-       "texte": "un prénom revenu 3 fois cette semaine",
-       "categorie": 0
+      "action": {
+        "declencheur": "quand une vague de jalousie ou d'insécurité me traverse aujourd'hui, même minuscule.",
+        "action": "je la nomme, tiens, mon alarme, et je note le déclencheur exact en 1 phrase, sans rien faire d'autre.",
+        "variante": "ce soir, raconte à «p» 1 souvenir où votre couple s'est senti solide, juste pour le plaisir de le revisiter.",
+        "varianteBis": "garde ta phrase de déclencheur au chaud, elle servira dès demain.",
+        "varianteBisLabel": "Variante solo"
       },
-      {
-       "texte": "ce geste prouve qu'on me cache un truc",
-       "categorie": 1
+      "aDemain": "demain, on ouvre l'atelier du cerveau romancier : les histoires que le doute écrit."
+    },
+    {
+      "numero": 2,
+      "titre": "les histoires du doute",
+      "rappels": [
+        {
+          "id": "CFS.6.S2.R1",
+          "type": "qcm",
+          "question": "La jalousie mesure :",
+          "options": [
+            "l'amour, le tien ou celui d'en face",
+            "la peur de perdre",
+            "la réalité des faits"
+          ],
+          "bonneReponse": 1,
+          "feedback": "une alarme de peur, réglée par l'histoire de chacun. Aujourd'hui : ce que cette alarme déclenche dans la tête.",
+          "contexte": "Hier."
+        },
+        {
+          "id": "CFS.6.S2.R2",
+          "type": "vrai_faux",
+          "affirmation": "L'alarme d'attachement est un détecteur de mensonges fiable.",
+          "bonneReponse": false,
+          "feedback": "faux. Elle détecte la peur, jamais les faits. D'où l'importance de ce qui vient : apprendre à trier."
+        }
+      ],
+      "fiche": {
+        "titre": "le cerveau romancier",
+        "resume": "Une vague de doute a 3 temps : un **déclencheur** petit et réel, un rire, un prénom, puis une histoire que le cerveau écrit vite, parce qu'il déteste les blancs. L'émotion qui suit est réelle, mais calibrée sur l'histoire, **pas sur le fait**. Pour trier : les **faits observables** d'un côté, l'histoire de l'autre, puis l'hypothèse la plus **généreuse** compatible avec les faits, jamais un verdict.",
+        "contenu": "Pourquoi les histoires sombres gagnent-elles par défaut ? Parce que le cerveau préfère se préparer au pire : un vieux réflexe de protection, précieux face aux dangers physiques, ruineux face aux blancs du quotidien. Le savoir change déjà la donne : ton premier scénario n'est pas le plus probable, c'est le plus protecteur, nuance immense. Deuxième précision : la générosité d'interprétation n'est pas de la naïveté. Elle exige d'être compatible avec les faits, et elle reste révisable : si des faits nouveaux arrivent, l'hypothèse s'ajuste. C'est exactement l'inverse du déni, qui refuse les faits, et du verdict, qui s'en passe. Dernière précision, importante : si ton tri laisse apparaître des faits concrets, précis et répétés, pas des impressions, des faits, alors ce n'est plus une histoire à apaiser, c'est une conversation directe à avoir, à visage découvert. Le niveau 8 t'équipera pour ces conversations-là. Ce niveau-ci s'occupe de l'immense majorité des vagues : celles où le roman dépasse les faits."
       },
-      {
-       "texte": "un téléphone posé écran contre la table",
-       "categorie": 0
+      "exercices": [
+        {
+          "id": "CFS.6.S2.E1",
+          "type": "qcm",
+          "question": "Un prénom nouveau revient 3 fois cette semaine dans les récits de «p», un collègue de la nouvelle équipe. Ton cerveau a déjà ouvert un dossier. Le geste du niveau, c'est :",
+          "options": [
+            "considérer que la répétition prouve l'histoire : 3 fois, ce n'est pas un hasard",
+            "trier, le fait d'un côté, un prénom qui revient, l'histoire de l'autre, puis écrire l'hypothèse généreuse : une nouvelle équipe, un binôme de projet",
+            "lancer quelques questions-pièges au dîner pour recouper les versions"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le fait tient en 5 mots, le dossier en 3 chapitres : tout le reste est du roman. L'hypothèse généreuse est d'ailleurs la plus probable : les nouvelles équipes fabriquent des prénoms nouveaux."
+        },
+        {
+          "id": "CFS.6.S2.E2",
+          "type": "qcm",
+          "question": "L'émotion d'une vague de doute est calibrée sur :",
+          "options": [
+            "le fait déclencheur, toujours",
+            "l'histoire écrite autour du fait",
+            "rien : elle est aléatoire"
+          ],
+          "bonneReponse": 1,
+          "feedback": "c'est pour ça qu'un détail peut déclencher une tempête. La tempête est réelle, le roman aussi : c'est leur lien qu'on apprend à voir."
+        },
+        {
+          "id": "CFS.6.S2.E3",
+          "type": "association",
+          "consigne": "Associe chaque élément à sa nature.",
+          "gauche": [
+            "un rire devant un écran",
+            "ce rire cache forcément quelque chose",
+            "l'histoire la plus généreuse compatible avec les faits",
+            "c'est certain, inutile d'en parler"
+          ],
+          "droite": [
+            "la générosité d'interprétation",
+            "un fait observable",
+            "un verdict déguisé",
+            "une histoire écrite"
+          ],
+          "paires": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          "feedback": "repère le mot forcément : c'est la signature du roman. Les faits n'ont jamais besoin de forcément, ils se contentent d'exister."
+        },
+        {
+          "id": "CFS.6.S2.E4",
+          "type": "vrai_faux",
+          "affirmation": "Pendant une vague de doute, ton émotion est fausse et illégitime, puisque l'histoire l'est peut-être.",
+          "bonneReponse": false,
+          "feedback": "faux. L'émotion est toujours réelle et toujours légitime, on la valide, chez soi comme chez l'autre. C'est l'histoire qu'on interroge, jamais l'émotion qu'on nie."
+        },
+        {
+          "id": "CFS.6.S2.E5",
+          "type": "tri",
+          "consigne": "Classe chaque élément : fait observable, ou histoire écrite ?",
+          "categories": [
+            "Fait observable",
+            "Histoire écrite"
+          ],
+          "items": [
+            {
+              "texte": "une heure de retour plus tardive que prévu",
+              "categorie": 0
+            },
+            {
+              "texte": "il se passe forcément quelque chose",
+              "categorie": 1
+            },
+            {
+              "texte": "un prénom revenu 3 fois cette semaine",
+              "categorie": 0
+            },
+            {
+              "texte": "ce geste prouve qu'on me cache un truc",
+              "categorie": 1
+            },
+            {
+              "texte": "un téléphone posé écran contre la table",
+              "categorie": 0
+            },
+            {
+              "texte": "on me trouve moins bien qu'avant",
+              "categorie": 1
+            }
+          ],
+          "feedback": "la caméra filme des heures, des prénoms, des gestes. Elle ne filme jamais des intentions ni des preuves : dès que le mot prouve apparaît, tu es dans le roman."
+        }
+      ],
+      "memo": {
+        "id": "CFS.6.F2",
+        "texte": "une vague de doute, c'est un petit fait, une grande histoire, et une émotion à la taille de l'histoire. Trie les faits, valide l'émotion, et écris l'hypothèse la plus généreuse compatible avec les faits, en hypothèse, jamais en verdict."
       },
-      {
-       "texte": "on me trouve moins bien qu'avant",
-       "categorie": 1
+      "action": {
+        "declencheur": "quand mon cerveau commence à écrire une histoire aujourd'hui, sur «p» ou sur n'importe qui.",
+        "action": "je trie en 2 colonnes, les faits observables d'un côté, l'histoire de l'autre, puis j'écris l'hypothèse la plus généreuse compatible avec les faits.",
+        "variante": "ce soir, raconte à «p» 1 histoire que ton cerveau a écrite un jour et que la réalité a démentie, pour en sourire ensemble.",
+        "varianteBis": "garde tes 2 colonnes du jour, tu compareras avec la réalité quand elle se montrera.",
+        "varianteBisLabel": "Variante solo"
+      },
+      "aDemain": "demain, le piège le plus séduisant du doute : la vérification qui soulage et qui aggrave."
+    },
+    {
+      "numero": 3,
+      "titre": "la boucle des vérifications",
+      "rappels": [
+        {
+          "id": "CFS.6.S3.R1",
+          "type": "qcm",
+          "question": "L'émotion d'une vague de doute répond :",
+          "options": [
+            "aux faits, toujours",
+            "à l'histoire écrite autour des faits",
+            "à la météo du jour"
+          ],
+          "bonneReponse": 1,
+          "feedback": "d'où le tri : la caméra d'un côté, le roman de l'autre. Aujourd'hui, ce qu'on fait de la démangeaison qui suit.",
+          "contexte": "Hier."
+        },
+        {
+          "id": "CFS.6.S3.R2",
+          "type": "vrai_faux",
+          "affirmation": "La générosité d'interprétation consiste à écrire l'histoire la plus généreuse compatible avec les faits, en hypothèse révisable.",
+          "bonneReponse": true,
+          "feedback": "vrai. Compatible avec les faits, révisable si les faits changent : ni naïveté ni verdict. L'outil central du niveau."
+        }
+      ],
+      "fiche": {
+        "titre": "la dose qui n'est pas un remède",
+        "resume": "Le doute monte, tu vérifies, et le soulagement arrive, réel mais bref. C'est le piège : ce soulagement **récompense l'alarme**, qui sonne ensuite plus vite et plus souvent. Le doute ne cherche jamais une preuve, il cherche **la suivante** : la vérification est une **dose, pas un remède**. L'alternative : nommer la vague et la laisser passer, ou demander une **réassurance en clair**.",
+        "contenu": "Pourquoi nommer marche-t-il si bien ? Parce que mettre des mots met de la distance : tu regardes la vague au lieu d'être dedans. Ajoute un fait rassurant : une vague qu'on ne nourrit pas a une durée de vie courte. Elle monte, plafonne, redescend, presque toujours en moins de temps qu'on ne l'imagine. Chronomètre-la un jour, tu seras ⟨surprise|surpris⟩ de sa courbe. Chaque vague traversée sans vérifier remonte ton seuil d'alarme d'un cran : c'est de la musculation inversée, et elle marche vite. Dernière distinction, précieuse : s'intéresser à la journée de «p» n'a rien d'une vérification. La question ouverte cherche la rencontre, raconte-moi ta soirée ; la question-piège cherche la faute, ah bon, tu étais où exactement à quelle heure avec qui. Même sujet, intentions opposées : l'une nourrit le lien, l'autre nourrit la boucle. L'intention fait le geste."
+      },
+      "exercices": [
+        {
+          "id": "CFS.6.S3.E1",
+          "type": "vrai_faux",
+          "affirmation": "Bien menée, une vérification finit par éteindre le doute durablement.",
+          "bonneReponse": false,
+          "feedback": "faux. Le doute ne cherche pas une preuve, il cherche la suivante. La vérification soulage 5 minutes et abaisse le seuil de l'alarme pour longtemps."
+        },
+        {
+          "id": "CFS.6.S3.E2",
+          "type": "qcm",
+          "question": "«p» participe à un afterwork, l'heure tourne, et la tentation de guetter la dernière connexion te démange sérieusement. Le geste qui ne nourrit pas la boucle, c'est :",
+          "options": [
+            "guetter la connexion, juste 1 fois, pour te calmer",
+            "nommer la vague, poser le téléphone, la laisser plafonner puis redescendre ; la réassurance se demandera en clair au retour, si le besoin reste",
+            "envoyer 3 messages espacés pour tester la vitesse de réponse"
+          ],
+          "bonneReponse": 1,
+          "feedback": "le juste 1 fois est la phrase préférée de la boucle : le soulagement d'une vérification finance toujours la suivante. La vague, elle, redescend seule, et chaque traversée remonte ton seuil."
+        },
+        {
+          "id": "CFS.6.S3.E3",
+          "type": "qcm",
+          "question": "La vérification aggrave le doute parce que :",
+          "options": [
+            "elle prend du temps",
+            "son soulagement récompense l'alarme : le seuil baisse, elle sonne plus vite et plus souvent",
+            "elle est techniquement difficile"
+          ],
+          "bonneReponse": 1,
+          "feedback": "c'est une boucle d'apprentissage : chaque dose entraîne l'alarme à sonner. La bonne nouvelle : la boucle se désapprend au même endroit, une vague traversée à la fois."
+        },
+        {
+          "id": "CFS.6.S3.E4",
+          "type": "remise_en_ordre",
+          "consigne": "Remets dans l'ordre la boucle qui muscle le doute, à partir du doute qui monte.",
+          "items": [
+            "le seuil d'alarme baisse",
+            "la vérification",
+            "des doutes plus fréquents et plus forts",
+            "le soulagement, bref et réel"
+          ],
+          "ordreCorrect": [
+            1,
+            3,
+            0,
+            2
+          ],
+          "feedback": "le maillon piège est le 2e : le soulagement est réel, c'est lui qui rend la boucle si convaincante. On ne combat pas une illusion, on désamorce une récompense."
+        },
+        {
+          "id": "CFS.6.S3.E5",
+          "type": "auto_positionnement",
+          "question": "Photo 2 du fil rouge. Ta vérification la plus tentante, celle qui te démange le plus, c'est :",
+          "options": [
+            "relire ou guetter les conversations",
+            "surveiller les heures et les connexions",
+            "poser des questions-pièges, mine de rien",
+            "passer les récits au crible, recouper les détails"
+          ],
+          "feedbacksParOption": [
+            "les conversations : la plus silencieuse des boucles, et la plus corrosive pour toi. La nommer, c'est déjà la moitié du désamorçage.",
+            "les connexions : la boucle la plus moderne, l'application la nourrit exprès. Ton protocole de la session 5 la remplacera.",
+            "les questions-pièges : la seule des 4 qui abîme aussi la conversation en face. La question ouverte fera le même trajet, en nourrissant le lien.",
+            "le crible des récits : la boucle de l'analyste. Ton tri faits contre histoire va enfin servir dans le bon sens."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "CFS.6.F3",
+        "texte": "la vérification est une dose, pas un remède : elle apaise 5 minutes et baisse ton seuil d'alarme pour longtemps. Nomme la vague et laisse-la passer : elle monte, plafonne, redescend, et chaque traversée te remuscle."
+      },
+      "action": {
+        "declencheur": "quand la tentation de vérifier me démange aujourd'hui.",
+        "action": "je nomme la vague, je pose l'objet de la tentation, et je la laisse plafonner puis redescendre, montre en main si ça m'aide.",
+        "variante": "ce soir, remplace 1 vérification par 1 vraie question ouverte sur la journée de «p», pour la rencontre, pas pour l'enquête.",
+        "varianteBis": "note combien de temps ta vague a mis à redescendre, la courbe t'appartient.",
+        "varianteBisLabel": "Variante solo"
+      },
+      "aDemain": "demain, la ligne rouge : ce que la jalousie ne justifie jamais, dans un sens comme dans l'autre."
+    },
+    {
+      "numero": 4,
+      "titre": "la ligne rouge",
+      "rappels": [
+        {
+          "id": "CFS.6.S4.R1",
+          "type": "qcm",
+          "question": "La vérification aggrave le doute parce que :",
+          "options": [
+            "elle demande trop d'efforts",
+            "son soulagement récompense l'alarme et fait baisser le seuil",
+            "elle arrive toujours trop tard"
+          ],
+          "bonneReponse": 1,
+          "feedback": "une dose, pas un remède. Aujourd'hui, ce qui se passe quand la dose devient un régime : la ligne rouge.",
+          "contexte": "Hier."
+        },
+        {
+          "id": "CFS.6.S4.R2",
+          "type": "vrai_faux",
+          "affirmation": "Une vérification vraiment complète finirait par éteindre le doute pour de bon.",
+          "bonneReponse": false,
+          "feedback": "faux. Le doute ne cherche pas une preuve, il cherche la suivante. Aucune archive ne rassure durablement."
+        }
+      ],
+      "fiche": {
+        "titre": "jamais de l'amour",
+        "resume": "Fouiller un téléphone, exiger des mots de passe, géolocaliser, isoler des proches : c'est du **contrôle**, jamais de l'amour, quel que soit l'habillage. L'amour **élargit** la vie de l'autre, le contrôle la **rétrécit**. Tu n'as pas à prouver ton amour en cédant ton intimité. Face à la jalousie de «p» : **valider** la peur, offrir de la réassurance, et **tenir la ligne** sur ce qui ne se cède pas.",
+        "contenu": "Un paragraphe sérieux, à lire même si tout va bien chez vous. Le contrôle commence presque toujours petit, et se présente presque toujours comme de l'amour ou de la protection. Si tu vis sous surveillance, téléphone inspecté, sorties limitées, proches tenus à distance, peur réelle de ce que coûterait un refus, ce n'est pas de la jalousie à travailler à 2 : c'est une situation à ne pas porter ⟨seule|seul⟩. Le 3919, anonyme et gratuit, 24 heures sur 24, existe pour en parler, même juste pour poser des questions, et le 17 répond en cas d'urgence. Rien de ce qui précède ne t'oblige à attendre d'être ⟨sûre|sûr⟩ : le doute suffit pour appeler. Et si c'est toi qui surveilles : le courage ici n'est pas de te justifier, c'est d'arrêter les gestes et d'en parler à un ou une thérapeute. Une alarme peut se rééduquer, un contrôle doit d'abord cesser. Dernier mot, plus doux : dans l'immense majorité des couples, la jalousie reste une vague, pas un régime. Cette page existe pour l'autre cas, et pour qu'on sache tous où passe la ligne."
+      },
+      "exercices": [
+        {
+          "id": "CFS.6.S4.E1",
+          "type": "association",
+          "consigne": "Associe chaque geste à sa vraie nature.",
+          "gauche": [
+            "exiger les mots de passe",
+            "demander un câlin et des mots rassurants",
+            "c'est parce que je tiens à toi, pour justifier une surveillance",
+            "je vois ta peur et je suis là, sans céder sa vie privée"
+          ],
+          "droite": [
+            "l'habillage le plus fréquent du contrôle",
+            "du contrôle, quel que soit l'habillage",
+            "l'accueil qui valide et qui tient la ligne",
+            "une réassurance saine, demandée en clair"
+          ],
+          "paires": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          "feedback": "le critère traverse les 4 : après le geste, la vie de l'autre est-elle plus large ou plus étroite ? L'amour élargit, le contrôle rétrécit, l'habillage ne change rien à la mesure."
+        },
+        {
+          "id": "CFS.6.S4.E2",
+          "type": "vrai_faux",
+          "affirmation": "Céder ton téléphone à chaque doute finit par rassurer durablement l'alarme d'en face.",
+          "bonneReponse": false,
+          "feedback": "faux. Une preuve extraite affame au lieu de nourrir : le soulagement dure 5 minutes, puis l'alarme réclame la dose suivante. La réassurance offerte apaise, la reddition jamais."
+        },
+        {
+          "id": "CFS.6.S4.E3",
+          "type": "qcm",
+          "question": "Ce soir, «p» demande, la voix serrée : tu peux me montrer ton téléphone ? juste pour être tranquille. La réponse qui aide vraiment, c'est :",
+          "options": [
+            "tendre le téléphone en soupirant, pour acheter la paix",
+            "je vois que ça t'inquiète, et je suis là. Les téléphones, non, mais dis-moi ce qui te ferait du bien : du temps à 2 ce soir ?",
+            "exploser : tu me prends pour qui, exactement ?"
+          ],
+          "bonneReponse": 1,
+          "feedback": "céder nourrit la boucle d'en face, exploser invalide une peur réelle. La 3e voie fait tout à la fois : la peur est vue, la réassurance offerte, la ligne tenue. C'est la version experte du niveau entier."
+        },
+        {
+          "id": "CFS.6.S4.E4",
+          "type": "qcm_multi",
+          "question": "Coche ce qui appartient à la ligne rouge du contrôle.",
+          "options": [
+            "fouiller un téléphone",
+            "exiger des mots de passe",
+            "demander de la réassurance en clair",
+            "géolocaliser en continu",
+            "éloigner des amis ou de la famille"
+          ],
+          "bonnesReponses": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "feedback": "l'intrus est la réassurance en clair : une demande, refusable, qui laisse la vie de l'autre intacte. Les 4 autres saisissent ce qui ne peut être que donné."
+        },
+        {
+          "id": "CFS.6.S4.E5",
+          "type": "qcm",
+          "question": "Si tu te surprends du côté du contrôle, vérifier, exiger, surveiller :",
+          "options": [
+            "c'est une preuve d'amour un peu vive, ça passera",
+            "c'est un signal sérieux : les gestes s'arrêtent d'abord, et l'aide d'un ou d'une thérapeute se demande sans honte",
+            "c'est une fatalité de caractère, rien à faire"
+          ],
+          "bonneReponse": 1,
+          "feedback": "l'ordre compte : on ne négocie pas les gestes pendant qu'on les comprend, on les arrête pour pouvoir les comprendre. Et demander de l'aide là-dessus est un acte de courage, pas un aveu."
+        }
+      ],
+      "memo": {
+        "id": "CFS.6.F4",
+        "texte": "fouiller, exiger les mots de passe, géolocaliser, isoler : du contrôle, jamais de l'amour, quel que soit l'habillage. La sécurité se donne, elle ne se saisit pas. Le 3919 et le 17 existent, dans le doute aussi."
+      },
+      "action": {
+        "declencheur": "si une envie de preuve me traverse aujourd'hui, dans un sens ou dans l'autre.",
+        "action": "je la traduis en besoin dicible, de quoi j'ai vraiment besoin, ou de quoi «p» a vraiment besoin, et je le dis, ou j'invite à le dire, en clair.",
+        "variante": "offre 1 réassurance gratuite ce soir, des mots clairs et chaleureux, sans qu'on te l'ait demandée.",
+        "varianteBis": "note en 1 phrase la ligne que tu tiens, pour toi.",
+        "varianteBisLabel": "Variante solo"
+      },
+      "aDemain": "demain, on assemble tout : apaiser l'insécurité à sa source, et nourrir le fond."
+    },
+    {
+      "numero": 5,
+      "titre": "apaiser à la source",
+      "rappels": [
+        {
+          "id": "CFS.6.S5.R1",
+          "type": "qcm",
+          "question": "La ligne rouge du niveau, c'est :",
+          "options": [
+            "toute forme de jalousie, même passagère",
+            "fouiller, exiger les mots de passe, géolocaliser, isoler : du contrôle, jamais de l'amour",
+            "demander un câlin quand l'insécurité monte"
+          ],
+          "bonneReponse": 1,
+          "feedback": "l'amour élargit, le contrôle rétrécit. Et la réassurance demandée en clair, elle, est exactement ce qu'on apprend aujourd'hui.",
+          "contexte": "Hier."
+        },
+        {
+          "id": "CFS.6.S5.R2",
+          "type": "vrai_faux",
+          "affirmation": "Une caméra peut filmer une heure de retour, jamais une intention.",
+          "bonneReponse": true,
+          "feedback": "vrai. Les faits d'un côté, le roman de l'autre. Ce tri ouvre le protocole du jour.",
+          "contexte": "Retour à la session 2."
+        }
+      ],
+      "fiche": {
+        "titre": "le protocole de la vague, et le fond qui nourrit",
+        "resume": "Face à une vague : **nommer** l'alarme, **trier** les faits et l'histoire, écrire l'hypothèse la plus généreuse, puis choisir de laisser passer ou de demander une **réassurance en clair**. La réassurance **s'offre et nourrit**, la vérification se saisit et affame. Et nourris le fond : viser un climat d'au moins **5 pour 1**, 5 moments positifs pour 1 accroc.",
+        "contenu": "3 précisions pour finir en finesse. D'abord, la sécurité ne se stocke pas : aucune archive de preuves ne rassure durablement, la sécurité se renouvelle en climat, comme on arrose, pas comme on remplit un coffre. Ensuite, une nuance honnête sur la réassurance : si la même réassurance se redemande en boucle, chaque soir, à chaque sortie, elle change de nature et devient une vérification déguisée, une dose de plus. Le signe : le soulagement raccourcit. Dans ce cas, le protocole complet repasse devant, nommer, trier, écrire généreux, et la vague se traverse plutôt qu'elle ne se fait éteindre par l'autre. Enfin, si ton tri fait remonter des faits concrets et répétés, la voie n'est ni la vague ni l'enquête : c'est la conversation directe, à visage découvert, et le niveau 8 t'y équipera. Dernier regard avant le quiz : beaucoup de vagues de ce niveau se calmeraient avec des accords clairs sur ce qui se dit et ce qui reste privé. C'est exactement le chantier du niveau 7.\n\nLa promesse du niveau 7 : Au niveau 7, tu découvres la transparence juste : la différence entre un secret qui ronge et un jardin privé qui respire, et pourquoi la confiance n'a pas besoin de tout voir."
+      },
+      "exercices": [
+        {
+          "id": "CFS.6.S5.E1",
+          "type": "tri",
+          "consigne": "Classe chaque geste : il nourrit la sécurité, ou il nourrit le doute ?",
+          "categories": [
+            "Il nourrit la sécurité",
+            "Il nourrit le doute"
+          ],
+          "items": [
+            {
+              "texte": "1 câlin demandé en clair",
+              "categorie": 0
+            },
+            {
+              "texte": "relire les conversations d'hier soir",
+              "categorie": 1
+            },
+            {
+              "texte": "1 micro-moment offert chaque jour",
+              "categorie": 0
+            },
+            {
+              "texte": "les questions-pièges du dîner",
+              "categorie": 1
+            },
+            {
+              "texte": "des retours annoncés et prévisibles",
+              "categorie": 0
+            },
+            {
+              "texte": "guetter les heures de connexion",
+              "categorie": 1
+            }
+          ],
+          "feedback": "même énergie, 2 destinations opposées. La colonne de gauche remplit le fond, celle de droite creuse le seuil : c'est toute la différence entre arroser et fouiller la terre."
+        },
+        {
+          "id": "CFS.6.S5.E2",
+          "type": "qcm",
+          "question": "Le cap du 5 pour 1, c'est :",
+          "options": [
+            "un décompte à tenir chaque semaine, avec un carnet",
+            "une direction de climat : viser largement plus de moments positifs que d'accrocs, sans rien compter",
+            "une règle de partage des tâches"
+          ],
+          "bonneReponse": 1,
+          "feedback": "la caisse reste fermée, ici comme partout : on ne compte pas, on oriente. Un climat riche calme les alarmes bien mieux qu'aucune preuve."
+        },
+        {
+          "id": "CFS.6.S5.E3",
+          "type": "qcm",
+          "question": "Samedi, une photo de groupe en story : «p» y apparaît à côté de quelqu'un que tu ne connais pas. La vague monte d'un coup. Le protocole, c'est :",
+          "options": [
+            "zoomer, recouper, explorer le profil qui a posté",
+            "nommer la vague, trier, le fait : une photo de groupe, le reste : une histoire, écrire généreux, puis choisir : laisser passer, ou demander en clair ce soir, j'ai eu une vague, j'ai besoin d'un peu de nous",
+            "un silence appuyé jusqu'à ce que la question vienne d'en face"
+          ],
+          "bonneReponse": 1,
+          "feedback": "zoomer reste une vérification, même un samedi, et le silence appuyé une demande que personne ne peut entendre. Le protocole, lui, traverse la vague et finit, si besoin, sur une vraie demande : du nous, pas des preuves."
+        },
+        {
+          "id": "CFS.6.S5.E4",
+          "type": "vrai_faux",
+          "affirmation": "Demander de la réassurance en clair est une faiblesse qui nourrit le doute.",
+          "bonneReponse": false,
+          "feedback": "faux. C'est un barreau de l'échelle, et il nourrit la sécurité. C'est la vérification qui nourrit le doute. Seule nuance : la même réassurance redemandée en boucle redevient une dose, le protocole repasse alors devant."
+        },
+        {
+          "id": "CFS.6.S5.E5",
+          "type": "auto_positionnement",
+          "kicker": "Verdict du fil rouge",
+          "question": "Verdict du fil rouge. Ton geste anti-doute pour la suite, celui que tu choisis comme chantier, c'est :",
+          "options": [
+            "nommer la vague, à voix haute ou dans un carnet",
+            "le tri faits contre histoire avant toute réaction",
+            "demander la réassurance en clair au lieu de vérifier",
+            "nourrir le fond : 1 micro-moment offert par jour"
+          ],
+          "feedbacksParOption": [
+            "nommer la vague : le geste le plus court du niveau, et celui qui met le plus de distance. Beau choix de départ.",
+            "le tri : l'outil de l'analyste tourné dans le bon sens, ton roman ne gouvernera plus en secret.",
+            "la réassurance en clair : le barreau le plus tendre, celui qui remplace les preuves par des mots.",
+            "nourrir le fond : le chantier invisible, celui qui apaise les vagues avant qu'elles naissent."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "CFS.6.F5",
+        "texte": "apaise à la source : nomme, trie, écris généreux, puis demande la réassurance en clair au lieu de vérifier. Et nourris le fond : un climat qui vise le 5 pour 1, des micro-moments, des fous rires."
+      },
+      "action": {
+        "declencheur": "à ma prochaine vague de doute, cette semaine ou après.",
+        "action": "j'applique mon geste anti-doute choisi 1 fois, et je note en 1 phrase ce que ça a changé, à l'intensité, à la durée, ou à la suite.",
+        "variante": "si la vague concernait votre couple, partage ta phrase avec «p» une fois la vague redescendue, si tu en as envie.",
+        "varianteBis": "garde ta phrase précieusement, elle ouvre le niveau 7.",
+        "varianteBisLabel": "Variante solo",
+        "saisie": {
+          "id": "CFS.6.S5.PRED",
+          "etiquette": "Ton pari pour le niveau 7",
+          "placeholder": "Ce qu'a changé mon geste anti-doute appliqué 1 fois à la prochaine vague (intensité, durée ou suite), noté en 1 phrase : appliqué et noté, appliqué et repéré après coup, ou pas de vague cette semaine"
+        }
       }
-     ],
-     "feedback": "la caméra filme des heures, des prénoms, des gestes. Elle ne filme jamais des intentions ni des preuves : dès que le mot prouve apparaît, tu es dans le roman."
     }
-   ],
-   "memo": {
-    "id": "CFS.6.F2",
-    "texte": "une vague de doute, c'est un petit fait, une grande histoire, et une émotion à la taille de l'histoire. Trie les faits, valide l'émotion, et écris l'hypothèse la plus généreuse compatible avec les faits, en hypothèse, jamais en verdict."
-   },
-   "action": {
-    "declencheur": "quand mon cerveau commence à écrire une histoire aujourd'hui, sur «p» ou sur n'importe qui.",
-    "action": "je trie en 2 colonnes, les faits observables d'un côté, l'histoire de l'autre, puis j'écris l'hypothèse la plus généreuse compatible avec les faits.",
-    "variante": "ce soir, raconte à «p» 1 histoire que ton cerveau a écrite un jour et que la réalité a démentie, pour en sourire ensemble.",
-    "varianteBis": "garde tes 2 colonnes du jour, tu compareras avec la réalité quand elle se montrera.",
-    "varianteBisLabel": "Variante solo"
-   },
-   "aDemain": "demain, le piège le plus séduisant du doute : la vérification qui soulage et qui aggrave."
-  },
-  {
-   "numero": 3,
-   "titre": "la boucle des vérifications",
-   "rappels": [
-    {
-     "id": "CFS.6.S3.R1",
-     "type": "qcm",
-     "question": "L'émotion d'une vague de doute répond :",
-     "options": [
-      "aux faits, toujours",
-      "à l'histoire écrite autour des faits",
-      "à la météo du jour"
-     ],
-     "bonneReponse": 1,
-     "feedback": "d'où le tri : la caméra d'un côté, le roman de l'autre. Aujourd'hui, ce qu'on fait de la démangeaison qui suit.",
-     "contexte": "Hier."
-    },
-    {
-     "id": "CFS.6.S3.R2",
-     "type": "vrai_faux",
-     "affirmation": "La générosité d'interprétation consiste à écrire l'histoire la plus généreuse compatible avec les faits, en hypothèse révisable.",
-     "bonneReponse": true,
-     "feedback": "vrai. Compatible avec les faits, révisable si les faits changent : ni naïveté ni verdict. L'outil central du niveau."
-    }
-   ],
-   "fiche": {
-    "titre": "la dose qui n'est pas un remède",
-    "resume": "Le doute monte, tu vérifies, et le soulagement arrive, réel mais bref. C'est le piège : ce soulagement **récompense l'alarme**, qui sonne ensuite plus vite et plus souvent. Le doute ne cherche jamais une preuve, il cherche **la suivante** : la vérification est une **dose, pas un remède**. L'alternative : nommer la vague et la laisser passer, ou demander une **réassurance en clair**.",
-    "contenu": "Pourquoi nommer marche-t-il si bien ? Parce que mettre des mots met de la distance : tu regardes la vague au lieu d'être dedans. Ajoute un fait rassurant : une vague qu'on ne nourrit pas a une durée de vie courte. Elle monte, plafonne, redescend, presque toujours en moins de temps qu'on ne l'imagine. Chronomètre-la un jour, tu seras ⟨surprise|surpris⟩ de sa courbe. Chaque vague traversée sans vérifier remonte ton seuil d'alarme d'un cran : c'est de la musculation inversée, et elle marche vite. Dernière distinction, précieuse : s'intéresser à la journée de «p» n'a rien d'une vérification. La question ouverte cherche la rencontre, raconte-moi ta soirée ; la question-piège cherche la faute, ah bon, tu étais où exactement à quelle heure avec qui. Même sujet, intentions opposées : l'une nourrit le lien, l'autre nourrit la boucle. L'intention fait le geste."
-   },
-   "exercices": [
-    {
-     "id": "CFS.6.S3.E1",
-     "type": "vrai_faux",
-     "affirmation": "Bien menée, une vérification finit par éteindre le doute durablement.",
-     "bonneReponse": false,
-     "feedback": "faux. Le doute ne cherche pas une preuve, il cherche la suivante. La vérification soulage 5 minutes et abaisse le seuil de l'alarme pour longtemps."
-    },
-    {
-     "id": "CFS.6.S3.E2",
-     "type": "qcm",
-     "question": "«p» participe à un afterwork, l'heure tourne, et la tentation de guetter la dernière connexion te démange sérieusement. Le geste qui ne nourrit pas la boucle, c'est :",
-     "options": [
-      "guetter la connexion, juste 1 fois, pour te calmer",
-      "nommer la vague, poser le téléphone, la laisser plafonner puis redescendre ; la réassurance se demandera en clair au retour, si le besoin reste",
-      "envoyer 3 messages espacés pour tester la vitesse de réponse"
-     ],
-     "bonneReponse": 1,
-     "feedback": "le juste 1 fois est la phrase préférée de la boucle : le soulagement d'une vérification finance toujours la suivante. La vague, elle, redescend seule, et chaque traversée remonte ton seuil."
-    },
-    {
-     "id": "CFS.6.S3.E3",
-     "type": "qcm",
-     "question": "La vérification aggrave le doute parce que :",
-     "options": [
-      "elle prend du temps",
-      "son soulagement récompense l'alarme : le seuil baisse, elle sonne plus vite et plus souvent",
-      "elle est techniquement difficile"
-     ],
-     "bonneReponse": 1,
-     "feedback": "c'est une boucle d'apprentissage : chaque dose entraîne l'alarme à sonner. La bonne nouvelle : la boucle se désapprend au même endroit, une vague traversée à la fois."
-    },
-    {
-     "id": "CFS.6.S3.E4",
-     "type": "remise_en_ordre",
-     "consigne": "Remets dans l'ordre la boucle qui muscle le doute, à partir du doute qui monte.",
-     "items": [
-      "le seuil d'alarme baisse",
-      "la vérification",
-      "des doutes plus fréquents et plus forts",
-      "le soulagement, bref et réel"
-     ],
-     "ordreCorrect": [
-      1,
-      3,
-      0,
-      2
-     ],
-     "feedback": "le maillon piège est le 2e : le soulagement est réel, c'est lui qui rend la boucle si convaincante. On ne combat pas une illusion, on désamorce une récompense."
-    },
-    {
-     "id": "CFS.6.S3.E5",
-     "type": "auto_positionnement",
-     "question": "Photo 2 du fil rouge. Ta vérification la plus tentante, celle qui te démange le plus, c'est :",
-     "options": [
-      "relire ou guetter les conversations",
-      "surveiller les heures et les connexions",
-      "poser des questions-pièges, mine de rien",
-      "passer les récits au crible, recouper les détails"
-     ],
-     "feedbacksParOption": [
-      "les conversations : la plus silencieuse des boucles, et la plus corrosive pour toi. La nommer, c'est déjà la moitié du désamorçage.",
-      "les connexions : la boucle la plus moderne, l'application la nourrit exprès. Ton protocole de la session 5 la remplacera.",
-      "les questions-pièges : la seule des 4 qui abîme aussi la conversation en face. La question ouverte fera le même trajet, en nourrissant le lien.",
-      "le crible des récits : la boucle de l'analyste. Ton tri faits contre histoire va enfin servir dans le bon sens."
-     ],
-     "stocke": true
-    }
-   ],
-   "memo": {
-    "id": "CFS.6.F3",
-    "texte": "la vérification est une dose, pas un remède : elle apaise 5 minutes et baisse ton seuil d'alarme pour longtemps. Nomme la vague et laisse-la passer : elle monte, plafonne, redescend, et chaque traversée te remuscle."
-   },
-   "action": {
-    "declencheur": "quand la tentation de vérifier me démange aujourd'hui.",
-    "action": "je nomme la vague, je pose l'objet de la tentation, et je la laisse plafonner puis redescendre, montre en main si ça m'aide.",
-    "variante": "ce soir, remplace 1 vérification par 1 vraie question ouverte sur la journée de «p», pour la rencontre, pas pour l'enquête.",
-    "varianteBis": "note combien de temps ta vague a mis à redescendre, la courbe t'appartient.",
-    "varianteBisLabel": "Variante solo"
-   },
-   "aDemain": "demain, la ligne rouge : ce que la jalousie ne justifie jamais, dans un sens comme dans l'autre."
-  },
-  {
-   "numero": 4,
-   "titre": "la ligne rouge",
-   "rappels": [
-    {
-     "id": "CFS.6.S4.R1",
-     "type": "qcm",
-     "question": "La vérification aggrave le doute parce que :",
-     "options": [
-      "elle demande trop d'efforts",
-      "son soulagement récompense l'alarme et fait baisser le seuil",
-      "elle arrive toujours trop tard"
-     ],
-     "bonneReponse": 1,
-     "feedback": "une dose, pas un remède. Aujourd'hui, ce qui se passe quand la dose devient un régime : la ligne rouge.",
-     "contexte": "Hier."
-    },
-    {
-     "id": "CFS.6.S4.R2",
-     "type": "vrai_faux",
-     "affirmation": "Une vérification vraiment complète finirait par éteindre le doute pour de bon.",
-     "bonneReponse": false,
-     "feedback": "faux. Le doute ne cherche pas une preuve, il cherche la suivante. Aucune archive ne rassure durablement."
-    }
-   ],
-   "fiche": {
-    "titre": "jamais de l'amour",
-    "resume": "Fouiller un téléphone, exiger des mots de passe, géolocaliser, isoler des proches : c'est du **contrôle**, jamais de l'amour, quel que soit l'habillage. L'amour **élargit** la vie de l'autre, le contrôle la **rétrécit**. Tu n'as pas à prouver ton amour en cédant ton intimité. Face à la jalousie de «p» : **valider** la peur, offrir de la réassurance, et **tenir la ligne** sur ce qui ne se cède pas.",
-    "contenu": "Un paragraphe sérieux, à lire même si tout va bien chez vous. Le contrôle commence presque toujours petit, et se présente presque toujours comme de l'amour ou de la protection. Si tu vis sous surveillance, téléphone inspecté, sorties limitées, proches tenus à distance, peur réelle de ce que coûterait un refus, ce n'est pas de la jalousie à travailler à 2 : c'est une situation à ne pas porter ⟨seule|seul⟩. Le 3919, anonyme et gratuit, 24 heures sur 24, existe pour en parler, même juste pour poser des questions, et le 17 répond en cas d'urgence. Rien de ce qui précède ne t'oblige à attendre d'être ⟨sûre|sûr⟩ : le doute suffit pour appeler. Et si c'est toi qui surveilles : le courage ici n'est pas de te justifier, c'est d'arrêter les gestes et d'en parler à un ou une thérapeute. Une alarme peut se rééduquer, un contrôle doit d'abord cesser. Dernier mot, plus doux : dans l'immense majorité des couples, la jalousie reste une vague, pas un régime. Cette page existe pour l'autre cas, et pour qu'on sache tous où passe la ligne."
-   },
-   "exercices": [
-    {
-     "id": "CFS.6.S4.E1",
-     "type": "association",
-     "consigne": "Associe chaque geste à sa vraie nature.",
-     "gauche": [
-      "exiger les mots de passe",
-      "demander un câlin et des mots rassurants",
-      "c'est parce que je tiens à toi, pour justifier une surveillance",
-      "je vois ta peur et je suis là, sans céder sa vie privée"
-     ],
-     "droite": [
-      "l'habillage le plus fréquent du contrôle",
-      "du contrôle, quel que soit l'habillage",
-      "l'accueil qui valide et qui tient la ligne",
-      "une réassurance saine, demandée en clair"
-     ],
-     "paires": [
-      [
-       0,
-       1
-      ],
-      [
-       1,
-       3
-      ],
-      [
-       2,
-       0
-      ],
-      [
-       3,
-       2
-      ]
-     ],
-     "feedback": "le critère traverse les 4 : après le geste, la vie de l'autre est-elle plus large ou plus étroite ? L'amour élargit, le contrôle rétrécit, l'habillage ne change rien à la mesure."
-    },
-    {
-     "id": "CFS.6.S4.E2",
-     "type": "vrai_faux",
-     "affirmation": "Céder ton téléphone à chaque doute finit par rassurer durablement l'alarme d'en face.",
-     "bonneReponse": false,
-     "feedback": "faux. Une preuve extraite affame au lieu de nourrir : le soulagement dure 5 minutes, puis l'alarme réclame la dose suivante. La réassurance offerte apaise, la reddition jamais."
-    },
-    {
-     "id": "CFS.6.S4.E3",
-     "type": "qcm",
-     "question": "Ce soir, «p» demande, la voix serrée : tu peux me montrer ton téléphone ? juste pour être tranquille. La réponse qui aide vraiment, c'est :",
-     "options": [
-      "tendre le téléphone en soupirant, pour acheter la paix",
-      "je vois que ça t'inquiète, et je suis là. Les téléphones, non, mais dis-moi ce qui te ferait du bien : du temps à 2 ce soir ?",
-      "exploser : tu me prends pour qui, exactement ?"
-     ],
-     "bonneReponse": 1,
-     "feedback": "céder nourrit la boucle d'en face, exploser invalide une peur réelle. La 3e voie fait tout à la fois : la peur est vue, la réassurance offerte, la ligne tenue. C'est la version experte du niveau entier."
-    },
-    {
-     "id": "CFS.6.S4.E4",
-     "type": "qcm_multi",
-     "question": "Coche ce qui appartient à la ligne rouge du contrôle.",
-     "options": [
-      "fouiller un téléphone",
-      "exiger des mots de passe",
-      "demander de la réassurance en clair",
-      "géolocaliser en continu",
-      "éloigner des amis ou de la famille"
-     ],
-     "bonnesReponses": [
-      0,
-      1,
-      3,
-      4
-     ],
-     "feedback": "l'intrus est la réassurance en clair : une demande, refusable, qui laisse la vie de l'autre intacte. Les 4 autres saisissent ce qui ne peut être que donné."
-    },
-    {
-     "id": "CFS.6.S4.E5",
-     "type": "qcm",
-     "question": "Si tu te surprends du côté du contrôle, vérifier, exiger, surveiller :",
-     "options": [
-      "c'est une preuve d'amour un peu vive, ça passera",
-      "c'est un signal sérieux : les gestes s'arrêtent d'abord, et l'aide d'un ou d'une thérapeute se demande sans honte",
-      "c'est une fatalité de caractère, rien à faire"
-     ],
-     "bonneReponse": 1,
-     "feedback": "l'ordre compte : on ne négocie pas les gestes pendant qu'on les comprend, on les arrête pour pouvoir les comprendre. Et demander de l'aide là-dessus est un acte de courage, pas un aveu."
-    }
-   ],
-   "memo": {
-    "id": "CFS.6.F4",
-    "texte": "fouiller, exiger les mots de passe, géolocaliser, isoler : du contrôle, jamais de l'amour, quel que soit l'habillage. La sécurité se donne, elle ne se saisit pas. Le 3919 et le 17 existent, dans le doute aussi."
-   },
-   "action": {
-    "declencheur": "si une envie de preuve me traverse aujourd'hui, dans un sens ou dans l'autre.",
-    "action": "je la traduis en besoin dicible, de quoi j'ai vraiment besoin, ou de quoi «p» a vraiment besoin, et je le dis, ou j'invite à le dire, en clair.",
-    "variante": "offre 1 réassurance gratuite ce soir, des mots clairs et chaleureux, sans qu'on te l'ait demandée.",
-    "varianteBis": "note en 1 phrase la ligne que tu tiens, pour toi.",
-    "varianteBisLabel": "Variante solo"
-   },
-   "aDemain": "demain, on assemble tout : apaiser l'insécurité à sa source, et nourrir le fond."
-  },
-  {
-   "numero": 5,
-   "titre": "apaiser à la source",
-   "rappels": [
-    {
-     "id": "CFS.6.S5.R1",
-     "type": "qcm",
-     "question": "La ligne rouge du niveau, c'est :",
-     "options": [
-      "toute forme de jalousie, même passagère",
-      "fouiller, exiger les mots de passe, géolocaliser, isoler : du contrôle, jamais de l'amour",
-      "demander un câlin quand l'insécurité monte"
-     ],
-     "bonneReponse": 1,
-     "feedback": "l'amour élargit, le contrôle rétrécit. Et la réassurance demandée en clair, elle, est exactement ce qu'on apprend aujourd'hui.",
-     "contexte": "Hier."
-    },
-    {
-     "id": "CFS.6.S5.R2",
-     "type": "vrai_faux",
-     "affirmation": "Une caméra peut filmer une heure de retour, jamais une intention.",
-     "bonneReponse": true,
-     "feedback": "vrai. Les faits d'un côté, le roman de l'autre. Ce tri ouvre le protocole du jour.",
-     "contexte": "Retour à la session 2."
-    }
-   ],
-   "fiche": {
-    "titre": "le protocole de la vague, et le fond qui nourrit",
-    "resume": "Face à une vague : **nommer** l'alarme, **trier** les faits et l'histoire, écrire l'hypothèse la plus généreuse, puis choisir de laisser passer ou de demander une **réassurance en clair**. La réassurance **s'offre et nourrit**, la vérification se saisit et affame. Et nourris le fond : viser un climat d'au moins **5 pour 1**, 5 moments positifs pour 1 accroc.",
-    "contenu": "3 précisions pour finir en finesse. D'abord, la sécurité ne se stocke pas : aucune archive de preuves ne rassure durablement, la sécurité se renouvelle en climat, comme on arrose, pas comme on remplit un coffre. Ensuite, une nuance honnête sur la réassurance : si la même réassurance se redemande en boucle, chaque soir, à chaque sortie, elle change de nature et devient une vérification déguisée, une dose de plus. Le signe : le soulagement raccourcit. Dans ce cas, le protocole complet repasse devant, nommer, trier, écrire généreux, et la vague se traverse plutôt qu'elle ne se fait éteindre par l'autre. Enfin, si ton tri fait remonter des faits concrets et répétés, la voie n'est ni la vague ni l'enquête : c'est la conversation directe, à visage découvert, et le niveau 8 t'y équipera. Dernier regard avant le quiz : beaucoup de vagues de ce niveau se calmeraient avec des accords clairs sur ce qui se dit et ce qui reste privé. C'est exactement le chantier du niveau 7.\n\nLa promesse du niveau 7 : Au niveau 7, tu découvres la transparence juste : la différence entre un secret qui ronge et un jardin privé qui respire, et pourquoi la confiance n'a pas besoin de tout voir."
-   },
-   "exercices": [
-    {
-     "id": "CFS.6.S5.E1",
-     "type": "tri",
-     "consigne": "Classe chaque geste : il nourrit la sécurité, ou il nourrit le doute ?",
-     "categories": [
-      "Il nourrit la sécurité",
-      "Il nourrit le doute"
-     ],
-     "items": [
-      {
-       "texte": "1 câlin demandé en clair",
-       "categorie": 0
-      },
-      {
-       "texte": "relire les conversations d'hier soir",
-       "categorie": 1
-      },
-      {
-       "texte": "1 micro-moment offert chaque jour",
-       "categorie": 0
-      },
-      {
-       "texte": "les questions-pièges du dîner",
-       "categorie": 1
-      },
-      {
-       "texte": "des retours annoncés et prévisibles",
-       "categorie": 0
-      },
-      {
-       "texte": "guetter les heures de connexion",
-       "categorie": 1
-      }
-     ],
-     "feedback": "même énergie, 2 destinations opposées. La colonne de gauche remplit le fond, celle de droite creuse le seuil : c'est toute la différence entre arroser et fouiller la terre."
-    },
-    {
-     "id": "CFS.6.S5.E2",
-     "type": "qcm",
-     "question": "Le cap du 5 pour 1, c'est :",
-     "options": [
-      "un décompte à tenir chaque semaine, avec un carnet",
-      "une direction de climat : viser largement plus de moments positifs que d'accrocs, sans rien compter",
-      "une règle de partage des tâches"
-     ],
-     "bonneReponse": 1,
-     "feedback": "la caisse reste fermée, ici comme partout : on ne compte pas, on oriente. Un climat riche calme les alarmes bien mieux qu'aucune preuve."
-    },
-    {
-     "id": "CFS.6.S5.E3",
-     "type": "qcm",
-     "question": "Samedi, une photo de groupe en story : «p» y apparaît à côté de quelqu'un que tu ne connais pas. La vague monte d'un coup. Le protocole, c'est :",
-     "options": [
-      "zoomer, recouper, explorer le profil qui a posté",
-      "nommer la vague, trier, le fait : une photo de groupe, le reste : une histoire, écrire généreux, puis choisir : laisser passer, ou demander en clair ce soir, j'ai eu une vague, j'ai besoin d'un peu de nous",
-      "un silence appuyé jusqu'à ce que la question vienne d'en face"
-     ],
-     "bonneReponse": 1,
-     "feedback": "zoomer reste une vérification, même un samedi, et le silence appuyé une demande que personne ne peut entendre. Le protocole, lui, traverse la vague et finit, si besoin, sur une vraie demande : du nous, pas des preuves."
-    },
-    {
-     "id": "CFS.6.S5.E4",
-     "type": "vrai_faux",
-     "affirmation": "Demander de la réassurance en clair est une faiblesse qui nourrit le doute.",
-     "bonneReponse": false,
-     "feedback": "faux. C'est un barreau de l'échelle, et il nourrit la sécurité. C'est la vérification qui nourrit le doute. Seule nuance : la même réassurance redemandée en boucle redevient une dose, le protocole repasse alors devant."
-    },
-    {
-     "id": "CFS.6.S5.E5",
-     "type": "auto_positionnement",
-     "kicker": "Verdict du fil rouge",
-     "question": "Verdict du fil rouge. Ton geste anti-doute pour la suite, celui que tu choisis comme chantier, c'est :",
-     "options": [
-      "nommer la vague, à voix haute ou dans un carnet",
-      "le tri faits contre histoire avant toute réaction",
-      "demander la réassurance en clair au lieu de vérifier",
-      "nourrir le fond : 1 micro-moment offert par jour"
-     ],
-     "feedbacksParOption": [
-      "nommer la vague : le geste le plus court du niveau, et celui qui met le plus de distance. Beau choix de départ.",
-      "le tri : l'outil de l'analyste tourné dans le bon sens, ton roman ne gouvernera plus en secret.",
-      "la réassurance en clair : le barreau le plus tendre, celui qui remplace les preuves par des mots.",
-      "nourrir le fond : le chantier invisible, celui qui apaise les vagues avant qu'elles naissent."
-     ],
-     "stocke": true
-    }
-   ],
-   "memo": {
-    "id": "CFS.6.F5",
-    "texte": "apaise à la source : nomme, trie, écris généreux, puis demande la réassurance en clair au lieu de vérifier. Et nourris le fond : un climat qui vise le 5 pour 1, des micro-moments, des fous rires."
-   },
-   "action": {
-    "declencheur": "à ma prochaine vague de doute, cette semaine ou après.",
-    "action": "j'applique mon geste anti-doute choisi 1 fois, et je note en 1 phrase ce que ça a changé, à l'intensité, à la durée, ou à la suite.",
-    "variante": "si la vague concernait votre couple, partage ta phrase avec «p» une fois la vague redescendue, si tu en as envie.",
-    "varianteBis": "garde ta phrase précieusement, elle ouvre le niveau 7.",
-    "varianteBisLabel": "Variante solo",
-    "saisie": {
-     "id": "CFS.6.S5.PRED",
-     "etiquette": "Ton pari pour le niveau 7",
-     "placeholder": "Ce qu'a changé mon geste anti-doute appliqué 1 fois à la prochaine vague (intensité, durée ou suite), noté en 1 phrase : appliqué et noté, appliqué et repéré après coup, ou pas de vague cette semaine"
-    }
-   }
-  }
- ],
- "quiz": {
-  "seuil": 7,
-  "questions": [
-   {
-    "id": "CFS.6.Q1",
-    "type": "qcm",
-    "question": "La jalousie mesure :",
-    "options": [
-     "la quantité d'amour, dans un sens ou dans l'autre",
-     "la peur de perdre, au volume réglé par l'histoire de chacun",
-     "la réalité des faits"
-    ],
-    "bonneReponse": 1
-   },
-   {
-    "id": "CFS.6.Q2",
-    "type": "vrai_faux",
-    "affirmation": "L'alarme d'attachement est un détecteur de mensonges.",
-    "bonneReponse": false
-   },
-   {
-    "id": "CFS.6.Q3",
-    "type": "qcm",
-    "question": "Dans une vague de doute, l'émotion est calibrée sur :",
-    "options": [
-     "le fait déclencheur",
-     "l'histoire écrite autour du fait",
-     "la durée de la relation"
-    ],
-    "bonneReponse": 1
-   },
-   {
-    "id": "CFS.6.Q4",
-    "type": "qcm",
-    "question": "La générosité d'interprétation, c'est :",
-    "options": [
-     "croire tout, tout le temps, par principe",
-     "écrire l'hypothèse la plus généreuse compatible avec les faits, révisable si les faits changent",
-     "refuser de regarder les faits"
-    ],
-    "bonneReponse": 1
-   },
-   {
-    "id": "CFS.6.Q5",
-    "type": "qcm",
-    "question": "«p» te dit spontanément : quelqu'un d'avant notre histoire m'a écrit pour mon anniversaire. La réponse qui nourrit la sécurité, c'est :",
-    "options": [
-     "un interrogatoire complet : quand, pourquoi, montre-moi",
-     "merci de me l'avoir dit. Et si une vague me traverse, je te demanderai un peu de nous, en clair",
-     "un silence froid, pour marquer le coup"
-    ],
-    "bonneReponse": 1
-   },
-   {
-    "id": "CFS.6.Q6",
-    "type": "qcm",
-    "question": "La vérification :",
-    "options": [
-     "éteint le doute quand elle est bien faite",
-     "apaise brièvement et muscle le doute : le seuil d'alarme baisse",
-     "n'a aucun effet"
-    ],
-    "bonneReponse": 1
-   },
-   {
-    "id": "CFS.6.Q7",
-    "type": "qcm",
-    "question": "Qu'est-ce qui appartient à la ligne rouge du contrôle ?",
-    "options": [
-     "fouiller un téléphone, exiger des mots de passe, géolocaliser en continu, éloigner des proches",
-     "demander un câlin quand l'insécurité monte",
-     "s'intéresser à la journée de l'autre par une question ouverte",
-     "offrir de la réassurance sans qu'on la demande"
-    ],
-    "bonneReponse": 0
-   },
-   {
-    "id": "CFS.6.Q8",
-    "type": "qcm",
-    "question": "Recevoir la jalousie de «p», c'est :",
-    "options": [
-     "céder aux vérifications pour prouver ton amour",
-     "valider la peur, offrir de la réassurance généreuse, et tenir la ligne sur ce qui ne se cède pas",
-     "ridiculiser l'inquiétude pour la faire passer"
-    ],
-    "bonneReponse": 1
-   },
-   {
-    "id": "CFS.6.Q9",
-    "type": "qcm",
-    "question": "La question d'aiguillage du soutien, c'est :",
-    "options": [
-     "tu veux du réconfort, des idées, ou juste que je sois là ?",
-     "tu es certain de ce que tu avances ?",
-     "tu préfères qu'on en parle demain ?"
-    ],
-    "bonneReponse": 0
-   },
-   {
-    "id": "CFS.6.Q10",
-    "type": "vrai_faux",
-    "affirmation": "Un non chaleureux valide l'envie, dit l'impossible et donne le vrai périmètre.",
-    "bonneReponse": true
-   }
   ],
-  "messageValidation": "bravo, niveau 6 validé : te voilà ⟨passée|passé⟩ par la porte la plus délicate de la maîtrise, et avec quelle boîte à outils : l'alarme lue en messager, le tri des faits et des romans, la boucle des vérifications désamorcée, la ligne rouge tracée au feutre indélébile, et la réassurance qui se demande en clair. Ton geste anti-doute est choisi, ta prochaine vague a déjà un protocole. Au niveau 7, tu découvres la transparence juste : la différence entre un secret qui ronge et un jardin privé qui respire, et pourquoi la confiance n'a pas besoin de tout voir.",
-  "messageEchec": "pas encore 7 sur 10, et sur ce niveau-là, vraiment, aucune honte : la jalousie remue des couches anciennes, et les démêler prend parfois 2 passages. Relis la fiche de la session 2 pour le tri des faits et des histoires, et celle de la session 3 pour la boucle des vérifications, puis reviens quand tu te sens ⟨prête|prêt⟩. Ton alarme ne demande qu'à être comprise, et elle attendra le temps qu'il faut."
- },
- "sources": [
-  "John Gottman, What Makes Love Last : la confiance au quotidien et le climat des couples heureux, dont le repere d'environ 5 interactions positives pour 1 negative.",
-  "Sue Johnson, Hold Me Tight : la jalousie comme protestation d'attachement, la peur de perdre le lien sous la colere ou le controle de surface.",
-  "Robert Leahy, The Jealousy Cure : la jalousie comme emotion a ecouter sans lui obeir, et les strategies qui l'entretiennent, verifications et recherche compulsive de reassurance.",
-  "Phillip Shaver et Mario Mikulincer, les recherches sur l'attachement adulte : le volume de l'alarme regle par l'histoire d'attachement de chacun."
- ],
- "special": null
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "CFS.6.Q1",
+        "type": "qcm",
+        "question": "La jalousie mesure :",
+        "options": [
+          "la quantité d'amour, dans un sens ou dans l'autre",
+          "la peur de perdre, au volume réglé par l'histoire de chacun",
+          "la réalité des faits"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "CFS.6.Q2",
+        "type": "vrai_faux",
+        "affirmation": "L'alarme d'attachement est un détecteur de mensonges.",
+        "bonneReponse": false
+      },
+      {
+        "id": "CFS.6.Q3",
+        "type": "qcm",
+        "question": "Dans une vague de doute, l'émotion est calibrée sur :",
+        "options": [
+          "le fait déclencheur",
+          "l'histoire écrite autour du fait",
+          "la durée de la relation"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "CFS.6.Q4",
+        "type": "qcm",
+        "question": "La générosité d'interprétation, c'est :",
+        "options": [
+          "croire tout, tout le temps, par principe",
+          "écrire l'hypothèse la plus généreuse compatible avec les faits, révisable si les faits changent",
+          "refuser de regarder les faits"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "CFS.6.Q5",
+        "type": "qcm",
+        "question": "«p» te dit spontanément : quelqu'un d'avant notre histoire m'a écrit pour mon anniversaire. La réponse qui nourrit la sécurité, c'est :",
+        "options": [
+          "un interrogatoire complet : quand, pourquoi, montre-moi",
+          "merci de me l'avoir dit. Et si une vague me traverse, je te demanderai un peu de nous, en clair",
+          "un silence froid, pour marquer le coup"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "CFS.6.Q6",
+        "type": "qcm",
+        "question": "La vérification :",
+        "options": [
+          "éteint le doute quand elle est bien faite",
+          "apaise brièvement et muscle le doute : le seuil d'alarme baisse",
+          "n'a aucun effet"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "CFS.6.Q7",
+        "type": "qcm",
+        "question": "Qu'est-ce qui appartient à la ligne rouge du contrôle ?",
+        "options": [
+          "fouiller un téléphone, exiger des mots de passe, géolocaliser en continu, éloigner des proches",
+          "demander un câlin quand l'insécurité monte",
+          "s'intéresser à la journée de l'autre par une question ouverte",
+          "offrir de la réassurance sans qu'on la demande"
+        ],
+        "bonneReponse": 0
+      },
+      {
+        "id": "CFS.6.Q8",
+        "type": "qcm",
+        "question": "Recevoir la jalousie de «p», c'est :",
+        "options": [
+          "céder aux vérifications pour prouver ton amour",
+          "valider la peur, offrir de la réassurance généreuse, et tenir la ligne sur ce qui ne se cède pas",
+          "ridiculiser l'inquiétude pour la faire passer"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "CFS.6.Q9",
+        "type": "qcm",
+        "question": "La question d'aiguillage du soutien, c'est :",
+        "options": [
+          "tu veux du réconfort, des idées, ou juste que je sois là ?",
+          "tu es certain de ce que tu avances ?",
+          "tu préfères qu'on en parle demain ?"
+        ],
+        "bonneReponse": 0
+      },
+      {
+        "id": "CFS.6.Q10",
+        "type": "vrai_faux",
+        "affirmation": "Un non chaleureux valide l'envie, dit l'impossible et donne le vrai périmètre.",
+        "bonneReponse": true
+      }
+    ],
+    "messageValidation": "bravo, niveau 6 validé : te voilà ⟨passée|passé⟩ par la porte la plus délicate de la maîtrise, et avec quelle boîte à outils : l'alarme lue en messager, le tri des faits et des romans, la boucle des vérifications désamorcée, la ligne rouge tracée au feutre indélébile, et la réassurance qui se demande en clair. Ton geste anti-doute est choisi, ta prochaine vague a déjà un protocole. Au niveau 7, tu découvres la transparence juste : la différence entre un secret qui ronge et un jardin privé qui respire, et pourquoi la confiance n'a pas besoin de tout voir.",
+    "messageEchec": "pas encore 7 sur 10, et sur ce niveau-là, vraiment, aucune honte : la jalousie remue des couches anciennes, et les démêler prend parfois 2 passages. Relis la fiche de la session 2 pour le tri des faits et des histoires, et celle de la session 3 pour la boucle des vérifications, puis reviens quand tu te sens ⟨prête|prêt⟩. Ton alarme ne demande qu'à être comprise, et elle attendra le temps qu'il faut."
+  },
+  "sources": [
+    "John Gottman, What Makes Love Last : la confiance au quotidien et le climat des couples heureux, dont le repere d'environ 5 interactions positives pour 1 negative.",
+    "Sue Johnson, Hold Me Tight : la jalousie comme protestation d'attachement, la peur de perdre le lien sous la colere ou le controle de surface.",
+    "Robert Leahy, The Jealousy Cure : la jalousie comme emotion a ecouter sans lui obeir, et les strategies qui l'entretiennent, verifications et recherche compulsive de reassurance.",
+    "Phillip Shaver et Mario Mikulincer, les recherches sur l'attachement adulte : le volume de l'alarme regle par l'histoire d'attachement de chacun."
+  ],
+  "special": null
 }
