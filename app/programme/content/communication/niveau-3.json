@@ -1,4 +1,4 @@
-﻿{
+{
   "id": "COM.3",
   "dimension": "communication",
   "niveau": 3,
@@ -7,7 +7,7 @@
   "sessions": [
     {
       "numero": 1,
-      "titre": "le reproche, un besoin mal habillé",
+      "titre": "le reproche, un besoin qui se cache",
       "rappels": [
         {
           "id": "COM.3.S1.R1",
@@ -37,15 +37,15 @@
       ],
       "fiche": {
         "titre": "derrière chaque reproche, un besoin qui n'ose pas se montrer",
-        "resume": "Un reproche est presque toujours **l'expression maladroite d'un besoin insatisfait**. \"Tu ne fais aucun effort\" est la version blindée de \"j'ai besoin de sentir qu'on est une équipe\". Pourquoi le blindage ? Parce que **formuler un besoin est plus vulnérable que lancer un reproche** : le reproche attaque, le besoin se montre. Mais «p» répond à ta musique, et la musique d'un reproche est une attaque : défense, contre-attaque ou retrait, et **ton besoin repart bredouille**. Ce niveau apprend à déshabiller les reproches : pas à les taire, à les **traduire dans une langue que «p» peut entendre**.",
-        "contenu": "Marshall Rosenberg, le psychologue qui a créé la communication non violente, résume des années de médiation en une idée : **un reproche est presque toujours l'expression maladroite d'un besoin insatisfait**. \"Tu ne fais aucun effort\" est la version blindée de \"j'ai besoin de sentir qu'on est une équipe\".\n\nPourquoi on choisit le blindage ? Parce que c'est contre-intuitif mais vrai : **formuler un besoin est plus vulnérable que lancer un reproche**. Le reproche attaque, il te place en position de force. Le besoin se montre, il t'expose. Alors on attaque, et on croit que c'est ça, être fort.\n\nLe problème, tu le connais déjà depuis le niveau 1 : «p» ne répond pas à ton besoin, **«p» répond à ta musique**. Et la musique d'un reproche, c'est une attaque. Résultat garanti : défense, contre-attaque ou retrait, et ton besoin repart bredouille, encore plus affamé qu'avant. L'armure protège, mais elle empêche exactement ce qu'elle était censée obtenir.\n\nCe niveau apprend à déshabiller les reproches. Pas à les taire : à les **traduire dans une langue que «p» peut entendre**. Première étape aujourd'hui : repérer le besoin sous tes propres reproches.",
+        "resume": "Un reproche est presque toujours **l'expression maladroite d'un besoin insatisfait**. \"Tu ne fais aucun effort\" cache \"j'ai besoin de sentir qu'on est une équipe\". Pourquoi ? Parce que **dire un besoin expose plus que lancer un reproche**. Mais «p» répond à ta musique, et la musique d'un reproche est une attaque : ton besoin repart sans réponse. Ce niveau apprend à **traduire les reproches dans une langue que «p» peut entendre**.",
+        "contenu": "Le psychologue qui a créé la communication non violente a résumé des années de médiation en une idée : **un reproche est presque toujours l'expression maladroite d'un besoin insatisfait**. \"Tu ne fais aucun effort\" est la version dure de \"j'ai besoin de sentir qu'on est une équipe\".\n\nPourquoi on choisit la version dure ? Parce que, même si ça surprend, **formuler un besoin est plus vulnérable que lancer un reproche**. Le reproche attaque, il te place en position de force. Le besoin se montre, il t'expose. Alors on attaque, et on croit que c'est ça, être fort.\n\nLe problème, tu le connais depuis le niveau 1 : «p» ne répond pas à ton besoin, **«p» répond à ta musique**. Et la musique d'un reproche, c'est une attaque. Résultat garanti : défense, contre-attaque ou retrait, et ton besoin repart sans réponse, encore plus fort qu'avant. L'armure protège, mais elle empêche exactement ce qu'elle devait obtenir.\n\nCe niveau apprend à enlever l'armure des reproches. Pas à les taire : à les **traduire dans une langue que «p» peut entendre**. Première étape aujourd'hui : repérer le besoin sous tes propres reproches.",
         "source": "Source : Rosenberg, Les mots sont des fenêtres (ou bien ce sont des murs)."
       },
       "exercices": [
         {
           "id": "COM.3.S1.E1",
           "type": "qcm",
-          "question": "D'après Rosenberg, un reproche est le plus souvent :",
+          "question": "D'après la recherche, un reproche est le plus souvent :",
           "options": [
             "Un défaut de caractère",
             "L'expression maladroite d'un besoin insatisfait",
@@ -53,7 +53,7 @@
             "Un manque d'éducation"
           ],
           "bonneReponse": 1,
-          "feedback": "le reproche n'est pas le problème, c'est un messager mal habillé. La question à poser n'est jamais \"comment le faire taire\" mais \"qu'est-ce qu'il transporte\"."
+          "feedback": "le reproche n'est pas le problème, c'est un message mal formulé. La question à se poser n'est jamais \"comment le faire taire\" mais \"quel besoin il porte\"."
         },
         {
           "id": "COM.3.S1.E2",
@@ -72,14 +72,14 @@
             "nouveauté et temps à deux"
           ],
           "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
-          "feedback": "remarque le contraste : les reproches parlent de «p», les besoins parlent de toi. Devine lesquels des deux ont une chance d'être entendus."
+          "feedback": "remarque la différence : les reproches parlent de «p», les besoins parlent de toi. Devine lesquels ont une chance d'être entendus."
         },
         {
           "id": "COM.3.S1.E3",
           "type": "vrai_faux",
           "affirmation": "Formuler un besoin demande plus de courage que lancer un reproche.",
           "bonneReponse": true,
-          "feedback": "c'est exactement pour ça qu'on choisit si souvent le reproche. L'armure protège de la vulnérabilité, mais une armure ne se fait pas prendre dans les bras."
+          "feedback": "c'est exactement pour ça qu'on choisit si souvent le reproche. L'armure protège, mais on ne prend pas une armure dans les bras."
         },
         {
           "id": "COM.3.S1.E4",
@@ -93,12 +93,12 @@
             "Aucun, c'est juste de l'énervement"
           ],
           "bonneReponse": 1,
-          "feedback": "\"tu ne respectes rien\" parle du caractère de «p», et c'est un procès perdu d'avance. \"Ton temps compte pour moi ou pas ?\" parle de toi, et c'est une vraie question. L'énervement, lui, est réel : c'est le signal du besoin, pas son contraire."
+          "feedback": "\"tu ne respectes rien\" parle du caractère de «p», et c'est un procès perdu d'avance. \"Est-ce que mon temps compte pour toi ?\" parle de toi, et c'est une vraie question. L'énervement, lui, est réel : c'est le signal du besoin, pas son contraire."
         },
         {
           "id": "COM.3.S1.E5",
           "type": "auto_positionnement",
-          "question": "Ton reproche récurrent numéro 1 en ce moment, honnêtement, ressemble le plus à :",
+          "question": "Ton reproche qui revient le plus souvent en ce moment, honnêtement, ressemble le plus à :",
           "options": [
             "\"Tu n'en fais pas assez à la maison\"",
             "\"Tu ne me consacres pas assez de temps\"",
@@ -107,25 +107,25 @@
           ],
           "feedbacksParOption": [
             "dessous, il y a probablement un besoin d'équité et d'équipe. Garde ce reproche en tête : il va servir toute la semaine, et la session 5 se termine sur lui.",
-            "dessous, probablement un besoin de connexion et de priorité. Garde-le sous le coude : la session 5 se termine sur lui.",
+            "dessous, probablement un besoin de connexion et de priorité. Garde-le en tête : la session 5 se termine sur lui.",
             "dessous, probablement un besoin d'attention et de présence réelle. Note-le : c'est sur lui qu'on travaillera en session 5.",
             "dessous, probablement un besoin de transparence et de confiance. Retiens-le : la session 5 lui est réservée."
           ],
           "autre": {
             "label": "Un autre reproche, pas dans cette liste",
-            "feedback": "peu importe sa forme : garde-le précieusement en tête, c'est lui qui va servir toute la semaine, et la session 5 se termine sur lui."
+            "feedback": "peu importe sa forme : garde-le bien en tête, c'est lui qui va servir toute la semaine, et la session 5 se termine sur lui."
           },
           "stocke": true
         }
       ],
       "memo": {
         "id": "COM.3.F1",
-        "texte": "Derrière chaque reproche, un besoin qui n'ose pas se montrer. Le reproche attaque, le besoin se montre. On n'obtient presque jamais ce qu'on veut avec une armure."
+        "texte": "Derrière chaque reproche, un besoin qui n'ose pas se montrer. Le reproche attaque, le besoin se montre. On obtient rarement ce qu'on veut avec une armure."
       },
       "action": {
-        "declencheur": "la prochaine fois aujourd'hui qu'un reproche te montera aux lèvres, envers «p» ou n'importe qui.",
-        "action": "que tu le dises ou non, traduis-le intérieurement dans la foulée : \"de quoi j'avais besoin, là ?\" Une phrase, pas plus. Tu fabriques le réflexe de traduction.",
-        "variante": "partage à «p» la découverte du jour avec ton propre exemple (ton reproche récurrent et le besoin que tu as trouvé dessous), sans rien demander en retour. Se montrer d'abord, c'est le geste le plus désarmant qui existe."
+        "declencheur": "aujourd'hui, la prochaine fois qu'un reproche te viendra, envers «p» ou n'importe qui.",
+        "action": "que tu le dises ou non, traduis-le dans ta tête juste après : \"de quoi j'avais besoin, là ?\" Une phrase, pas plus. Tu construis le réflexe de traduction.",
+        "variante": "partage à «p» la découverte du jour avec ton propre exemple (ton reproche récurrent et le besoin que tu as trouvé dessous), sans rien demander en retour. Se montrer en premier, c'est le geste qui désarme le plus."
       }
     },
     {
@@ -135,7 +135,7 @@
         {
           "id": "COM.3.S2.R1",
           "type": "qcm",
-          "question": "D'après Rosenberg, un reproche est le plus souvent :",
+          "question": "D'après la recherche, un reproche est le plus souvent :",
           "options": [
             "L'expression maladroite d'un besoin insatisfait",
             "Une vérité qui dérange",
@@ -154,8 +154,8 @@
       ],
       "fiche": {
         "titre": "ce qu'une caméra aurait filmé",
-        "resume": "Première marche : séparer **l'observation** (ce qu'une caméra aurait filmé : \"tu as annulé nos deux derniers weekends\") de **l'évaluation** (la conclusion de ton cerveau : \"tu t'en fiches de nous\"). Une évaluation déclenche les réflexes de protection de «p» ; **une observation peut être entendue**, on ne conteste pas une caméra. Et méfie-toi du piège star : **\"toujours\" et \"jamais\"**. Il suffit d'un seul contre-exemple pour les démolir, et la conversation part en procès sur l'exception pendant que ton vrai sujet disparaît du dossier. **L'exactitude est plus puissante que l'exagération**.",
-        "contenu": "Première marche de la méthode Rosenberg : **séparer l'observation de l'évaluation**. L'observation, c'est **ce qu'une caméra aurait enregistré** : \"tu as annulé nos deux derniers weekends\". L'évaluation, c'est la conclusion que ton cerveau en tire : \"tu t'en fiches de nous\". Rosenberg aimait citer Krishnamurti : observer sans évaluer serait la forme la plus haute de l'intelligence humaine. C'est dire si c'est difficile : le cerveau évalue tout, tout le temps, automatiquement.\n\nPourquoi s'infliger cet effort ? Parce qu'une évaluation déclenche les réflexes de protection de «p» (tu les connais depuis le niveau 1), alors qu'**une observation peut être entendue**. On ne peut pas contester une caméra, on peut seulement en discuter.\n\nEt il y a le piège star : **\"toujours\" et \"jamais\"**. \"Tu ne m'écoutes jamais\" a un défaut mathématique : il suffit d'un seul contre-exemple pour le démolir. Alors «p» le cherche, le trouve (\"et mardi dernier ?\"), et la conversation part en procès sur l'exception pendant que ton vrai sujet, ton besoin, disparaît du dossier. La généralisation n'exagère pas ton problème : **elle le fait littéralement disparaître**.",
+        "resume": "Première marche : séparer **l'observation** (ce qu'une caméra aurait filmé : \"tu as annulé nos deux derniers weekends\") de **l'évaluation** (ta conclusion : \"tu t'en fiches de nous\"). Une évaluation déclenche les réflexes de protection de «p». **Une observation peut être entendue** : on ne conteste pas une caméra. Méfie-toi surtout de **\"toujours\" et \"jamais\"** : un seul contre-exemple suffit à les démolir, et ton vrai sujet disparaît. **L'exactitude est plus forte que l'exagération**.",
+        "contenu": "Première marche de la méthode : **séparer l'observation de l'évaluation**. L'observation, c'est **ce qu'une caméra aurait enregistré** : \"tu as annulé nos deux derniers weekends\". L'évaluation, c'est la conclusion que ton cerveau en tire : \"tu t'en fiches de nous\". Observer sans évaluer est l'un des exercices les plus difficiles qui soient : le cerveau évalue tout, tout le temps, automatiquement.\n\nPourquoi faire cet effort ? Parce qu'une évaluation déclenche les réflexes de protection de «p» (tu les connais depuis le niveau 1), alors qu'**une observation peut être entendue**. On ne peut pas contester une caméra, on peut seulement en discuter.\n\nEt il y a le grand piège : **\"toujours\" et \"jamais\"**. \"Tu ne m'écoutes jamais\" a un défaut simple : il suffit d'un seul contre-exemple pour le démolir. Alors «p» le cherche, le trouve (\"et mardi dernier ?\"), et la conversation devient un débat sur l'exception, pendant que ton vrai sujet, ton besoin, disparaît. La généralisation n'exagère pas ton problème : **elle le fait disparaître**.",
         "source": "Source : Rosenberg, Les mots sont des fenêtres (ou bien ce sont des murs)."
       },
       "exercices": [
@@ -172,7 +172,7 @@
             { "texte": "\"Tu as dit que tu appellerais et tu n'as pas appelé.\"", "categorie": 0 },
             { "texte": "\"Tu es égoïste.\"", "categorie": 1 }
           ],
-          "feedback": "le test est infaillible : une caméra aurait-elle pu l'enregistrer ? Une caméra filme 3 coups d'œil au téléphone. Elle ne filme pas \"égoïste\"."
+          "feedback": "le test ne rate jamais : une caméra aurait-elle pu l'enregistrer ? Une caméra filme 3 coups d'œil au téléphone. Elle ne filme pas \"égoïste\"."
         },
         {
           "id": "COM.3.S2.E2",
@@ -185,7 +185,7 @@
             "Elle est courte"
           ],
           "bonneReponse": 1,
-          "feedback": "le calme et le \"je\" aident, mais on peut dire \"tu es égoïste\" très calmement en commençant par \"je trouve que\". La caméra, elle, ne se laisse pas avoir."
+          "feedback": "le calme et le \"je\" aident, mais on peut dire \"tu es égoïste\" très calmement en commençant par \"je trouve que\". La caméra, elle, ne se trompe pas."
         },
         {
           "id": "COM.3.S2.E3",
@@ -198,7 +198,7 @@
             "Ils rallongent les phrases"
           ],
           "bonneReponse": 1,
-          "feedback": "c'est l'idée contre-intuitive du jour : en gonflant ton problème à \"toujours\", tu ne le renforces pas, tu offres à «p» un moyen imparable de le classer sans suite. L'exactitude est plus puissante que l'exagération."
+          "feedback": "c'est l'idée surprenante du jour : en gonflant ton problème à \"toujours\", tu ne le renforces pas, tu donnes à «p» un moyen facile de l'écarter. L'exactitude est plus forte que l'exagération."
         },
         {
           "id": "COM.3.S2.E4",
@@ -212,7 +212,7 @@
             "\"Laisse tomber, je ne prévois plus rien.\""
           ],
           "bonneReponse": 1,
-          "feedback": "b est une caméra : indiscutable, précise, et elle laisse toute la place à la suite (ton sentiment, ton besoin). a se fait démolir par un contre-exemple, c est un verdict, d est un retrait qui espère être deviné, et tu sais depuis le niveau 1 ce que valent les espoirs de devinette."
+          "feedback": "la deuxième est une caméra : précise, indiscutable, et elle laisse toute la place à la suite (ton sentiment, ton besoin). La première se fait démolir par un contre-exemple, la troisième est un verdict, la quatrième un retrait qui espère être deviné, et tu sais depuis le niveau 1 ce que vaut la devinette."
         },
         {
           "id": "COM.3.S2.E5",
@@ -225,21 +225,21 @@
           ],
           "droite": [
             "\"Cette semaine, c'est moi qui ai fait les courses, les repas et le linge.\"",
-            "\"Hier au dîner, ton téléphone était sur la table et tu l'as consulté plusieurs fois.\"",
+            "\"Hier au dîner, ton téléphone était sur la table et tu l'as regardé plusieurs fois.\"",
             "\"Ce soir, tu ne m'as pas demandé comment s'était passé mon entretien.\""
           ],
           "paires": [[0, 0], [1, 1], [2, 2]],
-          "feedback": "remarque l'effet étrange : la version caméra pique moins et pourtant dit plus. C'est toute la magie de l'exactitude : elle est inconfortable à entendre, mais impossible à balayer."
+          "feedback": "remarque l'effet : la version caméra pique moins et dit pourtant plus. C'est la force de l'exactitude : inconfortable à entendre, mais impossible à balayer."
         }
       ],
       "memo": {
         "id": "COM.3.F2",
-        "texte": "Une observation, c'est ce qu'une caméra aurait filmé. \"Toujours\" et \"jamais\" sont des aimants à contre-exemples : ils font disparaître le vrai sujet du dossier."
+        "texte": "Une observation, c'est ce qu'une caméra aurait filmé. \"Toujours\" et \"jamais\" attirent les contre-exemples : ils font disparaître le vrai sujet."
       },
       "action": {
-        "declencheur": "aujourd'hui, au moment où tu diras ou penseras une phrase contenant \"toujours\", \"jamais\" ou \"rien\".",
-        "action": "reformule-la en version caméra, avec des faits, des nombres ou des moments précis, au moins dans ta tête. \"Tu ne m'aides jamais\" devient \"cette semaine, j'ai géré les repas seul(e) 4 soirs sur 5\", et note ce que ça change déjà en toi.",
-        "variante": "propose à «p» le jeu de la caméra : pendant 24 heures, chacun attrape avec humour les \"toujours\" et les \"jamais\" de l'autre. Premier arrivé à 3 prises a gagné."
+        "declencheur": "aujourd'hui, au moment où tu diras ou penseras une phrase avec \"toujours\", \"jamais\" ou \"rien\".",
+        "action": "reformule-la en version caméra, avec des faits, des nombres ou des moments précis, au moins dans ta tête. \"Tu ne m'aides jamais\" devient \"cette semaine, j'ai géré les repas ⟨seule|seul⟩ 4 soirs sur 5\". Note ce que ça change déjà en toi.",
+        "variante": "propose à «p» le jeu de la caméra : pendant 24 heures, chacun attrape avec humour les \"toujours\" et les \"jamais\" de l'autre. Le premier à 3 a gagné."
       }
     },
     {
@@ -249,7 +249,7 @@
         {
           "id": "COM.3.S3.R1",
           "type": "qcm",
-          "question": "Le test infaillible d'une observation :",
+          "question": "Le test le plus sûr d'une observation :",
           "options": [
             "Elle est polie",
             "Une caméra aurait pu l'enregistrer",
@@ -263,13 +263,13 @@
           "type": "vrai_faux",
           "affirmation": "Dire \"tu ne m'écoutes jamais\" renforce mon message parce que ça montre l'ampleur du problème.",
           "bonneReponse": false,
-          "feedback": "la généralisation offre à «p» un contre-exemple facile, et le vrai sujet disparaît. L'exactitude est plus puissante que l'exagération."
+          "feedback": "la généralisation offre à «p» un contre-exemple facile, et le vrai sujet disparaît. L'exactitude est plus forte que l'exagération."
         }
       ],
       "fiche": {
-        "titre": "le message je, et ses contrefaçons",
-        "resume": "Le message je : **\"quand [observation], je me sens [sentiment], parce que j'ai besoin de [besoin]\"**. Deux contrefaçons circulent. Le **faux message je** : \"je trouve que tu es égoïste\" commence par je et reste un tu déguisé, le test du **\"que tu\"** ne pardonne pas. Et les **sentiments en costume** : \"ignoré\", \"trahi\", \"pas respecté\" décrivent ce que «p» t'aurait fait, pas ton état intérieur, ce sont des verdicts déguisés, défense assurée. **Un vrai sentiment (triste, inquiet, blessé, seul) n'accuse personne**. Dernier point libérateur : les actes de «p» **déclenchent** tes émotions, mais ton besoin en est **la cause**, personne ne \"te rend\" triste, et ça te rend le volant.",
-        "contenu": "Le message je, c'est parler depuis soi plutôt que sur l'autre. La structure de Rosenberg tient en une phrase : **quand [observation], je me sens [sentiment], parce que j'ai besoin de [besoin]**. Simple en apparence. Deux contrefaçons circulent pourtant partout.\n\nLa première : **le faux message je**. \"Je trouve que tu es égoïste\" commence par je et reste un tu déguisé. Le test : si après \"je me sens\" ou \"je trouve\" arrive un **\"que tu\"**, c'est un jugement en costume.\n\nLa seconde est plus sournoise, et presque personne ne la connaît : certains mots qui ressemblent à des sentiments sont en réalité des accusations. \"Je me sens ⟨ignorée|ignoré⟩\", \"⟨trahie|trahi⟩\", \"pas ⟨respectée|respecté⟩\" ne décrivent pas ton état intérieur : ils décrivent ce que «p» t'aurait fait. Ce sont **des verdicts déguisés en émotions**, et «p» le sent immédiatement : défense assurée. Les vrais sentiments (triste, ⟨inquiète|inquiet⟩, ⟨blessée|blessé⟩, ⟨seule|seul⟩, en colère) **n'accusent personne**.\n\nDernier point, le plus libérateur : d'après Rosenberg, les actes de «p» **déclenchent** tes émotions, mais c'est ton besoin qui en est **la cause**. Personne ne \"te rend\" triste. Ça ne veut pas dire que tout est de ta faute : ça veut dire que tu peux demander un changement d'acte sans faire de «p» le coupable de tout ton monde intérieur. C'est une position beaucoup plus forte.",
+        "titre": "le message je, et ses fausses versions",
+        "resume": "Le message je : **\"quand [observation], je me sens [sentiment], parce que j'ai besoin de [besoin]\"**. Attention au **faux message je** : \"je trouve que tu es égoïste\" commence par je, mais reste un tu déguisé. Attention aux **sentiments en costume** : \"ignoré\", \"trahi\", \"pas respecté\" décrivent ce que «p» t'aurait fait, pas ton état. **Un vrai sentiment n'accuse personne**. Les actes de «p» **déclenchent** tes émotions, ton besoin en est **la cause**.",
+        "contenu": "Le message je, c'est parler depuis soi plutôt que sur l'autre. La structure tient en une phrase : **quand [observation], je me sens [sentiment], parce que j'ai besoin de [besoin]**. Simple en apparence. Mais deux fausses versions circulent partout.\n\nLa première : **le faux message je**. \"Je trouve que tu es égoïste\" commence par je et reste un tu déguisé. Le test : si après \"je me sens\" ou \"je trouve\" arrive un **\"que tu\"**, c'est un jugement en costume.\n\nLa seconde est plus discrète, et presque personne ne la connaît : certains mots qui ressemblent à des sentiments sont en réalité des accusations. \"Je me sens ⟨ignorée|ignoré⟩\", \"⟨trahie|trahi⟩\", \"pas ⟨respectée|respecté⟩\" ne décrivent pas ton état intérieur : ils décrivent ce que «p» t'aurait fait. Ce sont **des verdicts déguisés en émotions**, et «p» le sent tout de suite : défense assurée. Les vrais sentiments (triste, ⟨inquiète|inquiet⟩, ⟨blessée|blessé⟩, ⟨seule|seul⟩, en colère) **n'accusent personne**.\n\nDernier point, le plus libérateur : les actes de «p» **déclenchent** tes émotions, mais c'est ton besoin qui en est **la cause**. Personne ne \"te rend\" triste. Ça ne veut pas dire que tout est de ta faute : ça veut dire que tu peux demander un changement d'acte sans faire de «p» le responsable de tout ce que tu ressens. C'est une position beaucoup plus forte.",
         "source": "Source : Rosenberg, Les mots sont des fenêtres (ou bien ce sont des murs)."
       },
       "exercices": [
@@ -284,7 +284,7 @@
             "\"J'ai besoin de plus de moments à deux.\""
           ],
           "bonneReponse": 1,
-          "feedback": "le \"je trouve que tu\" est un cheval de Troie : ça commence par je, ça livre un jugement. Le test du \"que tu\" ne pardonne pas."
+          "feedback": "le \"je trouve que tu\" est un piège : ça commence par je, ça livre un jugement. Le test du \"que tu\" ne pardonne pas."
         },
         {
           "id": "COM.3.S3.E2",
@@ -313,7 +313,7 @@
             { "texte": "⟨inquiète|inquiet⟩", "categorie": 0 },
             { "texte": "pas ⟨respectée|respecté⟩", "categorie": 1 }
           ],
-          "feedback": "l'astuce que presque personne ne connaît : les mots qui décrivent ce que l'autre t'aurait fait (\"ignoré, trahi\") sont des accusations en costume de sentiment, et ils déclenchent la défense aussi sûrement qu'un reproche. Un vrai sentiment n'accuse personne, donc personne n'a besoin de s'en défendre."
+          "feedback": "l'astuce que presque personne ne connaît : les mots qui décrivent ce que l'autre t'aurait fait (\"ignoré\", \"trahi\") sont des accusations en costume de sentiment, et ils déclenchent la défense comme un reproche. Un vrai sentiment n'accuse personne, donc personne n'a besoin de s'en défendre."
         },
         {
           "id": "COM.3.S3.E4",
@@ -327,12 +327,12 @@
             "\"C'est bon, j'ai l'habitude.\""
           ],
           "bonneReponse": 1,
-          "feedback": "a utilise un jugement déguisé plus un \"comme d'habitude\" (bonjour la généralisation), c est un verdict en 15 mots, d espère être deviné. b assemble observation, vrai sentiment et besoin : inconfortable à dire, impossible à combattre."
+          "feedback": "la première utilise un jugement déguisé plus un \"comme d'habitude\" (une généralisation), la troisième est un verdict en 15 mots, la quatrième espère être devinée. La deuxième assemble observation, vrai sentiment et besoin : inconfortable à dire, impossible à combattre."
         },
         {
           "id": "COM.3.S3.E5",
           "type": "qcm",
-          "question": "D'après Rosenberg, les actes de «p» sont :",
+          "question": "Selon la méthode, les actes de «p» sont :",
           "options": [
             "La cause directe de tes émotions",
             "Le déclencheur de tes émotions, dont ton besoin est la cause",
@@ -340,7 +340,7 @@
             "Toujours intentionnels"
           ],
           "bonneReponse": 1,
-          "feedback": "c'est la distinction qui te remet aux commandes. \"Tu me rends malheureux\" fait de «p» le maître de ton monde intérieur. \"Je me sens ⟨seule|seul⟩ parce que j'ai besoin de connexion\" te rend le volant, et rend le changement possible."
+          "feedback": "c'est la distinction qui te remet aux commandes. \"Tu me rends ⟨malheureuse|malheureux⟩\" fait de «p» le maître de ton monde intérieur. \"Je me sens ⟨seule|seul⟩ parce que j'ai besoin de connexion\" te redonne la main, et rend le changement possible."
         }
       ],
       "memo": {
@@ -372,14 +372,14 @@
         {
           "id": "COM.3.S4.R2",
           "type": "vrai_faux",
-          "affirmation": "D'après Rosenberg, les actes de «p» déclenchent mes émotions, mais mon besoin en est la cause.",
+          "affirmation": "Les actes de «p» déclenchent mes émotions, mais mon besoin en est la cause.",
           "bonneReponse": true
         }
       ],
       "fiche": {
         "titre": "la demande qui survit à un non",
-        "resume": "Une bonne demande a 3 critères : **concrète** (une action précise, pas une attitude), **positive** (dire quoi faire, pas quoi arrêter, le cerveau ne fabrique pas d'image d'une négation), et **réalisable** (maintenant ou bientôt). Et le critère invisible qui sépare demande et exigence : **ta réaction au non**. Si un non déclenche bouderie, punition ou reproche, c'était une exigence déguisée, et on ne dit jamais un vrai oui à une exigence, on cède, et ça se paie plus tard. D'où le paradoxe le plus rentable du niveau : **une demande qui accepte sincèrement le non obtient plus de oui**, parce qu'un oui libre est le seul qui tient.",
-        "contenu": "Quatrième marche : la demande. Rosenberg lui donne 3 critères. **Concrète** : une action précise, pas une attitude (\"fais des efforts\" n'est pas une action, \"prends le relais des repas cette semaine\" oui). **Positive** : dire quoi faire, pas quoi arrêter. C'est un détail de câblage cérébral que peu de gens connaissent : le cerveau ne fabrique pas d'image d'une négation. \"Arrête d'être distant\" ne donne aucune action à exécuter, \"viens t'asseoir 10 minutes avec moi\" oui. Et **réalisable** : maintenant ou bientôt, pas \"sois quelqu'un d'autre\".\n\nEt puis il y a le critère qui sépare une demande d'une exigence, et il ne se voit pas dans la phrase : il se voit dans **ta réaction au non**. Si un non déclenche bouderie, punition ou reproche, alors c'était une exigence déguisée, et «p» le savait probablement d'instinct avant même de répondre. Or on ne dit jamais un vrai oui à une exigence : on cède, ce qui n'est pas pareil, et ça se paie plus tard.\n\nD'où le paradoxe le plus rentable de tout ce niveau : **une demande qui accepte sincèrement le non obtient plus de oui**. Parce qu'un oui qui avait le droit d'être un non est un oui libre, et les oui libres sont les seuls qui tiennent.",
+        "resume": "Une bonne demande a 3 critères : **concrète**, **positive** (dire quoi faire, pas quoi arrêter) et **réalisable**. Et le critère invisible qui sépare demande et exigence : **ta réaction au non**. Si un non déclenche bouderie, punition ou reproche, c'était une exigence déguisée. Et on ne dit jamais un vrai oui à une exigence : on cède. D'où le paradoxe : **une demande qui accepte le non obtient plus de oui**.",
+        "contenu": "Quatrième marche : la demande. Une bonne demande a 3 critères. **Concrète** : une action précise, pas une attitude (\"fais des efforts\" n'est pas une action, \"prends le relais des repas cette semaine\" oui). **Positive** : dire quoi faire, pas quoi arrêter. Un détail que peu de gens connaissent : le cerveau ne fabrique pas d'image d'une négation. \"Arrête d'être distant\" ne donne aucune action à faire, \"viens t'asseoir 10 minutes avec moi\" oui. Et **réalisable** : maintenant ou bientôt, pas \"sois quelqu'un d'autre\".\n\nEt puis il y a le critère qui sépare une demande d'une exigence, et il ne se voit pas dans la phrase : il se voit dans **ta réaction au non**. Si un non déclenche bouderie, punition ou reproche, alors c'était une exigence déguisée, et «p» le sentait probablement avant même de répondre. Or on ne dit jamais un vrai oui à une exigence : on cède, ce qui n'est pas pareil, et ça se paie plus tard.\n\nD'où le paradoxe le plus utile de tout ce niveau : **une demande qui accepte sincèrement le non obtient plus de oui**. Parce qu'un oui qui avait le droit d'être un non est un oui libre, et les oui libres sont les seuls qui tiennent.",
         "source": "Source : Rosenberg, Les mots sont des fenêtres (ou bien ce sont des murs)."
       },
       "exercices": [
@@ -404,7 +404,7 @@
           "question": "Pourquoi formuler ce que tu veux plutôt que ce que tu ne veux plus ?",
           "options": [
             "C'est plus poli",
-            "Le cerveau ne fabrique pas d'image d'une négation : \"arrête de...\" ne donne aucune action à exécuter",
+            "Le cerveau ne fabrique pas d'image d'une négation : \"arrête de...\" ne donne aucune action à faire",
             "Les phrases négatives sont plus longues",
             "Ça évite les disputes à coup sûr"
           ],
@@ -423,14 +423,14 @@
             "Tu n'en reparles plus jamais"
           ],
           "bonneReponse": 1,
-          "feedback": "le non portait sur vendredi, pas sur toi. Une demande vivante encaisse le non et cherche un autre chemin vers le même besoin. a et c transforment rétroactivement ta demande en exigence, et «p» s'en souviendra à la prochaine."
+          "feedback": "le non portait sur vendredi, pas sur toi. Une demande vivante accepte le non et cherche un autre chemin vers le même besoin. La première et la troisième transforment après coup ta demande en exigence, et «p» s'en souviendra la prochaine fois."
         },
         {
           "id": "COM.3.S4.E4",
           "type": "vrai_faux",
           "affirmation": "Si «p» dit non à ma demande, c'est que mon besoin ne compte pas pour «p».",
           "bonneReponse": false,
-          "feedback": "un non refuse une action précise, pas ton besoin. C'est même une information précieuse : ce chemin-là ne marche pas, cherchons-en un autre. Besoin et stratégie sont deux choses différentes, et c'est une distinction qui sauve des couples."
+          "feedback": "un non refuse une action précise, pas ton besoin. C'est même une information utile : ce chemin-là ne marche pas, cherchons-en un autre. Besoin et stratégie sont deux choses différentes, et cette distinction sauve des couples."
         },
         {
           "id": "COM.3.S4.E5",
@@ -443,7 +443,7 @@
             "L'heure à laquelle elle est formulée"
           ],
           "bonneReponse": 2,
-          "feedback": "la phrase peut être parfaite, c'est l'après-non qui dit la vérité. Et souviens-toi du paradoxe : les demandes qui acceptent le non récoltent plus de oui, parce qu'elles sont les seules auxquelles on peut répondre librement."
+          "feedback": "la phrase peut être parfaite, c'est ce qui suit le non qui dit la vérité. Et souviens-toi du paradoxe : les demandes qui acceptent le non récoltent plus de oui, parce qu'on peut y répondre librement."
         }
       ],
       "memo": {
@@ -451,7 +451,7 @@
         "texte": "Une demande est concrète, positive et réalisable. Et surtout : elle survit à un non. Ce qui se passe après le non révèle si c'était une demande ou une exigence."
       },
       "action": {
-        "declencheur": "aujourd'hui, un moment où tu veux réellement quelque chose de «p», même de petit.",
+        "declencheur": "aujourd'hui, un moment où tu veux vraiment quelque chose de «p», même quelque chose de petit.",
         "action": "formule une demande concrète et positive (\"est-ce que tu peux... ?\"). Si la réponse est oui, savoure. Si c'est non, accueille-le sans commentaire et propose un autre chemin vers le même besoin.",
         "variante": "pose à «p» la question inverse : \"il y a une chose concrète que je pourrais faire cette semaine et qui te ferait vraiment du bien ?\" Écoute la réponse avec la boucle du niveau 2, et décide librement."
       }
@@ -475,14 +475,14 @@
         {
           "id": "COM.3.S5.R2",
           "type": "vrai_faux",
-          "affirmation": "Une demande qui accepte sincèrement le non obtient paradoxalement plus de oui.",
+          "affirmation": "Une demande qui accepte sincèrement le non obtient, paradoxalement, plus de oui.",
           "bonneReponse": true
         }
       ],
       "fiche": {
-        "titre": "l'assemblage, et l'esprit avant la lettre",
-        "resume": "Tu as les 4 marches : **observation caméra, sentiment vrai, besoin, demande**. Deux ajouts de terrain. Un : **annonce ton intention** avant de commencer (\"je veux t'en parler, pas pour t'accuser, pour qu'on trouve une solution ensemble\"), ton intention est invisible, sans annonce «p» entend le début d'une attaque. Deux : **choisis le moment**, pas de public, pas de chrono, pas entre deux portes. Et une mise en garde honnête : la méthode n'est pas une technique pour faire plier «p». **C'est une porte pour être ⟨vue|vu⟩, pas une télécommande** : la réponse de «p» reste libre, et c'est précisément ce qui donne sa valeur au oui.",
-        "contenu": "Tu as les 4 marches : observation caméra, sentiment vrai, besoin, demande. Aujourd'hui, on les assemble sur un sujet réel, avec 2 ajouts de terrain que la formule seule ne donne pas.\n\nPremier ajout : **annonce ton intention avant de commencer**. \"Je veux te parler d'un truc, pas pour t'accuser, pour qu'on trouve une solution ensemble.\" Pourquoi ? Tu le sais depuis le niveau 1 : ton intention est invisible (illusion de transparence). Sans annonce, «p» entend le début d'une attaque et s'équipe en conséquence. **L'annonce désarme avant le premier mot**.\n\nDeuxième ajout : **le moment**. Pas de public, pas de chrono, pas entre deux portes. Un sujet difficile mérite 10 minutes tranquilles, sinon il en prendra 3 fois plus en version dispute.\n\nEt une mise en garde honnête : la CNV n'est pas une technique pour obtenir gain de cause en douceur. Si tu récites la formule comme un levier pour faire plier «p», ta musique te trahira (niveau 1, toujours lui). L'esprit compte plus que le mot à mot : **c'est une manière de se montrer, pas une télécommande**. La réponse de «p» reste libre, et c'est précisément ce qui donne sa valeur au oui.\n\nProchain niveau : les 4 cavaliers de Gottman, les 4 comportements qui abîment les couples à petit feu, et leurs antidotes. Tu pars avec une longueur d'avance : le message je que tu viens d'apprendre est l'antidote officiel du premier cavalier.",
+        "titre": "l'assemblage, et l'esprit plus que la formule",
+        "resume": "Tu as les 4 marches : **observation caméra, sentiment vrai, besoin, demande**. Deux ajouts. Un : **annonce ton intention** avant de commencer, sinon «p» entend le début d'une attaque. Deux : **choisis le moment**, au calme, sans public. Et une mise en garde : la méthode ne sert pas à faire plier «p». **C'est une porte pour être ⟨vue|vu⟩, pas une télécommande** : la réponse de «p» reste libre.",
+        "contenu": "Tu as les 4 marches : observation caméra, sentiment vrai, besoin, demande. Aujourd'hui, on les assemble sur un sujet réel, avec 2 ajouts que la formule seule ne donne pas.\n\nPremier ajout : **annonce ton intention avant de commencer**. \"Je veux te parler de quelque chose, pas pour t'accuser, pour qu'on trouve une solution ensemble.\" Pourquoi ? Tu le sais depuis le niveau 1 : ton intention est invisible (illusion de transparence). Sans annonce, «p» entend le début d'une attaque et se prépare à se défendre. **L'annonce désarme avant le premier mot**.\n\nDeuxième ajout : **le moment**. Pas de public, pas de chrono, pas entre deux portes. Un sujet difficile mérite 10 minutes tranquilles, sinon il en prendra 3 fois plus en version dispute.\n\nEt une mise en garde honnête : la méthode n'est pas une technique pour obtenir ce qu'on veut en douceur. Si tu récites la formule pour faire plier «p», ta musique te trahira (niveau 1, toujours lui). L'esprit compte plus que le mot à mot : **c'est une manière de se montrer, pas une télécommande**. La réponse de «p» reste libre, et c'est justement ce qui donne sa valeur au oui.\n\nProchain niveau : les 4 cavaliers, les 4 comportements qui abîment les couples à petit feu, et leurs antidotes. Tu pars avec une longueur d'avance : le message je que tu viens d'apprendre est l'antidote officiel du premier cavalier.",
         "source": "Sources : Rosenberg, avec l'illusion de transparence (Gilovich et Savitsky) en appui."
       },
       "exercices": [
@@ -492,7 +492,7 @@
           "consigne": "Remets les 4 marches dans l'ordre.",
           "items": ["sentiment", "demande", "observation", "besoin"],
           "ordreCorrect": [2, 0, 3, 1],
-          "feedback": "la logique de l'ordre : d'abord l'incontestable (la caméra), puis toi (sentiment, besoin), puis l'avenir (la demande). Inverser, c'est commencer par le discutable, et tout devient discutable."
+          "feedback": "la logique de l'ordre : d'abord ce qui ne se conteste pas (la caméra), puis toi (sentiment, besoin), puis la suite (la demande). Si tu inverses, tu commences par le discutable, et tout devient discutable."
         },
         {
           "id": "COM.3.S5.E2",
@@ -501,7 +501,7 @@
           "question": "Choisis la meilleure séquence.",
           "options": [
             "\"J'en ai marre, tu ne fais rien ici, c'est toujours pour moi.\"",
-            "\"Je veux te parler de l'organisation, pas pour faire un procès, pour qu'on trouve un truc qui marche. Cette semaine, j'ai géré les courses, les repas et le linge. Je me sens ⟨épuisée|épuisé⟩ et un peu ⟨seule|seul⟩ là-dedans, parce que j'ai besoin qu'on soit une équipe. Est-ce que tu peux prendre les repas du soir cette semaine ?\"",
+            "\"Je veux te parler de l'organisation, pas pour faire un procès, pour qu'on trouve quelque chose qui marche. Cette semaine, j'ai géré les courses, les repas et le linge. Je me sens ⟨épuisée|épuisé⟩ et un peu ⟨seule|seul⟩ là-dedans, parce que j'ai besoin qu'on soit une équipe. Est-ce que tu peux prendre les repas du soir cette semaine ?\"",
             "\"Il faut qu'on parle.\" puis tu attends que «p» devine de quoi",
             "Tu ranges bruyamment en soupirant, plusieurs soirs de suite"
           ],
@@ -519,14 +519,14 @@
             "Parce que c'est la tradition"
           ],
           "bonneReponse": 1,
-          "feedback": "c'est l'illusion de transparence appliquée en préventif. Tu sais que tu viens en paix, «p» ne le sait pas. Deux secondes d'annonce épargnent dix minutes de défense."
+          "feedback": "c'est l'illusion de transparence, prise à l'avance. Tu sais que tu viens en paix, «p» ne le sait pas. Deux secondes d'annonce évitent dix minutes de défense."
         },
         {
           "id": "COM.3.S5.E4",
           "type": "vrai_faux",
           "affirmation": "Bien utilisée, la méthode garantit que «p» dira oui.",
           "bonneReponse": false,
-          "feedback": "elle maximise tes chances d'être ⟨entendue|entendu⟩, elle ne contrôle pas la réponse. C'est une porte, pas une télécommande. Et un oui qui n'était pas obligatoire vaut dix oui arrachés."
+          "feedback": "elle augmente tes chances d'être ⟨entendue|entendu⟩, elle ne contrôle pas la réponse. C'est une porte, pas une télécommande. Et un oui qui n'était pas obligé vaut dix oui arrachés."
         },
         {
           "id": "COM.3.S5.E5",
@@ -547,7 +547,7 @@
             "\"ai-je annoncé mon intention ?\""
           ],
           "paires": [[0, 0], [1, 1], [2, 2], [3, 3], [4, 4]],
-          "feedback": "5 questions réflexes de plus dans ta boîte. Avec celles des niveaux 1 et 2, tu sais maintenant te voir, écouter et parler. La phase Comprendre est complète."
+          "feedback": "5 questions réflexes de plus dans ta boîte à outils. Avec celles des niveaux 1 et 2, tu sais maintenant te voir, écouter et parler. La phase Comprendre est complète."
         }
       ],
       "memo": {
@@ -555,8 +555,8 @@
         "texte": "Annonce ton intention, puis : caméra, sentiment vrai, besoin, demande. La méthode n'est pas une télécommande pour obtenir un oui, c'est une porte pour être ⟨vue|vu⟩."
       },
       "action": {
-        "declencheur": "le sujet qui traîne depuis des semaines, celui de ton reproche récurrent identifié en session 1.",
-        "action": "aujourd'hui ou demain, dans un moment calme et sans public, déroule l'assemblage complet dessus, une seule fois : intention, caméra, sentiment, besoin, demande. Puis laisse vivre la réponse, quelle qu'elle soit.",
+        "declencheur": "le sujet qui traîne depuis des semaines, celui de ton reproche récurrent repéré en session 1.",
+        "action": "aujourd'hui ou demain, dans un moment calme et sans public, déroule l'assemblage complet dessus, une seule fois : intention, caméra, sentiment, besoin, demande. Puis accueille la réponse, quelle qu'elle soit.",
         "variante": "un peu plus tard, demande simplement à «p» : \"c'était comment, de recevoir ça formulé comme ça ?\" et écoute avec la boucle du niveau 2."
       }
     }
@@ -567,7 +567,7 @@
       {
         "id": "COM.3.Q1",
         "type": "qcm",
-        "question": "D'après Rosenberg, un reproche est le plus souvent :",
+        "question": "D'après la recherche, un reproche est le plus souvent :",
         "options": [
           "Un trait de caractère",
           "L'expression maladroite d'un besoin insatisfait",
@@ -665,7 +665,7 @@
         "type": "qcm",
         "question": "L'illusion de transparence, c'est :",
         "options": [
-          "Croire que nos états internes sont plus visibles qu'ils ne le sont",
+          "Croire que ce qu'on ressent est plus visible qu'il ne l'est",
           "Tout dire sans filtre",
           "Deviner les pensées de «p»",
           "Être honnête en permanence"
@@ -685,7 +685,7 @@
         "bonneReponse": 1
       }
     ],
-    "messageValidation": "Niveau 3 validé, et avec lui toute la phase Comprendre : tu sais te voir, écouter, et dire sans accuser. Au niveau 4, on rencontre les 4 cavaliers de Gottman, les 4 comportements qui abîment les couples à petit feu. Bonne nouvelle : tu connais déjà l'antidote du premier.",
+    "messageValidation": "Niveau 3 validé, et avec lui toute la phase Comprendre : tu sais te voir, écouter, et dire sans accuser. Au niveau 4, on rencontre les 4 cavaliers, les 4 comportements qui abîment les couples à petit feu. Bonne nouvelle : tu connais déjà l'antidote du premier.",
     "messageEchec": "Pas encore, et c'est normal : ce niveau introduit une méthode complète en 4 marches. Tes 5 fiches mémo la résument entièrement. Relis-les tranquillement, et retente quand tu veux."
   },
   "special": null

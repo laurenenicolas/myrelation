@@ -9,6 +9,7 @@ Demande de Laurène (14 sept. 2026) : rendre les 420 sessions plus naturelles, e
 - **`resume` de fiche** : 3 à 5 phrases, **70 mots maximum**, les 2 à 5 mots ou expressions clés en gras, rien d'autre. Il doit se suffire à lui-même. Le `contenu` (version longue, derrière « En savoir plus ») garde tout le fond, lissé, avec son gras.
 - **Noms de chercheurs** : aucun dans les champs visibles (fiche, exercices, feedbacks, mémos, quiz, messages). Remplacer par « la recherche montre », « des chercheurs ont observé ». Les champs `source` et `sources` restent tels quels (jamais affichés).
 - **Feedbacks** : 1 à 2 phrases, directs, sans réexpliquer toute la fiche.
+- **Aucun tiret long « — »** nulle part (consigne du 14 sept. 2026, valable pour tout le site) : une virgule à la place, ou deux phrases.
 - **Options de réponse** : reformulables, mais l'ordre ne change jamais (les index de bonne réponse en dépendent) et le sens doit rester identique.
 
 ## Ce qui ne change JAMAIS
