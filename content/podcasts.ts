@@ -5,15 +5,17 @@
  * jouées via le lecteur officiel de leur plateforme (Spotify / Apple Podcasts),
  * fourni par elle pour être intégré, et chargé uniquement au clic. Les
  * émissions sans `embed` (Radio France, ARTE Radio, Canal-U : pas de lecteur
- * intégrable pour un site tiers) sont présentées en liens, à la fin de la page.
+ * intégrable pour un site tiers) ont une fiche identique, avec des liens
+ * seulement, au même endroit que les autres.
  *
- * Page organisée par dimension du test : la fiche complète d'une émission
- * apparaît sous sa dimension `primary` ; elle est rappelée en une ligne sous
- * chaque autre dimension de `dimensions`. Objectif : au moins 3 émissions par
- * dimension (contrôlé par le script avant mise en ligne).
+ * Page organisée par dimension du test, avec ou sans lecteur mélangés : la
+ * fiche complète d'une émission apparaît sous sa dimension `primary` ; elle
+ * est rappelée en une ligne sous chaque autre dimension de `dimensions`.
+ * Objectif : au moins 3 émissions par dimension (contrôlé par le script avant
+ * mise en ligne).
  *
  * Si un créateur demande le retrait de son lecteur : retirer `embed`, la fiche
- * passe automatiquement dans les liens de fin de page.
+ * garde sa place et passe en liens.
  */
 
 export type PodcastLink = { label: string; href: string };

@@ -104,9 +104,6 @@ function PodcastCard({ p }: { p: Podcast }) {
 }
 
 export default function PodcastsPage() {
-  const withPlayer = podcasts.filter((p) => p.embed);
-  const linksOnly = podcasts.filter((p) => !p.embed);
-
   return (
     <div className="site-page">
       <SiteHeader />
@@ -128,25 +125,38 @@ export default function PodcastsPage() {
             écouter chez eux.
           </p>
           <p>
-            Le lecteur de chaque émission ne se charge que si vous cliquez dessus. Les émissions dont les droits ne permettent pas d’intégrer un lecteur sont
-            regroupées <a href="#liens">en fin de page</a>, avec un lien direct.
+            Le lecteur de chaque émission ne se charge que si vous cliquez dessus. Quand une émission n’a pas de lecteur intégrable (France Culture, ARTE Radio,
+            Canal-U), sa fiche renvoie directement vers sa plateforme.
           </p>
         </article>
 
         <nav aria-label="Sommaire" className="podcast-toc">
-          {dimensionPages.map((d) => (
-            <a key={d.slug} href={`#dim-${d.slug}`} className="podcast-toc-link">
-              {d.shortName}
-            </a>
-          ))}
+          {dimensionPages.map((d) => {
+            const m = getDimensionMeta(d.key);
+            return (
+              <a
+                key={d.slug}
+                href={`#dim-${d.slug}`}
+                className="podcast-toc-link"
+                style={{ background: m?.tint ?? '#fff', color: m?.deep ?? '#2A2A2A', borderColor: m?.color ?? 'rgba(42,42,42,0.12)' }}
+              >
+                <span className="podcast-dim-dot" style={{ background: m?.deep ?? '#E63E5C' }} aria-hidden="true" />
+                {d.shortName}
+              </a>
+            );
+          })}
         </nav>
 
         {dimensionPages.map((d) => {
-          const full = withPlayer.filter((p) => p.primary === d.slug);
-          const refs = podcasts.filter((p) => p.dimensions.includes(d.slug) && !(p.primary === d.slug && p.embed));
+          const m = getDimensionMeta(d.key);
+          const full = podcasts.filter((p) => p.primary === d.slug);
+          const refs = podcasts.filter((p) => p.dimensions.includes(d.slug) && p.primary !== d.slug);
           return (
             <section key={d.slug} className="podcast-group" id={`dim-${d.slug}`} aria-labelledby={`titre-${d.slug}`}>
-              <h2 id={`titre-${d.slug}`}>{d.name}</h2>
+              <h2 id={`titre-${d.slug}`} className="podcast-group-title">
+                <span className="podcast-dim-dot" style={{ background: m?.deep ?? '#E63E5C' }} aria-hidden="true" />
+                {d.name}
+              </h2>
               <p className="podcast-group-intro">{dimensionIntros[d.slug]}</p>
               <div className="podcast-grid">
                 {full.map((p) => (
@@ -160,7 +170,6 @@ export default function PodcastsPage() {
                     <span key={p.slug}>
                       {i > 0 ? ' · ' : ''}
                       <a href={`#${p.slug}`}>{p.name}</a>
-                      {p.embed ? '' : ' (lien)'}
                     </span>
                   ))}
                 </p>
@@ -168,20 +177,6 @@ export default function PodcastsPage() {
             </section>
           );
         })}
-
-        {linksOnly.length > 0 ? (
-          <section className="podcast-group" id="liens" aria-labelledby="titre-liens">
-            <h2 id="titre-liens">À écouter sur leurs plateformes</h2>
-            <p className="podcast-group-intro">
-              Excellentes émissions dont les droits ne permettent pas d’intégrer le lecteur ici : on vous y envoie directement.
-            </p>
-            <div className="podcast-grid">
-              {linksOnly.map((p) => (
-                <PodcastCard key={p.slug} p={p} />
-              ))}
-            </div>
-          </section>
-        ) : null}
 
         <p className="podcast-note">
           Ces émissions appartiennent à leurs auteurs et à leurs producteurs. MyLoveLab n’héberge aucun fichier audio : les lecteurs sont ceux
