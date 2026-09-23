@@ -1,16 +1,17 @@
 /**
  * Sélection de podcasts recommandés sur /podcasts.
  *
- * Règle juridique (vérifiée le 23 sept. 2026) : on n'héberge aucun fichier
- * audio. Les émissions avec `embed` sont jouées via le lecteur officiel de
- * la plateforme (Spotify / Apple Podcasts), chargé uniquement au clic. Les
- * productions Radio France (CGU : pas d'intégration sans accord écrit) et
- * ARTE Radio (Creative Commons non commerciale) sont en lien seulement.
- * Si un créateur refuse l'intégration : retirer son `embed`, la fiche
- * bascule automatiquement en liens.
+ * Règle (vérifiée le 23 sept. 2026) : on n'héberge aucun fichier audio.
+ * Chaque émission est jouée via le lecteur officiel de sa plateforme
+ * (Spotify / Apple Podcasts), fourni par elle pour être intégré, et chargé
+ * uniquement au clic. Choix éditorial de Laurène : ne garder que les
+ * émissions qui ont un lecteur intégrable (les productions Radio France et
+ * ARTE Radio, qui n'en proposent pas pour un site tiers, ne figurent pas).
+ * Si un créateur demande le retrait de son lecteur : retirer son `embed`,
+ * la fiche bascule automatiquement en liens.
  */
 
-export type PodcastGroupKey = 'quotidien' | 'attachement' | 'intimite' | 'confiance' | 'regards' | 'liens';
+export type PodcastGroupKey = 'quotidien' | 'attachement' | 'intimite' | 'confiance' | 'regards';
 
 export type PodcastLink = { label: string; href: string };
 
@@ -58,11 +59,6 @@ export const podcastGroups: { key: PodcastGroupKey; title: string; intro: string
     key: 'regards',
     title: 'Regards de fond et témoignages',
     intro: 'Pour prendre du recul sur ce qu’on appelle « aimer », et entendre d’autres façons de vivre à deux.',
-  },
-  {
-    key: 'liens',
-    title: 'À écouter sur leurs plateformes',
-    intro: 'Excellentes émissions dont les droits ne permettent pas d’intégrer le lecteur ici : on vous y envoie directement.',
   },
 ];
 
@@ -194,58 +190,6 @@ export const podcasts: Podcast[] = [
       { label: 'Apple Podcasts', href: 'https://podcasts.apple.com/fr/podcast/amours/id1615548301' },
       { label: 'Acast', href: 'https://shows.acast.com/amours' },
       { label: 'Site de Léa Bordier', href: 'https://www.leabordier.com/podcast' },
-    ],
-  },
-  {
-    slug: 'la-clinique-de-lamour',
-    name: 'La Clinique de l’amour',
-    host: 'Delphine Saltel',
-    who: 'France Culture, « Les Pieds sur terre »',
-    description:
-      'Dans un hôpital public, une psychiatre et une psychologue reçoivent **des couples au bord de la séparation** : charge mentale, argent, désir. Cinq épisodes sans filtre, d’une justesse rare.',
-    dimensions: ['conflits', 'intimite'],
-    group: 'liens',
-    links: [
-      { label: 'Écouter sur Deezer', href: 'https://www.deezer.com/fr/show/1820472' },
-    ],
-  },
-  {
-    slug: 'la-separation',
-    name: 'La Séparation',
-    host: 'Sophie Simonot',
-    who: 'France Culture, « Les Pieds sur terre »',
-    description:
-      'Le couple mythique d’une bande d’amis, suivi **du mariage à la séparation, vingt ans plus tard**, entre amour et rancune. Sept épisodes.',
-    dimensions: ['confiance', 'projet-commun'],
-    group: 'liens',
-    links: [
-      { label: 'Écouter sur Apple Podcasts', href: 'https://podcasts.apple.com/fr/podcast/la-s%C3%A9paration/id1532103821' },
-    ],
-  },
-  {
-    slug: 'trouble-dans-le-couple',
-    name: 'Trouble dans le couple',
-    host: 'Charlotte Bienaimé',
-    who: 'ARTE Radio, « Un podcast à soi »',
-    description:
-      'Pourquoi, quand on parle d’amour, pense-t-on tout de suite « couple » ? Un épisode qui **interroge le couple comme une construction**, à travers les récits d’Éléonore et d’Anna. Sous licence Creative Commons non commerciale : on vous y envoie.',
-    dimensions: ['projet-commun'],
-    group: 'liens',
-    links: [
-      { label: 'Écouter sur ARTE Radio', href: 'https://www.arteradio.com/son/trouble_dans_le_couple' },
-    ],
-  },
-  {
-    slug: 'le-couple-kaufmann',
-    name: 'Le couple (conférence)',
-    host: 'Jean-Claude Kaufmann',
-    who: 'sociologue au CNRS, Université de tous les savoirs, 2005',
-    description:
-      'Une heure et demie de sociologie accessible sur **ce que l’individualisme a changé dans le couple** : du mariage-institution au couple qu’on choisit. En vidéo, un peu datée, toujours éclairante.',
-    dimensions: ['projet-commun'],
-    group: 'liens',
-    links: [
-      { label: 'Voir sur Canal-U', href: 'https://www.canal-u.tv/chaines/utls/la-famille-aujourd-hui/le-couple' },
     ],
   },
 ];

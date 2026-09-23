@@ -2,6 +2,8 @@
 
 Page : `/podcasts` (données dans `content/podcasts.ts`).
 
+> **Décision du 23 sept. 2026** : la page ne garde que les émissions avec un lecteur officiel intégrable (8 fiches). Les mails ci-dessous sont **optionnels** : intégrer un lecteur fourni par Spotify ou Apple ne demande aucune autorisation. Ils restent utiles si un jour on veut des liens retour ou lever la petite zone grise des conditions Spotify (« pas d'usage commercial », publicité tolérée).
+
 ## Ce qu'on fait, et pourquoi c'est propre
 
 - **On n'héberge aucun fichier audio.** Chaque émission est jouée par le **lecteur officiel** de sa plateforme (Spotify ou Apple Podcasts), chargé seulement quand le visiteur clique. Ces lecteurs existent précisément pour être intégrés sur d'autres sites, et les écoutes sont comptées pour le créateur.
