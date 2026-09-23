@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 import { useEffect, useState } from 'react';
 import { useQuizStore } from '../../lib/store';
 import { QuizHeader } from '../QuizHeader';

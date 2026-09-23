@@ -1,4 +1,4 @@
-﻿import quizJson from '../data/quiz.json';
+import quizJson from '../data/quiz.json';
 import profilesJson from '../data/profiles.json';
 import type {
   AdaptiveBranch,

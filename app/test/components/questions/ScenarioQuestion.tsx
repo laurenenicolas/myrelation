@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 import { ChoiceQuestion } from './ChoiceQuestion';
 import type { Question, Answer } from '../../lib/types';
 

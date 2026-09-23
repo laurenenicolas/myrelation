@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 import { useState } from 'react';
 import { useQuizStore } from '../../lib/store';
 import type { GenderIdentity, CoupleConfiguration } from '../../lib/types';
