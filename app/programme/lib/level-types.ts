@@ -1,4 +1,4 @@
-﻿/**
+/**
  * Types du moteur de niveau v2, schéma générique pour les 420 sessions.
  *
  * Un niveau = 1 fichier JSON dans content/<dimension>/niveau-<n>.json.

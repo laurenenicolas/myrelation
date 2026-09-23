@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 import { useState } from 'react';
 import type { SliderCard as TCard, UserProfile } from '../../lib/types';
 import { genderize } from '../../lib/accord';
