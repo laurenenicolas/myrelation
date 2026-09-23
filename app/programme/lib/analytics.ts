@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 
 /**
  * Événements GA4 du programme, métriques de rétention du produit.

@@ -1,4 +1,4 @@
-﻿import type { LevelData } from '../lib/types';
+import type { LevelData } from '../lib/types';
 
 const CAV = ['Critique', 'Mépris', 'Défensive', 'Repli'];
 

@@ -1,4 +1,4 @@
-﻿import type { LevelData } from '../lib/types';
+import type { LevelData } from '../lib/types';
 
 const INTI = ['Émotionnelle', 'Physique tendre', 'Sexuelle', 'Intellectuelle', 'Expérientielle'];
 

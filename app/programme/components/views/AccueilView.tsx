@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 import { useMemo } from 'react';
 import { useRouter } from 'next/navigation';
 import { useProgrammeStore } from '../../lib/store';
