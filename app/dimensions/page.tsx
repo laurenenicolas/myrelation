@@ -54,10 +54,10 @@ export default function DimensionsHubPage() {
 
         <article className="prose-mll">
           <p>
-            Un couple ne va pas « bien » ou « mal » en bloc. Il va bien sur certains terrains et coince sur d’autres, souvent sans que les deux personnes mettent les mêmes mots dessus. C’est pour ça que le test MyLoveLab ne donne pas une note globale seule : il mesure sept dimensions séparément, chacune avec un score sur 100, et le programme les travaille une par une, dix niveaux chacune.
+            Un couple <strong>ne va pas « bien » ou « mal » en bloc</strong>. Il va bien sur certains terrains et coince sur d’autres, souvent sans que les deux personnes mettent les mêmes mots dessus. C’est pour ça que le test MyLoveLab ne donne pas une note globale seule : il mesure <strong>sept dimensions séparément</strong>, chacune avec <strong>un score sur 100</strong>, et le programme les travaille une par une, dix niveaux chacune.
           </p>
           <p>
-            Ces sept dimensions viennent de la recherche en psychologie du couple, celle de Gottman sur la communication et les conflits, de Bowlby et Sue Johnson sur l’attachement, de Chapman sur les langages d’amour, de Perel et Basson sur le désir, de Bodenmann sur le soutien. Chaque page ci-dessous explique ce que la dimension recouvre, les signes que ça coince, ce que dit la recherche, comment on la mesure et comment on la travaille.
+            Ces sept dimensions <strong>viennent de la recherche en psychologie du couple</strong>, celle de Gottman sur la communication et les conflits, de Bowlby et Sue Johnson sur l’attachement, de Chapman sur les langages d’amour, de Perel et Basson sur le désir, de Bodenmann sur le soutien. Chaque page ci-dessous explique ce que la dimension recouvre, <strong>les signes que ça coince</strong>, ce que dit la recherche, comment on la mesure et comment on la travaille.
           </p>
         </article>
 

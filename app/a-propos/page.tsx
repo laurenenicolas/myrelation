@@ -52,27 +52,27 @@ export default function AProposPage() {
             MyLoveLab, c’est Laurène et Jules. On est en couple depuis sept ans. Sept ans de hauts, de bas, et de moments où ça a bien failli s’arrêter pour de bon.
           </p>
           <p>
-            On s’est mis ensemble au lycée, et on vit encore aujourd’hui une relation à distance. Concrètement, ça veut dire pas de moyens pour se payer un thérapeute de couple, une distance qui complique encore plus l’idée d’en voir un à deux, et surtout tout ce qui bloque avant même de pousser la porte : la peur d’être jugés, le sentiment que « ce n’est pas si grave », et le fait de ne pas savoir par où commencer.
+            On s’est mis ensemble au lycée, et on vit encore aujourd’hui une relation à distance. Concrètement, ça veut dire pas de moyens pour se payer un thérapeute de couple, une distance qui complique encore plus l’idée d’en voir un à deux, et surtout <strong>tout ce qui bloque avant même de pousser la porte</strong> : la peur d’être jugés, le sentiment que « ce n’est pas si grave », et le fait de ne pas savoir par où commencer.
           </p>
           <p>
-            Alors on a appris par nous-mêmes. On a lu, beaucoup. On a essayé des choses à deux, on s’est trompés, on a recommencé. Et à force, on a compris pas mal de choses sur ce qui fait tenir un couple, et sur ce qui l’use sans qu’on s’en rende compte.
+            Alors <strong>on a appris par nous-mêmes</strong>. On a lu, beaucoup. On a essayé des choses à deux, on s’est trompés, on a recommencé. Et à force, on a compris pas mal de choses sur ce qui fait tenir un couple, et sur ce qui l’use sans qu’on s’en rende compte.
           </p>
           <p>
             Autour de nous, on voyait la même chose : des couples de notre génération qui tiennent de moins en moins, des amis qui traversaient exactement ce qu’on avait traversé, et qui n’avaient pas plus accès à de l’aide que nous.
           </p>
           <p>
-            MyLoveLab est né de là. D’abord pour nous, pour mettre des mots et une méthode sur ce qu’on avait appris. Puis pour les gens qu’on connaît. Puis pour tout le monde, parce qu’aller voir un thérapeute n’est pas évident, pour toutes les raisons qu’on a vécues nous-mêmes. C’est quelque chose qui nous tient vraiment à cœur.
+            <strong>MyLoveLab est né de là</strong>. D’abord pour nous, pour mettre des mots et une méthode sur ce qu’on avait appris. Puis pour les gens qu’on connaît. Puis pour tout le monde, parce qu’aller voir un thérapeute n’est pas évident, pour toutes les raisons qu’on a vécues nous-mêmes. C’est quelque chose qui nous tient vraiment à cœur.
           </p>
 
           <h2>Ce qu’on a voulu construire</h2>
           <p>
-            Un <Link href="/test">test de couple</Link> qui ne soit pas un quiz de magazine : 15 minutes, des questions qui s’adaptent à tes réponses, et un rapport construit à partir de la recherche en psychologie du couple, celle de Gottman, de Bowlby, de Sue Johnson, dont on explique les sources sur la page <Link href="/methode">méthode</Link>.
+            Un <Link href="/test">test de couple</Link> <strong>qui ne soit pas un quiz de magazine</strong> : 15 minutes, des questions qui s’adaptent à tes réponses, et un rapport construit à partir de la recherche en psychologie du couple, celle de Gottman, de Bowlby, de Sue Johnson, dont on explique les sources sur la page <Link href="/methode">méthode</Link>.
           </p>
           <p>
-            Et derrière, un <Link href="/programme">programme</Link> pour avancer vraiment : une session courte par jour, des exercices concrets à tester à deux, dimension par dimension. Parce qu’un diagnostic seul ne change rien. C’est ce qu’on fait après qui compte, et c’est ce qui nous a manqué.
+            Et derrière, un <Link href="/programme">programme</Link> pour avancer vraiment : une session courte par jour, des exercices concrets à tester à deux, dimension par dimension. Parce qu’un diagnostic seul ne change rien. <strong>C’est ce qu’on fait après qui compte</strong>, et c’est ce qui nous a manqué.
           </p>
           <p>
-            Tout ça de manière anonyme, sans inscription pour le test, et pensé pour tous les couples, quelles que soient l’orientation et l’identité de genre.
+            Tout ça de manière anonyme, sans inscription pour le test, et pensé pour <strong>tous les couples</strong>, quelles que soient l’orientation et l’identité de genre.
           </p>
 
           <h2>Nous écrire</h2>

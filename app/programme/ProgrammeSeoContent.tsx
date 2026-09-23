@@ -31,11 +31,11 @@ const DIMENSION_TEXT: Record<DimensionKey, string> = {
 export const PROGRAMME_FAQ: FaqItem[] = [
   {
     q: 'Combien de temps ça prend par jour ?',
-    a: 'Environ 8 minutes. Une session courte par jour, choisie pour ton profil et tes scores. Tu peux en faire plus si tu veux, mais la régularité compte plus que la quantité.',
+    a: '**Environ 8 minutes**. Une session courte par jour, choisie pour ton profil et tes scores. Tu peux en faire plus si tu veux, mais **la régularité compte plus que la quantité**.',
   },
   {
     q: 'Faut-il suivre le programme à deux ?',
-    a: 'Tu peux le suivre seul·e. Les sessions te donnent des actions concrètes à tester avec ton ou ta partenaire dans la journée, sans qu’il ou elle ait besoin de faire quoi que ce soit sur MyLoveLab.',
+    a: '**Tu peux le suivre seul·e**. Les sessions te donnent des actions concrètes à tester avec ton ou ta partenaire dans la journée, sans qu’il ou elle ait besoin de faire quoi que ce soit sur MyLoveLab.',
   },
   {
     q: 'Par quelle dimension commencer ?',
@@ -43,7 +43,7 @@ export const PROGRAMME_FAQ: FaqItem[] = [
   },
   {
     q: 'Que se passe-t-il si je rate des jours ?',
-    a: 'Rien de grave. Ta progression est conservée, tu reprends à la session suivante quand tu veux. Il n’y a pas de durée imposée.',
+    a: 'Rien de grave. **Ta progression est conservée**, tu reprends à la session suivante quand tu veux. Il n’y a pas de durée imposée.',
   },
   {
     q: 'Le programme remplace-t-il une thérapie de couple ?',
@@ -60,7 +60,7 @@ export function ProgrammeSeoContent() {
         </span>
         <SeoH1>Le programme MyLoveLab : un parcours guidé pour faire progresser ton couple, dimension par dimension</SeoH1>
         <SeoP>
-          Le test te dit où en est ta relation. Le programme t&apos;aide à la faire avancer. À partir de tes scores sur les 7 dimensions, de ton style d&apos;attachement et de ton portrait relationnel, MyLoveLab construit un parcours personnalisé : chaque jour, une session courte d&apos;environ 8 minutes, choisie pour toi. Pas de durée imposée. Tu avances à ton rythme, tu mets en pause quand tu veux, ta progression est conservée.
+          Le test te dit où en est ta relation. <strong>Le programme t&apos;aide à la faire avancer</strong>. À partir de tes scores sur les 7 dimensions, de ton style d&apos;attachement et de ton portrait relationnel, MyLoveLab construit <strong>un parcours personnalisé</strong> : chaque jour, <strong>une session courte d&apos;environ 8 minutes</strong>, choisie pour toi. <strong>Pas de durée imposée</strong>. Tu avances à ton rythme, tu mets en pause quand tu veux, ta progression est conservée.
         </SeoP>
         <SeoCta href="/test" label="Faire le test pour débloquer le programme" secondaryHref="/" secondaryLabel="Retour à l'accueil" />
       </div>
@@ -68,17 +68,17 @@ export function ProgrammeSeoContent() {
       <div className="space-y-5">
         <SeoH2>Comment se déroule une session</SeoH2>
         <SeoP>
-          Une session, c&apos;est une suite de cartes courtes : une capsule qui explique une idée clé issue de la recherche, quelques questions pour te situer, un exercice ou une action concrète à tester à deux dans la journée, et un engagement à la fin. Les fiches des sessions terminées restent accessibles dans tes apprentissages.
+          Une session, c&apos;est <strong>une suite de cartes courtes</strong> : une capsule qui explique une idée clé issue de la recherche, quelques questions pour te situer, <strong>un exercice ou une action concrète</strong> à tester à deux dans la journée, et un engagement à la fin. Les fiches des sessions terminées restent accessibles dans tes apprentissages.
         </SeoP>
         <SeoP>
-          Chaque dimension compte 10 niveaux. Un niveau regroupe plusieurs sessions et se termine par un quiz de validation qui débloque le suivant. Les niveaux suivent trois phases : comprendre, pratiquer, co-créer. Au total, 7 dimensions et 70 niveaux, avec des sessions courtes qui s&apos;enchaînent sans jamais te demander plus de quelques minutes.
+          Chaque dimension compte <strong>10 niveaux</strong>. Un niveau regroupe plusieurs sessions et se termine par <strong>un quiz de validation</strong> qui débloque le suivant. Les niveaux suivent trois phases : <strong>comprendre, pratiquer, co-créer</strong>. Au total, 7 dimensions et 70 niveaux, avec des sessions courtes qui s&apos;enchaînent sans jamais te demander plus de quelques minutes.
         </SeoP>
       </div>
 
       <div className="space-y-5">
         <SeoH2>Les 7 dimensions du programme</SeoH2>
         <SeoP>
-          Les mêmes dimensions que celles mesurées par le test, travaillées avec les outils de la recherche en psychologie du couple : la méthode Gottman pour la communication et les conflits, la thérapie centrée sur les émotions de Sue Johnson pour l&apos;attachement, les 5 langages de l&apos;amour de Gary Chapman, les travaux d&apos;Esther Perel sur le désir, le coping dyadique de Bodenmann pour le soutien.
+          Les mêmes dimensions que celles mesurées par le test, travaillées avec <strong>les outils de la recherche en psychologie du couple</strong> : la méthode Gottman pour la communication et les conflits, la thérapie centrée sur les émotions de Sue Johnson pour l&apos;attachement, les 5 langages de l&apos;amour de Gary Chapman, les travaux d&apos;Esther Perel sur le désir, le coping dyadique de Bodenmann pour le soutien.
         </SeoP>
         <SeoList
           items={dimensionsMeta.map((d) => {
@@ -100,7 +100,7 @@ export function ProgrammeSeoContent() {
       <div className="space-y-5">
         <SeoH2>Pourquoi il faut d&apos;abord passer le test</SeoH2>
         <SeoP>
-          Le programme n&apos;existe pas sans tes résultats. Il a besoin de tes scores, de ton style d&apos;attachement, de ton portrait relationnel et de la phase de votre couple pour choisir les sessions qui te concernent, adapter les formulations et fixer ton niveau de départ. Le test prend environ 15 minutes, il est gratuit et anonyme.
+          <strong>Le programme n&apos;existe pas sans tes résultats</strong>. Il a besoin de tes scores, de ton style d&apos;attachement, de ton portrait relationnel et de la phase de votre couple pour <strong>choisir les sessions qui te concernent</strong>, adapter les formulations et fixer ton niveau de départ. Le test prend environ 15 minutes, il est <strong>gratuit et anonyme</strong>.
         </SeoP>
         <p className="text-[15px]">
           <Link href="/test" className="text-[#E63E5C] font-medium hover:underline">

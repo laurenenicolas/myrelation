@@ -65,58 +65,58 @@ export default function MethodePage() {
 
         <article className="prose-mll">
           <p>
-            MyLoveLab n’est pas une étude scientifique, et on ne veut pas le faire croire. C’est un outil construit à partir de ce que la recherche en psychologie du couple a établi de plus solide depuis cinquante ans, réorganisé pour être utilisable en 15 minutes de test et 8 minutes par jour. Cette page explique d’où vient chaque brique, et où s’arrêtent nos prétentions.
+            <strong>MyLoveLab n’est pas une étude scientifique</strong>, et on ne veut pas le faire croire. C’est un outil construit à partir de <strong>ce que la recherche en psychologie du couple a établi de plus solide</strong> depuis cinquante ans, réorganisé pour être utilisable en 15 minutes de test et 8 minutes par jour. Cette page explique d’où vient chaque brique, et <strong>où s’arrêtent nos prétentions</strong>.
           </p>
 
           <h2>Pilier 1 : la communication et les conflits, avec Gottman</h2>
           <p>
-            John Gottman et Robert Levenson ont observé des couples pendant plus de quarante ans, en laboratoire et sur la durée. De ces observations sont sortis les repères que MyLoveLab utilise pour les dimensions communication et conflits : les quatre cavaliers (la critique, le mépris, la défensive et le retrait), les tentatives de réparation pendant une dispute, le ratio entre interactions positives et négatives, et la « maison de la relation ». Leurs études longitudinales ont montré que ces schémas d’interaction sont fortement liés à la stabilité du couple sur dix ans et plus.
+            John Gottman et Robert Levenson ont observé des couples pendant plus de quarante ans, en laboratoire et sur la durée. De ces observations sont sortis les repères que MyLoveLab utilise pour les dimensions communication et conflits : <strong>les quatre cavaliers</strong> (la critique, le mépris, la défensive et le retrait), <strong>les tentatives de réparation</strong> pendant une dispute, le ratio entre interactions positives et négatives, et la « maison de la relation ». Leurs études longitudinales ont montré que ces schémas d’interaction sont <strong>fortement liés à la stabilité du couple</strong> sur dix ans et plus.
           </p>
           <p>
-            On complète avec le travail de Samantha Joel et de ses collègues, publié en 2020 dans PNAS : une analyse par apprentissage automatique de 43 études longitudinales, soit 11 196 couples, pour identifier ce qui prédit le mieux la qualité d’une relation. Ce sont ces travaux qui expliquent les « 11 196 couples » et les « 50 ans de recherche » affichés sur la page d’accueil. Leur résultat le plus utile pour nous : ce qu’une personne perçoit de l’engagement, de l’appréciation et de la satisfaction de son ou sa partenaire compte plus que ses propres traits de personnalité.
+            On complète avec le travail de Samantha Joel et de ses collègues, publié en 2020 dans PNAS : une analyse par apprentissage automatique de 43 études longitudinales, soit 11 196 couples, pour identifier <strong>ce qui prédit le mieux la qualité d’une relation</strong>. Ce sont ces travaux qui expliquent les « 11 196 couples » et les « 50 ans de recherche » affichés sur la page d’accueil. Leur résultat le plus utile pour nous : ce qu’une personne perçoit de l’engagement, de l’appréciation et de la satisfaction de son ou sa partenaire <strong>compte plus que ses propres traits de personnalité</strong>.
           </p>
 
           <h2>Pilier 2 : l’attachement et la sécurité</h2>
           <p>
-            La théorie de l’attachement vient de John Bowlby, puis de Mary Ainsworth qui a décrit les premiers styles chez l’enfant. Cindy Hazan et Phillip Shaver l’ont étendue au couple adulte en 1987, et c’est aujourd’hui l’un des cadres les mieux documentés pour comprendre comment on réagit à la proximité, à la distance et à l’insécurité dans une relation.
+            La théorie de l’attachement vient de John Bowlby, puis de Mary Ainsworth qui a décrit les premiers styles chez l’enfant. Cindy Hazan et Phillip Shaver l’ont <strong>étendue au couple adulte</strong> en 1987, et c’est aujourd’hui <strong>l’un des cadres les mieux documentés</strong> pour comprendre comment on réagit à la proximité, à la distance et à l’insécurité dans une relation.
           </p>
           <p>
-            Pour mesurer ton style, le test s’inspire de l’échelle ECR-R (Fraley, Waller et Brennan, 2000, d’après Brennan, Clark et Shaver, 1998), l’outil de référence pour situer une personne sur deux axes : l’anxiété d’abandon et l’évitement de l’intimité. Le croisement de ces deux axes donne les quatre styles utilisés dans ton rapport : sécure, anxieux, évitant, désorganisé. Attention, le test MyLoveLab n’est pas l’ECR-R lui-même, il en reprend la logique dans un format plus court.
+            Pour mesurer ton style, le test s’inspire de l’échelle ECR-R (Fraley, Waller et Brennan, 2000, d’après Brennan, Clark et Shaver, 1998), l’outil de référence pour situer une personne sur <strong>deux axes : l’anxiété d’abandon et l’évitement de l’intimité</strong>. Le croisement de ces deux axes donne les quatre styles utilisés dans ton rapport : sécure, anxieux, évitant, désorganisé. Attention, le test MyLoveLab <strong>n’est pas l’ECR-R lui-même</strong>, il en reprend la logique dans un format plus court.
           </p>
           <p>
-            Pour le programme, la dimension attachement s’appuie sur la thérapie centrée sur les émotions de Sue Johnson, la méthode de thérapie de couple la plus évaluée à ce jour, ainsi que sur les synthèses de Mikulincer et Shaver et sur le livre grand public de Levine et Heller, <em>Attached</em>, pour les combinaisons de styles en couple.
+            Pour le programme, la dimension attachement s’appuie sur la thérapie centrée sur les émotions de Sue Johnson, la méthode de thérapie de couple <strong>la plus évaluée à ce jour</strong>, ainsi que sur les synthèses de Mikulincer et Shaver et sur le livre grand public de Levine et Heller, <em>Attached</em>, pour les combinaisons de styles en couple.
           </p>
 
           <h2>Pilier 3 : les langages d’amour, l’intimité et le soutien</h2>
           <p>
-            Les cinq langages de l’amour de Gary Chapman servent de grille à la dimension du même nom. C’est un modèle populaire plus qu’un modèle validé statistiquement, et on le présente comme tel : un vocabulaire utile pour repérer ce qui touche vraiment l’autre, pas une loi.
+            Les cinq langages de l’amour de Gary Chapman servent de grille à la dimension du même nom. C’est <strong>un modèle populaire plus qu’un modèle validé statistiquement</strong>, et on le présente comme tel : <strong>un vocabulaire utile</strong> pour repérer ce qui touche vraiment l’autre, pas une loi.
           </p>
           <p>
-            Pour l’intimité et le désir, le programme s’appuie sur le modèle du désir réactif de Rosemary Basson, qui a montré que le désir arrive souvent après la stimulation et non avant, sur les travaux d’Esther Perel sur la tension entre sécurité et désir, sur le modèle du double contrôle décrit par Emily Nagoski, et sur la notion de différenciation de David Schnarch. La théorie triangulaire de Sternberg donne les trois composantes qu’on suit : intimité, passion, engagement.
+            Pour l’intimité et le désir, le programme s’appuie sur le modèle du <strong>désir réactif</strong> de Rosemary Basson, qui a montré que le désir arrive souvent après la stimulation et non avant, sur les travaux d’Esther Perel sur <strong>la tension entre sécurité et désir</strong>, sur le modèle du double contrôle décrit par Emily Nagoski, et sur la notion de différenciation de David Schnarch. La théorie triangulaire de Sternberg donne les trois composantes qu’on suit : <strong>intimité, passion, engagement</strong>.
           </p>
           <p>
-            Pour le soutien mutuel, on utilise le coping dyadique de Guy Bodenmann : la manière dont un couple fait face au stress ensemble, et pas seulement chacun de son côté.
+            Pour le soutien mutuel, on utilise le coping dyadique de Guy Bodenmann : <strong>la manière dont un couple fait face au stress ensemble</strong>, et pas seulement chacun de son côté.
           </p>
 
           <h2>Comment le test est construit</h2>
           <p>
-            Une cinquantaine de questions adaptatives, réparties sur sept dimensions : communication et écoute, affection et appréciation, conflits et réparation, intimité, confiance et sécurité, engagement et projet, soutien et équipe. Adaptatif veut dire que les questions changent selon tes réponses précédentes, pour creuser là où ça compte et passer vite là où tout va bien. Chaque dimension reçoit un score sur 100.
+            <strong>Une cinquantaine de questions adaptatives</strong>, réparties sur sept dimensions : communication et écoute, affection et appréciation, conflits et réparation, intimité, confiance et sécurité, engagement et projet, soutien et équipe. Adaptatif veut dire que les questions changent selon tes réponses précédentes, pour creuser là où ça compte et passer vite là où tout va bien. Chaque dimension reçoit <strong>un score sur 100</strong>.
           </p>
           <p>
-            Les 24 portraits relationnels croisent ton style d’attachement (quatre styles) et ton pattern relationnel dominant (six patterns : Donneur, Protecteur, Aventurier, Fusionnel, Indépendant, Bâtisseur). Les portraits sont un outil de lecture pour te reconnaître et parler de ta relation, pas une catégorie scientifique. Le test se passe seul·e et repose sur ce que tu déclares : il mesure ton regard sur ta relation, pas la relation elle-même.
+            Les 24 portraits relationnels croisent ton style d’attachement (quatre styles) et ton pattern relationnel dominant (six patterns : Donneur, Protecteur, Aventurier, Fusionnel, Indépendant, Bâtisseur). Les portraits sont un outil de lecture pour te reconnaître et parler de ta relation, <strong>pas une catégorie scientifique</strong>. Le test se passe seul·e et repose sur ce que tu déclares : <strong>il mesure ton regard sur ta relation</strong>, pas la relation elle-même.
           </p>
 
           <h2>Comment le programme est construit</h2>
           <p>
-            Sept dimensions, dix niveaux chacune. Chaque niveau suit trois phases, comprendre, pratiquer, co-créer, et se termine par un quiz de validation. Une session dure environ 8 minutes : une capsule qui explique une idée issue des travaux ci-dessus, quelques questions pour te situer, un exercice ou une action à tester à deux dans la journée, un engagement. Chaque niveau cite ses sources dans son contenu.
+            <strong>Sept dimensions, dix niveaux chacune</strong>. Chaque niveau suit trois phases, comprendre, pratiquer, co-créer, et se termine par un quiz de validation. Une session dure <strong>environ 8 minutes</strong> : une capsule qui explique une idée issue des travaux ci-dessus, quelques questions pour te situer, un exercice ou une action à tester à deux dans la journée, un engagement. Chaque niveau cite ses sources dans son contenu.
           </p>
           <p>
-            Le programme a aussi des garde-fous. Certaines situations ne relèvent pas d’un exercice de couple : quand des réponses évoquent de la violence, du contrôle ou un danger, le programme le dit clairement et renvoie vers les bonnes ressources, dont le 3919.
+            Le programme a aussi des garde-fous. <strong>Certaines situations ne relèvent pas d’un exercice de couple</strong> : quand des réponses évoquent de la violence, du contrôle ou un danger, le programme le dit clairement et renvoie vers les bonnes ressources, dont <strong>le 3919</strong>.
           </p>
 
           <h2>Nos limites</h2>
           <p>
-            MyLoveLab ne remplace pas une thérapie de couple ni un suivi individuel. Le score n’a pas encore été validé statistiquement sur un large échantillon : c’est un objectif, pas un acquis, et on le dira le jour où ce sera fait. Ce que tu obtiens est un point de départ sérieux pour comprendre ta relation et agir, pas un verdict.
+            MyLoveLab ne remplace pas une thérapie de couple ni un suivi individuel. <strong>Le score n’a pas encore été validé statistiquement</strong> sur un large échantillon : c’est un objectif, pas un acquis, et on le dira le jour où ce sera fait. Ce que tu obtiens est <strong>un point de départ sérieux</strong> pour comprendre ta relation et agir, pas un verdict.
           </p>
 
           <h2>Références</h2>

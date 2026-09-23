@@ -24,7 +24,7 @@ export const reconstruireLaConfiance: BlogPost = {
     {
       type: 'p',
       text:
-        'Et une ligne, dès le début : si la trahison s’accompagne de peur, de contrôle, de menaces ou de violence, ce n’est plus une question de confiance à reconstruire. Le 3919 est gratuit et anonyme ; le 17 en cas de danger immédiat.',
+        'Et une ligne, dès le début : si la trahison s’accompagne de peur, de contrôle, de menaces ou de violence, **ce n’est plus une question de confiance à reconstruire**. Le 3919 est gratuit et anonyme ; le 17 en cas de danger immédiat.',
     },
     { type: 'h2', text: 'Étape 1 : traverser les vagues sans les nourrir' },
     {
@@ -63,7 +63,7 @@ export const reconstruireLaConfiance: BlogPost = {
     {
       type: 'p',
       text:
-        'Troisième phase, la plus lente, et celle que tout le monde veut sauter. La confiance ne se redécrète pas : elle se refabrique comme elle s’était fabriquée la première fois, dans des instants de quelques secondes. Un « je te rappelle » tenu. Un retour à l’heure dite. Une confidence minuscule, bien reçue. Arthur Aron a montré expérimentalement que la proximité se construit par une ouverture de soi progressive, par paliers croissants : après une trahison, on reprend l’échelle au premier barreau, une préférence, un raté avoué, avant les peurs et les besoins du lien. Chaque ouverture bien accueillie est une preuve vécue. On ne monte pas deux barreaux d’un coup.',
+        'Troisième phase, la plus lente, et celle que tout le monde veut sauter. La confiance ne se redécrète pas : elle se refabrique comme elle s’était fabriquée la première fois, **dans des instants de quelques secondes**. Un « je te rappelle » tenu. Un retour à l’heure dite. Une confidence minuscule, bien reçue. Arthur Aron a montré expérimentalement que la proximité se construit par **une ouverture de soi progressive, par paliers croissants** : après une trahison, on reprend l’échelle au premier barreau, une préférence, un raté avoué, avant les peurs et les besoins du lien. Chaque ouverture bien accueillie est une preuve vécue. **On ne monte pas deux barreaux d’un coup.**',
     },
     { type: 'h2', text: 'Les deux sièges, et la ligne' },
     {
@@ -74,7 +74,7 @@ export const reconstruireLaConfiance: BlogPost = {
     {
       type: 'p',
       text:
-        'L’expiation a une fin, et cette fin appartient à la personne trahie. Le chemin ne tient qu’entre deux impossibilités : l’un ne fixe pas la fin, l’autre n’exige pas une expiation sans fin. Quand la reconnaissance a été portée, répétée, et que la reprise a été choisie, l’accroc sort de la caisse : il ne ressort plus en dispute, jamais. Ce n’est ni oublier ni approuver. C’est choisir le retour.',
+        'L’expiation a une fin, et cette fin appartient à la personne trahie. Le chemin ne tient qu’entre deux impossibilités : l’un ne fixe pas la fin, l’autre n’exige pas une expiation sans fin. Quand la reconnaissance a été portée, répétée, et que la reprise a été choisie, **l’accroc sort de la caisse** : il ne ressort plus en dispute, jamais. **Ce n’est ni oublier ni approuver.** C’est choisir le retour.',
     },
     {
       type: 'exercise',
@@ -83,8 +83,8 @@ export const reconstruireLaConfiance: BlogPost = {
         'À faire seul·e, quand une vague monte, de jour de préférence. Ça ne demande rien à l’autre, et ça rend la vague plus petite que l’histoire qu’elle raconte.',
       steps: [
         'Pose les pieds au sol, trois respirations lentes. Puis prends une feuille, deux colonnes.',
-        'Colonne 1, « ce que je sais » : uniquement les faits établis, ceux qui ont été dits ou constatés. Colonne 2, « ce que j’ai ajouté » : les scènes imaginées, les comparaisons, les « et si ».',
-        'Relis la colonne 1 seule. C’est elle, la taille réelle de ce que tu traverses. Puis choisis une question de sens pour demain, et range les questions de scène : elles attendront un espace accompagné, ou ne seront pas posées.',
+        'Colonne 1, « ce que je sais » : **uniquement les faits établis**, ceux qui ont été dits ou constatés. Colonne 2, « ce que j’ai ajouté » : **les scènes imaginées**, les comparaisons, les « et si ».',
+        'Relis la colonne 1 seule. C’est elle, **la taille réelle de ce que tu traverses**. Puis choisis une question de sens pour demain, et range les questions de scène : elles attendront un espace accompagné, ou ne seront pas posées.',
       ],
       note: 'Si la colonne 2 est beaucoup plus longue que la colonne 1, ce n’est pas un défaut : c’est ce que fait un cerveau blessé. Le tri le remet à sa place.',
     },
@@ -103,11 +103,11 @@ export const reconstruireLaConfiance: BlogPost = {
     {
       type: 'p',
       text:
-        'Tôt. Une trahison majeure est l’une des situations où un espace accompagné change le plus de choses : un thérapeute de couple formé à la thérapie centrée sur les émotions ou à la méthode Gottman, tous deux évalués sur ce terrain, ou un suivi individuel pour la personne trahie, dont les vagues méritent un lieu où elles ne blessent personne. L’aide n’est pas ce qu’on prend quand on a échoué à deux, c’est ce que les couples qui traversent le mieux mettent en place en premier.',
+        'Tôt. Une trahison majeure est l’une des situations où **un espace accompagné change le plus de choses** : un thérapeute de couple formé à la thérapie centrée sur les émotions ou à la méthode Gottman, tous deux évalués sur ce terrain, ou un suivi individuel pour la personne trahie, dont les vagues méritent un lieu où elles ne blessent personne. L’aide n’est pas ce qu’on prend quand on a échoué à deux, c’est ce que les couples qui traversent le mieux **mettent en place en premier**.',
     },
     {
       type: 'cta',
-      text: 'La dimension Confiance et soutien du programme MyLoveLab consacre un niveau entier à ce chemin, et les neuf autres à ce qui fait la confiance au quotidien : les sept briques, la fiabilité, la vulnérabilité, la jalousie, la transparence juste, la réparation.',
+      text: 'La dimension Confiance et soutien du programme MyLoveLab consacre **un niveau entier à ce chemin**, et les neuf autres à ce qui fait la confiance au quotidien : les sept briques, la fiabilité, la vulnérabilité, la jalousie, la transparence juste, la réparation.',
       href: '/dimensions/confiance',
       label: 'Comprendre la dimension Confiance',
     },
@@ -115,23 +115,23 @@ export const reconstruireLaConfiance: BlogPost = {
   faq: [
     {
       q: 'Peut-on vraiment refaire confiance après une trahison ?',
-      a: 'Oui, mais pas en la redécrétant : en la refabriquant comme la première fois, dans des instants de quelques secondes, par petites doses, avec une reconnaissance qui porte et une écoute répétée de l’autre côté. Le couple d’après n’est jamais le couple d’avant. Et « refaire confiance » peut aussi vouloir dire réparer sa propre capacité à faire confiance, avec cette personne ou avec une autre.',
+      a: 'Oui, mais pas en la redécrétant : en la refabriquant comme la première fois, dans des instants de quelques secondes, **par petites doses**, avec une reconnaissance qui porte et une écoute répétée de l’autre côté. Le couple d’après n’est jamais le couple d’avant. Et « refaire confiance » peut aussi vouloir dire **réparer sa propre capacité à faire confiance**, avec cette personne ou avec une autre.',
     },
     {
       q: 'Combien de temps faut-il pour reconstruire la confiance ?',
-      a: 'Il n’y a pas de calendrier standard, et la fin de la tempête appartient à la personne trahie, jamais à celle qui a trahi. Ce qui accélère : une reconnaissance complète et répétée, une transparence offerte, et des petites doses bien reçues. Ce qui ralentit : le « mais », le contexte donné en excuse, l’auto-punition qui oblige l’autre à consoler, et la pression au pardon.',
+      a: 'Il n’y a pas de calendrier standard, et la fin de la tempête appartient à la personne trahie, jamais à celle qui a trahi. Ce qui accélère : **une reconnaissance complète et répétée**, une transparence offerte, et des petites doses bien reçues. Ce qui ralentit : le « mais », le contexte donné en excuse, l’auto-punition qui oblige l’autre à consoler, et **la pression au pardon**.',
     },
     {
       q: 'Faut-il tout savoir sur ce qui s’est passé ?',
-      a: 'Tu as le droit de poser tes questions, et le droit de choisir lesquelles. Les questions de sens (ce qui s’est passé entre vous) réparent ; les questions de scène (les détails) alimentent les films et reviennent la nuit. Différer les secondes, ou les poser dans un espace accompagné, n’est pas de l’évitement : c’est du soin.',
+      a: 'Tu as le droit de poser tes questions, et **le droit de choisir lesquelles**. Les questions de sens (ce qui s’est passé entre vous) réparent ; les questions de scène (les détails) alimentent les films et reviennent la nuit. Différer les secondes, ou les poser dans un espace accompagné, n’est pas de l’évitement : **c’est du soin**.',
     },
     {
       q: 'Exiger de voir son téléphone après une trahison, est-ce légitime ?',
-      a: 'La transparence offerte, temporaire et négociée, aide. La transparence extraite, mots de passe, géolocalisation, comptes rendus exigés, ne rassure jamais : elle nourrit la boucle du doute et fabrique le secret qu’elle prétendait empêcher. La différence tient à trois choses : qui l’offre, pour combien de temps, et si elle est choisie.',
+      a: 'La transparence offerte, temporaire et négociée, aide. La transparence extraite, mots de passe, géolocalisation, comptes rendus exigés, **ne rassure jamais** : elle nourrit la boucle du doute et fabrique le secret qu’elle prétendait empêcher. La différence tient à trois choses : **qui l’offre, pour combien de temps**, et si elle est choisie.',
     },
     {
       q: 'Rester après une trahison, est-ce une faiblesse ?',
-      a: 'Non. Rester et partir sont deux voies dignes, et aucune ne se décide en pleine tempête. Ce qui compte n’est pas l’issue du couple, c’est ta clarté, ta dignité, et une capacité à faire confiance réparée. Un choix vraiment sien, quel qu’il soit, est la victoire.',
+      a: 'Non. **Rester et partir sont deux voies dignes**, et aucune ne se décide en pleine tempête. Ce qui compte n’est pas l’issue du couple, c’est ta clarté, ta dignité, et une capacité à faire confiance réparée. Un choix vraiment sien, quel qu’il soit, **est la victoire**.',
     },
   ],
   references: [

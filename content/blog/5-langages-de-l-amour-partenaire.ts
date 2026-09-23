@@ -24,30 +24,30 @@ export const cinqLangagesPartenaire: BlogPost = {
     {
       type: 'p',
       text:
-        'Et l’observation qui rend le modèle utile : chacun émet par défaut dans **la langue qu’il voudrait recevoir**. Ton canal préféré te paraît être la définition même de l’amour, alors tu offres ce qui te toucherait, toi. C’est le réflexe du miroir. Il n’a rien d’égoïste, c’est un angle mort optique, et il explique un mystère douloureux : des efforts sincères qui passent inaperçus, et un « il ne fait rien pour moi » qui répond à quelqu’un qui fait beaucoup, dans sa langue.',
+        'Et l’observation qui rend le modèle utile : chacun émet par défaut dans **la langue qu’il voudrait recevoir**. Ton canal préféré te paraît être la définition même de l’amour, alors tu offres ce qui te toucherait, toi. C’est **le réflexe du miroir**. Il n’a rien d’égoïste, c’est **un angle mort optique**, et il explique un mystère douloureux : **des efforts sincères qui passent inaperçus**, et un « il ne fait rien pour moi » qui répond à quelqu’un qui fait beaucoup, dans sa langue.',
     },
     { type: 'h2', text: 'Ce que la recherche valide, et ce qu’elle corrige' },
     {
       type: 'p',
       text:
-        'Le modèle est mondialement connu, et il mérite d’être manié avec précaution. En 2024, Emily Impett, Haeyoung Park et Amy Muise ont passé les langages de l’amour au crible de la science des relations. Trois conclusions, sans détour. **Personne n’a une seule langue** : testées sérieusement, les personnes apprécient les cinq formes d’amour, à des degrés qui varient selon les moments et les contextes ; ton « langage dominant » est une préférence du moment, pas une signature gravée. **Le mythe du couple assorti ne tient pas** : les couples qui vont bien ne sont pas ceux qui parlent la même langue, ce sont ceux qui se répondent. Et **ce qui marche, c’est le mécanisme dessous** : se sentir vu, compris et pris en compte, ce que Harry Reis appelle la réactivité perçue.',
+        'Le modèle est mondialement connu, et il **mérite d’être manié avec précaution**. En 2024, Emily Impett, Haeyoung Park et Amy Muise ont passé les langages de l’amour au crible de la science des relations. Trois conclusions, sans détour. **Personne n’a une seule langue** : testées sérieusement, les personnes apprécient les cinq formes d’amour, à des degrés qui varient selon les moments et les contextes ; ton « langage dominant » est une préférence du moment, pas une signature gravée. Le mythe du couple **assorti ne tient pas** : les couples qui vont bien ne sont pas ceux qui parlent la même langue, ce sont ceux qui se répondent. Et **ce qui marche, c’est le mécanisme dessous** : se sentir vu, compris et pris en compte, ce que Harry Reis appelle la réactivité perçue.',
     },
     {
       type: 'p',
       text:
-        'Le programme MyLoveLab utilise donc le vocabulaire des cinq langues comme une loupe, pas comme un tampon. Il sert à élargir ta façon d’aimer, jamais à t’étiqueter (« je suis services, point final »), à t’excuser (« les mots doux, c’est pas moi ») ou à facturer (« j’ai fait ta langue, tu me dois la mienne »).',
+        'Le programme MyLoveLab utilise donc le vocabulaire des cinq langues **comme une loupe, pas comme un tampon**. Il sert à **élargir ta façon d’aimer**, jamais à t’étiqueter (« je suis services, point final »), à t’excuser (« les mots doux, c’est pas moi ») ou à facturer (« j’ai fait ta langue, tu me dois la mienne »).',
     },
     { type: 'h2', text: 'Pourquoi ne pas simplement lui demander ?' },
     {
       type: 'p',
       text:
-        'Tu peux, et c’est même une belle conversation. Mais la réponse sera peut-être fausse, pas par mensonge, par angle mort. Ce qu’on déclare préférer est filtré par l’image qu’on veut donner, par ce qui sonne bien, par l’habitude. Richard Nisbett et Timothy Wilson ont montré dès 1977 que nous rendons très mal compte des causes de nos propres préférences. Les **réactions**, elles, ne posent pas pour la galerie. D’où les trois postes d’observation qui suivent.',
+        'Tu peux, et c’est même une belle conversation. Mais la réponse sera peut-être fausse, **pas par mensonge, par angle mort**. Ce qu’on déclare préférer est filtré par l’image qu’on veut donner, par ce qui sonne bien, par l’habitude. Richard Nisbett et Timothy Wilson ont montré dès 1977 que nous rendons très mal compte des causes de nos propres préférences. Les **réactions**, elles, ne posent pas pour la galerie. D’où les trois postes d’observation qui suivent.',
     },
     { type: 'h2', text: 'Poste 1 : ce que ton partenaire donne, le miroir retourné' },
     {
       type: 'p',
       text:
-        'Retourne le réflexe du miroir : **la générosité spontanée de ton partenaire est un autoportrait**. Chaque élan devient une signature. Et le meilleur terrain, presque toujours négligé, ce sont ses gestes envers ses proches : sa famille, ses amis. Hors de votre dynamique de couple, l’élan est brut, sans dette ni attente. Est-ce qu’il appelle sa mère tous les dimanches (moments) ? Qu’il répare la voiture de son frère (services) ? Qu’elle rapporte toujours un truc de ses voyages (cadeaux) ? Qu’elle écrit des messages longs à ses amies (paroles) ? Un geste d’obligation ne compte pas. Et un geste égale un indice, jamais un verdict.',
+        'Retourne le réflexe du miroir : **la générosité spontanée de ton partenaire est un autoportrait**. Chaque élan devient une signature. Et le meilleur terrain, presque toujours négligé, ce sont ses gestes envers ses proches : sa famille, ses amis. Hors de votre dynamique de couple, l’élan est brut, **sans dette ni attente**. Est-ce qu’il appelle sa mère tous les dimanches (moments) ? Qu’il répare la voiture de son frère (services) ? Qu’elle rapporte toujours un truc de ses voyages (cadeaux) ? Qu’elle écrit des messages longs à ses amies (paroles) ? **Un geste d’obligation ne compte pas**. Et **un geste égale un indice, jamais un verdict**.',
     },
     { type: 'h2', text: 'Poste 2 : ce qui l’allume, la fenêtre des jours d’après' },
     {
@@ -57,46 +57,46 @@ export const cinqLangagesPartenaire: BlogPost = {
     },
     {
       type: 'cta',
-      text: 'Tu veux savoir comment l’affection circule chez vous, dans les deux sens ? Le test MyLoveLab mesure la dimension Affection et appréciation avec six autres, en 15 minutes.',
+      text: 'Tu veux savoir comment **l’affection circule chez vous**, dans les deux sens ? Le test MyLoveLab mesure la dimension Affection et appréciation avec six autres, en 15 minutes.',
       label: 'Mesurer ma dimension Affection',
     },
     { type: 'h2', text: 'Poste 3 : ce qu’il demande, sans en avoir l’air' },
     {
       type: 'p',
       text:
-        'Chez la plupart des gens, les demandes les plus révélatrices ne ressemblent pas à des demandes. « Tu restes un peu ? » (présence). « Regarde ce que j’ai fait » (mots). « Viens là » (contact). La blague rituelle du « tu m’as ramené un truc ? » (cadeaux). Et l’indice le plus fiable de tous : **la disproportion**. Quand la réaction dépasse l’événement, une remarque anodine qui gâche la soirée, un oubli minuscule qui serre la gorge, ce n’est pas un bug de caractère : un canal vital vient d’être touché. L’événement est petit, le canal est grand, et c’est l’écart entre les deux qui fait signal.',
+        'Chez la plupart des gens, **les demandes les plus révélatrices** ne ressemblent pas à des demandes. « Tu restes un peu ? » (présence). « Regarde ce que j’ai fait » (mots). « Viens là » (contact). La blague rituelle du « tu m’as ramené un truc ? » (cadeaux). Et l’indice le plus fiable de tous : **la disproportion**. Quand la réaction dépasse l’événement, une remarque anodine qui gâche la soirée, un oubli minuscule qui serre la gorge, ce n’est pas un bug de caractère : **un canal vital vient d’être touché**. L’événement est petit, le canal est grand, et **c’est l’écart entre les deux qui fait signal**.',
     },
     {
       type: 'p',
       text:
-        'Quand ton partenaire raconte une contrariété, une question sert double : « des solutions, ou juste une oreille ? ». Elle l’aide maintenant, et elle nourrit le portrait pour longtemps. C’est une question de soin qui renseigne, jamais un examen.',
+        'Quand ton partenaire raconte une contrariété, une question sert double : « des solutions, ou juste une oreille ? ». Elle l’aide maintenant, et elle nourrit le portrait pour longtemps. C’est **une question de soin qui renseigne, jamais un examen**.',
     },
     {
       type: 'exercise',
       title: 'Trois minutes en naturaliste',
       text:
-        'Tu crois connaître la langue de ton partenaire. C’est possible, et c’est justement à vérifier : la plupart du temps, on ne l’a pas observée, on l’a devinée avec sa propre grille. Cette semaine, posture de naturaliste : des faits datés, pas de test, et les conclusions attendront d’avoir des preuves.',
+        'Tu crois connaître la langue de ton partenaire. C’est possible, et c’est justement à vérifier : la plupart du temps, **on ne l’a pas observée, on l’a devinée** avec sa propre grille. Cette semaine, posture de naturaliste : **des faits datés, pas de test**, et les conclusions attendront d’avoir des preuves.',
       steps: [
-        'Ce soir, au premier moment où vous partagez la même pièce, observe trois minutes et note un fait daté, un seul : ce que ton partenaire fait ou dit, exactement, sans conclusion.',
-        'Pendant une semaine, ajoute une ligne par jour : un geste spontané (envers toi ou envers un proche), une chose qu’il a reracontée ou gardée, une demande qui n’en avait pas l’air.',
-        'Au bout de sept lignes, cherche le canal qui revient. Trois indices qui convergent valent un verdict provisoire. Puis propose-le en question ouverte : personne ne connaît ton partenaire mieux que lui.',
+        'Ce soir, au premier moment où vous partagez la même pièce, observe trois minutes et note **un fait daté, un seul** : ce que ton partenaire fait ou dit, exactement, sans conclusion.',
+        'Pendant une semaine, ajoute **une ligne par jour** : un geste spontané (envers toi ou envers un proche), une chose qu’il a reracontée ou gardée, une demande qui n’en avait pas l’air.',
+        'Au bout de sept lignes, cherche le canal qui revient. **Trois indices qui convergent valent un verdict provisoire**. Puis propose-le en question ouverte : personne ne connaît ton partenaire mieux que lui.',
       ],
-      note: 'Réviser sur preuves est une victoire d’observation, pas un échec d’intuition.',
+      note: 'Réviser sur preuves est **une victoire** d’observation, pas un échec d’intuition.',
     },
     { type: 'h2', text: 'Et une fois que tu sais : parler une langue étrangère' },
     {
       type: 'p',
       text:
-        'Le savoir est un passeport : il ouvre la frontière, il ne parle pas à ta place. On n’apprend pas une langue en lisant sa grammaire, on l’apprend en la parlant mal d’abord. Trois règles pour les premiers gestes. **Commence ridiculement petit** : deux minutes maximum, à faible enjeu, renouvelable, c’est ce que B. J. Fogg a montré pour toute nouvelle habitude. **Garde ton accent** : on ne te demande pas de devenir ton partenaire, on te demande de parler sa langue avec ta touche, ton humour, ta brièveté. **Ne guette pas la réaction** : la joie se lit dans les jours d’après, et le geste réclamé s’annule.',
+        'Le savoir est un passeport : **il ouvre la frontière, il ne parle pas à ta place**. On n’apprend pas une langue en lisant sa grammaire, on l’apprend en la parlant mal d’abord. Trois règles pour les premiers gestes. **Commence ridiculement petit** : deux minutes maximum, à faible enjeu, renouvelable, c’est ce que B. J. Fogg a montré pour toute nouvelle habitude. **Garde ton accent** : on ne te demande pas de devenir ton partenaire, on te demande de parler sa langue avec ta touche, ton humour, ta brièveté. **Ne guette pas la réaction** : la joie se lit dans les jours d’après, et le geste réclamé s’annule.',
     },
     {
       type: 'p',
       text:
-        'Et si tu te dis « si je dois y penser, ce n’est pas sincère », renverse-le une bonne fois : l’effort ne falsifie pas un geste, il le signe. Un geste facile dit « ça ne m’a rien coûté » ; un geste choisi dans la langue de l’autre dit « j’ai pensé à toi assez longtemps pour sortir de ma langue maternelle ».',
+        'Et si tu te dis « si je dois y penser, ce n’est pas sincère », renverse-le une bonne fois : **l’effort ne falsifie pas un geste, il le signe**. Un geste facile dit « ça ne m’a rien coûté » ; un geste choisi dans la langue de l’autre dit « j’ai pensé à toi assez longtemps pour sortir de **ma langue maternelle** ».',
     },
     {
       type: 'cta',
-      text: 'La dimension Langages d’amour du programme MyLoveLab travaille tout ça en dix niveaux : ta langue et son origine, celle de ton partenaire, les gestes dans sa langue, les perches du quotidien, et votre dialecte à vous.',
+      text: 'La dimension Langages d’amour du programme MyLoveLab travaille tout ça en dix niveaux : ta langue et son origine, celle de ton partenaire, les gestes dans sa langue, les perches du quotidien, et **votre dialecte à vous**.',
       href: '/dimensions/langages-de-l-amour',
       label: 'Comprendre la dimension Langages',
     },
@@ -104,19 +104,19 @@ export const cinqLangagesPartenaire: BlogPost = {
   faq: [
     {
       q: 'Existe-t-il un test fiable des langages de l’amour ?',
-      a: 'Les tests déclaratifs ont une limite connue : on explique mal ses propres préférences, et on répond selon l’image qu’on veut donner. Le plus fiable reste l’observation de tes réactions : ce qui te blesse de façon disproportionnée, ce que tu redemandes, ce qui te remplit, ce que tu donnes spontanément. Le test MyLoveLab mesure comment l’affection circule chez vous, plutôt que de te faire choisir une langue dans une liste.',
+      a: 'Les tests déclaratifs ont une limite connue : on explique mal ses propres préférences, et on répond selon l’image qu’on veut donner. **Le plus fiable reste l’observation de tes réactions** : ce qui te blesse de façon disproportionnée, ce que tu redemandes, ce qui te remplit, ce que tu donnes spontanément. Le test MyLoveLab mesure **comment l’affection circule chez vous**, plutôt que de te faire choisir une langue dans une liste.',
     },
     {
       q: 'Peut-on avoir plusieurs langages de l’amour ?',
-      a: 'Tout le monde en a plusieurs. La recherche ne trouve pas de langage dominant unique : les personnes apprécient les cinq formes, à des degrés qui bougent avec les moments et les contextes. Ton profil est une photo du moment.',
+      a: '**Tout le monde en a plusieurs**. La recherche ne trouve pas de langage dominant unique : les personnes apprécient les cinq formes, à des degrés qui bougent avec les moments et les contextes. Ton profil est **une photo du moment**.',
     },
     {
       q: 'Mon partenaire et moi n’avons pas le même langage, est-ce un problème ?',
-      a: 'Non. Un couple n’a pas besoin d’être assorti, il a besoin de se répondre, et ça s’apprend. Ce qui coûte, ce n’est pas la différence, c’est de continuer à envoyer sur un canal que l’autre ne lit pas en concluant que l’amour manque.',
+      a: 'Non. Un couple n’a pas besoin d’être assorti, il a **besoin de se répondre, et ça s’apprend**. Ce qui coûte, **ce n’est pas la différence**, c’est de continuer à envoyer sur un canal que l’autre ne lit pas en concluant que l’amour manque.',
     },
     {
       q: 'Comment parler un langage qui n’est pas le mien sans que ça sonne faux ?',
-      a: 'En commençant petit, deux minutes maximum, et en gardant ton accent : ta brièveté, ton humour, ta sobriété. L’effort ne falsifie pas un geste, il le signe. Et la maladresse des premiers gestes est la preuve que tu t’entraînes vraiment.',
+      a: 'En commençant petit, **deux minutes maximum**, et en gardant ton accent : ta brièveté, ton humour, ta sobriété. L’effort ne falsifie pas un geste, il le signe. Et la maladresse des premiers gestes est **la preuve que tu t’entraînes vraiment**.',
     },
   ],
   references: [

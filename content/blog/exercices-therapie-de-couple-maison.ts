@@ -19,7 +19,7 @@ export const exercicesTherapieDeCoupleMaison: BlogPost = {
     {
       type: 'p',
       text:
-        'Pas de la thérapie au sens strict : un thérapeute apporte un regard extérieur, un cadre, et une capacité à tenir ce qui déborde. Mais ce que la recherche a identifié comme efficace dans les couples qui vont bien n’a rien de mystérieux. John Gottman l’a résumé après des décennies d’observation : les couples solides ne sont pas des gens naturellement doués, ils font des choses **précises, observables, et surtout apprenables**. Les sept exercices ci-dessous en font partie. Ils viennent du programme MyLoveLab, où chacun est travaillé sur un niveau entier ; ici, tu as la version de départ.',
+        'Pas de la thérapie au sens strict : un thérapeute apporte **un regard extérieur, un cadre**, et une capacité à tenir ce qui déborde. Mais ce que la recherche a identifié comme efficace dans les couples qui vont bien n’a rien de mystérieux. John Gottman l’a résumé après des décennies d’observation : les couples solides ne sont pas des gens naturellement doués, ils font des choses **précises, observables, et surtout apprenables**. Les sept exercices ci-dessous en font partie. Ils viennent du programme MyLoveLab, où chacun est travaillé sur un niveau entier ; ici, tu as la version de départ.',
     },
     {
       type: 'p',
@@ -41,7 +41,7 @@ export const exercicesTherapieDeCoupleMaison: BlogPost = {
     {
       type: 'p',
       text:
-        'Reformuler, c’est redire avec tes mots l’essentiel de ce que tu as compris, puis vérifier : « c’est ça ? ». C’est le seul outil qui fait deux choses à la fois : montrer à l’autre qu’il a été entendu, et tuer les malentendus à la naissance. Les programmes de prévention comme PREP (Markman, Stanley et Blumberg) en ont fait la pièce maîtresse de leurs protocoles de parole et d’écoute. Deux pièges : le perroquet, qui répète mot pour mot, et l’interprétation sauvage, qui réécrit le vécu de l’autre.',
+        'Reformuler, c’est redire avec tes mots l’essentiel de ce que tu as compris, puis vérifier : « c’est ça ? ». C’est le seul outil qui fait deux choses à la fois : montrer à l’autre qu’il a été entendu, et **tuer les malentendus à la naissance**. Les programmes de prévention comme PREP (Markman, Stanley et Blumberg) en ont fait la pièce maîtresse de leurs protocoles de parole et d’écoute. Deux pièges : **le perroquet**, qui répète mot pour mot, et **l’interprétation sauvage**, qui réécrit le vécu de l’autre.',
     },
     {
       type: 'p',
@@ -68,7 +68,7 @@ export const exercicesTherapieDeCoupleMaison: BlogPost = {
     {
       type: 'p',
       text:
-        'Une dispute terminée n’est pas finie. Ce qui n’est pas compris se rejouera, même sujet, mêmes répliques. Le débrief est un rendez-vous à froid, entre le lendemain et quelques jours après, avec un renversement : il n’y a pas une vérité mais deux films, vrais et incomplets. Réussir, c’est que chacun ait vu le film de l’autre, pas établir le bon. C’est le cœur du travail d’après-conflit décrit par Gottman et Julie Schwartz Gottman.',
+        'Une dispute terminée n’est pas finie. **Ce qui n’est pas compris se rejouera**, même sujet, mêmes répliques. Le débrief est un rendez-vous à froid, entre le lendemain et quelques jours après, avec un renversement : il n’y a pas une vérité mais **deux films, vrais et incomplets**. Réussir, c’est que chacun ait vu le film de l’autre, pas établir le bon. C’est le cœur du travail d’après-conflit décrit par Gottman et Julie Schwartz Gottman.',
     },
     {
       type: 'p',
@@ -79,15 +79,15 @@ export const exercicesTherapieDeCoupleMaison: BlogPost = {
     {
       type: 'p',
       text:
-        'Trente minutes, une fois par semaine, créneau fixe, lieu agréable. C’est le rituel que Gottman recommande sous le nom de « state of the union », et c’est probablement l’exercice le plus rentable de cette liste, parce qu’il libère toutes les autres soirées : ce qui a un rendez-vous n’a plus besoin d’exploser un mardi. Le format tient en quatre temps, et l’ordre est sacré.',
+        'Trente minutes, une fois par semaine, créneau fixe, lieu agréable. C’est le rituel que Gottman recommande sous le nom de « state of the union », et c’est probablement **l’exercice le plus rentable** de cette liste, parce qu’il libère toutes les autres soirées : ce qui a un rendez-vous **n’a plus besoin d’exploser un mardi**. Le format tient en quatre temps, et l’ordre est sacré.',
     },
     {
       type: 'ol',
       items: [
         '**Les appréciations.** Chacun en offre trois, précises. Rien d’autre ne commence avant : un réservoir rempli ouvre l’écoute.',
-        '**Ce qui a bien marché** cette semaine dans le couple.',
+        'Ce qui a **bien marché** cette semaine dans le couple.',
         '**Un seul point à discuter**, ouvert en douceur, avec une première phrase préparée. Pas un tribunal de rattrapage des six derniers mois.',
-        '**Les demandes de la semaine** : concrètes, positives, réalisables.',
+        'Les demandes de la semaine : concrètes, **positives, réalisables**.',
       ],
     },
     {
@@ -110,7 +110,7 @@ export const exercicesTherapieDeCoupleMaison: BlogPost = {
     {
       type: 'p',
       text:
-        'Le mépris, sarcasme, condescendance, yeux au ciel, est dans les travaux de Gottman le prédicteur numéro un de séparation. Et il ne naît pas pendant les disputes : il naît entre elles, dans le procès permanent qu’on tient dans sa tête contre l’autre. Il se soigne au même endroit, par une culture d’appréciation : Gottman et Levenson ont observé chez les couples stables autour de cinq interactions positives pour une négative, même en désaccord. Ce n’est pas un quota, c’est une direction.',
+        'Le mépris, sarcasme, condescendance, yeux au ciel, est dans les travaux de Gottman **le prédicteur numéro un de séparation**. Et il ne naît pas pendant les disputes : il naît entre elles, dans le procès permanent qu’on tient dans sa tête contre l’autre. Il se soigne au même endroit, par une culture d’appréciation : Gottman et Levenson ont observé chez les couples stables autour de **cinq interactions positives pour une négative**, même en désaccord. Ce n’est pas un quota, c’est une direction.',
     },
     {
       type: 'p',
@@ -134,7 +134,7 @@ export const exercicesTherapieDeCoupleMaison: BlogPost = {
     {
       type: 'p',
       text:
-        'Consulter n’est pas le dernier recours des couples qui coulent, c’est un outil des couples qui tiennent. Les signaux sans drame : des débordements qui se rapprochent, le même épisode qui revient identique malgré les débriefs, un désaccord qui s’est remilitarisé, ou deux bonnes volontés qui n’y arrivent pas. La seule vraie erreur de timing, c’est d’attendre le point de rupture. Et si tu as peur de l’autre, si tu te sens contrôlé, ce n’est plus un conflit : aucun exercice ne s’applique.',
+        'Consulter n’est pas le dernier recours des couples qui coulent, **c’est un outil des couples qui tiennent**. Les signaux sans drame : des débordements qui se rapprochent, le même épisode qui revient identique malgré les débriefs, un désaccord qui s’est remilitarisé, ou deux bonnes volontés qui n’y arrivent pas. La seule vraie erreur de timing, c’est d’attendre le point de rupture. Et si tu as peur de l’autre, si tu te sens contrôlé, **ce n’est plus un conflit** : aucun exercice ne s’applique.',
     },
     {
       type: 'cta',
@@ -146,11 +146,11 @@ export const exercicesTherapieDeCoupleMaison: BlogPost = {
   faq: [
     {
       q: 'Ces exercices marchent-ils si mon partenaire ne veut pas les faire ?',
-      a: 'La plupart, oui, parce qu’ils se font depuis ta position : demander « des solutions ou une oreille ? », reformuler, poser une pause avec heure de retour, dire trois appréciations. Dans un système à deux, un seul qui change de pas change la danse. L’état des lieux et le débrief demandent l’autre, mais ils ont une version solo par écrit.',
+      a: 'La plupart, oui, parce qu’ils se font depuis ta position : demander « des solutions ou une oreille ? », reformuler, poser une pause avec heure de retour, dire trois appréciations. Dans un système à deux, **un seul qui change de pas change la danse**. L’état des lieux et le débrief demandent l’autre, mais ils ont **une version solo par écrit**.',
     },
     {
       q: 'Combien de temps faut-il pour voir un effet ?',
-      a: 'Certains outils changent la température d’une conversation dès la première fois : la question « solutions ou oreille ? », la reformulation, la pause. Ce qui prend des semaines, c’est qu’ils sortent tout seuls, sans y penser. On ne promet pas de délai.',
+      a: 'Certains outils **changent la température d’une conversation** dès la première fois : la question « solutions ou oreille ? », la reformulation, la pause. Ce qui prend des semaines, c’est qu’ils **sortent tout seuls, sans y penser**. On ne promet pas de délai.',
     },
     {
       q: 'Faut-il faire tous les exercices ?',
@@ -158,7 +158,7 @@ export const exercicesTherapieDeCoupleMaison: BlogPost = {
     },
     {
       q: 'Ces exercices remplacent-ils une thérapie de couple ?',
-      a: 'Non. Ils reprennent des gestes que la recherche a identifiés comme efficaces, mais un thérapeute apporte un cadre, un regard extérieur et une capacité à tenir ce qui déborde. Si les débordements se rapprochent, si vous avez peur l’un de l’autre, ou si deux bonnes volontés n’y arrivent pas, consultez.',
+      a: 'Non. Ils reprennent des gestes que la recherche a identifiés comme efficaces, mais un thérapeute apporte **un cadre, un regard extérieur** et une capacité à tenir ce qui déborde. Si les débordements se rapprochent, **si vous avez peur l’un de l’autre**, ou si deux bonnes volontés n’y arrivent pas, consultez.',
     },
   ],
   references: [

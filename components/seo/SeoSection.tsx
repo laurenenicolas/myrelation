@@ -45,7 +45,11 @@ export function SeoH2({ children }: { children: React.ReactNode }) {
 }
 
 export function SeoP({ children }: { children: React.ReactNode }) {
-  return <p className="text-[16px] leading-relaxed text-[#5A5A5A]">{children}</p>;
+  return (
+    <p className="text-[16px] leading-relaxed text-[#5A5A5A] [&_strong]:font-bold [&_strong]:text-[#2A2A2A]">
+      {children}
+    </p>
+  );
 }
 
 export function SeoList({ items }: { items: { title: string; text: string; href?: string }[] }) {
@@ -89,7 +93,7 @@ export function SeoFaq({ items }: { items: FaqItem[] }) {
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M12 5v14m-7-7h14" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round"/></svg>
             </span>
           </summary>
-          <p className="mt-3 text-[15px] leading-relaxed text-[#5A5A5A] max-w-2xl">
+          <p className="mt-3 text-[15px] leading-relaxed text-[#5A5A5A] max-w-2xl [&_strong]:font-bold [&_strong]:text-[#2A2A2A]">
             <Inline text={it.a} />
           </p>
         </details>
