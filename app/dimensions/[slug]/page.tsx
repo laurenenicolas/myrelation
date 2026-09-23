@@ -91,8 +91,8 @@ export default async function DimensionPageRoute({ params }: { params: Promise<{
 
           <h2>Les signes que ça coince</h2>
           <ul className="dim-signs" style={dimVars}>
-            {d.signs.map((s) => (
-              <li key={s}><Inline text={s} /></li>
+            {d.signs.map((s, i) => (
+              <li key={i}><Inline text={s} /></li>
             ))}
           </ul>
 
@@ -125,8 +125,8 @@ export default async function DimensionPageRoute({ params }: { params: Promise<{
             <h3>{d.programme.exercise.title}</h3>
             <p><Inline text={d.programme.exercise.text} /></p>
             <ol>
-              {d.programme.exercise.steps.map((s) => (
-                <li key={s}><Inline text={s} /></li>
+              {d.programme.exercise.steps.map((s, i) => (
+                <li key={i}><Inline text={s} /></li>
               ))}
             </ol>
             {d.programme.exercise.note ? (
