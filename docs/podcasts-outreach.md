@@ -48,6 +48,13 @@ MyLoveLab, mylovelab.fr
 | Chagrins d'amour | Instagram @chagrinsdamour ou chagrinsdamour.home.blog |
 | Le Cœur sur la table | Binge Audio, binge.audio (contact) |
 | AMOURS (Léa Bordier) | adresse publique sur son site : lea.bordier@gmail.com |
+| Couples En Thérapie (Mathilde Defer) | page Spotify for Creators (creators.spotify.com/pod/profile/mathilde-defer) ou Instagram |
+| Couple et amour (Gwenn Melscoët) | page Spotify / Apple de l'émission, ou son site de thérapeute |
+| Les chemins du couple (Céline Domecq) | contact@celine-domecq.com (adresse publique) |
+| Amour, Café & Thérapie (Laura Baldini) | mllelaurabaldini.com |
+| Raviver le désir sexuel (François Renaud) | francois-renaud.mykajabi.com |
+| Émotions (Louie Media) | louiemedia.com (contact) |
+| Yes, I Do ! (Carole Rocha) | podcast.yesido@gmail.com (adresse publique) |
 
 Les émissions en « liens seulement » (France Culture, ARTE Radio, Canal-U) n'ont pas besoin d'être prévenues : un lien vers une page publique ne demande aucune autorisation.
 

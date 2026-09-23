@@ -5,14 +5,14 @@ import { SiteHeader } from '../../components/site/SiteHeader';
 import { SiteFooter } from '../../components/site/SiteFooter';
 import { Inline } from '../../components/site/Inline';
 import { PodcastPlayer } from '../../components/site/PodcastPlayer';
-import { podcasts, podcastGroups, type Podcast } from '../../content/podcasts';
-import { getDimensionPage } from '../../content/dimensions';
+import { podcasts, dimensionIntros, type Podcast } from '../../content/podcasts';
+import { dimensionPages, getDimensionPage } from '../../content/dimensions';
 import { getDimensionMeta } from '../programme/data/dimensions';
 import '../../components/site/site.css';
 
 const TITLE = 'Podcasts sur le couple : notre sélection';
 const DESCRIPTION =
-  'Les podcasts qu’on recommande pour comprendre son couple : thérapeutes, psychologues, témoignages. Classés par dimension, avec les lecteurs officiels.';
+  'Les podcasts qu’on recommande pour comprendre son couple, classés selon les 7 dimensions du test : thérapeutes, psychologues, témoignages, avec les lecteurs officiels.';
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -50,6 +50,11 @@ const breadcrumb = {
   ],
 };
 
+const STATUT_LABEL: Record<NonNullable<Podcast['statut']>, string> = {
+  terminee: 'Série terminée',
+  pause: 'En pause',
+};
+
 function DimensionTags({ slugs }: { slugs: string[] }) {
   return (
     <div className="podcast-tags">
@@ -77,7 +82,7 @@ function PodcastCard({ p }: { p: Podcast }) {
     <article className="podcast-card" id={p.slug}>
       <div className="podcast-head">
         <h3 className="podcast-name">{p.name}</h3>
-        {p.statut === 'terminee' ? <span className="podcast-badge">Série terminée</span> : null}
+        {p.statut ? <span className="podcast-badge">{STATUT_LABEL[p.statut]}</span> : null}
       </div>
       <p className="podcast-host">
         <strong>{p.host}</strong>, {p.who}
@@ -99,6 +104,9 @@ function PodcastCard({ p }: { p: Podcast }) {
 }
 
 export default function PodcastsPage() {
+  const withPlayer = podcasts.filter((p) => p.embed);
+  const linksOnly = podcasts.filter((p) => !p.embed);
+
   return (
     <div className="site-page">
       <SiteHeader />
@@ -114,31 +122,66 @@ export default function PodcastsPage() {
 
         <article className="prose-mll">
           <p>
-            On écoute beaucoup de podcasts sur le couple. Voici ceux qui nous semblent <strong>les plus justes et les plus utiles</strong>, classés selon les
-            dimensions du test : des thérapeutes et des psychologues qui expliquent, des personnes qui racontent. <strong>Aucun n’est lié à MyLoveLab</strong> : on
-            les recommande parce qu’ils sont bons, et on vous envoie écouter chez eux.
+            On écoute beaucoup de podcasts sur le couple. Voici ceux qui nous semblent <strong>les plus justes et les plus utiles</strong>, classés selon{' '}
+            <Link href="/dimensions">les 7 dimensions du test</Link>, avec <strong>au moins 3 émissions par dimension</strong> : des thérapeutes et des psychologues
+            qui expliquent, des personnes qui racontent. <strong>Aucun n’est lié à MyLoveLab</strong> : on les recommande parce qu’ils sont bons, et on vous envoie
+            écouter chez eux.
           </p>
           <p>
-            Le lecteur de chaque émission ne se charge que si vous cliquez dessus. Pour aller plus loin après l’écoute, chaque fiche renvoie vers{' '}
-            <Link href="/dimensions">la dimension du couple</Link> qu’elle éclaire.
+            Le lecteur de chaque émission ne se charge que si vous cliquez dessus. Les émissions dont les droits ne permettent pas d’intégrer un lecteur sont
+            regroupées <a href="#liens">en fin de page</a>, avec un lien direct.
           </p>
         </article>
 
-        {podcastGroups.map((g) => {
-          const items = podcasts.filter((p) => p.group === g.key);
-          if (items.length === 0) return null;
+        <nav aria-label="Sommaire" className="podcast-toc">
+          {dimensionPages.map((d) => (
+            <a key={d.slug} href={`#dim-${d.slug}`} className="podcast-toc-link">
+              {d.shortName}
+            </a>
+          ))}
+        </nav>
+
+        {dimensionPages.map((d) => {
+          const full = withPlayer.filter((p) => p.primary === d.slug);
+          const refs = podcasts.filter((p) => p.dimensions.includes(d.slug) && !(p.primary === d.slug && p.embed));
           return (
-            <section key={g.key} className="podcast-group" aria-labelledby={`groupe-${g.key}`}>
-              <h2 id={`groupe-${g.key}`}>{g.title}</h2>
-              <p className="podcast-group-intro">{g.intro}</p>
+            <section key={d.slug} className="podcast-group" id={`dim-${d.slug}`} aria-labelledby={`titre-${d.slug}`}>
+              <h2 id={`titre-${d.slug}`}>{d.name}</h2>
+              <p className="podcast-group-intro">{dimensionIntros[d.slug]}</p>
               <div className="podcast-grid">
-                {items.map((p) => (
+                {full.map((p) => (
                   <PodcastCard key={p.slug} p={p} />
                 ))}
               </div>
+              {refs.length > 0 ? (
+                <p className="podcast-refs">
+                  <span className="podcast-refs-label">Aussi pour cette dimension :</span>{' '}
+                  {refs.map((p, i) => (
+                    <span key={p.slug}>
+                      {i > 0 ? ' · ' : ''}
+                      <a href={`#${p.slug}`}>{p.name}</a>
+                      {p.embed ? '' : ' (lien)'}
+                    </span>
+                  ))}
+                </p>
+              ) : null}
             </section>
           );
         })}
+
+        {linksOnly.length > 0 ? (
+          <section className="podcast-group" id="liens" aria-labelledby="titre-liens">
+            <h2 id="titre-liens">À écouter sur leurs plateformes</h2>
+            <p className="podcast-group-intro">
+              Excellentes émissions dont les droits ne permettent pas d’intégrer le lecteur ici : on vous y envoie directement.
+            </p>
+            <div className="podcast-grid">
+              {linksOnly.map((p) => (
+                <PodcastCard key={p.slug} p={p} />
+              ))}
+            </div>
+          </section>
+        ) : null}
 
         <p className="podcast-note">
           Ces émissions appartiennent à leurs auteurs et à leurs producteurs. MyLoveLab n’héberge aucun fichier audio : les lecteurs sont ceux
