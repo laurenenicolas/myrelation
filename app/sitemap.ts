@@ -22,6 +22,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/methode`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${base}/a-propos`, lastModified: now, changeFrequency: 'yearly', priority: 0.5 },
     { url: `${base}/relation-toxique`, lastModified: now, changeFrequency: 'yearly', priority: 0.6 },
+    { url: `${base}/podcasts`, lastModified: now, changeFrequency: 'monthly', priority: 0.6 },
     { url: `${base}/contact`, lastModified: now, changeFrequency: 'yearly', priority: 0.3 },
   ];
 
