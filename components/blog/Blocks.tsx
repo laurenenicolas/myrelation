@@ -1,29 +1,8 @@
 import Link from 'next/link';
 import type { Block } from '../../content/blog/types';
+import { Inline } from '../site/Inline';
 
-/** Rend **gras** et [liens](/chemin) inline sans dépendance. */
-export function Inline({ text }: { text: string }) {
-  const parts = text.split(/(\*\*[^*]+\*\*|\[[^\]]+\]\([^)]+\))/g);
-  return (
-    <>
-      {parts.map((part, i) => {
-        if (part.startsWith('**') && part.endsWith('**')) {
-          return <strong key={i}>{part.slice(2, -2)}</strong>;
-        }
-        const link = /^\[([^\]]+)\]\(([^)]+)\)$/.exec(part);
-        if (link) {
-          const [, label, href] = link;
-          return href.startsWith('/') ? (
-            <Link key={i} href={href}>{label}</Link>
-          ) : (
-            <a key={i} href={href} target="_blank" rel="noopener noreferrer">{label}</a>
-          );
-        }
-        return <span key={i}>{part}</span>;
-      })}
-    </>
-  );
-}
+export { Inline };
 
 export function Blocks({ blocks, accent }: { blocks: Block[]; accent: string }) {
   return (

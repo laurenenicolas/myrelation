@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import JsonLd from '../JsonLd';
+import { Inline, plainText } from '../site/Inline';
 
 /**
  * Briques partagées par les blocs de contenu SSR de /test et /programme :
@@ -75,7 +76,7 @@ export function SeoFaq({ items }: { items: FaqItem[] }) {
     mainEntity: items.map((it) => ({
       '@type': 'Question',
       name: it.q,
-      acceptedAnswer: { '@type': 'Answer', text: it.a },
+      acceptedAnswer: { '@type': 'Answer', text: plainText(it.a) },
     })),
   };
   return (
@@ -88,7 +89,9 @@ export function SeoFaq({ items }: { items: FaqItem[] }) {
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M12 5v14m-7-7h14" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round"/></svg>
             </span>
           </summary>
-          <p className="mt-3 text-[15px] leading-relaxed text-[#5A5A5A] max-w-2xl">{it.a}</p>
+          <p className="mt-3 text-[15px] leading-relaxed text-[#5A5A5A] max-w-2xl">
+            <Inline text={it.a} />
+          </p>
         </details>
       ))}
       <JsonLd data={jsonLd} />

@@ -58,7 +58,7 @@ export const langages: DimensionPage = {
       { n: 4, title: 'Parler une langue étrangère', line: 'le passeport, l’accent plutôt que le costume, la méthode des gestes minuscules, l’art de la maladresse, ton premier bilan de bilingue.' },
       { n: 5, title: 'Les tentatives de connexion', line: 'les perches invisibles, l’art du déguisement, les trois réponses, rattraper les balles avec un « pas maintenant » honnête, la température du couple.' },
       { n: 6, title: 'Le réservoir au quotidien', line: 'le compte commun invisible, la loi du change, les retraits ordinaires et la rustine express, l’entretien plutôt que le sauvetage.' },
-      { n: 7, title: 'Les langages sous stress', line: 'quand la traduction casse, ta langue de stress et celle de «p», les gestes à basse bande passante qui fonctionnent encore, se retraduire après.' },
+      { n: 7, title: 'Les langages sous stress', line: 'quand la traduction casse, ta langue de stress et celle de l’autre, les gestes à basse bande passante qui fonctionnent encore, se retraduire après.' },
       { n: 8, title: 'Votre dialecte', line: 'd’interprète à auteur : l’inventaire des mots, gestes, rituels et références à vous, cultiver sans embaumer, semer sans décréter.' },
       { n: 9, title: 'Quand les langages s’opposent', line: 'l’opposition sans coupable, la demande n’est pas le besoin, gagner à deux sans marchander, les zones dures, l’accord de langues.' },
       { n: 10, title: 'Votre langue commune', line: 'le toit de la charte, une page qui vous ressemble, les rendez-vous de la charte, la vie sans le manuel.' },

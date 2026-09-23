@@ -51,13 +51,13 @@ export const intimite: DimensionPage = {
     intro:
       'Dix niveaux, en trois phases. Comprendre : les formes de l’intimité, le fonctionnement du désir, le paradoxe amour et désir. Pratiquer : desserrer les freins, préparer le terrain, tenir debout sous le regard, raviver, respirer. Co-créer : traverser les déserts, et assembler votre laboratoire intime. Le registre est sensuel, jamais explicite, et tout se propose, rien ne s’impose.',
     levels: [
-      { n: 1, title: 'Les visages de l’intimité', line: 'se laisser voir, l’escalier de la proximité (petit et vrai bat grand et rare), la carte intérieure de «p» qui se périme, la porte plutôt que le levier.' },
+      { n: 1, title: 'Les visages de l’intimité', line: 'se laisser voir, l’escalier de la proximité (petit et vrai bat grand et rare), la carte intérieure de l’autre qui se périme, la porte plutôt que le levier.' },
       { n: 2, title: 'Comment fonctionne ton désir', line: 'le malentendu de l’étincelle, les deux chemins du désir, le cercle plutôt que la ligne droite, deux profils sous le même toit.' },
       { n: 3, title: 'Le paradoxe amour et désir', line: 'les deux appétits, l’écart disparu (personne ne désire son propre bras), la distance moyenne, l’air plutôt que le manque fabriqué, votre balance.' },
       { n: 4, title: 'Tes accélérateurs et tes freins', line: 'deux pédales indépendantes, ton accélérateur qui manque de place, tes freins comme système de sécurité, le contexte est roi, desserrer d’abord.' },
       { n: 5, title: 'Préparer le terrain', line: 'ton corps lit le climat avant toi, les quatre piliers (le non accueilli, le corps respecté, l’imperfection permise, le retour après tension), réparer en 24 heures, le sas du soir.' },
       { n: 6, title: 'Rester toi sous son regard', line: 'ni te fondre ni te couper, le regard emprunté, dire une vérité qui tient debout, la franchise se finance, deux personnes entières qui se choisissent.' },
-      { n: 7, title: 'Raviver', line: 'on ne s’ennuie pas de l’autre, on s’ennuie de ne plus grandir ensemble : la vraie nouveauté, rater ensemble, re-voir «p», le rendez-vous inédit.' },
+      { n: 7, title: 'Raviver', line: 'on ne s’ennuie pas de l’autre, on s’ennuie de ne plus grandir ensemble : la vraie nouveauté, rater ensemble, re-voir l’autre, le rendez-vous inédit.' },
       { n: 8, title: 'Éros et distance', line: 'le désir comme mouvement, les jardins séparés, partir tranquille, les deux premières minutes du retour, l’écologie de la respiration.' },
       { n: 9, title: 'Traverser les déserts', line: 'une saison, pas un verdict : démonter la dette et le compteur, sortir du cycle pression-retrait, les gestes sans suite, le plan de traversée et les deux portes.' },
       { n: 10, title: 'Votre laboratoire intime', line: 'le fronton du oui qui a envie, les conversations d’exploration à froid et en riant, une intimité qui évolue, l’assemblage.' },

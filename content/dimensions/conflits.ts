@@ -57,7 +57,7 @@ export const conflits: DimensionPage = {
       { n: 5, title: 'Le conflit constructif', line: 'mener un désaccord au lieu de le subir : ouvrir avec un rendez-vous, tenir en écoutant pour comprendre, construire la troisième solution, atterrir.' },
       { n: 6, title: 'Réparer après la dispute', line: 'le débrief à froid et ses trois questions, deux films pour une dispute, l’excuse pleine sans « si » ni « mais », et les perches en pleine montée.' },
       { n: 7, title: 'Les problèmes perpétuels', line: 'reconnaître un désaccord qui reviendra toujours, entendre le rêve sous la position, démilitariser, et écrire le contrat du perpétuel.' },
-      { n: 8, title: 'Les blessures anciennes', line: 'quand la réaction dépasse la situation : les points sensibles, la phrase de désamorçage, accueillir l’écho de «p» sans jamais diagnostiquer.' },
+      { n: 8, title: 'Les blessures anciennes', line: 'quand la réaction dépasse la situation : les points sensibles, la phrase de désamorçage, accueillir l’écho de l’autre sans jamais diagnostiquer.' },
       { n: 9, title: 'La haute intensité, et la frontière', line: 'suspendre quand ça déborde, la frontière avec la violence (peur, contrôle, asymétrie), le plan de haute intensité, l’aide comme outil des couples qui tiennent.' },
       { n: 10, title: 'La charte de votre couple', line: 'le droit au désaccord, les lignes rouges, le signal convenu, le protocole d’après, la clause d’indulgence : une façon de vous disputer qui tient sur une page.' },
     ],

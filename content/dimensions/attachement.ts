@@ -18,7 +18,7 @@ export const attachement: DimensionPage = {
   ],
   signs: [
     'Un message sans réponse pendant deux heures te met dans un état que tu trouves toi-même disproportionné.',
-    'Après un moment très proche, tu as besoin d’air, ou tu te surprends à lister les défauts de «p».',
+    'Après un moment très proche, tu as besoin d’air, ou tu te surprends à lister les défauts de l’autre.',
     'Tu relances, tu questionnes, tu guettes, et plus tu le fais, plus l’autre s’éloigne.',
     'Tu te tais pour ne pas empirer, et l’autre prend ton silence pour de l’indifférence.',
     'Vous tournez dans la même boucle : l’un poursuit, l’autre se retire, et personne ne veut ça.',
@@ -69,7 +69,7 @@ export const attachement: DimensionPage = {
       text:
         'Le grand malentendu à dissoudre : accessible ne veut pas dire disponible. Personne ne peut être disponible en permanence, et le promettre fabrique des dettes impossibles. Ce que le système de ton ou ta partenaire a besoin de savoir, c’est autre chose : que la porte a une sonnette qui fonctionne. Ce qui abîme n’est jamais le délai, c’est le flou.',
       steps: [
-        'La prochaine fois qu’un signal de «p» arrive au mauvais moment (tu es occupé·e, à plat, ailleurs dans ta tête), repère ton réflexe habituel : le « hmm », le « on verra », le silence.',
+        'La prochaine fois qu’un signal de l’autre arrive au mauvais moment (tu es occupé·e, à plat, ailleurs dans ta tête), repère ton réflexe habituel : le « hmm », le « on verra », le silence.',
         'Remplace-le par un rendez-vous net, en une phrase : « là je ne peux pas vraiment, mais à 21 h je suis tout à toi. »',
         'Tiens l’heure. C’est elle qui transforme un « pas maintenant » en geste de sécurité complet.',
       ],

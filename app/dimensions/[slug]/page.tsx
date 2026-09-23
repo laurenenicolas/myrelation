@@ -5,6 +5,7 @@ import JsonLd from '../../../components/JsonLd';
 import { SiteHeader } from '../../../components/site/SiteHeader';
 import { SiteFooter } from '../../../components/site/SiteFooter';
 import { SeoFaq } from '../../../components/seo/SeoSection';
+import { Inline } from '../../../components/site/Inline';
 import { dimensionPages, getDimensionPage, type DimensionPage } from '../../../content/dimensions';
 import { postsForDimension } from '../../../content/blog';
 import { getDimensionMeta } from '../../programme/data/dimensions';
@@ -85,31 +86,31 @@ export default async function DimensionPageRoute({ params }: { params: Promise<{
         <article className="prose-mll">
           <h2>Ce que recouvre cette dimension</h2>
           {d.intro.map((p, i) => (
-            <p key={i}>{p}</p>
+            <p key={i}><Inline text={p} /></p>
           ))}
 
           <h2>Les signes que ça coince</h2>
           <ul className="dim-signs" style={dimVars}>
             {d.signs.map((s) => (
-              <li key={s}>{s}</li>
+              <li key={s}><Inline text={s} /></li>
             ))}
           </ul>
 
           <h2>Ce que dit la recherche</h2>
           {d.research.map((p, i) => (
-            <p key={i}>{p}</p>
+            <p key={i}><Inline text={p} /></p>
           ))}
 
           <h2>Comment MyLoveLab la mesure</h2>
           {d.measure.map((p, i) => (
-            <p key={i}>{p}</p>
+            <p key={i}><Inline text={p} /></p>
           ))}
           <p>
             <Link href="/test">Mesurer ta dimension {d.shortName} en 15 minutes</Link>
           </p>
 
           <h2>Comment le programme la travaille</h2>
-          <p>{d.programme.intro}</p>
+          <p><Inline text={d.programme.intro} /></p>
           <ol className="dim-levels" style={dimVars}>
             {d.programme.levels.map((l) => (
               <li key={l.n}>
@@ -122,13 +123,15 @@ export default async function DimensionPageRoute({ params }: { params: Promise<{
           <aside className="dim-exercise" style={{ borderColor: deep }}>
             <span className="kicker-small" style={{ color: deep }}>Exercice à faire ce soir · niveau {d.programme.exercise.level}</span>
             <h3>{d.programme.exercise.title}</h3>
-            <p>{d.programme.exercise.text}</p>
+            <p><Inline text={d.programme.exercise.text} /></p>
             <ol>
               {d.programme.exercise.steps.map((s) => (
-                <li key={s}>{s}</li>
+                <li key={s}><Inline text={s} /></li>
               ))}
             </ol>
-            {d.programme.exercise.note ? <p className="dim-exercise-note">{d.programme.exercise.note}</p> : null}
+            {d.programme.exercise.note ? (
+              <p className="dim-exercise-note"><Inline text={d.programme.exercise.note} /></p>
+            ) : null}
           </aside>
 
           <h2>Questions fréquentes</h2>

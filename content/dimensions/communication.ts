@@ -24,7 +24,7 @@ export const communication: DimensionPage = {
     'Vous vous disputez « pour rien » : un tube de dentifrice, une heure de retard, un ton.',
     'Tu gardes des choses pour toi pour préserver la paix, puis tout sort d’un coup, en pire.',
     'Certaines phrases reviennent en boucle depuis des mois : « tu ne m’écoutes jamais », « fais comme tu veux ».',
-    'Vous ne vous posez plus de questions l’un sur l’autre : tu crois connaître «p» par cœur, dans sa version d’il y a trois ans.',
+    'Vous ne vous posez plus de questions l’un sur l’autre : tu crois connaître l’autre par cœur, dans sa version d’il y a trois ans.',
   ],
   research: [
     'John Gottman a passé plus de quarante ans à observer des couples parler de leurs désaccords, en laboratoire et sur la durée. Avec Sybil Carrère, il a montré en 1999 qu’en analysant seulement les trois premières minutes d’une conversation conflictuelle, on pouvait prédire comment elle allait finir, et même la trajectoire du couple sur les années suivantes. Les conversations finissent presque toujours sur la note où elles commencent : d’où l’importance du démarrage en douceur, une première phrase choisie plutôt qu’un reproche lancé à la volée.',
@@ -56,7 +56,7 @@ export const communication: DimensionPage = {
       { n: 4, title: 'Les 4 cavaliers et leurs antidotes', line: 'critique, défensive, mépris, dérobade : les reconnaître chez toi d’abord, et l’antidote de chacun dans la minute.' },
       { n: 5, title: 'Le démarrage en douceur', line: 'tout se joue en trois minutes : pas d’embuscade, demander le moment, une première phrase préparée, et vider son stock avant qu’il déborde.' },
       { n: 6, title: 'Réparer en pleine conversation', line: 'la pause de vingt minutes avec heure de retour, ne pas ruminer, revenir par le bas, et le kit de réparation du couple.' },
-      { n: 7, title: 'Les conversations qui comptent', line: 'la carte de «p» qui se périme en silence, les quatre transitions du quotidien, l’état des lieux hebdomadaire de trente minutes.' },
+      { n: 7, title: 'Les conversations qui comptent', line: 'la carte de l’autre qui se périme en silence, les quatre transitions du quotidien, l’état des lieux hebdomadaire de trente minutes.' },
       { n: 8, title: 'Décoder l’implicite', line: 'les messages jamais prononcés, l’émotion sous l’émotion, les questions d’amour mal posées, monter d’un étage quand ça tourne en rond.' },
       { n: 9, title: 'Communiquer sous tension', line: 'les désaccords qui ne se résolvent jamais, sortir de l’enlisement en arrêtant de convaincre, la conversation sensible en trois temps.' },
       { n: 10, title: 'Le couple qui se parle', line: 'les quatre stades de la compétence, l’entretien de la langue, et la charte de votre langue commune, écrite sur une page.' },
@@ -67,7 +67,7 @@ export const communication: DimensionPage = {
       text:
         'La plupart des conversations ratées ratent au même endroit : l’un raconte, l’autre répond par une solution, un jugement, une comparaison ou un « c’est pas si grave ». Bonne intention, même effet : la personne ne se sent pas entendue. Le moyen le plus direct de sortir de ce piège est aussi le plus désarmant.',
       steps: [
-        'Ce soir, quand «p» commence à te raconter quelque chose de chargé, même petit, retiens ta première réponse trois secondes.',
+        'Ce soir, quand l’autre commence à te raconter quelque chose de chargé, même petit, retiens ta première réponse trois secondes.',
         'Pose la question une fois, avec tes mots : « tu veux des idées, ou juste que je t’écoute ? »',
         'Respecte la réponse, même si elle contrarie ton réflexe. Si c’est « juste écouter », écoute jusqu’au bout, puis reformule en une phrase : « si je comprends bien…, c’est ça ? »',
       ],
