@@ -36,6 +36,13 @@
 .prose-mll p { font-size: 16.5px; line-height: 1.7; color: #2A2A2A; margin-bottom: 16px; }
 .prose-mll h2 { font-size: 24px; margin-top: 40px; margin-bottom: 14px; letter-spacing: -0.02em; }
 .prose-mll a { color: #E63E5C; text-decoration: underline; text-underline-offset: 3px; }
+/* Les boutons placés dans un article (bloc CTA du blog, bas des pages dimension)
+   ne doivent pas hériter du style « lien rose souligné » : sinon le texte du
+   bouton rose devient rose sur rose, donc invisible. */
+.prose-mll a.contact-btn-primary { color: #fff; text-decoration: none; }
+.prose-mll a.contact-btn-primary:hover { color: #fff; }
+.prose-mll a.contact-instagram { color: #2A2A2A; text-decoration: none; }
+.prose-mll a.contact-instagram:hover { color: #E63E5C; }
 .prose-mll em { font-style: italic; }
 .prose-mll strong { font-weight: 700; color: #2A2A2A; }
 .prose-mll .references { padding-left: 22px; }
