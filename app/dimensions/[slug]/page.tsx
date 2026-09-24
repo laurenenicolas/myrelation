@@ -139,7 +139,7 @@ export default async function DimensionPageRoute({ params }: { params: Promise<{
 
           <h2>Pour aller plus loin</h2>
           <p>
-            Le test mesure cette dimension avec les six autres. Passe-le pour connaître ton score, ton niveau de départ et le premier niveau du programme qui te concerne.
+            Le test mesure cette dimension avec les six autres. Passe-le pour connaître ton score, ton niveau (fragile, à renforcer, solide ou excellent) et par quelle dimension commencer dans le programme.
           </p>
           {posts.length > 0 ? (
             <ul className="blog-list">

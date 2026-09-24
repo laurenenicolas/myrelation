@@ -72,10 +72,11 @@ import projetCommunNiveau9 from '../content/projet-commun/niveau-9.json';
 import projetCommunNiveau10 from '../content/projet-commun/niveau-10.json';
 
 /**
- * Registre des niveaux disponibles au format v2 (contenu JSON).
+ * Registre des niveaux disponibles au format v2 (contenu JSON) : la seule
+ * source de contenu du programme (7 dimensions × 10 niveaux).
  *
- * Quand un niveau existe ici, la page session monte SessionPlayerV2
- * (moteur générique) au lieu de l'ancien SessionPlayer à cartes.
+ * La page session monte SessionPlayerV2 (moteur générique) pour tout
+ * niveau présent ici ; un id absent renvoie une 404.
  * Pour ajouter un niveau : déposer le JSON dans content/<dimension>/
  * et l'enregistrer dans cette map. Rien d'autre à coder.
  */
@@ -189,10 +190,10 @@ export function resolveV2Session(
 }
 
 /**
- * Adaptateur : produit un LevelData léger pour les vues existantes
+ * Adaptateur : produit un LevelData léger pour les vues de synthèse
  * (AccueilView, parcours, apprentissages) à partir d'un niveau v2.
- * Les `cards` restent vides : le contenu réel est joué par
- * SessionPlayerV2 depuis le JSON, jamais par l'ancien moteur.
+ * Les `cards` restent vides (champ hérité du type) : le contenu réel
+ * est joué par SessionPlayerV2 directement depuis le JSON.
  */
 export function levelDataFromV2(level: LevelV2): LevelData {
   const sessions: SessionData[] = level.sessions.map((s) => ({

@@ -22,13 +22,12 @@ const SITE_URL = 'https://www.mylovelab.fr';
 const SITE_NAME = 'MyLoveLab';
 const DEFAULT_TITLE = 'MyLoveLab : le test qui révèle où en est ton couple';
 const DEFAULT_DESCRIPTION =
-  'Test de couple adaptatif en 15 minutes, fondé sur Gottman, Bowlby et Johnson. Score sur 7 dimensions, 24 portraits relationnels, parcours guidé à deux.';
+  'Test de couple adaptatif en 15 minutes, fondé sur Gottman, Bowlby et Johnson. Score sur 7 dimensions, 24 portraits relationnels, programme guidé au quotidien.';
 
 /**
  * Métadonnées par défaut. Chaque page.tsx exporte ses propres title,
  * description et alternates.canonical ; le template ajoute la marque.
- * La home (/) est servie depuis public/landing.html et porte ses propres
- * balises en dur.
+ * La home (/) est rendue par app/page.tsx (components/landing/Landing.tsx).
  */
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

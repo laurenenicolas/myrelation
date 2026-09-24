@@ -4,11 +4,16 @@ import { SiteHeader } from '../../components/site/SiteHeader';
 import { SiteFooter } from '../../components/site/SiteFooter';
 import '../../components/site/site.css';
 
+const TITLE = 'Mentions légales';
+const DESCRIPTION =
+  'Mentions légales du site MyLoveLab : éditeur, directeur de la publication, hébergement, propriété intellectuelle, données personnelles.';
+
 export const metadata: Metadata = {
-  title: 'Mentions légales',
-  description: 'Mentions légales du site MyLoveLab : éditeur, directeur de la publication, hébergement, propriété intellectuelle, données personnelles.',
+  title: TITLE,
+  description: DESCRIPTION,
   alternates: { canonical: '/mentions-legales' },
-  openGraph: { title: 'Mentions légales', url: '/mentions-legales' },
+  openGraph: { title: TITLE, description: DESCRIPTION, url: '/mentions-legales' },
+  twitter: { title: TITLE, description: DESCRIPTION },
 };
 
 export default function MentionsLegalesPage() {

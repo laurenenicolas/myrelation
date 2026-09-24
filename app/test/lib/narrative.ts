@@ -36,7 +36,7 @@ export function getIntroSubtitle(toneHints: PortraitToneHintsData | undefined): 
     case 'casual_warm':
       return "T'es pas qu'un seul portrait, t'es un mélange unique. Voilà tes portraits dominants, clique sur chacun pour voir ce qu'il révèle de toi.";
     case 'mature_warm':
-      return "Vous n'êtes pas réductible à un seul portrait. C'est un mélange singulier qui vous décrit. Voici vos portraits dominants, à explorer un par un.";
+      return "Tu n'es pas réductible à un seul portrait. C'est un mélange singulier qui te décrit. Voici tes portraits dominants, à explorer un par un.";
     case 'grounded':
     default:
       return "Tu n'es pas qu'un seul portrait, tu es un mélange unique. Voici tes portraits dominants, clique sur chacun pour le découvrir en détail.";
@@ -188,9 +188,9 @@ export function getPortraitAgeAdaptation(
     case 'mid_life':
       return "À ce stade de vie, ce portrait prend souvent une couleur particulière : la charge logistique, les enfants éventuels, les questions de sens. Garde en tête que les patterns décrits peuvent se rejouer différemment dans cette saison.";
     case 'mature':
-      return "Avec l'expérience accumulée, ce portrait se lit avec plus de recul. Beaucoup de ses points de vigilance, vous les avez probablement déjà traversés une fois. Ce qui compte maintenant : ce que vous choisissez d'en faire pour les années à venir.";
+      return "Avec l'expérience accumulée, ce portrait se lit avec plus de recul. Beaucoup de ses points de vigilance, tu les as probablement déjà traversés une fois. Ce qui compte maintenant : ce que tu choisis d'en faire pour les années à venir.";
     case 'senior':
-      return "Ce portrait, vous l'incarnez depuis longtemps. Le lire à ce stade de vie n'est pas un diagnostic mais un miroir : qu'est-ce qui résonne encore, qu'est-ce qui a changé, qu'est-ce que vous voulez transmettre.";
+      return "Ce portrait, tu l'incarnes depuis longtemps. Le lire à ce stade de vie n'est pas un diagnostic mais un miroir : qu'est-ce qui résonne encore, qu'est-ce qui a changé, qu'est-ce que tu as envie de transmettre.";
     case 'unknown':
     default:
       return null;

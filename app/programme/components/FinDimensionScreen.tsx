@@ -127,6 +127,7 @@ function wrapLines(
 }
 
 type DiplomaData = {
+  /** Prénom, ou chaîne vide : le diplôme s'adresse alors directement à « tu » */
   prenom: string;
   dimensionTitre: string;
   titre: string; // déjà genré
@@ -160,25 +161,44 @@ function drawDiploma(d: DiplomaData): HTMLCanvasElement {
   ctx.font = `400 30px ${body}`;
   ctx.fillText('MyLoveLab certifie que', cx, 430);
 
-  ctx.fillStyle = INK;
-  ctx.font = `800 80px ${disp}`;
-  ctx.fillText(d.prenom, cx, 525);
+  // Sans prénom, la ligne du nom saute et la phrase passe au « tu ».
+  let y: number;
+  if (d.prenom) {
+    ctx.fillStyle = INK;
+    ctx.font = `800 80px ${disp}`;
+    ctx.fillText(d.prenom, cx, 525);
+    y = 600;
+  } else {
+    y = 500;
+  }
 
   ctx.fillStyle = SOFT;
   ctx.font = `400 30px ${body}`;
-  ctx.fillText('a complété les 10 niveaux de la dimension', cx, 600);
+  ctx.fillText(
+    d.prenom
+      ? 'a complété les 10 niveaux de la dimension'
+      : 'tu as complété les 10 niveaux de la dimension',
+    cx,
+    y,
+  );
+  y += 75;
 
   ctx.fillStyle = INK;
   ctx.font = `800 54px ${disp}`;
-  ctx.fillText(d.dimensionTitre, cx, 675);
+  ctx.fillText(d.dimensionTitre, cx, y);
+  y += 75;
 
   ctx.fillStyle = SOFT;
   ctx.font = `400 30px ${body}`;
-  ctx.fillText('et porte désormais le titre de', cx, 750);
+  ctx.fillText(
+    d.prenom ? 'et porte désormais le titre de' : 'et que tu portes désormais le titre de',
+    cx,
+    y,
+  );
+  y += 75;
 
   ctx.fillStyle = FRAMBOISE;
   ctx.font = `700 46px ${disp}`;
-  let y = 825;
   for (const line of wrapLines(ctx, d.titre, 880)) {
     ctx.fillText(line, cx, y);
     y += 58;
@@ -229,13 +249,16 @@ function drawStory(d: DiplomaData): HTMLCanvasElement {
   ctx.font = `400 33px ${body}`;
   ctx.fillText(d.sousTitre, cx, 950);
 
-  ctx.fillStyle = INK;
-  ctx.font = `700 52px ${disp}`;
-  ctx.fillText(d.prenom, cx, 1120);
+  let y = 1140;
+  if (d.prenom) {
+    ctx.fillStyle = INK;
+    ctx.font = `700 52px ${disp}`;
+    ctx.fillText(d.prenom, cx, 1120);
+    y = 1190;
+  }
 
   ctx.fillStyle = FRAMBOISE;
   ctx.font = `700 40px ${disp}`;
-  let y = 1190;
   for (const line of wrapLines(ctx, d.titre, 880)) {
     ctx.fillText(line, cx, y);
     y += 52;
@@ -281,7 +304,9 @@ export function FinDimensionScreen({
   const [busy, setBusy] = useState<'diplome' | 'story' | null>(null);
 
   const g = (t: string | undefined) => genderize(t, profile);
-  const prenom = profile.firstName || 'Vous';
+  // Prénom vide ou valeur par défaut « toi » → le diplôme tutoie sans nom.
+  const rawName = profile.firstName.trim();
+  const prenom = rawName && rawName.toLowerCase() !== 'toi' ? rawName : '';
   const titre = g(spec.titreDiplome);
   const dateStr = new Date().toLocaleDateString('fr-FR', {
     day: 'numeric',
@@ -515,19 +540,23 @@ export function FinDimensionScreen({
             }}
           >
             <p style={{ fontSize: 13, color: SOFT, margin: 0 }}>MyLoveLab certifie que</p>
-            <p
-              style={{
-                fontFamily: 'var(--font-display), Manrope, sans-serif',
-                fontSize: 30,
-                fontWeight: 800,
-                letterSpacing: '-0.02em',
-                margin: '8px 0',
-              }}
-            >
-              {prenom}
-            </p>
-            <p style={{ fontSize: 13, color: SOFT, margin: 0 }}>
-              a complété les 10 niveaux de la dimension
+            {prenom !== '' && (
+              <p
+                style={{
+                  fontFamily: 'var(--font-display), Manrope, sans-serif',
+                  fontSize: 30,
+                  fontWeight: 800,
+                  letterSpacing: '-0.02em',
+                  margin: '8px 0',
+                }}
+              >
+                {prenom}
+              </p>
+            )}
+            <p style={{ fontSize: 13, color: SOFT, margin: prenom ? 0 : '6px 0 0' }}>
+              {prenom
+                ? 'a complété les 10 niveaux de la dimension'
+                : 'tu as complété les 10 niveaux de la dimension'}
             </p>
             <p
               style={{
@@ -540,7 +569,9 @@ export function FinDimensionScreen({
               {spec.dimensionTitre}
             </p>
             <p style={{ fontSize: 13, color: SOFT, margin: 0 }}>
-              et porte désormais le titre de
+              {prenom
+                ? 'et porte désormais le titre de'
+                : 'et que tu portes désormais le titre de'}
             </p>
             <p
               style={{
@@ -608,7 +639,7 @@ export function FinDimensionScreen({
               margin: '0 0 14px',
             }}
           >
-            Votre collection
+            Ta collection
           </p>
           <div
             style={{
@@ -679,14 +710,20 @@ export function FinDimensionScreen({
           <p style={{ fontSize: 14.5, lineHeight: 1.6, margin: 0 }}>{spec.pont.texte}</p>
           {recommended && (
             <p style={{ fontSize: 14.5, lineHeight: 1.6, margin: '12px 0 0' }}>
-              D&apos;après votre test, votre plus grand terrain de progression
+              D&apos;après ton test, ton plus grand terrain de progression
               s&apos;appelle <b>{recommended.label}</b>.
             </p>
           )}
           <div style={{ display: 'flex', flexDirection: 'column', gap: 10, marginTop: 18 }}>
             <button
               type="button"
-              onClick={() => router.push('/programme/parcours')}
+              onClick={() =>
+                router.push(
+                  recommended
+                    ? `/programme/parcours#dim-${recommended.key}`
+                    : '/programme/parcours',
+                )
+              }
               style={{ ...btnBase, background: FRAMBOISE, color: '#fff', border: 'none' }}
             >
               {recommended

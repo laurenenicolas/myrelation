@@ -46,8 +46,8 @@ export const confiance: DimensionPage = {
     'Arrêtons les violences (gouvernement français) : le contrôle dans le couple, le 3919 et le 17.',
   ],
   measure: [
-    'Dans le test MyLoveLab, deux dimensions couvrent ce terrain. « Confiance + sécurité » mesure **le sentiment de pouvoir compter sur l’autre** : est-ce que tu doutes même quand tout va bien, est-ce que les paroles données sont tenues, ce qui se passe quand l’un des deux a **un accès de jalousie**. « Soutien + équipe » mesure **la manière dont vous faites face ensemble** : est-ce que tu te sens épaulé dans les coups durs, est-ce que tu oses demander de l’aide, est-ce que le stress de l’un devient un problème de couple.',
-    'Chacune reçoit un score sur 100. Un score bas en confiance ne veut pas dire que l’autre n’est pas digne de confiance : **il dit souvent qu’une brique précise gratte**, la fiabilité des petites paroles, le coffre-fort, ou l’alarme du doute, et c’est cette brique-là que le programme travaille en premier. Ces scores fixent ton niveau de départ.',
+    'Dans le test MyLoveLab, deux dimensions couvrent ce terrain. « Attachement et sécurité » mesure **le sentiment de pouvoir compter sur l’autre** : est-ce que tu doutes même quand tout va bien, est-ce que les paroles données sont tenues, ce qui se passe quand l’un des deux a **un accès de jalousie**. « Confiance et soutien » mesure **la manière dont vous faites face ensemble** : est-ce que tu te sens épaulé dans les coups durs, est-ce que tu oses demander de l’aide, est-ce que le stress de l’un devient un problème de couple.',
+    'Chacune reçoit un score sur 100. Un score bas en confiance ne veut pas dire que l’autre n’est pas digne de confiance : **il dit souvent qu’une brique précise gratte**, la fiabilité des petites paroles, le coffre-fort, ou l’alarme du doute, et c’est cette brique-là que le programme travaille en premier. Ces scores disent par quelle dimension commencer.',
   ],
   programme: {
     intro:

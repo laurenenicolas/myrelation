@@ -70,10 +70,10 @@ export default function MethodePage() {
 
           <h2>Pilier 1 : la communication et les conflits, avec Gottman</h2>
           <p>
-            John Gottman et Robert Levenson ont observé des couples pendant plus de quarante ans, en laboratoire et sur la durée. De ces observations sont sortis les repères que MyLoveLab utilise pour les dimensions communication et conflits : <strong>les quatre cavaliers</strong> (la critique, le mépris, la défensive et le retrait), <strong>les tentatives de réparation</strong> pendant une dispute, le ratio entre interactions positives et négatives, et la « maison de la relation ». Leurs études longitudinales ont montré que ces schémas d’interaction sont <strong>fortement liés à la stabilité du couple</strong> sur dix ans et plus.
+            John Gottman et Robert Levenson observent des couples depuis les années 1970, soit plus de cinquante ans, en laboratoire et sur la durée. De ces observations sont sortis les repères que MyLoveLab utilise pour les dimensions communication et conflits : <strong>les quatre cavaliers</strong> (la critique, le mépris, la défensive et le retrait), <strong>les tentatives de réparation</strong> pendant une dispute, le ratio entre interactions positives et négatives, et la « maison de la relation ». Leurs études longitudinales ont montré que ces schémas d’interaction sont <strong>fortement liés à la stabilité du couple</strong> sur dix ans et plus.
           </p>
           <p>
-            On complète avec le travail de Samantha Joel et de ses collègues, publié en 2020 dans PNAS : une analyse par apprentissage automatique de 43 études longitudinales, soit 11 196 couples, pour identifier <strong>ce qui prédit le mieux la qualité d’une relation</strong>. Ce sont ces travaux qui expliquent les « 11 196 couples » et les « 50 ans de recherche » affichés sur la page d’accueil. Leur résultat le plus utile pour nous : ce qu’une personne perçoit de l’engagement, de l’appréciation et de la satisfaction de son ou sa partenaire <strong>compte plus que ses propres traits de personnalité</strong>.
+            On complète avec le travail de Samantha Joel et de ses collègues, publié en 2020 dans PNAS : une analyse par apprentissage automatique de 43 études longitudinales, soit 11 196 couples, pour identifier <strong>ce qui prédit le mieux la qualité d’une relation</strong>. Ce sont ces travaux qui expliquent les « 11 196 couples » affichés sur la page d’accueil ; les « 50 ans de recherche » renvoient, eux, aux observations de Gottman commencées dans les années 1970. Leur résultat le plus utile pour nous : ce qu’une personne perçoit de l’engagement, de l’appréciation et de la satisfaction de son ou sa partenaire <strong>compte plus que ses propres traits de personnalité</strong>.
           </p>
 
           <h2>Pilier 2 : l’attachement et la sécurité</h2>
@@ -100,10 +100,10 @@ export default function MethodePage() {
 
           <h2>Comment le test est construit</h2>
           <p>
-            <strong>Une cinquantaine de questions adaptatives</strong>, réparties sur sept dimensions : communication et écoute, affection et appréciation, conflits et réparation, intimité, confiance et sécurité, engagement et projet, soutien et équipe. Adaptatif veut dire que les questions changent selon tes réponses précédentes, pour creuser là où ça compte et passer vite là où tout va bien. Chaque dimension reçoit <strong>un score sur 100</strong>.
+            <strong>Une cinquantaine de questions adaptatives</strong>, réparties sur sept dimensions, les mêmes que dans le programme : communication et écoute, langages d’amour, gestion des conflits, intimité et désir, attachement et sécurité, projet commun, confiance et soutien. Adaptatif veut dire que les questions changent selon tes réponses précédentes, pour creuser là où ça compte et passer vite là où tout va bien. Chaque dimension reçoit <strong>un score sur 100</strong>.
           </p>
           <p>
-            Les 24 portraits relationnels croisent ton style d’attachement (quatre styles) et ton pattern relationnel dominant (six patterns : Donneur, Protecteur, Aventurier, Fusionnel, Indépendant, Bâtisseur). Les portraits sont un outil de lecture pour te reconnaître et parler de ta relation, <strong>pas une catégorie scientifique</strong>. Le test se passe seul·e et repose sur ce que tu déclares : <strong>il mesure ton regard sur ta relation</strong>, pas la relation elle-même.
+            Les 24 portraits relationnels croisent ton style d’attachement (quatre styles) et ton pattern relationnel dominant (six patterns : Donneur, Protecteur, Aventurier, Fusionnel, Indépendant, Bâtisseur). Les portraits sont un outil de lecture pour te reconnaître et parler de ta relation, <strong>pas une catégorie scientifique</strong>. Chacun passe le test de son côté, et il repose sur ce que tu déclares : <strong>il mesure ton regard sur ta relation</strong>, pas la relation elle-même. Si ton ou ta partenaire le passe aussi, vous comparez vos deux rapports.
           </p>
 
           <h2>Comment le programme est construit</h2>

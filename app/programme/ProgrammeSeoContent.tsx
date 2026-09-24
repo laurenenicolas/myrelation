@@ -39,7 +39,7 @@ export const PROGRAMME_FAQ: FaqItem[] = [
   },
   {
     q: 'Par quelle dimension commencer ?',
-    a: 'Ton niveau de départ sur chaque dimension dépend de ton score au test : plus le score est bas, plus tu démarres au début du parcours. Tu restes libre de choisir la dimension que tu veux travailler.',
+    a: 'Le programme te propose de commencer par **ta dimension la plus fragile**, celle où ton score au test est le plus bas. Tu restes libre de choisir la dimension que tu veux travailler, et chaque dimension se joue du niveau 1 au niveau 10.',
   },
   {
     q: 'Que se passe-t-il si je rate des jours ?',
@@ -58,9 +58,9 @@ export function ProgrammeSeoContent() {
         <span className="inline-block text-[11px] font-semibold uppercase tracking-[0.18em] text-[#E63E5C]">
           À propos du programme
         </span>
-        <SeoH1>Le programme MyLoveLab : un parcours guidé pour faire progresser ton couple, dimension par dimension</SeoH1>
+        <SeoH1>Le programme MyLoveLab : un accompagnement guidé pour faire progresser ton couple, dimension par dimension</SeoH1>
         <SeoP>
-          Le test te dit où en est ta relation. <strong>Le programme t&apos;aide à la faire avancer</strong>. À partir de tes scores sur les 7 dimensions, de ton style d&apos;attachement et de ton portrait relationnel, MyLoveLab construit <strong>un parcours personnalisé</strong> : chaque jour, <strong>une session courte d&apos;environ 8 minutes</strong>, choisie pour toi. <strong>Pas de durée imposée</strong>. Tu avances à ton rythme, tu mets en pause quand tu veux, ta progression est conservée.
+          Le test te dit où en est ta relation. <strong>Le programme t&apos;aide à la faire avancer</strong>. À partir de tes scores sur les 7 dimensions, MyLoveLab construit <strong>un programme personnalisé</strong> : chaque jour, <strong>une session courte d&apos;environ 8 minutes</strong>, choisie pour toi. <strong>Pas de durée imposée</strong>. Tu avances à ton rythme, tu mets en pause quand tu veux, ta progression est conservée.
         </SeoP>
         <SeoCta href="/test" label="Faire le test pour débloquer le programme" secondaryHref="/" secondaryLabel="Retour à l'accueil" />
       </div>
@@ -68,10 +68,10 @@ export function ProgrammeSeoContent() {
       <div className="space-y-5">
         <SeoH2>Comment se déroule une session</SeoH2>
         <SeoP>
-          Une session, c&apos;est <strong>une suite de cartes courtes</strong> : une capsule qui explique une idée clé issue de la recherche, quelques questions pour te situer, <strong>un exercice ou une action concrète</strong> à tester à deux dans la journée, et un engagement à la fin. Les fiches des sessions terminées restent accessibles dans tes apprentissages.
+          Une session, c&apos;est <strong>une suite d&apos;écrans courts</strong> : une fiche qui explique une idée clé issue de la recherche, quelques questions pour te situer, <strong>un exercice ou une action concrète</strong> à tester à deux dans la journée, et un mémo à garder. Les mémos des sessions terminées restent accessibles dans tes apprentissages.
         </SeoP>
         <SeoP>
-          Chaque dimension compte <strong>10 niveaux</strong>. Un niveau regroupe plusieurs sessions et se termine par <strong>un quiz de validation</strong> qui débloque le suivant. Les niveaux suivent trois phases : <strong>comprendre, pratiquer, co-créer</strong>. Au total, 7 dimensions et 70 niveaux, avec des sessions courtes qui s&apos;enchaînent sans jamais te demander plus de quelques minutes.
+          Chaque dimension compte <strong>10 niveaux</strong>. Un niveau regroupe cinq sessions et se termine par <strong>un quiz de validation</strong> qui débloque le suivant. Les niveaux suivent trois phases : <strong>comprendre, pratiquer, co-créer</strong>. Au total, 7 dimensions et 70 niveaux, avec des sessions courtes qui s&apos;enchaînent sans jamais te demander plus de quelques minutes.
         </SeoP>
       </div>
 
@@ -100,7 +100,7 @@ export function ProgrammeSeoContent() {
       <div className="space-y-5">
         <SeoH2>Pourquoi il faut d&apos;abord passer le test</SeoH2>
         <SeoP>
-          <strong>Le programme n&apos;existe pas sans tes résultats</strong>. Il a besoin de tes scores, de ton style d&apos;attachement, de ton portrait relationnel et de la phase de votre couple pour <strong>choisir les sessions qui te concernent</strong>, adapter les formulations et fixer ton niveau de départ. Le test prend environ 15 minutes, il est <strong>gratuit et anonyme</strong>.
+          <strong>Le programme n&apos;existe pas sans tes résultats</strong>. Il a besoin de tes scores sur les 7 dimensions pour <strong>choisir par quoi commencer</strong>, et de tes prénoms pour adapter les formulations. Le test prend environ 15 minutes, il est <strong>gratuit et anonyme</strong>.
         </SeoP>
         <p className="text-[15px]">
           <Link href="/test" className="text-[#E63E5C] font-medium hover:underline">

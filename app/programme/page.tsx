@@ -4,7 +4,7 @@ import { ProgrammeSeoContent } from './ProgrammeSeoContent';
 
 const TITLE = 'Programme couple : 7 dimensions, 10 niveaux';
 const DESCRIPTION =
-  'Une session guidée de 8 minutes par jour, choisie selon ton profil et tes scores. Leçons, exercices à deux, quiz et niveaux, dimension par dimension.';
+  'Une session guidée de 8 minutes par jour, choisie selon ton profil et tes scores. Fiches, exercices à deux, quiz et niveaux, dimension par dimension.';
 
 export const metadata: Metadata = {
   title: TITLE,

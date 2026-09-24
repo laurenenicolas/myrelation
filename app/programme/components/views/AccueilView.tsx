@@ -1,21 +1,14 @@
 'use client';
 import { useMemo } from 'react';
+import Link from 'next/link';
 import { useRouter } from 'next/navigation';
-import { useProgrammeStore } from '../../lib/store';
+import { useProgrammeStore, effectiveStreak } from '../../lib/store';
+import { METEO_OPTIONS, METEO_QUESTION } from '../../lib/meteo';
 import { dimensionsMeta } from '../../data/dimensions';
 import { program, nextSessionFor } from '../../lib/program';
 import type { DimensionKey } from '../../lib/types';
 import { genderize, capitalizeFirst } from '../../lib/accord';
 import styles from '../../programme.module.css';
-
-const WEATHERS = [
-  { key: 0, label: '⟨épanouie|épanoui⟩' },
-  { key: 1, label: 'sereine' },
-  { key: 2, label: 'ça va' },
-  { key: 3, label: 'distante' },
-  { key: 4, label: 'en tension' },
-  { key: 5, label: 'à plat' },
-];
 
 /**
  * Pills de niveau sémantiques : rouge pastel → vert pastel,
@@ -30,10 +23,19 @@ function getLevelPill(score: number): { label: string; bg: string; color: string
 }
 
 /**
- * Modules à venir, affichés en "locked" avec un cadenas.
- * Ce sont les futures briques de MyLoveLab, encore en construction.
+ * Les autres modules de MyLoveLab. Ceux qui ont un `href` sont déjà en
+ * ligne (lien réel) ; les autres s'affichent en "locked" avec un cadenas.
  */
-const UPCOMING_MODULES = [
+type ModuleItem = {
+  key: string;
+  title: string;
+  desc: string;
+  icon: React.ReactNode;
+  /** Page réelle si le module est disponible */
+  href?: string;
+};
+
+const UPCOMING_MODULES: ModuleItem[] = [
   {
     key: 'jeux',
     title: 'Jeux en couple',
@@ -63,6 +65,7 @@ const UPCOMING_MODULES = [
     key: 'podcasts',
     title: 'Podcasts',
     desc: 'À écouter en voiture',
+    href: '/podcasts',
     icon: (
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
         <rect x="9" y="3" width="6" height="11" rx="3" />
@@ -157,6 +160,8 @@ export function AccueilView() {
   const todayMeteo =
     meteoHistory.find((m) => m.date === today)?.value ?? null;
   const streakDays = useProgrammeStore((s) => s.streakDays);
+  const lastSessionDate = useProgrammeStore((s) => s.lastSessionDate);
+  const streak = effectiveStreak(streakDays, lastSessionDate);
   const prog = useProgrammeStore((s) => s.progress);
 
   // Construit une liste enrichie : meta du programme + score réel du quiz
@@ -174,37 +179,51 @@ export function AccueilView() {
     });
   }, [quizResults]);
 
-  // La zone la plus fragile : score le plus bas, PARMI celles avec du contenu jouable
-  const focusDim = useMemo(() => {
-    const ready = dimensionsWithScores.filter((d) =>
-      program[d.key].niveaux.some((n) => n.ready),
-    );
-    const sorted = [...(ready.length > 0 ? ready : dimensionsWithScores)].sort(
-      (a, b) => a.score - b.score,
-    );
-    return sorted[0];
-  }, [dimensionsWithScores]);
-
-  // Prochaine session de la dimension focus, tous niveaux confondus
-  // (passe au niveau 2 quand le niveau 1 est terminé, etc.)
-  const finishedIds = prog[focusDim.key]?.sessionsDone ?? [];
-  const nextFound = nextSessionFor(focusDim.key, finishedIds);
-  // Si nextSessionFor retombe sur une session déjà faite, c'est que tout
-  // le contenu disponible est terminé → le hero passe en mode "à venir".
-  const nextSession =
-    nextFound && !finishedIds.includes(nextFound.session.id)
-      ? nextFound.session
-      : undefined;
+  // Dimension du jour : la plus fragile (score le plus bas) qui a encore
+  // une session non faite. Quand elle est terminée, on passe à la suivante
+  // par score croissant. Si les 7 sont finies, nextSession reste vide.
+  const { focusDim, nextSession } = useMemo(() => {
+    const sorted = [...dimensionsWithScores].sort((a, b) => a.score - b.score);
+    for (const d of sorted) {
+      const finished = prog[d.key]?.sessionsDone ?? [];
+      const next = nextSessionFor(d.key, finished);
+      // nextSessionFor retombe sur une session déjà faite quand la
+      // dimension est entièrement terminée → on passe à la suivante.
+      if (next && !finished.includes(next.session.id)) {
+        return { focusDim: d, nextSession: next.session };
+      }
+    }
+    return { focusDim: sorted[0], nextSession: undefined };
+  }, [dimensionsWithScores, prog]);
 
   function startDaily() {
-    if (!nextSession) return;
+    if (!nextSession) {
+      router.push('/programme/parcours');
+      return;
+    }
     router.push(`/programme/session/${focusDim.key}/${nextSession.id}`);
   }
 
-  // Top 3 fragile (parmi toutes les dimensions, contenu jouable ou pas)
+  // Top 3 fragile (parmi toutes les dimensions)
   const top3Fragile = [...dimensionsWithScores]
     .sort((a, b) => a.score - b.score)
     .slice(0, 3);
+  const focusIsWeakest = focusDim.key === top3Fragile[0]?.key;
+
+  // Mémos réellement collectés : une session terminée = un mémo
+  // (même règle que la page Mes apprentissages).
+  const memoCount = useMemo(() => {
+    let n = 0;
+    for (const dim of Object.values(program)) {
+      const done = prog[dim.key]?.sessionsDone ?? [];
+      for (const lvl of dim.niveaux) {
+        for (const s of lvl.sessions ?? []) {
+          if (s.memo && done.includes(s.id)) n += 1;
+        }
+      }
+    }
+    return n;
+  }, [prog]);
 
   // Durée du couple depuis le quiz
   const duration = formatDuration(quizResults?.relationshipDurationMonths);
@@ -220,25 +239,26 @@ export function AccueilView() {
         <div className={styles.col}>
           {/* Hero session du jour */}
           <div className={styles.hero}>
-            <span className={styles.fragilePill}>ta zone la plus fragile</span>
+            <span className={styles.fragilePill}>
+              {focusIsWeakest ? 'ta zone la plus fragile' : 'ta prochaine dimension'}
+            </span>
             <div className={styles.anchor2}>{focusDim.label}</div>
             <h2>
               {nextSession
                 ? capitalizeFirst(genderize(nextSession.title, profile))
-                : 'Tout le contenu disponible est fait pour aujourd\'hui'}
+                : 'Tu as terminé les 7 dimensions'}
             </h2>
             <p className={styles.sub}>
               {nextSession
                 ? capitalizeFirst(genderize(nextSession.intro, profile))
-                : 'D\'autres modules arrivent bientôt, reviens pour ta prochaine session.'}
+                : 'Bravo. Tu peux rejouer n\'importe quelle session depuis ton programme.'}
             </p>
-            <button
-              type="button"
-              className={styles.heroCta}
-              onClick={startDaily}
-              disabled={!nextSession}
-            >
-              {nextSession?.kind === 'quiz' ? 'Lancer le quiz' : 'Commencer la session'}
+            <button type="button" className={styles.heroCta} onClick={startDaily}>
+              {!nextSession
+                ? 'Voir mon programme'
+                : nextSession.kind === 'quiz'
+                ? 'Lancer le quiz'
+                : 'Commencer la session'}
             </button>
           </div>
           <p className={styles.heroCap}>
@@ -248,9 +268,9 @@ export function AccueilView() {
 
           {/* Météo */}
           <div className={`${styles.card} ${styles.weather}`}>
-            <p>Comment tu te sens dans le couple aujourd&apos;hui, de ton côté ?</p>
+            <p>{METEO_QUESTION}</p>
             <div className={styles.wRow}>
-              {WEATHERS.map((w) => (
+              {METEO_OPTIONS.map((w) => (
                 <button
                   key={w.key}
                   type="button"
@@ -285,7 +305,7 @@ export function AccueilView() {
                 const next = nextSessionFor(d.key, prog[d.key]?.sessionsDone ?? []);
                 if (next)
                   router.push(`/programme/session/${d.key}/${next.session.id}`);
-                else router.push('/programme/parcours');
+                else router.push(`/programme/parcours#dim-${d.key}`);
               };
               return (
                 <button
@@ -370,7 +390,7 @@ export function AccueilView() {
                 série
               </div>
               <div className={styles.big}>
-                {streakDays} <span>{streakDays > 1 ? 'jours' : 'jour'}</span>
+                {streak} <span>{streak > 1 ? 'jours' : 'jour'}</span>
               </div>
             </div>
             <div className={`${styles.card} ${styles.tight} ${styles.metric}`}>
@@ -381,9 +401,9 @@ export function AccueilView() {
             </div>
           </div>
 
-          {/* Top 3 axes à renforcer,basé sur les vrais scores */}
+          {/* Top 3 dimensions à renforcer, basé sur les vrais scores */}
           <div className={styles.card}>
-            <h3>Tes 3 axes à renforcer</h3>
+            <h3>Tes 3 dimensions à renforcer</h3>
             <div className={styles.hSub}>Là où tes scores sont les plus bas.</div>
             {top3Fragile.map((d) => (
               <div key={d.key} className={styles.axis}>
@@ -397,7 +417,7 @@ export function AccueilView() {
                 <button
                   type="button"
                   className={styles.go}
-                  onClick={() => router.push('/programme/parcours')}
+                  onClick={() => router.push(`/programme/parcours#dim-${d.key}`)}
                 >
                   voir
                 </button>
@@ -419,7 +439,11 @@ export function AccueilView() {
                 lineHeight: 1.5,
               }}
             >
-              Pas encore de mémo. Termine ta première session pour en gagner un.
+              {memoCount === 0
+                ? 'Pas encore de mémo. Termine ta première session pour en gagner un.'
+                : memoCount === 1
+                ? '1 mémo collecté'
+                : `${memoCount} mémos collectés`}
             </p>
             <button
               type="button"
@@ -431,157 +455,144 @@ export function AccueilView() {
             </button>
           </div>
 
-          {/* Modules à venir, cartes verrouillées */}
+          {/* Les autres modules : disponibles (lien) ou verrouillés (cadenas) */}
           <div className={styles.card}>
-            <h3>Modules à venir</h3>
-            <div className={styles.hSub}>Bientôt disponibles dans MyLoveLab.</div>
+            <h3>Les autres modules</h3>
+            <div className={styles.hSub}>Déjà là ou bientôt disponibles dans MyLoveLab.</div>
             <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
-              {UPCOMING_MODULES.map((m) => (
-                <div
-                  key={m.key}
-                  style={{
-                    display: 'flex',
-                    alignItems: 'center',
-                    gap: 12,
-                    padding: '12px 14px',
-                    borderRadius: 12,
-                    border: '1px solid var(--line)',
-                    background: 'var(--warm-dark, #F3ECE4)',
-                  }}
-                >
-                  <span
-                    style={{
-                      width: 36,
-                      height: 36,
-                      borderRadius: 10,
-                      background: '#fff',
-                      border: '1px solid var(--line)',
-                      display: 'flex',
-                      alignItems: 'center',
-                      justifyContent: 'center',
-                      color: '#9A9088',
-                      flexShrink: 0,
-                    }}
-                  >
-                    {m.icon}
-                  </span>
-                  <div style={{ flex: 1, minWidth: 0 }}>
-                    <div
+              {UPCOMING_MODULES.map((m) => {
+                const available = m.href !== undefined;
+                const rowStyle: React.CSSProperties = {
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: 12,
+                  padding: '12px 14px',
+                  borderRadius: 12,
+                  border: '1px solid var(--line)',
+                  background: available ? '#fff' : 'var(--warm-dark, #F3ECE4)',
+                  color: 'inherit',
+                  textDecoration: 'none',
+                };
+                const inner = (
+                  <>
+                    <span
                       style={{
-                        fontSize: 13.5,
-                        fontWeight: 500,
-                        color: 'var(--ink)',
+                        width: 36,
+                        height: 36,
+                        borderRadius: 10,
+                        background: available ? '#FCEDEF' : '#fff',
+                        border: available ? 'none' : '1px solid var(--line)',
+                        display: 'flex',
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                        color: available ? '#E63E5C' : '#9A9088',
+                        flexShrink: 0,
                       }}
                     >
-                      {m.title}
+                      {m.icon}
+                    </span>
+                    <div style={{ flex: 1, minWidth: 0 }}>
+                      <div
+                        style={{
+                          fontSize: 13.5,
+                          fontWeight: 500,
+                          color: 'var(--ink)',
+                        }}
+                      >
+                        {m.title}
+                      </div>
+                      <div
+                        style={{
+                          fontSize: 11.5,
+                          color: 'var(--ink-soft)',
+                          marginTop: 2,
+                        }}
+                      >
+                        {m.desc}
+                      </div>
                     </div>
-                    <div
-                      style={{
-                        fontSize: 11.5,
-                        color: 'var(--ink-soft)',
-                        marginTop: 2,
-                      }}
-                    >
-                      {m.desc}
-                    </div>
+                    {available ? (
+                      <span
+                        style={{
+                          display: 'inline-flex',
+                          alignItems: 'center',
+                          gap: 5,
+                          fontSize: 10.5,
+                          fontWeight: 600,
+                          color: '#fff',
+                          background: '#E63E5C',
+                          padding: '4px 10px',
+                          borderRadius: 30,
+                          whiteSpace: 'nowrap',
+                          flexShrink: 0,
+                          boxShadow: '0 6px 14px -6px rgba(230,62,92,0.5)',
+                        }}
+                      >
+                        Écouter
+                        <svg
+                          width="11"
+                          height="11"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          strokeWidth="2.2"
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          aria-hidden="true"
+                        >
+                          <path d="M5 12h14m0 0-5-5m5 5-5 5" />
+                        </svg>
+                      </span>
+                    ) : (
+                      <span
+                        style={{
+                          display: 'inline-flex',
+                          alignItems: 'center',
+                          gap: 5,
+                          fontSize: 10.5,
+                          fontWeight: 600,
+                          color: '#9A9088',
+                          background: 'rgba(154,144,136,0.14)',
+                          padding: '4px 9px',
+                          borderRadius: 30,
+                          whiteSpace: 'nowrap',
+                          flexShrink: 0,
+                        }}
+                        aria-label="Bientôt disponible"
+                      >
+                        <svg
+                          width="11"
+                          height="11"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          strokeWidth="2"
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          aria-hidden="true"
+                        >
+                          <rect x="4.5" y="11" width="15" height="9.5" rx="2" />
+                          <path d="M8 11V7.5a4 4 0 0 1 8 0V11" />
+                        </svg>
+                        Bientôt
+                      </span>
+                    )}
+                  </>
+                );
+                return m.href !== undefined ? (
+                  <Link key={m.key} href={m.href} style={rowStyle}>
+                    {inner}
+                  </Link>
+                ) : (
+                  <div key={m.key} style={rowStyle}>
+                    {inner}
                   </div>
-                  <span
-                    style={{
-                      display: 'inline-flex',
-                      alignItems: 'center',
-                      gap: 5,
-                      fontSize: 10.5,
-                      fontWeight: 600,
-                      color: '#9A9088',
-                      background: 'rgba(154,144,136,0.14)',
-                      padding: '4px 9px',
-                      borderRadius: 30,
-                      whiteSpace: 'nowrap',
-                      flexShrink: 0,
-                    }}
-                    aria-label="Bientôt disponible"
-                  >
-                    <svg
-                      width="11"
-                      height="11"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="2"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      aria-hidden="true"
-                    >
-                      <rect x="4.5" y="11" width="15" height="9.5" rx="2" />
-                      <path d="M8 11V7.5a4 4 0 0 1 8 0V11" />
-                    </svg>
-                    Bientôt
-                  </span>
-                </div>
-              ))}
+                );
+              })}
             </div>
           </div>
         </div>
       </div>
-
-      {/* Bannière modules à venir */}
-      <section
-        style={{
-          marginTop: 28,
-          padding: '18px 22px',
-          borderRadius: 'var(--r-md)',
-          background: '#FCEDEF',
-          borderLeft: '4px solid #E63E5C',
-          border: '1px solid rgba(230,62,92,0.18)',
-          display: 'flex',
-          alignItems: 'center',
-          gap: 16,
-          flexWrap: 'wrap',
-        }}
-      >
-        <span
-          style={{
-            width: 36,
-            height: 36,
-            borderRadius: '50%',
-            background: '#E63E5C',
-            color: '#fff',
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'center',
-            flexShrink: 0,
-            fontSize: 16,
-          }}
-          aria-hidden="true"
-        >
-          ✦
-        </span>
-        <div style={{ flex: 1, minWidth: 200 }}>
-          <p style={{ fontSize: 16, fontWeight: 600, margin: 0, color: 'var(--ink)' }}>
-            D&apos;autres modules arrivent
-          </p>
-          <p
-            style={{
-              fontSize: 12.5,
-              color: 'var(--ink-soft)',
-              margin: '4px 0 0',
-              lineHeight: 1.5,
-            }}
-          >
-            {(() => {
-              const jouables = dimensionsWithScores
-                .map((d) => ({
-                  label: d.label,
-                  n: program[d.key].niveaux.filter((lvl) => lvl.ready).length,
-                }))
-                .filter((d) => d.n > 0)
-                .sort((a, b) => b.n - a.n)
-                .map((d) => `${d.label} (${d.n} niveau${d.n > 1 ? 'x' : ''})`);
-              return `Pour cette version de test, ${jouables.length} dimensions sont déjà jouables : ${jouables.join(', ')}. Les autres dimensions et niveaux suivants arrivent bientôt, et tes retours nous aident à choisir les prochains.`;
-            })()}
-          </p>
-        </div>
-      </section>
 
       {/* Beta CTA, invitation à s'inscrire à la bêta + donner un avis
           (identique à la section sur l'écran de résultats du quiz) */}
@@ -630,9 +641,9 @@ export function AccueilView() {
             margin: '0 auto 22px',
           }}
         >
-          On prépare la version complète de MyLoveLab. Inscris-toi à la bêta pour être
-          parmi les premiers prévenus au lancement, et si tu as quelques minutes, ton avis
-          nous aide énormément à l&apos;améliorer.
+          MyLoveLab est en bêta : les 7 dimensions et les 70 niveaux sont disponibles
+          gratuitement, et on continue de les améliorer. Inscris-toi pour être prévenu·e
+          des nouveautés, et si tu as quelques minutes, ton avis nous aide énormément.
         </p>
         <div
           style={{

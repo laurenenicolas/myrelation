@@ -58,8 +58,8 @@ export default function PolitiqueConfidentialitePage() {
             <strong> données dites sensibles</strong>. Elles sont précisément la raison pour laquelle nous avons choisi de ne rien stocker de notre côté.
           </p>
           <p>
-            Ces informations restent sur ton appareil tant que tu ne les effaces pas. Pour les supprimer : le bouton « Supprimer toutes mes données » dans
-            l’onglet <Link href="/programme/profil">Mes résultats</Link> du programme, le bouton « Refaire le test » sur la page de résultats, ou l’effacement
+            Ces informations restent sur ton appareil tant que tu ne les effaces pas. Pour les supprimer : le bouton « Supprimer toutes mes données de cet appareil » dans{' '}
+            <Link href="/programme/profil">Mon profil</Link> (l’avatar en haut à droite du programme), le bouton « Refaire le test » sur la page de résultats, ou l’effacement
             des données de site dans les réglages de ton navigateur. <strong>Sur un appareil partagé</strong>, pense à les effacer après usage.
           </p>
 

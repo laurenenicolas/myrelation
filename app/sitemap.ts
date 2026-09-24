@@ -8,9 +8,9 @@ const base = 'https://www.mylovelab.fr';
 /**
  * sitemap.xml, généré par Next à /sitemap.xml.
  *
- * Ne liste que les pages publiques qui existent réellement. Les pages légales
- * sont volontairement absentes (indexées quand même, aucune valeur de
- * positionnement). À enrichir quand le blog et les pages dimension arrivent.
+ * Ne liste que les pages publiques qui existent réellement, pages légales
+ * comprises (priorité basse). Les espaces personnels du programme sont exclus
+ * (voir robots.ts).
  */
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
@@ -25,6 +25,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/podcasts`, lastModified: now, changeFrequency: 'monthly', priority: 0.6 },
     { url: `${base}/contact`, lastModified: now, changeFrequency: 'yearly', priority: 0.3 },
     { url: `${base}/cgu`, lastModified: now, changeFrequency: 'yearly', priority: 0.2 },
+    { url: `${base}/mentions-legales`, lastModified: now, changeFrequency: 'yearly', priority: 0.2 },
+    { url: `${base}/politique-confidentialite`, lastModified: now, changeFrequency: 'yearly', priority: 0.2 },
   ];
 
   // Les 7 pages dimension (pages piliers) + leur hub.

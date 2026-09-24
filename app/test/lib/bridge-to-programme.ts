@@ -1,6 +1,28 @@
 'use client';
 import type { QuizResults } from './types';
 
+/** Champs déterministes (dérivés des réponses) qui identifient un passage du test. */
+type ResultsFingerprint = Pick<
+  QuizResults,
+  | 'dimensionScores'
+  | 'attachment'
+  | 'primaryProfileId'
+  | 'userAge'
+  | 'partnerAge'
+  | 'relationshipDurationMonths'
+>;
+
+function fingerprint(r: Partial<ResultsFingerprint>): string {
+  return JSON.stringify([
+    r.dimensionScores ?? null,
+    r.attachment ?? null,
+    r.primaryProfileId ?? null,
+    r.userAge ?? null,
+    r.partnerAge ?? null,
+    r.relationshipDurationMonths ?? null,
+  ]);
+}
+
 /**
  * Bridge quiz → programme post-quiz.
  *
@@ -33,21 +55,47 @@ export function bridgeQuizToProgramme(results: QuizResults) {
   // Genre : on traduit l'identité du quiz vers le binaire utilisé par le programme.
   // Non binaire / autre → on garde la valeur existante (par défaut 'f').
   const currentProfile = state.profile as
-    | { gender?: 'f' | 'm'; photo?: string | null }
+    | {
+        firstName?: string;
+        gender?: 'f' | 'm';
+        partnerName?: string;
+        photo?: string | null;
+      }
     | undefined;
   const currentGender = currentProfile?.gender ?? 'f';
   let nextGender: 'f' | 'm' = currentGender;
   if (results.genderIdentity === 'woman') nextGender = 'f';
   else if (results.genderIdentity === 'man') nextGender = 'm';
 
+  // Même passage du test déjà transmis (ex. l'utilisateur reclique sur le
+  // bouton) : les prénoms et le genre éventuellement modifiés dans le profil
+  // du programme sont conservés. Un vrai nouveau test écrase comme avant.
+  // `completedAt` est horodaté à chaque calcul des résultats (stable tant que
+  // l'écran de résultats reste monté) ; en secours, on compare aussi une
+  // empreinte déterministe des résultats (mêmes réponses → même empreinte).
+  const currentResults = state.quizResults as
+    | (Partial<ResultsFingerprint> & { completedAt?: number })
+    | undefined;
+  const sameRun =
+    currentResults !== undefined &&
+    (currentResults.completedAt === results.metadata.completedAt ||
+      fingerprint(currentResults) === fingerprint(results));
+  const keepProfile = sameRun && currentProfile !== undefined;
+
   const next = {
     ...stored,
     state: {
       ...state,
       profile: {
-        firstName: results.userFirstName?.trim() || 'toi',
-        gender: nextGender,
-        partnerName: results.partnerFirstName?.trim() || 'ton partenaire',
+        firstName:
+          (keepProfile && currentProfile?.firstName?.trim()) ||
+          results.userFirstName?.trim() ||
+          'toi',
+        gender: keepProfile ? (currentProfile?.gender ?? nextGender) : nextGender,
+        partnerName:
+          (keepProfile && currentProfile?.partnerName?.trim()) ||
+          results.partnerFirstName?.trim() ||
+          'ton partenaire',
         // La photo de profil choisie dans le programme survit à un nouveau test.
         photo: currentProfile?.photo ?? null,
       },

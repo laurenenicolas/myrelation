@@ -94,7 +94,7 @@ export const therapieDeCouplePrix: BlogPost = {
         'Les thérapeutes le disent : les couples qui arrivent avec des mots **gagnent des séances**. Cet exercice se fait seul, en dix minutes, et il sert que vous consultiez ou non.',
       steps: [
         'Écris en une phrase ce qui, selon toi, coince le plus dans votre couple en ce moment. Pas « la communication » : **la scène précise qui revient**.',
-        'Écris en une phrase ce que tu crois que ton partenaire dirait, lui. **En hypothèse**, avec le mot « probablement ».',
+        'Écris en une phrase ce que ton ou ta partenaire dirait, selon toi. **En hypothèse**, avec le mot « probablement ».',
         'Écris ce que tu voudrais qu’il se passe dans trois mois, **en gestes observables**, pas en sentiments : « qu’on arrive à parler du budget sans que ça finisse en porte claquée ».',
       ],
       note: 'Si les deux premières phrases sont très différentes, **vous ne vivez pas la même relation** : c’est souvent le premier sujet d’une thérapie, et ça se dit aussi à la maison.',

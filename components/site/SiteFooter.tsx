@@ -5,15 +5,16 @@ export function SiteFooter() {
   return (
     <footer className="py-12 bg-warm border-t border-black/5 mt-12">
       <div className="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row gap-6 sm:gap-3 items-start sm:items-center justify-between text-sm text-ink-soft">
-        <p>© 2026 MyLoveLab.</p>
+        <p>© 2026 MyLoveLab. Le test ne remplace pas une thérapie de couple.</p>
         <div className="flex flex-wrap gap-5">
-          <Link href="/test" className="hover:text-brand">Le test</Link>
+          <Link href="/test" className="hover:text-brand">Le test de couple</Link>
           <Link href="/programme" className="hover:text-brand">Le programme</Link>
           <Link href="/dimensions" className="hover:text-brand">Les 7 dimensions</Link>
-          <Link href="/blog" className="hover:text-brand">Blog</Link>
-          <Link href="/podcasts" className="hover:text-brand">Podcasts</Link>
+          <Link href="/blog" className="hover:text-brand">Le blog</Link>
+          <Link href="/podcasts" className="hover:text-brand">Les podcasts</Link>
           <Link href="/methode" className="hover:text-brand">La méthode</Link>
           <Link href="/a-propos" className="hover:text-brand">À propos</Link>
+          <Link href="/relation-toxique" className="hover:text-brand">Relation toxique</Link>
           <Link href="/mentions-legales" className="hover:text-brand">Mentions légales</Link>
           <Link href="/cgu" className="hover:text-brand">CGU</Link>
           <Link href="/politique-confidentialite" className="hover:text-brand">Confidentialité</Link>

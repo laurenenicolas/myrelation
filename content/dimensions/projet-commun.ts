@@ -44,8 +44,8 @@ export const projetCommun: DimensionPage = {
     'Arrêtons les violences (gouvernement français) : le contrôle économique dans le couple, le 3919.',
   ],
   measure: [
-    'Dans le test MyLoveLab, la dimension « Engagement + projet » mesure ce que tu vis de ce côté-là : est-ce que vous avez **une direction commune**, même floue, est-ce que les décisions se prennent à deux ou par usure, est-ce que tu te sens libre de dire une envie différente, et si l’avenir est **un sujet ou un silence**. Le test ne te demande pas d’avoir un plan : il regarde **si les deux voix existent**.',
-    'Le score sur 100 dit où en est cette dimension par rapport aux six autres. Un score bas ne veut pas dire que vous n’avez pas d’avenir : il dit souvent **qu’une voix se tait**, qu’un sujet **attend en silence**, ou que le sens partagé s’est vidé d’un étage sans que personne ne le voie. Ce score fixe ton niveau de départ dans le programme.',
+    'Dans le test MyLoveLab, la dimension « Projet commun » mesure ce que tu vis de ce côté-là : est-ce que vous avez **une direction commune**, même floue, est-ce que les décisions se prennent à deux ou par usure, est-ce que tu te sens libre de dire une envie différente, et si l’avenir est **un sujet ou un silence**. Le test ne te demande pas d’avoir un plan : il regarde **si les deux voix existent**.',
+    'Le score sur 100 dit où en est cette dimension par rapport aux six autres. Un score bas ne veut pas dire que vous n’avez pas d’avenir : il dit souvent **qu’une voix se tait**, qu’un sujet **attend en silence**, ou que le sens partagé s’est vidé d’un étage sans que personne ne le voie. Ce score aide le programme à choisir par quoi commencer.',
   ],
   programme: {
     intro:

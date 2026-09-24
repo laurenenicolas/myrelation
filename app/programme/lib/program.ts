@@ -1,41 +1,32 @@
 import type { DimensionData, DimensionKey, LevelData, SessionData } from './types';
-import { communicationLevels } from '../data/communication';
-import { intimiteLevels } from '../data/intimite';
 import { dimensionsMeta } from '../data/dimensions';
 import { getLevelV2, levelDataFromV2 } from './v2-registry';
 
 /**
- * Cartographie complète des dimensions et de leur contenu disponible.
- * Pour l'instant : Communication (N1 au format v2) + Intimité (N1 partiel).
- * Les autres dimensions sont marquées non disponibles (ready=false).
+ * Cartographie complète des dimensions et de leur contenu.
+ * Chaque niveau vient du registre v2 (contenu JSON, content/<dimension>/) ;
+ * un niveau absent du registre reste un placeholder non jouable (ready=false).
  */
-const placeholderLevels: LevelData[] = Array.from({ length: 10 }, (_, i) => ({
-  n: i + 1,
-  title: '',
-  phase: i < 3 ? 'Comprendre' : i < 7 ? 'Pratiquer' : 'Co-créer',
-  palier: i < 5 ? 'Fondations' : 'Maîtrise',
-  ready: false,
-}));
+function placeholderLevel(n: number): LevelData {
+  return {
+    n,
+    title: '',
+    phase: n <= 3 ? 'Comprendre' : n <= 7 ? 'Pratiquer' : 'Co-créer',
+    palier: n <= 5 ? 'Fondations' : 'Maîtrise',
+    ready: false,
+  };
+}
 
-/**
- * Substitue chaque niveau disponible au format v2 (contenu JSON du
- * registre) à sa version legacy : le contenu v2 est la source de vérité,
- * l'ancien contenu du fichier data/ n'est plus référencé pour ce niveau.
- */
-function withV2(key: DimensionKey, base: LevelData[]): LevelData[] {
-  return base.map((lvl) => {
-    const v2 = getLevelV2(key, lvl.n);
-    return v2 ? levelDataFromV2(v2) : lvl;
+function levelsFor(key: DimensionKey): LevelData[] {
+  return Array.from({ length: 10 }, (_, i) => {
+    const v2 = getLevelV2(key, i + 1);
+    return v2 ? levelDataFromV2(v2) : placeholderLevel(i + 1);
   });
 }
 
 export const program: Record<DimensionKey, DimensionData> = (() => {
   const map: Record<DimensionKey, DimensionData> = {} as never;
   for (const meta of dimensionsMeta) {
-    let niveaux: LevelData[];
-    if (meta.key === 'communication') niveaux = communicationLevels;
-    else if (meta.key === 'intimite_desir') niveaux = intimiteLevels;
-    else niveaux = placeholderLevels;
     map[meta.key] = {
       key: meta.key,
       label: meta.label,
@@ -43,44 +34,17 @@ export const program: Record<DimensionKey, DimensionData> = (() => {
       cssVar: meta.cssVar,
       color: meta.color,
       deep: meta.deep,
-      niveaux: withV2(meta.key, niveaux),
+      niveaux: levelsFor(meta.key),
     };
   }
   return map;
 })();
 
 /**
- * Récupère une session par dimension + id de session.
- * sessionId est de la forme "1.1", "1.6", "i1.1", etc.
- */
-export function getSession(
-  dim: DimensionKey,
-  sessionId: string,
-): { session: SessionData; level: LevelData } | null {
-  const d = program[dim];
-  if (!d) return null;
-  for (const lvl of d.niveaux) {
-    if (!lvl.sessions) continue;
-    const s = lvl.sessions.find((x) => x.id === sessionId);
-    if (s) return { session: s, level: lvl };
-  }
-  return null;
-}
-
-/**
  * Trouve le premier niveau ready dans une dimension.
  */
 export function firstReadyLevel(dim: DimensionKey): LevelData | undefined {
   return program[dim].niveaux.find((l) => l.ready);
-}
-
-/**
- * Pour la session du jour : on cible la dimension la plus fragile
- * (= startingPct le plus bas dans dimensionsMeta).
- */
-export function todaysFocusDimension(): DimensionKey {
-  const sorted = [...dimensionsMeta].sort((a, b) => a.startingPct - b.startingPct);
-  return sorted[0]?.key ?? 'communication';
 }
 
 /**

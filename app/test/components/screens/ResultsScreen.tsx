@@ -6,6 +6,7 @@ import { QuizHeader } from '../QuizHeader';
 import { useQuizStore } from '../../lib/store';
 import { calculateQuizResults, fallbackProfile } from '../../lib/scoring';
 import { bridgeQuizToProgramme } from '../../lib/bridge-to-programme';
+import { useProgrammeStore } from '../../../programme/lib/store';
 import {
   profiles,
   getProfileById,
@@ -53,6 +54,8 @@ export function ResultsScreen() {
   const startedAt = useQuizStore((s) => s.startedAt);
   const branchesTriggered = useQuizStore((s) => s.branchesTriggered);
   const resetQuiz = useQuizStore((s) => s.resetQuiz);
+  // Un programme est déjà ouvert (test déjà transmis) : le CTA devient « reprendre ».
+  const hasProgramme = useProgrammeStore((s) => s.hasCompletedQuiz);
 
   const results = useMemo(
     () =>
@@ -73,6 +76,15 @@ export function ResultsScreen() {
   const ageGapBanner = getAgeGapBanner(results.toneHints, results.partnerFirstName);
   const distanceBanner = getDistanceBanner(results.toneHints, results.partnerFirstName);
   const phaseToneSuffix = getPhaseToneSuffix(results.toneHints);
+
+  // Score global = moyenne arrondie des 7 dimensions (même formule que le
+  // résumé du programme, cf. programme/parcours).
+  const dimensionIds = Object.keys(dimensionFullLabels) as DimensionId[];
+  const globalScore = Math.round(
+    dimensionIds.reduce((sum, dim) => sum + (results.dimensionScores[dim] ?? 0), 0) /
+      dimensionIds.length,
+  );
+  const globalPill = pillForScore(globalScore);
 
   return (
     <div style={{ background: '#FFF8F0' }}>
@@ -277,8 +289,51 @@ export function ResultsScreen() {
             Les scores sont calculés de la même façon pour tous les couples. Mais leur
             interprétation tient compte de la durée de votre relation.
           </p>
+
+          {/* Score global : moyenne des 7 dimensions */}
+          <div
+            className="flex items-center justify-between gap-4 rounded-2xl bg-white border border-[#E8E2DA]"
+            style={{ padding: '16px 20px' }}
+          >
+            <div className="min-w-0">
+              <p className="text-[11px] uppercase tracking-widest text-[#5A5A5A] font-semibold">
+                Ton score MyLoveLab
+              </p>
+              <p className="mt-1 text-[13px] text-[#5A5A5A]">Moyenne de tes 7 dimensions</p>
+            </div>
+            <div className="flex items-center gap-3 flex-shrink-0">
+              <span
+                className="font-display tabular-nums text-[#2A2A2A]"
+                style={{ fontSize: 30, fontWeight: 700, letterSpacing: '-0.03em', lineHeight: 1 }}
+              >
+                {globalScore}
+                <span
+                  className="text-[13px] text-[#5A5A5A]"
+                  style={{ fontWeight: 400, letterSpacing: 0 }}
+                >
+                  /100
+                </span>
+              </span>
+              <span
+                style={{
+                  fontSize: 10.5,
+                  fontWeight: 600,
+                  textTransform: 'uppercase',
+                  letterSpacing: '0.14em',
+                  padding: '4px 10px',
+                  borderRadius: 30,
+                  background: globalPill.bg,
+                  color: globalPill.color,
+                  whiteSpace: 'nowrap',
+                }}
+              >
+                {globalPill.label}
+              </span>
+            </div>
+          </div>
+
           <div className="space-y-4">
-            {(Object.keys(dimensionFullLabels) as DimensionId[]).map((dim) => (
+            {dimensionIds.map((dim) => (
               <DimensionCard
                 key={dim}
                 dimension={dim}
@@ -317,7 +372,7 @@ export function ResultsScreen() {
             className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-full bg-white text-[#E63E5C] font-bold text-[16px] hover:bg-white/90 transition-colors"
             style={{ minHeight: 60 }}
           >
-            Commencer à m&apos;améliorer
+            {hasProgramme ? 'Reprendre mon programme' : 'Commencer à m’améliorer'}
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
               <path
                 d="M5 12h14m0 0-5-5m5 5-5 5"
@@ -330,7 +385,7 @@ export function ResultsScreen() {
           </button>
           <p className="text-[12px] text-white/75">
             Une session courte par jour, environ 8 minutes · accès gratuit pendant la
-            phase de test
+            bêta
           </p>
         </section>
 
@@ -417,7 +472,7 @@ export function ResultsScreen() {
               )}
               {results.partnerAge !== undefined && (
                 <>
-                  Ton partenaire :{' '}
+                  {results.partnerFirstName?.trim() || 'Ton ou ta partenaire'} :{' '}
                   <span className="font-semibold text-[#2A2A2A]">
                     {results.partnerAge} ans
                   </span>
@@ -660,17 +715,12 @@ function Mini({ label, value }: { label: string; value: string }) {
 }
 
 /**
- * Pill semantic colors, mapping local à ResultsScreen :
- *  < 50  → low    (rouge pastel, "à renforcer")
- *  50-60 → med    (jaune pastel, "correct")
- *  60-75 → high   (vert clair pastel, "solide")
- *  75+   → excel  (vert pastel saturé, "excellent")
+ * Pill de niveau : mêmes seuils et mêmes libellés que le programme
+ * (getDimensionLevel + dimensionLevelMeta, source unique dans quiz-data).
  */
 function pillForScore(score: number): { label: string; bg: string; color: string } {
-  if (score >= 75) return { label: 'excellent', bg: '#C2E0BD', color: '#386B33' };
-  if (score >= 60) return { label: 'solide', bg: '#D6EBD2', color: '#4A7344' };
-  if (score >= 50) return { label: 'correct', bg: '#F5E3B8', color: '#8E6E20' };
-  return { label: 'à renforcer', bg: '#F8D7D7', color: '#9C3F3F' };
+  const meta = dimensionLevelMeta[getDimensionLevel(score)];
+  return { label: meta.label, bg: meta.bg, color: meta.color };
 }
 
 function DimensionCard({

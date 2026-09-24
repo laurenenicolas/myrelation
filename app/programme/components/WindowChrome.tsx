@@ -1,7 +1,9 @@
 'use client';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
+import { useEffect, useState } from 'react';
 import { useProgrammeStore } from '../lib/store';
+import { useQuizStore } from '../../test/lib/store';
 import styles from '../programme.module.css';
 
 /**
@@ -13,6 +15,14 @@ export function WindowChrome({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
   const profile = useProgrammeStore((s) => s.profile);
   const initial = (profile.firstName || 'L').charAt(0).toUpperCase();
+
+  // « Mes résultats » renvoie vers /test, qui n'affiche les résultats que si le
+  // store du test est en phase 'results' : on ne montre le lien que dans ce cas
+  // (lecture après hydratation, pour rester aligné avec le rendu serveur).
+  const [hydrated, setHydrated] = useState(false);
+  useEffect(() => setHydrated(true), []);
+  const quizPhase = useQuizStore((s) => s.phase);
+  const hasResults = hydrated && quizPhase === 'results';
 
   function active(p: string): string {
     if (p === '/programme' && pathname === '/programme') return styles.on;
@@ -62,9 +72,11 @@ export function WindowChrome({ children }: { children: React.ReactNode }) {
             >
               Mes apprentissages
             </Link>
-            <Link href="/test" className={styles.testLink}>
-              Mes résultats
-            </Link>
+            {hasResults && (
+              <Link href="/test" className={styles.testLink}>
+                Mes résultats
+              </Link>
+            )}
           </nav>
           <Link
             href="/programme/profil"

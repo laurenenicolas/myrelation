@@ -304,7 +304,7 @@ export const podcasts: Podcast[] = [
     ],
   },
 
-  /* ----- En liens seulement (fin de page) ----- */
+  /* ----- Sans lecteur intégrable : liens vers la plateforme (affichés dans leur dimension) ----- */
   {
     slug: 'la-clinique-de-lamour',
     name: 'La Clinique de l’amour',
@@ -337,7 +337,7 @@ export const podcasts: Podcast[] = [
     host: 'Charlotte Bienaimé',
     who: 'ARTE Radio, « Un podcast à soi »',
     description:
-      'Pourquoi, quand on parle d’amour, pense-t-on tout de suite « couple » ? Un épisode qui **interroge le couple comme une construction**, à travers les récits d’Éléonore et d’Anna. Sous licence Creative Commons non commerciale : on vous y envoie.',
+      'Pourquoi, quand on parle d’amour, pense-t-on tout de suite « couple » ? Un épisode qui **interroge le couple comme une construction**, à travers les récits d’Éléonore et d’Anna. Sous licence Creative Commons non commerciale : on t’y envoie.',
     primary: 'projet-commun',
     dimensions: ['projet-commun'],
     links: [

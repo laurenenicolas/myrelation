@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 // Espace personnel rendu côté client : pas de contenu à indexer.
 export const metadata: Metadata = {
-  title: 'Ton profil',
+  title: 'Mon profil',
   robots: { index: false, follow: false },
 };
 

@@ -6,7 +6,7 @@ import { ContactClient } from './ContactClient';
 import '../../components/site/site.css';
 
 const TITLE = 'Contact';
-const DESCRIPTION = 'Une question sur ton test, ton parcours ou un partenariat ? Écris-nous, on répond vite.';
+const DESCRIPTION = 'Une question sur ton test, ton programme ou un partenariat ? Écris-nous, on répond vite.';
 
 export const metadata: Metadata = {
   title: TITLE,

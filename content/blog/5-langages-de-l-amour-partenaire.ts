@@ -2,12 +2,12 @@ import type { BlogPost } from './types';
 
 export const cinqLangagesPartenaire: BlogPost = {
   slug: 'langage-de-l-amour-de-son-partenaire',
-  metaTitle: 'Le langage de l’amour de ton partenaire',
+  metaTitle: 'Le langage de l’amour de ton ou ta partenaire',
   metaDescription:
-    'Les 5 langages de l’amour, ce que la recherche en dit vraiment, et trois façons de repérer celui de ton partenaire sans lui demander.',
-  h1: 'Les 5 langages de l’amour : comment savoir celui de ton partenaire sans lui demander',
+    'Les 5 langages de l’amour, ce que la recherche en dit vraiment, et trois façons de repérer celui de ton ou ta partenaire sans demander.',
+  h1: 'Les 5 langages de l’amour : comment savoir celui de ton ou ta partenaire sans demander',
   lead:
-    'Deux personnes peuvent s’aimer sincèrement et se sentir seules chacune de leur côté, parce que l’amour circule sur un canal que l’autre ne lit pas. Voici les cinq langages, ce que la recherche valide et corrige, et trois postes d’observation pour repérer celui de ton partenaire, sans questionnaire et sans lui demander.',
+    'Deux personnes peuvent s’aimer sincèrement et se sentir seules chacune de leur côté, parce que l’amour circule sur un canal que l’autre ne lit pas. Voici les cinq langages, ce que la recherche valide et corrige, et trois postes d’observation pour repérer celui de ton ou ta partenaire, sans questionnaire et sans demander.',
   dimension: 'langages-de-l-amour',
   related: ['exercices-therapie-de-couple-maison', 'baisse-de-desir-couple'],
   keyword: 'langage de l’amour test',
@@ -43,22 +43,22 @@ export const cinqLangagesPartenaire: BlogPost = {
       text:
         'Tu peux, et c’est même une belle conversation. Mais la réponse sera peut-être fausse, **pas par mensonge, par angle mort**. Ce qu’on déclare préférer est filtré par l’image qu’on veut donner, par ce qui sonne bien, par l’habitude. Richard Nisbett et Timothy Wilson ont montré dès 1977 que nous rendons très mal compte des causes de nos propres préférences. Les **réactions**, elles, ne posent pas pour la galerie. D’où les trois postes d’observation qui suivent.',
     },
-    { type: 'h2', text: 'Poste 1 : ce que ton partenaire donne, le miroir retourné' },
+    { type: 'h2', text: 'Poste 1 : ce que ton ou ta partenaire donne, le miroir retourné' },
     {
       type: 'p',
       text:
-        'Retourne le réflexe du miroir : **la générosité spontanée de ton partenaire est un autoportrait**. Chaque élan devient une signature. Et le meilleur terrain, presque toujours négligé, ce sont ses gestes envers ses proches : sa famille, ses amis. Hors de votre dynamique de couple, l’élan est brut, **sans dette ni attente**. Est-ce qu’il appelle sa mère tous les dimanches (moments) ? Qu’il répare la voiture de son frère (services) ? Qu’elle rapporte toujours un truc de ses voyages (cadeaux) ? Qu’elle écrit des messages longs à ses amies (paroles) ? **Un geste d’obligation ne compte pas**. Et **un geste égale un indice, jamais un verdict**.',
+        'Retourne le réflexe du miroir : **la générosité spontanée de ton ou ta partenaire est un autoportrait**. Chaque élan devient une signature. Et le meilleur terrain, presque toujours négligé, ce sont ses gestes envers ses proches : sa famille, ses amis. Hors de votre dynamique de couple, l’élan est brut, **sans dette ni attente**. Est-ce qu’il appelle sa mère tous les dimanches (moments) ? Qu’il répare la voiture de son frère (services) ? Qu’elle rapporte toujours un truc de ses voyages (cadeaux) ? Qu’elle écrit des messages longs à ses amies (paroles) ? **Un geste d’obligation ne compte pas**. Et **un geste égale un indice, jamais un verdict**.',
     },
     { type: 'h2', text: 'Poste 2 : ce qui l’allume, la fenêtre des jours d’après' },
     {
       type: 'p',
       text:
-        'Tu ne peux pas ressentir la joie de ton partenaire de l’intérieur. Bonne nouvelle : la vraie joie déborde, et elle laisse quatre traces observables **dans les jours qui suivent**, pas sur le moment, où la politesse s’exprime. **Le retour spontané** : il en reparle des jours plus tard, sans raison. **Le récit** : elle le raconte à d’autres, parfois plusieurs fois. **L’exposition** : le mur, le fond d’écran, le portefeuille, ce qui compte se garde et se montre. **L’intégration** : le geste devient un rituel qu’il réclame. Remonte au geste d’origine, note son canal.',
+        'Tu ne peux pas ressentir la joie de ton ou ta partenaire de l’intérieur. Bonne nouvelle : la vraie joie déborde, et elle laisse quatre traces observables **dans les jours qui suivent**, pas sur le moment, où la politesse s’exprime. **Le retour spontané** : il en reparle des jours plus tard, sans raison. **Le récit** : elle le raconte à d’autres, parfois plusieurs fois. **L’exposition** : le mur, le fond d’écran, le portefeuille, ce qui compte se garde et se montre. **L’intégration** : le geste devient un rituel qu’il réclame. Remonte au geste d’origine, note son canal.',
     },
     {
       type: 'cta',
-      text: 'Tu veux savoir comment **l’affection circule chez vous**, dans les deux sens ? Le test MyLoveLab mesure la dimension Affection et appréciation avec six autres, en 15 minutes.',
-      label: 'Mesurer ma dimension Affection',
+      text: 'Tu veux savoir comment **l’affection circule chez vous**, dans les deux sens ? Le test MyLoveLab mesure la dimension Langages d’amour avec six autres, en 15 minutes.',
+      label: 'Mesurer ma dimension Langages',
     },
     { type: 'h2', text: 'Poste 3 : ce qu’il demande, sans en avoir l’air' },
     {
@@ -69,17 +69,17 @@ export const cinqLangagesPartenaire: BlogPost = {
     {
       type: 'p',
       text:
-        'Quand ton partenaire raconte une contrariété, une question sert double : « des solutions, ou juste une oreille ? ». Elle l’aide maintenant, et elle nourrit le portrait pour longtemps. C’est **une question de soin qui renseigne, jamais un examen**.',
+        'Quand ton ou ta partenaire raconte une contrariété, une question sert double : « des solutions, ou juste une oreille ? ». Elle l’aide maintenant, et elle nourrit le portrait pour longtemps. C’est **une question de soin qui renseigne, jamais un examen**.',
     },
     {
       type: 'exercise',
       title: 'Trois minutes en naturaliste',
       text:
-        'Tu crois connaître la langue de ton partenaire. C’est possible, et c’est justement à vérifier : la plupart du temps, **on ne l’a pas observée, on l’a devinée** avec sa propre grille. Cette semaine, posture de naturaliste : **des faits datés, pas de test**, et les conclusions attendront d’avoir des preuves.',
+        'Tu crois connaître la langue de ton ou ta partenaire. C’est possible, et c’est justement à vérifier : la plupart du temps, **on ne l’a pas observée, on l’a devinée** avec sa propre grille. Cette semaine, posture de naturaliste : **des faits datés, pas de test**, et les conclusions attendront d’avoir des preuves.',
       steps: [
-        'Ce soir, au premier moment où vous partagez la même pièce, observe trois minutes et note **un fait daté, un seul** : ce que ton partenaire fait ou dit, exactement, sans conclusion.',
+        'Ce soir, au premier moment où vous partagez la même pièce, observe trois minutes et note **un fait daté, un seul** : ce que ton ou ta partenaire fait ou dit, exactement, sans conclusion.',
         'Pendant une semaine, ajoute **une ligne par jour** : un geste spontané (envers toi ou envers un proche), une chose qu’il a reracontée ou gardée, une demande qui n’en avait pas l’air.',
-        'Au bout de sept lignes, cherche le canal qui revient. **Trois indices qui convergent valent un verdict provisoire**. Puis propose-le en question ouverte : personne ne connaît ton partenaire mieux que lui.',
+        'Au bout de sept lignes, cherche le canal qui revient. **Trois indices qui convergent valent un verdict provisoire**. Puis propose-le en question ouverte : personne ne connaît ton ou ta partenaire mieux que la personne elle-même.',
       ],
       note: 'Réviser sur preuves est **une victoire** d’observation, pas un échec d’intuition.',
     },
@@ -87,7 +87,7 @@ export const cinqLangagesPartenaire: BlogPost = {
     {
       type: 'p',
       text:
-        'Le savoir est un passeport : **il ouvre la frontière, il ne parle pas à ta place**. On n’apprend pas une langue en lisant sa grammaire, on l’apprend en la parlant mal d’abord. Trois règles pour les premiers gestes. **Commence ridiculement petit** : deux minutes maximum, à faible enjeu, renouvelable, c’est ce que B. J. Fogg a montré pour toute nouvelle habitude. **Garde ton accent** : on ne te demande pas de devenir ton partenaire, on te demande de parler sa langue avec ta touche, ton humour, ta brièveté. **Ne guette pas la réaction** : la joie se lit dans les jours d’après, et le geste réclamé s’annule.',
+        'Le savoir est un passeport : **il ouvre la frontière, il ne parle pas à ta place**. On n’apprend pas une langue en lisant sa grammaire, on l’apprend en la parlant mal d’abord. Trois règles pour les premiers gestes. **Commence ridiculement petit** : deux minutes maximum, à faible enjeu, renouvelable, c’est ce que B. J. Fogg a montré pour toute nouvelle habitude. **Garde ton accent** : on ne te demande pas de devenir ton ou ta partenaire, on te demande de parler sa langue avec ta touche, ton humour, ta brièveté. **Ne guette pas la réaction** : la joie se lit dans les jours d’après, et le geste réclamé s’annule.',
     },
     {
       type: 'p',
@@ -96,7 +96,7 @@ export const cinqLangagesPartenaire: BlogPost = {
     },
     {
       type: 'cta',
-      text: 'La dimension Langages d’amour du programme MyLoveLab travaille tout ça en dix niveaux : ta langue et son origine, celle de ton partenaire, les gestes dans sa langue, les perches du quotidien, et **votre dialecte à vous**.',
+      text: 'La dimension Langages d’amour du programme MyLoveLab travaille tout ça en dix niveaux : ta langue et son origine, celle de ton ou ta partenaire, les gestes dans sa langue, les perches du quotidien, et **votre dialecte à vous**.',
       href: '/dimensions/langages-de-l-amour',
       label: 'Comprendre la dimension Langages',
     },

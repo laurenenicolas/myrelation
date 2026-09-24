@@ -10,7 +10,8 @@ import type {
 } from '../lib/level-types';
 import { finDimensionOf } from '../lib/level-types';
 import type { DimensionKey, UserProfile } from '../lib/types';
-import { useProgrammeStore } from '../lib/store';
+import { useProgrammeStore, effectiveStreak } from '../lib/store';
+import { METEO_OPTIONS, METEO_QUESTION } from '../lib/meteo';
 import { getLevelV2 } from '../lib/v2-registry';
 import { getDimensionMeta } from '../data/dimensions';
 import { genderize, capitalizeFirst } from '../lib/accord';
@@ -59,9 +60,6 @@ type QuizStep =
   | { kind: 'fin-dimension' };
 
 type Step = LearnStep | QuizStep;
-
-/** Libellés météo relationnelle (composant standard, jamais bloquant). */
-const METEO_OPTIONS = ['Très tendu', 'Tendu', 'Neutre', 'Bien', 'Très bien'];
 
 /** Question posée pendant une tentative de quiz (options éventuellement mélangées). */
 type AskedQuestion = {
@@ -124,6 +122,8 @@ export function SessionPlayerV2({
   const actionsDone = useProgrammeStore((s) => s.actionsDone);
   const toggleActionDone = useProgrammeStore((s) => s.toggleActionDone);
   const streakDays = useProgrammeStore((s) => s.streakDays);
+  const lastSessionDate = useProgrammeStore((s) => s.lastSessionDate);
+  const streak = effectiveStreak(streakDays, lastSessionDate);
 
   const dimMeta = getDimensionMeta(dimensionKey);
   const isQuiz = sessionNumero === 6;
@@ -436,7 +436,7 @@ export function SessionPlayerV2({
         return 'Terminer la session';
       case 'done':
       case 'quiz-result':
-        return "Revenir à l'accueil";
+        return 'Revenir au programme';
       case 'quiz-memos':
         return 'Revenir au résultat';
       case 'quiz-q':
@@ -506,9 +506,10 @@ export function SessionPlayerV2({
           {session && step.kind === 'meteo' && (
             <div>
               <p className={styles.qKicker}>Météo relationnelle</p>
-              <h2 className={styles.q}>Comment ça va entre vous aujourd&apos;hui ?</h2>
+              <h2 className={styles.q}>{METEO_QUESTION}</h2>
               <MeteoPicker
                 pick={meteoPick}
+                profile={profile}
                 onPick={(i) => {
                   setMeteoPick(i);
                   setAnswered(true);
@@ -696,7 +697,7 @@ export function SessionPlayerV2({
                 <svg className={styles.flame} viewBox="0 0 24 24" fill={dimMeta?.color ?? '#C2683F'}>
                   <path d="M12 2c1 3-1 4.5-1 7 0 1.5 1 2 2 2s2-1 1.5-3c2 1.5 3.5 4 3.5 6.5A6 6 0 1 1 7 14c0-2 1-3 1.5-4.5C9 11 10 11.5 10.5 11 9 8 11 4 12 2z" />
                 </svg>
-                Série de {streakDays} jours
+                Série de {streak} {streak > 1 ? 'jours' : 'jour'}
               </div>
               {session.aDemain && (
                 <div
@@ -973,26 +974,29 @@ function ExpandLink({
 }
 
 /* ---------------------------------------------------------------------------
- * Météo relationnelle, 5 réponses, jamais bloquante
+ * Météo relationnelle, jamais bloquante. Mêmes options (libellés, ordre,
+ * clés) que les chips de l'accueil : source commune lib/meteo.ts.
  * -------------------------------------------------------------------------*/
 
 function MeteoPicker({
   pick,
+  profile,
   onPick,
 }: {
   pick: number | null;
+  profile: UserProfile;
   onPick: (i: number) => void;
 }) {
   return (
     <div>
-      {METEO_OPTIONS.map((opt, i) => (
+      {METEO_OPTIONS.map((opt) => (
         <button
-          key={i}
+          key={opt.key}
           type="button"
-          className={`${styles.opt} ${pick === i ? styles.pick : ''}`}
-          onClick={() => onPick(i)}
+          className={`${styles.opt} ${pick === opt.key ? styles.pick : ''}`}
+          onClick={() => onPick(opt.key)}
         >
-          {opt}
+          {capitalizeFirst(genderize(opt.label, profile))}
         </button>
       ))}
       <p className={styles.microNote}>

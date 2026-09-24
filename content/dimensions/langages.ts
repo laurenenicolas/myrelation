@@ -7,7 +7,7 @@ export const langages: DimensionPage = {
   shortName: 'Langages',
   metaTitle: 'Test langage de l’amour : les 5 langages',
   metaDescription:
-    'Test et explication des 5 langages de l’amour : ce que la recherche en dit, comment repérer celui de ton partenaire et parler sa langue.',
+    'Test et explication des 5 langages de l’amour : ce que la recherche en dit, comment repérer celui de ton ou ta partenaire et parler sa langue.',
   h1: 'Les langages d’amour dans le couple : test, comprendre, progresser',
   lead:
     'Deux personnes peuvent s’aimer sincèrement et se sentir seules chacune de leur côté. Le plus souvent, l’amour ne manque pas : il circule sur un canal que l’autre ne lit pas.',
@@ -45,8 +45,8 @@ export const langages: DimensionPage = {
     'Fogg, B. J. (2019). Tiny Habits. Houghton Mifflin Harcourt.',
   ],
   measure: [
-    'Dans le test MyLoveLab, la dimension « Affection + appréciation » mesure ce que tu vis de ce côté-là : est-ce que **tu te sens aimé au quotidien**, est-ce que les attentions que tu reçois te touchent, est-ce que celles que tu donnes semblent arriver, et ce qui se passe quand l’un des deux a **besoin d’un signe et ne le reçoit pas**. Le test ne te demande pas de choisir « ta langue » dans une liste : il regarde comment **l’affection circule**, dans les deux sens.',
-    'Le score sur 100 dit où en est ce circuit. Un score bas **ne signifie presque jamais que l’amour manque** : il signifie qu’il arrive mal, ou pas dans la langue attendue. C’est l’une des dimensions qui **bougent le plus vite** quand on s’en occupe, et ce score fixe ton niveau de départ dans le programme.',
+    'Dans le test MyLoveLab, la dimension « Langages d’amour » mesure ce que tu vis de ce côté-là : est-ce que **tu te sens aimé au quotidien**, est-ce que les attentions que tu reçois te touchent, est-ce que celles que tu donnes semblent arriver, et ce qui se passe quand l’un des deux a **besoin d’un signe et ne le reçoit pas**. Le test ne te demande pas de choisir « ta langue » dans une liste : il regarde comment **l’affection circule**, dans les deux sens.',
+    'Le score sur 100 dit où en est ce circuit. Un score bas **ne signifie presque jamais que l’amour manque** : il signifie qu’il arrive mal, ou pas dans la langue attendue. C’est l’une des dimensions qui **bougent le plus vite** quand on s’en occupe, et ce score aide le programme à choisir par quoi commencer.',
   ],
   programme: {
     intro:

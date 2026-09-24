@@ -76,7 +76,7 @@ export const onNeSeParlePlus: BlogPost = {
     {
       type: 'p',
       text:
-        'Repère la zone de la vie de ton partenaire où tu es le moins à jour : le travail, une amitié, un projet, une inquiétude. Puis **une seule question ouverte**, en version d’aujourd’hui : « et en ce moment, c’est quoi ton plus gros truc en tête ? ». Et écoute jusqu’au bout, avec une reformulation à la fin : « si je comprends bien…, c’est ça ? ». La carte se remet à jour en trois mots : « **en ce moment** ».',
+        'Repère la zone de la vie de ton ou ta partenaire où tu es le moins à jour : le travail, une amitié, un projet, une inquiétude. Puis **une seule question ouverte**, en version d’aujourd’hui : « et en ce moment, c’est quoi ton plus gros truc en tête ? ». Et écoute jusqu’au bout, avec une reformulation à la fin : « si je comprends bien…, c’est ça ? ». La carte se remet à jour en trois mots : « **en ce moment** ».',
     },
     { type: 'h3', text: '4. Dire une seule chose, petite et vraie' },
     {

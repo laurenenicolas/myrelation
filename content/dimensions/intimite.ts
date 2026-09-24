@@ -45,7 +45,7 @@ export const intimite: DimensionPage = {
   ],
   measure: [
     'Dans le test MyLoveLab, la dimension « Intimité » mesure la proximité telle que tu la vis : est-ce que tu te sens proche, est-ce que vous arrivez à parler de désir et d’envie **sans gêne ni pression**, ce qui se passe quand l’un des deux n’a pas envie, et si **la routine a pris la place de la curiosité**. Les questions restent pudiques : elles portent sur le climat et la parole, **jamais sur des pratiques**.',
-    'Le score sur 100 dit où en est cette dimension par rapport aux six autres. Un score bas **ne veut pas dire que le désir est mort** : il veut dire, le plus souvent, qu’un frein campe, que le terrain n’est plus sûr, ou que l’écart a disparu. Ce sont **trois choses qui se travaillent**, et ce score fixe ton niveau de départ dans le programme.',
+    'Le score sur 100 dit où en est cette dimension par rapport aux six autres. Un score bas **ne veut pas dire que le désir est mort** : il veut dire, le plus souvent, qu’un frein campe, que le terrain n’est plus sûr, ou que l’écart a disparu. Ce sont **trois choses qui se travaillent**, et ce score aide le programme à choisir par quoi commencer.',
   ],
   programme: {
     intro:

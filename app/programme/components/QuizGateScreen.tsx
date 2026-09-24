@@ -1,11 +1,20 @@
 'use client';
 import Link from 'next/link';
+import { useEffect, useState } from 'react';
+import { useQuizStore } from '../../test/lib/store';
 
 /**
- * Écran affiché sur /programme quand l'utilisateur n'a pas encore fait le quiz.
+ * Écran affiché sur /programme quand l'utilisateur n'a pas encore fait le test.
  * Pas de profil → pas de programme : on l'invite à passer par le test d'abord.
  */
 export function QuizGateScreen() {
+  // Le store du test est persisté côté client : on attend l'hydratation avant
+  // de lire la phase, pour que le premier rendu corresponde au SSR.
+  const [hydrated, setHydrated] = useState(false);
+  useEffect(() => setHydrated(true), []);
+  const quizPhase = useQuizStore((s) => s.phase);
+  const testInProgress = hydrated && quizPhase === 'quiz';
+
   return (
     <div
       style={{
@@ -116,9 +125,9 @@ export function QuizGateScreen() {
               color: '#5A5A5A',
             }}
           >
-            Ton programme est entièrement personnalisé à partir de tes réponses : tes
-            scores sur les 7 dimensions, ton style d&apos;attachement, ton portrait
-            relationnel, la phase de votre couple… Il a besoin de ces données pour exister.
+            Le programme s&apos;appuie sur tes résultats au test : tes scores sur les
+            7 dimensions choisissent par quoi commencer, et tes prénoms adaptent les
+            textes. Sans le test, il n&apos;a rien sur quoi s&apos;appuyer.
           </p>
 
           <p
@@ -159,7 +168,7 @@ export function QuizGateScreen() {
                 boxShadow: '0 12px 28px -10px rgba(230, 62, 92, 0.55)',
               }}
             >
-              Commencer le test
+              {testInProgress ? 'Reprendre le test' : 'Commencer le test'}
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
                 <path
                   d="M5 12h14m0 0-5-5m5 5-5 5"

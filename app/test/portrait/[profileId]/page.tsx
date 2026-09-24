@@ -9,6 +9,7 @@ import {
 } from '../../lib/quiz-data';
 import type { AttachmentStyle, RelationalPattern } from '../../lib/types';
 import { PortraitPersonalization } from './PortraitPersonalization';
+import { BackLink } from './BackLink';
 
 export function generateStaticParams() {
   return profiles.map((p) => ({ profileId: p.id }));
@@ -92,12 +93,7 @@ export default async function PortraitPage({
   return (
     <div className="min-h-screen px-5 py-10 sm:py-16" style={{ background: '#FFF8F0' }}>
       <div className="max-w-2xl mx-auto space-y-10">
-        <Link
-          href="/test"
-          className="inline-flex items-center gap-2 text-sm text-[#5A5A5A] hover:text-[#E63E5C]"
-        >
-          ← Retour aux résultats
-        </Link>
+        <BackLink className="inline-flex items-center gap-2 text-sm text-[#5A5A5A] hover:text-[#E63E5C]" />
 
         <header
           className="rounded-3xl p-7 sm:p-9 text-white relative overflow-hidden"
@@ -256,7 +252,7 @@ export default async function PortraitPage({
           </h3>
           <div>
             <p className="text-[11px] uppercase tracking-widest text-[#5F8862] font-semibold mb-2">
-              Profils qui matchent bien
+              Portraits qui matchent bien
             </p>
             <ul className="flex flex-wrap gap-2">
               {profile.compatibility_top_3.map((id) => {
@@ -279,7 +275,7 @@ export default async function PortraitPage({
           </div>
           <div>
             <p className="text-[11px] uppercase tracking-widest text-[#9B7C3F] font-semibold mb-2">
-              Profils qui demandent plus de travail
+              Portraits qui demandent plus de travail
             </p>
             <ul className="flex flex-wrap gap-2">
               {profile.compatibility_difficult.map((id) => {
@@ -303,12 +299,7 @@ export default async function PortraitPage({
         </section>
 
         <div className="text-center pt-4">
-          <Link
-            href="/test"
-            className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#E63E5C] text-white font-semibold text-[15px] hover:bg-[#D4356B] transition-colors"
-          >
-            ← Retour aux résultats
-          </Link>
+          <BackLink className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#E63E5C] text-white font-semibold text-[15px] hover:bg-[#D4356B] transition-colors" />
         </div>
       </div>
     </div>

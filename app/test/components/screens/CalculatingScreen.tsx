@@ -4,10 +4,10 @@ import { useQuizStore } from '../../lib/store';
 import { QuizHeader } from '../QuizHeader';
 
 const MESSAGES = [
-  'Nous analysons tes réponses…',
-  'Nous croisons les indicateurs des 7 dimensions…',
-  'Nous identifions tes 3 portraits dominants…',
-  'Nous préparons ton analyse personnalisée…',
+  'On analyse tes réponses…',
+  'On croise les indicateurs des 7 dimensions…',
+  'On identifie tes 3 portraits dominants…',
+  'On prépare ton analyse personnalisée…',
 ];
 
 export function CalculatingScreen() {

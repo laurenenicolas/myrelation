@@ -45,8 +45,8 @@ export const attachement: DimensionPage = {
     'Levine, A. & Heller, R. (2010). Attached. TarcherPerigee.',
   ],
   measure: [
-    'Le test MyLoveLab mesure l’attachement de deux façons. D’abord ton style, à partir de questions inspirées de l’échelle ECR-R, sur les deux axes : ce que tu ressens **quand le lien semble incertain**, et ce que tu ressens **quand la proximité devient grande**. Tu obtiens l’un des quatre styles, et il entre dans la composition de ton **portrait relationnel**. Ensuite la dimension « Confiance + sécurité », avec un score sur 100 : le sentiment de pouvoir compter sur l’autre, **sans doute permanent ni surveillance**.',
-    'Ce style **n’est pas un verdict**. C’est la région où tu te trouves en ce moment, dans cette relation, et elle bouge. Le test ne se passe pas à deux, mais si ton ou ta partenaire le passe de son côté, vous verrez comment **vos deux systèmes se répondent**, et c’est souvent là que tout s’éclaire.',
+    'Le test MyLoveLab mesure l’attachement de deux façons. D’abord ton style, à partir de questions inspirées de l’échelle ECR-R, sur les deux axes : ce que tu ressens **quand le lien semble incertain**, et ce que tu ressens **quand la proximité devient grande**. Tu obtiens l’un des quatre styles, et il entre dans la composition de ton **portrait relationnel**. Ensuite la dimension « Attachement et sécurité », avec un score sur 100 : le sentiment de pouvoir compter sur l’autre, **sans doute permanent ni surveillance**.',
+    'Ce style **n’est pas un verdict**. C’est la région où tu te trouves en ce moment, dans cette relation, et elle bouge. Chacun passe le test de son côté : si ton ou ta partenaire le passe aussi, vous verrez comment **vos deux systèmes se répondent**, et c’est souvent là que tout s’éclaire.',
   ],
   programme: {
     intro:
@@ -95,7 +95,7 @@ export const attachement: DimensionPage = {
     },
     {
       q: 'Le test MyLoveLab mesure-t-il l’attachement ?',
-      a: 'Oui, de deux façons : ton style d’attachement (sécure, anxieux, évitant, désorganisé), qui entre dans ton **portrait relationnel**, et la dimension Confiance + sécurité, avec un score sur 100. Le test se passe seul·e ; si ton ou ta partenaire le passe aussi, vous pouvez **comparer vos deux systèmes**.',
+      a: 'Oui, de deux façons : ton style d’attachement (sécure, anxieux, évitant, désorganisé), qui entre dans ton **portrait relationnel**, et la dimension Attachement et sécurité, avec un score sur 100. Chacun passe le test de son côté ; si ton ou ta partenaire le passe aussi, vous pouvez **comparer vos deux systèmes**.',
     },
   ],
   related: ['confiance', 'conflits'],

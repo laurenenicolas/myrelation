@@ -43,8 +43,8 @@ export const communication: DimensionPage = {
     'Johnson, S. M. (2008). Hold Me Tight. Little, Brown. (Serre-moi fort)',
   ],
   measure: [
-    'Dans le test MyLoveLab, la dimension « Communication + écoute » est l’une des sept mesurées. Les questions portent sur **ce que tu vis, pas sur ce que tu sais** : est-ce que tu te sens entendu quand tu parles de quelque chose qui compte, est-ce que les sujets tendus se disent ou s’évitent, ce qui se passe quand l’un des deux propose une solution trop vite, comment finissent vos conversations difficiles. Le test est **adaptatif** : si cette zone ressort, il creuse ; sinon, il passe.',
-    'Tu obtiens un score sur 100 pour cette dimension, comparé aux six autres. Un score bas ne veut pas dire que vous ne vous aimez pas ou que le couple est en danger : il veut dire que c’est probablement **le premier terrain à travailler**, parce que c’est **celui qui débloque les autres**. Ce score fixe aussi ton niveau de départ dans le programme.',
+    'Dans le test MyLoveLab, la dimension « Communication et écoute » est l’une des sept mesurées. Les questions portent sur **ce que tu vis, pas sur ce que tu sais** : est-ce que tu te sens entendu quand tu parles de quelque chose qui compte, est-ce que les sujets tendus se disent ou s’évitent, ce qui se passe quand l’un des deux propose une solution trop vite, comment finissent vos conversations difficiles. Le test est **adaptatif** : si cette zone ressort, il creuse ; sinon, il passe.',
+    'Tu obtiens un score sur 100 pour cette dimension, comparé aux six autres. Un score bas ne veut pas dire que vous ne vous aimez pas ou que le couple est en danger : il veut dire que c’est probablement **le premier terrain à travailler**, parce que c’est **celui qui débloque les autres**. Ce score aide aussi le programme à choisir par quoi commencer.',
   ],
   programme: {
     intro:

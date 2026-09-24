@@ -220,7 +220,7 @@ export default function DemoPage() {
           Profil de démonstration
         </h1>
         <p style={{ fontSize: 13.5, color: '#6B6259', lineHeight: 1.55, margin: '0 0 20px' }}>
-          Active un profil complet sans refaire le quiz : toutes les surfaces
+          Active un profil complet sans refaire le test : toutes les surfaces
           du programme se débloquent comme après un vrai test.
         </p>
 
@@ -284,8 +284,8 @@ export default function DemoPage() {
             </button>
             <p style={{ fontSize: 12, color: '#9A9088', lineHeight: 1.5, margin: '4px 0 0' }}>
               {hasCompletedQuiz
-                ? 'Un profil est déjà actif. Activer la démo l’écrase ; tout déverrouiller marque toutes les sessions comme faites (plus aucun verrou, tout est rejouable) ; réinitialiser remet tout à zéro.'
-                : 'Profil démo : Léa et Mehdi, ensemble depuis 2 ans et demi, portrait Bâtisseur Sécure. « Tout déverrouiller » ouvre en plus l’accès direct à toutes les sessions de tous les niveaux.'}
+                ? 'Un profil est déjà actif. Activer la démo l’écrase ; tout déverrouiller marque toutes les sessions comme faites (plus aucun verrou, tout est rejouable) ; réinitialiser remet le programme à zéro. Les résultats du test, eux, ne sont pas touchés par la réinitialisation.'
+                : 'Profil démo : Léa et Mehdi, ensemble depuis 2 ans et demi, portrait Bâtisseur Sécure. « Tout déverrouiller » ouvre en plus l’accès direct à toutes les sessions de tous les niveaux. Réinitialiser ne touche pas aux résultats du test.'}
             </p>
           </div>
         )}

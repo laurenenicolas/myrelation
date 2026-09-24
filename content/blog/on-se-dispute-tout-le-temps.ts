@@ -68,7 +68,7 @@ export const onSeDisputeToutLeTemps: BlogPost = {
     },
     {
       type: 'cta',
-      text: 'Tu veux savoir comment vos disputes se passent vraiment, et **ce qu’elles coûtent** ? Le test MyLoveLab mesure la dimension Conflits et réparation avec six autres, en 15 minutes.',
+      text: 'Tu veux savoir comment vos disputes se passent vraiment, et **ce qu’elles coûtent** ? Le test MyLoveLab mesure la dimension Gestion des conflits avec six autres, en 15 minutes.',
       label: 'Mesurer ma dimension Conflits',
     },
     { type: 'h2', text: 'Pourquoi une dispute dégénère-t-elle en trois répliques ?' },

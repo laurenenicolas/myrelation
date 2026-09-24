@@ -71,7 +71,7 @@ export function TestSeoContent() {
         </span>
         <SeoH1>Le test de couple à faire à deux qui mesure vraiment votre relation</SeoH1>
         <SeoP>
-          Le test MyLoveLab est un test de compatibilité couple <strong>construit à partir de la recherche</strong> en psychologie de la relation, <strong>pas un calcul de pourcentage</strong> à partir de vos prénoms ou de vos signes astrologiques. En une cinquantaine de questions adaptatives, 15 minutes environ, il mesure votre relation sur <strong>7 dimensions</strong>, identifie <strong>ton style d&apos;attachement</strong> et te donne ton portrait relationnel parmi 24 profils. Il se passe en ligne, <strong>à deux ou seul·e</strong>, à distance si vous ne vivez pas au même endroit, <strong>sans inscription</strong> et de façon anonyme.
+          Le test MyLoveLab est un test de compatibilité couple <strong>construit à partir de la recherche</strong> en psychologie de la relation, <strong>pas un calcul de pourcentage</strong> à partir de vos prénoms ou de vos signes astrologiques. En une cinquantaine de questions adaptatives, 15 minutes environ, il mesure votre relation sur <strong>7 dimensions</strong>, identifie <strong>ton style d&apos;attachement</strong> et te donne ton portrait relationnel parmi 24. Il se passe en ligne, <strong>à deux ou seul·e</strong>, à distance si vous ne vivez pas au même endroit, <strong>sans inscription</strong> et de façon anonyme.
         </SeoP>
         <SeoP>
           À deux, <strong>chacun répond de son côté</strong>, sur son téléphone, à propos de la même relation. Vous comparez ensuite vos deux rapports : c&apos;est souvent là que ça devient intéressant, parce que vous ne voyez <strong>pas les mêmes forces ni les mêmes angles morts</strong>. Seul·e, tu obtiens déjà <strong>un état des lieux complet</strong> de ta relation, vue de ta place.
@@ -85,7 +85,7 @@ export function TestSeoContent() {
       <div className="space-y-5">
         <SeoH2>Les 7 dimensions mesurées</SeoH2>
         <SeoP>
-          Chaque dimension reçoit <strong>un score sur 100 et un niveau de départ</strong>. C&apos;est ce qui permet ensuite au programme de te proposer des sessions adaptées à ta situation, <strong>pas un parcours générique</strong>.
+          Chaque dimension reçoit <strong>un score sur 100 et un niveau</strong> : fragile, à renforcer, solide ou excellent. C&apos;est ce qui permet ensuite au programme de te proposer de commencer par la dimension qui en a le plus besoin, <strong>pas par un catalogue générique</strong>.
         </SeoP>
         <SeoList items={DIMENSIONS.map((d) => ({ title: dimensionFullLabels[d.id], text: d.text }))} />
         <p className="text-[15px]">
@@ -101,13 +101,13 @@ export function TestSeoContent() {
           <li>Un <strong>score global sur 100</strong> et un score détaillé par dimension.</li>
           <li>Ton <strong>style d&apos;attachement</strong>, sécure, anxieux, évitant ou désorganisé, mesuré avec l&apos;échelle ECR-R.</li>
           <li>Tes <strong>3 portraits relationnels</strong> dominants parmi 24, avec ton portrait principal détaillé.</li>
-          <li>Tes <strong>points forts</strong>, tes <strong>angles morts</strong> et ton niveau de départ sur chaque dimension.</li>
+          <li>Tes <strong>points forts</strong>, tes <strong>angles morts</strong> et ton niveau sur chaque dimension.</li>
           <li>L&apos;accès au <strong>programme guidé</strong>, personnalisé à partir de ces résultats.</li>
         </ul>
       </div>
 
       <div className="space-y-5">
-        <SeoH2>Un test scientifique, pas un calcul de pourcentage</SeoH2>
+        <SeoH2>Un test fondé sur la recherche, pas un calcul de pourcentage</SeoH2>
         <SeoP>
           Sur Google, « test de compatibilité couple » renvoie surtout des calculateurs : deux prénoms, deux dates de naissance, un pourcentage. <strong>C&apos;est un jeu, pas une mesure</strong>. Ici, chaque question porte sur <strong>un comportement observable</strong>, ce que vous faites quand la tension monte, comment vous réparez après, ce qui vous fait vous sentir aimé&middot;e, et chaque dimension s&apos;appuie sur <strong>des travaux publiés</strong> : Gottman pour les conflits, l&apos;échelle ECR-R pour l&apos;attachement, Bodenmann pour le soutien.
         </SeoP>

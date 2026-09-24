@@ -25,7 +25,7 @@ export type BlogPost = {
   h1: string;
   /** Chapô : 2-3 phrases qui répondent directement à la question */
   lead: string;
-  /** Slug de la page dimension la plus proche (lien obligatoire) */
+  /** Slug de la page dimension la plus proche ; chaîne vide pour un article transversal (test, prix, comparatif…) */
   dimension: string;
   /** Slugs de 2 autres articles à lier */
   related: string[];

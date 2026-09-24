@@ -94,7 +94,7 @@ export function QuizScreen() {
   if (!question || !block) {
     return (
       <div className="min-h-screen flex items-center justify-center p-6">
-        <p className="text-[#5A5A5A]">Quiz terminé.</p>
+        <p className="text-[#5A5A5A]">Test terminé.</p>
       </div>
     );
   }
@@ -190,7 +190,7 @@ export function QuizScreen() {
                     : 'bg-[#E8E2DA] text-[#A0A0A0] cursor-not-allowed'
                 }`}
               >
-                {isLast ? 'Voir mes portraits' : 'Continuer'}
+                {isLast ? 'Voir mes résultats' : 'Continuer'}
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
                   <path
                     d="M5 12h14m0 0-5-5m5 5-5 5"

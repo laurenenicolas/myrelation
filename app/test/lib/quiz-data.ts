@@ -59,24 +59,33 @@ export function getProfileById(id: string): ProfileData | undefined {
   return profiles.find((p) => p.id === id);
 }
 
+/**
+ * Libellés des 7 dimensions du test. Ils sont volontairement IDENTIQUES aux
+ * noms des 7 dimensions du programme (app/programme/data/dimensions.ts et
+ * content/dimensions/*.ts), selon le mapping test → programme :
+ *   affection_appreciation → langages_amour, conflits_reparation → gestion_conflits,
+ *   confiance_attachement → attachement_securite, engagement_projet → projet_commun,
+ *   soutien_coregulation → confiance.
+ * Les identifiants techniques (clés) ne changent pas.
+ */
 export const dimensionLabels: Record<DimensionId, string> = {
   communication: 'Communication',
-  affection_appreciation: 'Affection',
+  affection_appreciation: 'Langages',
   conflits_reparation: 'Conflits',
   intimite: 'Intimité',
-  confiance_attachement: 'Confiance',
-  engagement_projet: 'Engagement',
-  soutien_coregulation: 'Soutien',
+  confiance_attachement: 'Attachement',
+  engagement_projet: 'Projet',
+  soutien_coregulation: 'Confiance',
 };
 
 export const dimensionFullLabels: Record<DimensionId, string> = {
-  communication: 'Communication + écoute',
-  affection_appreciation: 'Affection + appréciation',
-  conflits_reparation: 'Conflits + réparation',
-  intimite: 'Intimité',
-  confiance_attachement: 'Confiance + sécurité',
-  engagement_projet: 'Engagement + projet',
-  soutien_coregulation: 'Soutien + équipe',
+  communication: 'Communication et écoute',
+  affection_appreciation: 'Langages d’amour',
+  conflits_reparation: 'Gestion des conflits',
+  intimite: 'Intimité et désir',
+  confiance_attachement: 'Attachement et sécurité',
+  engagement_projet: 'Projet commun',
+  soutien_coregulation: 'Confiance et soutien',
 };
 
 // Couleur principale par dimension (pastel), identité visuelle (dots, accents, jauges)
@@ -120,9 +129,10 @@ export const dimensionLevelMeta: Record<
   DimensionLevel,
   { label: string; color: string; bg: string; range: [number, number] }
 > = {
-  fragile:     { label: 'à renforcer', color: '#9C3F3F', bg: '#F8D7D7', range: [0, 30] },
+  // Mêmes seuils et mêmes mots que dans le programme (accueil, parcours).
+  fragile:     { label: 'fragile', color: '#9C3F3F', bg: '#F8D7D7', range: [0, 30] },
   a_renforcer: { label: 'à renforcer', color: '#9C3F3F', bg: '#F8D7D7', range: [31, 50] },
-  solide:      { label: 'solide moyen', color: '#8E6E20', bg: '#F5E3B8', range: [51, 70] },
+  solide:      { label: 'solide', color: '#8E6E20', bg: '#F5E3B8', range: [51, 70] },
   excellent:   { label: 'excellent', color: '#386B33', bg: '#C2E0BD', range: [71, 100] },
 };
 

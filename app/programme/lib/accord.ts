@@ -20,7 +20,7 @@ export function genderize(text: string | undefined, profile: UserProfile): strin
   );
 
   // 2. «p» → prénom du partenaire
-  out = out.replace(/«p»/g, profile.partnerName || 'mon partenaire');
+  out = out.replace(/«p»/g, profile.partnerName || 'ton ou ta partenaire');
 
   return out;
 }

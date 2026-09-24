@@ -69,7 +69,7 @@ export const applicationCoupleComparatif: BlogPost = {
     {
       type: 'p',
       text:
-        'Ce qu’on fait bien, à notre avis : **le diagnostic avant le parcours**, la profondeur (soixante-dix niveaux, quatre cent vingt sessions), le français natif, et une honnêteté sur les limites que tu retrouveras partout sur ce site. Ce qu’on ne fait pas, ou pas encore : le test est passé seul, pas à deux ; le score **n’a pas encore été validé statistiquement** sur un large échantillon, c’est un objectif ; et le programme est en bêta, avec de nouveaux modules qui arrivent. Pour qui : un couple qui ne sait pas exactement ce qui coince, ou qui le sait et veut un parcours qui commence par là, **sans attendre d’avoir les moyens ou le courage d’une thérapie**.',
+        'Ce qu’on fait bien, à notre avis : **le diagnostic avant le parcours**, la profondeur (soixante-dix niveaux, chacun en cinq sessions courtes et un quiz), le français natif, et une honnêteté sur les limites que tu retrouveras partout sur ce site. Ce qu’on ne fait pas, ou pas encore : le test se passe chacun de son côté, sans mode duo synchronisé ; le score **n’a pas encore été validé statistiquement** sur un large échantillon, c’est un objectif ; et le programme est en bêta, on continue de l’améliorer. Pour qui : un couple qui ne sait pas exactement ce qui coince, ou qui le sait et veut un parcours qui commence par là, **sans attendre d’avoir les moyens ou le courage d’une thérapie**.',
     },
     { type: 'h2', text: 'Ce qu’aucune application ne fera à votre place' },
     {

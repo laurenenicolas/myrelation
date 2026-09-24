@@ -314,14 +314,14 @@ const phaseOverrides: Partial<Record<RelationshipPhase, PhaseOverride>> = {
           'Vous savez aussi créer des moments de tendresse en dehors de l’érotique',
         ],
         negatives: [
-          'Cette intensité finira par se transformer,commencer déjà à nourrir l’intimité émotionnelle profonde, pas seulement la passion',
+          'Cette intensité finira par se transformer : commencer déjà à nourrir l’intimité émotionnelle profonde, pas seulement la passion',
         ],
       },
     },
     conflits_reparation: {
       excellent: {
         negatives: [
-          'Vous n’avez pas encore travesé d’épreuves majeures,la vraie qualité de votre réparation se révélera dans le temps',
+          'Vous n’avez pas encore traversé d’épreuves majeures, la vraie qualité de votre réparation se révélera dans le temps',
         ],
       },
       solide: {
@@ -338,7 +338,7 @@ const phaseOverrides: Partial<Record<RelationshipPhase, PhaseOverride>> = {
       },
       a_renforcer: {
         negatives: [
-          'C’est normal à ce stade que le projet ne soit pas encore tout fixé,l’essentiel est d’oser le mettre sur la table',
+          'C’est normal à ce stade que le projet ne soit pas encore tout fixé, l’essentiel est d’oser le mettre sur la table',
         ],
       },
     },
@@ -359,7 +359,7 @@ const phaseOverrides: Partial<Record<RelationshipPhase, PhaseOverride>> = {
     communication: {
       a_renforcer: {
         negatives: [
-          'C’est là que la qualité de communication devient le meilleur prédicteur du futur du couple,prioriser ce chantier',
+          'C’est là que la qualité de communication devient le meilleur prédicteur du futur du couple : prioriser ce chantier',
         ],
       },
     },
@@ -368,12 +368,12 @@ const phaseOverrides: Partial<Record<RelationshipPhase, PhaseOverride>> = {
     intimite: {
       solide: {
         negatives: [
-          'Une fréquence plus modérée est statistiquement normale à ce stade,ce qui compte, c’est la qualité et la curiosité mutuelle',
+          'Une fréquence plus modérée est statistiquement normale à ce stade : ce qui compte, c’est la qualité et la curiosité mutuelle',
         ],
       },
       a_renforcer: {
         negatives: [
-          'La routine à ce stade est très courante,sortir l’intimité de l’automatique demande un peu d’intention',
+          'La routine à ce stade est très courante : sortir l’intimité de l’automatique demande un peu d’intention',
         ],
       },
     },
@@ -397,12 +397,12 @@ const phaseOverrides: Partial<Record<RelationshipPhase, PhaseOverride>> = {
     intimite: {
       solide: {
         negatives: [
-          'Les attentes sur la passion se recalibrent naturellement,valoriser l’intimité émotionnelle, la complicité et la tendresse',
+          'Les attentes sur la passion se recalibrent naturellement : valoriser l’intimité émotionnelle, la complicité et la tendresse',
         ],
       },
       a_renforcer: {
         negatives: [
-          'L’érotique sur le long terme demande une intention partagée,sans pression, mais sans abandon non plus',
+          'L’érotique sur le long terme demande une intention partagée, sans pression, mais sans abandon non plus',
         ],
       },
     },
@@ -416,7 +416,7 @@ const phaseOverrides: Partial<Record<RelationshipPhase, PhaseOverride>> = {
     soutien_coregulation: {
       solide: {
         positives: [
-          'Votre co-régulation est votre vraie force,c’est ce qui distingue les couples qui durent',
+          'Votre co-régulation est votre vraie force, c’est ce qui distingue les couples qui durent',
         ],
         negatives: ['Continuer à se voir comme deux personnes vivantes, pas seulement comme partenaires de vie'],
       },

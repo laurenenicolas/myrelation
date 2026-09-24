@@ -121,12 +121,12 @@ export default function PodcastsPage() {
           <p>
             On écoute beaucoup de podcasts sur le couple. Voici ceux qui nous semblent <strong>les plus justes et les plus utiles</strong>, classés selon{' '}
             <Link href="/dimensions">les 7 dimensions du test</Link>, avec <strong>au moins 3 émissions par dimension</strong> : des thérapeutes et des psychologues
-            qui expliquent, des personnes qui racontent. <strong>Aucun n’est lié à MyLoveLab</strong> : on les recommande parce qu’ils sont bons, et on vous envoie
+            qui expliquent, des personnes qui racontent. <strong>Aucun n’est lié à MyLoveLab</strong> : on les recommande parce qu’ils sont bons, et on t’envoie
             écouter chez eux.
           </p>
           <p>
-            Le lecteur de chaque émission ne se charge que si vous cliquez dessus. Quand une émission n’a pas de lecteur intégrable (France Culture, ARTE Radio,
-            Canal-U), sa fiche renvoie directement vers sa plateforme.
+            Le lecteur de chaque émission ne se charge que si tu cliques dessus. Quand une émission n’a pas de lecteur intégrable (France Culture, ARTE Radio,
+            Canal-U), sa fiche renvoie vers la plateforme où l’écouter.
           </p>
         </article>
 
@@ -180,8 +180,8 @@ export default function PodcastsPage() {
 
         <p className="podcast-note">
           Ces émissions appartiennent à leurs auteurs et à leurs producteurs. MyLoveLab n’héberge aucun fichier audio : les lecteurs sont ceux
-          des plateformes officielles, et les liens mènent chez eux. Vous animez un podcast sur le couple et souhaitez figurer ici, ou au
-          contraire ne plus y figurer ? <Link href="/contact">Écrivez-nous</Link>.
+          des plateformes officielles, et les liens mènent chez eux. Tu animes un podcast sur le couple et tu souhaites figurer ici, ou au
+          contraire ne plus y figurer ? <Link href="/contact">Écris-nous</Link>.
         </p>
 
         <div className="mt-10 flex flex-col sm:flex-row gap-3">

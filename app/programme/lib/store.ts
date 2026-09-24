@@ -24,6 +24,34 @@ type DimensionProgress = {
 
 type WeatherChoice = number | null; // 0..5
 
+/** Date du jour au format ISO yyyy-mm-dd (même convention que la météo). */
+function todayIso(): string {
+  return new Date().toISOString().slice(0, 10);
+}
+
+/** Décale une date ISO yyyy-mm-dd de `days` jours (arithmétique UTC, sans DST). */
+function shiftIsoDate(iso: string, days: number): string {
+  const [y, m, d] = iso.split('-').map(Number);
+  return new Date(Date.UTC(y, m - 1, d + days)).toISOString().slice(0, 10);
+}
+
+/**
+ * Série réellement affichable : `streakDays` ne vaut que si la dernière
+ * session date d'aujourd'hui ou d'hier. Au-delà, la série est rompue et
+ * on affiche 0 (le compteur stocké sera réinitialisé à la prochaine session).
+ */
+export function effectiveStreak(
+  streakDays: number,
+  lastSessionDate: string | undefined,
+): number {
+  if (!lastSessionDate || streakDays <= 0) return 0;
+  const today = todayIso();
+  if (lastSessionDate === today || lastSessionDate === shiftIsoDate(today, -1)) {
+    return streakDays;
+  }
+  return 0;
+}
+
 /**
  * Réponse durable à un exercice, indexée par identifiant stable
  * (ex COM.1.S3.E4). Indispensable pour les auto-positionnements
@@ -88,6 +116,8 @@ interface ProgrammeState {
 
   // Série et météo
   streakDays: number;
+  /** Date ISO (yyyy-mm-dd) de la dernière session terminée, pour la série */
+  lastSessionDate?: string;
   weather: WeatherChoice;
   setWeather: (w: WeatherChoice) => void;
 
@@ -163,6 +193,15 @@ export const useProgrammeStore = create<ProgrammeState>()(
         set((s) => {
           const cur = s.progress[dim];
           if (cur.sessionsDone.includes(sessionId)) return s;
+          // Série : +1 si la dernière session date d'hier, inchangée si
+          // c'est déjà aujourd'hui, repart à 1 sinon.
+          const today = todayIso();
+          const streakDays =
+            s.lastSessionDate === today
+              ? Math.max(1, s.streakDays)
+              : s.lastSessionDate === shiftIsoDate(today, -1)
+              ? s.streakDays + 1
+              : 1;
           return {
             progress: {
               ...s.progress,
@@ -171,10 +210,13 @@ export const useProgrammeStore = create<ProgrammeState>()(
                 sessionsDone: [...cur.sessionsDone, sessionId],
               },
             },
+            streakDays,
+            lastSessionDate: today,
           };
         }),
 
       streakDays: 0,
+      lastSessionDate: undefined,
       weather: null,
       setWeather: (w) => set({ weather: w }),
 
@@ -266,6 +308,7 @@ export const useProgrammeStore = create<ProgrammeState>()(
           hasCompletedQuiz: false,
           progress: initialProgress,
           streakDays: 0,
+          lastSessionDate: undefined,
           weather: null,
           memoFavorites: [],
           exerciseAnswers: {},

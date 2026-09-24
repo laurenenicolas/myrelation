@@ -43,8 +43,8 @@ export const conflits: DimensionPage = {
     'Arrêtons les violences (gouvernement français) : la distinction conflit / violence, le 3919 et le 17.',
   ],
   measure: [
-    'Dans le test MyLoveLab, la dimension « Conflits + réparation » est mesurée à travers ce que tu vis : ce qui se passe quand vous n’êtes pas d’accord, comment finissent vos disputes, ce que vous faites le lendemain, **si certains sujets reviennent sans jamais avancer**, et si tu te sens en sécurité pendant un désaccord. **Le test est adaptatif** : il creuse là où ça ressort, il passe là où tout va bien.',
-    'Le score sur 100 dit où en est cette dimension par rapport aux six autres. Un score bas ne signifie pas que vous vous disputez trop : il signifie souvent que **vos disputes coûtent cher**, parce qu’**elles ne s’arrêtent pas ou ne se réparent pas**. C’est précisément ce que le programme travaille, et ce score fixe ton niveau de départ.',
+    'Dans le test MyLoveLab, la dimension « Gestion des conflits » est mesurée à travers ce que tu vis : ce qui se passe quand vous n’êtes pas d’accord, comment finissent vos disputes, ce que vous faites le lendemain, **si certains sujets reviennent sans jamais avancer**, et si tu te sens en sécurité pendant un désaccord. **Le test est adaptatif** : il creuse là où ça ressort, il passe là où tout va bien.',
+    'Le score sur 100 dit où en est cette dimension par rapport aux six autres. Un score bas ne signifie pas que vous vous disputez trop : il signifie souvent que **vos disputes coûtent cher**, parce qu’**elles ne s’arrêtent pas ou ne se réparent pas**. C’est précisément ce que le programme travaille, et ce score l’aide à choisir par quoi commencer.',
   ],
   programme: {
     intro:

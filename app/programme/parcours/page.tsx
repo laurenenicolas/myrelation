@@ -5,9 +5,10 @@ import { WindowChrome } from '../components/WindowChrome';
 import { QuizGateScreen } from '../components/QuizGateScreen';
 import { dimensionsMeta } from '../data/dimensions';
 import { program, nextSessionFor } from '../lib/program';
-import { useProgrammeStore } from '../lib/store';
+import { useProgrammeStore, effectiveStreak } from '../lib/store';
 import { capitalizeFirst } from '../lib/accord';
 import type { DimensionKey } from '../lib/types';
+import { phasesMeta, type PhaseMeta } from '../../test/lib/duration';
 import styles from '../programme.module.css';
 
 /**
@@ -33,12 +34,23 @@ const ATTACHMENT_LABELS: Record<string, string> = {
   disorganized: 'désorganisé',
 };
 
-/** Libellés FR des phases de couple. */
-const PHASE_LABELS: Record<string, string> = {
-  lune_de_miel: 'lune de miel',
-  consolidation: 'consolidation',
-  etablissement: 'établissement',
-  longue_duree: 'longue durée',
+/** Libellé FR de la phase du couple, même source que l'écran de résultats du test. */
+function phaseLabel(phase: string | undefined): string {
+  if (!phase) return '–';
+  const meta = (phasesMeta as Record<string, PhaseMeta | undefined>)[phase];
+  return meta?.label ?? '–';
+}
+
+/**
+ * Satisfaction globale : la question Q8 du test ne produit que 1, 3, 5, 7
+ * ou 9 (jamais 10), on affiche donc un mot plutôt qu'un faux "/10".
+ */
+const SATISFACTION_LABELS: Partial<Record<number, string>> = {
+  1: 'très basse',
+  3: 'basse',
+  5: 'moyenne',
+  7: 'bonne',
+  9: 'très bonne',
 };
 
 /**
@@ -60,6 +72,8 @@ export default function ParcoursPage() {
   const hasCompletedQuiz = useProgrammeStore((s) => s.hasCompletedQuiz);
   const quizResults = useProgrammeStore((s) => s.quizResults);
   const streakDays = useProgrammeStore((s) => s.streakDays);
+  const lastSessionDate = useProgrammeStore((s) => s.lastSessionDate);
+  const streak = effectiveStreak(streakDays, lastSessionDate);
 
   // Scores par dimension (depuis le test) : réutilisés par le focus,
   // le radar et le panneau résumé de droite.
@@ -115,6 +129,32 @@ export default function ParcoursPage() {
       return next;
     });
 
+  // Ancre #dim-<clé> (boutons "voir" de l'accueil, fin de dimension) :
+  // on déplie la dimension visée et on la fait défiler à l'écran.
+  useEffect(() => {
+    if (!hydrated || !hasCompletedQuiz) return;
+    const openFromHash = () => {
+      const hash = window.location.hash;
+      if (!hash.startsWith('#dim-')) return;
+      const key = hash.slice('#dim-'.length);
+      if (!dimensionsMeta.some((d) => d.key === key)) return;
+      setOpenKeys((prev) => {
+        if (prev.has(key)) return prev;
+        const next = new Set(prev);
+        next.add(key);
+        return next;
+      });
+      window.requestAnimationFrame(() => {
+        document
+          .getElementById(`dim-${key}`)
+          ?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    };
+    openFromHash();
+    window.addEventListener('hashchange', openFromHash);
+    return () => window.removeEventListener('hashchange', openFromHash);
+  }, [hydrated, hasCompletedQuiz]);
+
   if (!hydrated) return <div style={{ minHeight: '100vh', background: '#FFF8F0' }} />;
   if (!hasCompletedQuiz) return <QuizGateScreen />;
 
@@ -141,12 +181,14 @@ export default function ParcoursPage() {
             return (
               <div
                 key={meta.key}
+                id={`dim-${meta.key}`}
                 style={{
                   border: '1px solid var(--line)',
                   borderRadius: 14,
                   marginBottom: 12,
                   background: '#fff',
                   overflow: 'hidden',
+                  scrollMarginTop: 16,
                 }}
               >
                 <button
@@ -181,7 +223,7 @@ export default function ParcoursPage() {
                     <div style={{ fontSize: 11, color: 'var(--ink-soft)', marginTop: 2 }}>
                       {readyCount > 0
                         ? `${readyCount} niveau${readyCount > 1 ? 'x' : ''} disponible${readyCount > 1 ? 's' : ''} · ${sessionsDone.length} session${sessionsDone.length > 1 ? 's' : ''} faite${sessionsDone.length > 1 ? 's' : ''}`
-                        : 'Bientôt'}
+                        : 'bientôt'}
                     </div>
                   </div>
                   <span
@@ -258,7 +300,10 @@ export default function ParcoursPage() {
                             <path d="M8 5v14l11-7z" />
                           </svg>
                           {started ? 'Reprendre' : 'Commencer'} · niveau{' '}
-                          {next.level.n}, session {next.session.id.split('.').pop()}
+                          {next.level.n},{' '}
+                          {next.session.kind === 'quiz'
+                            ? 'quiz'
+                            : `session ${next.session.id.split('.').pop()}`}
                         </button>
                       );
                     })()}
@@ -273,6 +318,12 @@ export default function ParcoursPage() {
                           lvl.n > 1 && !sessionsDone.includes(`${lvl.n - 1}.6`);
                         const lvlKey = `${meta.key}:${lvl.n}`;
                         const lvlOpen = !levelLocked && openLevels.has(lvlKey);
+                        // "5 sessions et un quiz" : le quiz n'est pas compté
+                        // comme une session d'apprentissage.
+                        const learnCount = (lvl.sessions ?? []).filter(
+                          (s) => s.kind === 'learn',
+                        ).length;
+                        const hasQuiz = (lvl.sessions ?? []).some((s) => s.kind === 'quiz');
                         return (
                         <div key={lvl.n} style={{ marginBottom: lvlOpen ? 12 : 0 }}>
                           <button
@@ -323,8 +374,9 @@ export default function ParcoursPage() {
                                   color: 'var(--ink-soft)',
                                 }}
                               >
-                                {lvl.phase} · {lvl.palier} · {lvl.sessions?.length ?? 0}{' '}
-                                sessions
+                                {lvl.phase} · {lvl.palier} · {learnCount}{' '}
+                                {learnCount > 1 ? 'sessions' : 'session'}
+                                {hasQuiz && ' et un quiz'}
                                 {levelLocked &&
                                   ` · valide le quiz du niveau ${lvl.n - 1} pour débloquer`}
                               </span>
@@ -609,8 +661,8 @@ export default function ParcoursPage() {
                           : 'niveau validé',
                     },
                     {
-                      v: streakDays,
-                      l: streakDays > 1 ? 'jours de série' : 'jour de série',
+                      v: streak,
+                      l: streak > 1 ? 'jours de série' : 'jour de série',
                     },
                   ].map((m) => (
                     <div
@@ -659,11 +711,14 @@ export default function ParcoursPage() {
                   },
                   {
                     k: 'Phase du couple',
-                    v: PHASE_LABELS[quizResults?.relationshipPhase ?? ''] ?? '–',
+                    v: phaseLabel(quizResults?.relationshipPhase),
                   },
                   {
                     k: 'Satisfaction globale',
-                    v: quizResults ? `${quizResults.satisfactionGlobale}/10` : '–',
+                    v: quizResults
+                      ? SATISFACTION_LABELS[quizResults.satisfactionGlobale] ??
+                        String(quizResults.satisfactionGlobale)
+                      : '–',
                   },
                 ].map((r, i) => (
                   <div

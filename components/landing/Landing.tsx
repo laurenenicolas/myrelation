@@ -32,7 +32,7 @@ const Dot = () => (
 
 const MARQUEE = [
   '7 dimensions analysées',
-  'Ton archétype parmi 24',
+  'Ton portrait parmi 24',
   "Ton style d'attachement",
   'Score sur 100',
   "Plan d'action personnalisé",
@@ -66,11 +66,11 @@ function MarqueeSet({ hidden }: { hidden?: boolean }) {
 export const FAQ = [
   {
     q: "Le test sert vraiment à quelque chose, ou c'est juste un quiz de plus ?",
-    a: "Oui, il sert. Tu reçois un rapport complet et personnalisé sur les 7 dimensions de ta relation, avec ton archétype parmi 24 et ton style d'attachement. Il est fondé sur la recherche clinique, pas sur des questions au hasard. Et il reste accessible à vie.",
+    a: "Oui, il sert. Tu reçois un rapport complet et personnalisé sur les 7 dimensions de ta relation, avec ton portrait relationnel parmi 24 et ton style d'attachement. Il est fondé sur la recherche en psychologie du couple, pas sur des questions au hasard. Et tes résultats restent sur ton appareil tant que tu ne les effaces pas.",
   },
   {
-    q: "C'est quoi exactement le suivi, après le test ?",
-    a: "Un suivi guidé avec une session courte chaque jour, environ 8 minutes, choisie pour ton profil et tes scores. Des leçons et des exercices concrets, des actions à tester à deux, des quiz qui débloquent la suite, et des niveaux à faire monter dimension par dimension. Pas de durée imposée, tu avances à ton rythme.",
+    q: "C'est quoi exactement le programme, après le test ?",
+    a: "Un programme guidé avec une session courte chaque jour, environ 8 minutes, choisie pour ton profil et tes scores. Des fiches et des exercices concrets, des actions à tester à deux, des quiz qui débloquent la suite, et des niveaux à faire monter dimension par dimension. Pas de durée imposée, tu avances à ton rythme.",
   },
   {
     q: 'Combien de temps prend le test ?',
@@ -78,19 +78,19 @@ export const FAQ = [
   },
   {
     q: 'Est-ce que ça marche pour tous les couples ?',
-    a: "Oui. MyLoveLab est pensé pour tous les couples, quelles que soient l'orientation et l'identité de genre. Le test et le parcours s'adaptent à ta relation, pas à un modèle unique.",
+    a: "Oui. MyLoveLab est pensé pour tous les couples, quelles que soient l'orientation et l'identité de genre. Le test et le programme s'adaptent à ta relation, pas à un modèle unique.",
   },
   {
     q: 'Mes réponses sont-elles vraiment privées ?',
-    a: "Oui. Le test est anonyme et ne demande aucune inscription pour démarrer. Aucune donnée n'est revendue. On ne garde que ce qui sert ton parcours, et tu peux supprimer tes données à tout moment.",
+    a: "Oui. Le test est anonyme et ne demande aucune inscription. Tes réponses et tes résultats restent dans ton navigateur : rien n'est envoyé sur nos serveurs, rien n'est revendu, et tu peux tout effacer à tout moment.",
   },
   {
-    q: 'Je peux annuler quand je veux ?',
-    a: "Oui, à tout moment depuis ton espace personnel, en un clic, sans justification. Tu gardes l'accès à ton rapport à vie, même après annulation.",
+    q: 'Combien ça coûte ?',
+    a: "Rien pour l'instant : le test et le programme sont gratuits pendant la bêta, sans carte bancaire et sans compte. Si une offre payante arrive un jour, elle sera annoncée clairement, avec ses conditions.",
   },
   {
-    q: 'Et si je mets le parcours en pause ?',
-    a: 'Aucun souci. Tu reprends quand tu veux, ta progression est conservée, et ton rapport reste accessible à vie.',
+    q: 'Et si je mets le programme en pause ?',
+    a: 'Aucun souci. Tu reprends quand tu veux : ta progression et ton rapport restent sur ton appareil, tant que tu ne les effaces pas.',
   },
   {
     q: 'Et si le test me montre quelque chose de difficile sur mon couple ?',
@@ -112,13 +112,14 @@ const DIM_TAGLINES: Record<string, string> = {
 const LATEST_POSTS = [...blogPosts].sort((a, b) => (a.published < b.published ? 1 : -1)).slice(0, 3);
 
 const RADAR_LABELS: { name: string; score: string; x: number; y: number; anchor: 'start' | 'middle' | 'end' }[] = [
+  // Mêmes noms courts que sur la page de résultats (dimensionLabels du test).
   { name: 'Communication', score: '68', x: 200, y: 64, anchor: 'middle' },
-  { name: 'Affection', score: '82', x: 305, y: 113, anchor: 'start' },
+  { name: 'Langages', score: '82', x: 305, y: 113, anchor: 'start' },
   { name: 'Conflits', score: '54', x: 332, y: 225, anchor: 'start' },
   { name: 'Intimité', score: '88', x: 258, y: 328, anchor: 'middle' },
-  { name: 'Confiance', score: '74', x: 142, y: 328, anchor: 'middle' },
-  { name: 'Engagement', score: '79', x: 68, y: 225, anchor: 'end' },
-  { name: 'Soutien', score: '91', x: 95, y: 113, anchor: 'end' },
+  { name: 'Attachement', score: '74', x: 142, y: 328, anchor: 'middle' },
+  { name: 'Projet', score: '79', x: 68, y: 225, anchor: 'end' },
+  { name: 'Confiance', score: '91', x: 95, y: 113, anchor: 'end' },
 ];
 
 const RADAR_POINTS: [number, number][] = [
@@ -145,7 +146,7 @@ export function Landing() {
               <div className="lg:col-span-7 text-center lg:text-left">
                 <h1 className="hero-h1 font-serif text-[26px] sm:text-[60px] lg:text-[80px] leading-[1.15] sm:leading-[1.0] font-bold text-balance reveal" style={{ letterSpacing: '-0.02em', paddingTop: 8, overflowWrap: 'break-word', wordBreak: 'break-word', hyphens: 'auto' }}>
                   Tu veux savoir où en est <em className="text-brand">vraiment</em>{' '}ton couple&nbsp;?</h1>
-                <p className="mt-7 text-lg sm:text-xl text-ink-soft max-w-xl lg:max-w-xl mx-auto lg:mx-0 leading-relaxed reveal" style={{ textAlign: 'justify', textAlignLast: 'left', textWrap: 'pretty' }}>Un test adaptatif de 15 minutes. Tu reçois un rapport complet et personnalisé sur 7 dimensions, ton archétype relationnel parmi 24 profils, et un plan d'action concret pour la suite.</p>
+                <p className="mt-7 text-lg sm:text-xl text-ink-soft max-w-xl lg:max-w-xl mx-auto lg:mx-0 leading-relaxed reveal" style={{ textAlign: 'justify', textAlignLast: 'left', textWrap: 'pretty' }}>Un test adaptatif de 15 minutes. Tu reçois un rapport complet et personnalisé sur 7 dimensions, ton portrait relationnel parmi 24, et un plan d'action concret pour la suite.</p>
                 <div className="mt-9 flex flex-col sm:flex-row gap-3 justify-center lg:justify-start reveal">
                   <Link href="/test" className="btn-primary">
                     Commencer mon test
@@ -173,10 +174,10 @@ export function Landing() {
                         <span className="score-chart-title">MyLoveLab Score</span>
                         <span className="score-inline"><b>72</b><span className="score-inline-suffix">/100</span></span>
                       </div>
-                      <span className="score-chart-pill">Top 36 %</span>
+                      <span className="score-chart-pill">Excellent</span>
                     </div>
 
-                    <p className="score-gain">Vous avez gagné <b style={{ color: 'rgb(230, 62, 92)' }}>12 points</b> sur l'ensemble des dimensions ces 3 derniers mois.</p>
+                    <p className="score-gain">Point fort : <b style={{ color: 'rgb(230, 62, 92)' }}>Confiance, 91</b>. À renforcer : <b style={{ color: 'rgb(230, 62, 92)' }}>Conflits, 54</b>.</p>
 
                     {/* Radar / spider chart */}
                     <div className="radar-chart">
@@ -264,7 +265,7 @@ export function Landing() {
               <h2 className="mt-3 font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-balance reveal" style={{ letterSpacing: '-0.03em' }}>
                 Trois étapes pour transformer ta relation.
               </h2>
-              <p className="mt-5 text-lg text-ink-soft leading-relaxed text-pretty reveal">Le test n'est qu'un début. Derrière, un vrai suivi guidé : des actions du jour à tester à deux, des niveaux à faire monter, des fiches à collectionner, et de nouveaux modules qui arrivent au fil de la bêta.</p>
+              <p className="mt-5 text-lg text-ink-soft leading-relaxed text-pretty reveal">Le test n'est qu'un début. Derrière, un vrai programme guidé : des actions du jour à tester à deux, des niveaux à faire monter, des mémos à collectionner, sur 7 dimensions et 70 niveaux.</p>
             </div>
 
             <div className="mt-16 grid grid-cols-1 md:grid-cols-3 gap-6 reveal">
@@ -292,7 +293,7 @@ export function Landing() {
                     <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0Z" stroke="currentColor" strokeWidth="1.8"/><path d="M12 7v5l3 2" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"/></svg>
                   </div>
                   <h3 className="mt-5 font-serif text-2xl font-bold leading-tight" style={{ letterSpacing: '-0.025em' }}>Tu reçois ton rapport</h3>
-                  <p className="mt-3 text-ink-soft leading-relaxed">Un score global sur 100, tes 7 dimensions analysées, ton archétype parmi 24 portraits, ton style d'attachement et tes <strong className="text-ink">angles morts</strong>.</p>
+                  <p className="mt-3 text-ink-soft leading-relaxed">Un score global sur 100, tes 7 dimensions analysées, ton portrait relationnel parmi 24, ton style d'attachement et tes <strong className="text-ink">angles morts</strong>.</p>
                 </div>
               </article>
 
@@ -318,7 +319,7 @@ export function Landing() {
           <div className="max-w-6xl mx-auto px-5 sm:px-8">
             <div className="text-center max-w-3xl mx-auto">
               <span className="kicker reveal">Avant / Après</span>
-              <h2 className="mt-3 font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-balance reveal" style={{ letterSpacing: '-0.03em' }}>Ce que vise le parcours guidé.</h2>
+              <h2 className="mt-3 font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-balance reveal" style={{ letterSpacing: '-0.03em' }}>Ce que vise le programme guidé.</h2>
               <p className="mt-5 text-lg text-ink-soft leading-relaxed reveal">L'objectif d'un accompagnement guidé sur MyLoveLab, faire avancer ta relation étape par étape.</p>
             </div>
             <div className="mt-14 grid grid-cols-1 md:grid-cols-2 gap-6 reveal">
@@ -336,7 +337,7 @@ export function Landing() {
               </div>
               <div className="rounded-3xl p-8 text-white shadow-xl" style={{ background: '#E63E5C' }}>
                 <div className="flex items-center justify-between">
-                  <span className="badge bg-white/20 text-white">L'objectif du parcours</span>
+                  <span className="badge bg-white/20 text-white">L'objectif du programme</span>
                 </div>
                 <p className="mt-2 text-white/80 text-sm">Ce vers quoi MyLoveLab t'aide à avancer.</p>
                 <ul className="mt-6 space-y-3 text-sm">
@@ -358,7 +359,7 @@ export function Landing() {
               <h2 className="mt-3 font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-balance reveal" style={{ letterSpacing: '-0.03em' }}>
                 Sur quoi on s'appuie.
               </h2>
-              <p className="mt-5 text-lg text-ink-soft leading-relaxed text-pretty reveal">Notre test combine les grands piliers de la psychologie du couple, validés par des décennies de recherche clinique et longitudinale.</p>
+              <p className="mt-5 text-lg text-ink-soft leading-relaxed text-pretty reveal">Notre test combine les grands piliers de la psychologie du couple, nourris par des décennies de recherche clinique et longitudinale.</p>
             </div>
 
             <div className="mt-14 grid grid-cols-1 md:grid-cols-3 gap-6 reveal">
@@ -469,7 +470,7 @@ export function Landing() {
             <div className="text-center reveal">
               <span className="kicker">FAQ</span>
               <h2 className="mt-3 font-serif text-4xl sm:text-5xl font-bold text-balance" style={{ letterSpacing: '-0.025em' }}>
-                FAQ
+                Les questions qu'on nous pose
               </h2>
             </div>
 
@@ -490,7 +491,7 @@ export function Landing() {
             <h2 className="font-serif text-5xl sm:text-6xl lg:text-7xl leading-[1.02] font-medium text-balance">
               Prêt·e à voir la vérité ?
             </h2>
-            <p className="mt-6 text-lg sm:text-xl text-white/90 leading-relaxed">15 minutes. Un rapport complet et personnalisé sur sept dimensions de ta relation, ton archétype parmi 24. Et derrière, un suivi pour la transformer au quotidien.</p>
+            <p className="mt-6 text-lg sm:text-xl text-white/90 leading-relaxed">15 minutes. Un rapport complet et personnalisé sur sept dimensions de ta relation, ton portrait relationnel parmi 24. Et derrière, un programme pour la transformer au quotidien.</p>
             <div className="mt-10 flex flex-col sm:flex-row gap-3 justify-center">
               <Link href="/test" className="btn-light">
                 Commencer mon test
@@ -524,20 +525,23 @@ export function Landing() {
               <p className="text-xs uppercase tracking-widest text-ink-soft font-semibold">Produit</p>
               <ul className="mt-4 space-y-2.5 text-sm">
                 <li><a href="#how" className="hover:text-brand">Comment ça marche</a></li>
-                <li><a href="#parcours" className="hover:text-brand">Le parcours</a></li>
+                <li><a href="#parcours" className="hover:text-brand">Avant / après</a></li>
                 <li><a href="#science" className="hover:text-brand">La science</a></li>
                 <li><Link href="/test" className="hover:text-brand">Le test de couple</Link></li>
                 <li><Link href="/programme" className="hover:text-brand">Le programme</Link></li>
                 <li><Link href="/dimensions" className="hover:text-brand">Les 7 dimensions</Link></li>
                 <li><Link href="/blog" className="hover:text-brand">Le blog</Link></li>
+                <li><Link href="/podcasts" className="hover:text-brand">Les podcasts</Link></li>
               </ul>
             </div>
             <div>
               <p className="text-xs uppercase tracking-widest text-ink-soft font-semibold">À propos</p>
               <ul className="mt-4 space-y-2.5 text-sm">
-                <li><Link href="/a-propos" className="hover:text-brand">Qui sommes-nous</Link></li>
+                <li><Link href="/a-propos" className="hover:text-brand">À propos</Link></li>
                 <li><Link href="/methode" className="hover:text-brand">La méthode</Link></li>
+                <li><Link href="/relation-toxique" className="hover:text-brand">Relation toxique</Link></li>
                 <li><Link href="/mentions-legales" className="hover:text-brand">Mentions légales</Link></li>
+                <li><Link href="/cgu" className="hover:text-brand">CGU</Link></li>
                 <li><Link href="/politique-confidentialite" className="hover:text-brand">Confidentialité</Link></li>
                 <li><Link href="/contact" className="hover:text-brand">Contact</Link></li>
               </ul>

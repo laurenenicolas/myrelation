@@ -4,14 +4,26 @@ import { WindowChrome } from '../components/WindowChrome';
 import { QuizGateScreen } from '../components/QuizGateScreen';
 import { useProgrammeStore } from '../lib/store';
 import { fileToAvatarDataUrl, PhotoImportError, photoErrorMessage } from '../lib/photo';
+import { getProfileById } from '../../test/lib/quiz-data';
 import styles from '../programme.module.css';
 
+// Minuscules pour la pastille (« attachement sécure ») ; le titre de carte
+// remet une majuscule via capitalize().
 const ATTACHMENT_LABELS: Record<string, string> = {
-  secure: 'Sécure',
-  anxious: 'Anxieux',
-  avoidant: 'Évitant',
-  disorganized: 'Désorganisé',
+  secure: 'sécure',
+  anxious: 'anxieux',
+  avoidant: 'évitant',
+  disorganized: 'désorganisé',
 };
+
+function capitalize(s: string): string {
+  return s.charAt(0).toUpperCase() + s.slice(1);
+}
+
+/** Nom français du portrait (« Le Bâtisseur Sécure »), l'id brut en secours. */
+function portraitName(profileId: string): string {
+  return getProfileById(profileId)?.name ?? profileId;
+}
 
 // Pattern color tokens, aligned with globals.css --p-*
 const PATTERN_COLORS: Record<string, { primary: string; tint: string; deep: string }> = {
@@ -104,10 +116,12 @@ export default function ProfilPage() {
 
   const att = quizResults.attachment;
   const attachmentLabel = ATTACHMENT_LABELS[att.style] ?? att.style;
-  const primaryProfileLabel = quizResults.primaryProfileId
-    .split('_')
-    .map((s) => s.charAt(0).toUpperCase() + s.slice(1))
-    .join(' ');
+  const primaryProfileLabel = portraitName(quizResults.primaryProfileId);
+  // Prénom du ou de la partenaire pour la ligne d'âges ; formulation neutre si
+  // le prénom n'a pas été renseigné (valeur par défaut « ton partenaire »).
+  const partnerTrimmed = profile.partnerName.trim();
+  const partnerLabel =
+    partnerTrimmed && partnerTrimmed !== 'ton partenaire' ? partnerTrimmed : 'ton ou ta partenaire';
 
   return (
     <WindowChrome>
@@ -178,9 +192,9 @@ export default function ProfilPage() {
               {quizResults.relationshipDurationMonths !== undefined
                 ? `En couple depuis ${formatDuration(quizResults.relationshipDurationMonths)}`
                 : 'Durée du couple non renseignée'}
-              {quizResults.userAge !== undefined ? ` · ${quizResults.userAge} ans` : ''}
+              {quizResults.userAge !== undefined ? ` · Toi : ${quizResults.userAge} ans` : ''}
               {quizResults.partnerAge !== undefined
-                ? ` · ${profile.partnerName} ${quizResults.partnerAge} ans`
+                ? ` · ${partnerLabel} : ${quizResults.partnerAge} ans`
                 : ''}
             </div>
           </div>
@@ -195,10 +209,7 @@ export default function ProfilPage() {
             </div>
             <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
               {quizResults.profileTop3.map((p, i) => {
-                const label = p.profileId
-                  .split('_')
-                  .map((s) => s.charAt(0).toUpperCase() + s.slice(1))
-                  .join(' ');
+                const label = portraitName(p.profileId);
                 const pc = patternColors(p.profileId);
                 return (
                   <a
@@ -262,9 +273,9 @@ export default function ProfilPage() {
 
           {/* Attachment */}
           <div className={styles.card}>
-            <h3>Ton style d&apos;attachement · {attachmentLabel}</h3>
+            <h3>Ton style d&apos;attachement · {capitalize(attachmentLabel)}</h3>
             <div className={styles.hSub} style={{ marginBottom: 16 }}>
-              Deux axes mesurés par le quiz (ECR-R).
+              Deux axes mesurés par le test (échelle ECR-R).
             </div>
             <div style={{ marginBottom: 13 }}>
               <div
@@ -388,7 +399,7 @@ export default function ProfilPage() {
               </div>
             </ProfileRow>
 
-            <ProfileRow label={`Prénom de ${profile.gender === 'f' ? 'ton' : 'ta'} partenaire`}>
+            <ProfileRow label="Prénom de ton ou ta partenaire">
               <input
                 value={profile.partnerName}
                 onChange={(e) => setPartner(e.target.value)}

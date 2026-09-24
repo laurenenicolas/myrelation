@@ -27,7 +27,7 @@ export function LandingHeader() {
         </Link>
         <nav className="hidden md:flex items-center gap-8 text-sm text-ink-soft">
           <a href="#how" className="hover:text-ink transition-colors">Comment ça marche</a>
-          <a href="#parcours" className="hover:text-ink transition-colors">Le parcours</a>
+          <a href="#parcours" className="hover:text-ink transition-colors">Avant / après</a>
           <a href="#science" className="hover:text-ink transition-colors">La science</a>
           <Link href="/programme" className="hover:text-ink transition-colors text-xs opacity-70" title="Accède à ton programme">Mon programme</Link>
           <Link href="/test" className="inline-flex items-center gap-2 bg-brand text-white px-4 py-2.5 rounded-full font-medium hover:bg-brand-deep transition-colors">
@@ -48,10 +48,10 @@ export function LandingHeader() {
       <div id="mobileMenu" className={`${open ? '' : 'hidden '}md:hidden border-t border-black/5 bg-warm`}>
         <div className="px-5 py-4 flex flex-col gap-1 text-base">
           <a href="#how" onClick={() => setOpen(false)} className="py-3 px-2 rounded-lg hover:bg-warm-dark">Comment ça marche</a>
-          <a href="#parcours" onClick={() => setOpen(false)} className="py-3 px-2 rounded-lg hover:bg-warm-dark">Le parcours</a>
+          <a href="#parcours" onClick={() => setOpen(false)} className="py-3 px-2 rounded-lg hover:bg-warm-dark">Avant / après</a>
           <a href="#science" onClick={() => setOpen(false)} className="py-3 px-2 rounded-lg hover:bg-warm-dark">La science</a>
           <Link href="/test" className="mt-2 btn-primary w-full">Faire le test</Link>
-          <Link href="/programme" className="mt-1 text-center py-2 text-xs text-ink-soft hover:text-ink">Accéder à mon programme</Link>
+          <Link href="/programme" className="mt-1 text-center py-2 text-xs text-ink-soft hover:text-ink">Mon programme</Link>
         </div>
       </div>
     </header>

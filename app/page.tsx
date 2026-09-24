@@ -4,7 +4,7 @@ import { Landing, FAQ } from '../components/landing/Landing';
 
 const TITLE = 'MyLoveLab : le test qui révèle où en est ton couple';
 const DESCRIPTION =
-  'Test de couple adaptatif en 15 minutes, fondé sur Gottman, Bowlby et Johnson. Score sur 7 dimensions, 24 portraits relationnels, parcours guidé à deux.';
+  'Test de couple adaptatif en 15 minutes, fondé sur Gottman, Bowlby et Johnson. Score sur 7 dimensions, 24 portraits relationnels, programme guidé au quotidien.';
 
 export const metadata: Metadata = {
   // absolute : on ne veut pas le template "· MyLoveLab" sur la home
