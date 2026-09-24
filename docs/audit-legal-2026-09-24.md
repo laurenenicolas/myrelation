@@ -18,7 +18,7 @@ Ce document n'est pas un avis d'avocat. Il applique les textes et la doctrine pu
 | Moyen | Aucun moyen simple d'effacer ses données locales dans le programme | **Corrigé** : bouton « Supprimer toutes mes données de cet appareil » sur /programme/profil |
 | Moyen | Registre des traitements (art. 30 RGPD) inexistant | **Corrigé** : `docs/rgpd-registre-des-traitements.md` (interne) |
 | Faible | Dates « mai 2026 » sur les pages légales | Mises à jour |
-| Faible | Bandeau : pas de nom des outils | Corrigé (Microsoft Clarity et Google Analytics nommés) |
+| Faible | Bandeau : pas de nom des outils | Choix de Laurène (24 sept.) : bandeau court et générique (finalité, accepter/refuser, lien) ; les outils sont nommés au second niveau, dans la politique de confidentialité, ce que la CNIL admet |
 
 ## Ce qui était déjà conforme
 
