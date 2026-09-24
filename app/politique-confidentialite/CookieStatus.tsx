@@ -36,7 +36,13 @@ export function CookieStatus() {
         refresh();
       }
     }, 50);
-    return () => window.clearInterval(timer);
+    // Mise à jour immédiate quand un choix est fait dans le bandeau.
+    const onChange = () => refresh();
+    window.addEventListener('mlb-consent-change', onChange);
+    return () => {
+      window.clearInterval(timer);
+      window.removeEventListener('mlb-consent-change', onChange);
+    };
   }, []);
 
   function reset() {

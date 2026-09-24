@@ -89,6 +89,8 @@
     if (value === 'accepted') {
       loadTracking();
     }
+    // Prévient les composants de page (ex. statut sur /politique-confidentialite).
+    try { window.dispatchEvent(new CustomEvent('mlb-consent-change', { detail: value })); } catch (e) { /* silent */ }
   }
 
   // ---------- Bandeau ----------
