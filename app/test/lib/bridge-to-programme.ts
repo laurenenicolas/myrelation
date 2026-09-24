@@ -32,8 +32,10 @@ export function bridgeQuizToProgramme(results: QuizResults) {
 
   // Genre : on traduit l'identité du quiz vers le binaire utilisé par le programme.
   // Non binaire / autre → on garde la valeur existante (par défaut 'f').
-  const currentGender =
-    ((state.profile as { gender?: 'f' | 'm' } | undefined)?.gender) ?? 'f';
+  const currentProfile = state.profile as
+    | { gender?: 'f' | 'm'; photo?: string | null }
+    | undefined;
+  const currentGender = currentProfile?.gender ?? 'f';
   let nextGender: 'f' | 'm' = currentGender;
   if (results.genderIdentity === 'woman') nextGender = 'f';
   else if (results.genderIdentity === 'man') nextGender = 'm';
@@ -46,6 +48,8 @@ export function bridgeQuizToProgramme(results: QuizResults) {
         firstName: results.userFirstName?.trim() || 'toi',
         gender: nextGender,
         partnerName: results.partnerFirstName?.trim() || 'ton partenaire',
+        // La photo de profil choisie dans le programme survit à un nouveau test.
+        photo: currentProfile?.photo ?? null,
       },
       // Données réelles dérivées du quiz
       quizResults: {

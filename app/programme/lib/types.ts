@@ -145,6 +145,11 @@ export type UserProfile = {
   firstName: string; // prénom de l'utilisateur
   gender: 'f' | 'm';
   partnerName: string; // prénom du partenaire, inséré dans «p»
+  /**
+   * Photo de profil facultative : image carrée réduite (JPEG, 256 px max)
+   * encodée en data URL. Elle ne quitte jamais l'appareil (localStorage).
+   */
+  photo?: string | null;
 };
 
 /** Réponse à une carte. */

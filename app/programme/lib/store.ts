@@ -71,6 +71,8 @@ interface ProgrammeState {
   setGender: (g: 'f' | 'm') => void;
   setPartner: (name: string) => void;
   setFirstName: (name: string) => void;
+  /** Photo de profil (data URL) ou null pour la retirer. Reste sur l'appareil. */
+  setPhoto: (dataUrl: string | null) => void;
 
   // Données dérivées du quiz (null tant que le quiz n'est pas fait)
   quizResults: QuizResultsBridge | null;
@@ -150,6 +152,8 @@ export const useProgrammeStore = create<ProgrammeState>()(
         set((s) => ({ profile: { ...s.profile, partnerName: name } })),
       setFirstName: (name) =>
         set((s) => ({ profile: { ...s.profile, firstName: name } })),
+      setPhoto: (dataUrl) =>
+        set((s) => ({ profile: { ...s.profile, photo: dataUrl } })),
 
       quizResults: null,
       hasCompletedQuiz: false,

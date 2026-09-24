@@ -53,7 +53,8 @@ export default function PolitiqueConfidentialitePage() {
           <p>
             Concrètement, ton navigateur peut conserver : ton prénom et celui de ton ou ta partenaire, vos dates de naissance et la date de début de votre couple,
             tes réponses au test et les scores qui en découlent (dont ton style d’attachement et tes portraits), ta progression dans le programme, tes réponses aux
-            exercices, tes mémos favoris et ton consentement aux cookies. Certaines de ces réponses portent sur ta vie affective, intime et sexuelle : ce sont des
+            exercices, tes mémos favoris, la photo de profil que tu peux ajouter dans le programme (réduite et enregistrée dans ton navigateur, jamais envoyée) et
+            ton consentement aux cookies. Certaines de ces réponses portent sur ta vie affective, intime et sexuelle : ce sont des
             <strong> données dites sensibles</strong>. Elles sont précisément la raison pour laquelle nous avons choisi de ne rien stocker de notre côté.
           </p>
           <p>

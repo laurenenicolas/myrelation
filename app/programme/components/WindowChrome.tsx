@@ -72,7 +72,12 @@ export function WindowChrome({ children }: { children: React.ReactNode }) {
             aria-label="Mon profil"
             title="Mon profil"
           >
-            {initial}
+            {profile.photo ? (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img src={profile.photo} alt="" className={styles.avImg} />
+            ) : (
+              initial
+            )}
           </Link>
         </div>
       </header>

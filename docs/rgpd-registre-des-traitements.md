@@ -52,7 +52,7 @@ Le site n'a ni compte utilisateur, ni base de données, ni serveur applicatif st
 
 | Rubrique | Contenu |
 |---|---|
-| Description | Les réponses au test, les scores, les prénoms, dates de naissance, réponses aux exercices et la progression sont enregistrés dans le stockage local du navigateur (`localStorage`, clés `myrelation_quiz_state_v9_2b` et `myrelation_programme_state_v1`). Rien n'est envoyé aux serveurs de MyLoveLab, qui n'y a pas accès. |
+| Description | Les réponses au test, les scores, les prénoms, dates de naissance, réponses aux exercices, la progression et la photo de profil facultative (réduite à 256 px, encodée dans le navigateur) sont enregistrés dans le stockage local du navigateur (`localStorage`, clés `myrelation_quiz_state_v9_2b` et `myrelation_programme_state_v1`). Rien n'est envoyé aux serveurs de MyLoveLab, qui n'y a pas accès. |
 | Données sensibles | Oui (vie affective, intime et sexuelle, art. 9 RGPD), ce qui justifie le choix de ne rien collecter côté serveur. Si un jour ces données étaient synchronisées sur un serveur (comptes), il faudrait : consentement explicite, chiffrement, analyse d'impact (AIPD), et probablement un DPO. |
 | Maîtrise par la personne | Bouton « Supprimer toutes mes données » (/programme/profil), « Refaire le test » (résultats), effacement des données de site dans le navigateur. |
 

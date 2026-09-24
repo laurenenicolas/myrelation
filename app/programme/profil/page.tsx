@@ -1,8 +1,9 @@
 'use client';
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { WindowChrome } from '../components/WindowChrome';
 import { QuizGateScreen } from '../components/QuizGateScreen';
 import { useProgrammeStore } from '../lib/store';
+import { fileToAvatarDataUrl, PhotoImportError, photoErrorMessage } from '../lib/photo';
 import styles from '../programme.module.css';
 
 const ATTACHMENT_LABELS: Record<string, string> = {
@@ -48,6 +49,39 @@ export default function ProfilPage() {
   const hasCompletedQuiz = useProgrammeStore((s) => s.hasCompletedQuiz);
   const quizResults = useProgrammeStore((s) => s.quizResults);
   const reset = useProgrammeStore((s) => s.reset);
+  const setPhoto = useProgrammeStore((s) => s.setPhoto);
+
+  /* ----- Photo de profil (reste dans le navigateur) ----- */
+  const fileInputRef = useRef<HTMLInputElement>(null);
+  const [photoBusy, setPhotoBusy] = useState(false);
+  const [photoError, setPhotoError] = useState<string | null>(null);
+
+  function openPhotoPicker() {
+    setPhotoError(null);
+    fileInputRef.current?.click();
+  }
+
+  async function onPhotoChosen(e: React.ChangeEvent<HTMLInputElement>) {
+    const file = e.target.files?.[0];
+    // Permet de re-choisir le même fichier plus tard.
+    e.target.value = '';
+    if (!file) return;
+    setPhotoBusy(true);
+    setPhotoError(null);
+    try {
+      const dataUrl = await fileToAvatarDataUrl(file);
+      setPhoto(dataUrl);
+    } catch (err) {
+      setPhotoError(photoErrorMessage(err instanceof PhotoImportError ? err.code : 'decode'));
+    } finally {
+      setPhotoBusy(false);
+    }
+  }
+
+  function removePhoto() {
+    setPhotoError(null);
+    setPhoto(null);
+  }
 
   /**
    * Droit à l'effacement, version locale : tout ce que le site a enregistré
@@ -86,23 +120,36 @@ export default function ProfilPage() {
             marginBottom: 22,
           }}
         >
-          <div
-            style={{
-              width: 72,
-              height: 72,
-              borderRadius: '50%',
-              background: '#E89F8C',
-              display: 'flex',
-              alignItems: 'center',
-              justifyContent: 'center',
-              fontFamily: 'var(--font-display), Manrope, sans-serif',
-              fontWeight: 700,
-              color: '#7a3a26',
-              fontSize: 24,
-            }}
+          <input
+            ref={fileInputRef}
+            type="file"
+            accept="image/*"
+            onChange={onPhotoChosen}
+            style={{ display: 'none' }}
+            aria-hidden="true"
+            tabIndex={-1}
+          />
+          <button
+            type="button"
+            className={styles.avatarBtn}
+            onClick={openPhotoPicker}
+            disabled={photoBusy}
+            aria-label={profile.photo ? 'Changer ma photo de profil' : 'Ajouter une photo de profil'}
+            title={profile.photo ? 'Changer ma photo' : 'Ajouter une photo'}
           >
-            {(profile.firstName || '?').charAt(0).toUpperCase()}
-          </div>
+            {profile.photo ? (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img src={profile.photo} alt="" className={styles.avatarImg} />
+            ) : (
+              (profile.firstName || '?').charAt(0).toUpperCase()
+            )}
+            <span className={styles.avatarBadge} aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z" />
+                <circle cx="12" cy="13" r="3.5" />
+              </svg>
+            </span>
+          </button>
           <div>
             <div
               style={{
@@ -288,6 +335,24 @@ export default function ProfilPage() {
               Tu peux ajuster ces infos. Le programme s&apos;adapte.
             </div>
 
+            <ProfileRow label="Ta photo">
+              <div className={styles.photoActions}>
+                <button type="button" className={styles.photoBtn} onClick={openPhotoPicker} disabled={photoBusy}>
+                  {photoBusy ? 'Un instant…' : profile.photo ? 'Changer la photo' : 'Ajouter une photo'}
+                </button>
+                {profile.photo && (
+                  <button type="button" className={styles.photoBtn} onClick={removePhoto} disabled={photoBusy}>
+                    Retirer
+                  </button>
+                )}
+              </div>
+            </ProfileRow>
+            {photoError && (
+              <p role="alert" style={{ marginTop: -4, marginBottom: 12, fontSize: 12.5, color: 'var(--rose-700)', lineHeight: 1.5 }}>
+                {photoError}
+              </p>
+            )}
+
             <ProfileRow label="Ton prénom">
               <input
                 value={profile.firstName}
@@ -333,7 +398,8 @@ export default function ProfilPage() {
             </ProfileRow>
 
             <p style={{ marginTop: 10, fontSize: 12, color: 'var(--ink-soft)', lineHeight: 1.5 }}>
-              Le contenu se réaccorde immédiatement, même pendant une session en cours.
+              Le contenu se réaccorde immédiatement, même pendant une session en cours. Ta photo est réduite et enregistrée dans ce navigateur,
+              elle n&apos;est envoyée nulle part.
             </p>
           </div>
 

@@ -134,6 +134,95 @@
   border: none;
   text-decoration: none;
   flex-shrink: 0;
+  overflow: hidden;
+  padding: 0;
+}
+.avImg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Photo de profil (page profil) : cercle cliquable + pastille appareil photo */
+.avatarBtn {
+  position: relative;
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: #E89F8C;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display), 'Manrope', ui-sans-serif, system-ui, sans-serif;
+  font-weight: 700;
+  color: #7a3a26;
+  font-size: 24px;
+  cursor: pointer;
+  border: none;
+  padding: 0;
+  flex-shrink: 0;
+  overflow: visible;
+}
+.avatarBtn:focus-visible {
+  outline: 2px solid var(--rose);
+  outline-offset: 3px;
+}
+.avatarBtn:disabled {
+  cursor: progress;
+  opacity: 0.7;
+}
+.avatarBtn .avatarImg {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+}
+.avatarBadge {
+  position: absolute;
+  right: -2px;
+  bottom: -2px;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #fff;
+  border: 1px solid var(--line);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ink);
+}
+.avatarBtn:hover .avatarBadge {
+  background: var(--rose);
+  color: #fff;
+  border-color: var(--rose);
+}
+.photoActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+.photoBtn {
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 500;
+  padding: 7px 14px;
+  border-radius: 30px;
+  border: 1px solid var(--line);
+  background: #fff;
+  color: var(--ink);
+  cursor: pointer;
+}
+.photoBtn:hover {
+  border-color: var(--rose);
+  color: var(--rose);
+}
+.photoBtn:disabled {
+  opacity: 0.6;
+  cursor: progress;
 }
 .app {
   max-width: 1280px;
