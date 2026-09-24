@@ -104,8 +104,10 @@ export default function PolitiqueConfidentialitePage() {
 
           <h2>7. Âge</h2>
           <p>
-            Le test et le programme abordent la vie de couple, y compris l’intimité. Ils s’adressent à des personnes majeures. Nous ne collectons pas
-            sciemment de données concernant des mineurs ; si tu es parent d’un mineur qui aurait utilisé le site, écris-nous.
+            Le test et le programme abordent la vie de couple, y compris l’intimité. Ils s’adressent aux personnes d’au moins 15 ans, âge à partir duquel
+            une personne peut consentir seule au traitement de ses données en France ; le test vérifie l’âge à la question « date de naissance » et s’arrête en
+            dessous. Nous ne collectons pas sciemment de données concernant des enfants de moins de 15 ans ; si tu es parent d’un enfant qui aurait utilisé le
+            site, écris-nous.
           </p>
 
           <h2>8. Tes droits</h2>

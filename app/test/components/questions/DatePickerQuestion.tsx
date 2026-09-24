@@ -45,7 +45,30 @@ export function DatePickerQuestion({
   const days: string[] = [];
   for (let d = 1; d <= 31; d++) days.push(String(d).padStart(2, '0'));
 
+  /**
+   * Âge minimum pour passer le test : 15 ans (âge du consentement numérique en
+   * France, cf. CGU et politique de confidentialité). Ne concerne que la date
+   * de naissance de la personne qui répond (Q1), pas celle du ou de la
+   * partenaire. En dessous, la réponse n'est pas enregistrée : le test ne peut
+   * pas continuer, et un message l'explique sans jugement.
+   */
+  const MIN_AGE = 15;
+  const isUserBirthdate = question.id === 'Q1';
+  let age: number | undefined;
+  if (isUserBirthdate && showDay && day && month && year) {
+    const birth = new Date(Number(year), Number(month) - 1, Number(day));
+    if (!isNaN(birth.getTime())) {
+      age = now.getFullYear() - birth.getFullYear();
+      const beforeBirthday =
+        now.getMonth() < birth.getMonth() ||
+        (now.getMonth() === birth.getMonth() && now.getDate() < birth.getDate());
+      if (beforeBirthday) age -= 1;
+    }
+  }
+  const tooYoung = age !== undefined && age < MIN_AGE;
+
   useEffect(() => {
+    if (tooYoung) return;
     if (showDay) {
       if (day && month && year) {
         onAnswer({ value: `${year}-${month}-${day}` });
@@ -56,7 +79,7 @@ export function DatePickerQuestion({
       }
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [day, month, year]);
+  }, [day, month, year, tooYoung]);
 
   const selectClass =
     'w-full appearance-none px-4 py-3.5 rounded-2xl border border-[#E8E2DA] bg-white text-[15px] text-[#2A2A2A] focus:border-[#E63E5C] focus:outline-none cursor-pointer';
@@ -115,6 +138,15 @@ export function DatePickerQuestion({
           <Chevron />
         </div>
       </div>
+      {tooYoung && (
+        <div
+          role="alert"
+          className="p-4 rounded-2xl bg-white border border-[#E8E2DA] text-[14px] text-[#2A2A2A] leading-relaxed"
+        >
+          <strong>Le test s’adresse aux personnes de 15 ans et plus.</strong> Il aborde la vie de couple, y compris l’intimité, et
+          garde tes réponses sur ton appareil : on préfère t’attendre un peu. Merci d’avoir eu envie de le passer, à bientôt.
+        </div>
+      )}
     </div>
   );
 }

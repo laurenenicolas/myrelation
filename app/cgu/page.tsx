@@ -39,9 +39,10 @@ export default function CguPage() {
 
           <h2>2. Accès et âge</h2>
           <p>
-            Le service est accessible gratuitement, sans inscription, à toute personne <strong>majeure</strong>. Le test et le programme abordent la vie de
-            couple, y compris l’intimité : ils ne sont pas conçus pour des mineurs. Nous pouvons faire évoluer, suspendre ou interrompre tout ou partie du
-            service, notamment pour maintenance, sans préavis ni indemnité.
+            Le service est accessible gratuitement, sans inscription, à toute personne âgée d’<strong>au moins 15 ans</strong> (âge à partir duquel une personne
+            peut consentir seule au traitement de ses données en France). Le test et le programme abordent la vie de couple, y compris l’intimité : le test
+            vérifie l’âge à la question « date de naissance » et ne peut pas être poursuivi en dessous de 15 ans. Nous pouvons faire évoluer, suspendre ou
+            interrompre tout ou partie du service, notamment pour maintenance, sans préavis ni indemnité.
           </p>
 
           <h2>3. Ce que le service est, et ce qu’il n’est pas</h2>
