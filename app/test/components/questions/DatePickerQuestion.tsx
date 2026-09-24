@@ -1,6 +1,7 @@
 'use client';
 import { useEffect, useState } from 'react';
 import type { Question, Answer } from '../../lib/types';
+import { useQuizStore } from '../../lib/store';
 
 const MONTHS = [
   'Janvier', 'Février', 'Mars', 'Avril', 'Mai', 'Juin',
@@ -66,9 +67,14 @@ export function DatePickerQuestion({
     }
   }
   const tooYoung = age !== undefined && age < MIN_AGE;
+  const clearAnswerById = useQuizStore((s) => s.clearAnswerById);
 
   useEffect(() => {
-    if (tooYoung) return;
+    if (tooYoung) {
+      // Une date valide saisie avant ne doit pas permettre de continuer.
+      clearAnswerById(question.id);
+      return;
+    }
     if (showDay) {
       if (day && month && year) {
         onAnswer({ value: `${year}-${month}-${day}` });

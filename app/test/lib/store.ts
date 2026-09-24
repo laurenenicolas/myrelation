@@ -19,6 +19,8 @@ interface QuizState {
   resetQuiz: () => void;
   /** Set an answer for a specific question id (used by intro screen for Q3/Q4) */
   setAnswerById: (qid: string, a: Omit<Answer, 'answeredAt' | 'questionId'>) => void;
+  /** Retire une réponse (ex. date de naissance devenue invalide) : la question redevient sans réponse. */
+  clearAnswerById: (qid: string) => void;
   /** Set the answer for the question at the current cursor */
   answerCurrent: (a: Omit<Answer, 'answeredAt' | 'questionId'>) => void;
   goNext: () => void;
@@ -139,6 +141,14 @@ export const useQuizStore = create<QuizState>()(
           sequence: updated.sequence,
           branchesTriggered: updated.triggered,
         });
+      },
+
+      clearAnswerById: (qid) => {
+        const state = get();
+        if (!(qid in state.answers)) return;
+        const nextAnswers = { ...state.answers };
+        delete nextAnswers[qid];
+        set({ answers: nextAnswers });
       },
 
       answerCurrent: (incoming) => {
