@@ -15,6 +15,7 @@ export function SiteFooter() {
           <Link href="/methode" className="hover:text-brand">La méthode</Link>
           <Link href="/a-propos" className="hover:text-brand">À propos</Link>
           <Link href="/mentions-legales" className="hover:text-brand">Mentions légales</Link>
+          <Link href="/cgu" className="hover:text-brand">CGU</Link>
           <Link href="/politique-confidentialite" className="hover:text-brand">Confidentialité</Link>
           <Link href="/contact" className="hover:text-brand">Contact</Link>
           <a href="https://instagram.com/mylovelab.co" target="_blank" rel="noopener noreferrer" aria-label="Instagram MyLoveLab" className="hover:text-brand inline-flex items-center gap-1.5">

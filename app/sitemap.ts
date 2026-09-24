@@ -24,6 +24,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/relation-toxique`, lastModified: now, changeFrequency: 'yearly', priority: 0.6 },
     { url: `${base}/podcasts`, lastModified: now, changeFrequency: 'monthly', priority: 0.6 },
     { url: `${base}/contact`, lastModified: now, changeFrequency: 'yearly', priority: 0.3 },
+    { url: `${base}/cgu`, lastModified: now, changeFrequency: 'yearly', priority: 0.2 },
   ];
 
   // Les 7 pages dimension (pages piliers) + leur hub.

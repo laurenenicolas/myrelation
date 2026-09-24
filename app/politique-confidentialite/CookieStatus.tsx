@@ -4,47 +4,34 @@ import { useEffect, useState } from 'react';
 declare global {
   interface Window {
     __mlbCookieMode?: 'always-on' | 'gated';
+    getCookieConsent?: () => 'accepted' | 'refused' | null;
     resetCookieConsent?: () => { note?: string } | undefined;
   }
 }
 
-type Status =
-  | { mode: 'loading' }
-  | { mode: 'always-on' }
-  | { mode: 'gated'; choice: 'accepted' | 'refused' | null };
+type Choice = 'accepted' | 'refused' | null;
 
 /**
- * Statut du consentement cookies + bouton pour le modifier.
- * Deux modes selon CONSENT_REQUIRED dans public/cookie-consent.js :
- *   - "always-on" (phase actuelle) : mesure active pour tous, pas de bandeau
- *   - "gated" (RGPD strict) : lit le choix utilisateur dans localStorage
- * Repris de l'ancien public/politique-confidentialite.html.
+ * Statut du consentement aux outils de mesure d'audience + bouton pour le
+ * modifier. Lit le choix via window.getCookieConsent() (posé par
+ * public/cookie-consent.js), qui tient compte de l'expiration à 6 mois.
  */
 export function CookieStatus() {
-  const [status, setStatus] = useState<Status>({ mode: 'loading' });
+  const [ready, setReady] = useState(false);
+  const [choice, setChoice] = useState<Choice>(null);
   const [note, setNote] = useState<string | null>(null);
 
   function refresh() {
-    const mode = window.__mlbCookieMode ?? 'gated';
-    if (mode === 'always-on') {
-      setStatus({ mode: 'always-on' });
-      return;
-    }
-    let current: string | null = null;
-    try {
-      current = localStorage.getItem('mylovelab_cookie_consent');
-    } catch {
-      /* stockage indisponible */
-    }
-    setStatus({ mode: 'gated', choice: current === 'accepted' || current === 'refused' ? current : null });
+    setChoice(typeof window.getCookieConsent === 'function' ? window.getCookieConsent() : null);
+    setReady(true);
   }
 
   useEffect(() => {
-    // cookie-consent.js est chargé en lazyOnload : on attend qu'il ait posé __mlbCookieMode.
+    // cookie-consent.js est chargé en lazyOnload : on attend qu'il soit là.
     let tries = 0;
     const timer = window.setInterval(() => {
       tries += 1;
-      if (typeof window.__mlbCookieMode !== 'undefined' || tries > 100) {
+      if (typeof window.getCookieConsent === 'function' || tries > 100) {
         window.clearInterval(timer);
         refresh();
       }
@@ -67,30 +54,16 @@ export function CookieStatus() {
     }
   }
 
-  if (status.mode === 'loading') {
+  if (!ready) {
     return <div className="cookie-status" aria-busy="true" />;
   }
 
-  if (status.mode === 'always-on') {
-    return (
-      <>
-        <div className="cookie-status">
-          <span className="status-label">Statut actuel</span>
-          <span className="status-pill accepted"><span className="dot" />Mesure d’audience active</span>
-        </div>
-        <p style={{ marginBottom: 14 }}>
-          La gestion individuelle du consentement n’est pas activée dans la phase actuelle du site. Microsoft Clarity et Google Analytics 4 sont actifs pour tous les visiteurs afin d’améliorer le service. Une gestion fine du consentement sera proposée prochainement.
-        </p>
-      </>
-    );
-  }
-
   const pill =
-    status.choice === 'accepted'
+    choice === 'accepted'
       ? { cls: 'accepted', label: 'Accepté', detail: 'Microsoft Clarity et Google Analytics 4 sont activés.' }
-      : status.choice === 'refused'
+      : choice === 'refused'
         ? { cls: 'refused', label: 'Refusé', detail: 'Aucun outil de mesure d’audience n’est chargé.' }
-        : { cls: 'pending', label: 'Non défini', detail: 'Le bandeau s’affichera à ta prochaine visite.' };
+        : { cls: 'pending', label: 'Pas encore choisi', detail: 'Le bandeau s’affiche tant que tu n’as pas choisi. Aucun outil n’est chargé d’ici là.' };
 
   return (
     <>
@@ -100,7 +73,7 @@ export function CookieStatus() {
         <span className="status-detail">{pill.detail}</span>
       </div>
       <p style={{ marginBottom: 14 }}>
-        Tu peux modifier ton consentement à tout moment. Clique ci-dessous, le bandeau s’affichera à nouveau.
+        Ton choix est conservé 6 mois, puis on te le redemande. Tu peux le modifier à tout moment : clique ci-dessous, le bandeau s’affichera à nouveau.
       </p>
       <button type="button" className="btn" onClick={reset}>
         Modifier mon choix

@@ -21,7 +21,7 @@ export function WindowChrome({ children }: { children: React.ReactNode }) {
   }
 
   return (
-    <div className={styles.programmeRoot}>
+    <div className={styles.programmeRoot} data-clarity-mask="true">
       <header className={styles.appHeader}>
         <div className={styles.appHeaderInner}>
           <a

@@ -1,36 +1,28 @@
-/* MyLoveLab - Bandeau cookies + chargement conditionnel du tracking
- * Vanilla JS, partage entre les pages HTML statiques (landing, mentions, etc.)
- * et les pages Next.js (via <Script src="/cookie-consent.js" /> dans layout.tsx).
+/* MyLoveLab - Bandeau de consentement + chargement conditionnel des outils de mesure.
+ * Vanilla JS, chargé par app/layout.tsx via <Script src="/cookie-consent.js" />.
  *
- * ============================================================
- * ⚠️  TOGGLE PRINCIPAL — phase MVP vs phase publique
- * ============================================================
- * CONSENT_REQUIRED contrôle le comportement :
- *   - false (MVP, test avec amis) : Clarity + GA4 sont chargés
- *     IMMÉDIATEMENT pour tout le monde, pas de bandeau. Tous les
- *     visiteurs sont analysés. Toute la mécanique de consentement
- *     reste en place dans le code, juste désactivée.
- *   - true  (production / RGPD strict) : bandeau "Accepter/Refuser"
- *     à la 1re visite, tracking conditionnel, choix mémorisé.
+ * Règles appliquées (CNIL, lignes directrices cookies) :
+ *   - aucun outil de mesure (Microsoft Clarity, Google Analytics 4) n'est chargé
+ *     tant que la personne n'a pas cliqué « Accepter » ;
+ *   - refuser est aussi simple qu'accepter (deux boutons de même niveau) ;
+ *   - le choix (accepté OU refusé) est mémorisé 6 mois, puis redemandé ;
+ *   - le choix peut être modifié à tout moment (/politique-confidentialite).
  *
- * Pour réactiver le mode RGPD strict : passer à true et redéployer.
- * ============================================================
+ * Le choix est stocké dans localStorage (clé mylovelab_cookie_consent) au
+ * format JSON { v: 2, value: 'accepted' | 'refused', at: <timestamp> }.
  */
 (function () {
   'use strict';
 
-  // ⬇⬇⬇  LE SEUL ENDROIT À MODIFIER POUR RÉACTIVER LE BANDEAU  ⬇⬇⬇
-  var CONSENT_REQUIRED = false;
-  // ⬆⬆⬆
-
   var STORAGE_KEY = 'mylovelab_cookie_consent';
   var CLARITY_ID = 'wu92rr32yp';
   var GA4_ID = 'G-CE0CDHM7KM';
+  var VALIDITY_MS = 182 * 24 * 60 * 60 * 1000; // 6 mois
 
-  // Exposé pour permettre aux pages d'adapter leur UI (ex: politique-confidentialite)
-  window.__mlbCookieMode = CONSENT_REQUIRED ? 'gated' : 'always-on';
+  // Compatibilité avec l'ancien composant CookieStatus.
+  window.__mlbCookieMode = 'gated';
 
-  // ---------- Tracking loaders ----------
+  // ---------- Chargement des outils (uniquement après « Accepter ») ----------
   function loadClarity() {
     (function (c, l, a, r, i, t, y) {
       c[a] =
@@ -44,6 +36,8 @@
       y = l.getElementsByTagName(r)[0];
       y.parentNode.insertBefore(t, y);
     })(window, document, 'clarity', 'script', CLARITY_ID);
+    // Signale à Clarity que le consentement a été donné (API consent).
+    try { window.clarity('consent'); } catch (e) { /* silent */ }
   }
 
   function loadGA4() {
@@ -56,7 +50,7 @@
       window.dataLayer.push(arguments);
     };
     window.gtag('js', new Date());
-    window.gtag('config', GA4_ID);
+    window.gtag('config', GA4_ID, { anonymize_ip: true });
   }
 
   function loadTracking() {
@@ -66,18 +60,29 @@
     try { loadGA4(); } catch (e) { /* silent */ }
   }
 
-  // ---------- Consent storage ----------
-  function getConsent() {
+  // ---------- Mémorisation du choix ----------
+  function readStored() {
     try {
-      return localStorage.getItem(STORAGE_KEY);
+      var raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return null;
+      var obj = JSON.parse(raw);
+      if (!obj || obj.v !== 2) return null; // ancien format : on redemande
+      if (obj.value !== 'accepted' && obj.value !== 'refused') return null;
+      if (typeof obj.at !== 'number' || Date.now() - obj.at > VALIDITY_MS) return null; // expiré
+      return obj;
     } catch (e) {
       return null;
     }
   }
 
+  function getConsent() {
+    var s = readStored();
+    return s ? s.value : null;
+  }
+
   function setConsent(value) {
     try {
-      localStorage.setItem(STORAGE_KEY, value);
+      localStorage.setItem(STORAGE_KEY, JSON.stringify({ v: 2, value: value, at: Date.now() }));
     } catch (e) {
       /* silent */
     }
@@ -86,7 +91,7 @@
     }
   }
 
-  // ---------- Banner UI ----------
+  // ---------- Bandeau ----------
   function ensureBannerStyles() {
     if (document.getElementById('mlb-cookie-banner-styles')) return;
     var style = document.createElement('style');
@@ -114,15 +119,16 @@
       '#mlb-cookie-banner .mlb-actions{display:flex;gap:10px;flex-shrink:0;}',
       '#mlb-cookie-banner button{',
       '  font-family:inherit;font-size:13.5px;font-weight:600;',
-      '  padding:9px 18px;border-radius:999px;cursor:pointer;border:none;',
+      '  padding:10px 18px;border-radius:999px;cursor:pointer;',
       '  transition:background .15s ease,border-color .15s ease;',
       '}',
-      '#mlb-cookie-banner .mlb-accept{background:#E63E5C;color:#fff;}',
+      '#mlb-cookie-banner .mlb-accept{background:#E63E5C;color:#fff;border:1px solid #E63E5C;}',
       '#mlb-cookie-banner .mlb-accept:hover{background:#C42D49;}',
-      '#mlb-cookie-banner .mlb-refuse{background:transparent;color:#FFF8F0;border:1px solid rgba(255,255,255,.35);}',
-      '#mlb-cookie-banner .mlb-refuse:hover{border-color:#FFF8F0;}',
+      '#mlb-cookie-banner .mlb-refuse{background:#FFF8F0;color:#2A2A2A;border:1px solid #FFF8F0;}',
+      '#mlb-cookie-banner .mlb-refuse:hover{background:#fff;}',
       '@media(max-width:520px){',
-      '  #mlb-cookie-banner .mlb-actions{width:100%;justify-content:flex-end;}',
+      '  #mlb-cookie-banner .mlb-actions{width:100%;}',
+      '  #mlb-cookie-banner button{flex:1;}',
       '}',
     ].join('');
     document.head.appendChild(style);
@@ -135,11 +141,13 @@
     var banner = document.createElement('div');
     banner.id = 'mlb-cookie-banner';
     banner.setAttribute('role', 'dialog');
-    banner.setAttribute('aria-label', 'Consentement aux cookies');
+    banner.setAttribute('aria-label', 'Consentement aux cookies de mesure d’audience');
     banner.innerHTML =
       '<div class="mlb-wrap">' +
       '  <p class="mlb-text">' +
-      '    On utilise des cookies pour mesurer l’audience du site et l’améliorer. Tu peux accepter ou refuser. ' +
+      '    Avec ton accord, on utilise deux outils de mesure d’audience (Microsoft Clarity et Google Analytics) ' +
+      '    pour comprendre comment le site est utilisé et l’améliorer. Ils déposent des cookies. ' +
+      '    Rien n’est chargé si tu refuses, et tu peux changer d’avis à tout moment. ' +
       '    <a href="/politique-confidentialite">En savoir plus</a>' +
       '  </p>' +
       '  <div class="mlb-actions">' +
@@ -160,53 +168,35 @@
     });
   }
 
-  // ---------- Public API ----------
-  // Permet de re-demander le consentement (utilisé sur la page politique-confidentialite)
+  // ---------- API publique (page politique de confidentialité) ----------
   window.resetCookieConsent = function () {
-    if (!CONSENT_REQUIRED) {
-      // En mode MVP, le bandeau n'existe pas. On informe via la valeur de retour.
-      return {
-        reset: false,
-        mode: 'always-on',
-        note: "La gestion individuelle du consentement n’est pas activée dans la phase actuelle du site. Microsoft Clarity et Google Analytics 4 sont actifs pour tous les visiteurs afin d’améliorer le service.",
-      };
-    }
     try {
       localStorage.removeItem(STORAGE_KEY);
     } catch (e) {
       /* silent */
     }
-    // Si on avait déjà chargé Clarity/GA4 dans cette session, ils restent en mémoire
-    // jusqu'au prochain refresh. On informe l'utilisateur via le retour.
     showBanner();
     return {
       reset: true,
       mode: 'gated',
-      note: 'Le bandeau cookies est à nouveau affiché. Si tu avais accepté précédemment, rafraîchis la page pour que Clarity et GA4 ne soient plus actifs.',
+      note: window.__mylovelabTrackingLoaded
+        ? 'Le bandeau est à nouveau affiché. Comme tu avais accepté, rafraîchis la page après ton choix pour que les outils déjà chargés soient arrêtés.'
+        : 'Le bandeau est à nouveau affiché : fais ton choix.',
     };
   };
 
-  // Permet aux pages de savoir l'état (utile pour afficher des messages)
   window.getCookieConsent = function () {
     return getConsent();
   };
 
-  // ---------- Init ----------
+  // ---------- Démarrage ----------
   function init() {
-    // Mode MVP : on charge le tracking direct, sans bandeau
-    if (!CONSENT_REQUIRED) {
-      loadTracking();
-      return;
-    }
-
-    // Mode RGPD strict : on respecte le choix utilisateur
     var consent = getConsent();
     if (consent === 'accepted') {
       loadTracking();
     } else if (consent === 'refused') {
-      // ne rien faire
+      // rien à charger
     } else {
-      // pas encore de choix → bandeau
       showBanner();
     }
   }

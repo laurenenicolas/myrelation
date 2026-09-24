@@ -21,7 +21,7 @@ export const metadata: Metadata = {
  */
 export default function TestPage() {
   return (
-    <div id="top">
+    <div id="top" data-clarity-mask="true">
       <TestClient>
         <TestSeoContent />
       </TestClient>

@@ -47,6 +47,23 @@ export default function ProfilPage() {
   const setFirstName = useProgrammeStore((s) => s.setFirstName);
   const hasCompletedQuiz = useProgrammeStore((s) => s.hasCompletedQuiz);
   const quizResults = useProgrammeStore((s) => s.quizResults);
+  const reset = useProgrammeStore((s) => s.reset);
+
+  /**
+   * Droit à l'effacement, version locale : tout ce que le site a enregistré
+   * dans ce navigateur (test + programme) est supprimé, puis retour à l'accueil.
+   */
+  function deleteAllLocalData() {
+    if (!window.confirm('Supprimer toutes tes données de cet appareil (test, résultats, programme) ? Cette action est définitive.')) return;
+    reset();
+    try {
+      localStorage.removeItem('myrelation_quiz_state_v9_2b');
+      localStorage.removeItem('myrelation_programme_state_v1');
+    } catch {
+      /* stockage indisponible */
+    }
+    window.location.href = '/';
+  }
 
   if (!hydrated) return <div style={{ minHeight: '100vh', background: '#FFF8F0' }} />;
   if (!hasCompletedQuiz || !quizResults) return <QuizGateScreen />;
@@ -317,6 +334,35 @@ export default function ProfilPage() {
 
             <p style={{ marginTop: 10, fontSize: 12, color: 'var(--ink-soft)', lineHeight: 1.5 }}>
               Le contenu se réaccorde immédiatement, même pendant une session en cours.
+            </p>
+          </div>
+
+          {/* Tes données : tout est sur cet appareil, et tu peux tout effacer */}
+          <div className={styles.card}>
+            <h3>Tes données</h3>
+            <div className={styles.hSub} style={{ marginBottom: 14 }}>
+              Tes réponses, tes résultats et ta progression sont enregistrés uniquement dans ce navigateur. Rien n&apos;est envoyé à MyLoveLab.
+              Sur un appareil partagé, pense à les effacer.
+            </div>
+            <button
+              type="button"
+              onClick={deleteAllLocalData}
+              style={{
+                fontFamily: 'inherit',
+                fontSize: 13.5,
+                fontWeight: 600,
+                padding: '10px 16px',
+                borderRadius: 999,
+                border: '1.5px solid var(--rose)',
+                background: '#fff',
+                color: 'var(--rose)',
+                cursor: 'pointer',
+              }}
+            >
+              Supprimer toutes mes données de cet appareil
+            </button>
+            <p style={{ marginTop: 10, fontSize: 12, color: 'var(--ink-soft)', lineHeight: 1.5 }}>
+              Détails dans la <a href="/politique-confidentialite" style={{ color: 'var(--rose)' }}>politique de confidentialité</a>.
             </p>
           </div>
         </div>
