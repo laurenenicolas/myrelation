@@ -149,7 +149,7 @@ export function Landing() {
                 <p className="mt-7 text-lg sm:text-xl text-ink-soft max-w-xl lg:max-w-xl mx-auto lg:mx-0 leading-relaxed reveal" style={{ textAlign: 'justify', textAlignLast: 'left', textWrap: 'pretty' }}>Un test adaptatif de 15 minutes. Tu reçois un rapport complet et personnalisé sur 7 dimensions, ton portrait relationnel parmi 24, et un plan d'action concret pour la suite.</p>
                 <div className="mt-9 flex flex-col sm:flex-row gap-3 justify-center lg:justify-start reveal">
                   <Link href="/test" className="btn-primary">
-                    Commencer mon test
+                    Tester mon couple
                     <Arrow />
                   </Link>
                   <a href="#how" className="btn-ghost">Voir comment ça marche</a>
@@ -494,7 +494,7 @@ export function Landing() {
             <p className="mt-6 text-lg sm:text-xl text-white/90 leading-relaxed">15 minutes. Un rapport complet et personnalisé sur sept dimensions de ta relation, ton portrait relationnel parmi 24. Et derrière, un programme pour la transformer au quotidien.</p>
             <div className="mt-10 flex flex-col sm:flex-row gap-3 justify-center">
               <Link href="/test" className="btn-light">
-                Commencer mon test
+                Tester mon couple
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12h14m0 0-5-5m5 5-5 5" stroke="currentColor" strokeWidth="2" strokeLinecap="round"/></svg>
               </Link>
             </div>

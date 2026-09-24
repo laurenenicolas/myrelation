@@ -101,7 +101,7 @@ export const testDeCouple: BlogPost = {
     {
       type: 'cta',
       text: 'Tu veux savoir où en est vraiment ton couple ? Quinze minutes, sept dimensions, **un résultat immédiat**.',
-      label: 'Commencer mon test',
+      label: 'Tester mon couple',
     },
   ],
   faq: [
