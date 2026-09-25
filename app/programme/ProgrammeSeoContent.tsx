@@ -46,6 +46,10 @@ export const PROGRAMME_FAQ: FaqItem[] = [
     a: 'Rien de grave. **Ta progression est conservée**, tu reprends à la session suivante quand tu veux. Il n’y a pas de durée imposée.',
   },
   {
+    q: 'Peut-on faire une thérapie de couple seul·e ?',
+    a: 'Une thérapie de couple, non : elle se fait avec un professionnel, idéalement à deux. Mais **on peut travailler seul·e sur son couple**, et c’est souvent par là que ça commence. Le programme se suit seul·e : chaque session te donne une chose concrète à essayer avec ton ou ta partenaire, sans que l’autre ait besoin de s’inscrire.',
+  },
+  {
     q: 'Le programme remplace-t-il une thérapie de couple ?',
     a: 'Non. C’est un accompagnement guidé pour comprendre et faire progresser ta relation au quotidien. Il ne remplace ni une thérapie de couple ni un suivi individuel quand la situation le demande.',
   },
@@ -95,6 +99,16 @@ export function ProgrammeSeoContent() {
             Lire la méthode et les références
           </Link>
         </p>
+      </div>
+
+      <div className="space-y-5">
+        <SeoH2>Améliorer son couple sans thérapie, ou en attendant</SeoH2>
+        <SeoP>
+          Beaucoup de gens cherchent <strong>une thérapie de couple en ligne</strong>, un coaching de couple, ou <strong>une thérapie de couple à faire soi-même</strong>, parce que consulter coûte cher, que le cabinet est loin, ou que pousser la porte est déjà une épreuve. Le programme MyLoveLab n&apos;est pas une thérapie. C&apos;est ce qu&apos;on peut faire <strong>avant, ou en attendant</strong> : comprendre ce qui coince, et changer des choses précises, jour après jour.
+        </SeoP>
+        <SeoP>
+          Concrètement, c&apos;est une méthode pour <strong>renforcer son couple au quotidien</strong> : des exercices pour mieux communiquer, des outils pour réparer après une dispute, des rituels pour <strong>se reconnecter en couple</strong> quand la routine a pris le dessus, et les habitudes que la recherche retrouve chez les couples qui durent. Le tout <strong>en ligne, à ton rythme, seul&middot;e ou à deux</strong>, sans rendez-vous à prendre.
+        </SeoP>
       </div>
 
       <div className="space-y-5">

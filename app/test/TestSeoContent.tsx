@@ -69,7 +69,7 @@ export function TestSeoContent() {
         <span className="inline-block text-[11px] font-semibold uppercase tracking-[0.18em] text-[#E63E5C]">
           À propos du test
         </span>
-        <SeoH1>Le test de couple à faire à deux qui mesure vraiment votre relation</SeoH1>
+        <SeoH1>Le test de couple en ligne, à faire à deux, qui mesure vraiment votre relation</SeoH1>
         <SeoP>
           Le test MyLoveLab est un test de compatibilité couple <strong>construit à partir de la recherche</strong> en psychologie de la relation, <strong>pas un calcul de pourcentage</strong> à partir de vos prénoms ou de vos signes astrologiques. En une cinquantaine de questions adaptatives, 15 minutes environ, il mesure votre relation sur <strong>7 dimensions</strong>, identifie <strong>ton style d&apos;attachement</strong> et te donne ton portrait relationnel parmi 24. Il se passe en ligne, <strong>à deux ou seul·e</strong>, à distance si vous ne vivez pas au même endroit, <strong>sans inscription</strong> et de façon anonyme.
         </SeoP>

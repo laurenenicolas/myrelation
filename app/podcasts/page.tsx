@@ -12,7 +12,7 @@ import '../../components/site/site.css';
 
 const TITLE = 'Podcasts sur le couple : notre sélection';
 const DESCRIPTION =
-  'Les podcasts qu’on recommande pour comprendre son couple, classés selon les 7 dimensions du test : thérapeutes, psychologues, témoignages, avec les lecteurs officiels.';
+  'Podcasts sur le couple recommandés par MyLoveLab, classés selon les 7 dimensions du test : thérapeutes, psychologues, témoignages, lecteurs officiels.';
 
 export const metadata: Metadata = {
   title: TITLE,

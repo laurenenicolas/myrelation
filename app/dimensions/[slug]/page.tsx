@@ -8,6 +8,7 @@ import { SeoFaq } from '../../../components/seo/SeoSection';
 import { Inline } from '../../../components/site/Inline';
 import { dimensionPages, getDimensionPage, type DimensionPage } from '../../../content/dimensions';
 import { postsForDimension } from '../../../content/blog';
+import { podcastsForDimension } from '../../../content/podcasts';
 import { getDimensionMeta } from '../../programme/data/dimensions';
 import '../../../components/site/site.css';
 
@@ -40,6 +41,7 @@ export default async function DimensionPageRoute({ params }: { params: Promise<{
   const related = d.related.map((s) => getDimensionPage(s)).filter((x): x is DimensionPage => Boolean(x));
   const dimVars = { '--dim-deep': deep, '--dim-tint': tint } as React.CSSProperties;
   const posts = postsForDimension(d.slug);
+  const pods = podcastsForDimension(d.slug);
 
   const article = {
     '@context': 'https://schema.org',
@@ -149,6 +151,21 @@ export default async function DimensionPageRoute({ params }: { params: Promise<{
                 </li>
               ))}
             </ul>
+          ) : null}
+          {pods.length > 0 ? (
+            <>
+              <h3>Des podcasts sur ce sujet</h3>
+              <p>
+                Pour prolonger en écoutant : des émissions animées par des thérapeutes et des psychologues, choisies pour cette dimension. Les lecteurs officiels sont sur <Link href={`/podcasts#dim-${d.slug}`}>notre page podcasts</Link>.
+              </p>
+              <ul className="blog-list">
+                {pods.slice(0, 4).map((p) => (
+                  <li key={p.slug}>
+                    <Link href={`/podcasts#${p.slug}`}>{p.name}</Link>, {p.host} ({p.who})
+                  </li>
+                ))}
+              </ul>
+            </>
           ) : null}
         </article>
 

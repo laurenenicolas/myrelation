@@ -146,7 +146,7 @@ export function Landing() {
               <div className="lg:col-span-7 text-center lg:text-left">
                 <h1 className="hero-h1 font-serif text-[26px] sm:text-[60px] lg:text-[80px] leading-[1.15] sm:leading-[1.0] font-bold text-balance reveal" style={{ letterSpacing: '-0.02em', paddingTop: 8, overflowWrap: 'break-word', wordBreak: 'break-word', hyphens: 'auto' }}>
                   Tu veux savoir où en est <em className="text-brand">vraiment</em>{' '}ton couple&nbsp;?</h1>
-                <p className="mt-7 text-lg sm:text-xl text-ink-soft max-w-xl lg:max-w-xl mx-auto lg:mx-0 leading-relaxed reveal" style={{ textAlign: 'justify', textAlignLast: 'left', textWrap: 'pretty' }}>Un test adaptatif de 15 minutes. Tu reçois un rapport complet et personnalisé sur 7 dimensions, ton portrait relationnel parmi 24, et un plan d'action concret pour la suite.</p>
+                <p className="mt-7 text-lg sm:text-xl text-ink-soft max-w-xl lg:max-w-xl mx-auto lg:mx-0 leading-relaxed reveal" style={{ textAlign: 'justify', textAlignLast: 'left', textWrap: 'pretty' }}>Un test de couple en ligne, adaptatif, en 15 minutes. Tu reçois un rapport complet sur 7 dimensions, ton portrait relationnel parmi 24, et un programme concret pour améliorer ton couple au quotidien.</p>
                 <div className="mt-9 flex flex-col sm:flex-row gap-3 justify-center lg:justify-start reveal">
                   <Link href="/test" className="btn-primary">
                     Tester mon couple
@@ -414,7 +414,7 @@ export function Landing() {
               <h2 className="mt-3 font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-balance reveal" style={{ letterSpacing: '-0.03em' }}>
                 Sept dimensions, et de quoi les comprendre.
               </h2>
-              <p className="mt-5 text-lg text-ink-soft leading-relaxed text-pretty reveal">Chaque dimension du test a sa page : les signes que ça coince, ce que dit la recherche, comment on la travaille. Et sur le blog, un sujet à la fois, avec un exercice à faire ce soir.</p>
+              <p className="mt-5 text-lg text-ink-soft leading-relaxed text-pretty reveal">Chaque dimension du test a sa page : les signes que ça coince, ce que dit la recherche, comment on la travaille. Sur le blog, un sujet à la fois, avec un exercice à faire ce soir. Et pour la voiture ou la vaisselle, <Link href="/podcasts" className="text-brand font-medium hover:underline">nos podcasts sur le couple</Link>, classés par dimension.</p>
             </div>
 
             <ul className="mt-12 grid grid-cols-2 md:grid-cols-4 gap-3 reveal" aria-label="Les 7 dimensions du couple">

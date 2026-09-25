@@ -2,9 +2,9 @@ import type { Metadata } from 'next';
 import { ProgrammeClient } from './ProgrammeClient';
 import { ProgrammeSeoContent } from './ProgrammeSeoContent';
 
-const TITLE = 'Programme couple : 7 dimensions, 10 niveaux';
+const TITLE = 'Améliorer son couple : le programme guidé';
 const DESCRIPTION =
-  'Une session guidée de 8 minutes par jour, choisie selon ton profil et tes scores. Fiches, exercices à deux, quiz et niveaux, dimension par dimension.';
+  'Renforcer et améliorer son couple au quotidien : une session guidée de 8 minutes par jour, exercices à deux, 7 dimensions, 10 niveaux. Seul·e ou à deux.';
 
 export const metadata: Metadata = {
   title: TITLE,
