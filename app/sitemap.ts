@@ -78,7 +78,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   // La recherche : le hub + une page par auteur ou étude.
   const recherche: MetadataRoute.Sitemap = [
-    { url: `${base}/recherche`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${base}/recherche`, lastModified: new Date('2026-09-27'), changeFrequency: 'monthly', priority: 0.7 },
     ...authorPages.map((a) => ({
       url: `${base}/recherche/${a.slug}`,
       lastModified: new Date(a.updated),

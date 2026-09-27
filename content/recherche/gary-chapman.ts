@@ -32,7 +32,7 @@ export const garyChapman: AuthorPage = {
     {
       type: 'p',
       text:
-        'C’est là, dans les entretiens de conseil conjugal et les séminaires qu’il anime, qu’il forge son idée. En 1992, il la publie chez Northfield, une maison chrétienne : The 5 Love Languages. Le livre part doucement, 8 500 exemplaires la première année, puis devient un phénomène : plus de vingt millions d’exemplaires revendiqués, une cinquantaine de langues, des années sur la liste des best-sellers du New York Times. En France, il paraît chez Farel en 1997 sous le titre Les langages de l’amour, et s’est vendu à environ 250 000 exemplaires.',
+        'C’est là, dans les entretiens de conseil conjugal et les séminaires qu’il anime, qu’il forge son idée. En 1992, il la publie chez Northfield, une maison chrétienne : The 5 Love Languages. Le livre part doucement, 8 500 exemplaires la première année, puis devient un phénomène : plus de vingt millions d’exemplaires revendiqués, une cinquantaine de langues, des années sur la liste des best-sellers du New York Times. En France, il paraît chez Farel en 1997 sous le titre Les langages de l’amour.',
     },
     {
       type: 'p',
