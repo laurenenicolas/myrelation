@@ -98,6 +98,39 @@
   .dim-lead { font-size: 15.5px; }
 }
 
+/* Section « La recherche » (hub + pages auteur) */
+.rech-pillar { margin-top: 40px; }
+.rech-pillar-title { display: flex; align-items: center; gap: 10px; font-size: 21px; margin-bottom: 14px; }
+.rech-dot { width: 12px; height: 12px; border-radius: 50%; background: var(--dim-deep, #E63E5C); flex-shrink: 0; }
+.rech-grid { list-style: none; padding: 0; display: grid; gap: 12px; grid-template-columns: 1fr; }
+@media (min-width: 640px) { .rech-grid { grid-template-columns: 1fr 1fr; } }
+.rech-role { font-size: 13.5px; line-height: 1.45; color: #5A5A5A; }
+.rech-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+.rech-chip {
+  font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 999px;
+  background: var(--dim-tint, #FFF1F4); color: var(--dim-deep, #E63E5C);
+}
+.rech-chip-solid { background: #fff; border: 1px solid rgba(42,42,42,0.08); }
+.rech-used {
+  margin: 0 0 8px; padding: 18px 20px; background: #fff; border-radius: 16px;
+  border: 1px solid rgba(42,42,42,0.08); border-left: 4px solid var(--dim-deep, #E63E5C);
+}
+.rech-used p { margin: 6px 0 0; font-size: 15.5px; line-height: 1.6; }
+.rech-used-dims { font-size: 14px !important; color: #5A5A5A; }
+.rech-used a { color: var(--dim-deep, #E63E5C); text-decoration: underline; text-underline-offset: 3px; }
+.rech-works { list-style: none; padding: 0; display: grid; gap: 10px; margin-bottom: 16px; }
+.rech-works li {
+  background: #fff; border: 1px solid rgba(42,42,42,0.08); border-radius: 14px;
+  padding: 12px 14px; font-size: 15px; line-height: 1.55;
+}
+.rech-work-title { font-weight: 700; }
+.rech-work-fr { color: #2A2A2A; }
+.rech-work-meta { color: #5A5A5A; font-size: 13.5px; }
+.rech-work-note { display: block; margin-top: 4px; color: #5A5A5A; font-size: 14px; }
+.rech-biblio li { font-size: 14px; line-height: 1.55; color: #5A5A5A; margin-bottom: 8px; }
+.rech-inline { font-size: 15px !important; }
+.rech-inline a { white-space: nowrap; }
+
 /* Blog */
 .prose-mll h3 { font-size: 19px; margin-top: 26px; margin-bottom: 8px; letter-spacing: -0.015em; }
 .blog-list { padding-left: 22px; margin-bottom: 16px; }

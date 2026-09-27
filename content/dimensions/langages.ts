@@ -35,7 +35,7 @@ export const langages: DimensionPage = {
   references: [
     'Chapman, G. (1992). The 5 Love Languages. Northfield. (Les 5 langages de l’amour)',
     'Impett, E. A., Park, H. G. & Muise, A. (2024). Popular psychology through a scientific lens: Evaluating love languages from a relationship science perspective. Current Directions in Psychological Science, 33(2), 87-95.',
-    'Bunt, S. & Hazelwood, Z. J. (2017). Walking the walk, talking the talk: Love languages, self-regulation, and relationship satisfaction. Journal of Social and Personal Relationships, 34(3), 280-298.',
+    'Bunt, S. & Hazelwood, Z. J. (2017). Walking the walk, talking the talk: Love languages, self-regulation, and relationship satisfaction. Personal Relationships, 24(2), 280-290.',
     'Reis, H. T. & Shaver, P. (1988). Intimacy as an interpersonal process. In Handbook of Personal Relationships. Wiley.',
     'Nisbett, R. E. & Wilson, T. D. (1977). Telling more than we can know. Psychological Review, 84(3), 231-259.',
     'Gottman, J. M. & DeClaire, J. (2001). The Relationship Cure. Crown.',

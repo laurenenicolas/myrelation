@@ -14,6 +14,7 @@ export function SiteFooter() {
           <Link href="/blog" className="hover:text-brand">Le blog</Link>
           <Link href="/podcasts" className="hover:text-brand">Les podcasts</Link>
           <Link href="/methode" className="hover:text-brand">La méthode</Link>
+          <Link href="/recherche" className="hover:text-brand">La recherche</Link>
           <Link href="/a-propos" className="hover:text-brand">À propos</Link>
           <Link href="/relation-toxique" className="hover:text-brand">Relation toxique</Link>
           <Link href="/mentions-legales" className="hover:text-brand">Mentions légales</Link>

@@ -2,6 +2,7 @@ import type { MetadataRoute } from 'next';
 import { profiles } from './test/lib/quiz-data';
 import { dimensionPages } from '../content/dimensions';
 import { blogPosts } from '../content/blog';
+import { authorPages } from '../content/recherche';
 
 const base = 'https://www.mylovelab.fr';
 
@@ -75,6 +76,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
   ];
 
+  // La recherche : le hub + une page par auteur ou étude.
+  const recherche: MetadataRoute.Sitemap = [
+    { url: `${base}/recherche`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
+    ...authorPages.map((a) => ({
+      url: `${base}/recherche/${a.slug}`,
+      lastModified: new Date(a.updated),
+      changeFrequency: 'monthly' as const,
+      priority: 0.7,
+    })),
+  ];
+
   // Les 24 portraits relationnels : pages statiques rendues côté serveur.
   const portraits: MetadataRoute.Sitemap = profiles.map((p) => ({
     url: `${base}/test/portrait/${p.id}`,
@@ -83,5 +95,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }));
 
-  return [...statics, ...dimensions, ...blog, ...portraits];
+  return [...statics, ...dimensions, ...blog, ...recherche, ...portraits];
 }

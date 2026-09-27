@@ -69,6 +69,10 @@ export default function MethodePage() {
           <p>
             <strong>MyLoveLab n’est pas une étude scientifique</strong>, et on ne veut pas le faire croire. C’est un outil construit à partir de <strong>ce que la recherche en psychologie du couple a établi de plus solide</strong> depuis cinquante ans, réorganisé pour être utilisable en 15 minutes de test et 8 minutes par jour. Cette page explique d’où vient chaque brique, et <strong>où s’arrêtent nos prétentions</strong>.
           </p>
+          <p>
+            Chaque auteur cité ici a sa page dans la section <Link href="/recherche">La recherche</Link> : son parcours, ses concepts, ce que ses études
+            montrent vraiment, leurs limites, et comment on s’en sert. La <Link href="/recherche#biblio">bibliographie complète</Link> y est aussi.
+          </p>
 
           <h2>Pilier 1 : la communication et les conflits, avec Gottman</h2>
           <p>

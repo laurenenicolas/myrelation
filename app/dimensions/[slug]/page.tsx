@@ -9,6 +9,7 @@ import { Inline } from '../../../components/site/Inline';
 import { dimensionPages, getDimensionPage, type DimensionPage } from '../../../content/dimensions';
 import { postsForDimension } from '../../../content/blog';
 import { podcastsForDimension } from '../../../content/podcasts';
+import { authorsForDimension } from '../../../content/recherche';
 import { getDimensionMeta } from '../../programme/data/dimensions';
 import '../../../components/site/site.css';
 
@@ -42,6 +43,7 @@ export default async function DimensionPageRoute({ params }: { params: Promise<{
   const dimVars = { '--dim-deep': deep, '--dim-tint': tint } as React.CSSProperties;
   const posts = postsForDimension(d.slug);
   const pods = podcastsForDimension(d.slug);
+  const authors = authorsForDimension(d.slug);
 
   const article = {
     '@context': 'https://schema.org',
@@ -102,6 +104,19 @@ export default async function DimensionPageRoute({ params }: { params: Promise<{
           {d.research.map((p, i) => (
             <p key={i}><Inline text={p} /></p>
           ))}
+
+          {authors.length > 0 ? (
+            <p className="rech-inline">
+              <strong>Les auteurs derrière cette dimension :</strong>{' '}
+              {authors.map((a, i) => (
+                <span key={a.slug}>
+                  {i > 0 ? ', ' : ''}
+                  <Link href={`/recherche/${a.slug}`}>{a.name}</Link>
+                </span>
+              ))}
+              . Chaque page explique le parcours, les concepts, les études et leurs limites.
+            </p>
+          ) : null}
 
           <h2>Comment MyLoveLab la mesure</h2>
           {d.measure.map((p, i) => (
