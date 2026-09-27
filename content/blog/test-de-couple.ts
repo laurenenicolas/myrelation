@@ -12,7 +12,7 @@ export const testDeCouple: BlogPost = {
   related: ['couple-anxieux-evitant', 'on-se-dispute-tout-le-temps'],
   keyword: 'test de couple',
   published: '2026-09-12',
-  updated: '2026-09-12',
+  updated: '2026-09-23',
   readingMinutes: 7,
   blocks: [
     { type: 'h2', text: 'À quoi sert un test de couple ?' },

@@ -12,7 +12,7 @@ export const baisseDeDesirCouple: BlogPost = {
   related: ['couple-anxieux-evitant', 'exercices-therapie-de-couple-maison'],
   keyword: 'baisse de désir couple',
   published: '2026-09-13',
-  updated: '2026-09-13',
+  updated: '2026-09-23',
   readingMinutes: 9,
   blocks: [
     { type: 'h2', text: 'Pourquoi le désir baisse-t-il quand tout va bien ?' },

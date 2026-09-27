@@ -100,5 +100,5 @@ export const confiance: DimensionPage = {
     },
   ],
   related: ['attachement', 'conflits'],
-  updated: '2026-09-12',
+  updated: '2026-09-25',
 };

@@ -12,7 +12,7 @@ export const pasLesMemesProjetsDeVie: BlogPost = {
   related: ['on-ne-se-parle-plus-dans-le-couple', 'therapie-de-couple-prix-duree'],
   keyword: 'pas les mêmes projets de vie',
   published: '2026-09-15',
-  updated: '2026-09-15',
+  updated: '2026-09-23',
   readingMinutes: 8,
   blocks: [
     { type: 'h2', text: 'Pourquoi c’est si difficile d’en parler' },

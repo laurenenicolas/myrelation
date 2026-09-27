@@ -12,7 +12,7 @@ export const cinqLangagesPartenaire: BlogPost = {
   related: ['exercices-therapie-de-couple-maison', 'baisse-de-desir-couple'],
   keyword: 'langage de l’amour test',
   published: '2026-09-14',
-  updated: '2026-09-14',
+  updated: '2026-09-23',
   readingMinutes: 8,
   blocks: [
     { type: 'h2', text: 'C’est quoi, les 5 langages de l’amour ?' },

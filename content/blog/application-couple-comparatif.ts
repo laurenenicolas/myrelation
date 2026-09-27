@@ -12,7 +12,7 @@ export const applicationCoupleComparatif: BlogPost = {
   related: ['test-de-couple-a-quoi-ca-sert', 'exercices-therapie-de-couple-maison'],
   keyword: 'application couple',
   published: '2026-09-15',
-  updated: '2026-09-15',
+  updated: '2026-09-23',
   readingMinutes: 8,
   blocks: [
     { type: 'h2', text: 'Comment lire ce comparatif' },

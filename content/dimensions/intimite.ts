@@ -98,5 +98,5 @@ export const intimite: DimensionPage = {
     },
   ],
   related: ['attachement', 'langages-de-l-amour'],
-  updated: '2026-09-12',
+  updated: '2026-09-25',
 };

@@ -12,7 +12,7 @@ export const coupleAnxieuxEvitant: BlogPost = {
   related: ['on-se-dispute-tout-le-temps', 'test-de-couple-a-quoi-ca-sert'],
   keyword: 'couple anxieux évitant',
   published: '2026-09-12',
-  updated: '2026-09-12',
+  updated: '2026-09-23',
   readingMinutes: 8,
   blocks: [
     { type: 'h2', text: 'C’est quoi, un attachement anxieux ou évitant ?' },

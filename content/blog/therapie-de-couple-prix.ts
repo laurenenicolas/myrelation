@@ -12,7 +12,7 @@ export const therapieDeCouplePrix: BlogPost = {
   related: ['exercices-therapie-de-couple-maison', 'on-se-dispute-tout-le-temps'],
   keyword: 'thérapie de couple prix',
   published: '2026-09-14',
-  updated: '2026-09-14',
+  updated: '2026-09-23',
   readingMinutes: 8,
   blocks: [
     { type: 'h2', text: 'Combien coûte une thérapie de couple ?' },

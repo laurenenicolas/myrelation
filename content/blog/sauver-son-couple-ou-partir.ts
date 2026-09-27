@@ -12,7 +12,7 @@ export const sauverOuPartir: BlogPost = {
   related: ['mon-couple-va-mal-que-faire', 'est-ce-que-mon-couple-va-durer'],
   keyword: 'sauver son couple ou partir',
   published: '2026-09-18',
-  updated: '2026-09-18',
+  updated: '2026-09-23',
   readingMinutes: 9,
   blocks: [
     { type: 'h2', text: 'Pourquoi la question est si difficile' },

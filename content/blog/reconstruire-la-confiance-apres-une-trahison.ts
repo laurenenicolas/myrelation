@@ -12,7 +12,7 @@ export const reconstruireLaConfiance: BlogPost = {
   related: ['couple-anxieux-evitant', 'therapie-de-couple-prix-duree'],
   keyword: 'reconstruire la confiance couple',
   published: '2026-09-15',
-  updated: '2026-09-15',
+  updated: '2026-09-23',
   readingMinutes: 9,
   blocks: [
     { type: 'h2', text: 'Trois vérités de départ' },

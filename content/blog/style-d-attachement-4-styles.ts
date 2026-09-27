@@ -12,7 +12,7 @@ export const styleDAttachement4Styles: BlogPost = {
   related: ['couple-anxieux-evitant', 'test-de-couple-a-quoi-ca-sert'],
   keyword: 'style d’attachement',
   published: '2026-09-13',
-  updated: '2026-09-13',
+  updated: '2026-09-23',
   readingMinutes: 8,
   blocks: [
     { type: 'h2', text: 'D’où vient la théorie de l’attachement ?' },

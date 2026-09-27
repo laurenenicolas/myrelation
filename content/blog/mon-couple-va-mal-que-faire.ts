@@ -12,7 +12,7 @@ export const monCoupleVaMal: BlogPost = {
   related: ['est-ce-que-mon-couple-va-durer', 'on-ne-se-parle-plus-dans-le-couple'],
   keyword: 'mon couple va mal que faire',
   published: '2026-09-16',
-  updated: '2026-09-16',
+  updated: '2026-09-23',
   readingMinutes: 9,
   blocks: [
     { type: 'h2', text: '« Mon couple va mal » : mauvaise passe ou vrai décrochage ?' },

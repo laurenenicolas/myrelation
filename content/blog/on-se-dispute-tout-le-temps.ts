@@ -12,7 +12,7 @@ export const onSeDisputeToutLeTemps: BlogPost = {
   related: ['couple-anxieux-evitant', 'test-de-couple-a-quoi-ca-sert'],
   keyword: 'on se dispute tout le temps mais on s’aime',
   published: '2026-09-12',
-  updated: '2026-09-12',
+  updated: '2026-09-23',
   readingMinutes: 8,
   blocks: [
     { type: 'h2', text: 'Se disputer souvent, est-ce grave ?' },

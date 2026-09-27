@@ -12,7 +12,7 @@ export const onNeSeParlePlus: BlogPost = {
   related: ['exercices-therapie-de-couple-maison', 'on-se-dispute-tout-le-temps'],
   keyword: 'on ne se parle plus depuis 1 semaine',
   published: '2026-09-14',
-  updated: '2026-09-14',
+  updated: '2026-09-23',
   readingMinutes: 8,
   blocks: [
     { type: 'h2', text: 'Pourquoi un couple arrête-t-il de se parler ?' },

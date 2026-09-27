@@ -98,5 +98,5 @@ export const projetCommun: DimensionPage = {
     },
   ],
   related: ['communication', 'confiance'],
-  updated: '2026-09-12',
+  updated: '2026-09-25',
 };

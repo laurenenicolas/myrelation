@@ -12,7 +12,7 @@ export const monCoupleVaDurer: BlogPost = {
   related: ['mon-couple-va-mal-que-faire', 'test-de-couple-a-quoi-ca-sert'],
   keyword: 'est-ce que mon couple va durer',
   published: '2026-09-17',
-  updated: '2026-09-17',
+  updated: '2026-09-23',
   readingMinutes: 9,
   blocks: [
     { type: 'h2', text: 'Peut-on vraiment prédire si un couple va durer ?' },

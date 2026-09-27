@@ -99,5 +99,5 @@ export const langages: DimensionPage = {
     },
   ],
   related: ['communication', 'intimite'],
-  updated: '2026-09-12',
+  updated: '2026-09-25',
 };

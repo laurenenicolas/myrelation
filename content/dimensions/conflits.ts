@@ -97,5 +97,5 @@ export const conflits: DimensionPage = {
     },
   ],
   related: ['communication', 'attachement'],
-  updated: '2026-09-12',
+  updated: '2026-09-25',
 };

@@ -12,7 +12,7 @@ export const exercicesTherapieDeCoupleMaison: BlogPost = {
   related: ['on-se-dispute-tout-le-temps', 'test-de-couple-a-quoi-ca-sert'],
   keyword: 'exercices thérapie de couple maison',
   published: '2026-09-13',
-  updated: '2026-09-13',
+  updated: '2026-09-23',
   readingMinutes: 9,
   blocks: [
     { type: 'h2', text: 'Peut-on vraiment faire de la thérapie de couple chez soi ?' },

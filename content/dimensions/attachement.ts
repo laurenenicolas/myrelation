@@ -99,5 +99,5 @@ export const attachement: DimensionPage = {
     },
   ],
   related: ['confiance', 'conflits'],
-  updated: '2026-09-12',
+  updated: '2026-09-25',
 };
