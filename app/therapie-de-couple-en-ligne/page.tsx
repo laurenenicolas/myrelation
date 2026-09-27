@@ -16,7 +16,7 @@ import '../../components/site/site.css';
 
 const TITLE = 'Thérapie de couple en ligne : le guide honnête';
 const DESCRIPTION =
-  'Thérapie de couple en ligne, en visio ou à faire soi-même : ce qui existe, les prix, comment choisir un thérapeute, et ce qu’on peut faire seul·e en attendant.';
+  'Thérapie de couple en ligne, en visio ou à faire soi-même : ce qui existe, les prix, comment choisir, et ce qu’on peut faire seul·e en attendant.';
 
 export const metadata: Metadata = {
   title: TITLE,
