@@ -1,4 +1,6 @@
 import type { Metadata } from 'next';
+import JsonLd from '../../components/JsonLd';
+import { breadcrumbJsonLd } from '../../components/seo/breadcrumb';
 import { ProgrammeClient } from './ProgrammeClient';
 import { ProgrammeSeoContent } from './ProgrammeSeoContent';
 
@@ -22,8 +24,11 @@ export const metadata: Metadata = {
  */
 export default function ProgrammePage() {
   return (
-    <ProgrammeClient>
-      <ProgrammeSeoContent />
-    </ProgrammeClient>
+    <>
+      <ProgrammeClient>
+        <ProgrammeSeoContent />
+      </ProgrammeClient>
+      <JsonLd data={breadcrumbJsonLd([{ name: 'Le programme', path: '/programme' }])} />
+    </>
   );
 }

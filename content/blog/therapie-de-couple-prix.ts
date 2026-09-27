@@ -103,7 +103,7 @@ export const therapieDeCouplePrix: BlogPost = {
     {
       type: 'p',
       text:
-        'Ce qu’on propose, c’est ce que les couples peuvent faire par eux-mêmes, à partir de la recherche : un test pour mesurer, un programme pour installer les gestes, **une session courte par jour**, sans attendre d’avoir les moyens ou le courage de pousser une porte. Pour beaucoup de couples, ça suffit. Pour d’autres, c’est ce qui leur permet d’arriver chez un thérapeute plus tôt, et mieux préparés. Dans le programme, chaque dimension **renvoie explicitement vers un professionnel** quand la situation le demande.',
+        'Ce qu’on propose, c’est ce que les couples peuvent faire par eux-mêmes, à partir de la recherche : un test pour mesurer, un programme pour installer les gestes, **une session courte par jour**, sans attendre d’avoir les moyens ou le courage de pousser une porte. Pour beaucoup de couples, ça suffit. Pour d’autres, c’est ce qui leur permet d’arriver chez un thérapeute plus tôt, et mieux préparés. Dans le programme, chaque dimension **renvoie explicitement vers un professionnel** quand la situation le demande. Pour comparer les options, en visio, en cabinet ou par soi-même, on a écrit [un guide de la thérapie de couple en ligne](/therapie-de-couple-en-ligne).',
     },
     {
       type: 'cta',

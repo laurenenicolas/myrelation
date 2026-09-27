@@ -527,8 +527,9 @@ export function Landing() {
                 <li><a href="#how" className="hover:text-brand">Comment ça marche</a></li>
                 <li><a href="#parcours" className="hover:text-brand">Avant / après</a></li>
                 <li><a href="#science" className="hover:text-brand">La science</a></li>
-                <li><Link href="/test" className="hover:text-brand">Le test de couple</Link></li>
+                <li><Link href="/test" className="hover:text-brand">Le test de couple en ligne</Link></li>
                 <li><Link href="/programme" className="hover:text-brand">Le programme</Link></li>
+                <li><Link href="/therapie-de-couple-en-ligne" className="hover:text-brand">Thérapie de couple en ligne</Link></li>
                 <li><Link href="/dimensions" className="hover:text-brand">Les 7 dimensions</Link></li>
                 <li><Link href="/blog" className="hover:text-brand">Le blog</Link></li>
                 <li><Link href="/podcasts" className="hover:text-brand">Les podcasts</Link></li>

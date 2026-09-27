@@ -74,12 +74,16 @@ export function TestSeoContent() {
           Le test MyLoveLab est un test de compatibilité couple <strong>construit à partir de la recherche</strong> en psychologie de la relation, <strong>pas un calcul de pourcentage</strong> à partir de vos prénoms ou de vos signes astrologiques. En une cinquantaine de questions adaptatives, 15 minutes environ, il mesure votre relation sur <strong>7 dimensions</strong>, identifie <strong>ton style d&apos;attachement</strong> et te donne ton portrait relationnel parmi 24. Il se passe en ligne, <strong>à deux ou seul·e</strong>, à distance si vous ne vivez pas au même endroit, <strong>sans inscription</strong> et de façon anonyme.
         </SeoP>
         <SeoP>
-          À deux, <strong>chacun répond de son côté</strong>, sur son téléphone, à propos de la même relation. Vous comparez ensuite vos deux rapports : c&apos;est souvent là que ça devient intéressant, parce que vous ne voyez <strong>pas les mêmes forces ni les mêmes angles morts</strong>. Seul·e, tu obtiens déjà <strong>un état des lieux complet</strong> de ta relation, vue de ta place.
-        </SeoP>
-        <SeoP>
           Adaptatif veut dire que <strong>les questions changent selon tes réponses</strong> précédentes : si un sujet ressort, le test creuse ; sinon, il passe. C&apos;est ce qui permet de rester autour de 15 minutes tout en couvrant les zones qui comptent vraiment pour ton couple. Tu peux <strong>faire une pause à tout moment</strong> et reprendre là où tu en étais.
         </SeoP>
         <SeoCta href="#top" label="Commencer le test" secondaryHref="/programme" secondaryLabel="Voir le programme" />
+      </div>
+
+      <div className="space-y-5">
+        <SeoH2>Tester son couple en ligne, à deux ou seul·e : comment ça marche</SeoH2>
+        <SeoP>
+          Tout se passe en ligne, sur ton téléphone ou ton ordinateur, sans rien télécharger. À deux, <strong>chacun répond de son côté</strong>, à propos de la même relation, puis vous comparez vos deux rapports : c&apos;est souvent là que ça devient intéressant, parce que vous ne voyez <strong>pas les mêmes forces ni les mêmes angles morts</strong>. Seul·e, tu obtiens déjà <strong>un état des lieux complet</strong> de ta relation, vue de ta place. Et si vous vivez à distance, ça ne change rien : le test <strong>s&apos;adapte aux couples qui ne se voient pas tous les jours</strong>.
+        </SeoP>
       </div>
 
       <div className="space-y-5">

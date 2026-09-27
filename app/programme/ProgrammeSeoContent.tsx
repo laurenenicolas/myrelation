@@ -104,7 +104,7 @@ export function ProgrammeSeoContent() {
       <div className="space-y-5">
         <SeoH2>Améliorer son couple sans thérapie, ou en attendant</SeoH2>
         <SeoP>
-          Beaucoup de gens cherchent <strong>une thérapie de couple en ligne</strong>, un coaching de couple, ou <strong>une thérapie de couple à faire soi-même</strong>, parce que consulter coûte cher, que le cabinet est loin, ou que pousser la porte est déjà une épreuve. Le programme MyLoveLab n&apos;est pas une thérapie. C&apos;est ce qu&apos;on peut faire <strong>avant, ou en attendant</strong> : comprendre ce qui coince, et changer des choses précises, jour après jour.
+          Beaucoup de gens cherchent <Link href="/therapie-de-couple-en-ligne" className="text-[#E63E5C] font-semibold hover:underline">une thérapie de couple en ligne</Link>, un coaching de couple, ou <strong>une thérapie de couple à faire soi-même</strong>, parce que consulter coûte cher, que le cabinet est loin, ou que pousser la porte est déjà une épreuve. Le programme MyLoveLab n&apos;est pas une thérapie. C&apos;est ce qu&apos;on peut faire <strong>avant, ou en attendant</strong> : comprendre ce qui coince, et changer des choses précises, jour après jour.
         </SeoP>
         <SeoP>
           Concrètement, c&apos;est une méthode pour <strong>renforcer son couple au quotidien</strong> : des exercices pour mieux communiquer, des outils pour réparer après une dispute, des rituels pour <strong>se reconnecter en couple</strong> quand la routine a pris le dessus, et les habitudes que la recherche retrouve chez les couples qui durent. Le tout <strong>en ligne, à ton rythme, seul&middot;e ou à deux</strong>, sans rendez-vous à prendre.

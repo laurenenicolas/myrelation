@@ -3,6 +3,7 @@ import Link from 'next/link';
 import JsonLd from '../../components/JsonLd';
 import { SiteHeader } from '../../components/site/SiteHeader';
 import { SiteFooter } from '../../components/site/SiteFooter';
+import { breadcrumbJsonLd } from '../../components/seo/breadcrumb';
 import '../../components/site/site.css';
 
 const TITLE = 'La méthode : Gottman, attachement, Sue Johnson';
@@ -49,6 +50,7 @@ const jsonLd = {
   publisher: { '@type': 'Organization', name: 'MyLoveLab', url: 'https://www.mylovelab.fr' },
   citation: REFERENCES.map((r) => ({ '@type': 'CreativeWork', name: r.text })),
 };
+const breadcrumb = breadcrumbJsonLd([{ name: 'La méthode', path: '/methode' }]);
 
 export default function MethodePage() {
   return (
@@ -137,6 +139,7 @@ export default function MethodePage() {
       </main>
       <SiteFooter />
       <JsonLd data={jsonLd} />
+      <JsonLd data={breadcrumb} />
     </div>
   );
 }

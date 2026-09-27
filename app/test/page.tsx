@@ -1,4 +1,6 @@
 import type { Metadata } from 'next';
+import JsonLd from '../../components/JsonLd';
+import { breadcrumbJsonLd } from '../../components/seo/breadcrumb';
 import { TestClient } from './TestClient';
 import { TestSeoContent } from './TestSeoContent';
 
@@ -25,6 +27,7 @@ export default function TestPage() {
       <TestClient>
         <TestSeoContent />
       </TestClient>
+      <JsonLd data={breadcrumbJsonLd([{ name: 'Le test de couple', path: '/test' }])} />
     </div>
   );
 }

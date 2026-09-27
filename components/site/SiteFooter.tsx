@@ -7,8 +7,9 @@ export function SiteFooter() {
       <div className="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row gap-6 sm:gap-3 items-start sm:items-center justify-between text-sm text-ink-soft">
         <p>© 2026 MyLoveLab. Le test ne remplace pas une thérapie de couple.</p>
         <div className="flex flex-wrap gap-5">
-          <Link href="/test" className="hover:text-brand">Le test de couple</Link>
+          <Link href="/test" className="hover:text-brand">Le test de couple en ligne</Link>
           <Link href="/programme" className="hover:text-brand">Le programme</Link>
+          <Link href="/therapie-de-couple-en-ligne" className="hover:text-brand">Thérapie de couple en ligne</Link>
           <Link href="/dimensions" className="hover:text-brand">Les 7 dimensions</Link>
           <Link href="/blog" className="hover:text-brand">Le blog</Link>
           <Link href="/podcasts" className="hover:text-brand">Les podcasts</Link>
