@@ -26,8 +26,12 @@ const nextConfig = {
       // api) : tout ce qui n'est pas /en/... est servi par app/[locale] avec
       // locale = fr, sans changer l'adresse visible. Voir docs/i18n-plan.md.
       afterFiles: [
+        // /en et /en/... sont servis tels quels (passthrough : la première
+        // règle qui correspond l'emporte).
+        { source: '/en', destination: '/en' },
+        { source: '/en/:path*', destination: '/en/:path*' },
         { source: '/', destination: '/fr' },
-        { source: '/:path((?!en(?:/|$)|api(?:/|$)|_next(?:/|$)|fr(?:/|$)).*)', destination: '/fr/:path' },
+        { source: '/:path((?!en/|api/|_next/|fr/).*)', destination: '/fr/:path' },
       ],
     };
   },
