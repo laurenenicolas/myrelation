@@ -1,5 +1,5 @@
 import type { MetadataRoute } from 'next';
-import { profiles } from './test/lib/quiz-data';
+import { profiles } from './[locale]/test/lib/quiz-data';
 import { dimensionPages } from '../content/dimensions';
 import { blogPosts } from '../content/blog';
 import { authorPages } from '../content/recherche';

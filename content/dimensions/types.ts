@@ -1,4 +1,4 @@
-import type { DimensionKey } from '../../app/programme/lib/types';
+import type { DimensionKey } from '../../app/[locale]/programme/lib/types';
 
 /**
  * Page pilier publique d'une dimension (/dimensions/<slug>).

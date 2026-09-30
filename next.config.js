@@ -14,7 +14,22 @@ const nextConfig = {
       // L'ancienne adresse de la home (fichier statique, migré dans
       // app/page.tsx en septembre 2026) renvoie vers la racine (308).
       { source: '/landing.html', destination: '/', permanent: true },
+      // Le français vit à la racine : /fr/... tapé directement renvoie vers
+      // l'adresse sans préfixe (le préfixe /fr n'existe qu'en interne).
+      { source: '/fr', destination: '/', permanent: true },
+      { source: '/fr/:path*', destination: '/:path*', permanent: true },
     ];
+  },
+  async rewrites() {
+    return {
+      // Après les fichiers statiques et les routes racine (robots, sitemap,
+      // api) : tout ce qui n'est pas /en/... est servi par app/[locale] avec
+      // locale = fr, sans changer l'adresse visible. Voir docs/i18n-plan.md.
+      afterFiles: [
+        { source: '/', destination: '/fr' },
+        { source: '/:path((?!en(?:/|$)|api(?:/|$)|_next(?:/|$)|fr(?:/|$)).*)', destination: '/fr/:path' },
+      ],
+    };
   },
   images: {
     formats: ['image/avif', 'image/webp'],
