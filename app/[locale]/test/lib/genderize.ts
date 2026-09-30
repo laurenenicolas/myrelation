@@ -1,3 +1,5 @@
+import type { Locale } from '../../../../lib/i18n';
+
 /**
  * v9.2 : formulation neutre par défaut.
  * On garde Q3 (genre) et Q4 (config couple) pour la data et usages futurs,
@@ -7,7 +9,7 @@
  * Cette fonction est conservée comme no-op pour ne pas avoir à modifier tous
  * les composants qui l'appellent ; elle renvoie le texte tel quel.
  */
-export function genderize(text: string | undefined, _gender?: unknown): string {
+export function genderize(text: string | undefined, _gender?: unknown, _locale?: Locale): string {
   return text ?? '';
 }
 

@@ -1,0 +1,2332 @@
+{
+  "meta": {
+    "version": "v9.0",
+    "name": "MyLoveLab Quiz",
+    "changelog_from_v7": [
+      "Ajout question genre/identité inclusive dès le bloc contexte (Q3)",
+      "Ajout question orientation et configuration du couple (Q4)",
+      "Nouveau bloc 'signaux d'alerte' pour détecter cas extrêmes (infidélité, jalousie toxique, possessivité, contrôle)",
+      "Mises en situation passées en multi-select avec plus d'options",
+      "Sliders avec valeur par défaut nulle pour forcer un choix conscient (correction bug validation directe)",
+      "Suppression complète du paywall et de tout déblocage : tout est gratuit et visible",
+      "Résultat = top 3 des portraits en pourcentage (mélange, pas un seul profil)",
+      "Chaque portrait cliquable vers page dédiée détaillée"
+    ],
+    "total_questions_base": 48,
+    "total_questions_max_adaptive": 57,
+    "estimated_duration_minutes": 15,
+    "language": "fr",
+    "country": "FR",
+    "audience": "B2C francophone, tout public adulte, toute identité de genre, toute orientation, tout type de configuration de couple",
+    "self_report_only": true,
+    "partner_required": false,
+    "monetization": "NONE_FOR_NOW. Pas de paywall, pas de déblocage. Tout le contenu est accessible gratuitement. La monétisation sera ajoutée plus tard.",
+    "inclusivity_note": "Le quiz s'adresse à toute personne, quel que soit son genre, son orientation sexuelle, ou la configuration de son couple. Aucune formulation ne présuppose le genre de l'utilisateur ni celui du partenaire. Les formulations utilisent 'ton partenaire' de façon neutre.",
+    "dimensions_scored": [
+      "communication",
+      "affection_appreciation",
+      "conflits_reparation",
+      "intimite",
+      "confiance_attachement",
+      "engagement_projet",
+      "soutien_coregulation"
+    ],
+    "additional_scored": [
+      "attachment_anxiety",
+      "attachment_avoidance",
+      "attachment_style",
+      "relational_pattern_top3",
+      "profile_24_top3",
+      "red_flags_index"
+    ],
+    "scientific_sources": [
+      "Gottman J.M. & Silver N. 1999, Seven Principles for Making Marriage Work",
+      "Gottman J.M. 1999, Sound Relationship House Theory",
+      "Joel et al. 2020 PNAS, ML predictors of relationship quality",
+      "Brennan, Clark & Shaver 1998, ECR-R attachment scale",
+      "Johnson S.M. 2008, Hold Me Tight EFT",
+      "Sternberg R.J. 1986, Triangular Theory of Love",
+      "Chapman G. 1992, Five Love Languages",
+      "Falconier et al. 2015, Dyadic Coping meta-analysis",
+      "Perel E. 2006, Mating in Captivity",
+      "Rusbult C.E. 1980, Investment Model",
+      "Hendrick S.S. 1988, Relationship Assessment Scale",
+      "Porges S.W. 2011, Polyvagal Theory",
+      "Coan J.A. 2008, EFT and co-regulation",
+      "Aron A. 1986, Self-Expansion Model",
+      "Johnson M.P. 2008, Intimate Terrorism vs Situational Couple Violence (dépistage signaux de contrôle coercitif)",
+      "Stark E. 2007, Coercive Control"
+    ],
+    "changelog_from_v8": [
+      "Intro fusionnée avec la 1ere question : le choix homme/femme/etc se fait sur l'ecran d'intro facon MyIQ, pas d'ecran intermediaire",
+      "Q8 (slider satisfaction) remplacee par une question a choix de reponses qualitatives (un slider pour 'comment tu te sens' n'avait pas de sens)",
+      "Q1 date_picker remplace par 2 date_picker de naissance (utilisateur + partenaire) avec selecteur deroulant, l'age est calcule automatiquement",
+      "Q6 evenements marquants passe en multi_select avec questions de precision personnalisees selon ce qui est coche",
+      "Question infidelite/trahison (ex-Q44) deplacee tot dans le quiz (bloc contexte) pour conditionner la suite",
+      "Plus de reponses sur Q21 (gestion escalade) et Q25 (intimite physique), reponses moins negativement biaisees",
+      "Q19 (cycle dispute) : preciser si c'est l'utilisateur ou le partenaire qui se ferme/insiste",
+      "Q31 (dependance emotionnelle) : ajout d'une etape prealable pour savoir si la personne EST dependante avant de demander si c'est difficile",
+      "Q36 reformulee (etait floue)",
+      "single_select sur Q9 explicite ('celui que tu fais le plus souvent')",
+      "Correction des references de compatibilite cassees (bug 404) cote profils"
+    ],
+    "changelog_v9_2": [
+      "Réintégration de la date de début du couple (Q0), perdue lors du passage aux dates de naissance. Critique pour pondérer l'interprétation des résultats par la durée de relation.",
+      "Ajout de relationship_duration_weighting : 4 phases (lune de miel, consolidation, établissement, longue durée) qui modulent l'interprétation des scores sans changer les scores bruts.",
+      "Multi-select : afficher 'X maximum' au lieu de 'n sur X' pour ne pas laisser croire qu'il faut cocher plusieurs réponses.",
+      "Accord de genre simplifié : utiliser 'ton partenaire' (neutre) partout plutôt que des accords masculin/féminin."
+    ]
+  },
+  "design_system": {
+    "base_bg": "#FFF8F0",
+    "accent_primary": "#E63E5C",
+    "accent_secondary": "#D4356B",
+    "text_primary": "#2A2A2A",
+    "text_secondary": "#5A5A5A",
+    "border_subtle": "#E8E2DA",
+    "warning_soft": "#C9A86A",
+    "block_colors": {
+      "context": "#9CA3AF",
+      "anchor": "#E63E5C",
+      "communication": "#5B7C99",
+      "affection_appreciation": "#E68D6B",
+      "conflits_reparation": "#B85C5C",
+      "intimite": "#A86B8C",
+      "confiance_attachement": "#6B8E7F",
+      "engagement_projet": "#C9A86A",
+      "soutien_coregulation": "#7F77DD",
+      "red_flags": "#8C6A6A",
+      "synthesis": "#E63E5C"
+    },
+    "fonts": {
+      "headings": "Instrument Serif",
+      "body": "Inter"
+    },
+    "animation": {
+      "transition_question_ms": 300,
+      "easing": "cubic-bezier(0.4, 0, 0.2, 1)"
+    }
+  },
+  "slider_behavior_fix": {
+    "issue_v7": "Le slider avait une valeur par défaut (ex 5) déjà positionnée, donc l'utilisateur ne pouvait pas valider 5 sans bouger le curseur d'abord. Bug de validation.",
+    "fix_v8": "Le slider démarre en état 'non touché' (pas de valeur sélectionnée, poignée au centre mais grisée). Le bouton continuer est désactivé tant que l'utilisateur n'a pas interagi. Dès qu'il touche le slider OU clique sur une valeur, la sélection est enregistrée même si c'est la valeur centrale.",
+    "implementation": "Champ 'default' remplacé par 'initial_visual_position' (purement visuel, ne compte pas comme réponse). Ajout flag 'requires_interaction: true'. La réponse n'est valide que si 'touched: true'. Permettre aussi le tap direct sur une graduation pour sélectionner sans drag.",
+    "applies_to": "Toutes les questions de type slider"
+  },
+  "psychological_progression": {
+    "block_1_context": "Ancrage, identité, configuration du couple. Inclusif et sans jugement.",
+    "block_2_anchor": "Ressenti global, ancrage émotionnel initial",
+    "block_3_communication": "Quotidien, signaux légers",
+    "block_4_affection": "Ce qui circule de positif, introspection bienveillante",
+    "block_5_conflits": "Première vulnérabilité, cavaliers de Gottman",
+    "block_6_intimite": "Approfondissement sensible",
+    "block_7_attachement": "Patterns profonds, ECR-R",
+    "block_8_engagement": "Projection long terme",
+    "block_9_soutien": "Co-régulation et soutien mutuel",
+    "block_10_red_flags": "Signaux d'alerte. Bloc délicat, formulé sans dramatiser, pour détecter les dynamiques hors norme (contrôle, jalousie excessive, infidélité non réparée). Placé tard pour que la confiance soit établie.",
+    "block_11_synthesis": "Synthèse identitaire, base du top 3 des portraits"
+  },
+  "blocks": [
+    {
+      "id": "block_context",
+      "block_index": 1,
+      "label": "Getting to know you",
+      "color_ref": "context",
+      "transition_text": "A few details to personalize your analysis. Everything is confidential and only for you.",
+      "questions_count": 9,
+      "questions": [
+        {
+          "id": "Q0",
+          "type": "date_picker",
+          "label": "When did your relationship begin?",
+          "subtitle": "Select the day, month and year. If you're not sure of the exact day, enter an approximate date. We can refine it later.",
+          "picker_style": "dropdown_day_month_year",
+          "required": true,
+          "store_as": "couple_start_date",
+          "computed": "relationship_duration (calculée automatiquement) + couple_anniversary (jour précis, pour rappels symboliques)",
+          "scoring": "none",
+          "note": "CRITIQUE pour l'interprétation des résultats. La durée de la relation contextualise toutes les réponses : 5 semaines vs 5 ans change radicalement la lecture. Voir relationship_duration_weighting. Le jour précis est récupéré pour générer plus tard des rappels symboliques (anniversaire du couple)."
+        },
+        {
+          "id": "Q1A",
+          "type": "text_input",
+          "label": "What's your name?",
+          "subtitle": "Your first name, to personalize your analysis and your program.",
+          "placeholder": "Your first name",
+          "required": true,
+          "store_as": "user_first_name",
+          "scoring": "none"
+        },
+        {
+          "id": "Q1",
+          "type": "date_picker",
+          "label": "What's your date of birth?",
+          "subtitle": "Select the day, month and year from the dropdown menus.",
+          "picker_style": "dropdown_day_month_year",
+          "required": true,
+          "store_as": "user_birthdate",
+          "computed": "user_age (calculé automatiquement à partir de la date)",
+          "scoring": "none"
+        },
+        {
+          "id": "Q1C",
+          "type": "text_input",
+          "label": "And your partner's first name?",
+          "subtitle": "So we can personalize the content and speak about them directly.",
+          "placeholder": "Their first name",
+          "required": true,
+          "store_as": "partner_first_name",
+          "scoring": "none"
+        },
+        {
+          "id": "Q1B",
+          "type": "date_picker",
+          "label": "And their date of birth?",
+          "subtitle": "An approximate date is fine if you're not sure.",
+          "picker_style": "dropdown_day_month_year",
+          "required": true,
+          "store_as": "partner_birthdate",
+          "computed": "partner_age (calculé automatiquement)",
+          "scoring": "none"
+        },
+        {
+          "id": "Q2",
+          "type": "choice",
+          "label": "What's your current situation?",
+          "options": [
+            {
+              "key": "dating_no_cohab",
+              "label": "We're dating, not living together"
+            },
+            {
+              "key": "cohab_no_kids",
+              "label": "We live together, no kids"
+            },
+            {
+              "key": "married_no_kids",
+              "label": "Married or in a civil partnership, no kids"
+            },
+            {
+              "key": "cohab_with_kids",
+              "label": "We live together, with kids"
+            },
+            {
+              "key": "married_with_kids",
+              "label": "Married or in a civil partnership, with kids"
+            },
+            {
+              "key": "long_distance",
+              "label": "Long-distance couple"
+            }
+          ],
+          "required": true,
+          "store_as": "relationship_status",
+          "scoring": "none"
+        },
+        {
+          "id": "Q3",
+          "type": "choice",
+          "label": "How do you identify?",
+          "subtitle": "We start with this. No answer is judged, it just helps us tailor your analysis.",
+          "options": [
+            {
+              "key": "woman",
+              "label": "Woman"
+            },
+            {
+              "key": "man",
+              "label": "Man"
+            },
+            {
+              "key": "non_binary",
+              "label": "Non-binary person"
+            },
+            {
+              "key": "other",
+              "label": "Other / I'd rather not say"
+            }
+          ],
+          "required": true,
+          "store_as": "user_gender_identity",
+          "scoring": "none",
+          "inclusivity_note": "Sert uniquement à adapter les accords de langue dans le rapport. Ne change pas le scoring.",
+          "display_on_intro_screen": true
+        },
+        {
+          "id": "Q4",
+          "type": "choice",
+          "label": "And what kind of couple are you?",
+          "subtitle": "All kinds of relationships are welcome.",
+          "options": [
+            {
+              "key": "different_gender",
+              "label": "A couple of different genders"
+            },
+            {
+              "key": "same_gender",
+              "label": "A couple of the same gender"
+            },
+            {
+              "key": "non_binary_couple",
+              "label": "A couple that includes a non-binary person"
+            },
+            {
+              "key": "prefer_not_say",
+              "label": "I'd rather not say"
+            }
+          ],
+          "required": true,
+          "store_as": "couple_configuration",
+          "scoring": "none",
+          "inclusivity_note": "Sert à adapter le langage et certaines nuances du rapport. Ne change pas le scoring de fond.",
+          "display_on_intro_screen": true
+        },
+        {
+          "id": "Q6",
+          "type": "multi_select",
+          "label": "Have you been through one or more major events in the past 12 months?",
+          "subtitle": "Check everything that applies.",
+          "options": [
+            {
+              "key": "none",
+              "label": "Nothing in particular"
+            },
+            {
+              "key": "new_baby",
+              "label": "The birth of a child"
+            },
+            {
+              "key": "loss_health",
+              "label": "A death or serious illness of someone close"
+            },
+            {
+              "key": "move_change",
+              "label": "A move or a major life change"
+            },
+            {
+              "key": "work_change",
+              "label": "A major career change"
+            },
+            {
+              "key": "trust_crisis",
+              "label": "A crisis of trust or infidelity"
+            },
+            {
+              "key": "financial",
+              "label": "Financial difficulty"
+            },
+            {
+              "key": "other",
+              "label": "Another major event"
+            }
+          ],
+          "required": true,
+          "store_as": "life_event_12m",
+          "scoring": "none",
+          "branching_logic": {
+            "trust_crisis": "ADD_QUESTION:Q6_BIS_trust_crisis_depth",
+            "new_baby": "ADD_QUESTION:Q6_BIS_new_baby AND INCREASE_WEIGHT:soutien_coregulation:1.2",
+            "loss_health": "ADD_QUESTION:Q6_BIS_loss AND INCREASE_WEIGHT:soutien_coregulation:1.2",
+            "financial": "ADD_QUESTION:Q6_BIS_financial",
+            "work_change": "ADD_QUESTION:Q6_BIS_work"
+          },
+          "max_select": 4,
+          "note": "Pour chaque événement coché, une question de précision personnalisée peut être insérée (voir adaptive_branches). Logique extensible : ce principe de questions conditionnelles selon les réponses cochées est précieux pour récolter de la data et personnaliser le programme post-quiz."
+        },
+        {
+          "id": "Q7",
+          "type": "choice",
+          "label": "Why are you taking this test today?",
+          "subtitle": "Be honest. Your answers are only for you.",
+          "options": [
+            {
+              "key": "curiosity",
+              "label": "Out of curiosity, we're doing well"
+            },
+            {
+              "key": "tune_up",
+              "label": "To maintain and prevent"
+            },
+            {
+              "key": "improve",
+              "label": "To improve what's not working"
+            },
+            {
+              "key": "doubt",
+              "label": "Because I have doubts about our relationship"
+            },
+            {
+              "key": "crisis",
+              "label": "Because we're going through a real crisis"
+            }
+          ],
+          "required": true,
+          "store_as": "test_motivation",
+          "scoring": "none"
+        },
+        {
+          "id": "Q7B",
+          "type": "choice",
+          "label": "Has there been a serious breach of trust in your relationship?",
+          "subtitle": "Infidelity, a serious lie. This stays between you and you. It helps us tailor the right questions next.",
+          "options": [
+            {
+              "key": "never",
+              "label": "No, never",
+              "flag_weight": 0
+            },
+            {
+              "key": "past_healed",
+              "label": "Yes, in the past, but it's healed now",
+              "flag_weight": 1
+            },
+            {
+              "key": "past_unhealed",
+              "label": "Yes, and the wound is still present",
+              "flag_weight": 3
+            },
+            {
+              "key": "recent",
+              "label": "Yes, recently, it's still very painful",
+              "flag_weight": 4
+            },
+            {
+              "key": "ongoing",
+              "label": "It's a situation that keeps happening",
+              "flag_weight": 5
+            }
+          ],
+          "scoring": "red_flags_index",
+          "scoring_secondary": {
+            "confiance_attachement": -1.5
+          },
+          "store_as": "betrayal_status",
+          "branching_logic": {
+            "past_unhealed": "FLAG:adapt_conflict_and_trust_questions",
+            "recent": "FLAG:adapt_conflict_and_trust_questions",
+            "ongoing": "FLAG:adapt_conflict_and_trust_questions"
+          },
+          "note": "Déplacée tôt dans le quiz : si trahison signalée, on adapte la formulation et l'ordre des questions de confiance/conflit qui suivent, et on conditionne le ton du rapport.",
+          "source": "Gottman trust and betrayal, atonement-attunement-attachment"
+        }
+      ]
+    },
+    {
+      "id": "block_anchor_initial",
+      "block_index": 2,
+      "label": "One question to start",
+      "color_ref": "anchor",
+      "transition_text": "Be honest. It's just for you.",
+      "questions_count": 1,
+      "questions": [
+        {
+          "id": "Q8",
+          "type": "choice",
+          "label": "Today, when you think about your relationship, what best describes how you feel?",
+          "options": [
+            {
+              "key": "very_bad",
+              "label": "I feel bad, it's heavy to carry",
+              "score": 1
+            },
+            {
+              "key": "struggling",
+              "label": "We're going through a really hard time",
+              "score": 3
+            },
+            {
+              "key": "mixed",
+              "label": "There's good and not-so-good, it's mixed",
+              "score": 5
+            },
+            {
+              "key": "good",
+              "label": "Overall I feel good",
+              "score": 7
+            },
+            {
+              "key": "very_good",
+              "label": "I feel truly happy and at peace",
+              "score": 9
+            }
+          ],
+          "scoring": "satisfaction_globale",
+          "store_as": "global_satisfaction_score",
+          "note": "Remplace l'ancien slider 0-10 : un chiffre seul ne correspondait pas à la question, des réponses qualitatives sont plus parlantes et cohérentes.",
+          "source": "Hendrick 1988 RAS, version qualitative"
+        }
+      ]
+    },
+    {
+      "id": "block_communication",
+      "block_index": 3,
+      "label": "Communication and listening",
+      "color_ref": "communication",
+      "transition_text": "5 questions about how you talk and listen to each other.",
+      "dimension": "communication",
+      "questions_count": 5,
+      "questions": [
+        {
+          "id": "Q9",
+          "type": "choice",
+          "label": "When something bothers you about your partner, how do you bring it up?",
+          "options": [
+            {
+              "key": "avoid",
+              "label": "I keep it to myself and wait for it to pass",
+              "score": 2
+            },
+            {
+              "key": "explode",
+              "label": "I tell them when it overflows, sometimes loudly",
+              "score": 1
+            },
+            {
+              "key": "tense",
+              "label": "I try to talk about it, but it often ends in an argument",
+              "score": 4
+            },
+            {
+              "key": "calm",
+              "label": "I take the time to put what I feel into words, calmly",
+              "score": 7
+            },
+            {
+              "key": "ritual",
+              "label": "We have a set time each week to talk about these things",
+              "score": 9
+            }
+          ],
+          "scoring_dimension": "communication",
+          "source": "Gottman soft startup vs harsh startup. Niveau 4 du programme Communication.",
+          "subtitle": "Choose the reaction you have most often, even if several sound like you.",
+          "single_select_hint": true
+        },
+        {
+          "id": "Q10",
+          "type": "multi_select_scenario",
+          "intro": "One evening, your partner is tense. You ask how they're doing. The answer is curt: \"leave me alone\".",
+          "label": "Which of these sounds like you in this situation?",
+          "subtitle": "Check everything that happens to you, even occasionally.",
+          "max_select": 3,
+          "options": [
+            {
+              "key": "withdraw",
+              "label": "I get hurt and pull away too",
+              "score": 2
+            },
+            {
+              "key": "match",
+              "label": "I answer in the same tone",
+              "score": 1
+            },
+            {
+              "key": "push",
+              "label": "I push to talk, and it ends in an argument",
+              "score": 3
+            },
+            {
+              "key": "guilt",
+              "label": "I feel guilty and wonder what I did",
+              "score": 3
+            },
+            {
+              "key": "space_return",
+              "label": "I give them space, but I come back later",
+              "score": 7
+            },
+            {
+              "key": "validate",
+              "label": "I say 'I can see you're tense, I'm here whenever you want'",
+              "score": 9
+            },
+            {
+              "key": "ask_need",
+              "label": "I ask what they need right now",
+              "score": 8
+            }
+          ],
+          "scoring_dimension": "communication",
+          "scoring_method": "negativity_weighted_average",
+          "source": "Gottman bids for connection, EFT validation"
+        },
+        {
+          "id": "Q11",
+          "type": "choice",
+          "label": "Over the past month, how often did you have a real, deep conversation?",
+          "subtitle": "Beyond logistics. Real, mutual listening.",
+          "options": [
+            {
+              "key": "never",
+              "label": "Never",
+              "score": 1
+            },
+            {
+              "key": "once",
+              "label": "Once",
+              "score": 3
+            },
+            {
+              "key": "few",
+              "label": "Two or three times",
+              "score": 5
+            },
+            {
+              "key": "weekly",
+              "label": "At least once a week",
+              "score": 7
+            },
+            {
+              "key": "frequent",
+              "label": "Several times a week",
+              "score": 9
+            }
+          ],
+          "scoring_dimension": "communication",
+          "source": "Gottman Love Maps niveau 1"
+        },
+        {
+          "id": "Q12",
+          "type": "multi_select_scenario",
+          "intro": "Your partner tells you about a problem they're going through right now.",
+          "label": "What are your reflexes? Check everything that sounds like you.",
+          "max_select": 3,
+          "options": [
+            {
+              "key": "solution",
+              "label": "Give them a solution right away",
+              "score": 3
+            },
+            {
+              "key": "share",
+              "label": "Share a similar experience of mine",
+              "score": 4
+            },
+            {
+              "key": "minimize",
+              "label": "Tell them it's not that bad",
+              "score": 2
+            },
+            {
+              "key": "distract",
+              "label": "Try to change the subject to distract them",
+              "score": 2
+            },
+            {
+              "key": "listen_then_solve",
+              "label": "Listen for a bit, then suggest a solution",
+              "score": 6
+            },
+            {
+              "key": "full_listen",
+              "label": "Listen fully, and ask how they feel",
+              "score": 9
+            },
+            {
+              "key": "physical_comfort",
+              "label": "Comfort them physically, just by being there",
+              "score": 8
+            }
+          ],
+          "scoring_dimension": "communication",
+          "scoring_secondary": {
+            "soutien_coregulation": 0.5
+          },
+          "scoring_method": "negativity_weighted_average",
+          "source": "Écoute active vs résolution prématurée. Niveau 5 du programme."
+        },
+        {
+          "id": "Q13",
+          "type": "multi_select",
+          "label": "In your arguments, what comes up regularly for you?",
+          "subtitle": "Be honest. Select everything that applies.",
+          "options": [
+            {
+              "key": "criticism",
+              "label": "I criticize their whole person, not just their behavior",
+              "cavalier": "critique"
+            },
+            {
+              "key": "contempt",
+              "label": "I roll my eyes, I get sarcastic or contemptuous",
+              "cavalier": "mepris"
+            },
+            {
+              "key": "defensive",
+              "label": "I defend myself, I hit back",
+              "cavalier": "defensive"
+            },
+            {
+              "key": "withdraw",
+              "label": "I shut down, I leave, I go silent",
+              "cavalier": "repli"
+            },
+            {
+              "key": "soft_assertive",
+              "label": "I assert myself calmly without attacking",
+              "cavalier": "none"
+            },
+            {
+              "key": "none_recognized",
+              "label": "None of these behaviors",
+              "cavalier": "none"
+            }
+          ],
+          "scoring_dimension": "communication",
+          "scoring_logic": "Chaque cavalier sélectionné pénalise: critique=-2, mepris=-3, defensive=-1.5, repli=-1.5. Si soft_assertive ou none_recognized seul: base 7",
+          "store_as": "personal_cavaliers",
+          "source": "Gottman 1994, Four Horsemen. Niveau 1 du programme Communication."
+        }
+      ]
+    },
+    {
+      "id": "block_affection_appreciation",
+      "block_index": 4,
+      "label": "Love languages",
+      "color_ref": "affection_appreciation",
+      "transition_text": "5 questions about the positive things flowing between you.",
+      "dimension": "affection_appreciation",
+      "questions_count": 5,
+      "questions": [
+        {
+          "id": "Q14",
+          "type": "choice",
+          "label": "In a typical week, how many times do you openly express something you appreciate about your partner?",
+          "subtitle": "A compliment, a thank-you, a sweet note, a sign of admiration.",
+          "options": [
+            {
+              "key": "almost_never",
+              "label": "Almost never",
+              "score": 1
+            },
+            {
+              "key": "rarely",
+              "label": "1 or 2 times a week",
+              "score": 3
+            },
+            {
+              "key": "sometimes",
+              "label": "3 to 5 times a week",
+              "score": 5
+            },
+            {
+              "key": "often",
+              "label": "Every day, at least once",
+              "score": 7
+            },
+            {
+              "key": "constantly",
+              "label": "Several times a day",
+              "score": 9
+            }
+          ],
+          "scoring_dimension": "affection_appreciation",
+          "source": "Joel 2020 PNAS, Appreciation top predictor. Gottman ratio 5:1."
+        },
+        {
+          "id": "Q15",
+          "type": "multi_select_scenario",
+          "intro": "Your partner has just finished their day and you're catching up.",
+          "label": "What best describes your usual interactions? Check everything that applies.",
+          "max_select": 2,
+          "options": [
+            {
+              "key": "phone",
+              "label": "I'm on my phone, I say 'hi' without looking up",
+              "score": 1
+            },
+            {
+              "key": "minimal",
+              "label": "I say 'hi' and keep doing what I was doing",
+              "score": 3
+            },
+            {
+              "key": "brief",
+              "label": "I stop briefly to say hello",
+              "score": 5
+            },
+            {
+              "key": "engaged",
+              "label": "I kiss them and ask how their day went",
+              "score": 7
+            },
+            {
+              "key": "full",
+              "label": "I drop what I'm doing and welcome them fully",
+              "score": 9
+            }
+          ],
+          "scoring_dimension": "affection_appreciation",
+          "scoring_method": "negativity_weighted_average",
+          "source": "Gottman Turn Toward vs Turn Away. Sound Relationship House niveau 3."
+        },
+        {
+          "id": "Q16",
+          "type": "choice",
+          "label": "Over the past month, how often did you really laugh together?",
+          "options": [
+            {
+              "key": "never",
+              "label": "Never",
+              "score": 1
+            },
+            {
+              "key": "rare",
+              "label": "Once or twice",
+              "score": 3
+            },
+            {
+              "key": "weekly",
+              "label": "Every week",
+              "score": 5
+            },
+            {
+              "key": "often",
+              "label": "Several times a week",
+              "score": 7
+            },
+            {
+              "key": "daily",
+              "label": "Almost every day",
+              "score": 9
+            }
+          ],
+          "scoring_dimension": "affection_appreciation",
+          "source": "Gottman ratio 5:1, friendship system"
+        },
+        {
+          "id": "Q17",
+          "type": "rank_priorities",
+          "label": "Rank these expressions of affection in order of importance to YOU",
+          "subtitle": "From most important to least important. Tap in order, or drag to rearrange.",
+          "mobile_alternative": "tap_to_order",
+          "items": [
+            {
+              "key": "words_affirmation",
+              "label": "Words that lift me up (compliments, I love you, thank you)"
+            },
+            {
+              "key": "quality_time",
+              "label": "Quality time together, without distractions"
+            },
+            {
+              "key": "physical_touch",
+              "label": "Non-sexual physical touch (hugs, holding hands)"
+            },
+            {
+              "key": "acts_service",
+              "label": "Concrete acts that take a load off me"
+            },
+            {
+              "key": "gifts",
+              "label": "Thoughtful gestures and small symbolic gifts"
+            }
+          ],
+          "scoring": "none",
+          "store_as": "love_language_priorities",
+          "source": "Chapman 1992, Five Love Languages"
+        },
+        {
+          "id": "Q18",
+          "type": "slider",
+          "label": "Do you feel seen and appreciated by your partner for who you really are?",
+          "min": 0,
+          "min_label": "Not at all",
+          "max": 10,
+          "max_label": "Completely",
+          "initial_visual_position": 5,
+          "requires_interaction": true,
+          "scoring_dimension": "affection_appreciation",
+          "scoring_secondary": {
+            "confiance_attachement": 0.4
+          },
+          "store_as": "feels_seen_appreciated",
+          "source": "Gottman Fondness and Admiration System"
+        }
+      ]
+    },
+    {
+      "id": "block_conflits_reparation",
+      "block_index": 5,
+      "label": "Conflict management",
+      "color_ref": "conflits_reparation",
+      "transition_text": "5 questions about how you handle disagreements.",
+      "dimension": "conflits_reparation",
+      "questions_count": 5,
+      "questions": [
+        {
+          "id": "Q19",
+          "type": "choice",
+          "label": "When an argument heats up, what most often happens in your relationship?",
+          "options": [
+            {
+              "key": "i_pursue_partner_withdraws",
+              "label": "I push to talk, my partner shuts down and pulls away",
+              "score": 3,
+              "cycle": "pursue_withdraw"
+            },
+            {
+              "key": "partner_pursues_i_withdraw",
+              "label": "My partner pushes, and I'm the one who shuts down and pulls away",
+              "score": 3,
+              "cycle": "pursue_withdraw"
+            },
+            {
+              "key": "mutual_attack",
+              "label": "We attack each other, and it escalates fast",
+              "score": 2,
+              "cycle": "attack_attack"
+            },
+            {
+              "key": "freeze",
+              "label": "We both withdraw, and silence sets in",
+              "score": 3,
+              "cycle": "freeze"
+            },
+            {
+              "key": "messy_but_works",
+              "label": "It's tense, but we end up talking about it",
+              "score": 6,
+              "cycle": "mixed"
+            },
+            {
+              "key": "clean_resolve",
+              "label": "We keep talking and look for a solution together",
+              "score": 9,
+              "cycle": "healthy"
+            }
+          ],
+          "scoring_dimension": "conflits_reparation",
+          "store_as": "dispute_cycle_type",
+          "source": "Sue Johnson 2008, Three Demon Dialogues. Niveau 3 du programme."
+        },
+        {
+          "id": "Q20",
+          "type": "multi_select_scenario",
+          "intro": "In the 24 hours after an argument, what happens for you two?",
+          "label": "Check everything that applies.",
+          "max_select": 3,
+          "options": [
+            {
+              "key": "ignore",
+              "label": "We act like nothing happened",
+              "score": 2
+            },
+            {
+              "key": "lingering",
+              "label": "Tension lingers, and it creates distance",
+              "score": 3
+            },
+            {
+              "key": "cold_war",
+              "label": "Prolonged silence, sometimes for days",
+              "score": 1
+            },
+            {
+              "key": "one_apologizes",
+              "label": "One of us apologizes, the other accepts without really talking about it",
+              "score": 5
+            },
+            {
+              "key": "both_reach_out",
+              "label": "We come back to each other and talk it over calmly",
+              "score": 8
+            },
+            {
+              "key": "structured_repair",
+              "label": "We truly apologize to each other and pinpoint the trigger",
+              "score": 9
+            },
+            {
+              "key": "humor_repair",
+              "label": "We defuse things with humor or a tender gesture",
+              "score": 7
+            }
+          ],
+          "scoring_dimension": "conflits_reparation",
+          "scoring_method": "negativity_weighted_average",
+          "source": "Gottman repair attempts. Niveau 7 du programme."
+        },
+        {
+          "id": "Q21",
+          "type": "choice",
+          "label": "When you're in the middle of an argument and feel it's getting too intense, what do you do?",
+          "subtitle": "Your most frequent reflex.",
+          "options": [
+            {
+              "key": "continue_explode",
+              "label": "I keep going until I explode",
+              "score": 1
+            },
+            {
+              "key": "shut_down",
+              "label": "I shut down completely, I can't speak anymore",
+              "score": 2
+            },
+            {
+              "key": "leave_silent",
+              "label": "I walk out abruptly without a word",
+              "score": 2
+            },
+            {
+              "key": "need_reassurance",
+              "label": "I need to be reassured right away, I can't let go",
+              "score": 4
+            },
+            {
+              "key": "request_pause",
+              "label": "I ask for a break without saying how long",
+              "score": 5
+            },
+            {
+              "key": "breathe_refocus",
+              "label": "I hold it in, breathe, and try to stay calm",
+              "score": 7
+            },
+            {
+              "key": "name_emotion",
+              "label": "I say what I feel to bring the tension down",
+              "score": 8
+            },
+            {
+              "key": "structured_break",
+              "label": "I say 'I need 20-30 minutes, I'll come find you after'",
+              "score": 9
+            }
+          ],
+          "scoring_dimension": "conflits_reparation",
+          "scoring_secondary": {
+            "communication": 0.5
+          },
+          "source": "Gottman flooding et pause régulatrice. Niveau 6 du programme."
+        },
+        {
+          "id": "Q22",
+          "type": "multi_select",
+          "label": "What topics do you argue about regularly?",
+          "subtitle": "Check everything that applies.",
+          "options": [
+            {
+              "key": "household",
+              "label": "Organizing daily life, chores"
+            },
+            {
+              "key": "money",
+              "label": "Money, spending, financial plans"
+            },
+            {
+              "key": "family",
+              "label": "Extended family, in-laws"
+            },
+            {
+              "key": "kids",
+              "label": "Kids, parenting"
+            },
+            {
+              "key": "time",
+              "label": "Time for the relationship"
+            },
+            {
+              "key": "intimacy",
+              "label": "Sex, intimacy"
+            },
+            {
+              "key": "friends",
+              "label": "Friends, social life"
+            },
+            {
+              "key": "work",
+              "label": "The place of work in life"
+            },
+            {
+              "key": "values",
+              "label": "Different values or priorities"
+            },
+            {
+              "key": "jealousy",
+              "label": "Jealousy, trust"
+            },
+            {
+              "key": "no_recurring",
+              "label": "We don't have a recurring topic"
+            }
+          ],
+          "scoring_logic": "Plus de 5 sujets = -1.5 conflits_reparation. 1-2 sujets = +1. 'no_recurring' seul = +2 engagement_projet. Si 'jealousy' coché = flag léger vers bloc red_flags",
+          "scoring_dimension": "conflits_reparation",
+          "store_as": "perpetual_conflict_topics",
+          "branching_logic": {
+            "jealousy": "SOFT_FLAG:red_flags_jealousy"
+          },
+          "source": "Gottman conflits perpétuels. Niveau 10 du programme.",
+          "followup_note": "Selon les sujets cochés, on peut poser une question de précision (ex : si 'money' coché, demander si c'est sur les dépenses ou la vision financière). Très utile pour la data et la personnalisation du programme. À implémenter de façon extensible même si toutes les sous-questions ne sont pas écrites maintenant."
+        },
+        {
+          "id": "Q23",
+          "type": "slider",
+          "label": "Overall, after an argument, how reconnected do you feel to your partner?",
+          "min": 0,
+          "min_label": "Very distant",
+          "max": 10,
+          "max_label": "Very reconnected",
+          "initial_visual_position": 5,
+          "requires_interaction": true,
+          "scoring_dimension": "conflits_reparation",
+          "store_as": "post_dispute_reconnection",
+          "source": "Gottman Masters vs Disasters"
+        }
+      ]
+    },
+    {
+      "id": "block_intimite",
+      "block_index": 6,
+      "label": "Intimacy and desire",
+      "color_ref": "intimite",
+      "transition_text": "5 questions about your closeness, emotional and physical.",
+      "dimension": "intimite",
+      "questions_count": 5,
+      "questions": [
+        {
+          "id": "Q24",
+          "type": "slider",
+          "label": "Do you feel free to express your most vulnerable emotions to your partner?",
+          "subtitle": "Sadness, fear, doubts, shame.",
+          "min": 0,
+          "min_label": "Not at all",
+          "max": 10,
+          "max_label": "Completely",
+          "initial_visual_position": 5,
+          "requires_interaction": true,
+          "scoring_dimension": "intimite",
+          "scoring_secondary": {
+            "confiance_attachement": 0.5
+          },
+          "source": "Sue Johnson EFT, intimité émotionnelle. Sternberg intimacy."
+        },
+        {
+          "id": "Q25",
+          "type": "choice",
+          "label": "How would you describe the quality of your physical intimacy right now?",
+          "options": [
+            {
+              "key": "absent",
+              "label": "Almost nonexistent for a long time",
+              "score": 1
+            },
+            {
+              "key": "absent_recent",
+              "label": "On pause for a while, but it wasn't always that way",
+              "score": 3
+            },
+            {
+              "key": "rare_unsatisfying",
+              "label": "Rare and rather unsatisfying",
+              "score": 3
+            },
+            {
+              "key": "rare_but_good",
+              "label": "Rare but good when it happens",
+              "score": 5
+            },
+            {
+              "key": "regular_routine",
+              "label": "Regular but a bit routine",
+              "score": 5
+            },
+            {
+              "key": "fulfilling",
+              "label": "Regular and fulfilling",
+              "score": 7
+            },
+            {
+              "key": "deep_connecting",
+              "label": "Regular, fulfilling and deeply connecting",
+              "score": 9
+            },
+            {
+              "key": "not_a_priority",
+              "label": "It's not a central focus for us, and that works for us",
+              "score": 6
+            }
+          ],
+          "scoring_dimension": "intimite",
+          "store_as": "physical_intimacy_quality",
+          "branching_logic": {
+            "absent": "ADD_QUESTION:Q28_BIS_intimacy_depth",
+            "absent_recent": "ADD_QUESTION:Q28_BIS_intimacy_depth",
+            "rare_unsatisfying": "ADD_QUESTION:Q28_BIS_intimacy_depth"
+          },
+          "source": "Perel 2006, Mating in Captivity"
+        },
+        {
+          "id": "Q26",
+          "type": "choice",
+          "label": "How often do you have moments of non-sexual tenderness?",
+          "subtitle": "Hugs, caresses, tender kisses, looks.",
+          "options": [
+            {
+              "key": "almost_never",
+              "label": "Almost never",
+              "score": 1
+            },
+            {
+              "key": "rare",
+              "label": "A few times a month",
+              "score": 3
+            },
+            {
+              "key": "weekly",
+              "label": "Several times a week",
+              "score": 5
+            },
+            {
+              "key": "daily",
+              "label": "Every day, at least once",
+              "score": 7
+            },
+            {
+              "key": "multiple_daily",
+              "label": "Several times a day",
+              "score": 9
+            }
+          ],
+          "scoring_dimension": "intimite",
+          "source": "Gottman, affection physique non sexuelle"
+        },
+        {
+          "id": "Q27",
+          "type": "multi_select_scenario",
+          "intro": "You've had a hard day and you need comfort.",
+          "label": "What happens most often? Check everything that applies.",
+          "max_select": 2,
+          "options": [
+            {
+              "key": "no_one",
+              "label": "I don't talk about it, I handle it alone",
+              "score": 2
+            },
+            {
+              "key": "he_misses",
+              "label": "I try to talk about it, but my partner doesn't understand what I need",
+              "score": 3
+            },
+            {
+              "key": "ok_response",
+              "label": "They listen to me, but without much warmth",
+              "score": 5
+            },
+            {
+              "key": "warm_response",
+              "label": "They comfort me with a hug, words, their presence",
+              "score": 8
+            },
+            {
+              "key": "perfect_attune",
+              "label": "They sense what I need and offer it without my asking",
+              "score": 9
+            }
+          ],
+          "scoring_dimension": "intimite",
+          "scoring_secondary": {
+            "soutien_coregulation": 0.7
+          },
+          "scoring_method": "negativity_weighted_average",
+          "source": "EFT secure base, attunement"
+        },
+        {
+          "id": "Q28",
+          "type": "slider",
+          "label": "How desired do you feel by your partner right now?",
+          "min": 0,
+          "min_label": "Not at all",
+          "max": 10,
+          "max_label": "Very desired",
+          "initial_visual_position": 5,
+          "requires_interaction": true,
+          "scoring_dimension": "intimite",
+          "store_as": "feels_desired_score",
+          "source": "Perel, désir. Sternberg passion."
+        }
+      ]
+    },
+    {
+      "id": "block_attachement",
+      "block_index": 7,
+      "label": "Attachment and security",
+      "color_ref": "confiance_attachement",
+      "transition_text": "6 deeper questions about the security you feel in your relationship.",
+      "dimension": "confiance_attachement",
+      "questions_count": 6,
+      "block_logic": "ECR-R simplifié, calcule deux axes (anxiety, avoidance) qui donnent le style d'attachement",
+      "questions": [
+        {
+          "id": "Q29",
+          "type": "slider",
+          "label": "How much do you trust your partner to be there when you need them?",
+          "min": 0,
+          "min_label": "Not at all",
+          "max": 10,
+          "max_label": "Completely",
+          "initial_visual_position": 5,
+          "requires_interaction": true,
+          "scoring_dimension": "confiance_attachement",
+          "ecr_axis": "anxiety_inverse",
+          "ecr_weight": 1.0,
+          "source": "ECR-R Brennan, Clark & Shaver 1998"
+        },
+        {
+          "id": "Q30",
+          "type": "slider",
+          "label": "Do you ever worry that they might leave you or stop loving you?",
+          "min": 0,
+          "min_label": "Never",
+          "max": 10,
+          "max_label": "Very often",
+          "initial_visual_position": 5,
+          "requires_interaction": true,
+          "scoring_dimension": "confiance_attachement",
+          "scoring_inverse": true,
+          "ecr_axis": "anxiety",
+          "ecr_weight": 1.0,
+          "source": "ECR-R, anxiété d'attachement"
+        },
+        {
+          "id": "Q31",
+          "type": "slider",
+          "label": "Do you rely on your partner for your emotional balance?",
+          "subtitle": "Leaning on them in your hard moments.",
+          "min": 0,
+          "min_label": "Not at all, I handle things alone",
+          "max": 10,
+          "max_label": "Yes, a lot",
+          "initial_visual_position": 5,
+          "requires_interaction": true,
+          "scoring_dimension": "confiance_attachement",
+          "scoring_inverse": false,
+          "ecr_axis": "avoidance_compound",
+          "ecr_weight": 1.0,
+          "source": "ECR-R, évitement d'attachement",
+          "note": "Reformulée : on mesure d'abord SI la personne s'appuie sur le partenaire. La difficulté à le faire est captée par la branche Q31_BIS conditionnelle.",
+          "branching_logic": {
+            "value_>=6": "ADD_QUESTION:Q31_BIS_dependency_comfort"
+          }
+        },
+        {
+          "id": "Q32",
+          "type": "choice",
+          "label": "When your partner pulls away emotionally, what do you feel?",
+          "options": [
+            {
+              "key": "panic",
+              "label": "Real anxiety, I need to pull them closer right away",
+              "score": 2,
+              "attachment": "anxious"
+            },
+            {
+              "key": "anxious",
+              "label": "Worry, I try to understand quickly",
+              "score": 4,
+              "attachment": "anxious_mild"
+            },
+            {
+              "key": "neutral_curious",
+              "label": "Kind curiosity, I give them space",
+              "score": 8,
+              "attachment": "secure"
+            },
+            {
+              "key": "relief",
+              "label": "A bit of relief, I enjoy the space",
+              "score": 5,
+              "attachment": "avoidant_mild"
+            },
+            {
+              "key": "indifferent",
+              "label": "Nothing in particular, I move on",
+              "score": 3,
+              "attachment": "avoidant"
+            }
+          ],
+          "scoring_dimension": "confiance_attachement",
+          "ecr_axis": "compound",
+          "store_as": "distance_reaction",
+          "branching_logic": {
+            "panic": "ADD_QUESTION:Q32_BIS_anxiety_confirm",
+            "anxious": "ADD_QUESTION:Q32_BIS_anxiety_confirm"
+          },
+          "source": "EFT et théorie de l'attachement"
+        },
+        {
+          "id": "Q33",
+          "type": "choice",
+          "label": "When your partner tries to get closer emotionally (talking about their feelings, asking to see you more), what do you feel?",
+          "options": [
+            {
+              "key": "happy_welcome",
+              "label": "I'm delighted and I welcome it fully",
+              "score": 9,
+              "attachment": "secure"
+            },
+            {
+              "key": "happy_some_caution",
+              "label": "I'm happy, but a bit cautious",
+              "score": 7,
+              "attachment": "mild_anxious"
+            },
+            {
+              "key": "neutral",
+              "label": "Pretty neutral, it doesn't shake me",
+              "score": 5,
+              "attachment": "mild_avoidant"
+            },
+            {
+              "key": "uncomfortable",
+              "label": "I feel a little crowded or smothered",
+              "score": 3,
+              "attachment": "avoidant"
+            },
+            {
+              "key": "very_uncomfortable",
+              "label": "Very uncomfortable, I need to step back",
+              "score": 2,
+              "attachment": "avoidant_strong"
+            }
+          ],
+          "scoring_dimension": "confiance_attachement",
+          "ecr_axis": "avoidance",
+          "ecr_weight": 1.2,
+          "store_as": "closeness_reaction",
+          "branching_logic": {
+            "uncomfortable": "ADD_QUESTION:Q33_BIS_avoidance_confirm",
+            "very_uncomfortable": "ADD_QUESTION:Q33_BIS_avoidance_confirm"
+          },
+          "source": "ECR-R, évitement face au rapprochement"
+        },
+        {
+          "id": "Q34",
+          "type": "slider",
+          "label": "Do you feel emotionally safe in your relationship?",
+          "subtitle": "The feeling of being accepted as you are, without risk of being judged or abandoned.",
+          "min": 0,
+          "min_label": "Not at all",
+          "max": 10,
+          "max_label": "Completely",
+          "initial_visual_position": 5,
+          "requires_interaction": true,
+          "scoring_dimension": "confiance_attachement",
+          "scoring_weight": 1.5,
+          "store_as": "emotional_safety_score",
+          "source": "Sue Johnson EFT, secure attachment in couple"
+        }
+      ]
+    },
+    {
+      "id": "block_engagement_projet",
+      "block_index": 8,
+      "label": "Shared project",
+      "color_ref": "engagement_projet",
+      "transition_text": "4 questions about your long-term vision.",
+      "dimension": "engagement_projet",
+      "questions_count": 4,
+      "questions": [
+        {
+          "id": "Q35",
+          "type": "slider",
+          "label": "How clear and aligned is your vision of your future together?",
+          "subtitle": "Plans, values, where you want to be in 5 to 10 years.",
+          "min": 0,
+          "min_label": "Not aligned at all",
+          "max": 10,
+          "max_label": "Perfectly aligned",
+          "initial_visual_position": 5,
+          "requires_interaction": true,
+          "scoring_dimension": "engagement_projet",
+          "store_as": "shared_vision_clarity",
+          "source": "Stanley & Markman 1992, commitment"
+        },
+        {
+          "id": "Q36",
+          "type": "choice",
+          "label": "Over the past month, have you talked together about your plans or your future as a couple?",
+          "options": [
+            {
+              "key": "never",
+              "label": "Never",
+              "score": 1
+            },
+            {
+              "key": "once",
+              "label": "Once",
+              "score": 3
+            },
+            {
+              "key": "few",
+              "label": "A few times",
+              "score": 5
+            },
+            {
+              "key": "weekly",
+              "label": "At least once a week",
+              "score": 7
+            },
+            {
+              "key": "very_often",
+              "label": "We talk about it regularly, it's alive between us",
+              "score": 9
+            }
+          ],
+          "scoring_dimension": "engagement_projet",
+          "source": "Aron 1986, self-expansion model",
+          "subtitle": "Trips, home, kids, shared goals, shared dreams."
+        },
+        {
+          "id": "Q37",
+          "type": "multi_select_scenario",
+          "intro": "Imagine your partner gets an opportunity that would change your lives a lot (a move, many more hours).",
+          "label": "How would you make the decision? Check everything that fits how you'd do it.",
+          "max_select": 2,
+          "options": [
+            {
+              "key": "he_decides",
+              "label": "They'd mostly decide, and I'd adapt",
+              "score": 3
+            },
+            {
+              "key": "i_decide",
+              "label": "I'd give my opinion and they'd have to follow me",
+              "score": 3
+            },
+            {
+              "key": "separately",
+              "label": "We'd talk about it, but each would decide for themselves",
+              "score": 4
+            },
+            {
+              "key": "together_practical",
+              "label": "We'd decide together, weighing the pros and cons",
+              "score": 7
+            },
+            {
+              "key": "together_values",
+              "label": "We'd talk it through fully, taking in our values and shared dreams",
+              "score": 9
+            }
+          ],
+          "scoring_dimension": "engagement_projet",
+          "scoring_method": "negativity_weighted_average",
+          "source": "Rusbult investment model"
+        },
+        {
+          "id": "Q38",
+          "type": "slider",
+          "label": "How much do you feel you're a real team facing life's challenges?",
+          "min": 0,
+          "min_label": "Not at all",
+          "max": 10,
+          "max_label": "Completely",
+          "initial_visual_position": 5,
+          "requires_interaction": true,
+          "scoring_dimension": "engagement_projet",
+          "scoring_secondary": {
+            "soutien_coregulation": 0.5
+          },
+          "source": "Gottman Sound Relationship House niveau 7, shared meaning"
+        }
+      ]
+    },
+    {
+      "id": "block_soutien_coregulation",
+      "block_index": 9,
+      "label": "Trust and support",
+      "color_ref": "soutien_coregulation",
+      "transition_text": "4 questions about how you carry each other.",
+      "dimension": "soutien_coregulation",
+      "questions_count": 4,
+      "questions": [
+        {
+          "id": "Q39",
+          "type": "multi_select_scenario",
+          "intro": "You come away shaken from a difficult situation (at work, a health problem, a family conflict).",
+          "label": "How does your partner usually react? Check everything that applies.",
+          "max_select": 2,
+          "options": [
+            {
+              "key": "unavailable",
+              "label": "They're busy or on their phone, barely listening to me",
+              "score": 1
+            },
+            {
+              "key": "solution_jump",
+              "label": "They give me advice or solutions right away",
+              "score": 3
+            },
+            {
+              "key": "listens_distantly",
+              "label": "They listen, but without really feeling it with me",
+              "score": 5
+            },
+            {
+              "key": "real_presence",
+              "label": "They're truly present, they listen, they console me",
+              "score": 8
+            },
+            {
+              "key": "deep_attune",
+              "label": "They sense what I need and offer it, sometimes without words",
+              "score": 9
+            }
+          ],
+          "scoring_dimension": "soutien_coregulation",
+          "scoring_method": "negativity_weighted_average",
+          "source": "Coan 2008, EFT co-regulation"
+        },
+        {
+          "id": "Q40",
+          "type": "slider",
+          "label": "When YOU are struggling, how naturally do you turn to your partner?",
+          "subtitle": "As opposed to handling it alone.",
+          "min": 0,
+          "min_label": "I handle it alone by default",
+          "max": 10,
+          "max_label": "They're my first go-to person",
+          "initial_visual_position": 5,
+          "requires_interaction": true,
+          "scoring_dimension": "soutien_coregulation",
+          "scoring_secondary": {
+            "confiance_attachement": 0.4
+          },
+          "source": "Bowlby 1969, secure base. Falconier 2015 dyadic coping."
+        },
+        {
+          "id": "Q41",
+          "type": "choice",
+          "label": "When your relationship goes through a hard time, what usually happens?",
+          "options": [
+            {
+              "key": "isolate",
+              "label": "We isolate, each in our own corner",
+              "score": 1
+            },
+            {
+              "key": "tension_only",
+              "label": "It creates tension, and we drift apart",
+              "score": 2
+            },
+            {
+              "key": "individual_coping",
+              "label": "Each handles it their own way, without sticking together",
+              "score": 4
+            },
+            {
+              "key": "support_with_friction",
+              "label": "We try to support each other, but it creates friction",
+              "score": 6
+            },
+            {
+              "key": "team_mode",
+              "label": "We truly stick together, and we come out closer",
+              "score": 9
+            }
+          ],
+          "scoring_dimension": "soutien_coregulation",
+          "store_as": "couple_response_to_crisis",
+          "source": "Falconier 2015, dyadic coping styles"
+        },
+        {
+          "id": "Q42",
+          "type": "slider",
+          "label": "How much do you feel your partner is your refuge in the world?",
+          "subtitle": "Someone who reassures you, calms you, makes you feel safe.",
+          "min": 0,
+          "min_label": "Not at all",
+          "max": 10,
+          "max_label": "Completely",
+          "initial_visual_position": 5,
+          "requires_interaction": true,
+          "scoring_dimension": "soutien_coregulation",
+          "scoring_weight": 1.3,
+          "store_as": "safe_haven_score",
+          "source": "Sue Johnson EFT, safe haven et secure base"
+        }
+      ]
+    },
+    {
+      "id": "block_red_flags",
+      "block_index": 10,
+      "label": "A few more sensitive questions",
+      "color_ref": "red_flags",
+      "transition_text": "These questions are sensitive but important for an honest analysis. No one judges your answers, they're only for you.",
+      "dimension": "red_flags_index",
+      "questions_count": 3,
+      "block_purpose": "Détecter les dynamiques hors norme : contrôle coercitif, jalousie excessive, possessivité, infidélité non réparée, peur. NE PAS dramatiser. Ce bloc nourrit un 'red_flags_index' séparé qui module le rapport et peut déclencher l'affichage de ressources de soutien. Il ne pénalise pas brutalement les 7 dimensions mais informe une lecture lucide.",
+      "safety_note": "Si red_flags_index dépasse un seuil critique, afficher dans le rapport un encart bienveillant orientant vers des ressources (3919 violences conjugales en France, professionnels). Voir guide d'implémentation section sécurité.",
+      "questions": [
+        {
+          "id": "Q43",
+          "type": "multi_select",
+          "label": "Do any of these situations happen in your relationship?",
+          "subtitle": "Check everything that applies. Honestly, this is for you.",
+          "options": [
+            {
+              "key": "checks_phone",
+              "label": "One of us checks the other's phone or messages",
+              "flag_weight": 2
+            },
+            {
+              "key": "controls_outings",
+              "label": "One of us controls where the other goes, who they see",
+              "flag_weight": 3
+            },
+            {
+              "key": "isolation",
+              "label": "I see my friends or family less because of the relationship",
+              "flag_weight": 3
+            },
+            {
+              "key": "jealousy_scenes",
+              "label": "Jealousy causes regular scenes",
+              "flag_weight": 2
+            },
+            {
+              "key": "walking_eggshells",
+              "label": "I sometimes walk on eggshells to avoid a reaction",
+              "flag_weight": 3
+            },
+            {
+              "key": "none",
+              "label": "None of these situations",
+              "flag_weight": 0
+            }
+          ],
+          "scoring": "red_flags_index",
+          "store_as": "control_jealousy_flags",
+          "source": "Stark 2007, Coercive Control. Johnson 2008, dépistage contrôle coercitif."
+        },
+        {
+          "id": "Q45",
+          "type": "choice",
+          "label": "When you disagree, do you sometimes feel unsafe (fear, intimidation)?",
+          "subtitle": "Emotional or physical.",
+          "options": [
+            {
+              "key": "never",
+              "label": "Never",
+              "flag_weight": 0
+            },
+            {
+              "key": "rarely_emotional",
+              "label": "Rarely, some emotional insecurity",
+              "flag_weight": 2
+            },
+            {
+              "key": "sometimes",
+              "label": "Sometimes, I feel intimidated",
+              "flag_weight": 3
+            },
+            {
+              "key": "often",
+              "label": "Often, it worries me",
+              "flag_weight": 4
+            },
+            {
+              "key": "fear",
+              "label": "Yes, I sometimes feel afraid",
+              "flag_weight": 5
+            }
+          ],
+          "scoring": "red_flags_index",
+          "store_as": "safety_in_conflict",
+          "safety_critical": true,
+          "source": "Johnson 2008, intimate terrorism screening"
+        },
+        {
+          "id": "Q46",
+          "type": "slider",
+          "label": "Overall, do you feel respected in your relationship?",
+          "min": 0,
+          "min_label": "Not at all",
+          "max": 10,
+          "max_label": "Totally",
+          "initial_visual_position": 5,
+          "requires_interaction": true,
+          "scoring": "red_flags_index_inverse",
+          "scoring_secondary": {
+            "confiance_attachement": 0.5
+          },
+          "store_as": "feels_respected",
+          "source": "Indicateur global de respect, base de toute relation saine"
+        }
+      ]
+    },
+    {
+      "id": "block_synthesis",
+      "block_index": 11,
+      "label": "To finish",
+      "color_ref": "synthesis",
+      "transition_text": "Last question. Be honest with yourself.",
+      "questions_count": 1,
+      "questions": [
+        {
+          "id": "Q47",
+          "type": "multi_select",
+          "label": "What best characterizes your relationship today?",
+          "subtitle": "Choose up to 3 statements that truly speak to you.",
+          "max_select": 3,
+          "options": [
+            {
+              "key": "complicit",
+              "label": "We're partners in crime, we laugh together, we have fun",
+              "pattern": "adventurer"
+            },
+            {
+              "key": "stable_secure",
+              "label": "We've built something solid, we feel secure",
+              "pattern": "builder"
+            },
+            {
+              "key": "respect_independent",
+              "label": "We deeply respect each other, and each has their own space",
+              "pattern": "independent"
+            },
+            {
+              "key": "fused_inseparable",
+              "label": "We're inseparable, we share almost everything",
+              "pattern": "fusional"
+            },
+            {
+              "key": "i_take_care",
+              "label": "I'm often the one who takes care of the other",
+              "pattern": "giver"
+            },
+            {
+              "key": "protective",
+              "label": "We protect each other, we look out for one another",
+              "pattern": "protector"
+            },
+            {
+              "key": "passionate_intense",
+              "label": "It's intense, sometimes strong, we live our emotions at 100%",
+              "pattern": "adventurer"
+            },
+            {
+              "key": "stuck_routine",
+              "label": "We're a bit stuck in routine, it lacks spark",
+              "pattern": "none"
+            },
+            {
+              "key": "drifting",
+              "label": "We've been drifting apart for a while",
+              "pattern": "none"
+            }
+          ],
+          "scoring": "pattern_relational",
+          "store_as": "couple_self_description",
+          "scoring_logic": "1ère sélection poids 1.0, 2ème poids 0.7, 3ème poids 0.4. stuck_routine et drifting ne contribuent pas au pattern mais alertent le système.",
+          "source": "Synthèse identitaire, base du top 3 des portraits"
+        }
+      ]
+    }
+  ],
+  "adaptive_branches": {
+    "Q6_BIS_trust_crisis_depth": {
+      "trigger": "Q6 == trust_crisis",
+      "insert_after": "Q6",
+      "type": "choice",
+      "label": "Has this crisis of trust been resolved today?",
+      "options": [
+        {
+          "key": "open_wound",
+          "label": "No, it's still very painful",
+          "weight": "conflits_reparation:-2,confiance_attachement:-3"
+        },
+        {
+          "key": "ongoing_repair",
+          "label": "We're in the middle of repairing it",
+          "weight": "conflits_reparation:0,confiance_attachement:-1"
+        },
+        {
+          "key": "mostly_healed",
+          "label": "Mostly yes, with some lingering traces",
+          "weight": "conflits_reparation:1,confiance_attachement:0"
+        },
+        {
+          "key": "fully_healed",
+          "label": "Yes, completely",
+          "weight": "conflits_reparation:2,confiance_attachement:1"
+        }
+      ],
+      "store_as": "trust_crisis_status"
+    },
+    "Q28_BIS_intimacy_depth": {
+      "trigger": "Q25 == absent OR Q25 == rare_unsatisfying",
+      "insert_after": "Q28",
+      "type": "choice",
+      "label": "Have you already tried to talk about it together?",
+      "options": [
+        {
+          "key": "never_spoken",
+          "label": "Not really",
+          "score": 1
+        },
+        {
+          "key": "tried_failed",
+          "label": "We tried, but it fizzled out",
+          "score": 3
+        },
+        {
+          "key": "spoken_no_change",
+          "label": "Yes, but nothing has changed",
+          "score": 4
+        },
+        {
+          "key": "spoken_progress",
+          "label": "Yes, and we're making progress little by little",
+          "score": 7
+        }
+      ],
+      "scoring_dimension": "intimite",
+      "scoring_secondary": {
+        "communication": 0.5
+      }
+    },
+    "Q32_BIS_anxiety_confirm": {
+      "trigger": "Q32 == panic OR Q32 == anxious",
+      "insert_after": "Q32",
+      "type": "slider",
+      "label": "When you feel this distance, how strong is your urgent need to pull them closer?",
+      "min": 0,
+      "min_label": "No urgent need",
+      "max": 10,
+      "max_label": "Urgent and intense need",
+      "initial_visual_position": 5,
+      "requires_interaction": true,
+      "ecr_axis": "anxiety",
+      "ecr_weight": 0.8
+    },
+    "Q33_BIS_avoidance_confirm": {
+      "trigger": "Q33 == uncomfortable OR Q33 == very_uncomfortable",
+      "insert_after": "Q33",
+      "type": "choice",
+      "label": "When you need space, what most often happens?",
+      "options": [
+        {
+          "key": "communicate",
+          "label": "I tell my partner clearly",
+          "score": 7,
+          "attachment": "secure"
+        },
+        {
+          "key": "shut_down",
+          "label": "I shut down silently, without explaining",
+          "score": 3,
+          "attachment": "avoidant"
+        },
+        {
+          "key": "leave_physically",
+          "label": "I physically move away without saying why",
+          "score": 2,
+          "attachment": "avoidant_strong"
+        },
+        {
+          "key": "fake_busy",
+          "label": "I pretend to be busy",
+          "score": 3,
+          "attachment": "avoidant"
+        }
+      ],
+      "ecr_axis": "avoidance",
+      "ecr_weight": 0.8
+    },
+    "Q6_BIS_new_baby": {
+      "trigger": "Q6 contains new_baby",
+      "insert_after": "Q6",
+      "type": "choice",
+      "label": "Since your child arrived, how is your relationship doing?",
+      "options": [
+        {
+          "key": "closer",
+          "label": "We've grown closer",
+          "weight": "soutien_coregulation:1"
+        },
+        {
+          "key": "stable",
+          "label": "No big change",
+          "weight": ""
+        },
+        {
+          "key": "distant",
+          "label": "We've drifted apart a little",
+          "weight": "intimite:-1,soutien_coregulation:-0.5"
+        },
+        {
+          "key": "struggling",
+          "label": "It's a real ordeal for us",
+          "weight": "intimite:-1.5,soutien_coregulation:-1"
+        }
+      ],
+      "store_as": "baby_impact"
+    },
+    "Q6_BIS_loss": {
+      "trigger": "Q6 contains loss_health",
+      "insert_after": "Q6",
+      "type": "choice",
+      "label": "Through this hardship, were you able to support each other?",
+      "options": [
+        {
+          "key": "strong_support",
+          "label": "Yes, we really supported each other",
+          "weight": "soutien_coregulation:1.5"
+        },
+        {
+          "key": "some_support",
+          "label": "Partly",
+          "weight": ""
+        },
+        {
+          "key": "each_alone",
+          "label": "Each of us coped alone",
+          "weight": "soutien_coregulation:-1"
+        },
+        {
+          "key": "created_distance",
+          "label": "It created distance between us",
+          "weight": "soutien_coregulation:-1.5"
+        }
+      ],
+      "store_as": "loss_coping"
+    },
+    "Q6_BIS_financial": {
+      "trigger": "Q6 contains financial",
+      "insert_after": "Q6",
+      "type": "choice",
+      "label": "Are the financial difficulties creating tension in your relationship?",
+      "options": [
+        {
+          "key": "no_tension",
+          "label": "No, we handle it as a team",
+          "weight": "engagement_projet:0.5"
+        },
+        {
+          "key": "some_tension",
+          "label": "A little tension",
+          "weight": "conflits_reparation:-0.5"
+        },
+        {
+          "key": "frequent",
+          "label": "Yes, it's a source of frequent arguments",
+          "weight": "conflits_reparation:-1.5"
+        }
+      ],
+      "store_as": "financial_tension"
+    },
+    "Q6_BIS_work": {
+      "trigger": "Q6 contains work_change",
+      "insert_after": "Q6",
+      "type": "choice",
+      "label": "Has this career change affected your time together?",
+      "options": [
+        {
+          "key": "more_time",
+          "label": "We have more time together",
+          "weight": "affection_appreciation:0.5"
+        },
+        {
+          "key": "no_change",
+          "label": "Not really any change",
+          "weight": ""
+        },
+        {
+          "key": "less_time",
+          "label": "We have less time together",
+          "weight": "affection_appreciation:-0.5,intimite:-0.5"
+        }
+      ],
+      "store_as": "work_impact"
+    },
+    "Q31_BIS_dependency_comfort": {
+      "trigger": "Q31 value >= 6 (la personne s'appuie sur son partenaire)",
+      "insert_after": "Q31",
+      "type": "slider",
+      "label": "And is it hard for you to lean on them like this?",
+      "subtitle": "To show that you need them.",
+      "min": 0,
+      "min_label": "Very easy, natural",
+      "max": 10,
+      "max_label": "Very hard",
+      "initial_visual_position": 5,
+      "requires_interaction": true,
+      "scoring_inverse": true,
+      "ecr_axis": "avoidance",
+      "ecr_weight": 1.0,
+      "note": "Ne se déclenche que si la personne s'appuie sur son partenaire (Q31 >=6). Capte l'évitement chez quelqu'un qui EST dépendant mais que ça inconforte."
+    },
+    "Q2_BIS_distance_frequency": {
+      "trigger": "Q2 == long_distance",
+      "insert_after": "Q2",
+      "type": "choice",
+      "label": "How often do you manage to see each other in person?",
+      "subtitle": "So we can adapt the analysis to your reality as a long-distance couple. Some questions will be weighted differently.",
+      "options": [
+        {
+          "key": "see_often",
+          "label": "Several times a week"
+        },
+        {
+          "key": "see_regular",
+          "label": "About once a week"
+        },
+        {
+          "key": "see_monthly",
+          "label": "Once or twice a month"
+        },
+        {
+          "key": "see_rarely",
+          "label": "Less than once a month"
+        }
+      ],
+      "required": true,
+      "store_as": "distance_meeting_frequency",
+      "scoring": "none",
+      "note": "Module la pondération des questions cohabitation-dépendantes (Q15, Q25, Q26, Q27, Q39). Plus la fréquence est basse, plus on neutralise ou réduit le poids de ces questions dans le calcul des dimensions intimité et affection."
+    }
+  },
+  "scoring_algorithm": {
+    "description": "Calcul des 7 dimensions, de l'attachement, du red_flags_index, et du top 3 des portraits",
+    "step_1_dimension_scores": {
+      "formula": "dimension_score = (sum(question_score * weight) / sum(weights)) * 10, borné 0-100",
+      "multi_select_scenario_method": "negativity_weighted_average : moyenne des scores des options cochées, puis tirée vers le bas selon le principe scientifique que les interactions négatives pèsent plus que les positives (Gottman ratio 5:1, Baumeister 2001 bad is stronger than good). Formule : score_final = 0.6 * moyenne + 0.4 * minimum_des_scores_cochés. Ainsi coché 9 et 2 donne 0.6*5.5 + 0.4*2 = 4.1 au lieu de 5.5. Un comportement à risque tire le score vers le bas même s'il coexiste avec un comportement sain.",
+      "rounding": "integer"
+    },
+    "step_2_attachment_scores": {
+      "anxiety_questions": [
+        "Q29 (inverse)",
+        "Q30",
+        "Q32 (compound)",
+        "Q32_BIS si actif",
+        "Q34 (inverse, weight 1.5)"
+      ],
+      "avoidance_questions": [
+        "Q31 (si valeur basse = évitement)",
+        "Q31_BIS si actif (difficulté à dépendre)",
+        "Q32 (compound)",
+        "Q33",
+        "Q33_BIS si actif"
+      ],
+      "style_thresholds": {
+        "secure": "anxiety < 40 AND avoidance < 40",
+        "anxious": "anxiety >= 40 AND avoidance < 40",
+        "avoidant": "anxiety < 40 AND avoidance >= 40",
+        "disorganized": "anxiety >= 40 AND avoidance >= 40"
+      },
+      "tie_breaker": "Si à ±5 des seuils, prendre le quadrant le plus marqué",
+      "note_Q31": "Q31 mesure si la personne s'appuie sur le partenaire (valeur haute = sécure/anxieux). Q31_BIS, déclenchée si Q31>=6, mesure si c'est difficile (valeur haute = évitement). Une personne qui ne s'appuie pas du tout (Q31 basse) compte aussi vers l'évitement."
+    },
+    "step_3_red_flags_index": {
+      "description": "Index 0-100 calculé sur le bloc 10 (Q43-Q46)",
+      "formula": "Somme des flag_weight de Q43 + flag_weight Q44 + flag_weight Q45 + (10 - Q46) ajusté, normalisé 0-100",
+      "thresholds": {
+        "green": "0-20 : pas de signaux notables",
+        "amber": "21-45 : quelques points de vigilance, à mentionner avec tact dans le rapport",
+        "red": "46-70 : dynamiques préoccupantes, afficher encart ressources de soutien",
+        "critical": "71-100 ou Q45 == fear : afficher en priorité les ressources d'aide (3919, professionnels), avec un ton protecteur et non alarmiste"
+      },
+      "interaction_with_dimensions": "Le red_flags_index ne pénalise PAS mécaniquement les 7 dimensions. Q44 a une petite contribution secondaire à confiance_attachement (-1.5). Le reste informe la lecture du rapport et le déclenchement des ressources.",
+      "note_betrayal_moved": "Q44 a été renommée Q7B et déplacée dans le bloc contexte (début du quiz). Elle contribue toujours au red_flags_index et a une contribution secondaire à confiance_attachement. Si trahison signalée tôt, le quiz adapte le ton et l'ordre des questions de confiance/conflit."
+    },
+    "step_4_relational_pattern_top3": {
+      "description": "CHANGEMENT MAJEUR v8 : on ne donne plus UN seul pattern mais un TOP 3 en pourcentage",
+      "patterns": [
+        "giver",
+        "protector",
+        "adventurer",
+        "fusional",
+        "independent",
+        "builder"
+      ],
+      "scoring_sources": {
+        "Q47": "Source primaire, 55% du poids. 1er choix 1.0, 2e 0.7, 3e 0.4",
+        "Q17_love_languages": "20% du poids. acts_service/words top = giver. quality_time/physical_touch top = fusional",
+        "Q36_Q38": "12% du poids. Score élevé engagement = builder",
+        "Q26_Q28": "8% du poids. Intimité émotionnelle forte = fusional",
+        "Q42": "5% du poids. Safe haven fort = protector ou builder"
+      },
+      "output": "Normaliser les scores des 6 patterns en pourcentages qui somment à 100. Retourner les 3 plus élevés. Exemple : builder 38%, giver 27%, fusional 19% (+ les 3 autres en dessous).",
+      "minimum_threshold": "Un pattern doit faire au moins 10% pour apparaître dans le top 3. Sinon afficher seulement le top 2."
+    },
+    "step_5_profile_24_top3": {
+      "description": "Le profil principal = style d'attachement + pattern n°1. Mais on calcule aussi le top 3 des profils 24.",
+      "primary_profile": "attachment_style + '_' + pattern_top1. Exemple : secure_builder",
+      "top3_profiles": "Pour chacun des 3 patterns du top 3, combiner avec le style d'attachement dominant. Donne 3 profils nuancés avec leurs pourcentages.",
+      "example_output": "Profil principal (40%) : secure_builder. Profil secondaire (28%) : secure_giver. Profil tertiaire (19%) : secure_fusional.",
+      "narrative": "Présenter à l'utilisateur : 'Tu n'es pas qu'un seul portrait. Tu es un mélange. Voici tes 3 portraits dominants.' Chaque portrait est cliquable vers sa page détaillée."
+    }
+  },
+  "results_display": {
+    "monetization": "AUCUNE. Tout est affiché gratuitement. Pas de flou, pas de déblocage, pas de paywall.",
+    "results_page_structure": [
+      "En-tête : 'Voici tes portraits relationnels'",
+      "Phrase d'intro : 'Tu n'es pas qu'un seul portrait, tu es un mélange unique. Voici tes 3 portraits dominants.'",
+      "Top 3 des portraits avec pourcentages (ex : Bâtisseur Sécure 40%, Donneur Sécure 28%, Fusionnel Sécure 19%)",
+      "Chaque portrait est une CARTE CLIQUABLE qui mène à une page dédiée détaillée",
+      "Style d'attachement identifié avec explication (sécure / anxieux / évitant / désorganisé)",
+      "Les 7 dimensions affichées en barres avec scores 0-100",
+      "Pour chaque dimension : niveau (faible/moyen/bon/excellent), points positifs, points négatifs",
+      "Si red_flags_index amber/red/critical : encart bienveillant avec ressources",
+      "Synthèse globale du couple en quelques phrases personnalisées"
+    ],
+    "portrait_detail_page": {
+      "description": "Page dédiée affichée quand l'utilisateur clique sur un portrait du top 3",
+      "content": [
+        "Nom du portrait + tagline + icône + couleur",
+        "Citation signature",
+        "Pourcentage de la population qui partage ce profil",
+        "Description complète (typical_couple_dynamic)",
+        "Les 4 forces détaillées",
+        "Les 4 points de vigilance détaillés",
+        "Le chemin de croissance (growth_path)",
+        "Compatibilités : avec quels profils ça matche, lesquels demandent du travail",
+        "Bouton retour vers la page de résultats"
+      ]
+    },
+    "dimension_detail": {
+      "description": "Pour chaque dimension, affichage du niveau avec points positifs et négatifs",
+      "levels": {
+        "0-30": {
+          "label": "Fragile",
+          "color": "#B85C5C"
+        },
+        "31-50": {
+          "label": "À renforcer",
+          "color": "#C9A86A"
+        },
+        "51-70": {
+          "label": "Solide",
+          "color": "#6B8E7F"
+        },
+        "71-100": {
+          "label": "Excellent",
+          "color": "#5B9D7C"
+        }
+      },
+      "show_for_each": [
+        "niveau",
+        "score sur 100",
+        "ce qui va bien (points positifs)",
+        "ce qui peut progresser (points négatifs)"
+      ]
+    }
+  },
+  "ux_flow": {
+    "intro_screen": {
+      "content": [
+        "Titre : Découvre tes portraits relationnels en 15 minutes",
+        "Sous-titre : Un test d'inspiration scientifique basé sur 40 ans de recherche en psychologie du couple",
+        "3 éléments rassurants : 100% confidentiel et gratuit, scientifiquement fondé, pour toutes les relations",
+        "Bouton CTA : Commencer le test"
+      ]
+    },
+    "during_quiz": {
+      "one_question_per_screen": true,
+      "progress_bar": "discrète en haut, indique l'avancée par bloc",
+      "transitions": "fade + slide subtil 300ms",
+      "auto_save_localStorage": true,
+      "back_button": "présent et discret",
+      "slider_fix": "Voir slider_behavior_fix. Bouton continuer désactivé tant que requires_interaction n'est pas satisfait. Tap direct sur graduation autorisé.",
+      "no_pagination_numbers": true
+    },
+    "calculation_screen": {
+      "duration_seconds": 5,
+      "messages_sequence": [
+        "Nous analysons tes réponses...",
+        "Nous croisons les indicateurs des 7 dimensions...",
+        "Nous identifions tes 3 portraits dominants...",
+        "Nous préparons ton analyse personnalisée..."
+      ]
+    },
+    "results_screen": "Voir results_display. Tout gratuit, tout visible, portraits cliquables."
+  },
+  "analytics_events": [
+    "quiz_started",
+    "block_started:[block_id]",
+    "question_answered:[question_id]",
+    "question_skipped:[question_id]",
+    "quiz_abandoned:[question_id]",
+    "adaptive_branch_triggered:[branch_id]",
+    "red_flag_threshold_reached:[level]",
+    "quiz_completed",
+    "calculation_screen_viewed",
+    "results_viewed",
+    "portrait_detail_clicked:[profile_id]",
+    "dimension_detail_expanded:[dimension]"
+  ],
+  "storage_schema": {
+    "description": "Tout stocké en localStorage. Pas de DB obligatoire pour l'instant (pas de paiement). Une DB peut être ajoutée plus tard.",
+    "local_storage_keys": {
+      "myrelation_quiz_state": "État du quiz en cours",
+      "myrelation_quiz_answers": "Toutes les réponses indexées par question_id",
+      "myrelation_calculated_results": "Résultats : 7 dimensions, attachement, red_flags_index, top3 patterns, top3 profils",
+      "myrelation_completion_timestamp": "Date de complétion"
+    },
+    "future_db_note": "Quand la monétisation sera ajoutée, prévoir un schéma users + quiz_results + quiz_responses. Le design actuel doit rester compatible avec cet ajout."
+  },
+  "ux_improvements_v9": {
+    "intro_screen_merge": "Fusionner l'écran d'intro et la sélection genre. Sur l'écran d'intro (style MyIQ) : titre, 2-3 lignes expliquant le test, PUIS directement les boutons de choix (Femme / Homme / Non binaire / Autre) ET la configuration du couple. Cliquer lance directement la 1re vraie question, sans écran 'commencer' intermédiaire.",
+    "auto_advance": "Pour les questions à réponse unique (type choice et slider une fois validé), passer automatiquement à la question suivante dès qu'une réponse est sélectionnée. EXCEPTION : les multi_select et multi_select_scenario gardent un bouton 'continuer' puisqu'on peut cocher plusieurs réponses.",
+    "continue_button_visibility": "Le bouton continuer (utilisé seulement pour les multi-select et sliders) doit être clairement cliquable : couleur pleine #E63E5C, contraste fort, pas grisé une fois la condition remplie. Le problème actuel : il a l'air désactivé alors qu'il est actif.",
+    "date_picker": "Remplacer le calendrier actuel (buggé, pas intuitif) par 3 menus déroulants : jour / mois / année. Style classique et fiable. S'applique à Q1 (naissance utilisateur) et Q1B (naissance partenaire). L'âge est calculé automatiquement à partir de la date, on ne demande plus de tranche d'âge.",
+    "slider_affordance": "Ajouter une encoche / poignée visible bien marquée sur le slider pour signaler qu'on peut glisser. Le curseur doit avoir un rond saillant (drag handle) avec une ombre, pour que l'utilisateur comprenne intuitivement qu'il peut le faire glisser. Garder aussi le tap direct sur les graduations.",
+    "rank_priorities_fix": "Q17 (classement des langages d'amour) : le glisser-déposer ne marche pas / pas intuitif. Le remplacer par un système de tap simple : l'utilisateur tape les items dans l'ordre de préférence (1er tap = plus important, etc.), avec un numéro qui s'affiche. Doit être évident en 2 secondes, sinon les gens abandonnent. Alternative acceptable : faire choisir juste le langage n°1 et n°2 par simple sélection, sans classement complet.",
+    "gender_agreement": "Une fois le genre de l'utilisateur (Q3) et la configuration du couple (Q4) connus, accorder automatiquement la conjugaison de TOUTES les questions et résultats (masculin/féminin, ou neutre pour non binaire). Ex : 'tu te sens désiré' / 'désirée'. Le contenu source est au masculin, l'app applique l'accord au rendu.",
+    "conditional_questions_principle": "Le principe des questions de précision conditionnelles (selon ce qui est coché à Q6 événements, Q22 sujets de dispute, Q7B trahison) est à généraliser : c'est précieux pour récolter de la data riche et personnaliser le rapport ET le programme post-quiz. Construire le moteur de branching de façon extensible."
+  },
+  "relationship_duration_weighting": {
+    "purpose": "La durée de la relation (calculée depuis Q0) est un modulateur clé de l'INTERPRÉTATION des résultats. Elle ne change pas les scores bruts des 7 dimensions, mais elle change la lecture, le ton du rapport, et les attentes normatives.",
+    "phases": {
+      "lune_de_miel": {
+        "range": "0 à 18 mois",
+        "interpretation": "Phase de passion initiale (limerence). Des scores élevés en intimité et affection sont normaux et attendus, ils ne prédisent pas encore la solidité long terme. Un score faible en conflits/réparation est plus préoccupant ici car le couple n'a pas encore traversé d'épreuves. Le rapport doit valoriser la construction des fondations plutôt que la performance.",
+        "normative_note": "Ne pas féliciter un couple jeune pour une intimité forte comme si c'était un exploit, c'est la norme. Surveiller plutôt les signaux précoces de communication et de gestion des désaccords."
+      },
+      "consolidation": {
+        "range": "18 mois à 5 ans",
+        "interpretation": "Phase de transition de la passion vers l'attachement durable. C'est la période où beaucoup de couples se séparent (désillusion). Les scores commencent à refléter la vraie dynamique. L'équilibre entre intimité qui se transforme et engagement qui se construit est central.",
+        "normative_note": "Une légère baisse d'intensité de l'intimité physique est normale et ne doit pas être dramatisée. La qualité de la communication et de la réparation devient le meilleur prédicteur."
+      },
+      "etablissement": {
+        "range": "5 à 15 ans",
+        "interpretation": "Phase d'attachement établi, souvent avec enfants et charge logistique. La routine et la baisse de fréquence de l'intimité sont statistiquement normales. Les scores d'engagement et de soutien/co-régulation prennent un poids interprétatif plus fort.",
+        "normative_note": "Ne pas alarmer sur une intimité physique 'régulière mais routinière' à ce stade, c'est extrêmement courant. Valoriser la profondeur de l'attachement et la capacité d'équipe."
+      },
+      "longue_duree": {
+        "range": "15 ans et plus",
+        "interpretation": "Phase de compagnonnage profond. L'intimité émotionnelle et le sens partagé dominent. Les attentes sur la passion sont naturellement recalibrées. Un couple qui tient et se soutient à ce stade a une vraie réussite relationnelle.",
+        "normative_note": "Interpréter les scores avec les normes de cette phase, pas avec celles d'un jeune couple. La stabilité et la co-régulation valent plus que l'intensité."
+      }
+    },
+    "implementation": "Calculer relationship_duration depuis Q0 au moment du rapport. Sélectionner la phase correspondante. Adapter : (a) le ton et les formulations du rapport, (b) les seuils d'alerte par dimension (ex un score d'intimité de 50 est normal en établissement, plus inquiétant en lune de miel), (c) les recommandations et le programme post-quiz. Ne JAMAIS comparer les scores bruts d'un couple à des normes universelles sans tenir compte de la phase.",
+    "scoring_impact_v10": "À partir de v10, la phase de durée modifie EFFECTIVEMENT le score final de chaque dimension via un coefficient multiplicateur borné 0-100 (cf. scoring-context.ts, table PHASE_DIMENSION_COEFFICIENTS). Coefficients entre 0.90 et 1.10 (max ±10 %). Logique : on est plus indulgent sur intimité/affection en longue durée (baisse d'intensité normale, Perel), plus exigeant sur conflits/réparation (5+ ans pour apprendre). Les coefficients ne sont JAMAIS exposés à l'UI."
+  },
+  "scoring_context_modulation_v10": {
+    "purpose": "Module v10 du scoring : deux familles d'ajustements contextuels appliqués à des étages différents et qui se cumulent sans interaction aberrante.",
+    "axis_1_distance": {
+      "trigger": "Q2 == long_distance, raffiné par Q2_BIS_distance_frequency",
+      "level": "Au niveau QUESTION, avant agrégation par dimension",
+      "questions_modulated": {
+        "Q15": "Accueil le soir (scène cohabitation), neutralisée ou poids réduit",
+        "Q26": "Tendresse non sexuelle quotidienne, neutralisée ou poids réduit",
+        "Q25": "Qualité intimité physique, poids réduit (reste pertinente)",
+        "Q27": "Réconfort journée difficile (câlin, présence), poids réduit",
+        "Q39": "Réaction quand bouleversé, poids réduit"
+      },
+      "rationale": "Un couple à distance ne doit pas être pénalisé sur des questions pensées pour une vie quotidienne commune."
+    },
+    "axis_2_phase": {
+      "trigger": "Phase calculée depuis Q0 (lune_de_miel, consolidation, etablissement, longue_duree)",
+      "level": "Au niveau DIMENSION, post-agrégation, borné 0-100",
+      "coefficients_table": "Voir PHASE_DIMENSION_COEFFICIENTS dans lib/scoring-context.ts",
+      "rationale": "Les normes statistiques évoluent avec la durée du couple. Une même réponse n'a pas la même valeur en lune de miel qu'en longue durée."
+    },
+    "combination": "Distance agit avant l'agrégation, phase agit après. Les deux passes sont séquentielles : aucun cumul aberrant possible. Tout score final reste dans [0, 100].",
+    "age_neutrality": "L'âge et l'écart d'âge ne modifient PAS le calcul du score (cf. lib/portrait-tone.ts). Ils servent uniquement à adapter la tonalité du texte du portrait. Garantit la neutralité scientifique : réponses identiques → score identique quel que soit l'âge.",
+    "ui_invisibility": "Aucun coefficient, aucune bande, aucune mention de phase de durée n'est exposée à l'utilisateur. L'utilisateur voit son portrait et ses 7 dimensions."
+  }
+}

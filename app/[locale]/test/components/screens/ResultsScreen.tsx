@@ -8,18 +8,15 @@ import { calculateQuizResults, fallbackProfile } from '../../lib/scoring';
 import { bridgeQuizToProgramme } from '../../lib/bridge-to-programme';
 import { useProgrammeStore } from '../../../programme/lib/store';
 import {
-  profiles,
-  getProfileById,
-  dimensionFullLabels,
+  getQuizData,
   dimensionColors,
   dimensionColorsDeep,
   dimensionColorsTint,
-  dimensionLevelMeta,
   getDimensionLevel,
-  attachmentStyles,
+  type QuizData,
 } from '../../lib/quiz-data';
 import { getDimensionContent } from '../../lib/dimension-content';
-import { phasesMeta, formatDuration } from '../../lib/duration';
+import { getPhasesMeta, formatDuration } from '../../lib/duration';
 import type { DimensionId, RelationalPattern } from '../../lib/types';
 import {
   getIntroSubtitle,
@@ -27,6 +24,127 @@ import {
   getDistanceBanner,
   getPhaseToneSuffix,
 } from '../../lib/narrative';
+import { useLocale } from '../../../../../components/i18n/LocaleProvider';
+import { localePath, pick, type Locale } from '../../../../../lib/i18n';
+
+const STR = {
+  fr: {
+    kicker: 'Les portraits relationnels',
+    h1Named: (name: string) => `${name}, voici ce que ton test révèle`,
+    h1Anon: 'Voici ce que ton test révèle',
+    seeDetail: 'Voir le détail →',
+    quoteOpen: '« ',
+    quoteClose: ' »',
+    attachmentKicker: "Style d'attachement",
+    miniStyle: 'Style',
+    miniAnxiety: 'Anxiété',
+    miniAvoidance: 'Évitement',
+    dimsTitle: 'Tes 7 dimensions',
+    reading: 'Lecture',
+    dimsNote:
+      'Les scores sont calculés de la même façon pour tous les couples. Mais leur interprétation tient compte de la durée de votre relation.',
+    globalScoreLabel: 'Ton score MyLoveLab',
+    globalScoreSub: 'Moyenne de tes 7 dimensions',
+    ctaKicker: 'Et maintenant ?',
+    ctaTitle: 'Transforme ce que tu viens de découvrir en habitude',
+    ctaBody: "Le test n'est qu'un début. MyLoveLab t'accompagne au quotidien avec des sessions courtes, dimension par dimension, calibrées sur ton profil",
+    ctaAndPartner: (name: string) => ` et sur ${name}`,
+    ctaResume: 'Reprendre mon programme',
+    ctaStart: 'Commencer à m’améliorer',
+    ctaNote: 'Une session courte par jour, environ 8 minutes · accès gratuit pendant la bêta',
+    betaKicker: 'Bêta',
+    betaTitle: "Envie d'aller plus loin ?",
+    betaBody:
+      "On prépare la version complète de MyLoveLab. Inscris-toi à la bêta pour être parmi les premiers prévenus au lancement, et si tu as quelques minutes, ton avis nous aide énormément à l'améliorer.",
+    betaJoin: "S'inscrire à la bêta",
+    betaFeedback: 'Donner mon avis',
+    reminderKicker: 'Pour rappel',
+    reminderBody:
+      "Ce test ne remplace pas un accompagnement professionnel. C'est un point de départ pour mieux te connaître et engager la conversation avec ton partenaire.",
+    you: 'Toi :',
+    yearsOld: (n: number) => `${n} ans`,
+    partnerFallback: 'Ton ou ta partenaire',
+    labelColon: (label: string) => `${label} :`,
+    togetherFor: 'Ensemble depuis',
+    retake: 'Refaire le test',
+    backHome: "← Retour à l'accueil",
+    debug: 'Détails techniques (debug)',
+    phaseKicker: 'Phase de votre relation',
+    positives: 'Ce qui va bien',
+    negatives: 'Ce qui peut progresser',
+    resKicker: 'Quelques ressources pour toi',
+    resCriticalTitle: 'Tu mérites d’être en sécurité dans ta relation',
+    resAmberTitle: 'Quelques signaux à prendre au sérieux',
+    resCriticalBody:
+      "Tes réponses indiquent une situation qui mérite une attention particulière. Tu n'es pas seul·e, un professionnel saura t'écouter, sans jugement.",
+    resAmberBody:
+      "Tes réponses font remonter quelques points de vigilance autour du contrôle, de la jalousie ou de la confiance. Ce n'est pas un diagnostic, mais un signal qui mérite d'être regardé.",
+    resHotlineA: '',
+    resHotlineB: '3919',
+    resHotlineC: ' · Violences conjugales · anonyme, gratuit, 24h/24 en France',
+    resSosB: 'SOS Amitié',
+    resSosC: ' · 09 72 39 40 50 · écoute confidentielle 24h/24',
+    resPro: 'Un psychologue ou thérapeute de couple peut être un soutien précieux',
+  },
+  en: {
+    kicker: 'Relationship profiles',
+    h1Named: (name: string) => `${name}, here is what your test reveals`,
+    h1Anon: 'Here is what your test reveals',
+    seeDetail: 'See the details →',
+    quoteOpen: '“',
+    quoteClose: '”',
+    attachmentKicker: 'Attachment style',
+    miniStyle: 'Style',
+    miniAnxiety: 'Anxiety',
+    miniAvoidance: 'Avoidance',
+    dimsTitle: 'Your 7 dimensions',
+    reading: 'Reading',
+    dimsNote:
+      'Scores are calculated the same way for every couple. But how we read them takes into account how long you have been together.',
+    globalScoreLabel: 'Your MyLoveLab score',
+    globalScoreSub: 'Average of your 7 dimensions',
+    ctaKicker: 'What now?',
+    ctaTitle: 'Turn what you just discovered into a habit',
+    ctaBody: 'The test is only a start. MyLoveLab supports you day to day with short sessions, dimension by dimension, tailored to your profile',
+    ctaAndPartner: (name: string) => ` and to ${name}`,
+    ctaResume: 'Resume my program',
+    ctaStart: 'Start improving',
+    ctaNote: 'One short session a day, about 8 minutes · free access during the beta',
+    betaKicker: 'Beta',
+    betaTitle: 'Want to go further?',
+    betaBody:
+      'We are preparing the full version of MyLoveLab. Join the beta to be among the first to hear about the launch, and if you have a few minutes, your feedback helps us enormously to improve it.',
+    betaJoin: 'Join the beta',
+    betaFeedback: 'Give feedback',
+    reminderKicker: 'A reminder',
+    reminderBody:
+      'This test does not replace professional support. It is a starting point to get to know yourself better and start the conversation with your partner.',
+    you: 'You:',
+    yearsOld: (n: number) => `${n} years old`,
+    partnerFallback: 'Your partner',
+    labelColon: (label: string) => `${label}:`,
+    togetherFor: 'Together for',
+    retake: 'Retake the test',
+    backHome: '← Back to home',
+    debug: 'Technical details (debug)',
+    phaseKicker: 'Your relationship phase',
+    positives: 'What is going well',
+    negatives: 'What can improve',
+    resKicker: 'A few resources for you',
+    resCriticalTitle: 'You deserve to be safe in your relationship',
+    resAmberTitle: 'A few signals to take seriously',
+    resCriticalBody:
+      'Your answers point to a situation that deserves particular attention. You are not alone, and a professional can listen without judging.',
+    resAmberBody:
+      'Your answers bring up a few points of concern around control, jealousy or trust. This is not a diagnosis, but a signal worth looking at.',
+    resHotlineA: 'In France, call ',
+    resHotlineB: '3919',
+    resHotlineC: ' (free, anonymous) or 17 in immediate danger. Elsewhere, contact your local domestic violence helpline.',
+    resSosB: 'SOS Amitié',
+    resSosC: ' · 09 72 39 40 50 · confidential listening line, 24/7, in French',
+    resPro: 'A psychologist or couples therapist can be a valuable support',
+  },
+};
 
 // Pattern colors pastel (aligned with globals.css --p-*)
 const PATTERN_COLORS: Record<
@@ -49,6 +167,9 @@ function patternFromProfileId(profileId: string): RelationalPattern | null {
 }
 
 export function ResultsScreen() {
+  const locale = useLocale();
+  const s = pick(STR, locale);
+  const data = getQuizData(locale);
   const router = useRouter();
   const answers = useQuizStore((s) => s.answers);
   const startedAt = useQuizStore((s) => s.startedAt);
@@ -66,25 +187,25 @@ export function ResultsScreen() {
     [answers, startedAt, branchesTriggered],
   );
 
-  const primary = fallbackProfile(results.primaryProfileId, profiles);
-  const attachmentMeta = attachmentStyles[results.attachment.style];
-  const phase = phasesMeta[results.relationshipPhase];
+  const primary = fallbackProfile(results.primaryProfileId, data.profiles);
+  const attachmentMeta = data.attachmentStyles[results.attachment.style];
+  const phase = getPhasesMeta(locale)[results.relationshipPhase];
 
   // Variations narratives à partir des toneHints (âge, écart, phase, distance).
   // Ces helpers ne touchent JAMAIS le score : c'est uniquement du texte adapté.
-  const introSubtitle = getIntroSubtitle(results.toneHints);
-  const ageGapBanner = getAgeGapBanner(results.toneHints, results.partnerFirstName);
-  const distanceBanner = getDistanceBanner(results.toneHints, results.partnerFirstName);
-  const phaseToneSuffix = getPhaseToneSuffix(results.toneHints);
+  const introSubtitle = getIntroSubtitle(results.toneHints, locale);
+  const ageGapBanner = getAgeGapBanner(results.toneHints, results.partnerFirstName, locale);
+  const distanceBanner = getDistanceBanner(results.toneHints, results.partnerFirstName, locale);
+  const phaseToneSuffix = getPhaseToneSuffix(results.toneHints, locale);
 
   // Score global = moyenne arrondie des 7 dimensions (même formule que le
   // résumé du programme, cf. programme/parcours).
-  const dimensionIds = Object.keys(dimensionFullLabels) as DimensionId[];
+  const dimensionIds = Object.keys(data.dimensionFullLabels) as DimensionId[];
   const globalScore = Math.round(
     dimensionIds.reduce((sum, dim) => sum + (results.dimensionScores[dim] ?? 0), 0) /
       dimensionIds.length,
   );
-  const globalPill = pillForScore(globalScore);
+  const globalPill = pillForScore(globalScore, data);
 
   return (
     <div style={{ background: '#FFF8F0' }}>
@@ -93,7 +214,7 @@ export function ResultsScreen() {
       <div className="mx-auto space-y-7" style={{ maxWidth: 640 }}>
         <header className="space-y-2">
           <span className="inline-block text-[11px] font-semibold uppercase tracking-[0.18em] text-[#E63E5C]">
-            Les portraits relationnels
+            {s.kicker}
           </span>
           <h1
             className="font-display text-[#2A2A2A] leading-[1.1]"
@@ -108,9 +229,7 @@ export function ResultsScreen() {
               margin: '12px 0 14px',
             }}
           >
-            {results.userFirstName
-              ? `${results.userFirstName}, voici ce que ton test révèle`
-              : 'Voici ce que ton test révèle'}
+            {results.userFirstName ? s.h1Named(results.userFirstName) : s.h1Anon}
           </h1>
           <p
             className="text-[15.5px] text-[#5A5A5A]"
@@ -159,14 +278,14 @@ export function ResultsScreen() {
         {/* Top 3 portraits, pas de bande latérale, badge carré arrondi */}
         <section className="space-y-3.5">
           {results.profileTop3.map((p, i) => {
-            const data = getProfileById(p.profileId);
-            if (!data) return null;
+            const profileData = data.getProfileById(p.profileId);
+            if (!profileData) return null;
             const pattern = patternFromProfileId(p.profileId);
             const pc = pattern ? PATTERN_COLORS[pattern] : PATTERN_COLORS.builder;
             return (
               <Link
                 key={p.profileId + i}
-                href={`/test/portrait/${p.profileId}`}
+                href={localePath(locale, `/test/portrait/${p.profileId}`)}
                 className="block hover:shadow-md transition-shadow relative overflow-hidden"
                 style={{
                   background: pc.tint,
@@ -204,7 +323,7 @@ export function ResultsScreen() {
                           margin: 0,
                         }}
                       >
-                        {data.name}
+                        {profileData.name}
                       </h2>
                       <span
                         className="font-display tabular-nums flex-shrink-0"
@@ -218,7 +337,7 @@ export function ResultsScreen() {
                         {p.percentage}%
                       </span>
                     </div>
-                    <p className="mt-1.5 text-[14px] text-[#5A5A5A]">{data.tagline}</p>
+                    <p className="mt-1.5 text-[14px] text-[#5A5A5A]">{profileData.tagline}</p>
                     {i === 0 && (
                       <p
                         className="mt-3.5 text-[12.5px] sm:text-[13px] italic"
@@ -233,14 +352,16 @@ export function ResultsScreen() {
                           lineHeight: 1.4,
                         }}
                       >
-                        « {data.signature_quote} »
+                        {s.quoteOpen}
+                        {profileData.signature_quote}
+                        {s.quoteClose}
                       </p>
                     )}
                     <p
                       className="mt-3 text-[12.5px] font-semibold"
                       style={{ color: pc.deep }}
                     >
-                      Voir le détail →
+                      {s.seeDetail}
                     </p>
                   </div>
                 </div>
@@ -253,7 +374,7 @@ export function ResultsScreen() {
         <section className="rounded-3xl bg-white border border-[#E8E2DA] p-6 space-y-3">
           <div>
             <p className="text-[11px] uppercase tracking-widest text-[#5A5A5A] font-semibold">
-              Style d&apos;attachement
+              {s.attachmentKicker}
             </p>
             <h3
               className="mt-1 font-display text-2xl text-[#2A2A2A]"
@@ -266,9 +387,9 @@ export function ResultsScreen() {
             {attachmentMeta?.description}
           </p>
           <div className="grid grid-cols-3 gap-3 pt-3 border-t border-[#E8E2DA]">
-            <Mini label="Style" value={attachmentMeta?.name ?? results.attachment.style} />
-            <Mini label="Anxiété" value={`${results.attachment.anxiety}/100`} />
-            <Mini label="Évitement" value={`${results.attachment.avoidance}/100`} />
+            <Mini label={s.miniStyle} value={attachmentMeta?.name ?? results.attachment.style} />
+            <Mini label={s.miniAnxiety} value={`${results.attachment.anxiety}/100`} />
+            <Mini label={s.miniAvoidance} value={`${results.attachment.avoidance}/100`} />
           </div>
         </section>
 
@@ -279,16 +400,13 @@ export function ResultsScreen() {
               className="font-display text-2xl text-[#2A2A2A]"
               style={{ letterSpacing: '-0.035em', fontWeight: 700 }}
             >
-              Tes 7 dimensions
+              {s.dimsTitle}
             </h3>
             <span className="text-[11px] uppercase tracking-widest text-[#5A5A5A] font-medium">
-              Lecture · {phase.shortLabel}
+              {s.reading} · {phase.shortLabel}
             </span>
           </div>
-          <p className="text-[13px] text-[#5A5A5A] leading-relaxed">
-            Les scores sont calculés de la même façon pour tous les couples. Mais leur
-            interprétation tient compte de la durée de votre relation.
-          </p>
+          <p className="text-[13px] text-[#5A5A5A] leading-relaxed">{s.dimsNote}</p>
 
           {/* Score global : moyenne des 7 dimensions */}
           <div
@@ -297,9 +415,9 @@ export function ResultsScreen() {
           >
             <div className="min-w-0">
               <p className="text-[11px] uppercase tracking-widest text-[#5A5A5A] font-semibold">
-                Ton score MyLoveLab
+                {s.globalScoreLabel}
               </p>
-              <p className="mt-1 text-[13px] text-[#5A5A5A]">Moyenne de tes 7 dimensions</p>
+              <p className="mt-1 text-[13px] text-[#5A5A5A]">{s.globalScoreSub}</p>
             </div>
             <div className="flex items-center gap-3 flex-shrink-0">
               <span
@@ -339,6 +457,8 @@ export function ResultsScreen() {
                 dimension={dim}
                 score={results.dimensionScores[dim]}
                 phase={results.relationshipPhase}
+                data={data}
+                locale={locale}
               />
             ))}
           </div>
@@ -350,29 +470,28 @@ export function ResultsScreen() {
           style={{ background: '#E63E5C' }}
         >
           <span className="inline-block text-[11px] font-semibold uppercase tracking-[0.18em] text-white/80">
-            Et maintenant ?
+            {s.ctaKicker}
           </span>
           <h3
             className="font-display text-2xl sm:text-3xl"
             style={{ letterSpacing: '-0.035em', fontWeight: 700 }}
           >
-            Transforme ce que tu viens de découvrir en habitude
+            {s.ctaTitle}
           </h3>
           <p className="text-white/90 text-[15px] leading-relaxed max-w-md mx-auto">
-            Le test n&apos;est qu&apos;un début. MyLoveLab t&apos;accompagne au quotidien
-            avec des sessions courtes, dimension par dimension, calibrées sur ton profil
-            {results.partnerFirstName ? ` et sur ${results.partnerFirstName}` : ''}.
+            {s.ctaBody}
+            {results.partnerFirstName ? s.ctaAndPartner(results.partnerFirstName) : ''}.
           </p>
           <button
             type="button"
             onClick={() => {
               bridgeQuizToProgramme(results);
-              router.push('/programme');
+              router.push(localePath(locale, '/programme'));
             }}
             className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-full bg-white text-[#E63E5C] font-bold text-[16px] hover:bg-white/90 transition-colors"
             style={{ minHeight: 60 }}
           >
-            {hasProgramme ? 'Reprendre mon programme' : 'Commencer à m’améliorer'}
+            {hasProgramme ? s.ctaResume : s.ctaStart}
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
               <path
                 d="M5 12h14m0 0-5-5m5 5-5 5"
@@ -383,28 +502,23 @@ export function ResultsScreen() {
               />
             </svg>
           </button>
-          <p className="text-[12px] text-white/75">
-            Une session courte par jour, environ 8 minutes · accès gratuit pendant la
-            bêta
-          </p>
+          <p className="text-[12px] text-white/75">{s.ctaNote}</p>
         </section>
 
         {/* Beta CTA, invitation à s'inscrire à la bêta + collecter un avis */}
         <section className="rounded-3xl bg-white border border-[#E8E2DA] p-6 sm:p-8 text-center space-y-5">
           <div className="space-y-3">
             <span className="inline-block text-[11px] font-semibold uppercase tracking-[0.18em] text-[#E63E5C]">
-              Bêta
+              {s.betaKicker}
             </span>
             <h3
               className="font-display text-2xl sm:text-[28px] text-[#2A2A2A]"
               style={{ letterSpacing: '-0.035em', fontWeight: 700, textWrap: 'balance' }}
             >
-              Envie d&apos;aller plus loin&nbsp;?
+              {s.betaTitle}
             </h3>
             <p className="text-[15px] text-[#5A5A5A] leading-relaxed max-w-lg mx-auto">
-              On prépare la version complète de MyLoveLab. Inscris-toi à la bêta pour
-              être parmi les premiers prévenus au lancement, et si tu as quelques minutes,
-              ton avis nous aide énormément à l&apos;améliorer.
+              {s.betaBody}
             </p>
           </div>
           <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center items-stretch sm:items-center pt-2">
@@ -420,7 +534,7 @@ export function ResultsScreen() {
                 boxShadow: '0 12px 28px -10px rgba(230,62,92,0.55)',
               }}
             >
-              S&apos;inscrire à la bêta
+              {s.betaJoin}
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
                 <path
                   d="M5 12h14m0 0-5-5m5 5-5 5"
@@ -443,7 +557,7 @@ export function ResultsScreen() {
                 border: '1.5px solid #E63E5C',
               }}
             >
-              Donner mon avis
+              {s.betaFeedback}
             </a>
           </div>
         </section>
@@ -451,20 +565,17 @@ export function ResultsScreen() {
         {/* Synthesis */}
         <section className="rounded-3xl bg-white border border-[#E8E2DA] p-6 text-center space-y-3">
           <p className="text-[11px] uppercase tracking-widest text-[#5A5A5A] font-semibold">
-            Pour rappel
+            {s.reminderKicker}
           </p>
-          <p className="text-[15px] text-[#5A5A5A] leading-relaxed">
-            Ce test ne remplace pas un accompagnement professionnel. C&apos;est un point de
-            départ pour mieux te connaître et engager la conversation avec ton partenaire.
-          </p>
+          <p className="text-[15px] text-[#5A5A5A] leading-relaxed">{s.reminderBody}</p>
           {(results.userAge !== undefined ||
             results.partnerAge !== undefined ||
             results.relationshipDurationMonths !== undefined) && (
             <p className="text-[12px] text-[#5A5A5A]/80 pt-2 leading-relaxed">
               {results.userAge !== undefined && (
                 <>
-                  Toi :{' '}
-                  <span className="font-semibold text-[#2A2A2A]">{results.userAge} ans</span>
+                  {s.you}{' '}
+                  <span className="font-semibold text-[#2A2A2A]">{s.yearsOld(results.userAge)}</span>
                   {(results.partnerAge !== undefined ||
                     results.relationshipDurationMonths !== undefined) &&
                     ' · '}
@@ -472,18 +583,18 @@ export function ResultsScreen() {
               )}
               {results.partnerAge !== undefined && (
                 <>
-                  {results.partnerFirstName?.trim() || 'Ton ou ta partenaire'} :{' '}
+                  {s.labelColon(results.partnerFirstName?.trim() || s.partnerFallback)}{' '}
                   <span className="font-semibold text-[#2A2A2A]">
-                    {results.partnerAge} ans
+                    {s.yearsOld(results.partnerAge)}
                   </span>
                   {results.relationshipDurationMonths !== undefined && ' · '}
                 </>
               )}
               {results.relationshipDurationMonths !== undefined && (
                 <>
-                  Ensemble depuis{' '}
+                  {s.togetherFor}{' '}
                   <span className="font-semibold text-[#2A2A2A]">
-                    {formatDuration(results.relationshipDurationMonths)}
+                    {formatDuration(results.relationshipDurationMonths, locale)}
                   </span>
                 </>
               )}
@@ -497,21 +608,21 @@ export function ResultsScreen() {
             onClick={() => resetQuiz()}
             className="text-sm text-[#5A5A5A] hover:text-[#E63E5C] underline underline-offset-4"
           >
-            Refaire le test
+            {s.retake}
           </button>
           <div>
             <Link
-              href="/"
+              href={localePath(locale, '/')}
               className="text-sm text-[#5A5A5A] hover:text-[#E63E5C] underline underline-offset-4"
             >
-              ← Retour à l&apos;accueil
+              {s.backHome}
             </Link>
           </div>
         </div>
 
         <details className="rounded-2xl bg-white/70 border border-[#E8E2DA] p-4 text-xs text-[#5A5A5A]">
           <summary className="cursor-pointer font-semibold text-[#2A2A2A]">
-            Détails techniques (debug)
+            {s.debug}
           </summary>
           <pre className="mt-3 overflow-auto text-[11px]">
             {JSON.stringify(
@@ -556,6 +667,8 @@ function PhaseBanner({
   /** Phrase additionnelle adaptée au registre tonal (peut être null). */
   toneSuffix?: string | null;
 }) {
+  const locale = useLocale();
+  const s = pick(STR, locale);
   // Lavande pastel (soutien) pour le bandeau phase, couleur unie
   const TINT = '#F1ECF8';
   const PRIMARY = '#CCBAE5';
@@ -589,8 +702,8 @@ function PhaseBanner({
             className="text-[11px] uppercase font-semibold"
             style={{ color: '#5A5A5A', letterSpacing: '0.18em' }}
           >
-            Phase de votre relation
-            {durationMonths !== undefined && ` · ${formatDuration(durationMonths)}`}
+            {s.phaseKicker}
+            {durationMonths !== undefined && ` · ${formatDuration(durationMonths, locale)}`}
           </p>
           <h3
             className="font-display text-[#2A2A2A] leading-tight"
@@ -718,8 +831,11 @@ function Mini({ label, value }: { label: string; value: string }) {
  * Pill de niveau : mêmes seuils et mêmes libellés que le programme
  * (getDimensionLevel + dimensionLevelMeta, source unique dans quiz-data).
  */
-function pillForScore(score: number): { label: string; bg: string; color: string } {
-  const meta = dimensionLevelMeta[getDimensionLevel(score)];
+function pillForScore(
+  score: number,
+  data: QuizData,
+): { label: string; bg: string; color: string } {
+  const meta = data.dimensionLevelMeta[getDimensionLevel(score)];
   return { label: meta.label, bg: meta.bg, color: meta.color };
 }
 
@@ -727,17 +843,22 @@ function DimensionCard({
   dimension,
   score,
   phase,
+  data,
+  locale,
 }: {
   dimension: DimensionId;
   score: number;
   phase: import('../../lib/types').RelationshipPhaseKey;
+  data: QuizData;
+  locale: Locale;
 }) {
+  const s = pick(STR, locale);
   const level = getDimensionLevel(score);
-  const content = getDimensionContent(dimension, level, phase);
+  const content = getDimensionContent(dimension, level, phase, locale);
   const color = dimensionColors[dimension];      // pastel (identité visuelle)
   const deep = dimensionColorsDeep[dimension];   // deep (texte contrasté)
   const tint = dimensionColorsTint[dimension];
-  const pill = pillForScore(score);
+  const pill = pillForScore(score, data);
 
   return (
     <div
@@ -760,7 +881,7 @@ function DimensionCard({
             margin: 0,
           }}
         >
-          {dimensionFullLabels[dimension]}
+          {data.dimensionFullLabels[dimension]}
         </h4>
         <span
           style={{
@@ -814,7 +935,7 @@ function DimensionCard({
               opacity: 0.7,
             }}
           >
-            Ce qui va bien
+            {s.positives}
           </p>
           <ul className="space-y-1.5">
             {content.positives.map((p, i) => (
@@ -847,7 +968,7 @@ function DimensionCard({
               opacity: 0.7,
             }}
           >
-            Ce qui peut progresser
+            {s.negatives}
           </p>
           <ul className="space-y-1.5">
             {content.negatives.map((n, i) => (
@@ -873,6 +994,7 @@ function DimensionCard({
 }
 
 function ResourcesCard({ level }: { level: 'red' | 'critical' | 'amber' | 'green' }) {
+  const s = pick(STR, useLocale());
   const isCritical = level === 'critical';
   return (
     <section
@@ -904,34 +1026,33 @@ function ResourcesCard({ level }: { level: 'red' | 'critical' | 'amber' | 'green
             className="text-[11px] uppercase tracking-widest font-semibold"
             style={{ color: isCritical ? 'rgba(255,255,255,0.7)' : '#5A5A5A' }}
           >
-            Quelques ressources pour toi
+            {s.resKicker}
           </p>
           <h3
             className="mt-1 font-display text-xl leading-tight"
             style={{ letterSpacing: '-0.035em', fontWeight: 700 }}
           >
-            {isCritical
-              ? 'Tu mérites d’être en sécurité dans ta relation'
-              : 'Quelques signaux à prendre au sérieux'}
+            {isCritical ? s.resCriticalTitle : s.resAmberTitle}
           </h3>
         </div>
       </div>
       <p className="text-[14.5px] leading-relaxed" style={{ opacity: isCritical ? 0.92 : 0.85 }}>
-        {isCritical
-          ? "Tes réponses indiquent une situation qui mérite une attention particulière. Tu n'es pas seul·e, un professionnel saura t'écouter, sans jugement."
-          : "Tes réponses font remonter quelques points de vigilance autour du contrôle, de la jalousie ou de la confiance. Ce n'est pas un diagnostic, mais un signal qui mérite d'être regardé."}
+        {isCritical ? s.resCriticalBody : s.resAmberBody}
       </p>
       <ul
         className="space-y-2 text-[13.5px] leading-relaxed"
         style={{ opacity: isCritical ? 0.95 : 0.9 }}
       >
         <li>
-          <strong>3919</strong> · Violences conjugales · anonyme, gratuit, 24h/24 en France
+          {s.resHotlineA}
+          <strong>{s.resHotlineB}</strong>
+          {s.resHotlineC}
         </li>
         <li>
-          <strong>SOS Amitié</strong> · 09 72 39 40 50 · écoute confidentielle 24h/24
+          <strong>{s.resSosB}</strong>
+          {s.resSosC}
         </li>
-        <li>Un psychologue ou thérapeute de couple peut être un soutien précieux</li>
+        <li>{s.resPro}</li>
       </ul>
     </section>
   );

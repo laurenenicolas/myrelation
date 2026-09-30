@@ -1,4 +1,5 @@
 import quizJson from '../data/quiz.json';
+import { pick, type Locale } from '../../../../lib/i18n';
 
 export type RelationshipPhase =
   | 'lune_de_miel'
@@ -82,6 +83,62 @@ export const phasesMeta: Record<RelationshipPhase, PhaseMeta> = {
 };
 
 /**
+ * Version anglaise des phases (mêmes clés, mêmes couleurs ; textes traduits
+ * depuis `relationship_duration_weighting.phases` du quiz).
+ */
+const phasesMetaEn: Record<RelationshipPhase, PhaseMeta> = {
+  lune_de_miel: {
+    key: 'lune_de_miel',
+    label: 'Honeymoon',
+    shortLabel: 'Honeymoon',
+    range: '0 to 18 months',
+    interpretation:
+      'Phase of initial passion (limerence). High scores in intimacy and affection are normal and expected, and they do not yet predict long-term strength. A low score in conflict and repair is more worrying here, because the couple has not yet been through hard times. The report should value building foundations rather than performance.',
+    normative_note:
+      'Do not congratulate a young couple for strong intimacy as if it were an achievement: it is the norm. Watch instead for early signs in communication and in how disagreements are handled.',
+    accent: '#E68D6B',
+  },
+  consolidation: {
+    key: 'consolidation',
+    label: 'Consolidation',
+    shortLabel: 'Consolidation',
+    range: '18 months to 5 years',
+    interpretation:
+      'Phase of transition from passion to lasting attachment. This is the period when many couples split up (disillusion). Scores start to reflect the real dynamic. The balance between intimacy that is changing and commitment that is being built is central.',
+    normative_note:
+      'A slight drop in the intensity of physical intimacy is normal and should not be dramatized. The quality of communication and repair becomes the best predictor.',
+    accent: '#C9A86A',
+  },
+  etablissement: {
+    key: 'etablissement',
+    label: 'Settled',
+    shortLabel: 'Settled',
+    range: '5 to 15 years',
+    interpretation:
+      'Phase of established attachment, often with children and a heavy logistical load. Routine and a lower frequency of intimacy are statistically normal. Scores for commitment and for support and co-regulation carry more weight in the reading.',
+    normative_note:
+      "Do not raise the alarm over physical intimacy that is 'regular but routine' at this stage: it is extremely common. Value the depth of attachment and the ability to work as a team.",
+    accent: '#6B8E7F',
+  },
+  longue_duree: {
+    label: 'Long-term',
+    key: 'longue_duree',
+    shortLabel: 'Companionship',
+    range: '15 years and more',
+    interpretation:
+      'Phase of deep companionship. Emotional intimacy and shared meaning dominate. Expectations around passion are naturally recalibrated. A couple that holds together and supports each other at this stage has achieved something real.',
+    normative_note:
+      'Read the scores against the norms of this phase, not those of a young couple. Stability and co-regulation are worth more than intensity.',
+    accent: '#7F77DD',
+  },
+};
+
+/** Phases (libellés, plages, textes d'interprétation) dans la langue demandée. */
+export function getPhasesMeta(locale: Locale): Record<RelationshipPhase, PhaseMeta> {
+  return pick({ fr: phasesMeta, en: phasesMetaEn }, locale);
+}
+
+/**
  * Calcule la durée en mois entre une date ISO yyyy-mm[-dd] et aujourd'hui.
  * Renvoie undefined si la date n'est pas valide.
  */
@@ -110,10 +167,21 @@ export function getPhase(months: number | undefined): RelationshipPhase {
 }
 
 /**
- * Formate la durée en français : "5 mois", "1 an", "3 ans et 2 mois", etc.
+ * Formate la durée : "5 mois", "1 an", "3 ans et 2 mois" (fr) ;
+ * "5 months", "1 year", "3 years and 2 months" (en).
  */
-export function formatDuration(months: number | undefined): string {
+export function formatDuration(months: number | undefined, locale: Locale = 'fr'): string {
   if (months === undefined) return '';
+  if (locale === 'en') {
+    if (months < 1) return 'less than a month';
+    const monthLbl = (n: number) => (n === 1 ? '1 month' : `${n} months`);
+    if (months < 12) return monthLbl(months);
+    const yrs = Math.floor(months / 12);
+    const remainder = months % 12;
+    const yrLbl = yrs === 1 ? '1 year' : `${yrs} years`;
+    if (remainder === 0) return yrLbl;
+    return `${yrLbl} and ${monthLbl(remainder)}`;
+  }
   if (months < 1) return 'moins d\'un mois';
   if (months < 12) return `${months} mois`;
   const years = Math.floor(months / 12);

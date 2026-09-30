@@ -1,6 +1,23 @@
 'use client';
 import { useState } from 'react';
 import type { Question, Answer } from '../../lib/types';
+import { useLocale } from '../../../../../components/i18n/LocaleProvider';
+import { pick } from '../../../../../lib/i18n';
+
+const STR = {
+  fr: {
+    outOf: (n: number) => `sur ${n}`,
+    notChosen: 'pas encore choisi',
+    choose: (t: number) => `Choisir ${t}`,
+    help: 'Tape sur une valeur ou fais glisser la poignée pour confirmer ta réponse.',
+  },
+  en: {
+    outOf: (n: number) => `out of ${n}`,
+    notChosen: 'not chosen yet',
+    choose: (t: number) => `Choose ${t}`,
+    help: 'Tap a value or drag the handle to confirm your answer.',
+  },
+};
 
 /**
  * v9 : poignée bien visible (rond saillant avec ombre).
@@ -16,6 +33,8 @@ export function SliderQuestion({
   current?: Answer;
   onAnswer: (a: Omit<Answer, 'answeredAt' | 'questionId'>) => void;
 }) {
+  const locale = useLocale();
+  const s = pick(STR, locale);
   const min = question.min ?? 0;
   const max = question.max ?? 10;
   const initialVisual = question.initial_visual_position ?? 5;
@@ -46,7 +65,7 @@ export function SliderQuestion({
           {touched ? value : '–'}
         </div>
         <div className="text-[11px] uppercase tracking-widest text-[#5A5A5A] mt-2 font-medium">
-          {touched ? `sur ${max}` : 'pas encore choisi'}
+          {touched ? s.outOf(max) : s.notChosen}
         </div>
       </div>
 
@@ -110,7 +129,7 @@ export function SliderQuestion({
                   ? 'bg-[#E63E5C] text-white shadow-sm'
                   : 'bg-white border border-[#E8E2DA] text-[#5A5A5A] hover:border-[#E63E5C]/60'
               }`}
-              aria-label={`Choisir ${t}`}
+              aria-label={s.choose(t)}
             >
               {t}
             </button>
@@ -125,7 +144,7 @@ export function SliderQuestion({
 
       {!touched && (
         <p className="text-center text-[12px] text-[#5A5A5A]/80 italic">
-          Tape sur une valeur ou fais glisser la poignée pour confirmer ta réponse.
+          {s.help}
         </p>
       )}
     </div>

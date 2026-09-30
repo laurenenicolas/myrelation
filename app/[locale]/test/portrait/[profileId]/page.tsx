@@ -1,15 +1,59 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import {
-  profiles,
-  getProfileById,
-  attachmentStyles,
-  relationalPatternsMeta,
-} from '../../lib/quiz-data';
+import { profiles, getQuizData } from '../../lib/quiz-data';
 import type { AttachmentStyle, RelationalPattern } from '../../lib/types';
+import { alternatesFor, isLocale, localePath, pick, type Locale } from '../../../../../lib/i18n';
 import { PortraitPersonalization } from './PortraitPersonalization';
 import { BackLink } from './BackLink';
+
+const STR = {
+  fr: {
+    notFoundTitle: 'Portrait introuvable',
+    metaTitle: (name: string) => `${name} : portrait relationnel`,
+    metaDescription: (tagline: string, style: string | undefined) =>
+      `${tagline}. Un des 24 portraits relationnels MyLoveLab : attachement ${style}, forces, points de vigilance et compatibilités.`,
+    unavailable: 'Portrait indisponible',
+    populationLine: (pct: number) => `1 portrait sur 24 · ${pct}% de la population`,
+    quoteOpen: '« ',
+    quoteClose: ' »',
+    composition: 'Composition de ton portrait',
+    attachmentStyle: "Style d'attachement",
+    pattern: 'Pattern relationnel',
+    dynamic: 'La dynamique de couple typique',
+    strengths: 'Tes 4 forces',
+    watchpoints: 'Tes 4 points de vigilance',
+    growthKicker: 'Ton chemin de croissance',
+    growthTitle: 'Où aller maintenant',
+    compat: 'Compatibilités',
+    compatGood: 'Portraits qui matchent bien',
+    compatHard: 'Portraits qui demandent plus de travail',
+  },
+  en: {
+    notFoundTitle: 'Profile not found',
+    metaTitle: (name: string) => {
+      const full = `${name}: relationship profile`;
+      return full.length > 48 ? `${name}: profile` : full;
+    },
+    metaDescription: (tagline: string, style: string | undefined) =>
+      `${tagline}. One of the 24 MyLoveLab relationship profiles: ${style} attachment, strengths, watch points and compatibility.`,
+    unavailable: 'Profile unavailable',
+    populationLine: (pct: number) => `1 profile out of 24 · ${pct}% of the population`,
+    quoteOpen: '“',
+    quoteClose: '”',
+    composition: 'What your profile is made of',
+    attachmentStyle: 'Attachment style',
+    pattern: 'Relationship pattern',
+    dynamic: 'The typical couple dynamic',
+    strengths: 'Your 4 strengths',
+    watchpoints: 'Your 4 watch points',
+    growthKicker: 'Your growth path',
+    growthTitle: 'Where to go from here',
+    compat: 'Compatibility',
+    compatGood: 'Profiles that match well',
+    compatHard: 'Profiles that take more work',
+  },
+};
 
 export function generateStaticParams() {
   return profiles.map((p) => ({ profileId: p.id }));
@@ -18,22 +62,25 @@ export function generateStaticParams() {
 export async function generateMetadata({
   params,
 }: {
-  params: Promise<{ profileId: string }>;
+  params: Promise<{ locale: string; profileId: string }>;
 }): Promise<Metadata> {
-  const { profileId } = await params;
-  const profile = getProfileById(profileId);
-  if (!profile) return { title: 'Portrait introuvable', robots: { index: false } };
+  const { locale: raw, profileId } = await params;
+  const locale: Locale = isLocale(raw) ? raw : 'fr';
+  const s = pick(STR, locale);
+  const data = getQuizData(locale);
+  const profile = data.getProfileById(profileId);
+  if (!profile) return { title: s.notFoundTitle, robots: { index: false } };
 
   const [styleKey] = profileId.split('_') as [AttachmentStyle];
-  const styleName = attachmentStyles[styleKey]?.name?.toLowerCase();
-  const title = `${profile.name} : portrait relationnel`;
-  const description = `${profile.tagline}. Un des 24 portraits relationnels MyLoveLab : attachement ${styleName}, forces, points de vigilance et compatibilités.`;
+  const styleName = data.attachmentStyles[styleKey]?.name?.toLowerCase();
+  const title = s.metaTitle(profile.name);
+  const description = s.metaDescription(profile.tagline, styleName);
   const path = `/test/portrait/${profileId}`;
   return {
     title,
     description,
-    alternates: { canonical: path },
-    openGraph: { title, description, url: path },
+    alternates: alternatesFor(locale, path),
+    openGraph: { title, description, url: localePath(locale, path) },
     twitter: { title, description },
   };
 }
@@ -63,25 +110,28 @@ const PATTERN_COLORS: Record<
 export default async function PortraitPage({
   params,
 }: {
-  params: Promise<{ profileId: string }>;
+  params: Promise<{ locale: string; profileId: string }>;
 }) {
-  const { profileId } = await params;
-  const profile = getProfileById(profileId);
+  const { locale: raw, profileId } = await params;
+  const locale: Locale = isLocale(raw) ? raw : 'fr';
+  const s = pick(STR, locale);
+  const data = getQuizData(locale);
+  const profile = data.getProfileById(profileId);
   if (!profile) return notFound();
 
   const [styleKey, patternKey] = profileId.split('_') as [AttachmentStyle, RelationalPattern];
-  const styleMeta = attachmentStyles[styleKey];
-  const patternMeta = relationalPatternsMeta[patternKey];
+  const styleMeta = data.attachmentStyles[styleKey];
+  const patternMeta = data.relationalPatternsMeta[patternKey];
   const pc = PATTERN_COLORS[patternKey] ?? PATTERN_COLORS.builder;
 
   const renderCompatChip = (id: string) => {
-    const p = getProfileById(id);
+    const p = data.getProfileById(id);
     if (!p) {
       return (
         <span
           key={id}
           className="inline-flex items-center px-3 py-1.5 rounded-full bg-[#F3ECE4] text-[#5A5A5A] text-[13px] font-medium opacity-60 cursor-not-allowed"
-          title="Portrait indisponible"
+          title={s.unavailable}
         >
           {id.replace('_', ' ')}
         </span>
@@ -101,7 +151,7 @@ export default async function PortraitPage({
         >
           <div className="relative space-y-4">
             <p className="text-[11px] uppercase tracking-widest text-white/70 font-semibold">
-              1 portrait sur 24 · {profile.population_pct}% de la population
+              {s.populationLine(profile.population_pct)}
             </p>
             <h1
               className="font-display text-[36px] sm:text-[44px] leading-[1.05]"
@@ -121,7 +171,9 @@ export default async function PortraitPage({
                 textWrap: 'balance',
               }}
             >
-              « {profile.signature_quote} »
+              {s.quoteOpen}
+              {profile.signature_quote}
+              {s.quoteClose}
             </blockquote>
           </div>
         </header>
@@ -137,7 +189,7 @@ export default async function PortraitPage({
             className="font-display text-xl"
             style={{ letterSpacing: '-0.035em', color: pc.deep, fontWeight: 700 }}
           >
-            Composition de ton portrait
+            {s.composition}
           </h2>
           <div className="grid sm:grid-cols-2 gap-4">
             <div>
@@ -145,7 +197,7 @@ export default async function PortraitPage({
                 className="text-[11px] uppercase tracking-widest font-semibold"
                 style={{ color: pc.deep, opacity: 0.7 }}
               >
-                Style d&apos;attachement
+                {s.attachmentStyle}
               </p>
               <p className="mt-1 font-semibold text-[#2A2A2A]">{styleMeta?.name}</p>
               <p className="mt-1 text-[13px] text-[#5A5A5A] leading-relaxed">
@@ -157,7 +209,7 @@ export default async function PortraitPage({
                 className="text-[11px] uppercase tracking-widest font-semibold"
                 style={{ color: pc.deep, opacity: 0.7 }}
               >
-                Pattern relationnel
+                {s.pattern}
               </p>
               <p className="mt-1 font-semibold text-[#2A2A2A]">{patternMeta?.name}</p>
               <p className="mt-1 text-[13px] text-[#5A5A5A] leading-relaxed">
@@ -179,7 +231,7 @@ export default async function PortraitPage({
             className="font-display text-2xl text-[#2A2A2A]"
             style={{ letterSpacing: '-0.035em', fontWeight: 700 }}
           >
-            La dynamique de couple typique
+            {s.dynamic}
           </h2>
           <p className="text-[15px] text-[#5A5A5A] leading-relaxed bg-white rounded-3xl border border-[#E8E2DA] p-6">
             {profile.typical_couple_dynamic}
@@ -192,7 +244,7 @@ export default async function PortraitPage({
               className="font-display text-xl text-[#2A2A2A]"
               style={{ letterSpacing: '-0.035em', fontWeight: 700 }}
             >
-              Tes 4 forces
+              {s.strengths}
             </h3>
             <ul className="space-y-2.5">
               {profile.strengths.map((s, i) => (
@@ -208,7 +260,7 @@ export default async function PortraitPage({
               className="font-display text-xl text-[#2A2A2A]"
               style={{ letterSpacing: '-0.035em', fontWeight: 700 }}
             >
-              Tes 4 points de vigilance
+              {s.watchpoints}
             </h3>
             <ul className="space-y-2.5">
               {profile.watchpoints.map((w, i) => (
@@ -232,13 +284,13 @@ export default async function PortraitPage({
             className="text-[11px] uppercase tracking-widest font-semibold"
             style={{ color: pc.deep, opacity: 0.7 }}
           >
-            Ton chemin de croissance
+            {s.growthKicker}
           </p>
           <h3
             className="font-display text-xl"
             style={{ letterSpacing: '-0.035em', color: pc.deep, fontWeight: 700 }}
           >
-            Où aller maintenant
+            {s.growthTitle}
           </h3>
           <p className="text-[15px] text-[#2A2A2A] leading-relaxed">{profile.growth_path}</p>
         </section>
@@ -248,11 +300,11 @@ export default async function PortraitPage({
             className="font-display text-xl text-[#2A2A2A]"
             style={{ letterSpacing: '-0.035em', fontWeight: 700 }}
           >
-            Compatibilités
+            {s.compat}
           </h3>
           <div>
             <p className="text-[11px] uppercase tracking-widest text-[#5F8862] font-semibold mb-2">
-              Portraits qui matchent bien
+              {s.compatGood}
             </p>
             <ul className="flex flex-wrap gap-2">
               {profile.compatibility_top_3.map((id) => {
@@ -261,7 +313,7 @@ export default async function PortraitPage({
                   return (
                     <li key={id}>
                       <Link
-                        href={`/test/portrait/${id}`}
+                        href={localePath(locale, `/test/portrait/${id}`)}
                         className="inline-flex items-center px-3 py-1.5 rounded-full bg-[#5F8862]/10 text-[#5F8862] text-[13px] font-medium hover:bg-[#5F8862]/20"
                       >
                         {r.name}
@@ -275,7 +327,7 @@ export default async function PortraitPage({
           </div>
           <div>
             <p className="text-[11px] uppercase tracking-widest text-[#9B7C3F] font-semibold mb-2">
-              Portraits qui demandent plus de travail
+              {s.compatHard}
             </p>
             <ul className="flex flex-wrap gap-2">
               {profile.compatibility_difficult.map((id) => {
@@ -284,7 +336,7 @@ export default async function PortraitPage({
                   return (
                     <li key={id}>
                       <Link
-                        href={`/test/portrait/${id}`}
+                        href={localePath(locale, `/test/portrait/${id}`)}
                         className="inline-flex items-center px-3 py-1.5 rounded-full bg-[#9B7C3F]/10 text-[#9B7C3F] text-[13px] font-medium hover:bg-[#9B7C3F]/20"
                       >
                         {r.name}

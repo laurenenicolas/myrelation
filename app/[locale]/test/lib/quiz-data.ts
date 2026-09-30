@@ -1,5 +1,8 @@
 import quizJson from '../data/quiz.json';
 import profilesJson from '../data/profiles.json';
+import quizEnJson from '../data/quiz.en.json';
+import profilesEnJson from '../data/profiles.en.json';
+import type { Locale } from '../../../../lib/i18n';
 import type {
   AdaptiveBranch,
   Block,
@@ -39,17 +42,25 @@ export const relationalPatternsMeta = profilesJson.relational_patterns as Record
   { name: string; description: string; core_strength: string }
 >;
 
-const flat: Question[] = [];
-for (const block of blocks) {
-  for (const q of block.questions) flat.push(q);
-}
-for (const id of Object.keys(adaptiveBranches)) {
-  const b = adaptiveBranches[id];
-  flat.push({ ...b, id });
+/** Index id → question (questions des blocs + branches adaptatives). */
+function indexQuestions(
+  blockList: Block[],
+  branches: Record<string, AdaptiveBranch>,
+): Record<string, Question> {
+  const flat: Question[] = [];
+  for (const block of blockList) {
+    for (const q of block.questions) flat.push(q);
+  }
+  for (const id of Object.keys(branches)) {
+    const b = branches[id];
+    flat.push({ ...b, id });
+  }
+  const index: Record<string, Question> = {};
+  for (const q of flat) index[q.id] = q;
+  return index;
 }
 
-const byId: Record<string, Question> = {};
-for (const q of flat) byId[q.id] = q;
+const byId = indexQuestions(blocks, adaptiveBranches);
 
 export function getQuestionById(id: string): Question | undefined {
   return byId[id];
@@ -141,4 +152,92 @@ export function getDimensionLevel(score: number): DimensionLevel {
   if (score <= 50) return 'a_renforcer';
   if (score <= 70) return 'solide';
   return 'excellent';
+}
+
+/* ---------------------------------------------------------------------------
+ * Version anglaise (mêmes identifiants, seuls les textes affichés changent)
+ * -------------------------------------------------------------------------*/
+
+export const dimensionLabelsEn: Record<DimensionId, string> = {
+  communication: 'Communication',
+  affection_appreciation: 'Languages',
+  conflits_reparation: 'Conflict',
+  intimite: 'Intimacy',
+  confiance_attachement: 'Attachment',
+  engagement_projet: 'Project',
+  soutien_coregulation: 'Trust',
+};
+
+export const dimensionFullLabelsEn: Record<DimensionId, string> = {
+  communication: 'Communication and listening',
+  affection_appreciation: 'Love languages',
+  conflits_reparation: 'Conflict management',
+  intimite: 'Intimacy and desire',
+  confiance_attachement: 'Attachment and security',
+  engagement_projet: 'Shared project',
+  soutien_coregulation: 'Trust and support',
+};
+
+// Mêmes couleurs et mêmes seuils que la version française, libellés anglais.
+export const dimensionLevelMetaEn: typeof dimensionLevelMeta = {
+  fragile: { ...dimensionLevelMeta.fragile, label: 'fragile' },
+  a_renforcer: { ...dimensionLevelMeta.a_renforcer, label: 'to strengthen' },
+  solide: { ...dimensionLevelMeta.solide, label: 'solid' },
+  excellent: { ...dimensionLevelMeta.excellent, label: 'excellent' },
+};
+
+/**
+ * Toutes les données du questionnaire et des portraits dans une langue.
+ * Les identifiants sont identiques en français et en anglais.
+ */
+export type QuizData = {
+  blocks: Block[];
+  adaptiveBranches: Record<string, AdaptiveBranch>;
+  profiles: ProfileData[];
+  attachmentStyles: typeof attachmentStyles;
+  relationalPatternsMeta: typeof relationalPatternsMeta;
+  dimensionLabels: Record<DimensionId, string>;
+  dimensionFullLabels: Record<DimensionId, string>;
+  dimensionLevelMeta: typeof dimensionLevelMeta;
+  getQuestionById: (id: string) => Question | undefined;
+  getProfileById: (id: string) => ProfileData | undefined;
+};
+
+const QUIZ_DATA_FR: QuizData = {
+  blocks,
+  adaptiveBranches,
+  profiles,
+  attachmentStyles,
+  relationalPatternsMeta,
+  dimensionLabels,
+  dimensionFullLabels,
+  dimensionLevelMeta,
+  getQuestionById,
+  getProfileById,
+};
+
+const blocksEn = quizEnJson.blocks as unknown as Block[];
+const adaptiveBranchesEn = quizEnJson.adaptive_branches as unknown as Record<
+  string,
+  AdaptiveBranch
+>;
+const profilesListEn = profilesEnJson.profiles_24 as unknown as ProfileData[];
+const byIdEn = indexQuestions(blocksEn, adaptiveBranchesEn);
+
+// Construit une seule fois (constante de module).
+const QUIZ_DATA_EN: QuizData = {
+  blocks: blocksEn,
+  adaptiveBranches: adaptiveBranchesEn,
+  profiles: profilesListEn,
+  attachmentStyles: profilesEnJson.attachment_styles as typeof attachmentStyles,
+  relationalPatternsMeta: profilesEnJson.relational_patterns as typeof relationalPatternsMeta,
+  dimensionLabels: dimensionLabelsEn,
+  dimensionFullLabels: dimensionFullLabelsEn,
+  dimensionLevelMeta: dimensionLevelMetaEn,
+  getQuestionById: (id) => byIdEn[id],
+  getProfileById: (id) => profilesListEn.find((p) => p.id === id),
+};
+
+export function getQuizData(locale: Locale): QuizData {
+  return locale === 'en' ? QUIZ_DATA_EN : QUIZ_DATA_FR;
 }

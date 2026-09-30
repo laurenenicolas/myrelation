@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { profiles, dimensionFullLabels } from './lib/quiz-data';
+import { getQuizData } from './lib/quiz-data';
 import type { DimensionId } from './lib/types';
 import { localePath, pick, type Locale } from '../../../lib/i18n';
 import {
@@ -231,7 +231,8 @@ const STR: Record<Locale, TestStr> = {
 
 export function TestSeoContent({ locale = 'fr' }: { locale?: Locale }) {
   const s = pick(STR, locale);
-  const p = (path: string) => localePath(locale, path);
+  const { profiles, dimensionFullLabels } = getQuizData(locale);
+  const p =(path: string) => localePath(locale, path);
   const linkClass = 'text-[#E63E5C] font-medium hover:underline';
 
   return (

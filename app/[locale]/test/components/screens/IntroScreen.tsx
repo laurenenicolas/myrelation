@@ -3,6 +3,49 @@ import { useState } from 'react';
 import { useQuizStore } from '../../lib/store';
 import type { GenderIdentity, CoupleConfiguration } from '../../lib/types';
 import { QuizHeader } from '../QuizHeader';
+import { useLocale } from '../../../../../components/i18n/LocaleProvider';
+import { pick } from '../../../../../lib/i18n';
+
+const STR = {
+  fr: {
+    eyebrow: 'Le test MyLoveLab',
+    title: 'Découvre tes portraits relationnels en 15 minutes',
+    bullet1: '· Une cinquantaine de questions adaptatives sur 7 dimensions de couple',
+    bullet2: "· Sois honnête, rien n'est jugé. Tes réponses ne servent qu'à toi.",
+    bullet3: '· 100% confidentiel, gratuit, et tu peux passer une question si besoin.',
+    genderPrompt: 'Pour commencer · Comment tu te définis ?',
+    genders: { woman: 'Femme', man: 'Homme', non_binary: 'Non binaire', other: 'Autre' },
+    configPrompt: "Et votre couple, c'est plutôt ?",
+    configs: {
+      different_gender: 'Un couple de genres différents',
+      same_gender: 'Un couple de même genre',
+      non_binary_couple: 'Avec une personne non binaire',
+      prefer_not_say: 'Je préfère ne pas préciser',
+    },
+    start: 'Commencer le test',
+    choose: 'Choisis tes options pour commencer',
+    disclaimer: 'Le test ne remplace pas une thérapie de couple.',
+  },
+  en: {
+    eyebrow: 'The MyLoveLab test',
+    title: 'Discover your relationship profiles in 15 minutes',
+    bullet1: '· About fifty adaptive questions across 7 dimensions of a couple',
+    bullet2: "· Be honest, nothing is judged. Your answers are only for you.",
+    bullet3: '· 100% confidential, free, and you can skip a question if you need to.',
+    genderPrompt: 'To begin · How do you identify?',
+    genders: { woman: 'Woman', man: 'Man', non_binary: 'Non-binary', other: 'Other' },
+    configPrompt: 'And your couple, is it more like?',
+    configs: {
+      different_gender: 'A couple of different genders',
+      same_gender: 'A couple of the same gender',
+      non_binary_couple: 'With a non-binary person',
+      prefer_not_say: 'I prefer not to say',
+    },
+    start: 'Start the test',
+    choose: 'Pick your options to begin',
+    disclaimer: 'The test does not replace couples therapy.',
+  },
+};
 
 /**
  * v9 : intro fusionnée avec Q3 (genre) et Q4 (config couple).
@@ -10,6 +53,8 @@ import { QuizHeader } from '../QuizHeader';
  * son genre puis sa config, et le quiz démarre directement.
  */
 export function IntroScreen() {
+  const locale = useLocale();
+  const s = pick(STR, locale);
   const startQuiz = useQuizStore((s) => s.startQuiz);
   const setAnswerById = useQuizStore((s) => s.setAnswerById);
   const existing = useQuizStore((s) => s.answers);
@@ -44,32 +89,32 @@ export function IntroScreen() {
         <div className="max-w-xl w-full space-y-10">
         <header className="text-center space-y-4">
           <span className="inline-block text-[11px] font-semibold uppercase tracking-[0.18em] text-[#E63E5C]">
-            Le test MyLoveLab
+            {s.eyebrow}
           </span>
           {/* h2 : le h1 de /test est rendu côté serveur (TestSeoContent) */}
           <h2
             className="font-display text-[28px] sm:text-5xl lg:text-[56px] text-[#2A2A2A] leading-[1.1] sm:leading-[1.05]"
             style={{ letterSpacing: '-0.02em', overflowWrap: 'break-word', wordBreak: 'break-word' }}
           >
-            Découvre tes portraits relationnels en 15 minutes
+            {s.title}
           </h2>
           <ul className="text-[14.5px] text-[#5A5A5A] leading-relaxed space-y-1 pt-2">
-            <li>· Une cinquantaine de questions adaptatives sur 7 dimensions de couple</li>
-            <li>· Sois honnête, rien n'est jugé. Tes réponses ne servent qu'à toi.</li>
-            <li>· 100% confidentiel, gratuit, et tu peux passer une question si besoin.</li>
+            <li>{s.bullet1}</li>
+            <li>{s.bullet2}</li>
+            <li>{s.bullet3}</li>
           </ul>
         </header>
 
         <section className="space-y-4">
           <p className="text-[13px] uppercase tracking-widest text-[#5A5A5A] font-semibold text-center">
-            Pour commencer · Comment tu te définis ?
+            {s.genderPrompt}
           </p>
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
             {[
-              { key: 'woman', label: 'Femme' },
-              { key: 'man', label: 'Homme' },
-              { key: 'non_binary', label: 'Non binaire' },
-              { key: 'other', label: 'Autre' },
+              { key: 'woman', label: s.genders.woman },
+              { key: 'man', label: s.genders.man },
+              { key: 'non_binary', label: s.genders.non_binary },
+              { key: 'other', label: s.genders.other },
             ].map((o) => {
               const active = gender === o.key;
               return (
@@ -93,14 +138,14 @@ export function IntroScreen() {
         {gender !== '' && (
           <section className="space-y-4 animate-mr-fade-in">
             <p className="text-[13px] uppercase tracking-widest text-[#5A5A5A] font-semibold text-center">
-              Et votre couple, c'est plutôt ?
+              {s.configPrompt}
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
               {[
-                { key: 'different_gender', label: 'Un couple de genres différents' },
-                { key: 'same_gender', label: 'Un couple de même genre' },
-                { key: 'non_binary_couple', label: 'Avec une personne non binaire' },
-                { key: 'prefer_not_say', label: 'Je préfère ne pas préciser' },
+                { key: 'different_gender', label: s.configs.different_gender },
+                { key: 'same_gender', label: s.configs.same_gender },
+                { key: 'non_binary_couple', label: s.configs.non_binary_couple },
+                { key: 'prefer_not_say', label: s.configs.prefer_not_say },
               ].map((o) => {
                 const active = config === o.key;
                 return (
@@ -134,7 +179,7 @@ export function IntroScreen() {
             }`}
             style={{ minHeight: 60 }}
           >
-            {ready ? 'Commencer le test' : 'Choisis tes options pour commencer'}
+            {ready ? s.start : s.choose}
             {ready && (
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
                 <path
@@ -148,7 +193,7 @@ export function IntroScreen() {
             )}
           </button>
           <p className="text-center text-xs text-[#5A5A5A]/70">
-            Le test ne remplace pas une thérapie de couple.
+            {s.disclaimer}
           </p>
         </div>
         </div>

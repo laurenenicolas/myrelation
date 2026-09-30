@@ -2,6 +2,13 @@
 import { useState } from 'react';
 import type { Question, Answer } from '../../lib/types';
 import { negativityWeightedAverage } from '../../lib/scoring';
+import { useLocale } from '../../../../../components/i18n/LocaleProvider';
+import { pick } from '../../../../../lib/i18n';
+
+const STR = {
+  fr: { max: (n: number) => `${n} maximum` },
+  en: { max: (n: number) => `Up to ${n}` },
+};
 
 export function MultiSelectScenarioQuestion({
   question,
@@ -12,6 +19,8 @@ export function MultiSelectScenarioQuestion({
   current?: Answer;
   onAnswer: (a: Omit<Answer, 'answeredAt' | 'questionId'>) => void;
 }) {
+  const locale = useLocale();
+  const s = pick(STR, locale);
   const [selected, setSelected] = useState<string[]>(current?.selected ?? []);
   const maxSel = question.max_select ?? 3;
 
@@ -43,7 +52,7 @@ export function MultiSelectScenarioQuestion({
         </div>
       )}
       {showCap && (
-        <p className="text-[12px] text-[#5A5A5A]">{maxSel} maximum</p>
+        <p className="text-[12px] text-[#5A5A5A]">{s.max(maxSel)}</p>
       )}
       <div className="space-y-2.5">
         {question.options?.map((opt) => {

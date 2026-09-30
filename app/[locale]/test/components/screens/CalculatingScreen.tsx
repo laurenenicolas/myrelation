@@ -1,16 +1,32 @@
 'use client';
 import { useEffect, useState } from 'react';
 import { useQuizStore } from '../../lib/store';
+import { useLocale } from '../../../../../components/i18n/LocaleProvider';
+import { pick } from '../../../../../lib/i18n';
 import { QuizHeader } from '../QuizHeader';
 
-const MESSAGES = [
-  'On analyse tes réponses…',
-  'On croise les indicateurs des 7 dimensions…',
-  'On identifie tes 3 portraits dominants…',
-  'On prépare ton analyse personnalisée…',
-];
+const STR = {
+  fr: {
+    messages: [
+      'On analyse tes réponses…',
+      'On croise les indicateurs des 7 dimensions…',
+      'On identifie tes 3 portraits dominants…',
+      'On prépare ton analyse personnalisée…',
+    ],
+  },
+  en: {
+    messages: [
+      'Analyzing your answers…',
+      'Cross-checking the indicators across the 7 dimensions…',
+      'Identifying your 3 dominant profiles…',
+      'Preparing your personalized analysis…',
+    ],
+  },
+};
 
 export function CalculatingScreen() {
+  const locale = useLocale();
+  const MESSAGES = pick(STR, locale).messages;
   const setPhase = useQuizStore((s) => s.setPhase);
   const [step, setStep] = useState(0);
 
@@ -21,7 +37,7 @@ export function CalculatingScreen() {
       clearInterval(t1);
       clearTimeout(t2);
     };
-  }, [setPhase]);
+  }, [setPhase, MESSAGES.length]);
 
   return (
     <div className="min-h-screen flex flex-col" style={{ background: '#FFF8F0' }}>

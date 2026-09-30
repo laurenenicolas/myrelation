@@ -1,5 +1,12 @@
 'use client';
 import Link from 'next/link';
+import { useLocale } from '../../../../components/i18n/LocaleProvider';
+import { localePath, pick } from '../../../../lib/i18n';
+
+const STR = {
+  fr: { home: "MyLoveLab, retour à l'accueil" },
+  en: { home: 'MyLoveLab, back to home' },
+};
 
 /**
  * En-tête commun aux écrans du quiz (intro, quiz, calcul, résultats).
@@ -11,6 +18,8 @@ export function QuizHeader({
 }: {
   variant?: 'default' | 'compact';
 }) {
+  const locale = useLocale();
+  const s = pick(STR, locale);
   const isCompact = variant === 'compact';
   const height = isCompact ? 32 : 38;
   const ratio = 1689 / 424;
@@ -33,8 +42,8 @@ export function QuizHeader({
         style={{ height: isCompact ? 60 : 68 }}
       >
         <Link
-          href="/"
-          aria-label="MyLoveLab, retour à l'accueil"
+          href={localePath(locale, '/')}
+          aria-label={s.home}
           style={{ display: 'inline-flex', alignItems: 'center' }}
         >
           {/* eslint-disable-next-line @next/next/no-img-element */}

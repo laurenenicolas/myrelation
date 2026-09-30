@@ -1,18 +1,42 @@
 'use client';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useQuizStore } from '../../lib/store';
-import {
-  blocks,
-  adaptiveBranches,
-  getQuestionById,
-  designSystem,
-} from '../../lib/quiz-data';
-import type { Answer, Question } from '../../lib/types';
+import { designSystem, getQuizData } from '../../lib/quiz-data';
+import type { Answer, Question, Block, AdaptiveBranch } from '../../lib/types';
+import { useLocale } from '../../../../../components/i18n/LocaleProvider';
+import { pick } from '../../../../../lib/i18n';
 import { QuestionRenderer } from '../questions/QuestionRenderer';
 import { QuizProgress } from '../QuizProgress';
 import { QuizHeader } from '../QuizHeader';
 
-function findBlockForQuestion(qid: string) {
+const STR = {
+  fr: {
+    done: 'Test terminé.',
+    previous: '← Précédent',
+    seeResults: 'Voir mes résultats',
+    next: 'Continuer',
+    nextArrow: 'Continuer →',
+    continueNow: 'Continuer maintenant',
+    waitingAria: 'En attente de réponse',
+    waiting: 'En attente…',
+  },
+  en: {
+    done: 'Test complete.',
+    previous: '← Previous',
+    seeResults: 'See my results',
+    next: 'Continue',
+    nextArrow: 'Continue →',
+    continueNow: 'Continue now',
+    waitingAria: 'Waiting for an answer',
+    waiting: 'Waiting…',
+  },
+};
+
+function findBlockForQuestion(
+  qid: string,
+  blocks: Block[],
+  adaptiveBranches: Record<string, AdaptiveBranch>,
+) {
   for (const b of blocks) {
     if (b.questions.some((q) => q.id === qid)) return b;
   }
@@ -29,6 +53,9 @@ const AUTO_ADVANCE_CHOICE_MS = 450;
 const AUTO_ADVANCE_SLIDER_MS = 1200;
 
 export function QuizScreen() {
+  const locale = useLocale();
+  const s = pick(STR, locale);
+  const { blocks, adaptiveBranches, getQuestionById } = getQuizData(locale);
   const sequence = useQuizStore((s) => s.sequence);
   const cursor = useQuizStore((s) => s.cursor);
   const answers = useQuizStore((s) => s.answers);
@@ -39,11 +66,13 @@ export function QuizScreen() {
   const currentId = sequence[cursor];
   const question = useMemo<Question | undefined>(
     () => (currentId ? getQuestionById(currentId) : undefined),
-    [currentId],
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [currentId, locale],
   );
   const block = useMemo(
-    () => (currentId ? findBlockForQuestion(currentId) : null),
-    [currentId],
+    () => (currentId ? findBlockForQuestion(currentId, blocks, adaptiveBranches) : null),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [currentId, locale],
   );
 
   // Auto-advance interaction counter: increments each time the user answers
@@ -94,7 +123,7 @@ export function QuizScreen() {
   if (!question || !block) {
     return (
       <div className="min-h-screen flex items-center justify-center p-6">
-        <p className="text-[#5A5A5A]">Test terminé.</p>
+        <p className="text-[#5A5A5A]">{s.done}</p>
       </div>
     );
   }
@@ -176,7 +205,7 @@ export function QuizScreen() {
               disabled={cursor === 0}
               className="text-sm text-[#5A5A5A] hover:text-[#E63E5C] disabled:opacity-30 disabled:hover:text-[#5A5A5A]"
             >
-              ← Précédent
+              {s.previous}
             </button>
 
             {showContinueAlways ? (
@@ -190,7 +219,7 @@ export function QuizScreen() {
                     : 'bg-[#E8E2DA] text-[#A0A0A0] cursor-not-allowed'
                 }`}
               >
-                {isLast ? 'Voir mes résultats' : 'Continuer'}
+                {isLast ? s.seeResults : s.next}
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
                   <path
                     d="M5 12h14m0 0-5-5m5 5-5 5"
@@ -211,9 +240,9 @@ export function QuizScreen() {
                     ? 'text-[#E63E5C] hover:underline'
                     : 'text-[#C4BDB3] cursor-not-allowed'
                 }`}
-                aria-label={isAnswered ? 'Continuer maintenant' : 'En attente de réponse'}
+                aria-label={isAnswered ? s.continueNow : s.waitingAria}
               >
-                {isAnswered ? 'Continuer →' : 'En attente…'}
+                {isAnswered ? s.nextArrow : s.waiting}
               </button>
             )}
           </div>

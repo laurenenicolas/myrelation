@@ -1,6 +1,19 @@
 'use client';
 import { useState } from 'react';
 import type { Question, Answer } from '../../lib/types';
+import { useLocale } from '../../../../../components/i18n/LocaleProvider';
+import { pick } from '../../../../../lib/i18n';
+
+const STR = {
+  fr: {
+    hint: "De la plus importante à la moins importante. Tape dans l'ordre de ta préférence, le plus important d'abord. Re-tape pour retirer.",
+    remaining: (n: number) => `${n} encore à classer`,
+  },
+  en: {
+    hint: 'From most important to least important. Tap in the order of your preference, the most important first. Tap again to remove.',
+    remaining: (n: number) => `${n} left to rank`,
+  },
+};
 
 /**
  * v9 : tap-to-order. L'utilisateur tape les items dans l'ordre de sa préférence.
@@ -15,6 +28,8 @@ export function RankPrioritiesQuestion({
   current?: Answer;
   onAnswer: (a: Omit<Answer, 'answeredAt' | 'questionId'>) => void;
 }) {
+  const locale = useLocale();
+  const s = pick(STR, locale);
   const items = question.items ?? [];
   const [ranked, setRanked] = useState<string[]>(current?.ranked ?? []);
 
@@ -32,8 +47,7 @@ export function RankPrioritiesQuestion({
   return (
     <div className="space-y-5">
       <p className="text-[13px] text-[#5A5A5A] leading-relaxed">
-        De la plus importante à la moins importante. Tape dans l&apos;ordre de ta
-        préférence, le plus important d&apos;abord. Re-tape pour retirer.
+        {s.hint}
       </p>
 
       <div className="space-y-2.5">
@@ -70,7 +84,7 @@ export function RankPrioritiesQuestion({
 
       {ranked.length > 0 && ranked.length < items.length && (
         <p className="text-center text-[12px] text-[#5A5A5A]/80 italic">
-          {items.length - ranked.length} encore à classer
+          {s.remaining(items.length - ranked.length)}
         </p>
       )}
     </div>

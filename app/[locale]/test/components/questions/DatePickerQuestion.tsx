@@ -2,11 +2,35 @@
 import { useEffect, useState } from 'react';
 import type { Question, Answer } from '../../lib/types';
 import { useQuizStore } from '../../lib/store';
+import { useLocale } from '../../../../../components/i18n/LocaleProvider';
+import { pick } from '../../../../../lib/i18n';
 
-const MONTHS = [
-  'Janvier', 'Février', 'Mars', 'Avril', 'Mai', 'Juin',
-  'Juillet', 'Août', 'Septembre', 'Octobre', 'Novembre', 'Décembre',
-];
+const STR = {
+  fr: {
+    months: [
+      'Janvier', 'Février', 'Mars', 'Avril', 'Mai', 'Juin',
+      'Juillet', 'Août', 'Septembre', 'Octobre', 'Novembre', 'Décembre',
+    ],
+    day: 'Jour',
+    month: 'Mois',
+    year: 'Année',
+    tooYoungTitle: 'Le test s’adresse aux personnes de 15 ans et plus.',
+    tooYoungBody:
+      ' Il aborde la vie de couple, y compris l’intimité, et garde tes réponses sur ton appareil : on préfère t’attendre un peu. Merci d’avoir eu envie de le passer, à bientôt.',
+  },
+  en: {
+    months: [
+      'January', 'February', 'March', 'April', 'May', 'June',
+      'July', 'August', 'September', 'October', 'November', 'December',
+    ],
+    day: 'Day',
+    month: 'Month',
+    year: 'Year',
+    tooYoungTitle: 'The test is for people aged 15 and over.',
+    tooYoungBody:
+      ' It covers life as a couple, including intimacy, and keeps your answers on your device: we would rather wait for you a little. Thank you for wanting to take it, see you soon.',
+  },
+};
 
 type PickerStyle = 'dropdown_day_month_year' | 'dropdown_month_year';
 
@@ -29,6 +53,8 @@ export function DatePickerQuestion({
   current?: Answer;
   onAnswer: (a: Omit<Answer, 'answeredAt' | 'questionId'>) => void;
 }) {
+  const locale = useLocale();
+  const s = pick(STR, locale);
   const pickerStyle: PickerStyle =
     ((question as unknown as { picker_style?: PickerStyle }).picker_style) ??
     'dropdown_day_month_year';
@@ -99,9 +125,9 @@ export function DatePickerQuestion({
               value={day}
               onChange={(e) => setDay(e.target.value)}
               className={selectClass}
-              aria-label="Jour"
+              aria-label={s.day}
             >
-              <option value="">Jour</option>
+              <option value="">{s.day}</option>
               {days.map((d) => (
                 <option key={d} value={d}>
                   {parseInt(d, 10)}
@@ -116,10 +142,10 @@ export function DatePickerQuestion({
             value={month}
             onChange={(e) => setMonth(e.target.value)}
             className={selectClass}
-            aria-label="Mois"
+            aria-label={s.month}
           >
-            <option value="">Mois</option>
-            {MONTHS.map((m, i) => (
+            <option value="">{s.month}</option>
+            {s.months.map((m, i) => (
               <option key={i} value={String(i + 1).padStart(2, '0')}>
                 {m}
               </option>
@@ -132,9 +158,9 @@ export function DatePickerQuestion({
             value={year}
             onChange={(e) => setYear(e.target.value)}
             className={selectClass}
-            aria-label="Année"
+            aria-label={s.year}
           >
-            <option value="">Année</option>
+            <option value="">{s.year}</option>
             {years.map((y) => (
               <option key={y} value={y}>
                 {y}
@@ -149,8 +175,8 @@ export function DatePickerQuestion({
           role="alert"
           className="p-4 rounded-2xl bg-white border border-[#E8E2DA] text-[14px] text-[#2A2A2A] leading-relaxed"
         >
-          <strong>Le test s’adresse aux personnes de 15 ans et plus.</strong> Il aborde la vie de couple, y compris l’intimité, et
-          garde tes réponses sur ton appareil : on préfère t’attendre un peu. Merci d’avoir eu envie de le passer, à bientôt.
+          <strong>{s.tooYoungTitle}</strong>
+          {s.tooYoungBody}
         </div>
       )}
     </div>

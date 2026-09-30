@@ -8,6 +8,13 @@ import { ScenarioQuestion } from './ScenarioQuestion';
 import { RankPrioritiesQuestion } from './RankPrioritiesQuestion';
 import { DatePickerQuestion } from './DatePickerQuestion';
 import { TextInputQuestion } from './TextInputQuestion';
+import { useLocale } from '../../../../../components/i18n/LocaleProvider';
+import { pick } from '../../../../../lib/i18n';
+
+const STR = {
+  fr: { unknown: 'Type de question inconnu :' },
+  en: { unknown: 'Unknown question type:' },
+};
 
 /**
  * v9.2 : formulation neutre par défaut, on ne fait plus d'accord de genre.
@@ -22,6 +29,8 @@ export function QuestionRenderer({
   current?: Answer;
   onAnswer: (a: Omit<Answer, 'answeredAt' | 'questionId'>) => void;
 }) {
+  const locale = useLocale();
+  const s = pick(STR, locale);
   switch (question.type) {
     case 'choice':
       return <ChoiceQuestion question={question} current={current} onAnswer={onAnswer} />;
@@ -48,6 +57,6 @@ export function QuestionRenderer({
     case 'text_input':
       return <TextInputQuestion question={question} current={current} onAnswer={onAnswer} />;
     default:
-      return <p className="text-red-500">Type de question inconnu : {question.type}</p>;
+      return <p className="text-red-500">{s.unknown} {question.type}</p>;
   }
 }

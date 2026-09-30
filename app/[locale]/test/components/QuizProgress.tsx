@@ -1,5 +1,12 @@
 'use client';
-import { blocks } from '../lib/quiz-data';
+import { useLocale } from '../../../../components/i18n/LocaleProvider';
+import { pick } from '../../../../lib/i18n';
+import { getQuizData } from '../lib/quiz-data';
+
+const STR = {
+  fr: { block: 'Bloc', of: 'sur' },
+  en: { block: 'Block', of: 'of' },
+};
 
 const BRAND = '#E63E5C';
 const TRACK = '#E8E2DA';
@@ -25,6 +32,9 @@ export function QuizProgress({
   /** @deprecated kept for backward compat */
   blockColor?: string;
 }) {
+  const locale = useLocale();
+  const s = pick(STR, locale);
+  const { blocks } = getQuizData(locale);
   const blockCount = blocks.length;
 
   // Progression globale (0 → 1) sur l'ensemble de la séquence.
@@ -80,7 +90,7 @@ export function QuizProgress({
       </div>
       <div className="mt-3 flex items-center justify-between text-[11px] uppercase tracking-widest text-[#5A5A5A]">
         <span className="font-semibold">
-          Bloc {currentBlockIndex} sur {blockCount}
+          {s.block} {currentBlockIndex} {s.of} {blockCount}
         </span>
         <span>{blocks[currentBlockIndex - 1]?.label}</span>
       </div>
