@@ -1,5 +1,6 @@
 import type { LevelV2 } from './level-types';
 import type { DimensionKey, LevelData, SessionData } from './types';
+import type { Locale } from '../../../../lib/i18n';
 import communicationNiveau1 from '../content/communication/niveau-1.json';
 import communicationNiveau2 from '../content/communication/niveau-2.json';
 import communicationNiveau3 from '../content/communication/niveau-3.json';
@@ -167,8 +168,26 @@ const V2_LEVELS: Partial<Record<DimensionKey, Record<number, LevelV2>>> = {
   },
 };
 
-export function getLevelV2(dim: DimensionKey, niveau: number): LevelV2 | null {
+/**
+ * Registre des niveaux traduits en anglais (content/en/<dimension>/), rempli
+ * au fur et à mesure de la traduction (phase 5 du plan i18n). Un niveau
+ * absent ici est servi en français : la progression est commune aux deux
+ * langues (mêmes identifiants), seul le texte change.
+ */
+const V2_LEVELS_EN: Partial<Record<DimensionKey, Record<number, LevelV2>>> = {};
+
+export function getLevelV2(dim: DimensionKey, niveau: number, locale: Locale = 'fr'): LevelV2 | null {
+  if (locale === 'en') {
+    const en = V2_LEVELS_EN[dim]?.[niveau];
+    if (en) return en;
+  }
   return V2_LEVELS[dim]?.[niveau] ?? null;
+}
+
+/** Vrai si le niveau existe dans la langue demandée (sans repli). */
+export function hasLevelIn(dim: DimensionKey, niveau: number, locale: Locale): boolean {
+  const reg = locale === 'en' ? V2_LEVELS_EN : V2_LEVELS;
+  return Boolean(reg[dim]?.[niveau]);
 }
 
 /**
@@ -178,24 +197,39 @@ export function getLevelV2(dim: DimensionKey, niveau: number): LevelV2 | null {
 export function resolveV2Session(
   dim: DimensionKey,
   sessionId: string,
+  locale: Locale = 'fr',
 ): { level: LevelV2; sessionNumero: number } | null {
   const m = sessionId.match(/^(\d+)\.(\d+)$/);
   if (!m) return null;
   const niveau = Number(m[1]);
   const numero = Number(m[2]);
-  const level = getLevelV2(dim, niveau);
+  const level = getLevelV2(dim, niveau, locale);
   if (!level) return null;
   if (numero < 1 || numero > 6) return null;
   return { level, sessionNumero: numero };
 }
+
+const QUIZ_STR = {
+  fr: {
+    title: (n: number) => `quiz de validation du niveau ${n}`,
+    intro: (seuil: number) => `10 questions, ${seuil} bonnes réponses pour valider le niveau.`,
+  },
+  en: {
+    title: (n: number) => `level ${n} validation quiz`,
+    intro: (seuil: number) => `10 questions, ${seuil} correct answers to pass the level.`,
+  },
+};
 
 /**
  * Adaptateur : produit un LevelData léger pour les vues de synthèse
  * (AccueilView, parcours, apprentissages) à partir d'un niveau v2.
  * Les `cards` restent vides (champ hérité du type) : le contenu réel
  * est joué par SessionPlayerV2 directement depuis le JSON.
+ * `phase` et `palier` sont des clés (valeurs françaises historiques) :
+ * l'affichage passe par phaseLabel() / palierLabel() de lib/program.
  */
-export function levelDataFromV2(level: LevelV2): LevelData {
+export function levelDataFromV2(level: LevelV2, locale: Locale = 'fr'): LevelData {
+  const q = QUIZ_STR[locale] ?? QUIZ_STR.fr;
   const sessions: SessionData[] = level.sessions.map((s) => ({
     id: `${level.niveau}.${s.numero}`,
     kind: 'learn' as const,
@@ -216,8 +250,8 @@ export function levelDataFromV2(level: LevelV2): LevelData {
   sessions.push({
     id: `${level.niveau}.6`,
     kind: 'quiz',
-    title: `quiz de validation du niveau ${level.niveau}`,
-    intro: `10 questions, ${level.quiz.seuil} bonnes réponses pour valider le niveau.`,
+    title: q.title(level.niveau),
+    intro: q.intro(level.quiz.seuil),
     cards: [],
   });
 

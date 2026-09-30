@@ -1,5 +1,6 @@
 import type { DimensionData, DimensionKey, LevelData, SessionData } from './types';
-import { dimensionsMeta } from '../data/dimensions';
+import type { Locale } from '../../../../lib/i18n';
+import { getDimensionsMeta } from '../data/dimensions';
 import { getLevelV2, levelDataFromV2 } from './v2-registry';
 
 /**
@@ -17,16 +18,16 @@ function placeholderLevel(n: number): LevelData {
   };
 }
 
-function levelsFor(key: DimensionKey): LevelData[] {
+function levelsFor(key: DimensionKey, locale: Locale): LevelData[] {
   return Array.from({ length: 10 }, (_, i) => {
-    const v2 = getLevelV2(key, i + 1);
-    return v2 ? levelDataFromV2(v2) : placeholderLevel(i + 1);
+    const v2 = getLevelV2(key, i + 1, locale);
+    return v2 ? levelDataFromV2(v2, locale) : placeholderLevel(i + 1);
   });
 }
 
-export const program: Record<DimensionKey, DimensionData> = (() => {
+function buildProgram(locale: Locale): Record<DimensionKey, DimensionData> {
   const map: Record<DimensionKey, DimensionData> = {} as never;
-  for (const meta of dimensionsMeta) {
+  for (const meta of getDimensionsMeta(locale)) {
     map[meta.key] = {
       key: meta.key,
       label: meta.label,
@@ -34,17 +35,45 @@ export const program: Record<DimensionKey, DimensionData> = (() => {
       cssVar: meta.cssVar,
       color: meta.color,
       deep: meta.deep,
-      niveaux: levelsFor(meta.key),
+      niveaux: levelsFor(meta.key, locale),
     };
   }
   return map;
-})();
+}
+
+/** Programme en français (compatibilité : les anciens appels continuent de marcher). */
+export const program: Record<DimensionKey, DimensionData> = buildProgram('fr');
+
+const PROGRAMS: Partial<Record<Locale, Record<DimensionKey, DimensionData>>> = { fr: program };
+
+/** Programme dans la langue demandée, construit une seule fois par langue. */
+export function getProgram(locale: Locale): Record<DimensionKey, DimensionData> {
+  let p = PROGRAMS[locale];
+  if (!p) {
+    p = buildProgram(locale);
+    PROGRAMS[locale] = p;
+  }
+  return p;
+}
+
+/** Libellé d'affichage d'une phase pédagogique (la valeur stockée reste la clé française). */
+export function phaseLabel(phase: LevelData['phase'], locale: Locale): string {
+  if (locale !== 'en') return phase;
+  return phase === 'Comprendre' ? 'Understand' : phase === 'Pratiquer' ? 'Practice' : 'Co-create';
+}
+
+/** Libellé d'affichage d'un palier (Fondations / Maîtrise). */
+export function palierLabel(palier: string | undefined, locale: Locale): string {
+  if (!palier) return '';
+  if (locale !== 'en') return palier;
+  return palier === 'Fondations' ? 'Foundations' : palier === 'Maîtrise' ? 'Mastery' : palier;
+}
 
 /**
  * Trouve le premier niveau ready dans une dimension.
  */
-export function firstReadyLevel(dim: DimensionKey): LevelData | undefined {
-  return program[dim].niveaux.find((l) => l.ready);
+export function firstReadyLevel(dim: DimensionKey, locale: Locale = 'fr'): LevelData | undefined {
+  return getProgram(locale)[dim].niveaux.find((l) => l.ready);
 }
 
 /**
@@ -58,8 +87,9 @@ export function firstReadyLevel(dim: DimensionKey): LevelData | undefined {
 export function nextSessionFor(
   dim: DimensionKey,
   finishedIds: string[],
+  locale: Locale = 'fr',
 ): { session: SessionData; level: LevelData } | null {
-  const d = program[dim];
+  const d = getProgram(locale)[dim];
   if (!d) return null;
   for (const lvl of d.niveaux) {
     if (!lvl.ready || !lvl.sessions) continue;
@@ -68,7 +98,7 @@ export function nextSessionFor(
     // niveau entièrement terminé → on regarde le suivant
   }
   // Tout le contenu disponible est fait : retomber sur la 1ère session
-  const first = firstReadyLevel(dim);
+  const first = firstReadyLevel(dim, locale);
   if (!first?.sessions?.length) return null;
   return { session: first.sessions[0], level: first };
 }

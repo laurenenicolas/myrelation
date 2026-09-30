@@ -6,6 +6,7 @@ import { QuizGateScreen } from '../../../components/QuizGateScreen';
 import { useProgrammeStore } from '../../../lib/store';
 import { resolveV2Session } from '../../../lib/v2-registry';
 import type { DimensionKey } from '../../../lib/types';
+import { useLocale } from '../../../../../../components/i18n/LocaleProvider';
 
 export default function SessionPage({
   params,
@@ -13,6 +14,7 @@ export default function SessionPage({
   params: Promise<{ dim: string; sessionId: string }>;
 }) {
   const { dim, sessionId } = use(params);
+  const locale = useLocale();
   const [hydrated, setHydrated] = useState(false);
   useEffect(() => {
     setHydrated(true);
@@ -24,8 +26,9 @@ export default function SessionPage({
   if (!hasCompletedQuiz) return <QuizGateScreen />;
 
   // Toute session réelle ("N.1" à "N.6" des 70 niveaux) est au format v2 ;
-  // un id inconnu n'existe pas.
-  const v2 = resolveV2Session(dim as DimensionKey, sessionId);
+  // un id inconnu n'existe pas. Le niveau anglais est servi s'il existe,
+  // sinon le français (même progression dans les deux langues).
+  const v2 = resolveV2Session(dim as DimensionKey, sessionId, locale);
   if (!v2) return notFound();
 
   return (

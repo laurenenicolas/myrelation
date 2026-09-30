@@ -1,4 +1,5 @@
 import type { UserProfile } from './types';
+import type { Locale } from '../../../../lib/i18n';
 
 /**
  * Système d'accord en genre et de prénom de la maquette.
@@ -7,10 +8,17 @@ import type { UserProfile } from './types';
  *   - «p»                       → remplacé par le prénom du partenaire
  *   - ⟨forme_fem|forme_masc⟩    → choisi selon le genre de l'utilisateur
  *
- * Au rendu, chaque texte affiché passe par genderize(text, profile).
+ * Au rendu, chaque texte affiché passe par genderize(text, profile, locale).
  * Pour la comparaison QCM, on accorde la réponse attendue avant comparaison.
+ * En anglais, le contenu n'a normalement pas de marqueur ⟨fem|masc⟩ ; seul
+ * le repli du prénom absent change (« your partner »).
  */
-export function genderize(text: string | undefined, profile: UserProfile): string {
+const PARTNER_FALLBACK: Record<Locale, string> = {
+  fr: 'ton ou ta partenaire',
+  en: 'your partner',
+};
+
+export function genderize(text: string | undefined, profile: UserProfile, locale: Locale = 'fr'): string {
   if (!text) return '';
   let out = text;
 
@@ -20,7 +28,7 @@ export function genderize(text: string | undefined, profile: UserProfile): strin
   );
 
   // 2. «p» → prénom du partenaire
-  out = out.replace(/«p»/g, profile.partnerName || 'ton ou ta partenaire');
+  out = out.replace(/«p»/g, profile.partnerName || PARTNER_FALLBACK[locale] || PARTNER_FALLBACK.fr);
 
   return out;
 }
@@ -28,9 +36,9 @@ export function genderize(text: string | undefined, profile: UserProfile): strin
 /**
  * Variante qui transforme les marqueurs sur un tableau de chaînes.
  */
-export function genderizeAll(items: string[] | undefined, profile: UserProfile): string[] {
+export function genderizeAll(items: string[] | undefined, profile: UserProfile, locale: Locale = 'fr'): string[] {
   if (!items) return [];
-  return items.map((s) => genderize(s, profile));
+  return items.map((s) => genderize(s, profile, locale));
 }
 
 /**

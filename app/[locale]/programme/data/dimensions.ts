@@ -1,4 +1,5 @@
 import type { DimensionKey } from '../lib/types';
+import type { Locale } from '../../../../lib/i18n';
 
 export type DimensionMeta = {
   key: DimensionKey;
@@ -89,6 +90,27 @@ export const dimensionsMeta: DimensionMeta[] = [
   },
 ];
 
-export function getDimensionMeta(key: DimensionKey): DimensionMeta | undefined {
-  return dimensionsMeta.find((d) => d.key === key);
+/** Libellés anglais (termes fixes du guide i18n) ; couleurs et ordre identiques. */
+const LABELS_EN: Record<DimensionKey, { label: string; shortLabel: string }> = {
+  communication: { label: 'Communication and listening', shortLabel: 'Communication' },
+  gestion_conflits: { label: 'Conflict management', shortLabel: 'Conflict' },
+  intimite_desir: { label: 'Intimacy and desire', shortLabel: 'Intimacy' },
+  attachement_securite: { label: 'Attachment and security', shortLabel: 'Attachment' },
+  projet_commun: { label: 'Shared project', shortLabel: 'Project' },
+  langages_amour: { label: 'Love languages', shortLabel: 'Languages' },
+  confiance: { label: 'Trust and support', shortLabel: 'Trust' },
+};
+
+export const dimensionsMetaEn: DimensionMeta[] = dimensionsMeta.map((d) => ({
+  ...d,
+  ...LABELS_EN[d.key],
+}));
+
+/** Les 7 dimensions dans la langue demandée (même ordre, mêmes clés et couleurs). */
+export function getDimensionsMeta(locale: Locale): DimensionMeta[] {
+  return locale === 'en' ? dimensionsMetaEn : dimensionsMeta;
+}
+
+export function getDimensionMeta(key: DimensionKey, locale: Locale = 'fr'): DimensionMeta | undefined {
+  return getDimensionsMeta(locale).find((d) => d.key === key);
 }
