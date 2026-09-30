@@ -40,7 +40,11 @@ else {
 try { $o = $old | ConvertFrom-Json } catch { Err "référence : JSON invalide ($($_.Exception.Message))"; exit 1 }
 try { $n = $new | ConvertFrom-Json } catch { Err "nouveau : JSON invalide ($($_.Exception.Message))"; exit 1 }
 
-$fixedKeys = @('id', 'exerciceId', 'dimension', 'phase', 'type')
+# Champs qui ne sont JAMAIS du texte affiché (identifiants, clés de scoring,
+# réglages) : ils doivent rester identiques entre les deux fichiers. La liste
+# couvre les JSON du programme (niveau-N.json) et ceux du test (quiz.json,
+# profiles.json).
+$fixedKeys = @('id', 'exerciceId', 'dimension', 'phase', 'type', 'key', 'store_as', 'trigger', 'insert_after', 'scoring', 'scoring_dimension', 'scoring_method', 'scoring_logic', 'ecr_axis', 'cavalier', 'attachment', 'cycle', 'pattern', 'weight', 'color_ref', 'picker_style', 'computed', 'branching_logic', 'icon', 'color_primary', 'compatibility_top_3', 'compatibility_difficult', 'version', 'language', 'country')
 $hiddenKeys = @('source', 'sources')
 $authors = @('Gottman', 'Levenson', 'Bandura', 'Dweck', 'Watzlawick', 'Beavin', 'Jackson', 'Rogers', 'Farson', 'Gilovich', 'Savitsky', 'Medvec', 'Bowlby', 'Ainsworth', 'Hazan', 'Shaver', 'Fraley', 'Chapman', 'Perel', 'Sue Johnson', 'Bodenmann', 'Rosenberg', 'Sternberg', 'Basson', 'Nagoski', 'Aron', 'Amato', 'Waite', 'Stanley', 'Markman', 'Notarius', 'Brown', 'Carrère', 'Buehlman', 'Katz', 'Weiss', 'Bowen', 'Schnarch', 'Fisher', 'Hatfield', 'Gable', 'Reis', 'Seligman', 'Fredrickson', 'Deci', 'Ryan', 'Kahneman', 'Tversky', 'Baumeister', 'Duhigg', 'Clear', 'Feeney', 'Mikulincer', 'Bartholomew', 'Coan', 'Porges', 'Siegel', 'Levine', 'Heller', 'Kabat-Zinn', 'Neff', 'Gilbert', 'Emmons', 'McCullough', 'Algoe', 'Lambert', 'Finkel', 'Rusbult', 'Murray', 'Holmes', 'Simpson', 'Overall', 'Karney', 'Bradbury', 'Christensen', 'Jacobson', 'Doss', 'Hendrix', 'Tatkin', 'Real', 'Lerner', 'Cloud', 'Townsend', 'Brené')
 
