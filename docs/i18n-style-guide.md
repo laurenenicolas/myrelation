@@ -61,6 +61,18 @@ export function getQuizData(locale: Locale): QuizData;
 ```
 Les autres modules de texte reçoivent un dernier paramètre `locale: Locale = 'fr'` : `getIntroSubtitle(hints, locale)`, `getAgeGapBanner(hints, name, locale)`, `getDistanceBanner(hints, name, locale)`, `getPhaseToneSuffix(hints, locale)`, `getPortraitAgeAdaptation(…, locale)` (narrative.ts) ; `getDimensionContent(dim, level, locale)` (dimension-content.ts) ; `getPhasesMeta(locale)` et `formatDuration(months, locale)` (duration.ts, `phasesMeta` conservé). Les composants client lisent `const locale = useLocale();` et prennent leurs données dans `getQuizData(locale)` ; le flux du questionnaire (`store.ts`, `branching.ts`, `scoring.ts`) ne change pas : il travaille sur des identifiants, identiques dans les deux langues.
 
+## Contrat de la phase 4 : l'interface du programme (`app/[locale]/programme/`)
+
+Le contenu des 70 niveaux reste en français jusqu'à la phase 5 ; ici on rend bilingues l'interface, les libellés et la plomberie, avec repli sur le français quand un niveau anglais n'existe pas.
+
+- `data/dimensions.ts` : `dimensionsMeta` et `getDimensionMeta(key)` restent ; on ajoute `dimensionsMetaEn` (mêmes clés, couleurs et ordre ; `label` / `shortLabel` anglais : Communication and listening / Communication, Conflict management / Conflict, Intimacy and desire / Intimacy, Attachment and security / Attachment, Shared project / Project, Love languages / Languages, Trust and support / Trust), `getDimensionsMeta(locale: Locale)` et `getDimensionMeta(key, locale: Locale = 'fr')`.
+- `lib/accord.ts` : `genderize(text, profile, locale: Locale = 'fr')` et `genderizeAll(items, profile, locale = 'fr')` ; repli du prénom absent : « ton ou ta partenaire » / « your partner ».
+- `lib/v2-registry.ts` : `V2_LEVELS_EN` (même forme que `V2_LEVELS`, vide pour l'instant, rempli en phase 5 avec `content/en/<dim>/niveau-N.json`) ; `getLevelV2(dim, niveau, locale: Locale = 'fr')` renvoie le niveau anglais s'il existe, sinon le français ; `resolveV2Session(dim, sessionId, locale = 'fr')` ; `levelDataFromV2(level, locale = 'fr')` (textes de la session quiz « quiz de validation du niveau N » → « level N validation quiz », « 10 questions, X bonnes réponses… » → « 10 questions, X correct answers to pass the level. »).
+- `lib/program.ts` : `program` reste (français) ; on ajoute `getProgram(locale: Locale)` (construit une fois par langue), `firstReadyLevel(dim, locale = 'fr')`, `nextSessionFor(dim, finishedIds, locale = 'fr')`, et deux helpers d'affichage `phaseLabel(phase: LevelData['phase'], locale)` (Comprendre / Pratiquer / Co-créer → Understand / Practice / Co-create) et `palierLabel(palier, locale)` (Fondations / Maîtrise → Foundations / Mastery). Les valeurs stockées dans `LevelData.phase` et `palier` ne changent pas (ce sont des clés).
+- `lib/meteo.ts` : libellés de météo par langue (`getMeteoLabels(locale)` ou équivalent), les clés numériques ne changent pas.
+- Composants client : `const locale = useLocale();` ; textes via `STR { fr, en }` ; données via `getProgram(locale)`, `getDimensionsMeta(locale)`, `getLevelV2(dim, n, locale)` ; `genderize(text, profile, locale)` ; liens et `router.push` via `localePath(locale, '/programme/…')`. Les identifiants de session, de niveau, d'exercice et le store (progression, réponses) ne changent pas : la progression est commune aux deux langues.
+- Layouts `apprentissages`, `parcours`, `profil`, `demo` : `generateMetadata` bilingue, `robots` inchangés (noindex). La page `demo` reste en français (page de test interne).
+
 ## Contrôle
 
 - Page : `scripts/seo-check.ps1 -Base <preview> -Pages @('/en/a-propos')` → titre, description, h1, canonical `https://www.mylovelab.fr/en/…`.
