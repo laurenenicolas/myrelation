@@ -3,9 +3,34 @@ import { useEffect, useState } from 'react';
 import { WindowChrome } from '../components/WindowChrome';
 import { QuizGateScreen } from '../components/QuizGateScreen';
 import { useProgrammeStore } from '../lib/store';
-import { program } from '../lib/program';
+import { getProgram } from '../lib/program';
 import { genderize } from '../lib/accord';
+import { pick } from '../../../../lib/i18n';
+import { useLocale } from '../../../../components/i18n/LocaleProvider';
 import styles from '../programme.module.css';
+
+const STR = {
+  fr: {
+    title: 'Mes apprentissages',
+    sub: "Tes mémos s'accumulent ici, niveau après niveau. Tape sur l'épingle pour mettre en favori, relis-les quand tu veux.",
+    empty: "Tu n'as encore aucun mémo. Termine ta première session pour en gagner un.",
+    removeFav: 'Retirer des favoris',
+    addFav: 'Mettre en favori',
+    essential: "L'essentiel",
+    tip: "L'astuce",
+    trap: 'Le piège',
+  },
+  en: {
+    title: 'My learnings',
+    sub: 'Your memos pile up here, level after level. Tap the pin to mark a favorite, and reread them whenever you like.',
+    empty: "You don't have any memos yet. Finish your first session to earn one.",
+    removeFav: 'Remove from favorites',
+    addFav: 'Add to favorites',
+    essential: 'The key idea',
+    tip: 'The tip',
+    trap: 'The trap',
+  },
+};
 
 /**
  * Affichage : met une majuscule à la première lettre (les titres de fiches
@@ -15,6 +40,9 @@ import styles from '../programme.module.css';
 const cap = (s: string): string => (s ? s.charAt(0).toUpperCase() + s.slice(1) : s);
 
 export default function ApprentissagesPage() {
+  const locale = useLocale();
+  const s = pick(STR, locale);
+  const program = getProgram(locale);
   const [hydrated, setHydrated] = useState(false);
   useEffect(() => setHydrated(true), []);
   const profile = useProgrammeStore((s) => s.profile);
@@ -35,7 +63,7 @@ export default function ApprentissagesPage() {
     dimDeep: string;
     theme: string; // titre thématique lisible de la fiche (ex "la boussole")
     memo: NonNullable<
-      typeof program.communication.niveaux[number]['sessions']
+      ReturnType<typeof getProgram>['communication']['niveaux'][number]['sessions']
     >[number]['memo'];
   }[] = [];
   for (const dim of Object.values(program)) {
@@ -77,17 +105,12 @@ export default function ApprentissagesPage() {
             letterSpacing: '-0.035em',
           }}
         >
-          Mes apprentissages
+          {s.title}
         </h1>
-        <p className={styles.pageSub}>
-          Tes mémos s&apos;accumulent ici, niveau après niveau. Tape sur l&apos;épingle
-          pour mettre en favori, relis-les quand tu veux.
-        </p>
+        <p className={styles.pageSub}>{s.sub}</p>
 
         {memos.length === 0 ? (
-          <p style={{ color: 'var(--ink-soft)', fontSize: 13.5 }}>
-            Tu n&apos;as encore aucun mémo. Termine ta première session pour en gagner un.
-          </p>
+          <p style={{ color: 'var(--ink-soft)', fontSize: 13.5 }}>{s.empty}</p>
         ) : (
           <div
             style={{
@@ -122,7 +145,7 @@ export default function ApprentissagesPage() {
                   <button
                     type="button"
                     onClick={() => toggleFavorite(memo.tag)}
-                    aria-label={isFav ? 'Retirer des favoris' : 'Mettre en favori'}
+                    aria-label={isFav ? s.removeFav : s.addFav}
                     style={{
                       position: 'absolute',
                       top: 13,
@@ -167,7 +190,7 @@ export default function ApprentissagesPage() {
                         paddingRight: 26,
                       }}
                     >
-                      {cap(genderize(m.theme, profile))}
+                      {cap(genderize(m.theme, profile, locale))}
                     </div>
                   ) : null}
                   {memo.texte ? (
@@ -181,7 +204,7 @@ export default function ApprentissagesPage() {
                         paddingRight: 26,
                       }}
                     >
-                      {cap(genderize(memo.texte, profile))}
+                      {cap(genderize(memo.texte, profile, locale))}
                     </p>
                   ) : (
                     <>
@@ -196,7 +219,7 @@ export default function ApprentissagesPage() {
                           letterSpacing: '-0.01em',
                         }}
                       >
-                        {cap(genderize(memo.title, profile))}
+                        {cap(genderize(memo.title, profile, locale))}
                       </div>
                       <div style={{ marginBottom: 10 }}>
                         <b
@@ -208,10 +231,10 @@ export default function ApprentissagesPage() {
                             fontWeight: 600,
                           }}
                         >
-                          L&apos;essentiel
+                          {s.essential}
                         </b>
                         <span style={{ fontSize: 12, color: 'var(--ink-soft)', lineHeight: 1.5 }}>
-                          {genderize(memo.e, profile)}
+                          {genderize(memo.e, profile, locale)}
                         </span>
                       </div>
                       <div style={{ marginBottom: 10 }}>
@@ -224,10 +247,10 @@ export default function ApprentissagesPage() {
                             fontWeight: 600,
                           }}
                         >
-                          L&apos;astuce
+                          {s.tip}
                         </b>
                         <span style={{ fontSize: 12, color: 'var(--ink-soft)', lineHeight: 1.5 }}>
-                          {genderize(memo.a, profile)}
+                          {genderize(memo.a, profile, locale)}
                         </span>
                       </div>
                       <div>
@@ -240,10 +263,10 @@ export default function ApprentissagesPage() {
                             fontWeight: 600,
                           }}
                         >
-                          Le piège
+                          {s.trap}
                         </b>
                         <span style={{ fontSize: 12, color: 'var(--ink-soft)', lineHeight: 1.5 }}>
-                          {genderize(memo.p, profile)}
+                          {genderize(memo.p, profile, locale)}
                         </span>
                       </div>
                     </>

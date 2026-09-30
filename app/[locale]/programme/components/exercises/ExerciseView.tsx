@@ -13,7 +13,39 @@ import type {
 import type { UserProfile } from '../../lib/types';
 import type { StoredExerciseAnswer } from '../../lib/store';
 import { genderize, capitalizeFirst } from '../../lib/accord';
+import { useLocale } from '../../../../../components/i18n/LocaleProvider';
+import { pick as pickStr } from '../../../../../lib/i18n';
 import styles from '../../programme.module.css';
+
+const STR = {
+  fr: {
+    validateAnswer: 'Valider ma réponse',
+    validateSelection: 'Valider ma sélection',
+    trueOrFalse: 'Vrai ou faux ?',
+    true: 'Vrai',
+    false: 'Faux',
+    itemOf: (n: number, total: number) => `Élément ${n} sur ${total}`,
+    restartSorting: 'Recommencer le classement',
+    restartMatching: 'Recommencer les associations',
+    restartOrder: 'Recommencer l’ordre',
+  },
+  en: {
+    validateAnswer: 'Check my answer',
+    validateSelection: 'Check my selection',
+    trueOrFalse: 'True or false?',
+    true: 'True',
+    false: 'False',
+    itemOf: (n: number, total: number) => `Item ${n} of ${total}`,
+    restartSorting: 'Start the sorting over',
+    restartMatching: 'Start the matching over',
+    restartOrder: 'Start the order over',
+  },
+};
+
+/** Textes d’interface dans la langue courante. */
+function useStr() {
+  return pickStr(STR, useLocale());
+}
 
 /**
  * Rendu générique d'un exercice v2 (7 types).
@@ -42,7 +74,8 @@ export function ExerciseView({
   hideFeedback?: boolean;
   onAnswered: (r: ExerciseResult) => void;
 }) {
-  const g = (t: string | undefined) => genderize(t, profile);
+  const locale = useLocale();
+  const g = (t: string | undefined) => genderize(t, profile, locale);
 
   switch (exercice.type) {
     case 'qcm':
@@ -94,12 +127,13 @@ function Feedback({ texte, g }: { texte?: string; g: GFn }) {
 function ValidateButton({
   disabled,
   onClick,
-  label = 'Valider ma réponse',
+  label,
 }: {
   disabled: boolean;
   onClick: () => void;
   label?: string;
 }) {
+  const s = useStr();
   return (
     <button
       type="button"
@@ -108,7 +142,7 @@ function ValidateButton({
       disabled={disabled}
       onClick={onClick}
     >
-      {label}
+      {label ?? s.validateAnswer}
     </button>
   );
 }
@@ -185,6 +219,7 @@ function VraiFauxView({
   hideFeedback: boolean;
   onAnswered: (r: ExerciseResult) => void;
 }) {
+  const s = useStr();
   const [pick, setPick] = useState<boolean | null>(null);
   const [validated, setValidated] = useState(false);
   const revealed = validated && !hideFeedback;
@@ -204,7 +239,7 @@ function VraiFauxView({
   return (
     <div>
       <Contexte texte={exo.contexte} g={g} />
-      <p className={styles.qKicker}>Vrai ou faux ?</p>
+      <p className={styles.qKicker}>{s.trueOrFalse}</p>
       <h2 className={styles.q}>&laquo;&nbsp;{g(exo.affirmation)}&nbsp;&raquo;</h2>
       {[true, false].map((v) => {
         let cls = styles.opt;
@@ -213,7 +248,7 @@ function VraiFauxView({
         else if (!revealed && v === pick) cls += ` ${styles.pick}`;
         return (
           <button key={String(v)} type="button" className={cls} onClick={() => choose(v)}>
-            {v ? 'Vrai' : 'Faux'}
+            {v ? s.true : s.false}
           </button>
         );
       })}
@@ -240,6 +275,7 @@ function QcmMultiView({
   hideFeedback: boolean;
   onAnswered: (r: ExerciseResult) => void;
 }) {
+  const s = useStr();
   const [picks, setPicks] = useState<number[]>([]);
   const [validated, setValidated] = useState(false);
   const revealed = validated && !hideFeedback;
@@ -285,7 +321,7 @@ function QcmMultiView({
           disabled={picks.length === 0}
           onClick={validate}
         >
-          Valider ma sélection
+          {s.validateSelection}
         </button>
       )}
       {revealed && <Feedback texte={exo.feedback} g={g} />}
@@ -306,6 +342,7 @@ function TriView({
   g: GFn;
   onAnswered: (r: ExerciseResult) => void;
 }) {
+  const s = useStr();
   const [answers, setAnswers] = useState<number[]>([]);
   const done = answers.length === exo.items.length;
   const current = answers.length;
@@ -341,7 +378,7 @@ function TriView({
             ))}
           </div>
           <p className={styles.microNote}>
-            Élément {current + 1} sur {exo.items.length}
+            {s.itemOf(current + 1, exo.items.length)}
           </p>
           {answers.length > 0 && (
             <button
@@ -349,7 +386,7 @@ function TriView({
               className={styles.link}
               onClick={() => setAnswers([])}
             >
-              Recommencer le classement
+              {s.restartSorting}
             </button>
           )}
         </>
@@ -394,6 +431,7 @@ function AssociationView({
   g: GFn;
   onAnswered: (r: ExerciseResult) => void;
 }) {
+  const s = useStr();
   const [picks, setPicks] = useState<number[]>([]); // picks[i] = index droite choisi pour gauche[i]
   const done = picks.length === exo.gauche.length;
   const current = picks.length;
@@ -438,7 +476,7 @@ function AssociationView({
             );
           })}
           <p className={styles.microNote}>
-            Élément {current + 1} sur {exo.gauche.length}
+            {s.itemOf(current + 1, exo.gauche.length)}
           </p>
           {picks.length > 0 && (
             <button
@@ -446,7 +484,7 @@ function AssociationView({
               className={styles.link}
               onClick={() => setPicks([])}
             >
-              Recommencer les associations
+              {s.restartMatching}
             </button>
           )}
         </>
@@ -491,6 +529,7 @@ function RemiseEnOrdreView({
   g: GFn;
   onAnswered: (r: ExerciseResult) => void;
 }) {
+  const s = useStr();
   const [order, setOrder] = useState<number[]>([]); // indices tapés dans l'ordre
   const done = order.length === exo.items.length;
 
@@ -532,7 +571,7 @@ function RemiseEnOrdreView({
       })}
       {!done && order.length > 0 && (
         <button type="button" className={styles.link} onClick={resetOrder}>
-          Recommencer l&apos;ordre
+          {s.restartOrder}
         </button>
       )}
       {done && <Feedback texte={exo.feedback} g={g} />}

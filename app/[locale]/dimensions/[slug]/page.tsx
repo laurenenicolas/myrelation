@@ -100,7 +100,7 @@ export default async function DimensionPageRoute({ params }: { params: Promise<{
   const p = (path: string) => localePath(locale, path);
   const d = getDimensionPage(slug, locale);
   if (!d) notFound();
-  const meta = getDimensionMeta(d.key);
+  const meta = getDimensionMeta(d.key, locale);
   const deep = meta?.deep ?? '#E63E5C';
   const tint = meta?.tint ?? '#FFF1F4';
   const related = d.related.map((r) => getDimensionPage(r, locale)).filter((x): x is DimensionPage => Boolean(x));
@@ -259,7 +259,7 @@ export default async function DimensionPageRoute({ params }: { params: Promise<{
             <p className="kicker-small">{s.others}</p>
             <ul className="mt-3 grid sm:grid-cols-2 gap-3">
               {related.map((r) => {
-                const rm = getDimensionMeta(r.key);
+                const rm = getDimensionMeta(r.key, locale);
                 return (
                   <li key={r.slug}>
                     <Link href={p(`/dimensions/${r.slug}`)} className="dim-card" style={{ background: rm?.tint ?? '#fff' }}>

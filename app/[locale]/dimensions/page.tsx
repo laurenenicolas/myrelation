@@ -125,7 +125,7 @@ export default async function DimensionsHubPage({ params }: { params: Promise<{ 
 
         <ul className="mt-8 grid sm:grid-cols-2 gap-3">
           {dimensionPages.map((d) => {
-            const dm = getDimensionMeta(d.key);
+            const dm = getDimensionMeta(d.key, locale);
             return (
               <li key={d.slug}>
                 <Link href={p(`/dimensions/${d.slug}`)} className="dim-card" style={{ background: dm?.tint ?? '#fff' }}>

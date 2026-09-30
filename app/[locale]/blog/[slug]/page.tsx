@@ -85,7 +85,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ local
   if (!p) notFound();
   const path = (x: string) => localePath(locale, x);
   const dim = getDimensionPage(p.dimension, locale);
-  const meta = dim ? getDimensionMeta(dim.key) : undefined;
+  const meta = dim ? getDimensionMeta(dim.key, locale) : undefined;
   const accent = meta?.deep ?? '#E63E5C';
   const tint = meta?.tint ?? '#FFF1F4';
   const related = p.related.map((r) => getBlogPost(r, locale)).filter((x): x is NonNullable<typeof x> => Boolean(x));

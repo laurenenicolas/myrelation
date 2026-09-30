@@ -2,17 +2,44 @@
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
 import { useQuizStore } from '../../test/lib/store';
+import { useLocale } from '../../../../components/i18n/LocaleProvider';
+import { localePath, pick } from '../../../../lib/i18n';
+
+const STR = {
+  fr: {
+    homeAria: "Retour à l'accueil MyLoveLab",
+    eyebrow: 'Ton programme',
+    title: "Fais d'abord le test pour débloquer ton programme",
+    desc: "Le programme s'appuie sur tes résultats au test : tes scores sur les 7 dimensions choisissent par quoi commencer, et tes prénoms adaptent les textes. Sans le test, il n'a rien sur quoi s'appuyer.",
+    note: "Le test prend ~15 minutes, c'est gratuit et anonyme.",
+    resume: 'Reprendre le test',
+    start: 'Commencer le test',
+    back: "← Retour à l'accueil",
+  },
+  en: {
+    homeAria: 'MyLoveLab, back to home',
+    eyebrow: 'Your program',
+    title: 'Take the test first to unlock your program',
+    desc: "The program builds on your test results: your scores on the 7 dimensions decide where to start, and your first names personalize the texts. Without the test, it has nothing to build on.",
+    note: "The test takes about 15 minutes. It's free and anonymous.",
+    resume: 'Resume the test',
+    start: 'Start the test',
+    back: '← Back to home',
+  },
+};
 
 /**
  * Écran affiché sur /programme quand l'utilisateur n'a pas encore fait le test.
  * Pas de profil → pas de programme : on l'invite à passer par le test d'abord.
  */
 export function QuizGateScreen() {
+  const locale = useLocale();
+  const s = pick(STR, locale);
   // Le store du test est persisté côté client : on attend l'hydratation avant
   // de lire la phase, pour que le premier rendu corresponde au SSR.
   const [hydrated, setHydrated] = useState(false);
   useEffect(() => setHydrated(true), []);
-  const quizPhase = useQuizStore((s) => s.phase);
+  const quizPhase = useQuizStore((st) => st.phase);
   const testInProgress = hydrated && quizPhase === 'quiz';
 
   return (
@@ -47,8 +74,8 @@ export function QuizGateScreen() {
           }}
         >
           <Link
-            href="/"
-            aria-label="Retour à l'accueil MyLoveLab"
+            href={localePath(locale, '/')}
+            aria-label={s.homeAria}
             style={{ display: 'inline-flex', alignItems: 'center', textDecoration: 'none' }}
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -95,7 +122,7 @@ export function QuizGateScreen() {
               color: '#E63E5C',
             }}
           >
-            Ton programme
+            {s.eyebrow}
           </span>
 
           {/* h2 : le h1 de /programme est rendu côté serveur (ProgrammeSeoContent) */}
@@ -113,7 +140,7 @@ export function QuizGateScreen() {
               wordBreak: 'break-word',
             }}
           >
-            Fais d&apos;abord le test pour débloquer ton programme
+            {s.title}
           </h2>
 
           <p
@@ -125,9 +152,7 @@ export function QuizGateScreen() {
               color: '#5A5A5A',
             }}
           >
-            Le programme s&apos;appuie sur tes résultats au test : tes scores sur les
-            7 dimensions choisissent par quoi commencer, et tes prénoms adaptent les
-            textes. Sans le test, il n&apos;a rien sur quoi s&apos;appuyer.
+            {s.desc}
           </p>
 
           <p
@@ -138,7 +163,7 @@ export function QuizGateScreen() {
               fontStyle: 'italic',
             }}
           >
-            Le test prend ~15 minutes, c&apos;est gratuit et anonyme.
+            {s.note}
           </p>
 
           <div
@@ -151,7 +176,7 @@ export function QuizGateScreen() {
             }}
           >
             <Link
-              href="/test"
+              href={localePath(locale, '/test')}
               style={{
                 display: 'inline-flex',
                 alignItems: 'center',
@@ -168,7 +193,7 @@ export function QuizGateScreen() {
                 boxShadow: '0 12px 28px -10px rgba(230, 62, 92, 0.55)',
               }}
             >
-              {testInProgress ? 'Reprendre le test' : 'Commencer le test'}
+              {testInProgress ? s.resume : s.start}
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
                 <path
                   d="M5 12h14m0 0-5-5m5 5-5 5"
@@ -181,7 +206,7 @@ export function QuizGateScreen() {
             </Link>
 
             <Link
-              href="/"
+              href={localePath(locale, '/')}
               style={{
                 fontSize: 14,
                 color: '#5A5A5A',
@@ -189,7 +214,7 @@ export function QuizGateScreen() {
                 textUnderlineOffset: 4,
               }}
             >
-              ← Retour à l&apos;accueil
+              {s.back}
             </Link>
           </div>
         </div>

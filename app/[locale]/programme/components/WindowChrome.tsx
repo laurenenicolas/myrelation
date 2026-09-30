@@ -5,6 +5,27 @@ import { useEffect, useState } from 'react';
 import { useProgrammeStore } from '../lib/store';
 import { useQuizStore } from '../../test/lib/store';
 import styles from '../programme.module.css';
+import { useLocale } from '../../../../components/i18n/LocaleProvider';
+import { localePath, pick, stripLocale } from '../../../../lib/i18n';
+
+const STR = {
+  fr: {
+    homeAria: "Retour à l'accueil MyLoveLab",
+    home: 'Accueil',
+    program: 'Programme',
+    learnings: 'Mes apprentissages',
+    results: 'Mes résultats',
+    profile: 'Mon profil',
+  },
+  en: {
+    homeAria: 'MyLoveLab, back to home',
+    home: 'Home',
+    program: 'Program',
+    learnings: 'My learnings',
+    results: 'My results',
+    profile: 'My profile',
+  },
+};
 
 /**
  * En-tête du programme. Plus de "fenêtre de navigateur" : on est dans le même
@@ -12,8 +33,11 @@ import styles from '../programme.module.css';
  * typo Roboto. Le brand renvoie à la landing pour pouvoir revenir en arrière.
  */
 export function WindowChrome({ children }: { children: React.ReactNode }) {
-  const pathname = usePathname();
-  const profile = useProgrammeStore((s) => s.profile);
+  const locale = useLocale();
+  const s = pick(STR, locale);
+  // usePathname() renvoie l'URL publique (avec /en en anglais) : on retire le préfixe de langue.
+  const pathname = stripLocale(usePathname()).path;
+  const profile = useProgrammeStore((st) => st.profile);
   const initial = (profile.firstName || 'L').charAt(0).toUpperCase();
 
   // « Mes résultats » renvoie vers /test, qui n'affiche les résultats que si le
@@ -21,7 +45,7 @@ export function WindowChrome({ children }: { children: React.ReactNode }) {
   // (lecture après hydratation, pour rester aligné avec le rendu serveur).
   const [hydrated, setHydrated] = useState(false);
   useEffect(() => setHydrated(true), []);
-  const quizPhase = useQuizStore((s) => s.phase);
+  const quizPhase = useQuizStore((st) => st.phase);
   const hasResults = hydrated && quizPhase === 'results';
 
   function active(p: string): string {
@@ -35,9 +59,9 @@ export function WindowChrome({ children }: { children: React.ReactNode }) {
       <header className={styles.appHeader}>
         <div className={styles.appHeaderInner}>
           <a
-            href="/"
+            href={localePath(locale, '/')}
             className={styles.brandLink}
-            aria-label="Retour à l'accueil MyLoveLab"
+            aria-label={s.homeAria}
             style={{ display: 'inline-flex', alignItems: 'center' }}
           >
             {/*
@@ -60,29 +84,32 @@ export function WindowChrome({ children }: { children: React.ReactNode }) {
             />
           </a>
           <nav className={styles.appNav}>
-            <Link href="/programme" className={active('/programme')}>
-              Accueil
-            </Link>
-            <Link href="/programme/parcours" className={active('/programme/parcours')}>
-              Programme
+            <Link href={localePath(locale, '/programme')} className={active('/programme')}>
+              {s.home}
             </Link>
             <Link
-              href="/programme/apprentissages"
+              href={localePath(locale, '/programme/parcours')}
+              className={active('/programme/parcours')}
+            >
+              {s.program}
+            </Link>
+            <Link
+              href={localePath(locale, '/programme/apprentissages')}
               className={active('/programme/apprentissages')}
             >
-              Mes apprentissages
+              {s.learnings}
             </Link>
             {hasResults && (
-              <Link href="/test" className={styles.testLink}>
-                Mes résultats
+              <Link href={localePath(locale, '/test')} className={styles.testLink}>
+                {s.results}
               </Link>
             )}
           </nav>
           <Link
-            href="/programme/profil"
+            href={localePath(locale, '/programme/profil')}
             className={styles.av}
-            aria-label="Mon profil"
-            title="Mon profil"
+            aria-label={s.profile}
+            title={s.profile}
           >
             {profile.photo ? (
               // eslint-disable-next-line @next/next/no-img-element

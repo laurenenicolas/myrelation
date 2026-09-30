@@ -83,7 +83,7 @@ export default async function BlogIndexPage({ params }: { params: Promise<{ loca
         <ul className="grid gap-4">
           {posts.map((post) => {
             const dim = getDimensionPage(post.dimension, locale);
-            const m = dim ? getDimensionMeta(dim.key) : undefined;
+            const m = dim ? getDimensionMeta(dim.key, locale) : undefined;
             return (
               <li key={post.slug}>
                 <Link href={p(`/blog/${post.slug}`)} className="dim-card">

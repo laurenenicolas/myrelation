@@ -108,7 +108,7 @@ export default async function AuthorPageRoute({ params }: { params: Promise<{ lo
   if (!a) notFound();
 
   const dimKey = PILLAR_DIMENSION_KEY[a.pillar];
-  const meta = dimKey ? getDimensionMeta(dimKey as DimensionKey) : undefined;
+  const meta = dimKey ? getDimensionMeta(dimKey as DimensionKey, locale) : undefined;
   const deep = meta?.deep ?? '#E63E5C';
   const tint = meta?.tint ?? '#FFF1F4';
   const vars = { '--dim-deep': deep, '--dim-tint': tint } as React.CSSProperties;

@@ -4,10 +4,65 @@ import { useRouter } from 'next/navigation';
 import type { FinDimensionSpec } from '../lib/level-types';
 import type { DimensionKey } from '../lib/types';
 import { useProgrammeStore } from '../lib/store';
-import { program } from '../lib/program';
-import { dimensionsMeta, getDimensionMeta, type DimensionMeta } from '../data/dimensions';
+import { getProgram } from '../lib/program';
+import { getDimensionsMeta, getDimensionMeta, type DimensionMeta } from '../data/dimensions';
 import { genderize, capitalizeFirst } from '../lib/accord';
 import { DimensionIcon } from './DimensionIcon';
+import { useLocale } from '../../../../components/i18n/LocaleProvider';
+import { localePath, pick } from '../../../../lib/i18n';
+
+const STR = {
+  fr: {
+    dateLocale: 'fr-FR',
+    diplomaFile: 'diplome-mylovelab.png',
+    storyFile: 'mylovelab-story.png',
+    certifies: 'MyLoveLab certifie que',
+    completedNamed: 'a complété les 10 niveaux de la dimension',
+    completedYou: 'tu as complété les 10 niveaux de la dimension',
+    holdsNamed: 'et porte désormais le titre de',
+    holdsYou: 'et que tu portes désormais le titre de',
+    dimensionDone: 'Dimension complétée.',
+    preparing: 'Préparation…',
+    download: 'Télécharger mon diplôme',
+    share: 'Partager',
+    collection: 'Ta collection',
+    collectionNote: 'Chaque dimension complétée allume son sceau.',
+    recommended: (label: string) => (
+      <>
+        D&apos;après ton test, ton plus grand terrain de progression s&apos;appelle <b>{label}</b>.
+      </>
+    ),
+    openDimension: (short: string) => `Ouvrir la dimension ${short}`,
+    explore: 'Explorer les dimensions',
+    chooseMyself: 'Choisir moi-même',
+  },
+  en: {
+    dateLocale: 'en-US',
+    diplomaFile: 'mylovelab-diploma.png',
+    storyFile: 'mylovelab-story.png',
+    certifies: 'MyLoveLab certifies that',
+    completedNamed: 'has completed the 10 levels of the dimension',
+    completedYou: 'you have completed the 10 levels of the dimension',
+    holdsNamed: 'and now holds the title of',
+    holdsYou: 'and that you now hold the title of',
+    dimensionDone: 'Dimension complete.',
+    preparing: 'Preparing…',
+    download: 'Download my diploma',
+    share: 'Share',
+    collection: 'Your collection',
+    collectionNote: 'Each completed dimension lights up its seal.',
+    recommended: (label: string) => (
+      <>
+        Based on your test, your biggest area for growth is <b>{label}</b>.
+      </>
+    ),
+    openDimension: (short: string) => `Open the ${short} dimension`,
+    explore: 'Explore the dimensions',
+    chooseMyself: 'Choose on my own',
+  },
+};
+
+type FinStrings = (typeof STR)['fr'];
 
 /**
  * Écran de fin de dimension, composant standard, déclenché à la
@@ -134,6 +189,8 @@ type DiplomaData = {
   stats: string;
   sousTitre: string;
   date: string;
+  /** Textes d'interface dans la langue courante */
+  s: FinStrings;
 };
 
 /** Diplôme vertical 1080×1350, aux couleurs et polices du site. */
@@ -159,7 +216,7 @@ function drawDiploma(d: DiplomaData): HTMLCanvasElement {
   ctx.textAlign = 'center';
   ctx.fillStyle = SOFT;
   ctx.font = `400 30px ${body}`;
-  ctx.fillText('MyLoveLab certifie que', cx, 430);
+  ctx.fillText(d.s.certifies, cx, 430);
 
   // Sans prénom, la ligne du nom saute et la phrase passe au « tu ».
   let y: number;
@@ -175,9 +232,7 @@ function drawDiploma(d: DiplomaData): HTMLCanvasElement {
   ctx.fillStyle = SOFT;
   ctx.font = `400 30px ${body}`;
   ctx.fillText(
-    d.prenom
-      ? 'a complété les 10 niveaux de la dimension'
-      : 'tu as complété les 10 niveaux de la dimension',
+    d.prenom ? d.s.completedNamed : d.s.completedYou,
     cx,
     y,
   );
@@ -191,7 +246,7 @@ function drawDiploma(d: DiplomaData): HTMLCanvasElement {
   ctx.fillStyle = SOFT;
   ctx.font = `400 30px ${body}`;
   ctx.fillText(
-    d.prenom ? 'et porte désormais le titre de' : 'et que tu portes désormais le titre de',
+    d.prenom ? d.s.holdsNamed : d.s.holdsYou,
     cx,
     y,
   );
@@ -239,7 +294,7 @@ function drawStory(d: DiplomaData): HTMLCanvasElement {
   ctx.textAlign = 'center';
   ctx.fillStyle = INK;
   ctx.font = `800 66px ${disp}`;
-  ctx.fillText('Dimension complétée.', cx, 790);
+  ctx.fillText(d.s.dimensionDone, cx, 790);
 
   ctx.fillStyle = FRAMBOISE;
   ctx.font = `700 46px ${disp}`;
@@ -298,17 +353,19 @@ export function FinDimensionScreen({
   dimensionKey: DimensionKey;
 }) {
   const router = useRouter();
-  const profile = useProgrammeStore((s) => s.profile);
-  const quizResults = useProgrammeStore((s) => s.quizResults);
-  const progress = useProgrammeStore((s) => s.progress);
+  const locale = useLocale();
+  const s = pick(STR, locale);
+  const profile = useProgrammeStore((st) => st.profile);
+  const quizResults = useProgrammeStore((st) => st.quizResults);
+  const progress = useProgrammeStore((st) => st.progress);
   const [busy, setBusy] = useState<'diplome' | 'story' | null>(null);
 
-  const g = (t: string | undefined) => genderize(t, profile);
+  const g = (t: string | undefined) => genderize(t, profile, locale);
   // Prénom vide ou valeur par défaut « toi » → le diplôme tutoie sans nom.
   const rawName = profile.firstName.trim();
   const prenom = rawName && rawName.toLowerCase() !== 'toi' ? rawName : '';
   const titre = g(spec.titreDiplome);
-  const dateStr = new Date().toLocaleDateString('fr-FR', {
+  const dateStr = new Date().toLocaleDateString(s.dateLocale, {
     day: 'numeric',
     month: 'long',
     year: 'numeric',
@@ -316,10 +373,10 @@ export function FinDimensionScreen({
 
   const niveaux = useMemo(
     () =>
-      program[dimensionKey].niveaux
+      getProgram(locale)[dimensionKey].niveaux
         .filter((l) => l.ready && l.title)
         .map((l) => l.title),
-    [dimensionKey],
+    [dimensionKey, locale],
   );
 
   /** Dimension recommandée : score le plus bas du test initial (hors dimension finie). */
@@ -333,9 +390,9 @@ export function FinDimensionScreen({
         if (!best || score < best.score) best = { key: pk, score };
       }
     }
-    if (best) return getDimensionMeta(best.key) ?? null;
-    return dimensionsMeta.find((d) => d.key !== dimensionKey) ?? null;
-  }, [quizResults, dimensionKey]);
+    if (best) return getDimensionMeta(best.key, locale) ?? null;
+    return getDimensionsMeta(locale).find((d) => d.key !== dimensionKey) ?? null;
+  }, [quizResults, dimensionKey, locale]);
 
   const confetti = useMemo(
     () =>
@@ -357,6 +414,7 @@ export function FinDimensionScreen({
     stats: spec.statsDiplome,
     sousTitre: spec.sousTitre,
     date: dateStr,
+    s,
   };
 
   async function downloadDiploma() {
@@ -365,7 +423,7 @@ export function FinDimensionScreen({
     try {
       await document.fonts?.ready;
       const blob = await canvasToBlob(drawDiploma(diplomaData));
-      if (blob) saveBlob(blob, 'diplome-mylovelab.png');
+      if (blob) saveBlob(blob, s.diplomaFile);
     } catch {
       /* le diplôme reste visible à l'écran */
     } finally {
@@ -380,14 +438,14 @@ export function FinDimensionScreen({
       await document.fonts?.ready;
       const blob = await canvasToBlob(drawStory(diplomaData));
       if (!blob) return;
-      const file = new File([blob], 'mylovelab-story.png', { type: 'image/png' });
+      const file = new File([blob], s.storyFile, { type: 'image/png' });
       if (
         typeof navigator.canShare === 'function' &&
         navigator.canShare({ files: [file] })
       ) {
         await navigator.share({ files: [file] }).catch(() => {});
       } else {
-        saveBlob(blob, 'mylovelab-story.png');
+        saveBlob(blob, s.storyFile);
       }
     } catch {
       /* silencieux : le partage est un bonus */
@@ -482,7 +540,7 @@ export function FinDimensionScreen({
               margin: '26px 0 8px',
             }}
           >
-            Dimension complétée.
+            {s.dimensionDone}
           </h1>
           <p style={{ fontSize: 15.5, color: SOFT, margin: 0 }}>{spec.sousTitre}</p>
         </div>
@@ -539,7 +597,7 @@ export function FinDimensionScreen({
               textAlign: 'center',
             }}
           >
-            <p style={{ fontSize: 13, color: SOFT, margin: 0 }}>MyLoveLab certifie que</p>
+            <p style={{ fontSize: 13, color: SOFT, margin: 0 }}>{s.certifies}</p>
             {prenom !== '' && (
               <p
                 style={{
@@ -554,9 +612,7 @@ export function FinDimensionScreen({
               </p>
             )}
             <p style={{ fontSize: 13, color: SOFT, margin: prenom ? 0 : '6px 0 0' }}>
-              {prenom
-                ? 'a complété les 10 niveaux de la dimension'
-                : 'tu as complété les 10 niveaux de la dimension'}
+              {prenom ? s.completedNamed : s.completedYou}
             </p>
             <p
               style={{
@@ -569,9 +625,7 @@ export function FinDimensionScreen({
               {spec.dimensionTitre}
             </p>
             <p style={{ fontSize: 13, color: SOFT, margin: 0 }}>
-              {prenom
-                ? 'et porte désormais le titre de'
-                : 'et que tu portes désormais le titre de'}
+              {prenom ? s.holdsNamed : s.holdsYou}
             </p>
             <p
               style={{
@@ -602,7 +656,7 @@ export function FinDimensionScreen({
                 opacity: busy === 'diplome' ? 0.6 : 1,
               }}
             >
-              {busy === 'diplome' ? 'Préparation…' : 'Télécharger mon diplôme'}
+              {busy === 'diplome' ? s.preparing : s.download}
             </button>
             <button
               type="button"
@@ -616,7 +670,7 @@ export function FinDimensionScreen({
                 opacity: busy === 'story' ? 0.6 : 1,
               }}
             >
-              {busy === 'story' ? 'Préparation…' : 'Partager'}
+              {busy === 'story' ? s.preparing : s.share}
             </button>
           </div>
         </div>
@@ -639,7 +693,7 @@ export function FinDimensionScreen({
               margin: '0 0 14px',
             }}
           >
-            Ta collection
+            {s.collection}
           </p>
           <div
             style={{
@@ -649,7 +703,7 @@ export function FinDimensionScreen({
               flexWrap: 'wrap',
             }}
           >
-            {dimensionsMeta.map((meta) => {
+            {getDimensionsMeta(locale).map((meta) => {
               const lit =
                 meta.key === dimensionKey ||
                 (progress[meta.key]?.validatedLevels ?? []).includes(10);
@@ -691,7 +745,7 @@ export function FinDimensionScreen({
             })}
           </div>
           <p style={{ fontSize: 11.5, color: GRIS, margin: '12px 0 0' }}>
-            Chaque dimension complétée allume son sceau.
+            {s.collectionNote}
           </p>
         </div>
 
@@ -710,8 +764,7 @@ export function FinDimensionScreen({
           <p style={{ fontSize: 14.5, lineHeight: 1.6, margin: 0 }}>{spec.pont.texte}</p>
           {recommended && (
             <p style={{ fontSize: 14.5, lineHeight: 1.6, margin: '12px 0 0' }}>
-              D&apos;après ton test, ton plus grand terrain de progression
-              s&apos;appelle <b>{recommended.label}</b>.
+              {s.recommended(recommended.label)}
             </p>
           )}
           <div style={{ display: 'flex', flexDirection: 'column', gap: 10, marginTop: 18 }}>
@@ -720,19 +773,17 @@ export function FinDimensionScreen({
               onClick={() =>
                 router.push(
                   recommended
-                    ? `/programme/parcours#dim-${recommended.key}`
-                    : '/programme/parcours',
+                    ? `${localePath(locale, '/programme/parcours')}#dim-${recommended.key}`
+                    : localePath(locale, '/programme/parcours'),
                 )
               }
               style={{ ...btnBase, background: FRAMBOISE, color: '#fff', border: 'none' }}
             >
-              {recommended
-                ? `Ouvrir la dimension ${recommended.shortLabel}`
-                : 'Explorer les dimensions'}
+              {recommended ? s.openDimension(recommended.shortLabel) : s.explore}
             </button>
             <button
               type="button"
-              onClick={() => router.push('/programme/parcours')}
+              onClick={() => router.push(localePath(locale, '/programme/parcours'))}
               style={{
                 ...btnBase,
                 background: 'transparent',
@@ -741,7 +792,7 @@ export function FinDimensionScreen({
                 fontWeight: 600,
               }}
             >
-              Choisir moi-même
+              {s.chooseMyself}
             </button>
           </div>
           <p style={{ fontSize: 12, color: GRIS, margin: '14px 0 0', lineHeight: 1.5 }}>

@@ -11,10 +11,12 @@ import type {
 import { finDimensionOf } from '../lib/level-types';
 import type { DimensionKey, UserProfile } from '../lib/types';
 import { useProgrammeStore, effectiveStreak } from '../lib/store';
-import { METEO_OPTIONS, METEO_QUESTION } from '../lib/meteo';
+import { getMeteo } from '../lib/meteo';
 import { getLevelV2 } from '../lib/v2-registry';
 import { getDimensionMeta } from '../data/dimensions';
 import { genderize, capitalizeFirst } from '../lib/accord';
+import { useLocale } from '../../../../components/i18n/LocaleProvider';
+import { localePath, pick as pickStr } from '../../../../lib/i18n';
 import { ExerciseView, type ExerciseResult } from './exercises/ExerciseView';
 import { DimensionIcon } from './DimensionIcon';
 import { FinDimensionScreen } from './FinDimensionScreen';
@@ -26,6 +28,123 @@ import {
   trackSessionTerminee,
 } from '../lib/analytics';
 import styles from '../programme.module.css';
+
+const STR = {
+  fr: {
+    close: 'Fermer la session',
+    anchor: (dim: string, n: number, session: number) =>
+      `${dim.toUpperCase()} · NIVEAU ${n} · SESSION ${session} SUR 6`,
+    start: 'Commencer',
+    startQuiz: 'Commencer le quiz',
+    next: 'Continuer',
+    skip: 'Passer',
+    startReview: 'Commencer la révision',
+    finishSession: 'Terminer la session',
+    backToProgram: 'Revenir au programme',
+    backToResult: 'Revenir au résultat',
+    seeResult: 'Voir mon résultat',
+    introKicker: (titre: string, n: number) => `${titre} · session ${n} sur 6`,
+    meteoKicker: 'Météo relationnelle',
+    rappelDefault: 'Rappel express',
+    exoKicker: (i: number, total: number) => `Exercice ${i} sur ${total}`,
+    reviewTitle: 'On revoit ensemble',
+    reviewBanner: (n: number) =>
+      `Tu as raté ${n} ${n > 1 ? 'exercices' : 'exercice'} dans la session. On ${n > 1 ? 'les' : 'le'} rejoue maintenant pour ancrer la réponse. Sans pression.`,
+    reviewKicker: (n: number) =>
+      `On revoit ensemble · encore ${n} ${n > 1 ? 'exercices' : 'exercice'}`,
+    memoAdded: 'Mémo ajouté à tes apprentissages',
+    actionTitle: 'Ton action du jour',
+    colon: ' :',
+    trigger: 'Déclencheur',
+    action: 'Action',
+    variantTogether: 'Variante à deux',
+    variantSolo: 'Variante solo',
+    sessionDone: 'Session terminée',
+    sessionDoneText: (n: number, level: number) =>
+      `Session ${n} sur 6 du niveau ${level} faite. Ton mémo est rangé dans tes apprentissages, ton action du jour t'attend dans la vraie vie.`,
+    streak: (n: number) => `Série de ${n} ${n > 1 ? 'jours' : 'jour'}`,
+    tomorrow: 'À demain',
+    quizKicker: (titre: string) => `${titre} · quiz de validation`,
+    quizTitle: (n: number) => `Quiz de validation du niveau ${n}`,
+    quizIntro: (total: number, seuil: number) =>
+      `${total} questions, ${seuil} bonnes réponses pour valider. La correction s'affiche à la fin, pas pendant. Tu peux retenter autant de fois que tu veux.`,
+    attempt: (n: number) => `Tentative ${n}`,
+    passedTitle: 'Niveau validé',
+    failedTitle: 'Pas encore',
+    reread: 'Relire mes 5 mémos',
+    retry: 'Retenter le quiz',
+    yourCorrection: 'Ta correction',
+    yourAnswer: (given: string) => `Ta réponse : ${given}`,
+    yourAnswerWrong: (given: string, expected: string) =>
+      `Ta réponse : ${given} → ${expected}`,
+    memosTitle: (n: number) => `Tes 5 mémos du niveau ${n}`,
+    true: 'Vrai',
+    false: 'Faux',
+    ficheKicker: 'Fiche de cours',
+    readMore: 'En savoir plus',
+    collapse: 'Réduire',
+    meteoNote: "Juste pour toi, jamais bloquant. Tu peux changer d'avis ou passer.",
+    savedAuto: 'Enregistrée automatiquement. Optionnelle, jamais bloquante.',
+    didIt: "Je l'ai faite (optionnel)",
+  },
+  en: {
+    close: 'Close the session',
+    anchor: (dim: string, n: number, session: number) =>
+      `${dim.toUpperCase()} · LEVEL ${n} · SESSION ${session} OF 6`,
+    start: 'Start',
+    startQuiz: 'Start the quiz',
+    next: 'Continue',
+    skip: 'Skip',
+    startReview: 'Start the review',
+    finishSession: 'Finish the session',
+    backToProgram: 'Back to the program',
+    backToResult: 'Back to the result',
+    seeResult: 'See my result',
+    introKicker: (titre: string, n: number) => `${titre} · session ${n} of 6`,
+    meteoKicker: 'Relationship weather',
+    rappelDefault: 'Quick recap',
+    exoKicker: (i: number, total: number) => `Exercise ${i} of ${total}`,
+    reviewTitle: 'Let’s review together',
+    reviewBanner: (n: number) =>
+      `You missed ${n} ${n > 1 ? 'exercises' : 'exercise'} in this session. We’ll replay ${n > 1 ? 'them' : 'it'} now so the answer sticks. No pressure.`,
+    reviewKicker: (n: number) =>
+      `Let’s review together · ${n} more ${n > 1 ? 'exercises' : 'exercise'}`,
+    memoAdded: 'Memo added to your learnings',
+    actionTitle: 'Your action for today',
+    colon: ':',
+    trigger: 'Trigger',
+    action: 'Action',
+    variantTogether: 'Variation for two',
+    variantSolo: 'Solo variation',
+    sessionDone: 'Session complete',
+    sessionDoneText: (n: number, level: number) =>
+      `Session ${n} of 6 in level ${level} done. Your memo is saved in your learnings, and your action for today is waiting for you in real life.`,
+    streak: (n: number) => `${n}-day streak`,
+    tomorrow: 'See you tomorrow',
+    quizKicker: (titre: string) => `${titre} · validation quiz`,
+    quizTitle: (n: number) => `Level ${n} validation quiz`,
+    quizIntro: (total: number, seuil: number) =>
+      `${total} questions, ${seuil} correct answers to pass. The answers show at the end, not during the quiz. You can retry as many times as you like.`,
+    attempt: (n: number) => `Attempt ${n}`,
+    passedTitle: 'Level passed',
+    failedTitle: 'Not yet',
+    reread: 'Reread my 5 memos',
+    retry: 'Retry the quiz',
+    yourCorrection: 'Your corrections',
+    yourAnswer: (given: string) => `Your answer: ${given}`,
+    yourAnswerWrong: (given: string, expected: string) =>
+      `Your answer: ${given} → ${expected}`,
+    memosTitle: (n: number) => `Your 5 memos from level ${n}`,
+    true: 'True',
+    false: 'False',
+    ficheKicker: 'Lesson card',
+    readMore: 'Read more',
+    collapse: 'Show less',
+    meteoNote: 'Just for you, never required. You can change your mind or skip.',
+    savedAuto: 'Saved automatically. Optional, never required.',
+    didIt: 'I did it (optional)',
+  },
+};
 
 /**
  * Lecteur de session v2, moteur générique du programme.
@@ -107,6 +226,8 @@ export function SessionPlayerV2({
   dimensionKey: DimensionKey;
 }) {
   const router = useRouter();
+  const locale = useLocale();
+  const s = pickStr(STR, locale);
   const profile = useProgrammeStore((s) => s.profile);
   const markSessionFinished = useProgrammeStore((s) => s.markSessionFinished);
   const markLevelValidated = useProgrammeStore((s) => s.markLevelValidated);
@@ -125,14 +246,14 @@ export function SessionPlayerV2({
   const lastSessionDate = useProgrammeStore((s) => s.lastSessionDate);
   const streak = effectiveStreak(streakDays, lastSessionDate);
 
-  const dimMeta = getDimensionMeta(dimensionKey);
+  const dimMeta = getDimensionMeta(dimensionKey, locale);
   const isQuiz = sessionNumero === 6;
   const session: SessionV2 | null = isQuiz
     ? null
-    : level.sessions.find((s) => s.numero === sessionNumero) ?? null;
+    : level.sessions.find((x) => x.numero === sessionNumero) ?? null;
   const sessionId = `${level.niveau}.${sessionNumero}`;
 
-  const g = (t: string | undefined) => genderize(t, profile);
+  const g = (t: string | undefined) => genderize(t, profile, locale);
   const bodyRef = useRef<HTMLDivElement>(null);
 
   const [step, setStep] = useState<Step>(
@@ -236,8 +357,8 @@ export function SessionPlayerV2({
     let expected: string;
     if (item.q.type === 'vrai_faux') {
       enonce = item.q.affirmation;
-      given = (p.result.value as boolean) ? 'Vrai' : 'Faux';
-      expected = item.q.bonneReponse ? 'Vrai' : 'Faux';
+      given = (p.result.value as boolean) ? s.true : s.false;
+      expected = item.q.bonneReponse ? s.true : s.false;
     } else {
       enonce = item.q.question;
       // value est un index dans l'ordre AFFICHÉ ; remap vers l'original
@@ -367,7 +488,7 @@ export function SessionPlayerV2({
           finishLearnSession();
           return;
         case 'done':
-          router.push('/programme');
+          router.push(localePath(locale, '/programme'));
           return;
       }
     }
@@ -384,7 +505,7 @@ export function SessionPlayerV2({
         return;
       }
       case 'quiz-result':
-        router.push('/programme');
+        router.push(localePath(locale, '/programme'));
         return;
       case 'quiz-memos':
         setStep({ kind: 'quiz-result' });
@@ -393,10 +514,10 @@ export function SessionPlayerV2({
   }
 
   function closeAndExit() {
-    router.push('/programme');
+    router.push(localePath(locale, '/programme'));
   }
 
-  const anchor = `${(dimMeta?.shortLabel ?? '').toUpperCase()} · NIVEAU ${level.niveau} · SESSION ${sessionNumero} SUR 6`;
+  const anchor = s.anchor(dimMeta?.shortLabel ?? '', level.niveau, sessionNumero);
 
   /** Le bouton "Continuer" est-il actif ? */
   const canContinue = (() => {
@@ -425,24 +546,24 @@ export function SessionPlayerV2({
   const footLabel = (() => {
     switch (step.kind) {
       case 'intro':
-        return 'Commencer';
+        return s.start;
       case 'quiz-intro':
-        return 'Commencer le quiz';
+        return s.startQuiz;
       case 'meteo':
-        return answered ? 'Continuer' : 'Passer';
+        return answered ? s.next : s.skip;
       case 'review-banner':
-        return 'Commencer la révision';
+        return s.startReview;
       case 'action':
-        return 'Terminer la session';
+        return s.finishSession;
       case 'done':
       case 'quiz-result':
-        return 'Revenir au programme';
+        return s.backToProgram;
       case 'quiz-memos':
-        return 'Revenir au résultat';
+        return s.backToResult;
       case 'quiz-q':
-        return step.i + 1 === asked.length ? 'Voir mon résultat' : 'Continuer';
+        return step.i + 1 === asked.length ? s.seeResult : s.next;
       default:
-        return 'Continuer';
+        return s.next;
     }
   })();
 
@@ -459,7 +580,7 @@ export function SessionPlayerV2({
             type="button"
             className={styles.sX}
             onClick={closeAndExit}
-            aria-label="Fermer la session"
+            aria-label={s.close}
           >
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4">
               <path d="M6 6l12 12M18 6L6 18" strokeLinecap="round" />
@@ -496,7 +617,7 @@ export function SessionPlayerV2({
                 <DimensionIcon dim={dimensionKey} color={dimMeta?.deep} />
               </div>
               <p className={styles.qKicker}>
-                {capitalizeFirst(level.titre)} · session {sessionNumero} sur 6
+                {s.introKicker(capitalizeFirst(level.titre), sessionNumero)}
               </p>
               <h2>{capitalizeFirst(g(session.titre))}</h2>
               <p>{capitalizeFirst(g(session.fiche.titre))}</p>
@@ -505,8 +626,8 @@ export function SessionPlayerV2({
 
           {session && step.kind === 'meteo' && (
             <div>
-              <p className={styles.qKicker}>Météo relationnelle</p>
-              <h2 className={styles.q}>{METEO_QUESTION}</h2>
+              <p className={styles.qKicker}>{s.meteoKicker}</p>
+              <h2 className={styles.q}>{getMeteo(locale).question}</h2>
               <MeteoPicker
                 pick={meteoPick}
                 profile={profile}
@@ -523,7 +644,7 @@ export function SessionPlayerV2({
               <p className={styles.qKicker}>
                 {session.rappels[step.i].kicker ??
                   session.rappelsTitre ??
-                  'Rappel express'}
+                  s.rappelDefault}
               </p>
               {session.rappels[step.i].rappelStockage && (
                 <StoredAnswerRecall
@@ -551,7 +672,7 @@ export function SessionPlayerV2({
             <div>
               <p className={styles.qKicker}>
                 {session.exercices[step.i].kicker ??
-                  `Exercice ${step.i + 1} sur ${session.exercices.length}`}
+                  s.exoKicker(step.i + 1, session.exercices.length)}
               </p>
               {session.exercices[step.i].rappelStockage && (
                 <StoredAnswerRecall
@@ -592,22 +713,14 @@ export function SessionPlayerV2({
                   />
                 </svg>
               </div>
-              <h2>On revoit ensemble</h2>
-              <p>
-                Tu as raté {failed.length}{' '}
-                {failed.length > 1 ? 'exercices' : 'exercice'} dans la session.
-                On {failed.length > 1 ? 'les' : 'le'} rejoue maintenant pour
-                ancrer la réponse. Sans pression.
-              </p>
+              <h2>{s.reviewTitle}</h2>
+              <p>{s.reviewBanner(failed.length)}</p>
             </div>
           )}
 
           {session && step.kind === 'review' && (
             <div>
-              <p className={styles.qKicker}>
-                On revoit ensemble · encore {failed.length}{' '}
-                {failed.length > 1 ? 'exercices' : 'exercice'}
-              </p>
+              <p className={styles.qKicker}>{s.reviewKicker(failed.length)}</p>
               <ExerciseView
                 exercice={session.exercices[step.i]}
                 profile={profile}
@@ -632,7 +745,7 @@ export function SessionPlayerV2({
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
                   <path d="m5 12 5 5L20 7" strokeLinecap="round" />
                 </svg>
-                Mémo ajouté à tes apprentissages
+                {s.memoAdded}
               </div>
             </div>
           )}
@@ -645,21 +758,21 @@ export function SessionPlayerV2({
                     <circle cx="12" cy="12" r="9" />
                     <path d="M12 7v5l3 2" strokeLinecap="round" />
                   </svg>
-                  Ton action du jour
+                  {s.actionTitle}
                 </div>
                 <div className={styles.adTxt}>
-                  <b>Déclencheur :</b> {capitalizeFirst(g(session.action.declencheur))}
+                  <b>{s.trigger}{s.colon}</b> {capitalizeFirst(g(session.action.declencheur))}
                 </div>
                 <div className={styles.adTxt} style={{ whiteSpace: 'pre-line' }}>
-                  <b>Action :</b> {capitalizeFirst(g(session.action.action))}
+                  <b>{s.action}{s.colon}</b> {capitalizeFirst(g(session.action.action))}
                 </div>
                 <div className={styles.adTxt}>
-                  <b>{session.action.varianteLabel ?? 'Variante à deux'} :</b>{' '}
+                  <b>{session.action.varianteLabel ?? s.variantTogether}{s.colon}</b>{' '}
                   {capitalizeFirst(g(session.action.variante))}
                 </div>
                 {session.action.varianteBis && (
                   <div className={styles.adTxt}>
-                    <b>{session.action.varianteBisLabel ?? 'Variante solo'} :</b>{' '}
+                    <b>{session.action.varianteBisLabel ?? s.variantSolo}{s.colon}</b>{' '}
                     {capitalizeFirst(g(session.action.varianteBis))}
                   </div>
                 )}
@@ -687,17 +800,13 @@ export function SessionPlayerV2({
                   <path d="m5 12 5 5L20 7" strokeLinecap="round" />
                 </svg>
               </div>
-              <h2>Session terminée</h2>
-              <p>
-                Session {sessionNumero} sur 6 du niveau {level.niveau} faite. Ton
-                mémo est rangé dans tes apprentissages, ton action du jour
-                t&apos;attend dans la vraie vie.
-              </p>
+              <h2>{s.sessionDone}</h2>
+              <p>{s.sessionDoneText(sessionNumero, level.niveau)}</p>
               <div className={styles.streakUp}>
                 <svg className={styles.flame} viewBox="0 0 24 24" fill={dimMeta?.color ?? '#C2683F'}>
                   <path d="M12 2c1 3-1 4.5-1 7 0 1.5 1 2 2 2s2-1 1.5-3c2 1.5 3.5 4 3.5 6.5A6 6 0 1 1 7 14c0-2 1-3 1.5-4.5C9 11 10 11.5 10.5 11 9 8 11 4 12 2z" />
                 </svg>
-                Série de {streak} {streak > 1 ? 'jours' : 'jour'}
+                {s.streak(streak)}
               </div>
               {session.aDemain && (
                 <div
@@ -721,7 +830,7 @@ export function SessionPlayerV2({
                       margin: '0 0 6px',
                     }}
                   >
-                    À demain
+                    {s.tomorrow}
                   </p>
                   <p style={{ fontSize: 14, lineHeight: 1.55, margin: 0 }}>
                     {g(session.aDemain)}
@@ -741,16 +850,12 @@ export function SessionPlayerV2({
                 </svg>
               </div>
               <p className={styles.qKicker}>
-                {capitalizeFirst(level.titre)} · quiz de validation
+                {s.quizKicker(capitalizeFirst(level.titre))}
               </p>
-              <h2>Quiz de validation du niveau {level.niveau}</h2>
-              <p>
-                {asked.length} questions, {level.quiz.seuil} bonnes réponses pour
-                valider. La correction s&apos;affiche à la fin, pas pendant. Tu
-                peux retenter autant de fois que tu veux.
-              </p>
+              <h2>{s.quizTitle(level.niveau)}</h2>
+              <p>{s.quizIntro(asked.length, level.quiz.seuil)}</p>
               {attemptNumber > 1 && (
-                <p className={styles.microNote}>Tentative {attemptNumber}</p>
+                <p className={styles.microNote}>{s.attempt(attemptNumber)}</p>
               )}
             </div>
           )}
@@ -783,7 +888,7 @@ export function SessionPlayerV2({
                   )}
                 </svg>
               </div>
-              <h2>{passed ? 'Niveau validé' : 'Pas encore'}</h2>
+              <h2>{passed ? s.passedTitle : s.failedTitle}</h2>
               <div className={styles.scorebig}>
                 {quizScore}{' '}
                 <span style={{ fontSize: 18, color: 'var(--ink-soft)' }}>
@@ -802,17 +907,17 @@ export function SessionPlayerV2({
                       scrollTop();
                     }}
                   >
-                    Relire mes 5 mémos
+                    {s.reread}
                   </button>
                   <button type="button" className={styles.btnGhost} onClick={retryQuiz}>
-                    Retenter le quiz
+                    {s.retry}
                   </button>
                 </div>
               )}
 
               {/* Correction détaillée, à la fin seulement */}
               <div style={{ width: '100%', maxWidth: 480, marginTop: 22, textAlign: 'left' }}>
-                <p className={styles.qKicker}>Ta correction</p>
+                <p className={styles.qKicker}>{s.yourCorrection}</p>
                 {quizTraces.map((t) => (
                   <div
                     key={t.id}
@@ -824,8 +929,8 @@ export function SessionPlayerV2({
                       style={{ display: 'block', fontSize: 11.5, marginTop: 4, opacity: 0.85 }}
                     >
                       {t.correct
-                        ? `Ta réponse : ${g(t.given)}`
-                        : `Ta réponse : ${g(t.given)} → ${g(t.expected)}`}
+                        ? s.yourAnswer(g(t.given))
+                        : s.yourAnswerWrong(g(t.given), g(t.expected))}
                     </span>
                   </div>
                 ))}
@@ -842,16 +947,16 @@ export function SessionPlayerV2({
 
           {isQuiz && step.kind === 'quiz-memos' && (
             <div>
-              <p className={styles.qKicker}>Tes 5 mémos du niveau {level.niveau}</p>
-              {level.sessions.map((s) => (
+              <p className={styles.qKicker}>{s.memosTitle(level.niveau)}</p>
+              {level.sessions.map((x) => (
                 <div
-                  key={s.memo.id}
+                  key={x.memo.id}
                   className={styles.memoFinal}
                   style={{ maxWidth: 'none', margin: '0 0 14px', transform: 'none' }}
                 >
-                  <div className={styles.tag}>{s.memo.id}</div>
+                  <div className={styles.tag}>{x.memo.id}</div>
                   <div className={styles.blk}>
-                    <span>{g(s.memo.texte)}</span>
+                    <span>{g(x.memo.texte)}</span>
                   </div>
                 </div>
               ))}
@@ -888,6 +993,7 @@ function FicheView({
   fiche: FicheCours;
   g: (t: string | undefined) => string;
 }) {
+  const s = pickStr(STR, useLocale());
   const [expanded, setExpanded] = useState(false);
   const hasResume = Boolean(fiche.resume);
   const showFull = !hasResume || expanded;
@@ -897,13 +1003,13 @@ function FicheView({
   // site les regroupera. La fiche parle avec la voix de MyLoveLab.
   return (
     <div>
-      <p className={styles.qKicker}>Fiche de cours</p>
+      <p className={styles.qKicker}>{s.ficheKicker}</p>
       <h2 className={styles.q}>{capitalizeFirst(g(fiche.titre))}</h2>
       <div className={styles.capsule}>
         {!showFull && fiche.resume && (
           <>
             <p style={{ margin: 0 }}>{renderBold(g(fiche.resume))}</p>
-            <ExpandLink label="En savoir plus" down onClick={() => setExpanded(true)} />
+            <ExpandLink label={s.readMore} down onClick={() => setExpanded(true)} />
           </>
         )}
         {showFull && (
@@ -914,7 +1020,7 @@ function FicheView({
               </p>
             ))}
             {hasResume && (
-              <ExpandLink label="Réduire" onClick={() => setExpanded(false)} />
+              <ExpandLink label={s.collapse} onClick={() => setExpanded(false)} />
             )}
           </>
         )}
@@ -987,21 +1093,21 @@ function MeteoPicker({
   profile: UserProfile;
   onPick: (i: number) => void;
 }) {
+  const locale = useLocale();
+  const s = pickStr(STR, locale);
   return (
     <div>
-      {METEO_OPTIONS.map((opt) => (
+      {getMeteo(locale).options.map((opt) => (
         <button
           key={opt.key}
           type="button"
           className={`${styles.opt} ${pick === opt.key ? styles.pick : ''}`}
           onClick={() => onPick(opt.key)}
         >
-          {capitalizeFirst(genderize(opt.label, profile))}
+          {capitalizeFirst(genderize(opt.label, profile, locale))}
         </button>
       ))}
-      <p className={styles.microNote}>
-        Juste pour toi, jamais bloquant. Tu peux changer d&apos;avis ou passer.
-      </p>
+      <p className={styles.microNote}>{s.meteoNote}</p>
     </div>
   );
 }
@@ -1062,6 +1168,7 @@ function StoredAnswerRecall({
   g: (t: string | undefined) => string;
   boxStyle?: React.CSSProperties;
 }) {
+  const locale = useLocale();
   const exerciseAnswers = useProgrammeStore((s) => s.exerciseAnswers);
   const stored = exerciseAnswers[spec.exerciceId];
 
@@ -1078,7 +1185,7 @@ function StoredAnswerRecall({
     // (ex : ATT.1.S1.E5) sont remontrés dans des niveaux ultérieurs.
     const dimLevels: LevelV2[] = [];
     for (let n = 1; n <= 10; n++) {
-      const l = getLevelV2(level.dimension as DimensionKey, n);
+      const l = getLevelV2(level.dimension as DimensionKey, n, locale);
       if (l) dimLevels.push(l);
     }
     for (const lvl of dimLevels) {
@@ -1151,6 +1258,7 @@ function ActionSaisie({
 }: {
   spec: { id: string; etiquette: string; placeholder?: string };
 }) {
+  const s = pickStr(STR, useLocale());
   const exerciseAnswers = useProgrammeStore((s) => s.exerciseAnswers);
   const setExerciseAnswer = useProgrammeStore((s) => s.setExerciseAnswer);
   const stored = exerciseAnswers[spec.id];
@@ -1192,9 +1300,7 @@ function ActionSaisie({
           resize: 'vertical',
         }}
       />
-      <p className={styles.microNote}>
-        Enregistrée automatiquement. Optionnelle, jamais bloquante.
-      </p>
+      <p className={styles.microNote}>{s.savedAuto}</p>
     </div>
   );
 }
@@ -1212,6 +1318,7 @@ function ActionDoneToggle({
   done: boolean;
   onToggle: (id: string) => void;
 }) {
+  const s = pickStr(STR, useLocale());
   return (
     <button
       type="button"
@@ -1224,7 +1331,7 @@ function ActionDoneToggle({
           <path d="m5 12 5 5L20 7" strokeLinecap="round" />
         </svg>
       </span>
-      <span>Je l&apos;ai faite (optionnel)</span>
+      <span>{s.didIt}</span>
     </button>
   );
 }

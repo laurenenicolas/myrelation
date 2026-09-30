@@ -3,13 +3,115 @@ import { useEffect, useMemo, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { WindowChrome } from '../components/WindowChrome';
 import { QuizGateScreen } from '../components/QuizGateScreen';
-import { dimensionsMeta } from '../data/dimensions';
-import { program, nextSessionFor } from '../lib/program';
+import { getDimensionsMeta } from '../data/dimensions';
+import {
+  getProgram,
+  nextSessionFor,
+  phaseLabel as levelPhaseLabel,
+  palierLabel,
+} from '../lib/program';
 import { useProgrammeStore, effectiveStreak } from '../lib/store';
 import { capitalizeFirst } from '../lib/accord';
 import type { DimensionKey } from '../lib/types';
-import { phasesMeta, type PhaseMeta } from '../../test/lib/duration';
+import { getPhasesMeta, type PhaseMeta } from '../../test/lib/duration';
+import { useLocale } from '../../../../components/i18n/LocaleProvider';
+import { localePath, pick, type Locale } from '../../../../lib/i18n';
 import styles from '../programme.module.css';
+
+const STR = {
+  fr: {
+    title: 'Ton programme',
+    sub: "Tes 7 dimensions, chacune en 10 niveaux. 5 sessions d'apprentissage puis un quiz de validation par niveau.",
+    soon: 'bientôt',
+    playable: 'jouable',
+    dimStatus: (levels: number, sessions: number) =>
+      `${levels} niveau${levels > 1 ? 'x' : ''} disponible${levels > 1 ? 's' : ''} · ${sessions} session${sessions > 1 ? 's' : ''} faite${sessions > 1 ? 's' : ''}`,
+    resumeBtn: (started: boolean, n: number, isQuiz: boolean, num: string) =>
+      `${started ? 'Reprendre' : 'Commencer'} · niveau ${n}, ${isQuiz ? 'quiz' : `session ${num}`}`,
+    sessionWord: (n: number) => (n > 1 ? 'sessions' : 'session'),
+    andQuiz: ' et un quiz',
+    unlockHint: (prev: number) => ` · valide le quiz du niveau ${prev} pour débloquer`,
+    replay: 'rejouer',
+    locked: 'verrouillé',
+    play: 'jouer',
+    glanceTitle: "Ton couple en un coup d'œil",
+    glanceSub: "Tes 7 dimensions, d'après ton test.",
+    overall: 'score global',
+    strongest: 'Ton point fort',
+    weakest: 'Ta zone fragile',
+    progressTitle: 'Ta progression',
+    progressSub: 'Depuis le début du programme.',
+    sessionsDone: (n: number) => (n > 1 ? 'sessions faites' : 'session faite'),
+    levelsValidated: (n: number) => (n > 1 ? 'niveaux validés' : 'niveau validé'),
+    streakDays: (n: number) => (n > 1 ? 'jours de série' : 'jour de série'),
+    profileTitle: 'Ton profil',
+    profileSub: 'Établi à partir de ton test.',
+    rowAttachment: "Style d'attachement",
+    rowPhase: 'Phase du couple',
+    rowSatisfaction: 'Satisfaction globale',
+    radarAria: 'Radar de tes 7 dimensions',
+    attachment: {
+      secure: 'sécure',
+      anxious: 'anxieux',
+      avoidant: 'évitant',
+      disorganized: 'désorganisé',
+    } as Record<string, string>,
+    satisfaction: {
+      1: 'très basse',
+      3: 'basse',
+      5: 'moyenne',
+      7: 'bonne',
+      9: 'très bonne',
+    } as Record<number, string>,
+    pills: { excellent: 'excellent', solid: 'solide', strengthen: 'à renforcer', fragile: 'fragile' },
+  },
+  en: {
+    title: 'Your program',
+    sub: 'Your 7 dimensions, each with 10 levels. 5 learning sessions, then a validation quiz for each level.',
+    soon: 'coming soon',
+    playable: 'playable',
+    dimStatus: (levels: number, sessions: number) =>
+      `${levels} level${levels === 1 ? '' : 's'} available · ${sessions} session${sessions === 1 ? '' : 's'} done`,
+    resumeBtn: (started: boolean, n: number, isQuiz: boolean, num: string) =>
+      `${started ? 'Resume' : 'Start'} · level ${n}, ${isQuiz ? 'quiz' : `session ${num}`}`,
+    sessionWord: (n: number) => (n === 1 ? 'session' : 'sessions'),
+    andQuiz: ' and a quiz',
+    unlockHint: (prev: number) => ` · pass the level ${prev} quiz to unlock`,
+    replay: 'replay',
+    locked: 'locked',
+    play: 'play',
+    glanceTitle: 'Your relationship at a glance',
+    glanceSub: 'Your 7 dimensions, based on your test.',
+    overall: 'overall score',
+    strongest: 'Your strongest area',
+    weakest: 'Your weakest area',
+    progressTitle: 'Your progress',
+    progressSub: 'Since the start of the program.',
+    sessionsDone: (n: number) => (n === 1 ? 'session done' : 'sessions done'),
+    levelsValidated: (n: number) => (n === 1 ? 'level passed' : 'levels passed'),
+    streakDays: (_n: number) => 'day streak',
+    profileTitle: 'Your profile',
+    profileSub: 'Based on your test.',
+    rowAttachment: 'Attachment style',
+    rowPhase: 'Relationship phase',
+    rowSatisfaction: 'Overall satisfaction',
+    radarAria: 'Radar chart of your 7 dimensions',
+    attachment: {
+      secure: 'Secure',
+      anxious: 'Anxious',
+      avoidant: 'Avoidant',
+      disorganized: 'Disorganized',
+    } as Record<string, string>,
+    satisfaction: {
+      1: 'very low',
+      3: 'low',
+      5: 'average',
+      7: 'good',
+      9: 'very good',
+    } as Record<number, string>,
+    pills: { excellent: 'excellent', solid: 'solid', strengthen: 'to strengthen', fragile: 'fragile' },
+  },
+};
 
 /**
  * Mapping dimension du quiz → dimension du programme (identique à AccueilView).
@@ -26,45 +128,32 @@ const QUIZ_TO_PROGRAM_DIM: Record<string, DimensionKey> = {
   soutien_coregulation: 'confiance',
 };
 
-/** Libellés FR des styles d'attachement (le style est un nom masculin, invariant). */
-const ATTACHMENT_LABELS: Record<string, string> = {
-  secure: 'sécure',
-  anxious: 'anxieux',
-  avoidant: 'évitant',
-  disorganized: 'désorganisé',
-};
-
-/** Libellé FR de la phase du couple, même source que l'écran de résultats du test. */
-function phaseLabel(phase: string | undefined): string {
+/** Libellé de la phase du couple, même source que l'écran de résultats du test. */
+function couplePhaseLabel(phase: string | undefined, locale: Locale): string {
   if (!phase) return '–';
-  const meta = (phasesMeta as Record<string, PhaseMeta | undefined>)[phase];
+  const meta = (getPhasesMeta(locale) as Record<string, PhaseMeta | undefined>)[phase];
   return meta?.label ?? '–';
 }
-
-/**
- * Satisfaction globale : la question Q8 du test ne produit que 1, 3, 5, 7
- * ou 9 (jamais 10), on affiche donc un mot plutôt qu'un faux "/10".
- */
-const SATISFACTION_LABELS: Partial<Record<number, string>> = {
-  1: 'très basse',
-  3: 'basse',
-  5: 'moyenne',
-  7: 'bonne',
-  9: 'très bonne',
-};
 
 /**
  * Pills de niveau sémantiques, mêmes seuils que sur l'accueil :
  * rouge pastel → vert pastel selon le score.
  */
-function getLevelPill(score: number): { label: string; bg: string; color: string } {
-  if (score >= 71) return { label: 'excellent', bg: '#C2E0BD', color: '#386B33' };
-  if (score >= 51) return { label: 'solide', bg: '#DCE9C8', color: '#5F7A30' };
-  if (score >= 31) return { label: 'à renforcer', bg: '#FCE0CB', color: '#A85C2B' };
-  return { label: 'fragile', bg: '#F8D7D7', color: '#9C3F3F' };
+function getLevelPill(
+  score: number,
+  labels: { excellent: string; solid: string; strengthen: string; fragile: string },
+): { label: string; bg: string; color: string } {
+  if (score >= 71) return { label: labels.excellent, bg: '#C2E0BD', color: '#386B33' };
+  if (score >= 51) return { label: labels.solid, bg: '#DCE9C8', color: '#5F7A30' };
+  if (score >= 31) return { label: labels.strengthen, bg: '#FCE0CB', color: '#A85C2B' };
+  return { label: labels.fragile, bg: '#F8D7D7', color: '#9C3F3F' };
 }
 
 export default function ParcoursPage() {
+  const locale = useLocale();
+  const s = pick(STR, locale);
+  const dimensionsMeta = getDimensionsMeta(locale);
+  const program = getProgram(locale);
   const [hydrated, setHydrated] = useState(false);
   useEffect(() => setHydrated(true), []);
   const router = useRouter();
@@ -87,14 +176,14 @@ export default function ParcoursPage() {
         const ready = program[meta.key].niveaux.some((n) => n.ready);
         return { ...meta, score, ready };
       }),
-    [quizResults],
+    [quizResults, dimensionsMeta, program],
   );
 
   // Résumé profil : score global, extrêmes, progression cumulée
   const globalScore = Math.round(
     dimsScored.reduce((a, d) => a + d.score, 0) / dimsScored.length,
   );
-  const globalPill = getLevelPill(globalScore);
+  const globalPill = getLevelPill(globalScore, s.pills);
   const strongest = [...dimsScored].sort((a, b) => b.score - a.score)[0];
   const weakest = [...dimsScored].sort((a, b) => a.score - b.score)[0];
   const totalSessionsDone = dimensionsMeta.reduce(
@@ -153,7 +242,7 @@ export default function ParcoursPage() {
     openFromHash();
     window.addEventListener('hashchange', openFromHash);
     return () => window.removeEventListener('hashchange', openFromHash);
-  }, [hydrated, hasCompletedQuiz]);
+  }, [hydrated, hasCompletedQuiz, dimensionsMeta]);
 
   if (!hydrated) return <div style={{ minHeight: '100vh', background: '#FFF8F0' }} />;
   if (!hasCompletedQuiz) return <QuizGateScreen />;
@@ -162,11 +251,10 @@ export default function ParcoursPage() {
     <WindowChrome>
       <div className={styles.view}>
         <h1 className="page" style={{ fontFamily: 'var(--font-display), Manrope, ui-sans-serif, system-ui, sans-serif', fontSize: 38, margin: '0 0 4px', fontWeight: 700, letterSpacing: '-0.035em' }}>
-          Ton programme
+          {s.title}
         </h1>
         <p className={styles.pageSub}>
-          Tes 7 dimensions, chacune en 10 niveaux. 5 sessions d&apos;apprentissage puis un
-          quiz de validation par niveau.
+          {s.sub}
         </p>
 
         <div className={styles.grid} style={{ maxWidth: 1100 }}>
@@ -222,8 +310,8 @@ export default function ParcoursPage() {
                     <div style={{ fontSize: 14.5, fontWeight: 500 }}>{meta.label}</div>
                     <div style={{ fontSize: 11, color: 'var(--ink-soft)', marginTop: 2 }}>
                       {readyCount > 0
-                        ? `${readyCount} niveau${readyCount > 1 ? 'x' : ''} disponible${readyCount > 1 ? 's' : ''} · ${sessionsDone.length} session${sessionsDone.length > 1 ? 's' : ''} faite${sessionsDone.length > 1 ? 's' : ''}`
-                        : 'bientôt'}
+                        ? s.dimStatus(readyCount, sessionsDone.length)
+                        : s.soon}
                     </div>
                   </div>
                   <span
@@ -238,7 +326,7 @@ export default function ParcoursPage() {
                       whiteSpace: 'nowrap',
                     }}
                   >
-                    {readyCount > 0 ? 'jouable' : 'bientôt'}
+                    {readyCount > 0 ? s.playable : s.soon}
                   </span>
                   {isReady && (
                     <svg
@@ -266,7 +354,7 @@ export default function ParcoursPage() {
                   <div style={{ padding: '8px 16px 14px', background: 'var(--cream)' }}>
                     {/* Gros bouton : reprendre directement là où on est rendu */}
                     {(() => {
-                      const next = nextSessionFor(meta.key, sessionsDone);
+                      const next = nextSessionFor(meta.key, sessionsDone, locale);
                       if (!next) return null;
                       const started = sessionsDone.length > 0;
                       return (
@@ -274,7 +362,7 @@ export default function ParcoursPage() {
                           type="button"
                           onClick={() =>
                             router.push(
-                              `/programme/session/${meta.key}/${next.session.id}`,
+                              localePath(locale, `/programme/session/${meta.key}/${next.session.id}`),
                             )
                           }
                           style={{
@@ -299,11 +387,12 @@ export default function ParcoursPage() {
                           <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
                             <path d="M8 5v14l11-7z" />
                           </svg>
-                          {started ? 'Reprendre' : 'Commencer'} · niveau{' '}
-                          {next.level.n},{' '}
-                          {next.session.kind === 'quiz'
-                            ? 'quiz'
-                            : `session ${next.session.id.split('.').pop()}`}
+                          {s.resumeBtn(
+                            started,
+                            next.level.n,
+                            next.session.kind === 'quiz',
+                            next.session.id.split('.').pop() ?? '',
+                          )}
                         </button>
                       );
                     })()}
@@ -374,11 +463,10 @@ export default function ParcoursPage() {
                                   color: 'var(--ink-soft)',
                                 }}
                               >
-                                {lvl.phase} · {lvl.palier} · {learnCount}{' '}
-                                {learnCount > 1 ? 'sessions' : 'session'}
-                                {hasQuiz && ' et un quiz'}
-                                {levelLocked &&
-                                  ` · valide le quiz du niveau ${lvl.n - 1} pour débloquer`}
+                                {levelPhaseLabel(lvl.phase, locale)} · {palierLabel(lvl.palier, locale)} · {learnCount}{' '}
+                                {s.sessionWord(learnCount)}
+                                {hasQuiz && s.andQuiz}
+                                {levelLocked && s.unlockHint(lvl.n - 1)}
                               </span>
                             </div>
                             {levelLocked ? (
@@ -418,8 +506,8 @@ export default function ParcoursPage() {
                               </svg>
                             )}
                           </button>
-                          {lvlOpen && lvl.sessions?.map((s, si) => {
-                            const done = sessionsDone.includes(s.id);
+                          {lvlOpen && lvl.sessions?.map((ses, si) => {
+                            const done = sessionsDone.includes(ses.id);
                             // Progression séquentielle : la session n+1 se
                             // débloque quand la n est terminée, et le niveau
                             // entier quand le quiz du niveau précédent est validé.
@@ -432,11 +520,11 @@ export default function ParcoursPage() {
                                 !done);
                             return (
                               <button
-                                key={s.id}
+                                key={ses.id}
                                 type="button"
                                 disabled={locked}
                                 onClick={() =>
-                                  router.push(`/programme/session/${meta.key}/${s.id}`)
+                                  router.push(localePath(locale, `/programme/session/${meta.key}/${ses.id}`))
                                 }
                                 style={{
                                   display: 'flex',
@@ -458,12 +546,12 @@ export default function ParcoursPage() {
                                     height: 24,
                                     borderRadius: '50%',
                                     border: `1.5px solid ${
-                                      s.kind === 'quiz' ? 'var(--rose)' : 'var(--line)'
+                                      ses.kind === 'quiz' ? 'var(--rose)' : 'var(--line)'
                                     }`,
                                     background: done ? meta.color : 'transparent',
                                     color: done
                                       ? '#fff'
-                                      : s.kind === 'quiz'
+                                      : ses.kind === 'quiz'
                                       ? 'var(--rose)'
                                       : 'var(--ink-faint)',
                                     display: 'flex',
@@ -472,10 +560,10 @@ export default function ParcoursPage() {
                                     fontSize: 11,
                                   }}
                                 >
-                                  {done ? '✓' : s.kind === 'quiz' ? 'Q' : s.id.split('.').pop()}
+                                  {done ? '✓' : ses.kind === 'quiz' ? 'Q' : ses.id.split('.').pop()}
                                 </div>
                                 <div style={{ flex: 1, fontSize: 12.5 }}>
-                                  {capitalizeFirst(s.title)}
+                                  {capitalizeFirst(ses.title)}
                                 </div>
                                 {/* Vrai badge-bouton, bien visible et tapable */}
                                 <span
@@ -505,7 +593,7 @@ export default function ParcoursPage() {
                                         : 'none',
                                   }}
                                 >
-                                  {done ? 'rejouer' : locked ? 'verrouillé' : 'jouer'}
+                                  {done ? s.replay : locked ? s.locked : s.play}
                                 </span>
                               </button>
                             );
@@ -535,9 +623,9 @@ export default function ParcoursPage() {
             >
               {/* Radar des 7 dimensions + score global */}
               <div className={styles.card}>
-                <h3>Ton couple en un coup d&apos;œil</h3>
+                <h3>{s.glanceTitle}</h3>
                 <div className={styles.hSub}>
-                  Tes 7 dimensions, d&apos;après ton test.
+                  {s.glanceSub}
                 </div>
                 <RadarChart dims={dimsScored} />
                 <div
@@ -592,7 +680,7 @@ export default function ParcoursPage() {
                     marginTop: 4,
                   }}
                 >
-                  score global
+                  {s.overall}
                 </div>
                 <div
                   style={{
@@ -605,8 +693,8 @@ export default function ParcoursPage() {
                   }}
                 >
                   {[
-                    { t: 'Ton point fort', d: strongest },
-                    { t: 'Ta zone fragile', d: weakest },
+                    { t: s.strongest, d: strongest },
+                    { t: s.weakest, d: weakest },
                   ].map((r) => (
                     <div
                       key={r.t}
@@ -638,8 +726,8 @@ export default function ParcoursPage() {
 
               {/* Progression cumulée dans le programme */}
               <div className={styles.card}>
-                <h3>Ta progression</h3>
-                <div className={styles.hSub}>Depuis le début du programme.</div>
+                <h3>{s.progressTitle}</h3>
+                <div className={styles.hSub}>{s.progressSub}</div>
                 <div
                   style={{
                     display: 'grid',
@@ -651,18 +739,15 @@ export default function ParcoursPage() {
                   {[
                     {
                       v: totalSessionsDone,
-                      l: totalSessionsDone > 1 ? 'sessions faites' : 'session faite',
+                      l: s.sessionsDone(totalSessionsDone),
                     },
                     {
                       v: totalLevelsValidated,
-                      l:
-                        totalLevelsValidated > 1
-                          ? 'niveaux validés'
-                          : 'niveau validé',
+                      l: s.levelsValidated(totalLevelsValidated),
                     },
                     {
                       v: streak,
-                      l: streak > 1 ? 'jours de série' : 'jour de série',
+                      l: s.streakDays(streak),
                     },
                   ].map((m) => (
                     <div
@@ -700,23 +785,23 @@ export default function ParcoursPage() {
 
               {/* Repères de profil issus du test */}
               <div className={styles.card}>
-                <h3>Ton profil</h3>
-                <div className={styles.hSub}>Établi à partir de ton test.</div>
+                <h3>{s.profileTitle}</h3>
+                <div className={styles.hSub}>{s.profileSub}</div>
                 {[
                   {
-                    k: "Style d'attachement",
+                    k: s.rowAttachment,
                     v:
-                      ATTACHMENT_LABELS[quizResults?.attachment?.style ?? ''] ??
+                      s.attachment[quizResults?.attachment?.style ?? ''] ??
                       '–',
                   },
                   {
-                    k: 'Phase du couple',
-                    v: phaseLabel(quizResults?.relationshipPhase),
+                    k: s.rowPhase,
+                    v: couplePhaseLabel(quizResults?.relationshipPhase, locale),
                   },
                   {
-                    k: 'Satisfaction globale',
+                    k: s.rowSatisfaction,
                     v: quizResults
-                      ? SATISFACTION_LABELS[quizResults.satisfactionGlobale] ??
+                      ? s.satisfaction[quizResults.satisfactionGlobale] ??
                         String(quizResults.satisfactionGlobale)
                       : '–',
                   },
@@ -758,6 +843,8 @@ function RadarChart({
 }: {
   dims: Array<{ key: string; shortLabel: string; score: number }>;
 }) {
+  const locale = useLocale();
+  const s = pick(STR, locale);
   const CX = 170;
   const CY = 148;
   const R = 96;
@@ -785,7 +872,7 @@ function RadarChart({
       viewBox="0 0 340 300"
       width="100%"
       role="img"
-      aria-label="Radar de tes 7 dimensions"
+      aria-label={s.radarAria}
     >
       {[0.25, 0.5, 0.75, 1].map((f) => (
         <polygon

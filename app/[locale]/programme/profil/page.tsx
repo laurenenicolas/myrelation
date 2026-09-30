@@ -3,26 +3,122 @@ import { useEffect, useRef, useState } from 'react';
 import { WindowChrome } from '../components/WindowChrome';
 import { QuizGateScreen } from '../components/QuizGateScreen';
 import { useProgrammeStore } from '../lib/store';
-import { fileToAvatarDataUrl, PhotoImportError, photoErrorMessage } from '../lib/photo';
-import { getProfileById } from '../../test/lib/quiz-data';
+import { fileToAvatarDataUrl, PhotoImportError, type PhotoError } from '../lib/photo';
+import { getQuizData } from '../../test/lib/quiz-data';
+import { formatDuration as formatDurationLocale } from '../../test/lib/duration';
+import { useLocale } from '../../../../components/i18n/LocaleProvider';
+import { localePath, pick, type Locale } from '../../../../lib/i18n';
 import styles from '../programme.module.css';
 
-// Minuscules pour la pastille (« attachement sécure ») ; le titre de carte
-// remet une majuscule via capitalize().
-const ATTACHMENT_LABELS: Record<string, string> = {
-  secure: 'sécure',
-  anxious: 'anxieux',
-  avoidant: 'évitant',
-  disorganized: 'désorganisé',
+const STR = {
+  fr: {
+    // Minuscules pour la pastille (« attachement sécure ») ; le titre de carte
+    // remet une majuscule via capitalize().
+    attachment: {
+      secure: 'sécure',
+      anxious: 'anxieux',
+      avoidant: 'évitant',
+      disorganized: 'désorganisé',
+    } as Record<string, string>,
+    photoErrors: {
+      not_image: 'Ce fichier n’est pas une image. Choisis une photo (JPG, PNG, HEIC, WebP…).',
+      too_big: 'Cette image est trop lourde (plus de 20 Mo). Choisis-en une plus légère.',
+      unsupported: 'Ton navigateur ne sait pas lire ce format d’image. Essaie avec un JPG ou un PNG.',
+      decode: 'Impossible de lire cette image. Essaie avec une autre photo.',
+    } as Record<PhotoError, string>,
+    confirmDelete: 'Supprimer toutes tes données de cet appareil (test, résultats, programme) ? Cette action est définitive.',
+    partnerFallback: 'ton ou ta partenaire',
+    changePhotoAria: 'Changer ma photo de profil',
+    addPhotoAria: 'Ajouter une photo de profil',
+    changePhotoTitle: 'Changer ma photo',
+    addPhotoTitle: 'Ajouter une photo',
+    pill: (portrait: string, label: string) => `${portrait} · attachement ${label}`,
+    together: (d: string) => `En couple depuis ${d}`,
+    durationUnknown: 'Durée du couple non renseignée',
+    ageYou: (n: number) => ` · Toi : ${n} ans`,
+    agePartner: (name: string, n: number) => ` · ${name} : ${n} ans`,
+    portraitsTitle: 'Tes 3 portraits relationnels',
+    portraitsSub: 'Tu es un mélange unique de ces portraits.',
+    attachmentTitle: (label: string) => `Ton style d'attachement · ${label}`,
+    attachmentSub: 'Deux axes mesurés par le test (échelle ECR-R).',
+    anxiety: 'Anxiété',
+    avoidance: 'Évitement',
+    youAnd: (partner: string) => `Toi et ${partner}`,
+    youAndSub: "Tu peux ajuster ces infos. Le programme s'adapte.",
+    rowPhoto: 'Ta photo',
+    busy: 'Un instant…',
+    changePhoto: 'Changer la photo',
+    addPhoto: 'Ajouter une photo',
+    remove: 'Retirer',
+    rowFirstName: 'Ton prénom',
+    rowIAm: 'Je suis',
+    woman: 'une femme',
+    man: 'un homme',
+    rowPartner: 'Prénom de ton ou ta partenaire',
+    partnerPlaceholder: 'son prénom',
+    editNote: "Le contenu se réaccorde immédiatement, même pendant une session en cours. Ta photo est réduite et enregistrée dans ce navigateur, elle n'est envoyée nulle part.",
+    dataTitle: 'Tes données',
+    dataSub: "Tes réponses, tes résultats et ta progression sont enregistrés uniquement dans ce navigateur. Rien n'est envoyé à MyLoveLab. Sur un appareil partagé, pense à les effacer.",
+    deleteBtn: 'Supprimer toutes mes données de cet appareil',
+    detailsBefore: 'Détails dans la ',
+    privacyLink: 'politique de confidentialité',
+    detailsAfter: '.',
+  },
+  en: {
+    attachment: {
+      secure: 'secure',
+      anxious: 'anxious',
+      avoidant: 'avoidant',
+      disorganized: 'disorganized',
+    } as Record<string, string>,
+    photoErrors: {
+      not_image: 'This file is not an image. Choose a photo (JPG, PNG, HEIC, WebP…).',
+      too_big: 'This image is too large (over 20 MB). Choose a smaller one.',
+      unsupported: 'Your browser can’t read this image format. Try a JPG or a PNG.',
+      decode: 'We couldn’t read this image. Try another photo.',
+    } as Record<PhotoError, string>,
+    confirmDelete: 'Delete all your data from this device (test, results, program)? This can’t be undone.',
+    partnerFallback: 'your partner',
+    changePhotoAria: 'Change my profile photo',
+    addPhotoAria: 'Add a profile photo',
+    changePhotoTitle: 'Change my photo',
+    addPhotoTitle: 'Add a photo',
+    pill: (portrait: string, label: string) => `${portrait} · ${label} attachment`,
+    together: (d: string) => `Together for ${d}`,
+    durationUnknown: 'Relationship length not provided',
+    ageYou: (n: number) => ` · You: ${n} years old`,
+    agePartner: (name: string, n: number) => ` · ${name}: ${n} years old`,
+    portraitsTitle: 'Your 3 relationship profiles',
+    portraitsSub: 'You are a unique mix of these profiles.',
+    attachmentTitle: (label: string) => `Your attachment style · ${label}`,
+    attachmentSub: 'Two axes measured by the test (ECR-R scale).',
+    anxiety: 'Anxiety',
+    avoidance: 'Avoidance',
+    youAnd: (partner: string) => `You and ${partner}`,
+    youAndSub: 'You can adjust this info. The program adapts.',
+    rowPhoto: 'Your photo',
+    busy: 'One moment…',
+    changePhoto: 'Change photo',
+    addPhoto: 'Add a photo',
+    remove: 'Remove',
+    rowFirstName: 'Your first name',
+    rowIAm: 'I am',
+    woman: 'a woman',
+    man: 'a man',
+    rowPartner: 'Your partner’s first name',
+    partnerPlaceholder: 'their first name',
+    editNote: 'The content adjusts right away, even in the middle of a session. Your photo is resized and saved in this browser. It isn’t sent anywhere.',
+    dataTitle: 'Your data',
+    dataSub: 'Your answers, your results and your progress are saved only in this browser. Nothing is sent to MyLoveLab. On a shared device, remember to delete them.',
+    deleteBtn: 'Delete all my data from this device',
+    detailsBefore: 'Details in the ',
+    privacyLink: 'privacy policy',
+    detailsAfter: '.',
+  },
 };
 
 function capitalize(s: string): string {
   return s.charAt(0).toUpperCase() + s.slice(1);
-}
-
-/** Nom français du portrait (« Le Bâtisseur Sécure »), l'id brut en secours. */
-function portraitName(profileId: string): string {
-  return getProfileById(profileId)?.name ?? profileId;
 }
 
 // Pattern color tokens, aligned with globals.css --p-*
@@ -41,8 +137,9 @@ function patternColors(profileId: string) {
   return PATTERN_COLORS[last] ?? { primary: '#E63E5C', tint: '#FCEDEF', deep: '#B12541' };
 }
 
-function formatDuration(months: number | undefined): string {
+function formatDuration(months: number | undefined, locale: Locale): string {
   if (months === undefined) return '–';
+  if (locale === 'en') return formatDurationLocale(months, 'en');
   if (months < 12) return `${months} mois`;
   const years = Math.floor(months / 12);
   const rest = months % 12;
@@ -52,6 +149,11 @@ function formatDuration(months: number | undefined): string {
 }
 
 export default function ProfilPage() {
+  const locale = useLocale();
+  const s = pick(STR, locale);
+  const { getProfileById } = getQuizData(locale);
+  /** Nom du portrait (« Le Bâtisseur Sécure » / « The Secure Builder »), l'id brut en secours. */
+  const portraitName = (profileId: string): string => getProfileById(profileId)?.name ?? profileId;
   const [hydrated, setHydrated] = useState(false);
   useEffect(() => setHydrated(true), []);
   const profile = useProgrammeStore((s) => s.profile);
@@ -84,7 +186,7 @@ export default function ProfilPage() {
       const dataUrl = await fileToAvatarDataUrl(file);
       setPhoto(dataUrl);
     } catch (err) {
-      setPhotoError(photoErrorMessage(err instanceof PhotoImportError ? err.code : 'decode'));
+      setPhotoError(s.photoErrors[err instanceof PhotoImportError ? err.code : 'decode']);
     } finally {
       setPhotoBusy(false);
     }
@@ -100,7 +202,7 @@ export default function ProfilPage() {
    * dans ce navigateur (test + programme) est supprimé, puis retour à l'accueil.
    */
   function deleteAllLocalData() {
-    if (!window.confirm('Supprimer toutes tes données de cet appareil (test, résultats, programme) ? Cette action est définitive.')) return;
+    if (!window.confirm(s.confirmDelete)) return;
     reset();
     try {
       localStorage.removeItem('myrelation_quiz_state_v9_2b');
@@ -108,20 +210,20 @@ export default function ProfilPage() {
     } catch {
       /* stockage indisponible */
     }
-    window.location.href = '/';
+    window.location.href = localePath(locale, '/');
   }
 
   if (!hydrated) return <div style={{ minHeight: '100vh', background: '#FFF8F0' }} />;
   if (!hasCompletedQuiz || !quizResults) return <QuizGateScreen />;
 
   const att = quizResults.attachment;
-  const attachmentLabel = ATTACHMENT_LABELS[att.style] ?? att.style;
+  const attachmentLabel = s.attachment[att.style] ?? att.style;
   const primaryProfileLabel = portraitName(quizResults.primaryProfileId);
   // Prénom du ou de la partenaire pour la ligne d'âges ; formulation neutre si
   // le prénom n'a pas été renseigné (valeur par défaut « ton partenaire »).
   const partnerTrimmed = profile.partnerName.trim();
   const partnerLabel =
-    partnerTrimmed && partnerTrimmed !== 'ton partenaire' ? partnerTrimmed : 'ton ou ta partenaire';
+    partnerTrimmed && partnerTrimmed !== 'ton partenaire' ? partnerTrimmed : s.partnerFallback;
 
   return (
     <WindowChrome>
@@ -148,8 +250,8 @@ export default function ProfilPage() {
             className={styles.avatarBtn}
             onClick={openPhotoPicker}
             disabled={photoBusy}
-            aria-label={profile.photo ? 'Changer ma photo de profil' : 'Ajouter une photo de profil'}
-            title={profile.photo ? 'Changer ma photo' : 'Ajouter une photo'}
+            aria-label={profile.photo ? s.changePhotoAria : s.addPhotoAria}
+            title={profile.photo ? s.changePhotoTitle : s.addPhotoTitle}
           >
             {profile.photo ? (
               // eslint-disable-next-line @next/next/no-img-element
@@ -180,15 +282,15 @@ export default function ProfilPage() {
                 marginTop: 7,
               }}
             >
-              {primaryProfileLabel} · attachement {attachmentLabel}
+              {s.pill(primaryProfileLabel, attachmentLabel)}
             </div>
             <div style={{ fontSize: 12.5, color: 'var(--ink-soft)', marginTop: 8 }}>
               {quizResults.relationshipDurationMonths !== undefined
-                ? `En couple depuis ${formatDuration(quizResults.relationshipDurationMonths)}`
-                : 'Durée du couple non renseignée'}
-              {quizResults.userAge !== undefined ? ` · Toi : ${quizResults.userAge} ans` : ''}
+                ? s.together(formatDuration(quizResults.relationshipDurationMonths, locale))
+                : s.durationUnknown}
+              {quizResults.userAge !== undefined ? s.ageYou(quizResults.userAge) : ''}
               {quizResults.partnerAge !== undefined
-                ? ` · ${partnerLabel} : ${quizResults.partnerAge} ans`
+                ? s.agePartner(partnerLabel, quizResults.partnerAge)
                 : ''}
             </div>
           </div>
@@ -197,9 +299,9 @@ export default function ProfilPage() {
         <div style={{ maxWidth: 720, display: 'flex', flexDirection: 'column', gap: 16 }}>
           {/* Top 3 portraits */}
           <div className={styles.card}>
-            <h3>Tes 3 portraits relationnels</h3>
+            <h3>{s.portraitsTitle}</h3>
             <div className={styles.hSub} style={{ marginBottom: 14 }}>
-              Tu es un mélange unique de ces portraits.
+              {s.portraitsSub}
             </div>
             <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
               {quizResults.profileTop3.map((p, i) => {
@@ -208,7 +310,7 @@ export default function ProfilPage() {
                 return (
                   <a
                     key={p.profileId + i}
-                    href={`/test/portrait/${p.profileId}`}
+                    href={localePath(locale, `/test/portrait/${p.profileId}`)}
                     style={{
                       display: 'flex',
                       alignItems: 'center',
@@ -267,9 +369,9 @@ export default function ProfilPage() {
 
           {/* Attachment */}
           <div className={styles.card}>
-            <h3>Ton style d&apos;attachement · {capitalize(attachmentLabel)}</h3>
+            <h3>{s.attachmentTitle(capitalize(attachmentLabel))}</h3>
             <div className={styles.hSub} style={{ marginBottom: 16 }}>
-              Deux axes mesurés par le test (échelle ECR-R).
+              {s.attachmentSub}
             </div>
             <div style={{ marginBottom: 13 }}>
               <div
@@ -280,7 +382,7 @@ export default function ProfilPage() {
                   marginBottom: 6,
                 }}
               >
-                <span>Anxiété</span>
+                <span>{s.anxiety}</span>
                 <b style={{ fontWeight: 500 }}>{att.anxiety}/100</b>
               </div>
               <div
@@ -310,7 +412,7 @@ export default function ProfilPage() {
                   marginBottom: 6,
                 }}
               >
-                <span>Évitement</span>
+                <span>{s.avoidance}</span>
                 <b style={{ fontWeight: 500 }}>{att.avoidance}/100</b>
               </div>
               <div
@@ -335,19 +437,19 @@ export default function ProfilPage() {
 
           {/* Toi et ton partenaire (édition) */}
           <div className={styles.card}>
-            <h3>Toi et {profile.partnerName}</h3>
+            <h3>{s.youAnd(locale === 'en' && profile.partnerName === 'ton partenaire' ? s.partnerFallback : profile.partnerName)}</h3>
             <div className={styles.hSub} style={{ marginBottom: 14 }}>
-              Tu peux ajuster ces infos. Le programme s&apos;adapte.
+              {s.youAndSub}
             </div>
 
-            <ProfileRow label="Ta photo">
+            <ProfileRow label={s.rowPhoto}>
               <div className={styles.photoActions}>
                 <button type="button" className={styles.photoBtn} onClick={openPhotoPicker} disabled={photoBusy}>
-                  {photoBusy ? 'Un instant…' : profile.photo ? 'Changer la photo' : 'Ajouter une photo'}
+                  {photoBusy ? s.busy : profile.photo ? s.changePhoto : s.addPhoto}
                 </button>
                 {profile.photo && (
                   <button type="button" className={styles.photoBtn} onClick={removePhoto} disabled={photoBusy}>
-                    Retirer
+                    {s.remove}
                   </button>
                 )}
               </div>
@@ -358,7 +460,7 @@ export default function ProfilPage() {
               </p>
             )}
 
-            <ProfileRow label="Ton prénom">
+            <ProfileRow label={s.rowFirstName}>
               <input
                 value={profile.firstName}
                 onChange={(e) => setFirstName(e.target.value)}
@@ -366,7 +468,7 @@ export default function ProfilPage() {
               />
             </ProfileRow>
 
-            <ProfileRow label="Je suis">
+            <ProfileRow label={s.rowIAm}>
               <div
                 style={{
                   display: 'inline-flex',
@@ -381,39 +483,37 @@ export default function ProfilPage() {
                   onClick={() => setGender('f')}
                   style={segStyle(profile.gender === 'f')}
                 >
-                  une femme
+                  {s.woman}
                 </button>
                 <button
                   type="button"
                   onClick={() => setGender('m')}
                   style={segStyle(profile.gender === 'm')}
                 >
-                  un homme
+                  {s.man}
                 </button>
               </div>
             </ProfileRow>
 
-            <ProfileRow label="Prénom de ton ou ta partenaire">
+            <ProfileRow label={s.rowPartner}>
               <input
                 value={profile.partnerName}
                 onChange={(e) => setPartner(e.target.value)}
-                placeholder="son prénom"
+                placeholder={s.partnerPlaceholder}
                 style={inputStyle}
               />
             </ProfileRow>
 
             <p style={{ marginTop: 10, fontSize: 12, color: 'var(--ink-soft)', lineHeight: 1.5 }}>
-              Le contenu se réaccorde immédiatement, même pendant une session en cours. Ta photo est réduite et enregistrée dans ce navigateur,
-              elle n&apos;est envoyée nulle part.
+              {s.editNote}
             </p>
           </div>
 
           {/* Tes données : tout est sur cet appareil, et tu peux tout effacer */}
           <div className={styles.card}>
-            <h3>Tes données</h3>
+            <h3>{s.dataTitle}</h3>
             <div className={styles.hSub} style={{ marginBottom: 14 }}>
-              Tes réponses, tes résultats et ta progression sont enregistrés uniquement dans ce navigateur. Rien n&apos;est envoyé à MyLoveLab.
-              Sur un appareil partagé, pense à les effacer.
+              {s.dataSub}
             </div>
             <button
               type="button"
@@ -430,10 +530,10 @@ export default function ProfilPage() {
                 cursor: 'pointer',
               }}
             >
-              Supprimer toutes mes données de cet appareil
+              {s.deleteBtn}
             </button>
             <p style={{ marginTop: 10, fontSize: 12, color: 'var(--ink-soft)', lineHeight: 1.5 }}>
-              Détails dans la <a href="/politique-confidentialite" style={{ color: 'var(--rose)' }}>politique de confidentialité</a>.
+              {s.detailsBefore}<a href={localePath(locale, '/politique-confidentialite')} style={{ color: 'var(--rose)' }}>{s.privacyLink}</a>{s.detailsAfter}
             </p>
           </div>
         </div>

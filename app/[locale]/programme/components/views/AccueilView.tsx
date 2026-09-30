@@ -3,23 +3,182 @@ import { useMemo } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { useProgrammeStore, effectiveStreak } from '../../lib/store';
-import { METEO_OPTIONS, METEO_QUESTION } from '../../lib/meteo';
-import { dimensionsMeta } from '../../data/dimensions';
-import { program, nextSessionFor } from '../../lib/program';
+import { getMeteo } from '../../lib/meteo';
+import { getDimensionsMeta } from '../../data/dimensions';
+import { getProgram, nextSessionFor } from '../../lib/program';
 import type { DimensionKey } from '../../lib/types';
 import { genderize, capitalizeFirst } from '../../lib/accord';
+import { localePath, pick } from '../../../../../lib/i18n';
+import { useLocale } from '../../../../../components/i18n/LocaleProvider';
 import styles from '../../programme.module.css';
+
+const FR_DAYS = ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi'];
+const FR_MONTHS = [
+  'janvier',
+  'février',
+  'mars',
+  'avril',
+  'mai',
+  'juin',
+  'juillet',
+  'août',
+  'septembre',
+  'octobre',
+  'novembre',
+  'décembre',
+];
+const EN_DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+const EN_MONTHS = [
+  'January',
+  'February',
+  'March',
+  'April',
+  'May',
+  'June',
+  'July',
+  'August',
+  'September',
+  'October',
+  'November',
+  'December',
+];
+
+const STR = {
+  fr: {
+    pillExcellent: 'excellent',
+    pillSolid: 'solide',
+    pillToStrengthen: 'à renforcer',
+    pillFragile: 'fragile',
+    modJeuxTitle: 'Jeux en couple',
+    modJeuxDesc: 'À deux, sans téléphone',
+    modMasterTitle: 'Masterclass',
+    modMasterDesc: 'Des thérapeutes, en vidéo',
+    modPodcastsTitle: 'Podcasts',
+    modPodcastsDesc: 'À écouter en voiture',
+    modCoupleTitle: 'Mode couple',
+    modCoupleDesc: 'Vos deux profils en miroir',
+    today: (d: Date) => `${FR_DAYS[d.getDay()]} ${d.getDate()} ${FR_MONTHS[d.getMonth()]}`,
+    durNone: 'pas encore renseigné',
+    durMonths: () => 'mois',
+    durYears: (years: number) => (years > 1 ? 'ans' : 'an'),
+    durYearsMonths: (years: number, rest: number) =>
+      years > 1 ? `ans · ${rest} mois` : `an · ${rest} mois`,
+    hello: 'Bonjour',
+    weakestZone: 'ta zone la plus fragile',
+    nextDimension: 'ta prochaine dimension',
+    allDone: 'Tu as terminé les 7 dimensions',
+    allDoneSub: "Bravo. Tu peux rejouer n'importe quelle session depuis ton programme.",
+    seeProgram: 'Voir mon programme',
+    startQuiz: 'Lancer le quiz',
+    startSession: 'Commencer la session',
+    heroCap:
+      "Chaque jour, la session t'emmène là où tu es le plus fragile. Quand tu valides un niveau, elle peut basculer sur une autre dimension.",
+    your7: 'Tes 7 dimensions',
+    your7Sub:
+      "Scores établis à partir de ton test. Le bouton rose marque la dimension à jouer aujourd'hui ; les autres restent jouables si tu préfères.",
+    ariaLaunchNext: (label: string) => `Lancer la prochaine session de ${label}`,
+    ariaSoon: (label: string) => `${label}, bientôt disponible`,
+    levelScore: (level: number, score: number) => `niveau ${level} sur 10 · score ${score}/100`,
+    scoreLevel: (level: number, score: number) => `score ${score}/100 · niveau ${level} sur 10`,
+    streakLabel: 'série',
+    days: (n: number) => (n > 1 ? 'jours' : 'jour'),
+    togetherSince: 'en couple depuis',
+    top3: 'Tes 3 dimensions à renforcer',
+    top3Sub: 'Là où tes scores sont les plus bas.',
+    view: 'voir',
+    myLearnings: 'Mes apprentissages',
+    memosSub: "Tes mémos s'accumulent ici, niveau après niveau.",
+    noMemo: 'Pas encore de mémo. Termine ta première session pour en gagner un.',
+    oneMemo: '1 mémo collecté',
+    manyMemos: (n: number) => `${n} mémos collectés`,
+    seeMemos: 'Voir mes mémos',
+    otherModules: 'Les autres modules',
+    otherModulesSub: 'Déjà là ou bientôt disponibles dans MyLoveLab.',
+    listen: 'Écouter',
+    comingSoon: 'Bientôt disponible',
+    soon: 'Bientôt',
+    beta: 'Bêta',
+    goFurther: "Envie d'aller plus loin ?",
+    betaText:
+      'MyLoveLab est en bêta : les 7 dimensions et les 70 niveaux sont disponibles gratuitement, et on continue de les améliorer. Inscris-toi pour être prévenu·e des nouveautés, et si tu as quelques minutes, ton avis nous aide énormément.',
+    joinBeta: "S'inscrire à la bêta",
+    giveFeedback: 'Donner mon avis',
+  },
+  en: {
+    pillExcellent: 'excellent',
+    pillSolid: 'solid',
+    pillToStrengthen: 'to strengthen',
+    pillFragile: 'fragile',
+    modJeuxTitle: 'Couple games',
+    modJeuxDesc: 'Together, no phones',
+    modMasterTitle: 'Masterclass',
+    modMasterDesc: 'Therapists, on video',
+    modPodcastsTitle: 'Podcasts',
+    modPodcastsDesc: 'To listen to in the car',
+    modCoupleTitle: 'Couple mode',
+    modCoupleDesc: 'Your two profiles, side by side',
+    today: (d: Date) => `${EN_DAYS[d.getDay()]}, ${EN_MONTHS[d.getMonth()]} ${d.getDate()}`,
+    durNone: 'not filled in yet',
+    durMonths: (n: number) => (n === 1 ? 'month' : 'months'),
+    durYears: (years: number) => (years > 1 ? 'years' : 'year'),
+    durYearsMonths: (years: number, rest: number) =>
+      `${years > 1 ? 'years' : 'year'} · ${rest} ${rest === 1 ? 'month' : 'months'}`,
+    hello: 'Hello',
+    weakestZone: 'your weakest area',
+    nextDimension: 'your next dimension',
+    allDone: 'You finished all 7 dimensions',
+    allDoneSub: 'Well done. You can replay any session from your program.',
+    seeProgram: 'See my program',
+    startQuiz: 'Start the quiz',
+    startSession: 'Start the session',
+    heroCap:
+      "Every day, the session takes you to where you're most fragile. When you pass a level, it may switch to another dimension.",
+    your7: 'Your 7 dimensions',
+    your7Sub:
+      'Scores based on your test. The pink button marks the dimension to play today. The others stay playable if you prefer.',
+    ariaLaunchNext: (label: string) => `Start the next session of ${label}`,
+    ariaSoon: (label: string) => `${label}, coming soon`,
+    levelScore: (level: number, score: number) => `level ${level} of 10 · score ${score}/100`,
+    scoreLevel: (level: number, score: number) => `score ${score}/100 · level ${level} of 10`,
+    streakLabel: 'streak',
+    days: (n: number) => (n === 1 ? 'day' : 'days'),
+    togetherSince: 'together for',
+    top3: 'Your 3 dimensions to strengthen',
+    top3Sub: 'Where your scores are lowest.',
+    view: 'view',
+    myLearnings: 'My learnings',
+    memosSub: 'Your memos pile up here, level after level.',
+    noMemo: 'No memos yet. Finish your first session to earn one.',
+    oneMemo: '1 memo collected',
+    manyMemos: (n: number) => `${n} memos collected`,
+    seeMemos: 'See my memos',
+    otherModules: 'More modules',
+    otherModulesSub: 'Already here or coming soon to MyLoveLab.',
+    listen: 'Listen',
+    comingSoon: 'Coming soon',
+    soon: 'Soon',
+    beta: 'Beta',
+    goFurther: 'Want to go further?',
+    betaText:
+      "MyLoveLab is in beta: all 7 dimensions and 70 levels are free to use, and we keep improving them. Sign up to hear about what's new, and if you have a few minutes, your feedback helps us enormously.",
+    joinBeta: 'Join the beta',
+    giveFeedback: 'Give my feedback',
+  },
+};
 
 /**
  * Pills de niveau sémantiques : rouge pastel → vert pastel,
  * indépendantes des couleurs de dimension. Plus le score est faible,
  * plus c'est rouge ; plus il est élevé, plus c'est vert.
  */
-function getLevelPill(score: number): { label: string; bg: string; color: string } {
-  if (score >= 71) return { label: 'excellent', bg: '#C2E0BD', color: '#386B33' };
-  if (score >= 51) return { label: 'solide', bg: '#DCE9C8', color: '#5F7A30' };
-  if (score >= 31) return { label: 'à renforcer', bg: '#FCE0CB', color: '#A85C2B' };
-  return { label: 'fragile', bg: '#F8D7D7', color: '#9C3F3F' };
+function getLevelPill(
+  score: number,
+  labels: { excellent: string; solid: string; toStrengthen: string; fragile: string },
+): { label: string; bg: string; color: string } {
+  if (score >= 71) return { label: labels.excellent, bg: '#C2E0BD', color: '#386B33' };
+  if (score >= 51) return { label: labels.solid, bg: '#DCE9C8', color: '#5F7A30' };
+  if (score >= 31) return { label: labels.toStrengthen, bg: '#FCE0CB', color: '#A85C2B' };
+  return { label: labels.fragile, bg: '#F8D7D7', color: '#9C3F3F' };
 }
 
 /**
@@ -27,9 +186,7 @@ function getLevelPill(score: number): { label: string; bg: string; color: string
  * ligne (lien réel) ; les autres s'affichent en "locked" avec un cadenas.
  */
 type ModuleItem = {
-  key: string;
-  title: string;
-  desc: string;
+  key: 'jeux' | 'masterclass' | 'podcasts' | 'mode-couple';
   icon: React.ReactNode;
   /** Page réelle si le module est disponible */
   href?: string;
@@ -38,8 +195,6 @@ type ModuleItem = {
 const UPCOMING_MODULES: ModuleItem[] = [
   {
     key: 'jeux',
-    title: 'Jeux en couple',
-    desc: 'À deux, sans téléphone',
     icon: (
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
         <rect x="3" y="6" width="9" height="9" rx="2" />
@@ -51,8 +206,6 @@ const UPCOMING_MODULES: ModuleItem[] = [
   },
   {
     key: 'masterclass',
-    title: 'Masterclass',
-    desc: 'Des thérapeutes, en vidéo',
     icon: (
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
         <rect x="2.5" y="5" width="19" height="12" rx="2" />
@@ -63,8 +216,6 @@ const UPCOMING_MODULES: ModuleItem[] = [
   },
   {
     key: 'podcasts',
-    title: 'Podcasts',
-    desc: 'À écouter en voiture',
     href: '/podcasts',
     icon: (
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -75,8 +226,6 @@ const UPCOMING_MODULES: ModuleItem[] = [
   },
   {
     key: 'mode-couple',
-    title: 'Mode couple',
-    desc: 'Vos deux profils en miroir',
     icon: (
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
         <circle cx="8" cy="9" r="3" />
@@ -87,48 +236,23 @@ const UPCOMING_MODULES: ModuleItem[] = [
   },
 ];
 
-function formatTodayFr(): string {
-  const d = new Date();
-  const days = [
-    'dimanche',
-    'lundi',
-    'mardi',
-    'mercredi',
-    'jeudi',
-    'vendredi',
-    'samedi',
-  ];
-  const months = [
-    'janvier',
-    'février',
-    'mars',
-    'avril',
-    'mai',
-    'juin',
-    'juillet',
-    'août',
-    'septembre',
-    'octobre',
-    'novembre',
-    'décembre',
-  ];
-  return `${days[d.getDay()]} ${d.getDate()} ${months[d.getMonth()]}`;
-}
-
-function formatDuration(months: number | undefined): { value: string; label: string } {
+function formatDuration(
+  months: number | undefined,
+  s: (typeof STR)['fr'] | (typeof STR)['en'],
+): { value: string; label: string } {
   if (months === undefined || months < 1)
-    return { value: '–', label: 'pas encore renseigné' };
-  if (months < 12) return { value: String(months), label: months > 1 ? 'mois' : 'mois' };
+    return { value: '–', label: s.durNone };
+  if (months < 12) return { value: String(months), label: s.durMonths(months) };
   const years = Math.floor(months / 12);
   const rest = months % 12;
   if (rest === 0)
     return {
       value: String(years),
-      label: years > 1 ? 'ans' : 'an',
+      label: s.durYears(years),
     };
   return {
     value: String(years),
-    label: years > 1 ? `ans · ${rest} mois` : `an · ${rest} mois`,
+    label: s.durYearsMonths(years, rest),
   };
 }
 
@@ -149,6 +273,23 @@ const QUIZ_TO_PROGRAM_DIM: Record<string, DimensionKey> = {
 };
 
 export function AccueilView() {
+  const locale = useLocale();
+  const s = pick(STR, locale);
+  const p = (x: string) => localePath(locale, x);
+  const program = getProgram(locale);
+  const meteo = getMeteo(locale);
+  const moduleTexts = {
+    jeux: { title: s.modJeuxTitle, desc: s.modJeuxDesc },
+    masterclass: { title: s.modMasterTitle, desc: s.modMasterDesc },
+    podcasts: { title: s.modPodcastsTitle, desc: s.modPodcastsDesc },
+    'mode-couple': { title: s.modCoupleTitle, desc: s.modCoupleDesc },
+  };
+  const pillLabels = {
+    excellent: s.pillExcellent,
+    solid: s.pillSolid,
+    toStrengthen: s.pillToStrengthen,
+    fragile: s.pillFragile,
+  };
   const router = useRouter();
   const profile = useProgrammeStore((s) => s.profile);
   const quizResults = useProgrammeStore((s) => s.quizResults);
@@ -166,7 +307,7 @@ export function AccueilView() {
 
   // Construit une liste enrichie : meta du programme + score réel du quiz
   const dimensionsWithScores = useMemo(() => {
-    return dimensionsMeta.map((meta) => {
+    return getDimensionsMeta(locale).map((meta) => {
       // Trouve le score correspondant dans le quiz
       const quizKey = Object.entries(QUIZ_TO_PROGRAM_DIM).find(
         ([, k]) => k === meta.key,
@@ -177,7 +318,7 @@ export function AccueilView() {
       const level = Math.max(1, Math.min(10, Math.round(score / 10)));
       return { ...meta, score, level };
     });
-  }, [quizResults]);
+  }, [quizResults, locale]);
 
   // Dimension du jour : la plus fragile (score le plus bas) qui a encore
   // une session non faite. Quand elle est terminée, on passe à la suivante
@@ -186,7 +327,7 @@ export function AccueilView() {
     const sorted = [...dimensionsWithScores].sort((a, b) => a.score - b.score);
     for (const d of sorted) {
       const finished = prog[d.key]?.sessionsDone ?? [];
-      const next = nextSessionFor(d.key, finished);
+      const next = nextSessionFor(d.key, finished, locale);
       // nextSessionFor retombe sur une session déjà faite quand la
       // dimension est entièrement terminée → on passe à la suivante.
       if (next && !finished.includes(next.session.id)) {
@@ -194,14 +335,14 @@ export function AccueilView() {
       }
     }
     return { focusDim: sorted[0], nextSession: undefined };
-  }, [dimensionsWithScores, prog]);
+  }, [dimensionsWithScores, prog, locale]);
 
   function startDaily() {
     if (!nextSession) {
-      router.push('/programme/parcours');
+      router.push(p('/programme/parcours'));
       return;
     }
-    router.push(`/programme/session/${focusDim.key}/${nextSession.id}`);
+    router.push(p(`/programme/session/${focusDim.key}/${nextSession.id}`));
   }
 
   // Top 3 fragile (parmi toutes les dimensions)
@@ -223,16 +364,16 @@ export function AccueilView() {
       }
     }
     return n;
-  }, [prog]);
+  }, [prog, program]);
 
   // Durée du couple depuis le quiz
-  const duration = formatDuration(quizResults?.relationshipDurationMonths);
+  const duration = formatDuration(quizResults?.relationshipDurationMonths, s);
 
   return (
     <div className={styles.view}>
       <h1 className={styles.greet}>
-        Bonjour {profile.firstName}
-        <small>{formatTodayFr()}</small>
+        {s.hello} {profile.firstName}
+        <small>{s.today(new Date())}</small>
       </h1>
 
       <div className={styles.grid}>
@@ -240,37 +381,34 @@ export function AccueilView() {
           {/* Hero session du jour */}
           <div className={styles.hero}>
             <span className={styles.fragilePill}>
-              {focusIsWeakest ? 'ta zone la plus fragile' : 'ta prochaine dimension'}
+              {focusIsWeakest ? s.weakestZone : s.nextDimension}
             </span>
             <div className={styles.anchor2}>{focusDim.label}</div>
             <h2>
               {nextSession
-                ? capitalizeFirst(genderize(nextSession.title, profile))
-                : 'Tu as terminé les 7 dimensions'}
+                ? capitalizeFirst(genderize(nextSession.title, profile, locale))
+                : s.allDone}
             </h2>
             <p className={styles.sub}>
               {nextSession
-                ? capitalizeFirst(genderize(nextSession.intro, profile))
-                : 'Bravo. Tu peux rejouer n\'importe quelle session depuis ton programme.'}
+                ? capitalizeFirst(genderize(nextSession.intro, profile, locale))
+                : s.allDoneSub}
             </p>
             <button type="button" className={styles.heroCta} onClick={startDaily}>
               {!nextSession
-                ? 'Voir mon programme'
+                ? s.seeProgram
                 : nextSession.kind === 'quiz'
-                ? 'Lancer le quiz'
-                : 'Commencer la session'}
+                ? s.startQuiz
+                : s.startSession}
             </button>
           </div>
-          <p className={styles.heroCap}>
-            Chaque jour, la session t&apos;emmène là où tu es le plus fragile. Quand tu
-            valides un niveau, elle peut basculer sur une autre dimension.
-          </p>
+          <p className={styles.heroCap}>{s.heroCap}</p>
 
           {/* Météo */}
           <div className={`${styles.card} ${styles.weather}`}>
-            <p>{METEO_QUESTION}</p>
+            <p>{meteo.question}</p>
             <div className={styles.wRow}>
-              {METEO_OPTIONS.map((w) => (
+              {meteo.options.map((w) => (
                 <button
                   key={w.key}
                   type="button"
@@ -278,7 +416,7 @@ export function AccueilView() {
                   onClick={() => addMeteo(w.key)}
                 >
                   <WeatherIcon idx={w.key} />
-                  {genderize(w.label, profile)}
+                  {genderize(w.label, profile, locale)}
                 </button>
               ))}
             </div>
@@ -287,14 +425,10 @@ export function AccueilView() {
           {/* 7 dimensions avec vrais scores, cliquer lance directement
               la prochaine session jouable de la dimension */}
           <div className={styles.card}>
-            <h3>Tes 7 dimensions</h3>
-            <div className={styles.hSub}>
-              Scores établis à partir de ton test. Le bouton rose marque la
-              dimension à jouer aujourd&apos;hui ; les autres restent jouables
-              si tu préfères.
-            </div>
+            <h3>{s.your7}</h3>
+            <div className={styles.hSub}>{s.your7Sub}</div>
             {dimensionsWithScores.map((d) => {
-              const pill = getLevelPill(d.score);
+              const pill = getLevelPill(d.score, pillLabels);
               const playable = program[d.key].niveaux.some((n) => n.ready);
               // Seule la dimension du jour (la plus fragile) a le bouton
               // rose : c'est celle à jouer aujourd'hui. Les autres restent
@@ -302,10 +436,10 @@ export function AccueilView() {
               const isFocus = playable && d.key === focusDim.key;
               const goPlay = () => {
                 if (!playable) return;
-                const next = nextSessionFor(d.key, prog[d.key]?.sessionsDone ?? []);
+                const next = nextSessionFor(d.key, prog[d.key]?.sessionsDone ?? [], locale);
                 if (next)
-                  router.push(`/programme/session/${d.key}/${next.session.id}`);
-                else router.push(`/programme/parcours#dim-${d.key}`);
+                  router.push(p(`/programme/session/${d.key}/${next.session.id}`));
+                else router.push(p(`/programme/parcours#dim-${d.key}`));
               };
               return (
                 <button
@@ -316,8 +450,8 @@ export function AccueilView() {
                   disabled={!playable}
                   aria-label={
                     playable
-                      ? `Lancer la prochaine session de ${d.label}`
-                      : `${d.label}, bientôt disponible`
+                      ? s.ariaLaunchNext(d.label)
+                      : s.ariaSoon(d.label)
                   }
                   style={{
                     width: '100%',
@@ -334,7 +468,7 @@ export function AccueilView() {
                   <div className={styles.body}>
                     <div className={styles.name}>{d.label}</div>
                     <div className={styles.lvl}>
-                      niveau {d.level} sur 10 · score {d.score}/100
+                      {s.levelScore(d.level, d.score)}
                     </div>
                   </div>
                   <span
@@ -387,14 +521,14 @@ export function AccueilView() {
                 <svg className={styles.flame} viewBox="0 0 24 24" fill="currentColor">
                   <path d="M12 2c1 3-1 4.5-1 7 0 1.5 1 2 2 2s2-1 1.5-3c2 1.5 3.5 4 3.5 6.5A6 6 0 1 1 7 14c0-2 1-3 1.5-4.5C9 11 10 11.5 10.5 11 9 8 11 4 12 2z" />
                 </svg>
-                série
+                {s.streakLabel}
               </div>
               <div className={styles.big}>
-                {streak} <span>{streak > 1 ? 'jours' : 'jour'}</span>
+                {streak} <span>{s.days(streak)}</span>
               </div>
             </div>
             <div className={`${styles.card} ${styles.tight} ${styles.metric}`}>
-              <div className={styles.lab}>en couple depuis</div>
+              <div className={styles.lab}>{s.togetherSince}</div>
               <div className={styles.big}>
                 {duration.value} <span>{duration.label}</span>
               </div>
@@ -403,23 +537,23 @@ export function AccueilView() {
 
           {/* Top 3 dimensions à renforcer, basé sur les vrais scores */}
           <div className={styles.card}>
-            <h3>Tes 3 dimensions à renforcer</h3>
-            <div className={styles.hSub}>Là où tes scores sont les plus bas.</div>
+            <h3>{s.top3}</h3>
+            <div className={styles.hSub}>{s.top3Sub}</div>
             {top3Fragile.map((d) => (
               <div key={d.key} className={styles.axis}>
                 <span className={styles.dot} style={{ background: d.color }}></span>
                 <div className={styles.body}>
                   <div className={styles.name}>{d.label}</div>
                   <div className={styles.lvl}>
-                    score {d.score}/100 · niveau {d.level} sur 10
+                    {s.scoreLevel(d.level, d.score)}
                   </div>
                 </div>
                 <button
                   type="button"
                   className={styles.go}
-                  onClick={() => router.push(`/programme/parcours#dim-${d.key}`)}
+                  onClick={() => router.push(p(`/programme/parcours#dim-${d.key}`))}
                 >
-                  voir
+                  {s.view}
                 </button>
               </div>
             ))}
@@ -427,10 +561,8 @@ export function AccueilView() {
 
           {/* Mémos */}
           <div className={styles.card}>
-            <h3>Mes apprentissages</h3>
-            <div className={styles.hSub}>
-              Tes mémos s&apos;accumulent ici, niveau après niveau.
-            </div>
+            <h3>{s.myLearnings}</h3>
+            <div className={styles.hSub}>{s.memosSub}</div>
             <p
               style={{
                 fontSize: 12.5,
@@ -440,25 +572,25 @@ export function AccueilView() {
               }}
             >
               {memoCount === 0
-                ? 'Pas encore de mémo. Termine ta première session pour en gagner un.'
+                ? s.noMemo
                 : memoCount === 1
-                ? '1 mémo collecté'
-                : `${memoCount} mémos collectés`}
+                ? s.oneMemo
+                : s.manyMemos(memoCount)}
             </p>
             <button
               type="button"
               className={styles.link}
-              onClick={() => router.push('/programme/apprentissages')}
+              onClick={() => router.push(p('/programme/apprentissages'))}
               style={{ marginTop: 10 }}
             >
-              Voir mes mémos
+              {s.seeMemos}
             </button>
           </div>
 
           {/* Les autres modules : disponibles (lien) ou verrouillés (cadenas) */}
           <div className={styles.card}>
-            <h3>Les autres modules</h3>
-            <div className={styles.hSub}>Déjà là ou bientôt disponibles dans MyLoveLab.</div>
+            <h3>{s.otherModules}</h3>
+            <div className={styles.hSub}>{s.otherModulesSub}</div>
             <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
               {UPCOMING_MODULES.map((m) => {
                 const available = m.href !== undefined;
@@ -499,7 +631,7 @@ export function AccueilView() {
                           color: 'var(--ink)',
                         }}
                       >
-                        {m.title}
+                        {moduleTexts[m.key].title}
                       </div>
                       <div
                         style={{
@@ -508,7 +640,7 @@ export function AccueilView() {
                           marginTop: 2,
                         }}
                       >
-                        {m.desc}
+                        {moduleTexts[m.key].desc}
                       </div>
                     </div>
                     {available ? (
@@ -528,7 +660,7 @@ export function AccueilView() {
                           boxShadow: '0 6px 14px -6px rgba(230,62,92,0.5)',
                         }}
                       >
-                        Écouter
+                        {s.listen}
                         <svg
                           width="11"
                           height="11"
@@ -558,7 +690,7 @@ export function AccueilView() {
                           whiteSpace: 'nowrap',
                           flexShrink: 0,
                         }}
-                        aria-label="Bientôt disponible"
+                        aria-label={s.comingSoon}
                       >
                         <svg
                           width="11"
@@ -574,13 +706,13 @@ export function AccueilView() {
                           <rect x="4.5" y="11" width="15" height="9.5" rx="2" />
                           <path d="M8 11V7.5a4 4 0 0 1 8 0V11" />
                         </svg>
-                        Bientôt
+                        {s.soon}
                       </span>
                     )}
                   </>
                 );
                 return m.href !== undefined ? (
-                  <Link key={m.key} href={m.href} style={rowStyle}>
+                  <Link key={m.key} href={p(m.href)} style={rowStyle}>
                     {inner}
                   </Link>
                 ) : (
@@ -617,7 +749,7 @@ export function AccueilView() {
             marginBottom: 12,
           }}
         >
-          Bêta
+          {s.beta}
         </span>
         <h3
           style={{
@@ -630,7 +762,7 @@ export function AccueilView() {
             textWrap: 'balance',
           }}
         >
-          Envie d&apos;aller plus loin&nbsp;?
+          {s.goFurther}
         </h3>
         <p
           style={{
@@ -641,9 +773,7 @@ export function AccueilView() {
             margin: '0 auto 22px',
           }}
         >
-          MyLoveLab est en bêta : les 7 dimensions et les 70 niveaux sont disponibles
-          gratuitement, et on continue de les améliorer. Inscris-toi pour être prévenu·e
-          des nouveautés, et si tu as quelques minutes, ton avis nous aide énormément.
+          {s.betaText}
         </p>
         <div
           style={{
@@ -676,7 +806,7 @@ export function AccueilView() {
               boxShadow: '0 12px 28px -10px rgba(230,62,92,0.55)',
             }}
           >
-            S&apos;inscrire à la bêta
+            {s.joinBeta}
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
               <path
                 d="M5 12h14m0 0-5-5m5 5-5 5"
@@ -708,7 +838,7 @@ export function AccueilView() {
               border: '1.5px solid #E63E5C',
             }}
           >
-            Donner mon avis
+            {s.giveFeedback}
           </a>
         </div>
       </section>

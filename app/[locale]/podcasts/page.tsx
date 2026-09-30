@@ -99,7 +99,7 @@ function DimensionTags({ slugs, locale }: { slugs: string[]; locale: Locale }) {
       {slugs.map((slug) => {
         const d = getDimensionPage(slug);
         if (!d) return null;
-        const m = getDimensionMeta(d.key);
+        const m = getDimensionMeta(d.key, locale);
         return (
           <Link
             key={slug}
@@ -195,7 +195,7 @@ export default async function PodcastsPage({ params }: { params: Promise<{ local
 
         <nav aria-label={s.tocAria} className="podcast-toc">
           {dimensionPages.map((d) => {
-            const m = getDimensionMeta(d.key);
+            const m = getDimensionMeta(d.key, locale);
             return (
               <a
                 key={d.slug}
@@ -211,7 +211,7 @@ export default async function PodcastsPage({ params }: { params: Promise<{ local
         </nav>
 
         {dimensionPages.map((d) => {
-          const m = getDimensionMeta(d.key);
+          const m = getDimensionMeta(d.key, locale);
           const full = podcasts.filter((x) => x.primary === d.slug);
           const refs = podcasts.filter((x) => x.dimensions.includes(d.slug) && x.primary !== d.slug);
           return (
