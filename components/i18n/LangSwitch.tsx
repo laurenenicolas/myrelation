@@ -1,18 +1,16 @@
 'use client';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { localePath, stripLocale } from '../../lib/i18n';
+import { EN_PUBLIC, localePath, stripLocale } from '../../lib/i18n';
 
 /**
  * Sélecteur FR / EN : renvoie vers la même page dans l'autre langue.
- * Masqué tant que la version anglaise n'est pas ouverte (SHOW_SWITCH).
+ * Masqué tant que la version anglaise n'est pas ouverte (EN_PUBLIC).
  */
-export const SHOW_SWITCH = false;
-
 export function LangSwitch({ className = '' }: { className?: string }) {
   const pathname = usePathname() || '/';
   const { locale, path } = stripLocale(pathname);
-  if (!SHOW_SWITCH) return null;
+  if (!EN_PUBLIC) return null;
   const other = locale === 'fr' ? 'en' : 'fr';
   return (
     <Link

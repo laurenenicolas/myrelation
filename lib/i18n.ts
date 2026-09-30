@@ -6,6 +6,13 @@ export const LOCALES = ['fr', 'en'] as const;
 export type Locale = (typeof LOCALES)[number];
 export const DEFAULT_LOCALE: Locale = 'fr';
 
+/**
+ * Interrupteur unique d'ouverture de la version anglaise. Tant qu'il est à
+ * false : pages /en en noindex, pas de hreflang, sélecteur de langue masqué,
+ * /en absent du sitemap. À passer à true quand toute la traduction est en ligne.
+ */
+export const EN_PUBLIC = false;
+
 export function isLocale(value: string | undefined): value is Locale {
   return value === 'fr' || value === 'en';
 }
@@ -32,6 +39,7 @@ export function stripLocale(pathname: string): { locale: Locale; path: string } 
  * dans la langue courante + hreflang fr / en / x-default (x-default = français).
  */
 export function alternatesFor(locale: Locale, path: string) {
+  if (!EN_PUBLIC) return { canonical: localePath(locale, path) };
   return {
     canonical: localePath(locale, path),
     languages: {
@@ -40,6 +48,11 @@ export function alternatesFor(locale: Locale, path: string) {
       'x-default': localePath('fr', path),
     },
   };
+}
+
+/** Dictionnaire colocalisé : pick(STR, locale) avec repli sur le français. */
+export function pick<T>(dict: Record<Locale, T>, locale: Locale): T {
+  return dict[locale] ?? dict.fr;
 }
 
 /** Code BCP 47 pour <html lang> et les données structurées. */

@@ -4,7 +4,7 @@ import { notFound } from 'next/navigation';
 import { Manrope, Roboto } from 'next/font/google';
 import JsonLd from '../../components/JsonLd';
 import { LocaleProvider } from '../../components/i18n/LocaleProvider';
-import { LOCALES, isLocale, langTag, ogLocale, type Locale } from '../../lib/i18n';
+import { EN_PUBLIC, LOCALES, isLocale, langTag, ogLocale, type Locale } from '../../lib/i18n';
 import '../globals.css';
 
 const manrope = Manrope({
@@ -41,10 +41,8 @@ const DEFAULTS: Record<Locale, { title: string; description: string }> = {
  * Le français vit à la racine (/test), l'anglais sous /en (/en/test) : voir
  * docs/i18n-plan.md. Ce layout est le layout racine des deux langues.
  * Les pages anglaises restent en noindex tant que leur traduction n'est pas
- * ouverte (EN_INDEXABLE).
+ * ouverte (EN_PUBLIC dans lib/i18n.ts).
  */
-const EN_INDEXABLE = false;
-
 export function generateStaticParams() {
   return LOCALES.map((locale) => ({ locale }));
 }
@@ -65,7 +63,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       images: [{ url: '/og-image.png', width: 1200, height: 630, alt: SITE_NAME }],
     },
     twitter: { card: 'summary_large_image', images: ['/og-image.png'] },
-    robots: locale === 'en' && !EN_INDEXABLE ? { index: false, follow: true } : { index: true, follow: true },
+    robots: locale === 'en' && !EN_PUBLIC ? { index: false, follow: true } : { index: true, follow: true },
   };
 }
 

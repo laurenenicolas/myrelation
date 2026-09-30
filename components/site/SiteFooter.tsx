@@ -1,27 +1,68 @@
 import Link from 'next/link';
+import { LangSwitch } from '../i18n/LangSwitch';
+import { localePath, pick, type Locale } from '../../lib/i18n';
 
-/** Pied de page des pages secondaires (contact, pages légales). */
-export function SiteFooter() {
+const STR = {
+  fr: {
+    test: 'Le test de couple en ligne',
+    programme: 'Le programme',
+    therapie: 'Thérapie de couple en ligne',
+    dimensions: 'Les 7 dimensions',
+    blog: 'Le blog',
+    podcasts: 'Les podcasts',
+    methode: 'La méthode',
+    recherche: 'La recherche',
+    apropos: 'À propos',
+    toxique: 'Relation toxique',
+    mentions: 'Mentions légales',
+    cgu: 'CGU',
+    confidentialite: 'Confidentialité',
+    contact: 'Contact',
+    instagram: 'Instagram MyLoveLab',
+  },
+  en: {
+    test: 'The online couple test',
+    programme: 'The program',
+    therapie: 'Online couples therapy',
+    dimensions: 'The 7 dimensions',
+    blog: 'Blog',
+    podcasts: 'Podcasts',
+    recherche: 'The research',
+    methode: 'The method',
+    apropos: 'About',
+    toxique: 'Toxic relationship',
+    mentions: 'Legal notice',
+    cgu: 'Terms of use',
+    confidentialite: 'Privacy',
+    contact: 'Contact',
+    instagram: 'MyLoveLab on Instagram',
+  },
+};
+
+/** Pied de page des pages secondaires (contact, pages légales, contenus). */
+export function SiteFooter({ locale = 'fr' }: { locale?: Locale }) {
+  const s = pick(STR, locale);
+  const p = (path: string) => localePath(locale, path);
   return (
     <footer className="py-12 bg-warm border-t border-black/5 mt-12">
       <div className="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row gap-6 sm:gap-3 items-start sm:items-center justify-between text-sm text-ink-soft">
-        <p>© 2026 MyLoveLab. Le test ne remplace pas une thérapie de couple.</p>
+        <p>© 2026 MyLoveLab.</p>
         <div className="flex flex-wrap gap-5">
-          <Link href="/test" className="hover:text-brand">Le test de couple en ligne</Link>
-          <Link href="/programme" className="hover:text-brand">Le programme</Link>
-          <Link href="/therapie-de-couple-en-ligne" className="hover:text-brand">Thérapie de couple en ligne</Link>
-          <Link href="/dimensions" className="hover:text-brand">Les 7 dimensions</Link>
-          <Link href="/blog" className="hover:text-brand">Le blog</Link>
-          <Link href="/podcasts" className="hover:text-brand">Les podcasts</Link>
-          <Link href="/methode" className="hover:text-brand">La méthode</Link>
-          <Link href="/recherche" className="hover:text-brand">La recherche</Link>
-          <Link href="/a-propos" className="hover:text-brand">À propos</Link>
-          <Link href="/relation-toxique" className="hover:text-brand">Relation toxique</Link>
-          <Link href="/mentions-legales" className="hover:text-brand">Mentions légales</Link>
-          <Link href="/cgu" className="hover:text-brand">CGU</Link>
-          <Link href="/politique-confidentialite" className="hover:text-brand">Confidentialité</Link>
-          <Link href="/contact" className="hover:text-brand">Contact</Link>
-          <a href="https://instagram.com/mylovelab.co" target="_blank" rel="noopener noreferrer" aria-label="Instagram MyLoveLab" className="hover:text-brand inline-flex items-center gap-1.5">
+          <Link href={p('/test')} className="hover:text-brand">{s.test}</Link>
+          <Link href={p('/programme')} className="hover:text-brand">{s.programme}</Link>
+          <Link href={p('/therapie-de-couple-en-ligne')} className="hover:text-brand">{s.therapie}</Link>
+          <Link href={p('/dimensions')} className="hover:text-brand">{s.dimensions}</Link>
+          <Link href={p('/blog')} className="hover:text-brand">{s.blog}</Link>
+          <Link href={p('/podcasts')} className="hover:text-brand">{s.podcasts}</Link>
+          <Link href={p('/methode')} className="hover:text-brand">{s.methode}</Link>
+          <Link href={p('/recherche')} className="hover:text-brand">{s.recherche}</Link>
+          <Link href={p('/a-propos')} className="hover:text-brand">{s.apropos}</Link>
+          <Link href={p('/relation-toxique')} className="hover:text-brand">{s.toxique}</Link>
+          <Link href={p('/mentions-legales')} className="hover:text-brand">{s.mentions}</Link>
+          <Link href={p('/cgu')} className="hover:text-brand">{s.cgu}</Link>
+          <Link href={p('/politique-confidentialite')} className="hover:text-brand">{s.confidentialite}</Link>
+          <Link href={p('/contact')} className="hover:text-brand">{s.contact}</Link>
+          <a href="https://instagram.com/mylovelab.co" target="_blank" rel="noopener noreferrer" aria-label={s.instagram} className="hover:text-brand inline-flex items-center gap-1.5">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
               <rect x="3" y="3" width="18" height="18" rx="5" />
               <circle cx="12" cy="12" r="4" />
@@ -29,6 +70,7 @@ export function SiteFooter() {
             </svg>
             Instagram
           </a>
+          <LangSwitch />
         </div>
       </div>
     </footer>
