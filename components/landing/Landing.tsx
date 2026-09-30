@@ -6,7 +6,7 @@ import { LandingEffects } from './LandingEffects';
 import { dimensionPages, getDimensionPage } from '../../content/dimensions';
 import { blogPosts } from '../../content/blog';
 import { getDimensionMeta } from '../../app/[locale]/programme/data/dimensions';
-import './landing.tsx';
+import './landing.css';
 
 /**
  * Landing MyLoveLab, migrée depuis public/landing.html (septembre 2026).
