@@ -59,7 +59,7 @@ const STR = {
     modCoupleDesc: 'Vos deux profils en miroir',
     today: (d: Date) => `${FR_DAYS[d.getDay()]} ${d.getDate()} ${FR_MONTHS[d.getMonth()]}`,
     durNone: 'pas encore renseigné',
-    durMonths: () => 'mois',
+    durMonths: (_n: number) => 'mois',
     durYears: (years: number) => (years > 1 ? 'ans' : 'an'),
     durYearsMonths: (years: number, rest: number) =>
       years > 1 ? `ans · ${rest} mois` : `an · ${rest} mois`,
