@@ -1,4 +1,6 @@
 import type { BlogPost } from './types';
+import type { Locale } from '../../lib/i18n';
+import { blogPostsEn } from './en';
 import { testDeCouple } from './test-de-couple';
 import { coupleAnxieuxEvitant } from './couple-anxieux-evitant';
 import { onSeDisputeToutLeTemps } from './on-se-dispute-tout-le-temps';
@@ -36,11 +38,20 @@ export const blogPosts: BlogPost[] = [
   sauverOuPartir,
 ];
 
-export function getBlogPost(slug: string): BlogPost | undefined {
-  return blogPosts.find((p) => p.slug === slug);
+/**
+ * Articles dans une langue : la version anglaise quand elle existe, sinon la
+ * française. Même ordre que `blogPosts`.
+ */
+export function getBlogPosts(locale: Locale): BlogPost[] {
+  if (locale !== 'en') return blogPosts;
+  return blogPosts.map((p) => blogPostsEn.find((e) => e.slug === p.slug) ?? p);
+}
+
+export function getBlogPost(slug: string, locale: Locale = 'fr'): BlogPost | undefined {
+  return getBlogPosts(locale).find((p) => p.slug === slug);
 }
 
 /** Articles liés à une dimension (pour les pages /dimensions/<slug>). */
-export function postsForDimension(dimensionSlug: string): BlogPost[] {
-  return blogPosts.filter((p) => p.dimension === dimensionSlug);
+export function postsForDimension(dimensionSlug: string, locale: Locale = 'fr'): BlogPost[] {
+  return getBlogPosts(locale).filter((p) => p.dimension === dimensionSlug);
 }

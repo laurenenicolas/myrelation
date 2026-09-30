@@ -1,5 +1,32 @@
 'use client';
 import { useEffect, useState } from 'react';
+import { useLocale } from '../../../components/i18n/LocaleProvider';
+import { pick } from '../../../lib/i18n';
+
+const STR = {
+  fr: {
+    accepted: 'Accepté',
+    acceptedDetail: 'Microsoft Clarity et Google Analytics 4 sont activés.',
+    refused: 'Refusé',
+    refusedDetail: 'Aucun outil de mesure d’audience n’est chargé.',
+    pending: 'Pas encore choisi',
+    pendingDetail: 'Le bandeau s’affiche tant que tu n’as pas choisi. Aucun outil n’est chargé d’ici là.',
+    current: 'Ton choix actuel',
+    keep: 'Ton choix est conservé 6 mois, puis on te le redemande. Tu peux le modifier à tout moment : clique ci-dessous, le bandeau s’affichera à nouveau.',
+    change: 'Modifier mon choix',
+  },
+  en: {
+    accepted: 'Accepted',
+    acceptedDetail: 'Microsoft Clarity and Google Analytics 4 are turned on.',
+    refused: 'Declined',
+    refusedDetail: 'No audience measurement tool is loaded.',
+    pending: 'Not chosen yet',
+    pendingDetail: 'The banner shows until you make a choice. No tool is loaded until then.',
+    current: 'Your current choice',
+    keep: 'Your choice is kept for 6 months, then we ask you again. You can change it at any time: click below and the banner will show again.',
+    change: 'Change my choice',
+  },
+};
 
 declare global {
   interface Window {
@@ -17,6 +44,8 @@ type Choice = 'accepted' | 'refused' | null;
  * public/cookie-consent.js), qui tient compte de l'expiration à 6 mois.
  */
 export function CookieStatus() {
+  const locale = useLocale();
+  const s = pick(STR, locale);
   const [ready, setReady] = useState(false);
   const [choice, setChoice] = useState<Choice>(null);
   const [note, setNote] = useState<string | null>(null);
@@ -66,23 +95,23 @@ export function CookieStatus() {
 
   const pill =
     choice === 'accepted'
-      ? { cls: 'accepted', label: 'Accepté', detail: 'Microsoft Clarity et Google Analytics 4 sont activés.' }
+      ? { cls: 'accepted', label: s.accepted, detail: s.acceptedDetail }
       : choice === 'refused'
-        ? { cls: 'refused', label: 'Refusé', detail: 'Aucun outil de mesure d’audience n’est chargé.' }
-        : { cls: 'pending', label: 'Pas encore choisi', detail: 'Le bandeau s’affiche tant que tu n’as pas choisi. Aucun outil n’est chargé d’ici là.' };
+        ? { cls: 'refused', label: s.refused, detail: s.refusedDetail }
+        : { cls: 'pending', label: s.pending, detail: s.pendingDetail };
 
   return (
     <>
       <div className="cookie-status">
-        <span className="status-label">Ton choix actuel</span>
+        <span className="status-label">{s.current}</span>
         <span className={`status-pill ${pill.cls}`}><span className="dot" />{pill.label}</span>
         <span className="status-detail">{pill.detail}</span>
       </div>
       <p style={{ marginBottom: 14 }}>
-        Ton choix est conservé 6 mois, puis on te le redemande. Tu peux le modifier à tout moment : clique ci-dessous, le bandeau s’affichera à nouveau.
+        {s.keep}
       </p>
       <button type="button" className="btn" onClick={reset}>
-        Modifier mon choix
+        {s.change}
       </button>
       {note && <div className="reset-note">{note}</div>}
     </>

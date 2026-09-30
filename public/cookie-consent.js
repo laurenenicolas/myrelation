@@ -19,6 +19,43 @@
   var GA4_ID = 'G-CE0CDHM7KM';
   var VALIDITY_MS = 182 * 24 * 60 * 60 * 1000; // 6 mois
 
+  // ---------- Textes (français par défaut, anglais si <html lang> commence par « en ») ----------
+  var TEXTS = {
+    fr: {
+      aria: 'Consentement aux cookies de mesure d’audience',
+      text:
+        'Ce site utilise des cookies pour mesurer son audience et améliorer votre expérience. ' +
+        'Vous pouvez accepter ou refuser, et changer d’avis à tout moment. ',
+      more: 'En savoir plus',
+      policy: '/politique-confidentialite',
+      refuse: 'Refuser',
+      accept: 'Accepter',
+      noteLoaded:
+        'Le bandeau est à nouveau affiché. Comme tu avais accepté, rafraîchis la page après ton choix pour que les outils déjà chargés soient arrêtés.',
+      noteFresh: 'Le bandeau est à nouveau affiché : fais ton choix.',
+    },
+    en: {
+      aria: 'Consent to audience measurement cookies',
+      text:
+        'This site uses cookies to measure its audience and improve your experience. ' +
+        'You can accept or decline, and change your mind at any time. ',
+      more: 'Learn more',
+      policy: '/en/politique-confidentialite',
+      refuse: 'Decline',
+      accept: 'Accept',
+      noteLoaded:
+        'The banner is showing again. Since you had accepted, refresh the page after your choice so the tools already loaded are stopped.',
+      noteFresh: 'The banner is showing again: make your choice.',
+    },
+  };
+
+  // Langue lue au moment de l'affichage (et non une fois pour toutes) : <html lang> peut changer.
+  function getTexts() {
+    var lang = '';
+    try { lang = (document.documentElement.lang || '').toLowerCase(); } catch (e) { /* silent */ }
+    return lang.indexOf('en') === 0 ? TEXTS.en : TEXTS.fr;
+  }
+
   // Compatibilité avec l'ancien composant CookieStatus.
   window.__mlbCookieMode = 'gated';
 
@@ -140,20 +177,20 @@
     if (document.getElementById('mlb-cookie-banner')) return;
     ensureBannerStyles();
 
+    var t = getTexts();
     var banner = document.createElement('div');
     banner.id = 'mlb-cookie-banner';
     banner.setAttribute('role', 'dialog');
-    banner.setAttribute('aria-label', 'Consentement aux cookies de mesure d’audience');
+    banner.setAttribute('aria-label', t.aria);
     banner.innerHTML =
       '<div class="mlb-wrap">' +
       '  <p class="mlb-text">' +
-      '    Ce site utilise des cookies pour mesurer son audience et améliorer votre expérience. ' +
-      '    Vous pouvez accepter ou refuser, et changer d’avis à tout moment. ' +
-      '    <a href="/politique-confidentialite">En savoir plus</a>' +
+      '    ' + t.text +
+      '    <a href="' + t.policy + '">' + t.more + '</a>' +
       '  </p>' +
       '  <div class="mlb-actions">' +
-      '    <button type="button" class="mlb-refuse">Refuser</button>' +
-      '    <button type="button" class="mlb-accept">Accepter</button>' +
+      '    <button type="button" class="mlb-refuse">' + t.refuse + '</button>' +
+      '    <button type="button" class="mlb-accept">' + t.accept + '</button>' +
       '  </div>' +
       '</div>';
 
@@ -177,12 +214,11 @@
       /* silent */
     }
     showBanner();
+    var t = getTexts();
     return {
       reset: true,
       mode: 'gated',
-      note: window.__mylovelabTrackingLoaded
-        ? 'Le bandeau est à nouveau affiché. Comme tu avais accepté, rafraîchis la page après ton choix pour que les outils déjà chargés soient arrêtés.'
-        : 'Le bandeau est à nouveau affiché : fais ton choix.',
+      note: window.__mylovelabTrackingLoaded ? t.noteLoaded : t.noteFresh,
     };
   };
 

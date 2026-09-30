@@ -18,6 +18,9 @@
  * garde sa place et passe en liens.
  */
 
+import type { Locale } from '../lib/i18n';
+import { podcastsEn } from './podcasts.en';
+
 export type PodcastLink = { label: string; href: string };
 
 export type Podcast = {
@@ -51,6 +54,22 @@ export const dimensionIntros: Record<string, string> = {
   'projet-commun': 'Ce qu’on construit à deux : les rêves, les décisions, et le nous qu’on raconte.',
 };
 
+/** Version anglaise des accroches (mêmes clés). */
+export const dimensionIntrosEn: Record<string, string> = {
+  communication: 'Talking to each other, listening, and tackling the topics that cause friction.',
+  conflits: 'For arguments that go in circles, and the repair that comes after.',
+  attachement: 'Why we react the way we do when the bond feels uncertain.',
+  'langages-de-l-amour': 'Understanding what truly touches the other person, and saying it in their language.',
+  intimite: 'Desire, closeness, and talking about it without awkwardness. Adult topics, always with respect.',
+  confiance: 'Jealousy, betrayal, repair, and what holds up through headwinds.',
+  'projet-commun': 'What you build together: dreams, decisions, and the “us” you tell.',
+};
+
+export function getDimensionIntros(locale: Locale): Record<string, string> {
+  return locale === 'en' ? dimensionIntrosEn : dimensionIntros;
+}
+
+/** Liste française. Son jumeau anglais (mêmes slugs, même ordre) : content/podcasts.en.ts. */
 export const podcasts: Podcast[] = [
   /* ----- Communication ----- */
   {
@@ -359,6 +378,11 @@ export const podcasts: Podcast[] = [
   },
 ];
 
-export function podcastsForDimension(slug: string): Podcast[] {
-  return podcasts.filter((p) => p.dimensions.includes(slug));
+/** Liste des podcasts dans la langue demandée (mêmes slugs, même ordre). */
+export function getPodcasts(locale: Locale): Podcast[] {
+  return locale === 'en' ? podcastsEn : podcasts;
+}
+
+export function podcastsForDimension(slug: string, locale: Locale = 'fr'): Podcast[] {
+  return getPodcasts(locale).filter((p) => p.dimensions.includes(slug));
 }

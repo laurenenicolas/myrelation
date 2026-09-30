@@ -1,10 +1,23 @@
 import Link from 'next/link';
 import type { Block } from '../../content/blog/types';
 import { Inline } from '../site/Inline';
+import { localePath, pick, type Locale } from '../../lib/i18n';
 
 export { Inline };
 
-export function Blocks({ blocks, accent }: { blocks: Block[]; accent: string }) {
+const STR = {
+  fr: {
+    exercise: 'Exercice à faire ce soir',
+    cta: 'Passer le test',
+  },
+  en: {
+    exercise: 'Exercise to try tonight',
+    cta: 'Take the test',
+  },
+};
+
+export function Blocks({ blocks, accent, locale = 'fr' }: { blocks: Block[]; accent: string; locale?: Locale }) {
+  const s = pick(STR, locale);
   return (
     <>
       {blocks.map((b, i) => {
@@ -12,7 +25,7 @@ export function Blocks({ blocks, accent }: { blocks: Block[]; accent: string }) 
           case 'p':
             return (
               <p key={i}>
-                <Inline text={b.text} />
+                <Inline text={b.text} locale={locale} />
               </p>
             );
           case 'h2':
@@ -24,7 +37,7 @@ export function Blocks({ blocks, accent }: { blocks: Block[]; accent: string }) 
               <ul key={i} className="blog-list">
                 {b.items.map((it) => (
                   <li key={it}>
-                    <Inline text={it} />
+                    <Inline text={it} locale={locale} />
                   </li>
                 ))}
               </ul>
@@ -34,7 +47,7 @@ export function Blocks({ blocks, accent }: { blocks: Block[]; accent: string }) 
               <ol key={i} className="blog-list">
                 {b.items.map((it) => (
                   <li key={it}>
-                    <Inline text={it} />
+                    <Inline text={it} locale={locale} />
                   </li>
                 ))}
               </ol>
@@ -43,7 +56,7 @@ export function Blocks({ blocks, accent }: { blocks: Block[]; accent: string }) 
             return (
               <blockquote key={i} className="blog-quote" style={{ borderColor: accent }}>
                 <p>
-                  <Inline text={b.text} />
+                  <Inline text={b.text} locale={locale} />
                 </p>
                 {b.source ? <cite>{b.source}</cite> : null}
               </blockquote>
@@ -51,29 +64,29 @@ export function Blocks({ blocks, accent }: { blocks: Block[]; accent: string }) 
           case 'exercise':
             return (
               <aside key={i} className="dim-exercise" style={{ borderColor: accent }}>
-                <span className="kicker-small" style={{ color: accent }}>Exercice à faire ce soir</span>
+                <span className="kicker-small" style={{ color: accent }}>{s.exercise}</span>
                 <h3>{b.title}</h3>
                 <p>
-                  <Inline text={b.text} />
+                  <Inline text={b.text} locale={locale} />
                 </p>
                 <ol>
-                  {b.steps.map((s) => (
-                    <li key={s}>
-                      <Inline text={s} />
+                  {b.steps.map((step) => (
+                    <li key={step}>
+                      <Inline text={step} locale={locale} />
                     </li>
                   ))}
                 </ol>
-                {b.note ? <p className="dim-exercise-note"><Inline text={b.note} /></p> : null}
+                {b.note ? <p className="dim-exercise-note"><Inline text={b.note} locale={locale} /></p> : null}
               </aside>
             );
           case 'cta':
             return (
               <div key={i} className="blog-cta">
                 <p>
-                  <Inline text={b.text} />
+                  <Inline text={b.text} locale={locale} />
                 </p>
-                <Link href={b.href ?? '/test'} className="contact-btn-primary">
-                  {b.label ?? 'Passer le test'}
+                <Link href={localePath(locale, b.href ?? '/test')} className="contact-btn-primary">
+                  {b.label ?? s.cta}
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12h14m0 0-5-5m5 5-5 5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/></svg>
                 </Link>
               </div>

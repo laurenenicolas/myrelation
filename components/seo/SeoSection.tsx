@@ -52,6 +52,15 @@ export function SeoP({ children }: { children: React.ReactNode }) {
   );
 }
 
+/**
+ * Texte avec **gras** rendu en <strong>, sans enveloppe supplémentaire (le DOM
+ * reste identique à un JSX écrit à la main). Sert aux dictionnaires fr / en.
+ */
+export function SeoRich({ text }: { text: string }) {
+  const parts = text.split(/\*\*([^*]+)\*\*/g);
+  return <>{parts.map((part, i) => (i % 2 === 1 ? <strong key={i}>{part}</strong> : part))}</>;
+}
+
 export function SeoList({ items }: { items: { title: string; text: string; href?: string }[] }) {
   return (
     <ul className="grid sm:grid-cols-2 gap-3">

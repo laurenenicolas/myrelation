@@ -1,4 +1,5 @@
 import type { Block } from '../blog/types';
+import type { Locale } from '../../lib/i18n';
 
 /**
  * Page « auteur » de la section /recherche : un chercheur, une chercheuse,
@@ -15,6 +16,19 @@ export const PILLAR_LABELS: Record<Pillar, string> = {
   langages: 'Langages d’amour',
   soutien: 'Confiance et soutien',
   methode: 'Méthode et données',
+};
+
+/** Libellés des piliers par langue (le français est PILLAR_LABELS). */
+export const PILLAR_LABELS_BY_LOCALE: Record<Locale, Record<Pillar, string>> = {
+  fr: PILLAR_LABELS,
+  en: {
+    communication: 'Communication and conflict',
+    attachement: 'Attachment',
+    desir: 'Desire and intimacy',
+    langages: 'Love languages',
+    soutien: 'Trust and support',
+    methode: 'Method and data',
+  },
 };
 
 /** Clé de dimension du programme dont on reprend les couleurs pour chaque pilier. */

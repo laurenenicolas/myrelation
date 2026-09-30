@@ -1,5 +1,6 @@
 'use client';
 import { useEffect } from 'react';
+import { useLocale } from '../i18n/LocaleProvider';
 
 /**
  * Effets de la landing (repris du script inline de l'ancien landing.html) :
@@ -7,6 +8,7 @@ import { useEffect } from 'react';
  * Ne rend rien.
  */
 export function LandingEffects() {
+  const locale = useLocale();
   useEffect(() => {
     // reveal on scroll
     const revealItems = Array.from(document.querySelectorAll<HTMLElement>('.lp .reveal'));
@@ -46,7 +48,7 @@ export function LandingEffects() {
           const dur = 1400;
           const start = performance.now();
           const fmt = (n: number) =>
-            target >= 1000 ? Math.round(n).toLocaleString('fr-FR') : Math.round(n).toString();
+            target >= 1000 ? Math.round(n).toLocaleString(locale === 'en' ? 'en-US' : 'fr-FR') : Math.round(n).toString();
           const tick = (t: number) => {
             const p = Math.min(1, (t - start) / dur);
             const eased = 1 - Math.pow(1 - p, 3);
@@ -66,7 +68,7 @@ export function LandingEffects() {
       io.disconnect();
       countObs.disconnect();
     };
-  }, []);
+  }, [locale]);
 
   return null;
 }

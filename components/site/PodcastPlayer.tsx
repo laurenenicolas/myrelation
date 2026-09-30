@@ -1,5 +1,20 @@
 'use client';
 import { useState } from 'react';
+import { useLocale } from '../i18n/LocaleProvider';
+import { pick } from '../../lib/i18n';
+
+const STR = {
+  fr: {
+    listen: 'Écouter ici',
+    via: (via: string) => ` · lecteur ${via}, chargé au clic`,
+    iframeTitle: (via: string, title: string) => `Lecteur ${via} : ${title}`,
+  },
+  en: {
+    listen: 'Listen here',
+    via: (via: string) => ` · ${via} player, loaded on click`,
+    iframeTitle: (via: string, title: string) => `${via} player: ${title}`,
+  },
+};
 
 /**
  * Lecteur officiel (Spotify ou Apple Podcasts) chargé uniquement au clic :
@@ -8,6 +23,7 @@ import { useState } from 'react';
  */
 export function PodcastPlayer({ provider, id, title }: { provider: 'spotify' | 'apple'; id: string; title: string }) {
   const [open, setOpen] = useState(false);
+  const s = pick(STR, useLocale());
   const via = provider === 'spotify' ? 'Spotify' : 'Apple Podcasts';
   const src =
     provider === 'spotify'
@@ -22,8 +38,8 @@ export function PodcastPlayer({ provider, id, title }: { provider: 'spotify' | '
           <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z" /></svg>
         </span>
         <span>
-          Écouter ici
-          <span className="podcast-play-via"> · lecteur {via}, chargé au clic</span>
+          {s.listen}
+          <span className="podcast-play-via">{s.via(via)}</span>
         </span>
       </button>
     );
@@ -31,7 +47,7 @@ export function PodcastPlayer({ provider, id, title }: { provider: 'spotify' | '
 
   return (
     <iframe
-      title={`Lecteur ${via} : ${title}`}
+      title={s.iframeTitle(via, title)}
       src={src}
       width="100%"
       height={height}

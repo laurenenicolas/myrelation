@@ -1,11 +1,13 @@
 import Link from 'next/link';
 import { profiles, dimensionFullLabels } from './lib/quiz-data';
 import type { DimensionId } from './lib/types';
+import { localePath, pick, type Locale } from '../../../lib/i18n';
 import {
   SeoSection,
   SeoH1,
   SeoH2,
   SeoP,
+  SeoRich,
   SeoList,
   SeoFaq,
   SeoCta,
@@ -15,136 +17,305 @@ import {
 /**
  * Contenu de /test rendu côté serveur (lisible par Google), affiché sous le
  * questionnaire tant que le test n'a pas démarré. Le h1 de la page est ici.
+ * Les textes vivent dans STR ({ fr, en }) ; **gras** est rendu par SeoRich.
  */
 
-const DIMENSIONS: { id: DimensionId; text: string }[] = [
-  { id: 'communication', text: 'La façon dont vous vous parlez, vous écoutez, et abordez les sujets qui fâchent.' },
-  { id: 'affection_appreciation', text: "Les gestes, les mots et l'attention qui font sentir à l'autre qu'il compte." },
-  { id: 'conflits_reparation', text: 'Ce qui se passe pendant une dispute, et surtout la manière dont vous réparez après.' },
-  { id: 'intimite', text: 'La proximité physique et émotionnelle, le désir, et la capacité à en parler sans gêne.' },
-  { id: 'confiance_attachement', text: 'Le sentiment de pouvoir compter sur l’autre, sans doute permanent ni surveillance.' },
-  { id: 'engagement_projet', text: 'La vision commune, les décisions prises à deux, et l’avenir que vous construisez.' },
-  { id: 'soutien_coregulation', text: 'La manière dont vous faites équipe face aux coups durs et dans le quotidien.' },
+const DIMENSION_IDS: DimensionId[] = [
+  'communication',
+  'affection_appreciation',
+  'conflits_reparation',
+  'intimite',
+  'confiance_attachement',
+  'engagement_projet',
+  'soutien_coregulation',
 ];
 
-export const TEST_FAQ: FaqItem[] = [
-  {
-    q: 'Le test de couple MyLoveLab est-il gratuit ?',
-    a: 'Oui. Le test est **gratuit, sans inscription et sans carte bancaire**. Tu obtiens ton rapport immédiatement, à la fin des questions.',
-  },
-  {
-    q: 'Combien de questions y a-t-il ?',
-    a: "Une cinquantaine, choisies au fil de tes réponses. Comme le test est adaptatif, le nombre exact varie légèrement d'une personne à l'autre. Compte environ 15 minutes.",
-  },
-  {
-    q: 'Comment faire le test à deux ?',
-    a: "**Chacun répond de son côté**, sur son propre téléphone, à propos de la même relation, puis vous comparez vos deux rapports. Ça marche aussi à distance, si vous ne vivez pas au même endroit. Tu peux aussi le passer seul·e : tu obtiens un état des lieux complet de ta relation, vue de ta place.",
-  },
-  {
-    q: 'Le test peut-il dire si mon couple va durer ?',
-    a: "Non, et méfie-toi de ceux qui le promettent. Le test montre où vous en êtes sur sept dimensions que la recherche associe à la stabilité d'un couple, comme la manière de gérer les conflits ou de réparer après une dispute. **C'est une photo de départ, pas une prédiction** : ce que vous en faites ensuite compte plus que le score.",
-  },
-  {
-    q: 'Et si ma relation me fait peur ?',
-    a: "Si tu as peur de ton ou ta partenaire, si tu te sens contrôlé·e, surveillé·e ou rabaissé·e, **un test de couple n'est pas l'outil adapté**, le nôtre compris. On a écrit une page à part, sans rien à vendre, avec les signes à reconnaître et les numéros à appeler : **le 3919**, gratuit et anonyme, et **le 17** en cas de danger immédiat.",
-  },
-  {
-    q: "C'est quoi un portrait relationnel ?",
-    a: "C'est le croisement de ton style d'attachement (sécure, anxieux, évitant ou désorganisé) et de ton pattern relationnel dominant (Donneur, Protecteur, Aventurier, Fusionnel, Indépendant ou Bâtisseur). 4 styles × 6 patterns = 24 portraits, chacun avec ses forces et ses points de vigilance.",
-  },
-  {
-    q: 'Que se passe-t-il après le test ?',
-    a: 'Tes résultats débloquent le programme MyLoveLab : **une session courte chaque jour**, choisie selon tes scores, pour progresser dimension par dimension. Tu peux aussi t’arrêter au rapport.',
-  },
-  {
-    q: 'Le test remplace-t-il une thérapie de couple ?',
-    a: "Non. C'est un outil pour comprendre ta relation et progresser au quotidien, **pas un diagnostic clinique**. Si ta relation traverse une crise grave ou si tu te sens en danger, tourne-toi vers un professionnel.",
-  },
-];
+type TestStr = {
+  dims: Record<DimensionId, string>;
+  faq: FaqItem[];
+  kicker: string;
+  h1: string;
+  intro1: string;
+  intro2: string;
+  ctaStart: string;
+  ctaProgramme: string;
+  h2How: string;
+  how: string;
+  h2Dims: string;
+  dimsIntro: string;
+  dimsLink: string;
+  h2End: string;
+  endItems: string[];
+  h2Research: string;
+  research1: string;
+  research2: string;
+  h2Built: string;
+  built: string;
+  builtLink: string;
+  h2Profiles: string;
+  profilesIntro: string;
+  h2Faq: string;
+  toxicLink: string;
+  ctaHome: string;
+  note: string;
+};
 
-export function TestSeoContent() {
+const STR: Record<Locale, TestStr> = {
+  fr: {
+    dims: {
+      communication: 'La façon dont vous vous parlez, vous écoutez, et abordez les sujets qui fâchent.',
+      affection_appreciation: "Les gestes, les mots et l'attention qui font sentir à l'autre qu'il compte.",
+      conflits_reparation: 'Ce qui se passe pendant une dispute, et surtout la manière dont vous réparez après.',
+      intimite: 'La proximité physique et émotionnelle, le désir, et la capacité à en parler sans gêne.',
+      confiance_attachement: 'Le sentiment de pouvoir compter sur l’autre, sans doute permanent ni surveillance.',
+      engagement_projet: 'La vision commune, les décisions prises à deux, et l’avenir que vous construisez.',
+      soutien_coregulation: 'La manière dont vous faites équipe face aux coups durs et dans le quotidien.',
+    },
+    faq: [
+      {
+        q: 'Le test de couple MyLoveLab est-il gratuit ?',
+        a: 'Oui. Le test est **gratuit, sans inscription et sans carte bancaire**. Tu obtiens ton rapport immédiatement, à la fin des questions.',
+      },
+      {
+        q: 'Combien de questions y a-t-il ?',
+        a: "Une cinquantaine, choisies au fil de tes réponses. Comme le test est adaptatif, le nombre exact varie légèrement d'une personne à l'autre. Compte environ 15 minutes.",
+      },
+      {
+        q: 'Comment faire le test à deux ?',
+        a: "**Chacun répond de son côté**, sur son propre téléphone, à propos de la même relation, puis vous comparez vos deux rapports. Ça marche aussi à distance, si vous ne vivez pas au même endroit. Tu peux aussi le passer seul·e : tu obtiens un état des lieux complet de ta relation, vue de ta place.",
+      },
+      {
+        q: 'Le test peut-il dire si mon couple va durer ?',
+        a: "Non, et méfie-toi de ceux qui le promettent. Le test montre où vous en êtes sur sept dimensions que la recherche associe à la stabilité d'un couple, comme la manière de gérer les conflits ou de réparer après une dispute. **C'est une photo de départ, pas une prédiction** : ce que vous en faites ensuite compte plus que le score.",
+      },
+      {
+        q: 'Et si ma relation me fait peur ?',
+        a: "Si tu as peur de ton ou ta partenaire, si tu te sens contrôlé·e, surveillé·e ou rabaissé·e, **un test de couple n'est pas l'outil adapté**, le nôtre compris. On a écrit une page à part, sans rien à vendre, avec les signes à reconnaître et les numéros à appeler : **le 3919**, gratuit et anonyme, et **le 17** en cas de danger immédiat.",
+      },
+      {
+        q: "C'est quoi un portrait relationnel ?",
+        a: "C'est le croisement de ton style d'attachement (sécure, anxieux, évitant ou désorganisé) et de ton pattern relationnel dominant (Donneur, Protecteur, Aventurier, Fusionnel, Indépendant ou Bâtisseur). 4 styles × 6 patterns = 24 portraits, chacun avec ses forces et ses points de vigilance.",
+      },
+      {
+        q: 'Que se passe-t-il après le test ?',
+        a: 'Tes résultats débloquent le programme MyLoveLab : **une session courte chaque jour**, choisie selon tes scores, pour progresser dimension par dimension. Tu peux aussi t’arrêter au rapport.',
+      },
+      {
+        q: 'Le test remplace-t-il une thérapie de couple ?',
+        a: "Non. C'est un outil pour comprendre ta relation et progresser au quotidien, **pas un diagnostic clinique**. Si ta relation traverse une crise grave ou si tu te sens en danger, tourne-toi vers un professionnel.",
+      },
+    ],
+    kicker: 'À propos du test',
+    h1: 'Le test de couple en ligne, à faire à deux, qui mesure vraiment votre relation',
+    intro1:
+      "Le test MyLoveLab est un test de compatibilité couple **construit à partir de la recherche** en psychologie de la relation, **pas un calcul de pourcentage** à partir de vos prénoms ou de vos signes astrologiques. En une cinquantaine de questions adaptatives, 15 minutes environ, il mesure votre relation sur **7 dimensions**, identifie **ton style d'attachement** et te donne ton portrait relationnel parmi 24. Il se passe en ligne, **à deux ou seul·e**, à distance si vous ne vivez pas au même endroit, **sans inscription** et de façon anonyme.",
+    intro2:
+      "Adaptatif veut dire que **les questions changent selon tes réponses** précédentes : si un sujet ressort, le test creuse ; sinon, il passe. C'est ce qui permet de rester autour de 15 minutes tout en couvrant les zones qui comptent vraiment pour ton couple. Tu peux **faire une pause à tout moment** et reprendre là où tu en étais.",
+    ctaStart: 'Commencer le test',
+    ctaProgramme: 'Voir le programme',
+    h2How: 'Tester son couple en ligne, à deux ou seul·e : comment ça marche',
+    how: "Tout se passe en ligne, sur ton téléphone ou ton ordinateur, sans rien télécharger. À deux, **chacun répond de son côté**, à propos de la même relation, puis vous comparez vos deux rapports : c'est souvent là que ça devient intéressant, parce que vous ne voyez **pas les mêmes forces ni les mêmes angles morts**. Seul·e, tu obtiens déjà **un état des lieux complet** de ta relation, vue de ta place. Et si vous vivez à distance, ça ne change rien : le test **s'adapte aux couples qui ne se voient pas tous les jours**.",
+    h2Dims: 'Les 7 dimensions mesurées',
+    dimsIntro:
+      "Chaque dimension reçoit **un score sur 100 et un niveau** : fragile, à renforcer, solide ou excellent. C'est ce qui permet ensuite au programme de te proposer de commencer par la dimension qui en a le plus besoin, **pas par un catalogue générique**.",
+    dimsLink: 'Comprendre chaque dimension en détail',
+    h2End: 'Ce que tu obtiens à la fin',
+    endItems: [
+      'Un **score global sur 100** et un score détaillé par dimension.',
+      "Ton **style d'attachement**, sécure, anxieux, évitant ou désorganisé, mesuré avec l'échelle ECR-R.",
+      'Tes **3 portraits relationnels** dominants parmi 24, avec ton portrait principal détaillé.',
+      "Tes **points forts**, tes **angles morts** et ton niveau sur chaque dimension.",
+      "L'accès au **programme guidé**, personnalisé à partir de ces résultats.",
+    ],
+    h2Research: 'Un test fondé sur la recherche, pas un calcul de pourcentage',
+    research1:
+      "Sur Google, « test de compatibilité couple » renvoie surtout des calculateurs : deux prénoms, deux dates de naissance, un pourcentage. **C'est un jeu, pas une mesure**. Ici, chaque question porte sur **un comportement observable**, ce que vous faites quand la tension monte, comment vous réparez après, ce qui vous fait vous sentir aimé·e, et chaque dimension s'appuie sur **des travaux publiés** : Gottman pour les conflits, l'échelle ECR-R pour l'attachement, Bodenmann pour le soutien.",
+    research2:
+      "**Le score n'est pas un verdict** sur votre couple. C'est **une photo de là où vous en êtes**, sur sept terrains distincts, pour savoir par quoi commencer. Et parce que le test est fondé sur la recherche, on dit aussi où s'arrêtent ses limites : **il ne prédit pas si un couple va durer**, et son score n'a pas encore été validé statistiquement, ce qu'on explique sur la page méthode.",
+    h2Built: 'Comment est construit ce test',
+    built:
+      "Le test s'appuie sur **trois piliers de la psychologie du couple**. **La méthode Gottman** pour la communication et les conflits : plus de 50 ans d'observation de couples, les quatre cavaliers, les tentatives de réparation, complétés par les travaux de Joel et al. (PNAS, 2020) sur les prédicteurs de la qualité relationnelle. **La théorie de l'attachement**, de Bowlby et Ainsworth à Hazan et Shaver, avec l'échelle ECR-R (Fraley, Waller et Brennan, 2000) pour mesurer ton style, et l'approche EFT de Sue Johnson pour la réparation du lien. Enfin, les 5 langages de l'amour de Gary Chapman, la théorie triangulaire de Sternberg, le modèle du désir réactif d'Esther Perel et le coping dyadique de Bodenmann pour **l'affection, l'intimité et le soutien mutuel**.",
+    builtLink: 'Lire la méthode complète et les références',
+    h2Profiles: 'Les 24 portraits relationnels',
+    profilesIntro:
+      "Chaque portrait croise **un style d'attachement et un pattern relationnel**. Tu peux lire la description de chacun avant ou après ton test.",
+    h2Faq: 'Questions fréquentes sur le test',
+    toxicLink: 'Relation toxique : les signes à reconnaître, et qui appeler',
+    ctaHome: "Retour à l'accueil",
+    note: 'Anonyme · Sans inscription · Le test ne remplace pas une thérapie de couple.',
+  },
+  en: {
+    dims: {
+      communication: 'How you talk, listen, and approach the topics that cause friction.',
+      affection_appreciation: 'The gestures, words and attention that make your partner feel they matter.',
+      conflits_reparation: 'What happens during an argument, and above all how you repair afterward.',
+      intimite: 'Physical and emotional closeness, desire, and being able to talk about it without embarrassment.',
+      confiance_attachement: 'Feeling you can count on your partner, without constant doubt or surveillance.',
+      engagement_projet: 'Your shared vision, the decisions you make together, and the future you’re building.',
+      soutien_coregulation: 'How you work as a team through hard times and in everyday life.',
+    },
+    faq: [
+      {
+        q: 'Is the MyLoveLab couple test free?',
+        a: 'Yes. The test is **free, with no sign-up and no credit card**. You get your report right away, at the end of the questions.',
+      },
+      {
+        q: 'How many questions are there?',
+        a: 'About fifty, chosen as you answer. Because the test is adaptive, the exact number varies slightly from person to person. Plan on about 15 minutes.',
+      },
+      {
+        q: 'How do we take the test together?',
+        a: '**Each of you answers separately**, on your own phone, about the same relationship, then you compare your two reports. It works long distance too, if you don’t live in the same place. You can also take it solo: you get a complete picture of your relationship, seen from where you stand.',
+      },
+      {
+        q: 'Can the test tell me if my relationship will last?',
+        a: 'No, and be wary of anyone who promises that. The test shows where you stand on seven dimensions that research links to couple stability, like how you handle conflict or repair after an argument. **It’s a starting snapshot, not a prediction**: what you do with it matters more than the score.',
+      },
+      {
+        q: 'What if my relationship scares me?',
+        a: 'If you’re afraid of your partner, or you feel controlled, monitored or put down, **a couple test is not the right tool**, ours included. We wrote a separate page, with nothing to sell, covering the signs to recognize and the numbers to call. In France, call **3919** (free, anonymous) or **17** in immediate danger. Elsewhere, contact your local domestic violence helpline.',
+      },
+      {
+        q: 'What is a relationship profile?',
+        a: 'It’s the combination of your attachment style (secure, anxious, avoidant or disorganized) and your dominant relationship pattern (Giver, Protector, Adventurer, Fusional, Independent or Builder). 4 styles × 6 patterns = 24 profiles, each with its strengths and watch points.',
+      },
+      {
+        q: 'What happens after the test?',
+        a: 'Your results unlock the MyLoveLab program: **one short session every day**, chosen from your scores, to make progress dimension by dimension. You can also stop at the report.',
+      },
+      {
+        q: 'Does the test replace couples therapy?',
+        a: 'No. It’s a tool to understand your relationship and make progress day to day, **not a clinical diagnosis**. If your relationship is going through a serious crisis or you feel unsafe, turn to a professional.',
+      },
+    ],
+    kicker: 'About the test',
+    h1: 'The online couple test, to take together, that really measures your relationship',
+    intro1:
+      'The MyLoveLab test is a couple compatibility test **built on research** in relationship psychology, **not a percentage calculated** from your first names or zodiac signs. In about fifty adaptive questions, roughly 15 minutes, it measures your relationship across **7 dimensions**, identifies **your attachment style** and gives you your relationship profile out of 24. You take it online, **together or solo**, long distance if you don’t live in the same place, **with no sign-up** and anonymously.',
+    intro2:
+      'Adaptive means **the questions change based on your earlier answers**: if a topic stands out, the test digs deeper; if not, it moves on. That’s how it stays around 15 minutes while still covering the areas that really matter for your relationship. You can **pause at any time** and pick up where you left off.',
+    ctaStart: 'Start the test',
+    ctaProgramme: 'See the program',
+    h2How: 'Test your relationship online, together or solo: how it works',
+    how: 'Everything happens online, on your phone or computer, with nothing to download. Together, **each of you answers separately**, about the same relationship, then you compare your two reports. That’s often where it gets interesting, because you see **different strengths and different blind spots**. Solo, you already get **a complete picture** of your relationship, seen from where you stand. And if you live long distance, nothing changes: the test **adapts to couples who don’t see each other every day**.',
+    h2Dims: 'The 7 dimensions measured',
+    dimsIntro:
+      'Each dimension gets **a score out of 100 and a level**: fragile, needs strengthening, solid or excellent. That’s what lets the program suggest starting with the dimension that needs it most, **not a generic catalog**.',
+    dimsLink: 'Understand each dimension in detail',
+    h2End: 'What you get at the end',
+    endItems: [
+      'A **global score out of 100** and a detailed score for each dimension.',
+      'Your **attachment style**, secure, anxious, avoidant or disorganized, measured with the ECR-R scale.',
+      'Your **top 3 relationship profiles** out of 24, with your main profile in detail.',
+      'Your **strengths**, your **blind spots** and your level on each dimension.',
+      'Access to the **guided program**, personalized from these results.',
+    ],
+    h2Research: 'A test based on research, not a percentage calculator',
+    research1:
+      'On Google, “couple compatibility test” mostly returns calculators: two first names, two birth dates, a percentage. **That’s a game, not a measurement**. Here, each question is about **an observable behavior**: what you do when tension rises, how you repair afterward, what makes you feel loved. And each dimension draws on **published research**: Gottman for conflict, the ECR-R scale for attachment, Bodenmann for support.',
+    research2:
+      '**The score is not a verdict** on your relationship. It’s **a snapshot of where you are**, across seven separate areas, so you know where to start. And because the test is based on research, we also say where its limits are: **it doesn’t predict whether a couple will last**, and its score hasn’t been statistically validated yet, which we explain on the method page.',
+    h2Built: 'How this test is built',
+    built:
+      'The test rests on **three pillars of couple psychology**. **The Gottman method** for communication and conflict: more than 50 years of observing couples, the four horsemen, repair attempts, complemented by the work of Joel et al. (PNAS, 2020) on predictors of relationship quality. **Attachment theory**, from Bowlby and Ainsworth to Hazan and Shaver, with the ECR-R scale (Fraley, Waller and Brennan, 2000) to measure your style, and Sue Johnson’s EFT approach to repairing the bond. Finally, Gary Chapman’s 5 love languages, Sternberg’s triangular theory, Esther Perel’s responsive desire model and Bodenmann’s dyadic coping for **affection, intimacy and mutual support**.',
+    builtLink: 'Read the full method and references',
+    h2Profiles: 'The 24 relationship profiles',
+    profilesIntro:
+      'Each profile combines **an attachment style and a relationship pattern**. You can read the description of each one before or after your test.',
+    h2Faq: 'Frequently asked questions about the test',
+    toxicLink: 'Toxic relationship: the signs to recognize, and who to call',
+    ctaHome: 'Back to home',
+    note: 'Anonymous · No sign-up · The test does not replace couples therapy.',
+  },
+};
+
+export function TestSeoContent({ locale = 'fr' }: { locale?: Locale }) {
+  const s = pick(STR, locale);
+  const p = (path: string) => localePath(locale, path);
+  const linkClass = 'text-[#E63E5C] font-medium hover:underline';
+
   return (
     <SeoSection id="a-propos-du-test">
       <div className="space-y-5">
         <span className="inline-block text-[11px] font-semibold uppercase tracking-[0.18em] text-[#E63E5C]">
-          À propos du test
+          {s.kicker}
         </span>
-        <SeoH1>Le test de couple en ligne, à faire à deux, qui mesure vraiment votre relation</SeoH1>
+        <SeoH1>{s.h1}</SeoH1>
         <SeoP>
-          Le test MyLoveLab est un test de compatibilité couple <strong>construit à partir de la recherche</strong> en psychologie de la relation, <strong>pas un calcul de pourcentage</strong> à partir de vos prénoms ou de vos signes astrologiques. En une cinquantaine de questions adaptatives, 15 minutes environ, il mesure votre relation sur <strong>7 dimensions</strong>, identifie <strong>ton style d&apos;attachement</strong> et te donne ton portrait relationnel parmi 24. Il se passe en ligne, <strong>à deux ou seul·e</strong>, à distance si vous ne vivez pas au même endroit, <strong>sans inscription</strong> et de façon anonyme.
+          <SeoRich text={s.intro1} />
         </SeoP>
         <SeoP>
-          Adaptatif veut dire que <strong>les questions changent selon tes réponses</strong> précédentes : si un sujet ressort, le test creuse ; sinon, il passe. C&apos;est ce qui permet de rester autour de 15 minutes tout en couvrant les zones qui comptent vraiment pour ton couple. Tu peux <strong>faire une pause à tout moment</strong> et reprendre là où tu en étais.
+          <SeoRich text={s.intro2} />
         </SeoP>
-        <SeoCta href="#top" label="Commencer le test" secondaryHref="/programme" secondaryLabel="Voir le programme" />
+        <SeoCta href="#top" label={s.ctaStart} secondaryHref={p('/programme')} secondaryLabel={s.ctaProgramme} />
       </div>
 
       <div className="space-y-5">
-        <SeoH2>Tester son couple en ligne, à deux ou seul·e : comment ça marche</SeoH2>
+        <SeoH2>{s.h2How}</SeoH2>
         <SeoP>
-          Tout se passe en ligne, sur ton téléphone ou ton ordinateur, sans rien télécharger. À deux, <strong>chacun répond de son côté</strong>, à propos de la même relation, puis vous comparez vos deux rapports : c&apos;est souvent là que ça devient intéressant, parce que vous ne voyez <strong>pas les mêmes forces ni les mêmes angles morts</strong>. Seul·e, tu obtiens déjà <strong>un état des lieux complet</strong> de ta relation, vue de ta place. Et si vous vivez à distance, ça ne change rien : le test <strong>s&apos;adapte aux couples qui ne se voient pas tous les jours</strong>.
+          <SeoRich text={s.how} />
         </SeoP>
       </div>
 
       <div className="space-y-5">
-        <SeoH2>Les 7 dimensions mesurées</SeoH2>
+        <SeoH2>{s.h2Dims}</SeoH2>
         <SeoP>
-          Chaque dimension reçoit <strong>un score sur 100 et un niveau</strong> : fragile, à renforcer, solide ou excellent. C&apos;est ce qui permet ensuite au programme de te proposer de commencer par la dimension qui en a le plus besoin, <strong>pas par un catalogue générique</strong>.
+          <SeoRich text={s.dimsIntro} />
         </SeoP>
-        <SeoList items={DIMENSIONS.map((d) => ({ title: dimensionFullLabels[d.id], text: d.text }))} />
+        <SeoList items={DIMENSION_IDS.map((id) => ({ title: dimensionFullLabels[id], text: s.dims[id] }))} />
         <p className="text-[15px]">
-          <Link href="/dimensions" className="text-[#E63E5C] font-medium hover:underline">
-            Comprendre chaque dimension en détail
+          <Link href={p('/dimensions')} className={linkClass}>
+            {s.dimsLink}
           </Link>
         </p>
       </div>
 
       <div className="space-y-5">
-        <SeoH2>Ce que tu obtiens à la fin</SeoH2>
+        <SeoH2>{s.h2End}</SeoH2>
         <ul className="space-y-2 text-[16px] leading-relaxed text-[#5A5A5A] list-disc pl-5">
-          <li>Un <strong>score global sur 100</strong> et un score détaillé par dimension.</li>
-          <li>Ton <strong>style d&apos;attachement</strong>, sécure, anxieux, évitant ou désorganisé, mesuré avec l&apos;échelle ECR-R.</li>
-          <li>Tes <strong>3 portraits relationnels</strong> dominants parmi 24, avec ton portrait principal détaillé.</li>
-          <li>Tes <strong>points forts</strong>, tes <strong>angles morts</strong> et ton niveau sur chaque dimension.</li>
-          <li>L&apos;accès au <strong>programme guidé</strong>, personnalisé à partir de ces résultats.</li>
+          {s.endItems.map((item) => (
+            <li key={item}>
+              <SeoRich text={item} />
+            </li>
+          ))}
         </ul>
       </div>
 
       <div className="space-y-5">
-        <SeoH2>Un test fondé sur la recherche, pas un calcul de pourcentage</SeoH2>
+        <SeoH2>{s.h2Research}</SeoH2>
         <SeoP>
-          Sur Google, « test de compatibilité couple » renvoie surtout des calculateurs : deux prénoms, deux dates de naissance, un pourcentage. <strong>C&apos;est un jeu, pas une mesure</strong>. Ici, chaque question porte sur <strong>un comportement observable</strong>, ce que vous faites quand la tension monte, comment vous réparez après, ce qui vous fait vous sentir aimé&middot;e, et chaque dimension s&apos;appuie sur <strong>des travaux publiés</strong> : Gottman pour les conflits, l&apos;échelle ECR-R pour l&apos;attachement, Bodenmann pour le soutien.
+          <SeoRich text={s.research1} />
         </SeoP>
         <SeoP>
-          <strong>Le score n&apos;est pas un verdict</strong> sur votre couple. C&apos;est <strong>une photo de là où vous en êtes</strong>, sur sept terrains distincts, pour savoir par quoi commencer. Et parce que le test est fondé sur la recherche, on dit aussi où s&apos;arrêtent ses limites : <strong>il ne prédit pas si un couple va durer</strong>, et son score n&apos;a pas encore été validé statistiquement, ce qu&apos;on explique sur la page méthode.
+          <SeoRich text={s.research2} />
         </SeoP>
       </div>
 
       <div className="space-y-5">
-        <SeoH2>Comment est construit ce test</SeoH2>
+        <SeoH2>{s.h2Built}</SeoH2>
         <SeoP>
-          Le test s&apos;appuie sur <strong>trois piliers de la psychologie du couple</strong>. <strong>La méthode Gottman</strong> pour la communication et les conflits : plus de 50 ans d&apos;observation de couples, les quatre cavaliers, les tentatives de réparation, complétés par les travaux de Joel et al. (PNAS, 2020) sur les prédicteurs de la qualité relationnelle. <strong>La théorie de l&apos;attachement</strong>, de Bowlby et Ainsworth à Hazan et Shaver, avec l&apos;échelle ECR-R (Fraley, Waller et Brennan, 2000) pour mesurer ton style, et l&apos;approche EFT de Sue Johnson pour la réparation du lien. Enfin, les 5 langages de l&apos;amour de Gary Chapman, la théorie triangulaire de Sternberg, le modèle du désir réactif d&apos;Esther Perel et le coping dyadique de Bodenmann pour <strong>l&apos;affection, l&apos;intimité et le soutien mutuel</strong>.
+          <SeoRich text={s.built} />
         </SeoP>
         <p className="text-[15px]">
-          <Link href="/methode" className="text-[#E63E5C] font-medium hover:underline">
-            Lire la méthode complète et les références
+          <Link href={p('/methode')} className={linkClass}>
+            {s.builtLink}
           </Link>
         </p>
       </div>
 
       <div className="space-y-5">
-        <SeoH2>Les 24 portraits relationnels</SeoH2>
+        <SeoH2>{s.h2Profiles}</SeoH2>
         <SeoP>
-          Chaque portrait croise <strong>un style d&apos;attachement et un pattern relationnel</strong>. Tu peux lire la description de chacun avant ou après ton test.
+          <SeoRich text={s.profilesIntro} />
         </SeoP>
         <ul className="flex flex-wrap gap-2">
-          {profiles.map((p) => (
-            <li key={p.id}>
+          {profiles.map((pr) => (
+            <li key={pr.id}>
               <Link
-                href={`/test/portrait/${p.id}`}
+                href={p(`/test/portrait/${pr.id}`)}
                 className="inline-flex items-center px-3.5 py-2 rounded-full bg-white border border-black/10 text-[13.5px] font-medium hover:border-[#E63E5C] hover:text-[#E63E5C] transition-colors"
               >
-                {p.name}
+                {pr.name}
               </Link>
             </li>
           ))}
@@ -152,18 +323,18 @@ export function TestSeoContent() {
       </div>
 
       <div className="space-y-5">
-        <SeoH2>Questions fréquentes sur le test</SeoH2>
-        <SeoFaq items={TEST_FAQ} />
+        <SeoH2>{s.h2Faq}</SeoH2>
+        <SeoFaq items={s.faq} />
         <p className="text-[15px]">
-          <Link href="/relation-toxique" className="text-[#E63E5C] font-medium hover:underline">
-            Relation toxique : les signes à reconnaître, et qui appeler
+          <Link href={p('/relation-toxique')} className={linkClass}>
+            {s.toxicLink}
           </Link>
         </p>
       </div>
 
       <div className="space-y-4">
-        <SeoCta href="#top" label="Commencer le test" secondaryHref="/" secondaryLabel="Retour à l'accueil" />
-        <p className="text-[13px] text-[#9A9088]">Anonyme · Sans inscription · Le test ne remplace pas une thérapie de couple.</p>
+        <SeoCta href="#top" label={s.ctaStart} secondaryHref={p('/')} secondaryLabel={s.ctaHome} />
+        <p className="text-[13px] text-[#9A9088]">{s.note}</p>
       </div>
     </SeoSection>
   );

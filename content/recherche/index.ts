@@ -1,4 +1,6 @@
 import type { AuthorPage, Pillar } from './types';
+import type { Locale } from '../../lib/i18n';
+import { authorPagesEn } from './en';
 import { johnGottman } from './john-gottman';
 import { marshallRosenberg } from './marshall-rosenberg';
 import { samanthaJoel } from './samantha-joel';
@@ -20,7 +22,7 @@ import { emilyNagoski } from './emily-nagoski';
 import { davidSchnarch } from './david-schnarch';
 
 export type { AuthorPage, Pillar, Work } from './types';
-export { PILLAR_LABELS, PILLAR_DIMENSION_KEY } from './types';
+export { PILLAR_LABELS, PILLAR_LABELS_BY_LOCALE, PILLAR_DIMENSION_KEY } from './types';
 
 /** Ordre d'affichage des piliers sur le hub /recherche. */
 export const PILLAR_ORDER: Pillar[] = ['communication', 'attachement', 'langages', 'desir', 'soutien', 'methode'];
@@ -48,24 +50,33 @@ export const authorPages: AuthorPage[] = [
   samanthaJoel,
 ];
 
-export function getAuthorPage(slug: string): AuthorPage | undefined {
-  return authorPages.find((a) => a.slug === slug);
+/**
+ * Pages auteur dans une langue : la version anglaise quand elle existe,
+ * sinon la française. Même ordre que `authorPages`.
+ */
+export function getAuthorPages(locale: Locale): AuthorPage[] {
+  if (locale !== 'en') return authorPages;
+  return authorPages.map((a) => authorPagesEn.find((e) => e.slug === a.slug) ?? a);
 }
 
-export function authorsForPillar(pillar: Pillar): AuthorPage[] {
-  return authorPages.filter((a) => a.pillar === pillar);
+export function getAuthorPage(slug: string, locale: Locale = 'fr'): AuthorPage | undefined {
+  return getAuthorPages(locale).find((a) => a.slug === slug);
+}
+
+export function authorsForPillar(pillar: Pillar, locale: Locale = 'fr'): AuthorPage[] {
+  return getAuthorPages(locale).filter((a) => a.pillar === pillar);
 }
 
 /** Auteurs cités sur une page dimension (pour le bloc « Les auteurs derrière cette dimension »). */
-export function authorsForDimension(dimensionSlug: string): AuthorPage[] {
-  return authorPages.filter((a) => a.dimensions.includes(dimensionSlug));
+export function authorsForDimension(dimensionSlug: string, locale: Locale = 'fr'): AuthorPage[] {
+  return getAuthorPages(locale).filter((a) => a.dimensions.includes(dimensionSlug));
 }
 
 /** Bibliographie complète : toutes les références, dédoublonnées et triées. */
-export function fullBibliography(): string[] {
+export function fullBibliography(locale: Locale = 'fr'): string[] {
   const seen = new Set<string>();
   const out: string[] = [];
-  for (const a of authorPages) {
+  for (const a of getAuthorPages(locale)) {
     for (const r of a.references) {
       const key = r.trim().toLowerCase();
       if (seen.has(key)) continue;
@@ -73,5 +84,5 @@ export function fullBibliography(): string[] {
       out.push(r.trim());
     }
   }
-  return out.sort((x, y) => x.localeCompare(y, 'fr'));
+  return out.sort((x, y) => x.localeCompare(y, locale === 'en' ? 'en' : 'fr'));
 }
