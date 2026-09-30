@@ -19,6 +19,7 @@ const STR = {
     confidentialite: 'Confidentialité',
     contact: 'Contact',
     instagram: 'Instagram MyLoveLab',
+    copyright: '© 2026 MyLoveLab. Le test ne remplace pas une thérapie de couple.',
   },
   en: {
     test: 'The online couple test',
@@ -36,6 +37,7 @@ const STR = {
     confidentialite: 'Privacy',
     contact: 'Contact',
     instagram: 'MyLoveLab on Instagram',
+    copyright: '© 2026 MyLoveLab. The test is not a substitute for couples therapy.',
   },
 };
 
@@ -46,7 +48,7 @@ export function SiteFooter({ locale = 'fr' }: { locale?: Locale }) {
   return (
     <footer className="py-12 bg-warm border-t border-black/5 mt-12">
       <div className="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row gap-6 sm:gap-3 items-start sm:items-center justify-between text-sm text-ink-soft">
-        <p>© 2026 MyLoveLab.</p>
+        <p>{s.copyright}</p>
         <div className="flex flex-wrap gap-5">
           <Link href={p('/test')} className="hover:text-brand">{s.test}</Link>
           <Link href={p('/programme')} className="hover:text-brand">{s.programme}</Link>

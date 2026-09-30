@@ -18,7 +18,10 @@
 param(
   [Parameter(Mandatory = $true)][string]$File,
   [string]$Ref = '',
-  [int]$MaxResumeWords = 80
+  [int]$MaxResumeWords = 80,
+  # Désactive le contrôle des noms d'auteurs (utile pour comparer des fichiers
+  # de traduction dont les métadonnées citent des chercheurs, ex. quiz.json).
+  [switch]$NoAuthorCheck
 )
 
 $ErrorActionPreference = 'Stop'
@@ -68,7 +71,7 @@ function Walk($a, $b, $path) {
     if ($a -match '«p»' -and $b -notmatch '«p»') { Warn "$path : «p» disparu" }
     if ($b -match '⟨[^⟩]*⟨' -or ($b -match '⟨' -and $b -notmatch '⟨[^⟨⟩|]*\|[^⟨⟩|]*⟩')) { Err "$path : marqueur ⟨a|b⟩ mal formé" }
     if ((([regex]::Matches($b, '\*\*')).Count % 2) -ne 0) { Err "$path : gras ** non fermé" }
-    foreach ($au in $authors) { if ($b -cmatch "(?<![\p{L}])$([regex]::Escape($au))(?![\p{L}])") { Err "$path : nom d'auteur visible « $au »" } }
+    if (-not $NoAuthorCheck) { foreach ($au in $authors) { if ($b -cmatch "(?<![\p{L}])$([regex]::Escape($au))(?![\p{L}])") { Err "$path : nom d'auteur visible « $au »" } } }
     if ($key -eq 'resume') {
       $w = ($b -split '\s+' | Where-Object { $_ -match '\w' }).Count
       if ($w -gt $MaxResumeWords) { Warn "$path : résumé de $w mots (> $MaxResumeWords)" }
