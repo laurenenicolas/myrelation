@@ -50,9 +50,14 @@ export function alternatesFor(locale: Locale, path: string) {
   };
 }
 
-/** Dictionnaire colocalisé : pick(STR, locale) avec repli sur le français. */
-export function pick<T>(dict: Record<Locale, T>, locale: Locale): T {
-  return dict[locale] ?? dict.fr;
+/**
+ * Dictionnaire colocalisé : pick(STR, locale) avec repli sur le français.
+ * Le type renvoyé est celui du français ; l'anglais doit avoir les mêmes
+ * clés (vérifié à la compilation), sans que les littéraux (« an » / « ans »
+ * contre « year » / « years ») aient besoin d'être identiques.
+ */
+export function pick<F, E extends Record<keyof F, unknown>>(dict: { fr: F; en: E }, locale: Locale): F {
+  return (dict[locale] ?? dict.fr) as F;
 }
 
 /** Code BCP 47 pour <html lang> et les données structurées. */
