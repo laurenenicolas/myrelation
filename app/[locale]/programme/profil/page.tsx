@@ -269,7 +269,7 @@ export default function ProfilPage() {
                 letterSpacing: '-0.035em',
               }}
             >
-              {profile.firstName}
+              {locale === 'en' && profile.firstName === 'toi' ? 'you' : profile.firstName}
             </div>
             <div
               style={{

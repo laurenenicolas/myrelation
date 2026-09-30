@@ -372,7 +372,7 @@ export function AccueilView() {
   return (
     <div className={styles.view}>
       <h1 className={styles.greet}>
-        {s.hello} {profile.firstName}
+        {s.hello} {locale === 'en' && profile.firstName === 'toi' ? 'you' : profile.firstName}
         <small>{s.today(new Date())}</small>
       </h1>
 
