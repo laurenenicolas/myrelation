@@ -45,8 +45,6 @@ const DEFAULTS: Record<Locale, { title: string; description: string }> = {
  */
 const EN_INDEXABLE = false;
 
-export const dynamicParams = false;
-
 export function generateStaticParams() {
   return LOCALES.map((locale) => ({ locale }));
 }
