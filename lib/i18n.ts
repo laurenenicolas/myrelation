@@ -56,7 +56,7 @@ export function alternatesFor(locale: Locale, path: string) {
  * clés (vérifié à la compilation), sans que les littéraux (« an » / « ans »
  * contre « year » / « years ») aient besoin d'être identiques.
  */
-export function pick<F, E extends Record<keyof F, unknown>>(dict: { fr: F; en: E }, locale: Locale): F {
+export function pick<F, E extends { [K in keyof F]: unknown }>(dict: { fr: F; en: E }, locale: Locale): F {
   return (dict[locale] ?? dict.fr) as F;
 }
 
