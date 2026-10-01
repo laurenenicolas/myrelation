@@ -1,0 +1,890 @@
+{
+  "id": "GDC.6",
+  "dimension": "gestion_conflits",
+  "niveau": 6,
+  "titre": "repairing after the argument",
+  "phase": "pratiquer",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "the aftermath, where the argument keeps going",
+      "rappels": [
+        {
+          "id": "GDC.6.S1.R1",
+          "type": "qcm",
+          "question": "The announcement that really opens a disagreement contains:",
+          "options": [
+            "\"we need to talk\", the rest will follow",
+            "the topic and the time in the same sentence",
+            "a touch of blame, to show what's at stake",
+            "as few details as possible"
+          ],
+          "bonneReponse": 1,
+          "feedback": "naming and dating turns the ambush into a shared project: this level will reuse that to reopen incidents.",
+          "contexte": "Level 5."
+        },
+        {
+          "id": "GDC.6.S1.R2",
+          "type": "qcm",
+          "question": "The \"that's it\" you're after when rephrasing is for:",
+          "options": [
+            "showing your goodwill",
+            "checking that you hold the other's real position before you answer",
+            "getting your version admitted",
+            "buying time"
+          ],
+          "bonneReponse": 1,
+          "feedback": "you only answer accurately what you heard accurately: this week's debrief will rest entirely on that move.",
+          "contexte": "Level 5 again."
+        },
+        {
+          "id": "GDC.6.S1.R3",
+          "type": "qcm",
+          "question": "No solution emerged by the end of the scene. The landing that works anyway:",
+          "options": [
+            "keep going until you find one",
+            "the shared takeaway, said out loud, often with a follow-up appointment further out",
+            "a façade agreement just to finish",
+            "burying the topic"
+          ],
+          "bonneReponse": 1,
+          "feedback": "a disagreement can succeed without being resolved: a decision or a takeaway, plus the bond intact, is the rule of success.",
+          "contexte": "Level 5 still."
+        },
+        {
+          "id": "GDC.6.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Checking your bet",
+          "rappelStockage": {
+            "exerciceId": "GDC.5.S5.PRED",
+            "etiquette": "Your level 5 bet",
+            "repli": "Think back to the bet you placed at the end of level 5: running the complete scene on your reference argument."
+          },
+          "question": "In level 5, you bet on running the complete scene on your reference argument. Verdict?",
+          "options": [
+            "Done: decision or takeaway reached, bond intact",
+            "Started, but one of the steps gave way along the way",
+            "The appointment hasn't been set yet"
+          ],
+          "feedbacksParOption": [
+            "the debrief will show you what worked, so you can do it again on purpose.",
+            "exactly the material for a 1st debrief: the incident is fresh and nobody was at fault.",
+            "this level gives you one more reason to go: a scene followed by an organized aftermath is half as scary."
+          ],
+          "stocke": true
+        }
+      ],
+      "fiche": {
+        "titre": "the aftermath, where the argument keeps going",
+        "resume": "The last word is said, and yet nothing is over. Two things remain: the **incident**, which will replay if it isn't understood, and the **debt**, what harsh words took from the bond, which settling the topic doesn't pay back. This level sets up the **aftermath protocol**, 2 separate jobs done once calm: the **debrief** handles the incident, the **repair** pays the debt. Neither needs «p» to get started.",
+        "contenu": "Why is the aftermath so decisive? Because it writes the argument's memory. The same incident, followed by a 3-day chill, gets filed as a wound. Followed by a debrief and a gesture, it gets filed as a story the couple made it through. And that archive, not the incident, decides the color of the next argument: you don't walk into a disagreement the same way when you're coming out of a wound or out of something you got through together.\n\nA word on \"it's fine, let's forget it,\" because it has a good reputation. Sometimes, over a tiny snag, it's exactly that: fine. The trap is making it your general policy. What gets forgotten on command doesn't disappear, it gets shelved, and shelved topics come back loaded, as you saw back in level 2. If you still feel hurt the next day, the topic wasn't small enough to forget.\n\nOne last boundary: not everything needs a debrief. The 2-minute snag settled on the spot doesn't need a meeting. The aftermath protocol is for arguments that leave a mark, the ones you replay in your head the next day. Your reference argument knows the way: it will be the material for this week's 1st debrief."
+      },
+      "exercices": [
+        {
+          "id": "GDC.6.S1.E1",
+          "type": "vrai_faux",
+          "affirmation": "Once the topic is settled by a decision, the bond is automatically paid back.",
+          "bonneReponse": false,
+          "feedback": "false. The topic and the bond keep 2 sets of books: the decision settles the disagreement, not the harsh words that came with it. The bond's debt is paid back separately, and that's the repair job."
+        },
+        {
+          "id": "GDC.6.S1.E2",
+          "type": "qcm",
+          "question": "The 2 jobs of the aftermath protocol:",
+          "options": [
+            "the apology and the revenge",
+            "the debrief, which deals with the incident, and the repair, which pays back the debt",
+            "silence and time",
+            "proof and verdict"
+          ],
+          "bonneReponse": 1,
+          "feedback": "understand what happened, credit back what was debited: 2 separate jobs, both done when calm."
+        },
+        {
+          "id": "GDC.6.S1.E3",
+          "type": "qcm",
+          "question": "What's still on the table?",
+          "options": [
+            "nothing, the package problem is settled",
+            "the incident to understand and the debt to pay back: the package was only the topic",
+            "the question of who started it",
+            "a good reason to avoid the topic of packages"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the topic is settled, not the evening: the tone and the old story debited the account, and the derailment will replay if it isn't understood.",
+          "contexte": "Last night, the important package «p» was supposed to pick up went back to the depot, and the discussion went off the rails: courtroom tone, old story dragged back up, each of you on your own screen to finish. This morning, the pickup point reopened, and the package will be collected."
+        },
+        {
+          "id": "GDC.6.S1.E4",
+          "type": "association",
+          "consigne": "Match each day after an argument to what it creates.",
+          "gauche": [
+            "acting like nothing happened, light topics and eyes sliding away",
+            "a chill that sets in, minimum service for 3 days",
+            "\"it's fine, let's forget it,\" decreed by one of you",
+            "a debrief held and 1 repair gesture"
+          ],
+          "droite": [
+            "a running debt: the account stays debited and everyone knows it",
+            "a made-it-through archive: the next argument will start from higher ground",
+            "a forced shelving: the topic will come back loaded",
+            "a wound archive: the misunderstood incident waits for its rerun"
+          ],
+          "paires": [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "feedback": "4 possible days after for the same argument: the aftermath writes the memory, not the incident."
+        },
+        {
+          "id": "GDC.6.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Running thread of the level, starting data. After your real arguments, what usually happens: you act like nothing happened, a chill that lasts and then it comes back on its own, you sometimes talk about it without any method, or it depends so much on the time? (Also note separately what you miss most in the aftermath: understanding what really happened, repairing what it damaged, or both, honestly.)",
+          "options": [
+            "We act like nothing happened",
+            "A chill that lasts, then it comes back on its own",
+            "We talk about it, sometimes, without a method",
+            "It depends so much on the time"
+          ],
+          "feedbackCommun": "no right answer: your 2 choices are saved, and the session 5 protocol will start with what you miss.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "GDC.6.F1",
+        "texte": "a finished argument isn't over: there's still the incident to understand and the bond's debt to pay back, 2 sets of books that the decision doesn't settle. The aftermath writes the argument's memory, wound or something you got through, and that archive colors the next one. Aftermath protocol: the debrief plus the repair, when calm."
+      },
+      "action": {
+        "declencheur": "tonight, 5 minutes of quiet.",
+        "action": "think back to the day after your last real argument with «p» and name it: acting like nothing happened, a chill, forgetting by decree, or a real aftermath? No trial, it's just a meter reading.",
+        "variante": "ask each other the question in mirror, each of you describing the typical day after as seen from your side. The 2 answers often differ, and that's already information.",
+        "varianteBis": "note what the last argument left unresolved in you: 1 sentence, 1 question. That's the material for this week's debrief.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the 1st job: the debrief, or why 1 argument always makes 2 movies."
+    },
+    {
+      "numero": 2,
+      "titre": "the debrief, 2 movies for 1 argument",
+      "rappels": [
+        {
+          "id": "GDC.6.S2.R1",
+          "type": "vrai_faux",
+          "affirmation": "Settling the topic with a good decision also pays back the bond's debt.",
+          "bonneReponse": false,
+          "feedback": "false. 2 sets of books: the decision settles the disagreement, the repair credits the bond back. One without the other leaves an account open.",
+          "contexte": "Yesterday."
+        },
+        {
+          "id": "GDC.6.S2.R2",
+          "type": "qcm",
+          "question": "The 2 jobs of the aftermath, in the order this level covers them:",
+          "options": [
+            "the repair, then the debrief",
+            "the debrief, which understands the incident, then the repair, which pays back the debt",
+            "the verdict, then the sentence",
+            "forgetting, then forgiveness"
+          ],
+          "bonneReponse": 1,
+          "feedback": "understand first, credit back after, and both when calm. Today and tomorrow, the debrief. The day after, the repair."
+        }
+      ],
+      "fiche": {
+        "titre": "the debrief, 2 movies for 1 argument",
+        "resume": "Reopening an incident without replaying it takes 1 frame and 1 flip. The frame: an **appointment**, topic plus time, never in the heat of the moment. The flip: an argument has no single truth, only 2 **movies**, both true, both incomplete. The goal isn't the right movie, it's for each of you to have **seen the other's movie**. A trial wants a winner, a debrief wants 2 viewers.",
+        "contenu": "Why 2 movies, and not 1 truth plus 1 mistake? Because an argument isn't an event, it's 2 simultaneous experiences. Each of you saw different gestures, heard different tones, and above all felt things the other can't guess. Disputing «p»'s movie means disputing what «p» lived through, and nobody lets go of their experience under pressure. Recognizing it as a real movie makes the conversation possible. You're meeting the hypothesis-not-verdict rule again, applied to the past.\n\n2 points on the frame. First, timing: in the heat of the moment, the debrief turns into a second half. Too late, and memory has rewritten the scenes. The useful window runs from the next day to a few days later, while the details are still there. Second, the scope, inherited too: 1 debrief, 1 incident. You debrief the night of the package, not the relationship, not the month, not the habits of a lifetime. The big files have their own levels.\n\nAnd if «p» says no? A debrief for 2 is offered, never imposed. A refusal doesn't cancel the job, it moves it. A solo debrief, your movie honestly revisited with the question \"what didn't I see from their side?\", already changes the next argument, because it changes you."
+      },
+      "exercices": [
+        {
+          "id": "GDC.6.S2.E1",
+          "type": "qcm",
+          "question": "The goal of a successful debrief:",
+          "options": [
+            "finally establishing the exact version of the facts",
+            "that each of you has seen the other's movie, from the inside",
+            "getting a complete apology",
+            "proving that your memory is the right one"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the trial looks for a winner, the debrief looks for 2 viewers: the exact version doesn't exist, there are 2 movies, true and incomplete."
+        },
+        {
+          "id": "GDC.6.S2.E2",
+          "type": "tri",
+          "consigne": "Sort these 6 debrief sentences: language of the 2 movies, or language of the trial?",
+          "categories": [
+            "Language of the 2 movies",
+            "Language of the trial"
+          ],
+          "items": [
+            {
+              "texte": "\"tell me about your evening yesterday, I want to see it from where you stood\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"first admit that you started it\"",
+              "categorie": 1
+            },
+            {
+              "texte": "\"in my movie, at that moment, I was up against a wall\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"anyone would have reacted like me\"",
+              "categorie": 1
+            },
+            {
+              "texte": "\"what did I miss about what you were going through?\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"facts are facts, I'm the one with the memory for dates\"",
+              "categorie": 1
+            }
+          ],
+          "feedback": "the movie language cares about both experiences, the trial language looks for a courtroom, and the courtroom replays the argument."
+        },
+        {
+          "id": "GDC.6.S2.E3",
+          "type": "qcm",
+          "question": "Which reopening sets up a debrief?",
+          "options": [
+            "\"we need to talk about your behavior on Saturday\"",
+            "\"I was thinking about Saturday: I'd like us to understand what happened, each with our own version, tomorrow after work?\"",
+            "you wait for it to come back up on its own at the next occasion",
+            "\"let's forget Saturday, okay? it's better for everyone\""
+          ],
+          "bonneReponse": 1,
+          "feedback": "topic, time, and the 2-movies contract announced from the start. Option a opens a trial, c schedules a rerun, d shelves a loaded topic.",
+          "contexte": "Saturday, you were hosting: dinner went sideways in front of the guests, one dig too many, an icy silence until dessert. It's Sunday night, and your bodies have calmed down."
+        },
+        {
+          "id": "GDC.6.S2.E4",
+          "type": "vrai_faux",
+          "affirmation": "If «p»'s movie contradicts yours on a specific moment, one of you must be wrong.",
+          "bonneReponse": false,
+          "feedback": "false. 2 cameras, 2 vantage points, 2 inner soundtracks: the movies can differ and both be true. Disputing the other person's experience closes the debrief. Looking at it as a real movie opens it."
+        },
+        {
+          "id": "GDC.6.S2.E5",
+          "type": "association",
+          "consigne": "Match each moment of reopening to its effect.",
+          "gauche": [
+            "right away, in the heat of it, \"let's sort this out right now\"",
+            "the next day, at an announced appointment",
+            "3 weeks later, from memory",
+            "never"
+          ],
+          "droite": [
+            "the useful window: bodies calmed down, details still there",
+            "a second half: the argument restarts where it stopped",
+            "a guaranteed rerun: the misunderstood incident waits its turn",
+            "a memory debate: the scenes have been rewritten on both sides"
+          ],
+          "paires": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          "feedback": "neither right away nor never: between the next day and a few days later, while the movies are fresh."
+        }
+      ],
+      "memo": {
+        "id": "GDC.6.F2",
+        "texte": "a debrief is set like an appointment, topic plus time, between the next day and a few days later, 1 incident per debrief. There's no single truth but 2 movies, true and incomplete: success is that each of you has seen the other's movie. A trial looks for a winner, a debrief looks for 2 viewers. For 2 if «p» is willing, solo otherwise."
+      },
+      "action": {
+        "declencheur": "tonight, when calm.",
+        "action": "choose the incident for your 1st debrief, the latest occurrence of your reference argument or the level 5 scene, and write your reopening announcement in 1 sentence, 2-movies contract included. You'll deliver it once session 3 has given you the method.",
+        "variante": "tell «p» the 2-cameras image, away from any incident, as a find from the program. Sown when calm, it will serve in the heat of the moment.",
+        "varianteBis": "on an old snag you've already digested, write 2 lines of «p»'s movie, from the inside. It's a warm-up exercise: the debrief builds exactly that muscle.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the full method: from movie to adjustment, in 3 questions."
+    },
+    {
+      "numero": 3,
+      "titre": "the debrief, from movie to adjustment",
+      "rappels": [
+        {
+          "id": "GDC.6.S3.R1",
+          "type": "qcm",
+          "question": "The debrief has succeeded when:",
+          "options": [
+            "the exact version has been established",
+            "each of you has seen the other's movie, from the inside",
+            "one of you has admitted fault",
+            "you've promised it won't happen again"
+          ],
+          "bonneReponse": 1,
+          "feedback": "2 movies, true and incomplete: success is measured in viewers, not in verdicts.",
+          "contexte": "Yesterday."
+        },
+        {
+          "id": "GDC.6.S3.R2",
+          "type": "vrai_faux",
+          "affirmation": "The best debrief happens in the heat of the moment, right away, when everything is fresh.",
+          "bonneReponse": false,
+          "feedback": "false. In the heat of it, it's a second half. The useful window runs from the next day to a few days later: bodies calmed down, details still there, and always by appointment."
+        }
+      ],
+      "fiche": {
+        "titre": "from movie to adjustment, the 3 questions",
+        "resume": "The debrief takes 3 questions, in order. **What did you live through?** Each of you tells your movie, rephrased until you hear \"that's it.\" **Where did it hit a nerve?** You look for triggers, never a culprit, because \"who started it\" has no answer and no use. **What do we adjust?** 1 **adjustment** each, phrased as a replacement, never \"I won't do it again.\"",
+        "contenu": "Why is the question of who started it so sticky, when it leads nowhere? Because it promises relief: if «p» started it, then your part becomes self-defense. The price is simply exorbitant. The debrief closes up as a courtroom and the incident stays misunderstood. The replacement move exists, and you've practiced it since level 4: your share, owned, placed first in the 2nd question, \"I see the moment I hit a nerve, it's when I brought the garage story back up.\" One share offered opens more movies than 10 questions.\n\nOn the adjustment, 2 notes. Its size first: only 1 per person per debrief, small and concrete, rather than 5 resolutions that evaporate. An adjustment is a part you add to the protocol, not a new personality. Then how you check it: a good adjustment is one where, in 1 month, you can say whether it was applied or not. \"being more patient\" can't be checked. \"putting the phone down when we talk about our day\" checks itself.\n\nOne last word on fairness, the same one as with every tool: your adjustment belongs to you, «p»'s belongs to «p». A debrief that ends with \"so you should...\" has just slid back into the trial on the last step."
+      },
+      "exercices": [
+        {
+          "id": "GDC.6.S3.E1",
+          "type": "remise_en_ordre",
+          "consigne": "Put the debrief in the order of its 3 questions.",
+          "items": [
+            "what do we adjust? 1 adjustment each, phrased as a replacement",
+            "what did you live through? the 2 movies, rephrased until \"that's it\"",
+            "where did it hit a nerve? the triggers, without looking for a culprit"
+          ],
+          "ordreCorrect": [
+            1,
+            2,
+            0
+          ],
+          "feedback": "the movies first: you can't spot where it hit a nerve in a movie you haven't seen, or adjust what you haven't spotted."
+        },
+        {
+          "id": "GDC.6.S3.E2",
+          "type": "qcm",
+          "question": "The 2 movies are seen, the triggers are laid out. Which adjustment holds?",
+          "options": [
+            "\"I'm going to stop being so fussy about the temperature\"",
+            "\"we'll see, we'll each make an effort\"",
+            "\"next time I want to change the thermostat, I'll say it out loud instead of doing it on the sly\"",
+            "\"you should just put on a sweater\""
+          ],
+          "bonneReponse": 2,
+          "feedback": "concrete, phrased as a replacement, checkable in 1 month. Option a is a wish, b is a fog, d is the trial coming back on the last step.",
+          "contexte": "Debrief of the thermostat war: turned up to 21, quietly turned back down to 18, harsh words about the bill, evening ruined."
+        },
+        {
+          "id": "GDC.6.S3.E3",
+          "type": "qcm",
+          "question": "Why is \"who started it\" the forbidden question of the debrief?",
+          "options": [
+            "because it's impolite",
+            "because every start has a before, and a culprit gets revenge when a trigger gets fixed",
+            "because the answer is always you",
+            "it isn't forbidden if you have proof"
+          ],
+          "bonneReponse": 1,
+          "feedback": "no answer and no use: the courtroom closes the movies, and the incident stays misunderstood. The useful question is \"where did it hit a nerve.\""
+        },
+        {
+          "id": "GDC.6.S3.E4",
+          "type": "tri",
+          "consigne": "Sort these 6 debrief conclusions: an adjustment that holds, or a wish or disguised trial?",
+          "categories": [
+            "Adjustment that holds",
+            "Wish or disguised trial"
+          ],
+          "items": [
+            {
+              "texte": "\"when I come home on edge, I'll say so when I walk in instead of making you guess\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"I'll listen more, promise\"",
+              "categorie": 1
+            },
+            {
+              "texte": "\"I suggest we keep the money topic for a dedicated appointment, not on weeknights\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"you need to learn to calm down\"",
+              "categorie": 1
+            },
+            {
+              "texte": "\"next time I feel the dig coming, I'll bring out my targeted complaint\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"we'll both be careful\"",
+              "categorie": 1
+            }
+          ],
+          "feedback": "the 1-month test: a, c, e will check themselves. b, d, f will evaporate, or get turned around."
+        },
+        {
+          "id": "GDC.6.S3.E5",
+          "type": "auto_positionnement",
+          "question": "Running thread of the level, mid-level data. Of the 3 debrief questions, which is hardest for you: telling my movie without turning it into an indictment, listening to «p»'s movie without correcting it, or finding a concrete adjustment of my own, as a replacement? (Also note separately where you stand on holding your 1st debrief this week: ready with the announcement already written, on board with the idea but want to test it solo first, or not yet, still rereading the instructions.)",
+          "options": [
+            "Telling my movie without turning it into an indictment",
+            "Listening to «p»'s movie without correcting it",
+            "Finding a concrete adjustment of my own, as a replacement"
+          ],
+          "feedbackCommun": "no right answer: your 2 choices are saved, and the session 5 protocol will adjust to your way in.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "GDC.6.F3",
+        "texte": "the debrief in 3 questions: what did you live through (2 movies, rephrased until \"that's it\"), where did it hit a nerve (triggers, not a culprit: who started it has no answer and no use), what do we adjust (1 adjustment each, as a replacement, checkable in 1 month). Your share, owned, opens the 2nd question. «p»'s adjustment isn't yours to set."
+      },
+      "action": {
+        "declencheur": "the time slot you pick within 2 days, yesterday's announcement in hand.",
+        "action": "hold your 1st debrief on the chosen incident, the 3 questions in order, rephrasing at the ready. If «p» says no, do it solo in writing: your movie, theirs imagined honestly, your adjustment.",
+        "variante": "end the debrief by each naming 1 thing the other did well during the argument itself. There's always 1.",
+        "varianteBis": "the level 5 rephrasing is back, and its moment has come: before the debrief, rewrite «p»'s position on the incident, the one «p» would sign. It's your warm-up as a viewer.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the 2nd job: repair, or how to pay back without caving in."
+    },
+    {
+      "numero": 4,
+      "titre": "repair, paying back without caving in",
+      "rappels": [
+        {
+          "id": "GDC.6.S4.R1",
+          "type": "qcm",
+          "question": "The forbidden question of the debrief:",
+          "options": [
+            "what did you live through?",
+            "where did it hit a nerve?",
+            "who started it?",
+            "what do we adjust?"
+          ],
+          "bonneReponse": 2,
+          "feedback": "every start has a before: an argument has triggers, not a culprit, and a culprit gets revenge when a trigger gets fixed.",
+          "contexte": "Yesterday."
+        },
+        {
+          "id": "GDC.6.S4.R2",
+          "type": "qcm",
+          "question": "The shape of an adjustment that holds:",
+          "options": [
+            "\"I won't do it again\"",
+            "\"I'll try harder\"",
+            "\"here's what I'll do instead,\" concrete and checkable in 1 month",
+            "\"you, you should mostly...\""
+          ],
+          "bonneReponse": 2,
+          "feedback": "you don't delete a line, you replace it: the wish evaporates, the adjustment checks itself."
+        }
+      ],
+      "fiche": {
+        "titre": "repair, paying back without caving in",
+        "resume": "The debrief handled the incident. The **debt** remains. Every snag debits the bond's account, and it takes about 5 credits to offset 1. Paying back comes in 2 currencies: the **full apology**, which names the specific moment and acknowledges the impact, with no \"if\" or \"but\", and the **gesture** without words, set down and never invoiced. The idea that frees it all: repairing isn't **caving**. It concerns the how, never the what.",
+        "contenu": "Why does a full apology cost so much to say? Because it seems to concede everything, when it only concedes 1 moment. Separating it from the substance changes everything: \"on how we split the driving, I still think what I said. On the tone I took and the dig about your mother, I'm sorry, it was beneath us.\" Position intact, debt settled. It's the same precision move as owning your share, applied to the bond.\n\nOn the wordless gesture, 1 boundary and 1 key. The boundary: repair is one-off, it settles a snag. The gestures kept up over time, the ones that build the daily surplus in the account, are an art of their own and belong to the Love languages dimension. The key: a repair gesture is set down, not invoiced. The tea set down with a look is enough. The tea set down with \"you see all the effort I'm making\" has just been cashed in by the person who offered it.\n\nOne last rule: repair doesn't wait for the debrief, and doesn't replace it. You can set down a gesture the same night and debrief 2 days later. The 2 jobs run in parallel, each with its own books."
+      },
+      "exercices": [
+        {
+          "id": "GDC.6.S4.E1",
+          "type": "association",
+          "consigne": "Match each attempt to what it really is.",
+          "gauche": [
+            "\"I'm sorry if you took it badly\"",
+            "\"what I said about your sister, I take it back: it hurt you and I understand that\"",
+            "a coffee set down without a word, with a real look",
+            "\"fine, okay, you were right about everything, let's not talk about it anymore\""
+          ],
+          "droite": [
+            "a full apology: precise moment, impact acknowledged, no if or but",
+            "a surrender: the substance sold off to buy calm",
+            "a reloaded debt: the apology that blames how it was received",
+            "a gesture that credits: the currency without words"
+          ],
+          "paires": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "feedback": "repair concerns the how: neither the fake apology nor the surrender pays back anything."
+        },
+        {
+          "id": "GDC.6.S4.E2",
+          "type": "qcm",
+          "question": "Which repair is right?",
+          "options": [
+            "\"I'm sorry if my sentence came across badly, but the service was your job\"",
+            "\"let's forget it all, the service was kind of my fault too\"",
+            "\"my line about not being able to count on you for anything, I take it back: it hurt and it was unfair. On the service, I'd like us to find a real system.\"",
+            "a dignified silence until it blows over"
+          ],
+          "bonneReponse": 2,
+          "feedback": "the words are paid back in full, your position on the substance stays whole, and the topic heads toward a solution. Option a reloads the debt, b caves, d lets it run.",
+          "contexte": "The car's service was forgotten, you broke down at the worst moment, and in the argument you blurted out \"you really can't be counted on for anything.\" The substance still feels true to you: the service was their job."
+        },
+        {
+          "id": "GDC.6.S4.E3",
+          "type": "vrai_faux",
+          "affirmation": "Giving a full apology for your way of saying it obliges you to give up your position on the substance.",
+          "bonneReponse": false,
+          "feedback": "false. 2 files, 2 answers: the how gets paid back in full, the substance gets discussed as before, often better. Repairing isn't caving, it's separating."
+        },
+        {
+          "id": "GDC.6.S4.E4",
+          "type": "qcm",
+          "question": "In this level, the repair gesture is for:",
+          "options": [
+            "replacing everyday gestures",
+            "settling a specific snag, one-off: maintaining the surplus is Love languages territory",
+            "proving your good faith once and for all",
+            "avoiding having to apologize"
+          ],
+          "bonneReponse": 1,
+          "feedback": "repair is spare change, not a policy: the account's working capital gets built elsewhere, gesture after gesture.",
+          "contexte": "Bridge to the Love languages dimension. The bond's account lives on surplus day to day, and each of you has gestures that count double, the ones that really reach you."
+        },
+        {
+          "id": "GDC.6.S4.E5",
+          "type": "remise_en_ordre",
+          "consigne": "Put the full apology in order.",
+          "items": [
+            "let it land, without demanding an answer or an apology back",
+            "name the precise moment, not a fog of wrongs",
+            "acknowledge the impact on «p», without arguing it",
+            "check that no if or but slipped into the sentence"
+          ],
+          "ordreCorrect": [
+            1,
+            2,
+            3,
+            0
+          ],
+          "feedback": "the moment, the impact, the clean sentence, then the silence that lets the repair do its work: an apology that asks for a receipt has paid back nothing."
+        }
+      ],
+      "memo": {
+        "id": "GDC.6.F4",
+        "texte": "the bond's account needs surplus: around 5 gestures that credit for 1 snag that debits. Paying back has 2 currencies: the full apology (precise moment, impact acknowledged, no if or but, and you let it land) and the gesture set down without an invoice. Repairing isn't caving: the how gets paid back in full, the substance stays open to discussion. \"I'm sorry if\" reloads the debt."
+      },
+      "action": {
+        "declencheur": "today, when calm, whether or not there was a recent snag.",
+        "action": "if a debt is still open with «p», even an old and small one, make 1 repayment: a full apology if words went too far, an invoice-free gesture otherwise. If there's no debt at all, set down 1 gesture that credits, for the surplus.",
+        "variante": "tell each other which repair gesture works best on you. Currencies often differ from one person to another, so you might as well know the right one.",
+        "varianteBis": "rewrite an old \"if\" apology you once gave, in its full version: moment, impact, clean sentence. For next time, it will already exist.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the repair that doesn't wait for the end: lifelines, to toss and above all to see."
+    },
+    {
+      "numero": 5,
+      "titre": "lifelines, repair in real time",
+      "rappels": [
+        {
+          "id": "GDC.6.S5.R1",
+          "type": "qcm",
+          "question": "What sets a full apology apart from \"I'm sorry if you took it badly\":",
+          "options": [
+            "the length",
+            "the moment named and the impact acknowledged, with no if or but: the other version blames how it was received and reloads the debt",
+            "the tone only",
+            "nothing, it's the same, just more polite"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the full apology pays back the how and leaves the substance intact. The \"if\" apology turns the hurt into the other person's misunderstanding.",
+          "contexte": "Yesterday."
+        },
+        {
+          "id": "GDC.6.S5.R2",
+          "type": "qcm",
+          "question": "The argument from the day before yesterday about the guests' laundry deserves a debrief. The right announcement:",
+          "options": [
+            "\"we need to talk again about your attitude\"",
+            "\"I was thinking about Tuesday night: I'd like us to understand what happened, each with our own version, tomorrow after dinner?\"",
+            "wait for the next argument to deal with everything at once",
+            "\"let's forget Tuesday, it's better\""
+          ],
+          "bonneReponse": 1,
+          "feedback": "topic, time, 2-movies contract: the useful window is still open, and the announcement promises a debrief, not a trial.",
+          "contexte": "Back to the reopening (session 2)."
+        }
+      ],
+      "fiche": {
+        "titre": "lifelines, repair in real time",
+        "resume": "The last piece, and it plays out during the argument itself. In the middle of the escalation, one of you may toss a **lifeline**: a phrase or gesture offering 1 second of truce, \"wait, shall we start over?\", half a smile. What's missing is almost never the lifelines tossed, it's the eye to **see** them. **Grabbing** matters more than tossing: answer the lifeline, not the issue, and accept the truce even if the topic isn't finished.",
+        "contenu": "Why are lifelines so easy to miss? Because they arrive in disguise, at the worst moment, carried by the very person your body is arming against. Grabbing one sometimes takes 1 second of assumed bad faith: you may feel awkward smiling in the middle of your own anger. That sideways step is exactly what breaks the escalation. Grabbing a lifeline isn't conceding, it's accepting the truce: the disagreement stays whole, the temperature just changed.\n\nOn the tossing side, 3 rules. Small: 1 phrase, 1 gesture, never a speech. Early: a lifeline tossed on the 3rd rung has every chance, tossed at the top it drowns in flooding. No dig: humor that scratches isn't a lifeline, it's level 2's sarcasm dressed up as a truce, and it climbs the ladder instead of coming down. If you doubt what's coming from across the table, the hypothesis-not-verdict rule decides: treat it as a lifeline. The cost of a false lifeline grabbed is tiny next to the cost of a real one missed.\n\nWhat's left is the assembly, and your aftermath protocol is complete: during the argument, lifelines and your map of the four. At the end, the level 5 landing. In the hours after, the repair. In the days after, the debrief. 4 floors, 1 idea: an argument is a moment, a couple is a sequence, and it's the sequence you take care of.\n\nPromise for level 7: in level 7, you'll meet the disagreements that don't get resolved: perpetual problems, the ones that keep coming back because they come from who you are, and the art of turning them into a lifelong dialogue instead of an endless war."
+      },
+      "exercices": [
+        {
+          "id": "GDC.6.S5.E1",
+          "type": "qcm",
+          "question": "What is it, and what do you do?",
+          "options": [
+            "a diversion: \"don't change the subject\"",
+            "a lifeline: you grab it, \"okay, we're being ridiculous, shall we start over?\", and the sorting can wait 2 minutes",
+            "mockery: you go up a notch",
+            "a lifeline, but you'll save it for the debrief"
+          ],
+          "bonneReponse": 1,
+          "feedback": "answer the lifeline, not the issue, and accept the 1-second truce: the sorting will finish better afterward. A lifeline gets grabbed live or it's lost.",
+          "contexte": "Sorting the year's photos: it's turning sour over who keeps what, the tone is rising, and «p» drops, with a half smile: \"we're literally fighting in front of our own vacation photos.\""
+        },
+        {
+          "id": "GDC.6.S5.E2",
+          "type": "qcm_multi",
+          "question": "Among these 6 moves in the middle of an escalation, which ones are lifelines? Several answers expected.",
+          "options": [
+            "\"wait, shall we start over?\", said in a lower voice",
+            "\"that's subtle, very subtle, keep going\"",
+            "a hand placed on the arm, without a word",
+            "\"anyway, with you it always ends the same way\"",
+            "\"I'm talking nonsense right now, sorry, let me start over\"",
+            "an arms-crossed silence until it passes"
+          ],
+          "bonnesReponses": [
+            0,
+            2,
+            4
+          ],
+          "feedback": "b is sarcasm dressed up as a truce, d is a generalization that climbs the ladder, f is a wall. A lifeline offers 1 second of truce without a dig."
+        },
+        {
+          "id": "GDC.6.S5.E3",
+          "type": "association",
+          "consigne": "«p» offers \"okay, cuddle break and then we get back to it?\" in the middle of an escalation. Match each reaction to its effect.",
+          "gauche": [
+            "\"we're not in a cartoon, answer my question\"",
+            "you take the truce, 10 seconds, then \"okay, shall we pick that planning thing back up?\"",
+            "you laugh weakly and go straight back to the issue",
+            "you take the truce and bury the topic right after"
+          ],
+          "droite": [
+            "the lifeline grabbed, the topic preserved: truce, then re-entry from below",
+            "the lifeline missed head-on: the person who took the risk will remember it",
+            "the lifeline half seen: the temperature doesn't change",
+            "the lifeline diverted: the truce becomes a burial, and the topic will come back loaded"
+          ],
+          "paires": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "feedback": "grabbing means truce, then back to the topic: a lifeline suspends the argument, it doesn't delete it."
+        },
+        {
+          "id": "GDC.6.S5.E4",
+          "type": "qcm",
+          "question": "Why does grabbing a lifeline count more than tossing one?",
+          "options": [
+            "because tossing is easy",
+            "because a missed lifeline costs double: the escalation continues and the person who risked the gesture will remember it",
+            "because you should never toss one yourself",
+            "it doesn't count more, they're equivalent"
+          ],
+          "bonneReponse": 1,
+          "feedback": "lifelines exist in almost every couple, and it's the eye that's missing. And when in doubt, hypothesis not verdict: treat it as a lifeline."
+        },
+        {
+          "id": "GDC.6.S5.E5",
+          "type": "auto_positionnement",
+          "kicker": "Verdict of the running thread",
+          "rappelStockage": {
+            "exerciceId": "GDC.6.S1.E5",
+            "etiquette": "What you miss in the aftermath (day 1)",
+            "repli": "Think back to what you missed most in the aftermath on day 1: understanding, repairing, or both."
+          },
+          "question": "Running thread of the level, verdict. The aftermath move you choose to install first: the scheduled debrief (3 questions), the full apology (when words go too far), the lifeline (to toss and to grab), or the invoice-free gesture (for the debt and the surplus)? (Then, facing the next real snag, do you feel clear, clear on the tools but waiting to see in real conditions, or still reading?)",
+          "options": [
+            "The scheduled debrief, 3 questions",
+            "The full apology, when words go too far",
+            "The lifeline, to toss and to grab",
+            "The invoice-free gesture, for the debt and the surplus"
+          ],
+          "feedbackCommun": "all 3 outcomes are equally good: a protocol gets installed snag by snag. Whether you feel clear (the aftermath protocol is ready), clear on the tools but waiting to see in real conditions, or still reading (and that's already a start), your answers are saved for the start of level 7.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "GDC.6.F5",
+        "texte": "the lifeline offers 1 second of truce in the middle of an escalation: small, early, no dig. Grabbing matters more than tossing: answer the lifeline, not the issue, take the truce, then return to the topic from below. A missed lifeline costs double. When in doubt, treat it as a lifeline. Complete aftermath protocol: lifelines, landing, repair, debrief."
+      },
+      "action": {
+        "declencheur": "tonight to prepare, then the next real snag, whatever it is.",
+        "action": "choose your personal lifeline, the phrase or gesture that sounds like you, and write it on the back of your map of the four. At the next snag, apply the aftermath protocol: a lifeline if the chance comes, a repair within hours, a debrief within days. Place your bet, checked at the start of level 7: the debrief will happen, set and kept; or a repair will come out, a full apology, a gesture or a lifeline grabbed, without a debrief yet; or no occasion this time. All 3 outcomes feed what comes next, and none is a failure.",
+        "variante": "show each other your favorite lifelines, when calm: a lifeline you know gets grabbed 2 times faster.",
+        "varianteBis": "think back to 1 lifeline you missed once, and replay the scene with the lifeline grabbed. It's strength training for your eye.",
+        "varianteBisLabel": "Solo variation",
+        "saisie": {
+          "id": "GDC.6.S5.PRED",
+          "etiquette": "Your bet for level 7",
+          "placeholder": "The debrief will happen, set and kept / a repair will come out (full apology, gesture or lifeline grabbed), without a debrief yet / no occasion this time"
+        }
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "GDC.6.Q1",
+        "type": "qcm",
+        "question": "Once the argument is closed by a good decision:",
+        "options": [
+          "everything is settled",
+          "2 jobs remain: the incident to understand and the bond's debt to pay back",
+          "you still need to establish who was right",
+          "you should avoid the topic for a few days"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "GDC.6.Q2",
+        "type": "vrai_faux",
+        "affirmation": "If your 2 memories of the argument differ, one of you must be wrong.",
+        "bonneReponse": false
+      },
+      {
+        "id": "GDC.6.Q3",
+        "type": "qcm",
+        "question": "The useful window for holding a debrief:",
+        "options": [
+          "right away, in the heat of it",
+          "between the next day and a few days later, at an announced appointment",
+          "at least 1 month later, with some distance",
+          "never, time fixes everything"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "GDC.6.Q4",
+        "type": "qcm",
+        "question": "\"who started it\" is the forbidden question of the debrief because:",
+        "options": [
+          "it's too difficult",
+          "every start has a before, and an argument has triggers, not a culprit",
+          "the answer always hurts",
+          "it isn't forbidden between adults"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "GDC.6.Q5",
+        "type": "qcm",
+        "question": "The adjustment that holds, at the end of a debrief:",
+        "options": [
+          "\"I won't do it again\"",
+          "\"we'll both be careful\"",
+          "\"next time I feel the trial coming up, I'll ask for the pause instead of continuing\"",
+          "\"you need to learn to listen\""
+        ],
+        "bonneReponse": 2
+      },
+      {
+        "id": "GDC.6.Q6",
+        "type": "vrai_faux",
+        "affirmation": "Giving a full apology for the how obliges you to give in on the substance of the disagreement.",
+        "bonneReponse": false
+      },
+      {
+        "id": "GDC.6.Q7",
+        "type": "qcm",
+        "question": "What makes a full apology:",
+        "options": [
+          "\"I'm sorry if you took it badly\"",
+          "the precise moment named, the impact acknowledged, no if or but, and you let it land",
+          "general apologies for everything, just to be sure",
+          "a gift instead of words"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "GDC.6.Q8",
+        "type": "qcm",
+        "question": "In the middle of an escalation, «p» tries a clumsy self-mockery, half funny and half failed. The best reflex:",
+        "options": [
+          "\"don't change the subject\"",
+          "treat it as a lifeline: take the 1-second truce, then come back to the topic from below",
+          "ignore it and keep rolling out your argument",
+          "answer with a funnier dig"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "GDC.6.Q9",
+        "type": "qcm",
+        "question": "The 3rd solution, in a disagreement handled well, is:",
+        "options": [
+          "«p»'s solution, accepted just to finish",
+          "your solution, better sold",
+          "the one that didn't exist before the discussion, built from the sound pieces of both positions",
+          "drawing lots"
+        ],
+        "bonneReponse": 2
+      },
+      {
+        "id": "GDC.6.Q10",
+        "type": "qcm",
+        "question": "\"go calm down,\" thrown at «p» in the middle of an escalation, is:",
+        "options": [
+          "a real time-out, a bit direct",
+          "the banishment time-out: a time-out is something you prescribe to yourself, never to the other person",
+          "a lifeline",
+          "a landing"
+        ],
+        "bonneReponse": 1
+      }
+    ],
+    "messageValidation": "level 6 passed. Your arguments now have an aftermath: the 3-question debrief that swaps the 2 movies and produces 1 checkable adjustment, the full apology that pays back the how without selling off the substance, the gesture set down without an invoice, and the eye for lifelines for the repair that doesn't wait for the end. You're equipped for the complete sequence of an argument, from the first word to the next day. In level 7, you'll meet the disagreements that don't get resolved: perpetual problems, the ones that keep coming back because they come from who you are, and the art of turning them into a lifelong dialogue instead of an endless war.",
+    "messageEchec": "not yet, and that's useful information rather than a problem: the aftermath is new territory, and 2 jobs plus lifelines take a few passes to settle. Reread the lesson cards for sessions 2, 3 and 4, let it rest for a day, then retake the quiz. You'll soon be ready to pass, and your aftermath protocol will be waiting in the same place."
+  },
+  "sources": [
+    "Gottman, J., Silver, N. et Schwartz Gottman, J. : le traitement d'un incident a froid avec la validite des 2 realites subjectives, les tentatives de reparation comme marqueur central des couples qui durent, et le compte affectif du couple, d'ou provient l'ordre de grandeur d'environ 5 interactions positives pour 1 negative observe chez les couples stables (unique donnee chiffree de la dimension).",
+    "Psychologie sociale des excuses efficaces : la grammaire de l'excuse pleine (moment precis, reconnaissance de l'impact, absence de si et de mais), vulgarisee prudemment.",
+    "Gollwitzer, P. : les intentions d'implementation, arriere-plan du format des actions du jour."
+  ],
+  "special": null
+}

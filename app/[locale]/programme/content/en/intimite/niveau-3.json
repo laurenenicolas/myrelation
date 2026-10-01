@@ -1,0 +1,757 @@
+{
+  "id": "INT.3",
+  "dimension": "intimite_desir",
+  "niveau": 3,
+  "titre": "the love and desire paradox",
+  "phase": "comprendre",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "the 2 appetites",
+      "rappels": [
+        {
+          "id": "INT.3.S1.R1",
+          "type": "qcm",
+          "question": "The 2 paths of desire (level 2): does one outrank the other?",
+          "options": [
+            "Spontaneous outranks responsive, which is just a way of catching up",
+            "Spontaneous (the spark) and responsive (the appetite that comes with eating): neither outranks the other, they're 2 doors into the same moments",
+            "Responsive outranks spontaneous, it's more mature",
+            "It depends on the day"
+          ],
+          "bonneReponse": 1,
+          "feedback": "2 doors, one destination: that's the foundation this level builds on."
+        },
+        {
+          "id": "INT.3.S1.R2",
+          "type": "qcm",
+          "question": "The absolute rule of the circle (level 2):",
+          "options": [
+            "Always see it through once you've started",
+            "The exit stays open at every step: no beginning commits you to what comes next",
+            "Warn «p» ahead of time",
+            "Never enter without desire"
+          ],
+          "bonneReponse": 1,
+          "feedback": "no beginning commits you to what comes next: that's what makes the circle safe."
+        },
+        {
+          "id": "INT.3.S1.R3",
+          "type": "qcm",
+          "question": "Feeling no desire one evening (level 2) is:",
+          "options": [
+            "A verdict on the couple",
+            "Information about tonight, never a verdict on the couple",
+            "A problem to fix urgently",
+            "Proof of incompatibility"
+          ],
+          "bonneReponse": 1,
+          "feedback": "this level will show you where some of those evenings come from, and why it's nobody's fault."
+        },
+        {
+          "id": "INT.3.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Checking your prediction",
+          "rappelStockage": {
+            "exerciceId": "INT.2.S5.PRED",
+            "etiquette": "Your prediction from level 2",
+            "repli": "Think back to the moment of availability you chose at the end of level 2, and what your desire did with it."
+          },
+          "question": "In level 2, you chose an entry point into the circle and predicted what your desire would do. What did your system actually do?",
+          "options": [
+            "Desire started up along the way",
+            "It stayed at rest",
+            "The moment was good without any desire at all"
+          ],
+          "feedbacksParOption": [
+            "your circle works, and you just watched it happen live: that's the best possible proof of level 2.",
+            "you observed your season accurately, without a verdict: that's exactly the skill you were building.",
+            "this is the quietest success of the 3: proof that your exit works and that availability isn't a trap."
+          ],
+          "stocke": true
+        }
+      ],
+      "fiche": {
+        "titre": "love wants to nestle, desire wants to stretch",
+        "resume": "Your couple holds **2 appetites** that don't eat the same thing. **Love** feeds on closeness: the familiar, safety, refuge. **Desire** feeds on gap: the pull toward the unknown, discovery. Hence the **paradox**: the more love succeeds, the more it risks lulling desire to sleep, with no one doing anything wrong. Good news: the 2 appetites can feed each other, and this level shows you how.",
+        "contenu": "Promise kept: level 3 takes you to the heart of the most puzzling paradox of life as 2: why love that grows can put desire to sleep, why it's nobody's fault, and what couples who last do with this tension instead of just suffering it. Here we go.\n\nYour couple holds **2 appetites**, and they don't eat the same thing. **Love** feeds on closeness: the familiar, safety, predictability, refuge. It wants to nestle. **Desire** feeds on gap: the pull toward the other, the unknown, movement, discovery. It wants to stretch. That's the **paradox**: the more a couple succeeds at love (gentle fusion, comfort, transparency), the more it risks putting its desire to sleep, **without either of you doing anything wrong**. Desire drifting off in a happy couple is neither a glitch nor a sign that love is fading: it's almost a logical consequence of love's success.\n\nThe bad news stops there. The good news: the 2 appetites **can feed each other**, not fight each other, and this level shows you how. First step, the most freeing one: put the paradox on the table, look it in the eye, and stop looking for a culprit who doesn't exist.\n\nThis paradox has long been one of the worst-kept secrets of therapists' offices: couples who love each other deeply, who get along well, and who worry about a flat desire, convinced that so much calm must hide a failing love. Research and clinical practice say the same thing: attachment and desire are 2 distinct systems, with different fuels, and the tension between them is part of how a couple is built, not an accident. The practical consequence is huge: a couple that understands the paradox stops blaming each other (or themselves) and starts adjusting a balance. A couple that ignores it turns a normal phenomenon into a trial. The rest of the level is about moving from trial to adjustment."
+      },
+      "exercices": [
+        {
+          "id": "INT.3.S1.E1",
+          "type": "tri",
+          "consigne": "Sort each item by the appetite it feeds first: love or desire?",
+          "categories": ["Love", "Desire"],
+          "items": [
+            { "texte": "Knowing «p»'s Sunday habits by heart.", "categorie": 0 },
+            { "texte": "Discovering a side of «p» you didn't know.", "categorie": 1 },
+            { "texte": "The refuge of arms that ask for nothing.", "categorie": 0 },
+            { "texte": "The pull toward something not yet yours.", "categorie": 1 }
+          ],
+          "feedback": "nothing that feeds love is bad, nothing that feeds desire is threatening: they're 2 legitimate appetites of the same couple. The problem never comes from one of them. It comes from a table where only one gets served."
+        },
+        {
+          "id": "INT.3.S1.E2",
+          "type": "qcm",
+          "question": "Desire drifting off in a happy, loving couple is:",
+          "options": [
+            "A sign that love is starting to fade",
+            "A common and logical consequence of love's success, and it can be worked on",
+            "Proof you should have chosen someone else",
+            "A permanent fate of settled couples"
+          ],
+          "bonneReponse": 1,
+          "feedback": "this idea stings and frees at the same time. The first answer flips reality: low desire very often goes with love in great shape, precisely because that love fills the couple with closeness. The last one confuses structural with permanent: the tension is lasting, but so is the adjustment, and it works. You can cross \"we don't love each other enough\" off the list of explanations."
+        },
+        {
+          "id": "INT.3.S1.E3",
+          "type": "vrai_faux",
+          "affirmation": "In a couple, the more love there is, the more desire there automatically is.",
+          "bonneReponse": false,
+          "feedback": "if that were true, the most fused couples would be the most passionate, and we very often see the opposite. Love and desire are 2 systems: the first likes the familiar, the second needs a gap. Mixing them up creates unfair trials. Telling them apart opens up work that can actually be done."
+        },
+        {
+          "id": "INT.3.S1.E4",
+          "type": "qcm",
+          "contexte": "Dinner at friends' place. One of them teases you: \"you 2 are so fused, you do everything together, you're the perfect couple.\" On the ride home, you think about your desire, which has been on pilot light for a few months.",
+          "question": "What reading does this level offer you?",
+          "options": [
+            "The friend is right: all is well, nothing to look at",
+            "Fusion is the problem: you urgently need to do everything separately",
+            "The compliment describes a love that's going well, the pilot light describes a desire short of air: 2 true pieces of information at once, no contradiction",
+            "The pilot light proves that fusion is a lie"
+          ],
+          "bonneReponse": 2,
+          "feedback": "holding 2 truths at once is exactly the skill of this level. The first answer denies real information, the second removes the closeness that love needs, the last falls back into the trial. The third doesn't dramatize anything and opens the only useful project: not less love, more air."
+        },
+        {
+          "id": "INT.3.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Your balance, by instinct: right now, your couple lives mostly how?",
+          "options": [
+            "Lots of closeness and little air",
+            "A balance of both",
+            "Lots of air and little closeness",
+            "I can't say yet"
+          ],
+          "feedbackCommun": "no answer is a mistake, not even the last one: this level is exactly about sharpening your eye. Your answer is saved: you'll find it again in session 5 to give your verdict, with 5 sessions of tools behind you.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "INT.3.F1",
+        "texte": "2 appetites under one roof: love wants to nestle, desire wants to stretch. Their tension is part of how a couple is built, it has no culprit, and it can be adjusted."
+      },
+      "action": {
+        "declencheur": "tonight, during your usual routine (dinner, the couch, bedtime).",
+        "action": "name in your head what this moment feeds: closeness, air, or both. Just name it, change nothing.",
+        "variante": "tell «p» about the paradox of the 2 appetites in 2 sentences, like a discovery, and ask what it brings up for them.",
+        "varianteBis": "go back over your last week and count, in your head, the moments that fed closeness and the ones that fed air.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, you'll discover the exact mechanism that puts desire to sleep in happy couples. And no, it's not routine."
+    },
+    {
+      "numero": 2,
+      "titre": "the vanished gap",
+      "rappels": [
+        {
+          "id": "INT.3.S2.R1",
+          "type": "qcm",
+          "question": "The 2 appetites of a couple: what does each one feed on?",
+          "options": [
+            "Love on novelty, desire on safety",
+            "Love feeds on closeness (the familiar, safety), desire feeds on gap (the pull toward the other, the unknown)",
+            "Both feed on the same thing",
+            "Love on time, desire on money"
+          ],
+          "bonneReponse": 1,
+          "feedback": "2 legitimate appetites, one table. Today, the exact mechanism that starves the second."
+        },
+        {
+          "id": "INT.3.S2.R2",
+          "type": "qcm",
+          "question": "Does the love and desire paradox have a culprit?",
+          "options": [
+            "Yes, whoever desires less",
+            "No: it's a structural tension, almost a logical consequence of love's success",
+            "Yes, whoever loves more",
+            "Yes, routine"
+          ],
+          "bonneReponse": 1,
+          "feedback": "we're not looking for someone to blame, we're adjusting a balance. Keep that reflex, it runs through the whole level."
+        }
+      ],
+      "fiche": {
+        "titre": "nobody desires their own arm",
+        "resume": "Desire is a **movement toward** something not yet fully yours. To stretch, it needs a **gap**. But a successful life as 2 **erases the gap**: the \"we\" that swallows the \"I\"s, total transparency, predictability. In the end, «p» feels like an extension of you, and nobody desires their own arm. What puts desire to sleep isn't routine: it's **no longer being 2**.",
+        "contenu": "Desire is a **movement toward**: it stretches toward what isn't entirely yours yet, known yet, possessed yet. To stretch, it needs a **gap** to cross. That's the exact mechanism of the paradox: a successful life as 2 **erases the gap**, piece by piece. The **\"we\" that swallows the \"I\"s** (\"we don't like that\", \"we go to bed early\"). **Total transparency** (no shadow left, no surprise left). The **predictability** of every reaction (\"I know exactly what you're going to say\"). In the end, «p» feels like an extension of you, and **nobody desires their own arm**.\n\nHence today's stinging idea: **routine in your activities isn't the killer**. You can go to the same restaurant every month and still desire each other, as long as each of you stays someone. You can pile up surprises and still burn out, if no one is distinct anymore. What puts desire to sleep isn't doing the same things again: it's **no longer being 2**.\n\nThis distinction changes the target of every effort. Faced with a desire on pilot light, the usual reflex is to attack routine: a new restaurant, a getaway, some spice. Those gestures have their value (level 7 will do them justice), but they often fail, for one precise reason: you can live a spectacular adventure while staying an indistinct \"we\", and nothing happens. On the other hand, the smallest ordinary moment when the other becomes a whole, separate person again (an opinion that surprises you, an unknown side, a talent you catch sight of) lights something up. Research on desire over time points the same way: what predicts desire isn't the amount of outside novelty, it's seeing the other as a distinct person you haven't finished discovering. Level 1 told you that your map of «p» goes out of date. Now you know that denying this expiry (\"I know you by heart\") costs desire too."
+      },
+      "exercices": [
+        {
+          "id": "INT.3.S2.E1",
+          "type": "qcm",
+          "contexte": "At the table, someone tells a story about «p» from before you met, one you'd never heard. For a few seconds, you look at «p» as someone you don't fully know, and something stirs in you.",
+          "question": "What just happened?",
+          "options": [
+            "Proof that «p» is hiding things from you",
+            "A gap just reappeared: «p» stopped being an extension of you for a second, and your desire had room to stretch",
+            "Simple curiosity, nothing to do with desire",
+            "A warning sign about your communication"
+          ],
+          "bonneReponse": 1,
+          "feedback": "you just saw the mechanism live. Nothing was hidden (a story from before you isn't a secret), nothing is broken: a piece of the unknown reappeared, and the movement toward started up on its own. Remember the sensation: it's the one session 3 will teach you to find again."
+        },
+        {
+          "id": "INT.3.S2.E2",
+          "type": "vrai_faux",
+          "affirmation": "It's the routine of activities (same restaurants, same evenings, same weekends) that puts desire to sleep.",
+          "bonneReponse": false,
+          "feedback": "routine is the perfect suspect, and it's innocent. The real mechanism is the disappearance of the gap between 2 distinct people. Identical activities with 2 living \"I\"s keep desire moving. Brand-new activities with an indistinct \"we\" light nothing up. This change of target saves you from spending your effort in the wrong place."
+        },
+        {
+          "id": "INT.3.S2.E3",
+          "type": "association",
+          "consigne": "Match each gap-eraser with its everyday example.",
+          "gauche": [
+            "The \"we\" that swallows the \"I\"s",
+            "Total transparency",
+            "Decreed predictability",
+            "The role that replaces the person"
+          ],
+          "droite": [
+            "\"I know exactly what you're going to answer.\"",
+            "\"We don't like parties that run late.\"",
+            "Seeing across from you only the logistics half of the household.",
+            "Keeping no garden of your own anymore: telling everything, showing everything, sharing everything."
+          ],
+          "paires": [[0, 1], [1, 3], [2, 0], [3, 2]],
+          "feedback": "the 4 erasers share a troubling trait: at the start, they're all gestures of love or comfort. That's what makes the paradox so quiet and so innocent at once: nobody is sabotaging anything, the gap fades from too much success. The rest of the level teaches you to recreate it without breaking anything."
+        },
+        {
+          "id": "INT.3.S2.E4",
+          "type": "remise_en_ordre",
+          "consigne": "Put in order the gentle slope that puts a happy couple's desire to sleep.",
+          "items": [
+            "«p» becomes predictable to you: no area left to discover.",
+            "Life as 2 fuses tastes, opinions, habits: the \"we\" moves in.",
+            "Desire, with no gap to cross, goes on pilot light.",
+            "The pull toward has no \"toward\" left: everything is already there, already yours."
+          ],
+          "ordreCorrect": [1, 0, 3, 2],
+          "feedback": "notice that no step is a fault: it's a slope, not a fall. And a slope is climbed back the way it was descended: by giving the couple areas where each person becomes someone again. That's exactly tomorrow's program."
+        },
+        {
+          "id": "INT.3.S2.E5",
+          "type": "qcm",
+          "question": "Why does \"I know you by heart\" cost desire?",
+          "options": [
+            "Because it's always false",
+            "Because knowing by heart declares the gap closed: nothing left to discover, so no more movement toward",
+            "Because it hurts «p»'s feelings",
+            "It costs nothing: knowing each other well feeds desire"
+          ],
+          "bonneReponse": 1,
+          "feedback": "level 1 showed you that knowing by heart switches off curiosity and makes the map go out of date. You're discovering its second price: it closes the gap desire needs to stretch. One sentence, 2 bills. The good news: its antidote always fits in 2 words, \"right now\", and it reopens both doors at once."
+        }
+      ],
+      "memo": {
+        "id": "INT.3.F2",
+        "texte": "Desire needs a gap to cross, and a successful life as 2 erases the gap: the we that swallows the I, total transparency, knowing by heart. The killer isn't routine, it's no longer being 2."
+      },
+      "action": {
+        "declencheur": "the next time you say or hear a \"we\" that generalizes (\"we don't like...\", \"we never...\").",
+        "action": "check silently: is it a real we, or a disguised I (yours, or «p»'s)? If it's an I, note whose.",
+        "variante": "at dinner, look together for a \"we\" you often say that is really only one person's I. You're allowed to laugh about it.",
+        "varianteBis": "list 3 \"we\"s of your couple and test each one: real we, or disguised I?",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, you'll find out why the moment you desire «p» most often comes when «p» isn't paying attention to you."
+    },
+    {
+      "numero": 3,
+      "titre": "the middle distance",
+      "rappels": [
+        {
+          "id": "INT.3.S3.R1",
+          "type": "qcm",
+          "question": "Desire is a movement. Toward what, and what does it need?",
+          "options": [
+            "Toward comfort, and it needs safety",
+            "Toward what isn't entirely yours yet, and it needs a gap to cross",
+            "Toward the past, and it needs memories",
+            "Toward the other, and it needs time"
+          ],
+          "bonneReponse": 1,
+          "feedback": "no gap, no pull: that's the heart of the mechanism, and the key to the middle distance you're discovering today."
+        },
+        {
+          "id": "INT.3.S3.R2",
+          "type": "qcm",
+          "question": "Too much uncompensated closeness acts on what: love, desire, or both?",
+          "options": [
+            "On love, which it cools",
+            "On desire, which it puts to sleep, without touching love",
+            "On both in the same way",
+            "On neither"
+          ],
+          "bonneReponse": 1,
+          "feedback": "that's why very loving couples worry wrongly about a feelings breakdown: it's desire short of air, not love fading."
+        }
+      ],
+      "fiche": {
+        "titre": "when «p» becomes someone again",
+        "resume": "You watch «p» **in their element** (a story that has the whole table laughing, a case argued on the phone) and a **pull** runs through you. This moment is called the **middle distance**: not too close (the domestic role), not too far (absence), the spot where you see a whole person, separate from you. Often, you desire «p» most when «p» isn't paying attention to you. These moments can be noticed, and multiplied.",
+        "contenu": "Everyone has lived this moment without knowing its name: you watch «p» **in their element** (telling a story that has the whole table laughing, arguing a case on the phone, fixing something with sure hands), and a **pull** runs through you: tenderness, pride, desire, or all 3 mixed. This moment has a name: the **middle distance**. Not too close (the elbow-to-elbow of daily life, where only a role is left of «p»: the logistics half, the parent, the roommate), not too far (absence). The middle distance is the spot where you see **a whole, autonomous person, separate from you**. The gap reappears, and with it the movement toward.\n\nHence today's stinging idea: **the moment you desire «p» most often comes when «p» isn't paying attention to you**. These moments can't be ordered up, but they can be **noticed** (most of them slip by) and they **multiply** once you back each other's pulls, which session 4 will teach you to do cleanly.\n\nThe middle distance explains something many people live with guilt: feeling a pull toward «p» precisely when «p»'s attention is elsewhere, and so little in the face-to-face of daily life. Nothing twisted about it. At middle distance, you take the stranger's point of view, the one who sees «p» as a person in the world and not as a function in your household. That's also why reunions after a few days each on your own often have a special electricity: the gap dug itself out again.\n\nWatch out for the false twin of the middle distance: indifference. Watching «p» in their element is an act of strong attention. Looking away from «p»'s life is exactly the opposite. The middle distance brings you closer through the gaze, never through withdrawal."
+      },
+      "exercices": [
+        {
+          "id": "INT.3.S3.E1",
+          "type": "qcm",
+          "question": "The middle distance is the spot where:",
+          "options": [
+            "You move far enough away that the other starts to worry",
+            "You see the other as a whole, autonomous person, neither a domestic role nor an absence",
+            "You pass each other without talking for a few days",
+            "You secretly watch the other to check something"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the middle distance is a position of the gaze, not a tactic of pulling away. The first answer breeds anxiety (session 4 comes back to this), the third describes drifting, the last one surveillance. None of them recreates the useful gap. Seeing «p» whole in the world does."
+        },
+        {
+          "id": "INT.3.S3.E2",
+          "type": "association",
+          "consigne": "Match each scene with what it shows you of «p».",
+          "gauche": [
+            "At a party, «p» tells a story to a group, and everyone laughs.",
+            "From the other end of the apartment, you hear «p» arguing a case on the phone, in a voice you only half know.",
+            "On a Sunday, «p» repots the balcony plants, hands in the soil, not knowing you're watching.",
+            "On the phone with their sister, «p» has that particular laugh you never hear otherwise."
+          ],
+          "droite": [
+            "A skill and a confidence that exist without you",
+            "A social charm that works on people other than you",
+            "A closeness and a history that came before the couple",
+            "A peaceful focus, an inner world that is enough for itself"
+          ],
+          "paires": [[0, 1], [1, 0], [2, 3], [3, 2]],
+          "feedback": "4 ordinary scenes, 4 windows onto the same truth: «p» exists whole outside your gaze, and that's precisely what rekindles the pull. Most of these windows open every week. From today on, you'll see them."
+        },
+        {
+          "id": "INT.3.S3.E3",
+          "type": "qcm",
+          "contexte": "You arrive early to pick up «p» at the end of their dance class. Through the window, you watch for 2 minutes: the focus, the repeats, the ease that comes. A pull runs through you.",
+          "question": "On the way home, what do you do with this moment?",
+          "options": [
+            "Nothing: it was just an impression, it'll pass",
+            "You file it away as a data point from the level: the middle distance just worked, and you can tell «p» if you feel like it",
+            "You feel guilty: desiring while watching from afar isn't normal",
+            "You decide to arrive late next time, so you don't feel that anymore"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the third answer is the most common misreading: a pull at middle distance is how desire normally works, not a quirk. And sharing it (\"I watched you for 2 minutes through the window, I loved what I saw\") is a rare gift: it tells «p» that their separate world feeds yours. A free lever, available every week."
+        },
+        {
+          "id": "INT.3.S3.E4",
+          "type": "tri",
+          "consigne": "Sort these 6 gestures: middle distance (the gaze that recreates the gap), or its false twin (the withdrawal that hurts)?",
+          "categories": ["Middle distance", "False twin (withdrawal)"],
+          "items": [
+            { "texte": "Watching «p» liven up the conversation at dinner, and enjoying it without jumping in.", "categorie": 0 },
+            { "texte": "Answering vaguely when «p» talks about their day, eyes on your screen.", "categorie": 1 },
+            { "texte": "Going to see «p» play their game, or listening to them rehearse, as a simple spectator.", "categorie": 0 },
+            { "texte": "Sulking at the other end of the couch, waiting for «p» to notice.", "categorie": 1 },
+            { "texte": "Letting «p» finish their chapter without interrupting, and watching their face as they read.", "categorie": 0 },
+            { "texte": "Leaving «p»'s questions unanswered to keep some mystery.", "categorie": 1 }
+          ],
+          "feedback": "the dividing line is clear: the middle distance is strong attention from a distance, the false twin is withdrawal in disguise. Withdrawal gestures dig a gap of loneliness, not a gap of desire: they hurt and they light nothing up. Session 4 sets this boundary for good."
+        },
+        {
+          "id": "INT.3.S3.E5",
+          "type": "auto_positionnement",
+          "question": "Think back over the last few weeks: in what context did you see «p» become someone again before your eyes? Pick the most recent or the most vivid.",
+          "options": [
+            "In company: telling stories, making people laugh, debating",
+            "At work or in a skill: a voice, a sure gesture",
+            "In a solitary activity: creating, fixing, reading, gardening",
+            "In a relationship with others: their family, their friends"
+          ],
+          "feedbackCommun": "your answer is your personal window onto the middle distance: it's where your gaze already knows how to find it. It's saved: your last action of the level will build on it, and level 7 will know how to use it again.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "INT.3.F3",
+        "texte": "The middle distance: neither the elbow-to-elbow of the role, nor absence, but the spot where «p» becomes a whole person again before your eyes. It can be noticed, savored, and told."
+      },
+      "action": {
+        "declencheur": "the next chance to see «p» in their element (in company, in a skill, in an activity that absorbs them, with their people).",
+        "action": "watch for 2 minutes without stepping in, as if you were discovering this person at a party. Note what stirs in you, even if it's faint.",
+        "variante": "if the pull is there, say so afterward, simply: \"I watched you do that, I loved what I saw.\"",
+        "varianteBis": "think back to the last time «p» had that effect on you, and pinpoint what you were seeing at that moment: the person, or the role?",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, you'll learn to give air without ever manufacturing longing: the most important boundary of the level."
+    },
+    {
+      "numero": 4,
+      "titre": "air, not longing",
+      "rappels": [
+        {
+          "id": "INT.3.S4.R1",
+          "type": "qcm",
+          "question": "What is the middle distance?",
+          "options": [
+            "A tactic of pulling away to be desired",
+            "The spot of the gaze where «p» becomes a whole, autonomous person again, neither a domestic role nor an absence",
+            "Sleeping on separate sides of the bed",
+            "The silence after an argument"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the gap reappears, and so does the pull. Today: how to feed that gap without ever faking it through scheming."
+        },
+        {
+          "id": "INT.3.S4.R2",
+          "type": "qcm",
+          "question": "Which of these is an everyday gap-eraser?",
+          "options": [
+            "Keeping a garden of your own",
+            "The \"we\" that swallows the \"I\"s, the \"I know you by heart\", or the role that replaces the person",
+            "Backing a pull of «p»'s",
+            "Watching «p» in their element"
+          ],
+          "bonneReponse": 1,
+          "feedback": "these erasers all start as gestures of love: that's what makes the paradox so innocent. We make up for them, we don't blame anyone."
+        }
+      ],
+      "fiche": {
+        "titre": "feed the air without manufacturing longing",
+        "resume": "Since desire needs a gap, the temptation arises to **manufacture longing**: playing distant, making yourself wait, provoking jealousy. That burns trust for a flash in the pan. The air that feeds desire is **real autonomy, supported and out in the open**: your own pulls, a **full go-ahead** for «p»'s, a **garden of your own** for each of you. Manufactured longing manipulates, **healthy air** widens each person's life.",
+        "contenu": "If desire needs a gap, a temptation appears: **manufacturing longing**. Playing distant, answering more coldly, making yourself wait, provoking a twinge of jealousy. Remember this once and for all: **these strategies burn trust for a flash in the pan**, and they have no place here.\n\nThe air that feeds desire is of a different nature: it's **real autonomy, supported and out in the open**. Feeding your own pulls (a passion, friendships, a project of your own). Supporting «p»'s, and doing it fully: that's the **\"full go-ahead\"**, a \"go ahead\" given with your whole heart, no sigh, no conditions, with real curiosity when they come back. Each of you keeping a **garden of your own**: not secrets, but a space where you stay someone. The difference fits in one sentence: **manufactured longing pulls away to be chased; healthy air widens each person's life so that both have more to bring each other**. One is manipulation, the other is a gift. And here's the best part: real security doesn't put desire out, it makes the space breathable. What puts it out is false fusion.\n\nThe \"full go-ahead\" comes from elsewhere in the program. If you've done the Attachment and security dimension, you met it at its peak. If not, the essential fits in one sentence: a sincere, whole \"go ahead\" brings you closer than an anxious \"stay\", because it tells the other \"your world matters, and our bond isn't afraid of it\". Here, it gains a second power: «p»'s weekend with childhood friends, the project that absorbs them, the Thursday-night workshop are all chances for «p» to become someone again, which means all middle distance in reserve for your gaze. Security and desire aren't opposed: they serve each other when space is given, not wrung out.\n\nA word on jealousy, since the temptation to provoke it lurks around this topic. It has its own dimension in the program (Trust and support), and a single rule applies here: you never use it as a tool. A desire rekindled by the fear of losing someone isn't a fed desire, it's an alarm going off."
+      },
+      "exercices": [
+        {
+          "id": "INT.3.S4.E1",
+          "type": "tri",
+          "consigne": "Sort these 6 gestures: healthy air, or manufactured longing?",
+          "categories": ["Healthy air", "Manufactured longing"],
+          "items": [
+            { "texte": "Taking up watercolor again on Tuesday evenings, because you missed it, you.", "categorie": 0 },
+            { "texte": "Answering «p»'s messages later on purpose to make yourself desired.", "categorie": 1 },
+            { "texte": "Encouraging «p» to go on the weekend with their childhood friends, with a real smile.", "categorie": 0 },
+            { "texte": "Mentioning a bit too often that coworker who finds you funny.", "categorie": 1 },
+            { "texte": "Keeping your Thursday workout even when «p» suggests something else that night, saying so simply.", "categorie": 0 },
+            { "texte": "Going cold for a few days, with no explanation, to see if it wakes something up.", "categorie": 1 }
+          ],
+          "feedback": "the test that doesn't fail: healthy air can be said out loud without blushing (\"I'm taking up watercolor again\", \"go ahead, have fun\", \"I'm keeping my Thursday\"). Manufactured longing needs secrecy to work. Anything that has to be hidden to work is manipulation, and manipulation is paid for in trust, the most precious thing a couple has."
+        },
+        {
+          "id": "INT.3.S4.E2",
+          "type": "qcm",
+          "question": "Why is deliberately provoked jealousy ruled out from the start, even if it sometimes seems to \"wake\" something up?",
+          "options": [
+            "Because it never wakes anything up at all",
+            "Because what it lights up is an alarm (the fear of losing), not a fed desire, and it burns trust along the way",
+            "Because it's out of fashion",
+            "It isn't ruled out: in small doses, it's a good tool"
+          ],
+          "bonneReponse": 1,
+          "feedback": "provoked jealousy can produce an agitation that looks like desire. That's what makes it tempting, and it's a lure: anxiety isn't pull, and damaged trust costs the couple far more than the flash in the pan ever earned. If jealousy runs through your couple, it belongs in the Trust and support dimension, never in a strategy."
+        },
+        {
+          "id": "INT.3.S4.E3",
+          "type": "qcm",
+          "contexte": "«p» mentions, a little apologetically, a reunion weekend with their childhood friends next month: 3 days without you. A small pinch in your stomach, and at the same time you know what this group means to them. (If you've done the Attachment and security dimension, you recognize the \"full go-ahead\" here.)",
+          "question": "Which answer feeds both your bond and your desire?",
+          "options": [
+            "\"Go for it. Tell me everything when you're back, I love it when you come back from there.\"",
+            "\"Go if you want...\" with the sigh that says the opposite.",
+            "\"Okay, but I'm blocking the following weekend for me, taking turns.\"",
+            "\"Again? We already don't see each other much.\""
+          ],
+          "bonneReponse": 0,
+          "feedback": "that's the \"full go-ahead\" (if you've done the Attachment and security dimension, you recognize it; if not, remember the essential: a whole, sincere \"go ahead\" brings you closer than an anxious \"stay\"). Here, it works twice: it makes the bond secure, and it gives you 3 days of a gap dug out again, then a return at middle distance, with stories you don't know. The second answer gives permission while confiscating the joy, the third turns a pull into bookkeeping, the last shuts everything down. The small pinch in your stomach is allowed to exist, though: you say it (\"I'll miss you, and go ahead\"), you don't turn it into a toll."
+        },
+        {
+          "id": "INT.3.S4.E4",
+          "type": "qcm_multi",
+          "question": "Check everything that feeds a couple's healthy air.",
+          "options": [
+            "Your own pulls: a passion, friendships, a project of your own",
+            "Whole-hearted support for «p»'s pulls, with a full go-ahead",
+            "A garden of your own for each of you, owned out loud",
+            "Strategic silence and delayed replies",
+            "Watching «p» in their element, as an attentive spectator"
+          ],
+          "bonnesReponses": [0, 1, 2, 4],
+          "feedback": "the only intruder is strategic silence, and you now know why: it needs secrecy to work, the signature of manipulation. The 4 right answers share one trait: they add life (yours, «p»'s, the gaze's) instead of taking it away. Healthy air is an addition, never a subtraction."
+        },
+        {
+          "id": "INT.3.S4.E5",
+          "type": "vrai_faux",
+          "affirmation": "The security of the bond necessarily puts desire out.",
+          "bonneReponse": false,
+          "feedback": "it's false fusion that puts it out, not security. A truly secure base makes the space breathable: you can leave, explore, shine elsewhere, because you know where the harbor is. Without security, the gap turns into anxiety. With it, it turns into pull. Security and desire aren't rivals: they're partners, as long as the space is given, never wrung out."
+        }
+      ],
+      "memo": {
+        "id": "INT.3.F4",
+        "texte": "Healthy air widens each person's life and is said out loud. Manufactured longing demands secrecy and burns trust. The full go-ahead feeds the bond and desire in one gesture."
+      },
+      "action": {
+        "declencheur": "the next time «p» mentions a wish that doesn't include you (an outing, a project, time with their people).",
+        "action": "offer a full go-ahead: sincere, no sigh, no conditions, with real curiosity announced for when they return.",
+        "variante": "each tell the other one personal pull you'd like to feed this month, and give each other the go-ahead.",
+        "varianteBis": "identify the pull of your own that you've put on pilot light, and note the first concrete step to wake it this week.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, you'll put it all together: your couple's balance, and the 3 gestures that adjust it starting this week."
+    },
+    {
+      "numero": 5,
+      "titre": "your balance",
+      "rappels": [
+        {
+          "id": "INT.3.S5.R1",
+          "type": "qcm",
+          "question": "How do you recognize manufactured longing, compared with healthy air?",
+          "options": [
+            "It's said out loud and widens each person's life",
+            "It demands secrecy to work, and it burns trust",
+            "It's more effective in the long run",
+            "It costs the couple nothing"
+          ],
+          "bonneReponse": 1,
+          "feedback": "healthy air is said out loud and widens each person's life: that's the test that tells them apart every time."
+        },
+        {
+          "id": "INT.3.S5.R2",
+          "type": "qcm",
+          "question": "What puts desire to sleep: routine in activities, or something else?",
+          "options": [
+            "Routine in activities",
+            "The disappearance of the gap between 2 distinct people: you can do the same things again and still desire each other, if each of you stays someone",
+            "Lack of time",
+            "The age of the relationship"
+          ],
+          "bonneReponse": 1,
+          "feedback": "a reminder planted in session 2, deliberately at a distance: the killer isn't routine, it's no longer being 2."
+        }
+      ],
+      "fiche": {
+        "titre": "a balance to adjust, not a problem to solve",
+        "resume": "The love and desire paradox **isn't solved, it's adjusted**. Every couple has its own **balance** between closeness and air, and it shifts with the seasons. Couples who last rebalance it continuously. 3 gestures this week: **feed a pull of your own**, **back one of «p»'s** with a full go-ahead, and **give yourself a middle distance**. The compass of the level: **not less love, more air**.",
+        "contenu": "Here's the truth that closes the Understand phase: **the love and desire paradox isn't solved, it's adjusted**. Every couple has its own **balance** between closeness and air, and that balance shifts with the seasons: a move, a birth, a heavy period tip it toward fusion. It will need rebalancing, not once, but **continuously**. Couples who last aren't the ones who found the perfect setting: they're the ones who **live with the tension** instead of suffering it like a breakdown.\n\nConcretely, 3 gestures adjust the balance this week. **1: feed a pull of your own** (watercolor, running, the project on pilot light). **2: back one of «p»'s pulls**, with a full go-ahead. **3: give yourself a middle distance**: watch «p» in their element, 2 minutes, without stepping in. None of the 3 takes away any closeness: they add air. And remember the compass of the level: **not less love, more air**.\n\nRedefining victory is the most protective move of this level. If victory meant \"never feeling the tension between closeness and desire again\", every return of the tension would be a failure, and discouragement would do the rest. The real victory: seeing the balance tip earlier and earlier, and knowing how to adjust it faster and faster, together. A tension that comes back isn't a relapse: it's part of the structure of a couple that lasts, and handling it becomes a skill, then almost a game.\n\nYou now have the 3 pieces of the Understand phase: the map of intimacy (level 1), the engine of desire (level 2), the fertile tension (level 3). In level 4, you take the controls: the Practice phase opens with the most concrete map in the whole dimension, your personal system of accelerators and brakes. If, as you draw up your balance, you found not an adjustment to make but a distance that has hurt for a long time (avoidance, loneliness in a couple, a feeling of abandonment), what you need isn't an exercise: talking to a professional is the right move, and doing it early is a strength.\n\nPromise for level 4: level 4 opens the practice phase with the most useful map in the whole dimension: your system of accelerators and brakes. You'll find out why most desire breakdowns are brakes pressed down rather than a tired engine, and leave with your personal map to work on them."
+      },
+      "exercices": [
+        {
+          "id": "INT.3.S5.E1",
+          "type": "vrai_faux",
+          "affirmation": "Couples who last have solved the love and desire paradox once and for all.",
+          "bonneReponse": false,
+          "feedback": "they stopped trying to solve it, and that's their secret: they adjust a balance, continuously. The tension coming back isn't a relapse: it's normal, and it happens to everyone. This reframe saves you from discouragement the day it returns."
+        },
+        {
+          "id": "INT.3.S5.E2",
+          "type": "remise_en_ordre",
+          "consigne": "Put in order the cycle of a successful adjustment, as this level built it.",
+          "items": [
+            "Name it without blame: \"our balance is tipping toward fusion right now.\"",
+            "Notice the signs: the we that swallows the I, knowing by heart, desire on pilot light.",
+            "Add air: a pull of your own, a full go-ahead, a middle distance.",
+            "Leave the closeness intact: we take nothing away, we widen."
+          ],
+          "ordreCorrect": [1, 0, 2, 3],
+          "feedback": "notice the step where you name it without blame: it's the pivot of everything. A couple that says \"our balance is tipping\" is working together. A couple that says \"you're smothering me\" or \"you don't desire me anymore\" opens a trial. Same observation, 2 destinies. Naming without blame is the first tool of adjustment."
+        },
+        {
+          "id": "INT.3.S5.E3",
+          "type": "association",
+          "consigne": "Match each situation of the week with its adjusting gesture.",
+          "gauche": [
+            "You realize you haven't had an activity of your own for months.",
+            "«p» hesitates to accept an evening with coworkers, \"because it leaves you alone.\"",
+            "You haven't seen each other in anything but logistics mode for 10 days.",
+            "You can pick «p» up a little early from their workout."
+          ],
+          "droite": [
+            "The full go-ahead, with the pinch in your stomach said out loud and not billed",
+            "Feed a pull of your own, first step this week",
+            "A middle distance: 2 minutes of watching through the window, without stepping in",
+            "A moment of full closeness, because the balance sometimes tips toward air too"
+          ],
+          "paires": [[0, 1], [1, 0], [2, 3], [3, 2]],
+          "feedback": "the pair \"logistics mode\" and \"full closeness\" is there for a reason: the balance has 2 pans, and this level doesn't defend air against closeness. Some weeks, the right gesture is to nestle. Adjusting means reading which way it tips, then serving the appetite that's hungry."
+        },
+        {
+          "id": "INT.3.S5.E4",
+          "type": "tri",
+          "consigne": "Sort these 6 couple sentences: grammar of adjustment, or grammar of the trial?",
+          "categories": ["Grammar of adjustment", "Grammar of the trial"],
+          "items": [
+            { "texte": "\"Our balance is tipping toward fusion lately, shall we add some air?\"", "categorie": 0 },
+            { "texte": "\"You don't desire me anymore, admit it.\"", "categorie": 1 },
+            { "texte": "\"I feel like taking up running again on Sunday mornings, I miss it.\"", "categorie": 0 },
+            { "texte": "\"If you really loved me, you wouldn't need your Thursday night.\"", "categorie": 1 },
+            { "texte": "\"Go to your weekend, and tell me everything when you're back.\"", "categorie": 0 },
+            { "texte": "\"It's your fault we burned out.\"", "categorie": 1 }
+          ],
+          "feedback": "the 3 trial sentences rest on the same mistake: they look for a culprit for a tension that has none. The 3 adjustment sentences talk about balance, pulls and returns: they open doors. Note the sneakiest one, \"if you really loved me...\": it disguises fusion as proof of love, exactly the trap this level defuses."
+        },
+        {
+          "id": "INT.3.S5.E5",
+          "type": "auto_positionnement",
+          "rappelStockage": {
+            "exerciceId": "INT.3.S1.E5",
+            "etiquette": "Your balance by instinct (session 1)",
+            "repli": "Think back to the balance you estimated in session 1: mostly closeness, balanced, or mostly air?"
+          },
+          "question": "Take your answer from session 1 and give your verdict: your balance, right now? (Then pick your priority adjusting gesture: a pull of your own, a full go-ahead, a middle distance, or full closeness.)",
+          "options": [
+            "Lots of closeness and little air",
+            "A balance of both",
+            "Lots of air and little closeness"
+          ],
+          "feedbackCommun": "verdict confirmed or shifted, your eye has sharpened: you now read the balance with the vocabulary of the level. This snapshot is saved: levels 7 (rekindling) and 8 (Eros and distance) will know how to find it, and the adjusting gesture you pick becomes your priority for the week.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "INT.3.F5",
+        "texte": "The paradox isn't solved, it's adjusted: read the balance, name it without blame, serve the appetite that's hungry. Compass of the level: not less love, more air."
+      },
+      "action": {
+        "declencheur": "the next chance, before your next session, to see «p» in their element (lean on the context you spotted in session 3: company, a skill, an activity that absorbs them, their people).",
+        "action": "give yourself a middle distance: 2 minutes of watching, without stepping in. And predict now what you'll feel: a pull (tenderness, pride, desire, mixed or not), a fresh curiosity about «p», or nothing in particular. You'll check at the start of level 4, and all 3 outcomes are successes: the pull confirms the mechanism live, the curiosity is its first step, and the nothing is a faithful piece of information, because the middle distance is an adjustment you cultivate, not a switch.",
+        "variante": "if the pull comes, say so afterward, in one simple sentence.",
+        "varianteBis": "if the chance doesn't come up, the prediction will apply to a recent memory of «p» in their element, seen again through the eyes of the level.",
+        "varianteBisLabel": "Solo variation",
+        "saisie": {
+          "id": "INT.3.S5.PRED",
+          "etiquette": "Your prediction for level 4",
+          "placeholder": "I give myself a middle distance and predict what I'll feel: a pull / a fresh curiosity / nothing in particular"
+        }
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "INT.3.Q1",
+        "type": "qcm",
+        "question": "The 2 appetites of a couple are:",
+        "options": [
+          "Desire and jealousy",
+          "Love, which feeds on closeness, and desire, which feeds on gap",
+          "Passion and reason",
+          "Daily life and vacations"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "INT.3.Q2",
+        "type": "vrai_faux",
+        "affirmation": "Desire on pilot light in a happy couple is a sign that love is fading.",
+        "bonneReponse": false
+      },
+      {
+        "id": "INT.3.Q3",
+        "type": "qcm",
+        "question": "The exact mechanism that puts desire to sleep over time is:",
+        "options": [
+          "Routine in activities",
+          "The disappearance of the gap between 2 distinct people",
+          "Lack of time",
+          "The age of the relationship"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "INT.3.Q4",
+        "type": "qcm",
+        "question": "The middle distance is:",
+        "options": [
+          "Sleeping on separate sides of the bed once a week",
+          "The spot of the gaze where «p» becomes a whole, autonomous person again, neither a role nor an absence",
+          "Leaving without giving any news",
+          "Keeping your distance after an argument"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "INT.3.Q5",
+        "type": "vrai_faux",
+        "affirmation": "Provoking a little jealousy is an acceptable way to rekindle desire.",
+        "bonneReponse": false
+      },
+      {
+        "id": "INT.3.Q6",
+        "type": "qcm",
+        "question": "A couple's healthy air is:",
+        "options": [
+          "Talking less to keep some mystery",
+          "Each person's real autonomy, supported and said out loud",
+          "Leaving without warning now and then",
+          "Avoiding the topics that cause friction"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "INT.3.Q7",
+        "type": "qcm",
+        "question": "The \"full go-ahead\" is:",
+        "options": [
+          "Letting someone go while holding a grudge for later",
+          "A sincere \"go ahead\", no sigh or conditions, with real curiosity when they return",
+          "Saying yes to everything, all the time",
+          "Going everywhere with «p» so you miss nothing"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "INT.3.Q8",
+        "type": "vrai_faux",
+        "affirmation": "The love and desire paradox is solved once and for all when you've found the right setting.",
+        "bonneReponse": false
+      },
+      {
+        "id": "INT.3.Q9",
+        "type": "qcm",
+        "question": "The legitimate way into the circle of desire is:",
+        "options": [
+          "Prior desire, necessarily",
+          "Chosen availability, with the exit open at every step",
+          "Duty",
+          "«p»'s desire, which counts for 2"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "INT.3.Q10",
+        "type": "qcm",
+        "question": "The inner map of «p» you drew up in level 1 has a manufacturing flaw:",
+        "options": [
+          "It's impossible to draw up",
+          "It goes out of date: people change, the map stays",
+          "It's only useful at the start of a relationship",
+          "It belongs to «p», not to you"
+        ],
+        "bonneReponse": 1
+      }
+    ],
+    "messageValidation": "Level 3 passed, and with it the whole Understand phase of the dimension. You hold the map of intimacy, the engine of desire, and now the fertile tension that runs through them: the paradox, its balance, the middle distance and the full go-ahead. Your prediction is set, your eye is sharp. And here's where you're headed: level 4 opens the practice phase with the most useful map in the whole dimension: your system of accelerators and brakes. You'll find out why most desire breakdowns are brakes pressed down rather than a tired engine, and leave with your personal map to work on them.",
+    "messageEchec": "Not yet, and that's understandable: this level asks you to hold 2 truths at once, and that's a real balancing act. Your 5 memo cards hold the essentials: the 2 appetites, the vanished gap, the middle distance, air without longing, the balance that gets adjusted. Reread them at your own pace and try again when you feel ready: the paradox will wait, it isn't going anywhere."
+  },
+  "sources": [
+    "Perel, E. : le paradoxe central (l'amour se nourrit de proximité, le désir d'altérité et de distance), la distance moyenne (voir l'autre dans son élément, radieux et autonome), le feu qui a besoin d'air : socle des sessions 1, 3 et 4.",
+    "Mitchell, S. A. : la tension structurelle entre sécurité et désir dans la durée, et la fausse sécurité de la prévisibilité décrétée, sessions 1 et 2.",
+    "Meana, M. et Sims, K. : les travaux qualitatifs sur l'extinction du désir dans les couples installés (la sur-familiarité, la désexualisation du rôle domestique), session 2.",
+    "Birnbaum, G. : les liens entre attachement, sécurité et désir (la base sécure qui rend l'espace respirable), session 4.",
+    "Johnson, S. : l'esprit du \"vas-y\" sécure repris du sommet de la dimension Attachement et sécurité, rappel croisé de la session 4.",
+    "Schnarch, D. : la différenciation, annoncée pour le niveau 6 sans être déployée ici.",
+    "Aron, A. : l'élargissement de soi et la nouveauté partagée, annoncés pour le niveau 7.",
+    "Nagoski, E. : le système d'accélérateurs et de freins, annoncé pour le niveau 4."
+  ],
+  "special": null
+}

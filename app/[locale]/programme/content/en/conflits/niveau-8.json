@@ -1,0 +1,931 @@
+{
+  "id": "GDC.8",
+  "dimension": "gestion_conflits",
+  "niveau": 8,
+  "titre": "old wounds",
+  "phase": "pratiquer",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "the bridge, and the floor below",
+      "rappels": [
+        {
+          "id": "GDC.8.S1.R1",
+          "type": "qcm",
+          "question": "On your four horsemen map, the 1-replacement rule asks you:",
+          "options": [
+            "to delete all 4 of your horsemen at once",
+            "to pick just 1 reflex and replace it with its antidote, until it holds",
+            "to keep an eye on «p»'s",
+            "to reread the map every evening"
+          ],
+          "bonneReponse": 1,
+          "feedback": "you don't delete a line, you replace it, and only 1 at a time: that's how antidotes take hold.",
+          "contexte": "Level 4."
+        },
+        {
+          "id": "GDC.8.S1.R2",
+          "type": "qcm",
+          "question": "A disagreement went well when:",
+          "options": [
+            "you won",
+            "a decision or a shared observation is set, and the connection is intact",
+            "the topic will never come back",
+            "nobody raised their voice"
+          ],
+          "bonneReponse": 1,
+          "feedback": "decision plus connection, the success rule: a disagreement can succeed without being solved, and a win for 1 is a defeat postponed.",
+          "contexte": "Level 5."
+        },
+        {
+          "id": "GDC.8.S1.R3",
+          "type": "qcm",
+          "question": "The 3-question debrief, in order:",
+          "options": [
+            "who started it, who's right, who apologizes",
+            "what did you experience, where did it press, what do we fix",
+            "what, why, how long",
+            "the facts, the evidence, the verdict"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the 2 movies first, the triggers next, 1 adjustment each to finish: a trial looks for a winner, a debrief looks for 2 spectators.",
+          "contexte": "Level 6."
+        },
+        {
+          "id": "GDC.8.S1.R4",
+          "type": "qcm",
+          "question": "The full apology contains:",
+          "options": [
+            "\"I'm sorry if you took it the wrong way\"",
+            "the precise moment, the impact acknowledged, no ifs or buts, and you let it land",
+            "general apologies for everything",
+            "a gift"
+          ],
+          "bonneReponse": 1,
+          "feedback": "it pays back the manner without selling off the substance: repairing is not caving, and an apology with an \"if\" reloads the debt.",
+          "contexte": "Level 6 again."
+        },
+        {
+          "id": "GDC.8.S1.R5",
+          "type": "qcm",
+          "question": "The grid that governs the perpetual problem:",
+          "options": [
+            "the serious versus the light",
+            "a conflict gets solved, an opposition gets managed, and under every stubborn position lives a dream that protects it",
+            "wrong versus right",
+            "the loud versus the quiet"
+          ],
+          "bonneReponse": 1,
+          "feedback": "nobody ever unlocked a perpetual problem by negotiating positions: it all happens by listening to the dreams underneath.",
+          "contexte": "Level 7."
+        },
+        {
+          "id": "GDC.8.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Checking your prediction",
+          "rappelStockage": {
+            "exerciceId": "GDC.7.S5.PRED",
+            "etiquette": "Your level 7 bet",
+            "repli": "Think back to the bet you made at the end of level 7: taming your perpetual problem no. 1, nickname and dream conversation."
+          },
+          "question": "In level 7, you bet on taming your perpetual problem no. 1. Verdict?",
+          "options": [
+            "Nickname set together, and 1 dream conversation held",
+            "Identified and contracted on your side, conversation not yet",
+            "The candidate is still unclear"
+          ],
+          "feedbacksParOption": [
+            "you're about to find exactly the same listening, applied deeper.",
+            "the level gives you one more reason to open the conversation: wounds and dreams share the same door.",
+            "perfect: this week's digging often sheds light on the perpetual problem from underneath."
+          ],
+          "stocke": true
+        }
+      ],
+      "fiche": {
+        "titre": "the bridge, and the floor below",
+        "resume": "A quick recap of the 4 floors so far: the **antidotes** (level 4), the **scene** (level 5), the **aftermath** (level 6), the **perpetual problem** (level 7). And one new idea: a reaction, yours or «p»'s, that goes far beyond the situation is not a lack of self-control. It is **information**: an **old wound** has just been touched, and it is the wound that is shouting, not the topic.",
+        "contenu": "Let's go back to the tipping point from level 2: you've known for a while that at some moment, the discussion leaves the topic and enters the fight. This level adds a question: why that exact word? The tipping point rarely lands at random. When a reaction intrigues you by its size, look for the echo before looking for the fault.\n\n2 precautions for the whole week. The 1st: the echo doesn't cancel the incident. A jab stays a jab, and it gets repaired with the full apology, even if it woke up something older than itself. The floor below explains the size of the pain, it excuses neither the ammunition nor the shot. The 2nd: hypothesis versus verdict, more than ever. This level has you dig through your own recent past and read signals in «p», and everything that comes out stays in pencil, especially what concerns the other person.\n\nOne boundary to set right away: this level works on ordinary sensitive spots, the ones life leaves in every story. Heavy wounds, past violence, grief, events that overflow everyday life, deserve more than a program: a professional, and that is a step of strength, not of failure."
+      },
+      "exercices": [
+        {
+          "id": "GDC.8.S1.E1",
+          "type": "association",
+          "consigne": "Match each floor of the phase with what it taught you.",
+          "gauche": [
+            "level 4, the antidotes",
+            "level 5, the scene",
+            "level 6, the aftermath",
+            "level 7, the perpetual problem"
+          ],
+          "droite": [
+            "leading a disagreement in 3 steps to a decision or a shared observation, connection intact",
+            "telling what gets solved from what gets managed, and listening to the dream under the position",
+            "replacing your reflexes 1 by 1 with the four horsemen map",
+            "settling the debt and understanding the incident: bids, repair, debrief"
+          ],
+          "paires": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "feedback": "4 floors, 1 logic: a fight is a moment, a couple is a sequence."
+        },
+        {
+          "id": "GDC.8.S1.E2",
+          "type": "qcm",
+          "question": "A reaction that clearly goes beyond the situation first signals:",
+          "options": [
+            "a lack of willpower",
+            "that the situation is not the only one answering: an echo from the past has been added to today's topic",
+            "that the fight is lost",
+            "a character problem"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the disproportion is information, not a flaw: it's the echo that is shouting, not the topic."
+        },
+        {
+          "id": "GDC.8.S1.E3",
+          "type": "tri",
+          "consigne": "Sort these 6 reactions: proportionate to the situation, or a disproportion worth digging into?",
+          "categories": [
+            "Proportionate to the situation",
+            "Disproportion to dig into"
+          ],
+          "items": [
+            {
+              "texte": "brief annoyance when the dishwasher is still full",
+              "categorie": 0
+            },
+            {
+              "texte": "2 days of silence after a bit of teasing about your cooking",
+              "categorie": 1
+            },
+            {
+              "texte": "disappointment expressed when the evening gets cancelled",
+              "categorie": 0
+            },
+            {
+              "texte": "a storm of tears because «p» answered \"whatever you want\"",
+              "categorie": 1
+            },
+            {
+              "texte": "a sharp tone after a 3rd interruption in the same sentence",
+              "categorie": 0
+            },
+            {
+              "texte": "anger that rises at the mere sight of an open suitcase",
+              "categorie": 1
+            }
+          ],
+          "feedback": "the criterion is not the presence of emotion, it's the gap between the size of the trigger and the size of the response."
+        },
+        {
+          "id": "GDC.8.S1.E4",
+          "type": "qcm",
+          "question": "The reading of the level:",
+          "options": [
+            "you are tired, and nothing else",
+            "the moving topic is off limits from now on",
+            "an echo has just been added to the topic: something from the past has invited itself in, and that deserves a calm dig, not a hot verdict",
+            "«p» did it on purpose"
+          ],
+          "bonneReponse": 2,
+          "feedback": "today's conversation doesn't explain the size of the reaction: that is exactly the signature of the floor below. The dig starts tomorrow.",
+          "contexte": "You're talking about a possible move, calmly, with lists in hand. «p» mentions a city farther from your family, and within 10 seconds you're on the verge of tears, way out of proportion with the conversation."
+        },
+        {
+          "id": "GDC.8.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Running thread of the level, to start. Has a reaction of yours that goes beyond the situation ever happened to you: yes and you roughly know what it presses on, yes but without understanding why, or not really, you'll watch for one this week? (Also note your current reflex when the other person overreacts: defending yourself while caught off guard, trying to understand even if you over-analyze, or letting it pass without talking about it.)",
+          "options": [
+            "Yes, and I roughly know what it presses on",
+            "Yes, but without understanding why",
+            "Not really, I'll watch for one this week"
+          ],
+          "feedbackCommun": "no right answer: your 2 answers are saved, and the session 5 map will start from there.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "GDC.8.F1",
+        "texte": "the phase in 4 floors: antidotes, scene, aftermath, perpetual problem, one shared logic, a fight is a moment, a couple is a sequence. The floor below: when the reaction goes beyond the situation, an echo from the past has been added to the topic, the disproportion is information. The echo explains the size of the pain, it excuses neither the ammunition nor the shot. Heavy wounds: a professional, a step of strength."
+      },
+      "action": {
+        "declencheur": "tonight, 5 quiet minutes.",
+        "action": "spot 1 recent disproportion, yours preferably: the situation on one side, the size of the reaction on the other. Just note the gap, without explaining it yet.",
+        "variante": "ask «p», with a smile, which reaction of yours looks most mysterious from where they stand. Listen without pleading your case: it's data, not an accusation.",
+        "varianteBis": "reread your four horsemen map and note whether your favorite horseman shows up mostly on certain topics. Reflexes often have an address.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the dig: where sensitive spots come from, and how to recognize them without being reduced to them."
+    },
+    {
+      "numero": 2,
+      "titre": "sensitive spots, a map not a weakness",
+      "rappels": [
+        {
+          "id": "GDC.8.S2.R1",
+          "type": "qcm",
+          "question": "A reaction bigger than the situation signals:",
+          "options": [
+            "a difficult character",
+            "that an echo from the past has been added to today's topic: the disproportion is information",
+            "that the other person needs a time-out",
+            "a fight lost in advance"
+          ],
+          "bonneReponse": 1,
+          "feedback": "it's the echo that is shouting, not the topic: you dig when things are calm, you don't judge in the heat of the moment.",
+          "contexte": "Yesterday."
+        },
+        {
+          "id": "GDC.8.S2.R2",
+          "type": "vrai_faux",
+          "affirmation": "The echo of an old wound excuses the jab you just threw.",
+          "bonneReponse": false,
+          "feedback": "false. The floor below explains the size of the pain, never the ammunition: the jab gets repaired, with a full apology if needed, even when it woke up something older than itself."
+        }
+      ],
+      "fiche": {
+        "titre": "sensitive spots, a map not a weakness",
+        "resume": "A **sensitive spot** is a place where the skin stayed thin. 3 ordinary origins: **childhood and family**, **past relationships** (an earlier relationship, a betrayal) and the **couple's own history** (a hard period, a sentence never digested). Each spot has its **triggers**, often tiny. Hidden, it acts for you; known, it warns you: it is not a weakness, it is a **map** to learn.",
+        "contenu": "A spot you've identified stops being a hidden landmine, it becomes marked ground. You feel the word coming, you recognize the rise, and you have 1 more second to choose: the time-out, tomorrow's sentence, the bid. That second makes all the difference between being subject to your history and knowing it.\n\nA bridge to another dimension: the Attachment and security dimension shows that each of us carries an attachment style that tints our deep fears, abandonment for one, being overwhelmed for another. That style also colors sensitive spots, your alarms have a family color. The deeper exploration happens over there.\n\nOne strict rule for the dig: you dig in yourself, in pencil, gently. Identifying a sensitive spot is not reducing yourself to it, you are not your wound, you are the person who knows it. And if the dig brings up something heavy, something that overflows everyday life, the right address is a professional, not one more exercise."
+      },
+      "exercices": [
+        {
+          "id": "GDC.8.S2.E1",
+          "type": "vrai_faux",
+          "affirmation": "Identifying your sensitive spots means defining yourself by your wounds.",
+          "bonneReponse": false,
+          "feedback": "false. It's the opposite: you are not your wound, you are the person who knows where it is. A hidden spot acts for you; known, it warns you, and gives you back the choice."
+        },
+        {
+          "id": "GDC.8.S2.E2",
+          "type": "qcm",
+          "question": "What do you do with this finding?",
+          "options": [
+            "nothing, it's the past",
+            "you note it as a sensitive spot, autonomy, with its trigger, remarks about my time: a pencil hypothesis, and already 1 second of head start next time",
+            "you demand that «p» never mention Sunday again",
+            "you conclude that the current relationship is to blame"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the dig produces a map, not a rulebook: the identified spot warns you, it doesn't legislate. And today's relationship is not guilty of yesterday's echo.",
+          "contexte": "Your time for yourself, Sunday morning reading, is sacred, and the slightest remark from «p» about it, even a kind one, makes you jump way out of proportion. Digging calmly, you find years of an agenda dictated by someone else, long before this relationship."
+        },
+        {
+          "id": "GDC.8.S2.E3",
+          "type": "association",
+          "consigne": "Match each ordinary origin with its example. School-book hypotheses, never verdicts.",
+          "gauche": [
+            "childhood and family",
+            "a past relationship",
+            "the couple's own history",
+            "no echo: proportionate reaction"
+          ],
+          "droite": [
+            "the sentence from the fight 3 years ago, never really digested, that relights everything when it comes back",
+            "brief annoyance when the trash overflows, normal size, nothing underneath",
+            "years of justifying yourself to an ex who checked everything, and the alarm that rings at every harmless \"where were you?\"",
+            "the place of the invisible one at the family table, and the storm when «p» answers absently"
+          ],
+          "paires": [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "feedback": "3 origins, and 1 empty box that matters: not every reaction has a floor below."
+        },
+        {
+          "id": "GDC.8.S2.E4",
+          "type": "qcm",
+          "question": "Each person's attachment style:",
+          "options": [
+            "decides who is right in fights",
+            "colors alarms and sensitive spots, abandonment for one, being overwhelmed for another: your list of triggers is no accident",
+            "can be fixed in 1 week",
+            "is the same in every couple"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the essentials in 1 sentence: your alarms have a family color. Exploring them in depth belongs to that dimension; here, we map.",
+          "contexte": "A bridge to the Attachment and security dimension."
+        },
+        {
+          "id": "GDC.8.S2.E5",
+          "type": "tri",
+          "consigne": "Sort these 6 inner sentences during the dig: pencil digging, or digging that goes off the rails?",
+          "categories": [
+            "Pencil digging",
+            "Digging that goes off the rails"
+          ],
+          "items": [
+            {
+              "texte": "\"hypothesis: remarks about my weight press on the school-cafeteria years, to check\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"that's just how I am, it's hopeless\"",
+              "categorie": 1
+            },
+            {
+              "texte": "\"huh, my 3 disproportions share the same theme, interesting\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"it's my parents' fault, end of story\"",
+              "categorie": 1
+            },
+            {
+              "texte": "\"this memory is too heavy, I'll talk about it with someone whose job it is\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"if I find the wound, I'll be able to blame whoever deserves it\"",
+              "categorie": 1
+            }
+          ],
+          "feedback": "the dig looks for addresses, not culprits or condemnations, and knows when to hand over when it's heavy."
+        }
+      ],
+      "memo": {
+        "id": "GDC.8.F2",
+        "texte": "a sensitive spot: a place where the skin stayed thin, 3 ordinary origins, childhood, past relationships, the couple's own history. Hidden, it acts for you; known, it warns you and gives back 1 second of choice. A map, not a weakness: you are not your wound, you are the person who knows it. Heavy: a professional, a step of strength."
+      },
+      "action": {
+        "declencheur": "tonight, alone with a sheet of paper, 10 minutes, with gentleness.",
+        "action": "take the disproportion you noted yesterday and dig in pencil: which sensitive spot, which likely origin, which triggers. Then run the same check on your reference fight: which old button lights up in it, if there is one.",
+        "variante": "tell «p» about 1 sensitive spot you just understood, as a historian, not a prosecutor: \"I figured out why that word has this effect on me\".",
+        "varianteBis": "give a short name to your most active spot, like a perpetual problem's nickname. Named, it can be recognized from far away.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, defusing: naming the echo in the middle of a fight, and taking the ammunition away."
+    },
+    {
+      "numero": 3,
+      "titre": "defusing on your side, naming the echo",
+      "rappels": [
+        {
+          "id": "GDC.8.S3.R1",
+          "type": "qcm",
+          "question": "The 3 ordinary origins of sensitive spots:",
+          "options": [
+            "work, money, health",
+            "childhood and family, past relationships, the couple's own history",
+            "chance, fatigue, the weather",
+            "childhood only"
+          ],
+          "bonneReponse": 1,
+          "feedback": "and 1 empty box that matters: not every reaction has a floor below, proportion exists too.",
+          "contexte": "Yesterday."
+        },
+        {
+          "id": "GDC.8.S3.R2",
+          "type": "vrai_faux",
+          "affirmation": "A well-hidden sensitive spot protects better than a known one.",
+          "bonneReponse": false,
+          "feedback": "false. Hidden, it acts for you, by surprise; known, it warns you and gives back 1 second of choice. A map, not a weakness."
+        }
+      ],
+      "fiche": {
+        "titre": "defusing on your side, naming the echo",
+        "resume": "When it surges, you recognize the signature: the reaction outgrows the topic, an old button lit up. The move is the **defusing sentence**: \"my reaction is too big, this is pressing on something old of mine, not only on tonight.\" 3 pieces: the **observation**, the **pointer** to an echo from the past, and **today's part**. Naming your wound removes the **ammunition**: «p» can't lean on it unknowingly.",
+        "contenu": "This sentence works because it separates the 2 floors that had just merged: yesterday's part, which you take back on your side, and today's part, which stays on the table at its real size. Without it, «p» receives an incomprehensible storm and defends against the wrong fight. With it, the scene picks up again, often more softly.\n\n3 notes on how to use it. The sentence demands nothing: it informs, it asks for no apology and no special treatment, and above all not for the topic to stop, today's part gets discussed to the end. It gets prepared when things are calm: find your own version, in your own words, one you can say even when you're upset, short if possible. And it has a plan B: if the tide is too high to talk, the time-out from level 3 is still your ticket, you'll name the echo when you're back, or at the debrief.\n\nOne last point, which counts double: defusing also works outside a fight, as cold defusing: \"you know, remarks about my schedule press on something old, it's not against you\". Session 5 will turn that into a map."
+      },
+      "exercices": [
+        {
+          "id": "GDC.8.S3.E1",
+          "type": "qcm",
+          "question": "The defusing sentence contains 3 pieces:",
+          "options": [
+            "the apology, the promise, the proof",
+            "the observation of the disproportion, the pointer to the echo from the past, and today's part that remains to be discussed",
+            "«p»'s fault, yours, the verdict",
+            "the topic, the solution, the date"
+          ],
+          "bonneReponse": 1,
+          "feedback": "it puts the fight back at its real size: yesterday's part returns to your side, today's part stays on the table."
+        },
+        {
+          "id": "GDC.8.S3.E2",
+          "type": "qcm",
+          "question": "Your best move:",
+          "options": [
+            "the icy welcome all evening, that'll teach them",
+            "\"wait, my reaction is too big: the missed hello presses on an old thing of mine. And there is still a bit of tonight: I'd like us to really say hello to each other when we get home.\"",
+            "\"you're treating me exactly the way I used to be treated\"",
+            "nothing, you swallow it, it will pass"
+          ],
+          "bonneReponse": 1,
+          "feedback": "observation, pointer, today's part, and the day's request stays on the table, at its real size. Option c makes «p» carry the past, and a and d let the echo run the evening.",
+          "contexte": "Evening reunion: «p» comes home, barely says hi, heads for the shower. Within 30 seconds you're in an icy anger, huge for a missed hello, and you recognize the signature of an old spot, the invisible one at the table."
+        },
+        {
+          "id": "GDC.8.S3.E3",
+          "type": "vrai_faux",
+          "affirmation": "Naming your sensitive spot in the middle of a fight hands «p» one more weapon.",
+          "bonneReponse": false,
+          "feedback": "false. It's the opposite: a named wound can no longer serve as ammunition, even by accident. What arms a sensitive spot is its invisibility."
+        },
+        {
+          "id": "GDC.8.S3.E4",
+          "type": "association",
+          "consigne": "Match each version of the sentence with its flaw or its success.",
+          "gauche": [
+            "\"my reaction is too big, it presses on something old of mine; and a bit of tonight remains, let's come back to it\"",
+            "\"I react like this because of you and your ways\"",
+            "\"it's my past, so the discussion is over\"",
+            "\"sorry, I'm ridiculous, forget everything\""
+          ],
+          "droite": [
+            "the echo turned into a lock: today's part disappears from the table",
+            "the complete sentence: observation, pointer, today's part",
+            "the echo turned into an accusation: yesterday pinned on «p»",
+            "self-attack: the disproportion becomes shame, and nothing is separated"
+          ],
+          "paires": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "feedback": "the sentence informs without accusing, without locking, without crushing yourself: it separates the floors, that's its whole job."
+        },
+        {
+          "id": "GDC.8.S3.E5",
+          "type": "auto_positionnement",
+          "question": "Running thread of the level, at the halfway point. Your most active sensitive spot, at this stage of the dig: identified and named with a roughly clear origin, spotted but the origin still blurry, or not found yet and you're watching? (Also note how you feel about naming it out loud, in a fight or when things are calm: determined, your sentence is ready; torn, calm yes, in a fight we'll see; or not yet, you keep digging first.)",
+          "options": [
+            "Identified, named, origin roughly clear",
+            "Spotted, origin still blurry",
+            "Not found yet, I'm watching"
+          ],
+          "feedbackCommun": "no right answer: your 2 choices are saved, and the session 5 map will open at your pace.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "GDC.8.F3",
+        "texte": "the defusing sentence in 3 pieces: observation of the disproportion, pointer to the echo from the past, today's part that remains to be discussed. Naming is not exposing yourself, it's taking the ammunition away: a named wound can no longer serve as a weapon, even by accident. It informs without demanding anything, gets prepared when things are calm, and also works outside a fight, as defusing."
+      },
+      "action": {
+        "declencheur": "tonight when things are calm, then the next disproportion that comes along.",
+        "action": "write your defusing sentence, in your own words, short, sayable even when you're upset. Then, at the next real occasion, say it, in a fight or as cold defusing.",
+        "variante": "explain the principle of the sentence to «p», outside any incident: \"if one day I say this, here's what it means\". A sentence announced in advance gets heard 2 times better.",
+        "varianteBis": "replay your last disproportion in writing with the sentence in it: where would you have placed it, what would have changed.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the other direction: welcoming «p»'s echo without ever playing diagnostician."
+    },
+    {
+      "numero": 4,
+      "titre": "welcoming «p»'s echo, without diagnosis",
+      "rappels": [
+        {
+          "id": "GDC.8.S4.R1",
+          "type": "qcm",
+          "question": "The defusing sentence is used to:",
+          "options": [
+            "close the topic of the day",
+            "separate the 2 floors: yesterday's part returns to your side, today's part stays on the table at its real size",
+            "get apologies",
+            "prove your good faith"
+          ],
+          "bonneReponse": 1,
+          "feedback": "it informs without demanding anything: the disagreement goes on, put back at its real size.",
+          "contexte": "Yesterday."
+        },
+        {
+          "id": "GDC.8.S4.R2",
+          "type": "vrai_faux",
+          "affirmation": "Naming your sensitive spot in a fight gives «p» a weapon.",
+          "bonneReponse": false,
+          "feedback": "false. It's invisibility that arms a sensitive spot: named, it can no longer serve as ammunition, even by accident."
+        }
+      ],
+      "fiche": {
+        "titre": "welcoming «p»'s echo, without diagnosis",
+        "resume": "The disproportion also runs the other way: your harmless remark, and «p»'s reaction goes way beyond it. The worst idea, even a correct one, especially a correct one: the **diagnosis** (\"it's your father coming back out\"). It turns «p»'s story into ammunition. What helps, 3 moves: **welcome** (\"I can see that really hurt\"), offering **room** without demanding an explanation, and repairing **today's part**. Welcome without analyzing: «p»'s story belongs to «p».",
+        "contenu": "The diagnosis hurts even when it hits the mark, for 3 reasons: it speaks for a story that isn't yours, it turns a pain into an argument in the fight underway, and it pins «p» to their past at the very moment when «p» would most need to be told apart from it. The dream conversation, seen in level 7, does the exact opposite, and it applies here too: when things are calm, by appointment, outside any incident, \"what does it touch for you when I say that?\", then rephrasing until \"that's it\", without pleading, correcting, or reassuring too fast. Same listening as for dreams, 1 floor down, and same golden rule: a story offered is worth 100 pushy questions.\n\n2 firm limits. You may feel helpless in front of a pain whose story you don't know, that's normal: welcoming doesn't require understanding, only not stepping on it. And if what comes up for «p» is heavy, your role has a clear limit: welcome, and encourage toward a professional, without playing therapist or rescuer. Loving someone is not treating them."
+      },
+      "exercices": [
+        {
+          "id": "GDC.8.S4.E1",
+          "type": "qcm",
+          "question": "Once things are calm, your best move:",
+          "options": [
+            "\"honestly, it was a joke, everybody laughed\"",
+            "\"that's your mother coming back out, she used to cut you off all the time\"",
+            "\"I can see that really hurt, more than my teasing deserves in my eyes, so I pressed somewhere without knowing it. Do you want to tell me more, or not right now? And for the teasing in front of everyone, I take it back.\"",
+            "never say anything in public again, to be safe"
+          ],
+          "bonneReponse": 2,
+          "feedback": "welcome, room offered, today's part repaired. Option a measures the pain, b diagnoses, d turns the echo into a rule.",
+          "contexte": "Drinks with friends, you gently tease «p» about telling stories in 3 volumes. Laughter around the table, but icy silence from «p» all the way home, out of proportion with the teasing."
+        },
+        {
+          "id": "GDC.8.S4.E2",
+          "type": "qcm",
+          "question": "Why does \"it's your father coming back out\" hurt even when it's true?",
+          "options": [
+            "because it's badly said",
+            "because the diagnosis speaks for a story that isn't yours, turns it into ammunition, and pins «p» to their past",
+            "it doesn't hurt if it's accurate",
+            "because it should have said \"your mother\""
+          ],
+          "bonneReponse": 1,
+          "feedback": "especially when it's right, it shoots. «p»'s story belongs to «p», and so does the door: we welcome, we don't analyze."
+        },
+        {
+          "id": "GDC.8.S4.E3",
+          "type": "association",
+          "consigne": "«p» has just overreacted to your remark. Match each reply with its effect.",
+          "gauche": [
+            "\"I can see that really hurt, do you want to tell me more, or not right now?\"",
+            "\"you're doing exactly your ex again, right now\"",
+            "\"you're exaggerating, my remark was tiny\"",
+            "\"fine, let's forget everything, I won't say anything anymore\""
+          ],
+          "droite": [
+            "the pain measured and contested: the echo doubles",
+            "the welcome: room offered, no explanation demanded",
+            "the erasing: today's part left untreated, and a topic that becomes off limits",
+            "the diagnosis: the story turned into ammunition"
+          ],
+          "paires": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          "feedback": "welcoming without analyzing or measuring: the only one of the 4 paths that helps."
+        },
+        {
+          "id": "GDC.8.S4.E4",
+          "type": "vrai_faux",
+          "affirmation": "If your remark was objectively tiny, you have nothing to repair when it wakes an echo in «p».",
+          "bonneReponse": false,
+          "feedback": "false. The size of the pain comes from the echo, but your part of today exists: what pressed gets repaired at its own size, a full apology if needed, while the story underneath stays with «p»."
+        },
+        {
+          "id": "GDC.8.S4.E5",
+          "type": "remise_en_ordre",
+          "consigne": "Put the dream conversation, applied to a wound, in order.",
+          "items": [
+            "rephrase until \"that's it\", without pleading, correcting, or reassuring too fast",
+            "suggest a calm-moment appointment, outside any incident",
+            "ask the opening question: \"what does it touch for you when I say that?\"",
+            "let the story stop where «p» decides, and so does the door"
+          ],
+          "ordreCorrect": [
+            1,
+            2,
+            0,
+            3
+          ],
+          "feedback": "the same listening as for dreams, 1 floor down: a story offered is worth 100 pushy questions."
+        }
+      ],
+      "memo": {
+        "id": "GDC.8.F4",
+        "texte": "facing «p»'s echo: hypothesis versus verdict, then 3 moves, acknowledge the pain without measuring it, offer room without demanding an explanation, repair today's part at its own size. The diagnosis, even a correct one, especially a correct one, turns the story into ammunition: welcome without analyzing. Heavy: encourage toward a professional, without playing therapist."
+      },
+      "action": {
+        "declencheur": "the next reaction from «p» that surprises you by its size, or tonight as preparation.",
+        "action": "prepare your 2 welcoming sentences, the acknowledgment and the room offered, in your own words. At the next occasion, use them, and hold back the diagnosis even if it's burning your lips.",
+        "variante": "if the mood allows, offer «p» the dream conversation about 1 sensitive spot, in the direction «p» chooses, offering yours first.",
+        "varianteBis": "think back to 1 diagnosis you once delivered, and rewrite the scene as a welcome. Nobody will know, and the next time will be different.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the final assembly: the sensitive spots map, with 2 columns and 2 guardians."
+    },
+    {
+      "numero": 5,
+      "titre": "the sensitive spots map",
+      "rappels": [
+        {
+          "id": "GDC.8.S5.R1",
+          "type": "qcm",
+          "question": "Facing «p»'s overreaction, the forbidden move:",
+          "options": [
+            "acknowledging the pain",
+            "offering room",
+            "the psychological diagnosis, even a correct one, especially a correct one: it turns the story into ammunition",
+            "repairing today's part"
+          ],
+          "bonneReponse": 2,
+          "feedback": "welcome without analyzing: «p»'s story belongs to «p», and so does the door.",
+          "contexte": "Yesterday."
+        },
+        {
+          "id": "GDC.8.S5.R2",
+          "type": "qcm",
+          "question": "An inner storm at every open suitcase, out of proportion, and digging, you find departures without explanation in a past relationship. What you're holding:",
+          "options": [
+            "proof against «p»",
+            "an identified sensitive spot, origin a past relationship, trigger departures: a pencil hypothesis, that warns instead of shooting",
+            "a reason to ban trips",
+            "a weakness to hide better"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the dig produces a map, not a rulebook or a culprit: known, the wound gives back 1 second of choice.",
+          "contexte": "Back to the dig (session 2)."
+        }
+      ],
+      "fiche": {
+        "titre": "the sensitive spots map",
+        "resume": "The last assembly of the phase, on 1 page with **2 columns**. Column 1, **mine**: 2 or 3 sensitive spots, nickname, triggers, defusing sentence ready. Column 2, **theirs, confided**: only what «p» told you, never your hypotheses. 3 **guardian rules**: never ammunition, prevent rather than heal, a map that stays **alive**. And the idea that closes the phase: a couple that knows its wounds does not fight **less**, it hurts each other **less**.",
+        "contenu": "Column 2 accepts only what was confided, because a map filled with hypotheses manufactures a diagnosis on index cards, exactly what session 4 forbids. Your hunches exist, keep them in pencil, elsewhere, until a story confirms them. On the shared map, only «p»'s version counts, in «p»'s words.\n\nOne scene to say it all: you're about to bring up a topic that runs close to a confided spot. Before, you warn, in 1 sentence. During, you choose your words, targeted complaint rather than generalization. And if the echo rings anyway, you welcome it, session 4 in hand. The map doesn't make topics off limits, it makes passages handled with care: that's the whole difference between a couple that avoids and a couple that knows each other.\n\nTo close the phase, the complete assembly in 1 breath: the antidotes change your lines, the scene leads the disagreement, the aftermath settles it and understands it, the contract tames the perpetual problem, the sensitive spots map protects the thin places. Level 10 will gather everything on 1 page, until then, every piece already lives.\n\nA promise for level 9: in level 9, you'll face high-intensity fights, the ones that overwhelm everyone, and you'll learn the boundary that is never up for discussion: what is still conflict, and what no longer is."
+      },
+      "exercices": [
+        {
+          "id": "GDC.8.S5.E1",
+          "type": "tri",
+          "consigne": "Sort these 6 uses of the map: guardian, or betrayal of the map?",
+          "categories": [
+            "Guardian",
+            "Betrayal of the map"
+          ],
+          "items": [
+            {
+              "texte": "warning before bringing up a topic that runs close to a confided spot",
+              "categorie": 0
+            },
+            {
+              "texte": "pulling out a confided spot in the middle of a fight, \"and on top of that we know why you react like that\"",
+              "categorie": 1
+            },
+            {
+              "texte": "going around a trigger when the detour is free",
+              "categorie": 0
+            },
+            {
+              "texte": "public teasing about a confided spot, \"just joking\"",
+              "categorie": 1
+            },
+            {
+              "texte": "adding to column 2 after a story offered, in «p»'s words",
+              "categorie": 0
+            },
+            {
+              "texte": "filling column 2 with your hypotheses, to move faster",
+              "categorie": 1
+            }
+          ],
+          "feedback": "what is confided never shoots: that's the moral contract that makes the map possible, and column 2 accepts only «p»'s words."
+        },
+        {
+          "id": "GDC.8.S5.E2",
+          "type": "qcm",
+          "question": "What do you do with this story?",
+          "options": [
+            "you stop giving compliments forever",
+            "you add it to column 2, in «p»'s words, and adjust the passage: precise compliments, given simply, and the welcome ready if the echo rings",
+            "you explain to «p» where it really comes from, you have your theory",
+            "you'll pull it out at the next kitchen fight"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the map makes passages handled with care, not topics off limits: you don't give up compliments, you learn to give them. Option c diagnoses, d betrays the map.",
+          "contexte": "You compliment «p» on dinner, and the answer snaps back, dry, out of proportion: \"stop, it's a failure and you know it.\" Later, when things are calm, «p» confides that compliments always sounded fake where «p» comes from."
+        },
+        {
+          "id": "GDC.8.S5.E3",
+          "type": "qcm",
+          "question": "A couple that knows its wounds:",
+          "options": [
+            "no longer fights",
+            "fights just as much, but hurts each other less: stray bullets become rarer",
+            "avoids every sensitive topic",
+            "no longer needs the other tools"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the disagreements stay, scenes, perpetual problems, debriefs; it's the damage that goes down, and that was the goal of the whole dimension since level 1."
+        },
+        {
+          "id": "GDC.8.S5.E4",
+          "type": "qcm_multi",
+          "question": "What goes in column 2, the one for «p»'s spots? Several answers expected.",
+          "options": [
+            "what «p» has confided, in «p»'s words",
+            "your strongest hypotheses",
+            "the nickname «p» gives to their spot, if there is one",
+            "your family's diagnoses about «p»",
+            "the way of being warned that «p» prefers, if «p» has said it",
+            "what you guessed during fights"
+          ],
+          "bonnesReponses": [
+            0,
+            2,
+            4
+          ],
+          "feedback": "e is written in neutral terms, the preferred way of being warned, in «p»'s words. Everything else, hypotheses and diagnoses, stays off the map, in pencil."
+        },
+        {
+          "id": "GDC.8.S5.E5",
+          "type": "auto_positionnement",
+          "kicker": "Running thread verdict",
+          "rappelStockage": {
+            "exerciceId": "GDC.8.S1.E5",
+            "etiquette": "Your starting point (day 1)",
+            "repli": "Think back to what you had spotted on day 1: a disproportion of your own, and your reflex facing the other person's."
+          },
+          "question": "Running thread of the level, the verdict. Your sensitive spots map, tonight: started with column 1 filled in and your defusing sentence ready, in the middle of the dig with leads but no map yet, or the idea is planted and you'll start this week? And across the whole phase, antidotes, scene, aftermath, perpetual problem, wounds, do you feel equipped (the pieces fit together), comfortable with some pieces and still warming up on others, or still learning, and that's the right place to be?",
+          "options": [
+            "Started, column 1 filled in, defusing sentence ready",
+            "Digging: leads, no map yet",
+            "The idea is planted, I'll start this week"
+          ],
+          "feedbackCommun": "the 3 outcomes are worth the same everywhere: a map gets written in pencil and a phase consolidates by practicing. Your answers are saved for the start of level 9.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "GDC.8.F5",
+        "texte": "the 2-column map: mine, nicknames, triggers, sentence ready; theirs, confided, only in «p»'s words. 3 guardian rules: never ammunition, prevent rather than heal, a living map in pencil. It makes passages handled with care, not topics off limits. A couple that knows its wounds does not fight less: it hurts each other less."
+      },
+      "action": {
+        "declencheur": "tonight to write, then the next 2 weeks.",
+        "action": "open your sensitive spots map: column 1 complete, column 2 with what you've already been told, in their words, and file it with the four horsemen map and the perpetual problem contract. Place your bet, checked at the start of level 9: the map will have been used for real, a cold defusing, a defusing sentence said or a successful welcome; or it will be written, not yet used; or still in the dig this time. The 3 outcomes will feed what comes next, none is a failure.",
+        "variante": "offer each other 1 exchange of spots, each confides 1, with the way of being warned they prefer to hear: column 2 fills up through crossed gifts.",
+        "varianteBis": "for your most active spot, note the careful passage: how you'd like to be spoken to about it. The day someone asks you, the answer will exist.",
+        "varianteBisLabel": "Solo variation",
+        "saisie": {
+          "id": "GDC.8.S5.PRED",
+          "etiquette": "Your bet for level 9",
+          "placeholder": "The map will have been used for real (defusing, a defusing sentence said or a successful welcome) / written but not yet used / still in the dig this time"
+        }
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "GDC.8.Q1",
+        "type": "qcm",
+        "question": "A reaction clearly bigger than the situation first signals:",
+        "options": [
+          "a lack of self-control",
+          "that an echo from the past has been added to today's topic: the disproportion is information",
+          "that the fight is lost",
+          "that you must change the subject forever"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "GDC.8.Q2",
+        "type": "vrai_faux",
+        "affirmation": "A well-hidden sensitive spot protects better than a known one.",
+        "bonneReponse": false
+      },
+      {
+        "id": "GDC.8.Q3",
+        "type": "qcm",
+        "question": "The 3 ordinary origins of sensitive spots:",
+        "options": [
+          "work, money, fatigue",
+          "childhood and family, past relationships, the couple's own history",
+          "childhood only",
+          "chance"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "GDC.8.Q4",
+        "type": "qcm",
+        "question": "The defusing sentence contains:",
+        "options": [
+          "the apology, the promise, the proof",
+          "the observation of the disproportion, the pointer to the echo from the past, and today's part that remains to be discussed",
+          "each person's fault and the verdict",
+          "the list of grievances, dated"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "GDC.8.Q5",
+        "type": "vrai_faux",
+        "affirmation": "Naming your wound in the middle of a fight means making yourself vulnerable and handing over a weapon.",
+        "bonneReponse": false
+      },
+      {
+        "id": "GDC.8.Q6",
+        "type": "qcm",
+        "question": "\"it's your father coming back out\", thrown at «p» in the middle of an overreaction:",
+        "options": [
+          "helps if it's accurate",
+          "hurts even when it's right, especially when it's right: the diagnosis speaks for a story that isn't yours, turns it into ammunition and pins «p» to their past",
+          "is a slightly direct welcome",
+          "is better than silence"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "GDC.8.Q7",
+        "type": "qcm",
+        "question": "Facing «p»'s echo, the 3 moves that help:",
+        "options": [
+          "explain, correct, reassure fast",
+          "acknowledge the pain without measuring it, offer room without demanding an explanation, repair today's part at its own size",
+          "prove that the remark was tiny",
+          "change the subject"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "GDC.8.Q8",
+        "type": "qcm",
+        "question": "The guardian rules of the sensitive spots map:",
+        "options": [
+          "the map gets recited in a fight to win",
+          "never ammunition, prevent rather than heal, a living map in pencil, and column 2 reserved for what «p» has confided",
+          "the map gets filled with hypotheses to move faster",
+          "the map makes topics off limits"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "GDC.8.Q9",
+        "type": "qcm",
+        "question": "In a perpetual problem, the split between core and shell means:",
+        "options": [
+          "the serious versus the light",
+          "each person's non-negotiable dream versus everything that can be arranged around it, schedules, frequencies, exceptions",
+          "my side versus yours",
+          "the past versus the present"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "GDC.8.Q10",
+        "type": "qcm",
+        "question": "The targeted complaint, the antidote learned in level 4, is built like this:",
+        "options": [
+          "\"you never think about anything\", with feeling",
+          "the precise fact introduced by \"when\", your feeling, your need, without always or never",
+          "a complete list of the month's grievances",
+          "an eloquent silence"
+        ],
+        "bonneReponse": 1
+      }
+    ],
+    "messageValidation": "level 8 passed, and with it the whole Practice phase. The antidotes, the scene, the aftermath and the perpetual problem hold together, and you now know how to read the floor below: the disproportion as information, the sentence that defuses, the welcome that doesn't analyze, the map that protects the thin places. So you're at ease with the real goal: not fewer disagreements, fewer wounds. In level 9, you'll face high-intensity fights, the ones that overwhelm everyone, and you'll learn the boundary that is never up for discussion: what is still conflict, and what no longer is.",
+    "messageEchec": "not yet, and that's useful information rather than a problem: this level consolidates 4 floors and opens a 5th, that's a lot of pieces to sort. Reread the lesson cards for sessions 2, 3 and 4, let it rest for 1 day, then retake the quiz. You'll be ready to pass soon, and your sensitive spots map will be waiting in the same place."
+  },
+  "sources": [
+    "Karney, B. et Bradbury, T. : le modele vulnerabilite, stress et adaptation, d'ou provient la notion de vulnerabilites durables (points sensibles).",
+    "Gottman, J., Silver, N. et Schwartz Gottman, J. : les declencheurs durables, le traitement des incidents a la lumiere des histoires personnelles, et l'ecoute des reves a l'interieur du conflit (arriere-plan de l'accueil sans diagnostic).",
+    "Theorie de l'attachement appliquee a l'age adulte : la coloration des alarmes et des points sensibles par le style d'attachement (renvoi a la dimension Attachement et securite).",
+    "Gollwitzer, P. : les intentions d'implementation, arriere-plan du format des actions du jour."
+  ],
+  "special": null
+}

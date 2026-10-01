@@ -1,0 +1,911 @@
+{
+ "id": "GDC.4",
+ "dimension": "gestion_conflits",
+ "niveau": 4,
+ "titre": "antidotes in action",
+ "phase": "pratiquer",
+ "sessions": [
+  {
+   "numero": 1,
+   "titre": "the bridge, from spotting to replacing",
+   "rappels": [
+    {
+     "id": "GDC.4.S1.R1",
+     "type": "qcm",
+     "question": "Knowing your tendency (flaring up, arguing it out, avoiding) is useful for:",
+     "options": [
+      "predicting who will be wrong",
+      "excusing yourself in advance: it's my tendency, I can't help it",
+      "anticipating your reactions so you can prepare for them, map use, never cage use",
+      "putting «p» in a category"
+     ],
+     "bonneReponse": 2,
+     "feedback": "your profile is a map that helps you anticipate, not a cage that excuses or locks you in, neither for you nor for «p».",
+     "contexte": "Back to level 1."
+    },
+    {
+     "id": "GDC.4.S1.R2",
+     "type": "vrai_faux",
+     "affirmation": "The tipping point is mostly spotted by the volume going up.",
+     "bonneReponse": false,
+     "feedback": "false. It shows in the 4 signs: no new information, \"you\" replacing \"I\", the past coming in, the channel switching. The volume, meanwhile, can stay polite for a very long time.",
+     "contexte": "Level 2."
+    },
+    {
+     "id": "GDC.4.S1.R3",
+     "type": "qcm",
+     "question": "Once the breaker of flooding has tripped, the only action that really helps:",
+     "options": [
+      "speaking more softly but finishing",
+      "stopping, because continuing makes things worse without exception",
+      "changing the subject gently",
+      "letting «p» finish, then answering"
+     ],
+     "bonneReponse": 1,
+     "feedback": "a flooded brain stops listening: the rest of level 3 gave you the exact tool for that stop.",
+     "contexte": "Level 2 again."
+    },
+    {
+     "id": "GDC.4.S1.R4",
+     "type": "qcm",
+     "question": "\"I'm overwhelmed, this conversation matters to me...\" Which 3rd piece completes the sentence for asking for a pause?",
+     "options": [
+      "\"so stop\"",
+      "\"let's pick it back up at 9 pm\"",
+      "\"but this is too much\"",
+      "\"make an effort\""
+     ],
+     "bonneReponse": 1,
+     "feedback": "the return ticket, the piece that turns leaving into a commitment. Without it, the best request stays an exit.",
+     "contexte": "Level 3."
+    },
+    {
+     "id": "GDC.4.S1.R5",
+     "type": "qcm",
+     "question": "\"we'll talk about it later,\" repeated for the 5th time with never a later, is:",
+     "options": [
+      "the punishment pause",
+      "the hiding pause",
+      "the expulsion pause",
+      "a real pause, just a slow one"
+     ],
+     "bonneReponse": 1,
+     "feedback": "a series of pauses that never lead to the conversation: avoidance dressed up as a tool.",
+     "contexte": "Still level 3."
+    },
+    {
+     "id": "GDC.4.S1.P1",
+     "type": "auto_positionnement",
+     "kicker": "Checking your prediction",
+     "rappelStockage": {
+      "exerciceId": "GDC.3.S5.PRED",
+      "etiquette": "Your bet from level 3",
+      "repli": "Think back to the bet you placed at the end of level 3: trying your 1st complete structured pause."
+     },
+     "question": "In level 3, you bet on your 1st complete structured pause. Verdict?",
+     "options": [
+      "It worked: request made, return kept",
+      "Tried, but one of the 3 moves slipped along the way",
+      "No chance came up, or didn't dare this time"
+     ],
+     "feedbacksParOption": [
+      "you already hold the antidote to the 4th horseman, only 3 lines are left to equip.",
+      "exactly the level you need: we move from protocol to reflex.",
+      "your map stays in your pocket, and this level adds 3 sentences that are useful well before the pause."
+     ],
+     "stocke": true
+    }
+   ],
+   "fiche": {
+    "titre": "the bridge, from spotting to replacing",
+    "resume": "Take stock of your observation phase: your **reflexes** (level 1), the **climb** of a fight (level 2), your emergency exit (level 3). One link is missing: what do you say when you stay in the room? That's the four **horsemen**, criticism, contempt, defensiveness, stonewalling, the voice your reflexes take. The counterintuitive point: you don't change your temperament, you replace **lines**, written cold, ready to come out hot.",
+    "contenu": "Why lines rather than a general resolution? Because in the middle of an escalation, as you saw in level 2, the body is a step ahead of the mind: good overall intentions don't survive the 3rd rung, but a sentence that's already ready does. The principle is the same as for your pause sentence: what has been rehearsed cold comes out under pressure, the rest doesn't.\n\nA note on fairness, the same one as with every tool: this level equips your own lines. You'll inevitably recognize the horsemen in the other person too. The rule of hypothesis over verdict applies, and the useful reflex is still to start with your own. A replacement line is applied like a pause: on yourself first.\n\nOne last point of framing: stonewalling has a special status. Its complete antidote, you've already built it: it's the pause with a return ticket. Session 4 will make the link official. Until then, sessions 2 and 3 take care of the 2 most talkative horsemen, criticism and contempt."
+   },
+   "exercices": [
+    {
+     "id": "GDC.4.S1.E1",
+     "type": "tri",
+     "consigne": "Sort these 6 items: observation gains (levels 1 to 3), or project of this level?",
+     "categories": [
+      "Observation gains (levels 1 to 3)",
+      "Project of this level"
+     ],
+     "items": [
+      {
+       "texte": "spotting the tipping point from the 4 signs",
+       "categorie": 0
+      },
+      {
+       "texte": "replacing \"you never do anything\" with a targeted complaint",
+       "categorie": 1
+      },
+      {
+       "texte": "asking for a pause with a return ticket",
+       "categorie": 0
+      },
+      {
+       "texte": "answering your own contempt reflex with an eye-level sentence",
+       "categorie": 1
+      },
+      {
+       "texte": "naming your tendency and the argument's tendency",
+       "categorie": 0
+      },
+      {
+       "texte": "owning 2% of your part instead of pleading",
+       "categorie": 1
+      }
+     ],
+     "feedback": "column 2 is the level's 3 replacement lines, plus the link with your pause."
+    },
+    {
+     "id": "GDC.4.S1.E2",
+     "type": "qcm",
+     "question": "The 4 horsemen are the 4 ways of talking that damage a relationship most: criticism, contempt, defensiveness, stonewalling. Which of the 4 targets the person rather than the act?",
+     "options": [
+      "defensiveness",
+      "stonewalling",
+      "criticism",
+      "none, they all target the act"
+     ],
+     "bonneReponse": 2,
+     "feedback": "criticism turns \"you didn't warn me\" into \"you're selfish\": that's the slide from the act to the person. Contempt will go even further, adding superiority.",
+     "contexte": "Bridge to Communication and listening, level 4."
+    },
+    {
+     "id": "GDC.4.S1.E3",
+     "type": "association",
+     "consigne": "Match each reflex from level 1 with the voice it takes in the middle of an escalation.",
+     "gauche": [
+      "attacking",
+      "justifying yourself",
+      "going quiet or fleeing",
+      "soothing at all costs"
+     ],
+     "droite": [
+      "defensiveness",
+      "stonewalling",
+      "criticism or contempt",
+      "no horseman: a fake calm that buries the subject without settling it"
+     ],
+     "paires": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "feedback": "the 4th reflex doesn't shout, but it robs the discussion of its ending: we'll come back to it at the very end of the dimension."
+    },
+    {
+     "id": "GDC.4.S1.E4",
+     "type": "qcm",
+     "question": "It's escalating. 4 lines come to mind. Which one is criticism, the one that has slid from the act to the person?",
+     "options": [
+      "\"wait, we said primer first, right?\"",
+      "\"you always do everything halfway, that's your problem\"",
+      "\"forget it, do what you want,\" and you leave the room",
+      "\"me? You're the one who changed the plan!\""
+     ],
+     "bonneReponse": 1,
+     "feedback": "option a stays on the act, c is stonewalling in action, d is defensiveness. Option b generalizes and judges the person: the horseman session 2 is going to disarm.",
+     "contexte": "Saturday DIY: you're repainting the bedroom, and «p»'s method seems absurd to you."
+    },
+    {
+     "id": "GDC.4.S1.E5",
+     "type": "auto_positionnement",
+     "question": "Thread of the level. In the middle of an escalation, which voice comes out most often, the one that comes out all by itself? (Also note separately: switching lines live, today, seems doable if the sentence is ready, doable cold but almost impossible hot, or out of reach for now?)",
+     "options": [
+      "Criticism, the reproach aimed at the person",
+      "Contempt, the sarcasm or the look from above",
+      "Defensiveness, the file of justifications",
+      "Stonewalling, the silence or the exit"
+     ],
+     "feedbackCommun": "no right answer: your answers are saved, and session 5 will build your map starting with that horseman.",
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "GDC.4.F1",
+    "texte": "your reflexes speak with the voice of the 4 horsemen: attacking becomes criticism or contempt, justifying yourself becomes defensiveness, going quiet becomes stonewalling. You don't replace a temperament, you replace lines: 4 replacement sentences, written cold, ready to come out hot. The pause from level 3 is already the 4th."
+   },
+   "action": {
+    "declencheur": "tonight, 5 quiet minutes, with the replay of your reference argument already broken down.",
+    "action": "reread it and highlight the line that comes back most often from your mouth. Name its horseman. That's the one this week will replace first.",
+    "variante": "each of you guesses your own dominant horseman, never the other's, then compare if you feel like it. We always start with ourselves.",
+    "varianteBis": "write that line word for word, just as it really comes out. You only replace well what you've seen head-on.",
+    "varianteBisLabel": "Solo variation"
+   },
+   "aDemain": "tomorrow, the 1st replacement: criticism gives way to the targeted complaint."
+  },
+  {
+   "numero": 2,
+   "titre": "criticism, aim at the act, never the person",
+   "rappels": [
+    {
+     "id": "GDC.4.S2.R1",
+     "type": "qcm",
+     "question": "Your reflex to attack, in the middle of an escalation, takes the voice of:",
+     "options": [
+      "defensiveness",
+      "criticism or contempt",
+      "stonewalling",
+      "no horseman"
+     ],
+     "bonneReponse": 1,
+     "feedback": "attacking speaks in reproaches aimed at the person, and sometimes from above. That's today's project and tomorrow's.",
+     "contexte": "Yesterday."
+    },
+    {
+     "id": "GDC.4.S2.R2",
+     "type": "vrai_faux",
+     "affirmation": "The goal of this level is to become a calm person who never criticizes anything again.",
+     "bonneReponse": false,
+     "feedback": "false. The goal is to replace lines, not a temperament: 4 replacement sentences, prepared cold. The right to grumble stays intact, it's the target that changes."
+    }
+   ],
+   "fiche": {
+    "titre": "criticism, aim at the act, never the person",
+    "resume": "1st horseman down. **Criticism** isn't complaining, it's the slide from the act to the person: \"you didn't take out the trash\" is about a fact, \"you're selfish\" judges a human being. The antidote is the **targeted complaint**: state the precise **fact**, your **feeling** with \"I\", and the concrete **need**, with no judgment. Rule of thumb: as soon as \"you are\" shows up, replace it with \"when\" plus a fact.",
+    "contenu": "Why does the targeted complaint protect the bond better than polite silence? Because the unspoken problem doesn't disappear: it piles up, and comes back later as a criticism loaded to the brim, often at the worst moment. Saying the fact while it's small takes the fuel away from the future fight. You recognize the cousin of this idea: it's the soft startup you met in level 3, full-blast version.\n\n2 notes on use. First, \"always\" and \"never\": you've known them since level 2, it's generalization, the 1st accelerator. In a targeted complaint they're banned, because they turn a dated fact into a permanent trial, and a trial isn't settled, it's pleaded. Second, sincerity: aiming at the act isn't an exercise in diplomacy, it's an exercise in precision. You have every right to be furious. Anger said with \"I\" about a precise fact remains information, the same anger said with \"you are\" becomes an attack.\n\nOne last word for the live moment: the targeted complaint is prepared like the pause sentence, cold, on your most frequent cases: under pressure you don't compose, you recite what already exists."
+   },
+   "exercices": [
+    {
+     "id": "GDC.4.S2.E1",
+     "type": "vrai_faux",
+     "affirmation": "Giving up criticism means giving up pointing out what's wrong.",
+     "bonneReponse": false,
+     "feedback": "false. The targeted complaint says everything about the problem, fact, feeling, need. It only gives up judging the person. It's even the opposite of giving up: the problem is better put."
+    },
+    {
+     "id": "GDC.4.S2.E2",
+     "type": "qcm",
+     "question": "Worry makes \"you never take anything seriously\" rise in you. Which version is the targeted complaint?",
+     "options": [
+      "\"you never take your health seriously, it's irresponsible\"",
+      "\"do what you want, it's your health after all\"",
+      "\"when the appointment gets pushed back with no new date, I worry all week, and I need us to set one tonight\"",
+      "\"I never cancel my appointments, you'll notice\""
+     ],
+     "bonneReponse": 2,
+     "feedback": "fact, feeling, need, zero judgment. Option a judges the person, b buries it in fake calm, d pleads your case instead of laying out the problem.",
+     "contexte": "«p» has pushed back the medical appointment you've been talking about for weeks, again."
+    },
+    {
+     "id": "GDC.4.S2.E3",
+     "type": "qcm",
+     "question": "In the targeted complaint, what is the 3rd step, the concrete need, for?",
+     "options": [
+      "softening the tone out of politeness",
+      "giving «p» a possible action: without a named need, the complaint stays a reproach with no way out",
+      "proving you were right",
+      "nothing, it's optional"
+     ],
+     "bonneReponse": 1,
+     "feedback": "the fact opens the file, the feeling says what's at stake, the need gives the way out. A complaint without a need leaves the other person guessing, and guessing under tension rarely goes well."
+    },
+    {
+     "id": "GDC.4.S2.E4",
+     "type": "remise_en_ordre",
+     "consigne": "Put the targeted complaint back in the order of its 3 steps.",
+     "items": [
+      "I need a call when you know you're coming home late",
+      "when dinner goes cold with no word",
+      "I feel like I'm in the way"
+     ],
+     "ordreCorrect": [
+      1,
+      2,
+      0
+     ],
+     "feedback": "the fact, the feeling, the need. The order can get jumbled in real life. What isn't negotiable is the absence of judgment about the person."
+    },
+    {
+     "id": "GDC.4.S2.E5",
+     "type": "association",
+     "consigne": "Match each sentence opening with what it announces.",
+     "gauche": [
+      "\"when you leave without...\"",
+      "\"you're really...\"",
+      "\"you never think about...\"",
+      "\"I feel...\""
+     ],
+     "droite": [
+      "a generalization, the accelerator that turns the fact into a trial",
+      "a dated fact: the targeted complaint can follow",
+      "a feeling with \"I\": the information gets through without attacking",
+      "a judgment of the person: criticism has been launched"
+     ],
+     "paires": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     "feedback": "the start of the sentence is the cockpit: that's where the replacement is played, not at the end."
+    }
+   ],
+   "memo": {
+    "id": "GDC.4.F2",
+    "texte": "criticism slides from the act to the person. The targeted complaint goes the other way in 3 steps: the precise fact, the feeling with \"I\", the concrete need. \"Always\" and \"never\" are banned. The replacement signal: when \"you are\" rises, open with \"when\" plus a fact. Prepared cold, like the pause sentence."
+   },
+   "action": {
+    "declencheur": "tonight, cold, then at the next everyday irritation, even a tiny one and even outside the couple.",
+    "action": "write the targeted-complaint version of the line you highlighted yesterday, fact, feeling, need, in your own words, and say it out loud once. At the next real irritation, try the format live.",
+    "variante": "give yourselves a light code for calm days: when one of you hears an \"always\" or a \"never,\" they can ask \"specific fact?\", with no trial.",
+    "varianteBis": "the action count the rungs from level 2 comes back here, its window has arrived: at the next escalation, mentally count the notches and note at which rung your criticism wanted to come out. That's your injection point for the targeted complaint.",
+    "varianteBisLabel": "Solo variation"
+   },
+   "aDemain": "tomorrow, the most corrosive horseman: contempt, and stepping down from the pedestal."
+  },
+  {
+   "numero": 3,
+   "titre": "contempt, stepping down from the pedestal",
+   "rappels": [
+    {
+     "id": "GDC.4.S3.R1",
+     "type": "qcm",
+     "question": "Which of these sentences is a targeted complaint?",
+     "options": [
+      "\"you're so messy, it's discouraging\"",
+      "\"when the papers sit on the table for a week, I get lost in them, and I need us to find them a tray\"",
+      "\"leave it, I'll tidy up, as usual\"",
+      "\"at least I put my things away\""
+     ],
+     "bonneReponse": 1,
+     "feedback": "fact, feeling, need. The other 3 judge, disappear or plead.",
+     "contexte": "Yesterday."
+    },
+    {
+     "id": "GDC.4.S3.R2",
+     "type": "vrai_faux",
+     "affirmation": "A precise, dated complaint damages the bond more than a polite silence that avoids the subject.",
+     "bonneReponse": false,
+     "feedback": "false. Silence piles up and will come back loaded. The targeted complaint empties the file while it's small. Speaking early and fairly protects better than staying quiet for a long time."
+    }
+   ],
+   "fiche": {
+    "titre": "contempt, stepping down from the pedestal",
+    "resume": "2nd horseman, the most toxic of the 4. **Contempt** isn't stronger anger, it's a change of **floor**: anger talks about the act, contempt talks about the person, from above, sarcasm, eye rolls, teacher voice. The antidote: stepping down from the **pedestal**, saying the same thing again at **eye level**. The test: if your sentence could come out with a little laugh of superiority, it's contempt.",
+    "contenu": "Why does contempt cost so much? Because it attacks the one thing an argument should spare: the status of teammate. You can argue hard and still stay 2 people at the same height. As soon as a floor appears, the person below no longer defends their point of view, they defend their dignity, and no subject gets settled at that price. That's also why the deep antidote isn't played out during the argument: what protects a couple from contempt is the esteem kept up between arguments, the gestures that say \"I see you.\" That project belongs to the Love languages dimension. Here, we equip the live moment, and the live moment is the step down.\n\nA word of honesty: contempt is the horseman we hate admitting to. Almost nobody says they're contemptuous, but almost everyone has rolled their eyes at some point. Look for the small forms, that's where it lives: the pointed sigh, the teacher voice, the \"obviously\" that drags on. Spotting them in yourself isn't accusing yourself, it's taking back the wheel, a map, not a cage.\n\nAnd the line that matters: contempt that is no longer an occasional horseman but the permanent climate, with repeated humiliation and fear on the other side, no longer belongs to this level or to any replacement line. The safeguard from the opening applies, without hesitation."
+   },
+   "exercices": [
+    {
+     "id": "GDC.4.S3.E1",
+     "type": "association",
+     "consigne": "Match each sentence with its floor.",
+     "gauche": [
+      "\"I'm angry: the appointment got canceled again\"",
+      "\"bravo, world champion of organization\"",
+      "\"leave it, I'll do it, you and paperwork...\"",
+      "\"I can't get myself understood, let me rephrase\""
+     ],
+     "droite": [
+      "contempt as sarcasm: the floor above",
+      "anger at eye level: the information gets through",
+      "stepping down from the pedestal: the antidote at work",
+      "contempt as soft belittling: the floor above, calm version"
+     ],
+     "paires": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     "feedback": "anger and contempt aren't told apart by volume: they're told apart by floor."
+    },
+    {
+     "id": "GDC.4.S3.E2",
+     "type": "qcm_multi",
+     "question": "Among these 6 signals, which ones announce that contempt has just walked into the room? Several answers expected.",
+     "options": [
+      "eyes rolled while «p» talks",
+      "a voice that rises while staying on the fact",
+      "a mocking imitation of what was just said",
+      "\"when you tidy the garage without asking me, I lose my bearings\"",
+      "the teacher tone that explains life",
+      "a 3-second silence to think"
+     ],
+     "bonnesReponses": [
+      0,
+      2,
+      4
+     ],
+     "feedback": "option b is anger at eye level, d a targeted complaint, f a simple breath. Contempt is recognized by the height taken, not by the noise made."
+    },
+    {
+     "id": "GDC.4.S3.E3",
+     "type": "qcm",
+     "question": "You feel \"you can't even go ring the bell\" rising. Which line steps down from the pedestal without dropping the subject?",
+     "options": [
+      "\"fine, I'll go myself, like for everything else\"",
+      "\"forget it, you never dare anything anyway\"",
+      "\"this noise wears me out and I don't dare go either: shall we ring together, or write a note?\"",
+      "you go up yourself, slamming the door, that'll make the point"
+     ],
+     "bonneReponse": 2,
+     "feedback": "it keeps the subject, owns your own share of difficulty and offers a team-level move. Options a and b look down from above, d leaves the discussion with no ticket.",
+     "contexte": "The neighbor upstairs is throwing a party again, and «p» refuses to go talk to them, again."
+    },
+    {
+     "id": "GDC.4.S3.E4",
+     "type": "vrai_faux",
+     "affirmation": "Contempt is mostly corrected during the argument, by watching your sentences.",
+     "bonneReponse": false,
+     "feedback": "false. Live, you can step down from the pedestal, and that's valuable. But the deep protection is built between arguments, in the esteem you keep up. The replacement line handles the fire, not the ground."
+    },
+    {
+     "id": "GDC.4.S3.E5",
+     "type": "auto_positionnement",
+     "question": "Thread of the level, midpoint data. Of the level's 3 replacement lines, which would cost you the most in the middle of the moment: the targeted complaint (aiming at the act when the person exasperates me), stepping down from the pedestal (letting go of the height), or owning my part (saying my 2% before defending myself)? (Also note separately the one that already comes out almost naturally.)",
+     "options": [
+      "The targeted complaint, aiming at the act when the person exasperates me",
+      "Stepping down from the pedestal, letting go of the height",
+      "Owning my part, saying my 2% before defending myself"
+     ],
+     "feedbackCommun": "no right answer: your answers are saved, the map in session 5 will put your costliest line at the top of the pile.",
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "GDC.4.F3",
+    "texte": "contempt isn't stronger anger, it's a floor: anger talks about the fact, contempt talks about the other person's place, sarcasm, eye rolls, teacher voice. Live antidote: step down from the pedestal, say the same information again at eye level. The test: if the sentence can be said with a laugh of superiority, it's contempt. The deep work happens between arguments."
+   },
+   "action": {
+    "declencheur": "today, at the 1st sentence from above you catch yourself thinking, about «p» or about anyone.",
+    "action": "step it down in silence: rephrase the same idea at eye level, as if you were talking to someone you respect as an equal. It's pedestal-descent training, nobody needs to know.",
+    "variante": "tell «p» 1 specific thing you appreciate, in 1 sentence, on no special occasion. 1 one-off gesture, not a program: the full program lives in Love languages.",
+    "varianteBis": "note the small form of contempt that slips out of you most, sigh, \"obviously,\" teacher voice. Naming it is already hearing it coming.",
+    "varianteBisLabel": "Solo variation"
+   },
+   "aDemain": "tomorrow, the last 2 horsemen at once: your part against defensiveness, your pause against stonewalling."
+  },
+  {
+   "numero": 4,
+   "titre": "defensiveness and stonewalling, your part then your pause",
+   "rappels": [
+    {
+     "id": "GDC.4.S4.R1",
+     "type": "qcm",
+     "question": "What distinguishes contempt from anger:",
+     "options": [
+      "the volume",
+      "the length of the sentences",
+      "the floor: anger talks about the fact, contempt talks about the other person's place",
+      "nothing, it's the same"
+     ],
+     "bonneReponse": 2,
+     "feedback": "you can be very angry at eye level, and very contemptuous in a soft voice. The floor is what makes the horseman.",
+     "contexte": "Yesterday."
+    },
+    {
+     "id": "GDC.4.S4.R2",
+     "type": "vrai_faux",
+     "affirmation": "When my own contempt is rising, the live antidote is to say the same information again at eye level.",
+     "bonneReponse": true,
+     "feedback": "true. Stepping down from the pedestal keeps the content and changes the floor. The deeper work, meanwhile, happens between arguments."
+    }
+   ],
+   "fiche": {
+    "titre": "defensiveness and stonewalling, your part then your pause",
+    "resume": "2 horsemen at once, because you're already half equipped. **Defensiveness** first: every remark is received as an accusation, and the answer turns into a counter-plea. Its antidote: **owning your part**, finding the true piece, even **2%**, and saying it first. Then **stonewalling**, presence with no reply or an exit with no word. Its antidote already exists: your **pause** from level 3, with its announcement and its return.",
+    "contenu": "Why does owning your part cost so much to say? Because defensiveness confuses 2 things: admitting a fact and losing the trial. But there is no trial, there's a problem for 2. Your 2% don't validate the other 98, they validate the exchange. The form matters: an owned part is precise and sincere, \"that's true, I said yes without checking with you,\" not an \"I'm sorry if you took it the wrong way,\" which moves the blame onto the reception, nor a \"yes, but,\" which takes back with one hand what it gives with the other. Say the part, take 1 second of stillness, and only then open the discussion on the rest: the sequence fits in 3 short moves, and it changes the temperature of the room.\n\nOn the stonewalling side, a word of connection. When you feel your voice cutting out and the urge to disappear, you're exactly at the crossing of levels 2 and 3: flooding is often near, and the best replacement line isn't one more sentence, it's your pause sentence, the 3 pieces, the ticket. Stonewalling says \"I'm no longer here\" without saying it. The pause says \"I'll be back\" and dates it. Same need to step out, opposite message, and you have nothing new to learn: just to pull out the card that's already written.\n\nOne last note on fairness: owning your part is prescribed to yourself, like everything else. Demanding «p»'s 2% before giving yours is already pleading."
+   },
+   "exercices": [
+    {
+     "id": "GDC.4.S4.E1",
+     "type": "qcm",
+     "question": "Why does defensiveness systematically make the exchange fail?",
+     "options": [
+      "because it's impolite",
+      "because it turns the discussion into 2 parallel pleas where nobody listens",
+      "because it takes too long",
+      "it doesn't make it fail if the arguments are good"
+     ],
+     "bonneReponse": 1,
+     "feedback": "the quality of the arguments changes nothing: 2 lawyers pleading at the same time don't hear each other. Owning your part breaks the symmetry, and listening becomes possible again."
+    },
+    {
+     "id": "GDC.4.S4.E2",
+     "type": "qcm",
+     "question": "\"you got this at the last minute, didn't you?\" It stings, and it's partly true. Your defensiveness offers \"I spent hours looking, thanks a lot.\" Which line gives the owned part?",
+     "options": [
+      "\"I've been thinking about it for hours, you exaggerate as always\"",
+      "\"it's true, I started too late, and that doesn't say what you mean to me: I'll make it up this weekend\"",
+      "\"I'm sorry if you take it badly\"",
+      "\"and your own gift in March, shall we talk about that?\""
+     ],
+     "bonneReponse": 1,
+     "feedback": "an owned fact, precise, then what comes next. Option a pleads, c moves the blame onto the reception, d counterattacks: 3 faces of the same defensiveness.",
+     "contexte": "«p» opens your birthday gift and their face closes."
+    },
+    {
+     "id": "GDC.4.S4.E3",
+     "type": "tri",
+     "consigne": "Sort these 6 answers to a remark: owned part, or disguised defensiveness?",
+     "categories": [
+      "Owned part",
+      "Disguised defensiveness"
+     ],
+     "items": [
+      {
+       "texte": "\"that's true, I forgot to tell you\"",
+       "categorie": 0
+      },
+      {
+       "texte": "\"yes but you don't warn me either\"",
+       "categorie": 1
+      },
+      {
+       "texte": "\"you're right about the time, I was late\"",
+       "categorie": 0
+      },
+      {
+       "texte": "\"I'm sorry if you took it badly\"",
+       "categorie": 1
+      },
+      {
+       "texte": "\"exactly, I said yes without asking you\"",
+       "categorie": 0
+      },
+      {
+       "texte": "\"granted, but that's not the point\"",
+       "categorie": 1
+      }
+     ],
+     "feedback": "the 3 real ones state a bare fact. The 3 fake ones take it back right away, with the but, the if or the off-topic."
+    },
+    {
+     "id": "GDC.4.S4.E4",
+     "type": "vrai_faux",
+     "affirmation": "Owning your part means taking on responsibility for the whole problem.",
+     "bonneReponse": false,
+     "feedback": "false. You own a piece, not the whole file: 1 fact, 1 second of stillness, and the rest can be discussed, better than before."
+    },
+    {
+     "id": "GDC.4.S4.E5",
+     "type": "remise_en_ordre",
+     "consigne": "Put the sequence of owning your part back in order.",
+     "items": [
+      "discuss the rest, calmly, if there's any left",
+      "listen to the remark to the end without cutting in",
+      "say the part first, precise and sincere",
+      "look for the true piece, even 2%"
+     ],
+     "ordreCorrect": [
+      1,
+      3,
+      2,
+      0
+     ],
+     "feedback": "the hardest part is listening to the end: defensiveness cuts in before the sentence is over. Holding on until the period is already half the antidote."
+    }
+   ],
+   "memo": {
+    "id": "GDC.4.F4",
+    "texte": "defensiveness pleads, owning your part listens: find the true piece, even 2%, say it first, discuss the rest after. Neither \"yes but\" nor \"I'm sorry if\": one fact, sincere and precise. Stonewalling, meanwhile, is disarmed in advance: its antidote is your pause from level 3, announcement and return. The 2% are prescribed to yourself."
+   },
+   "action": {
+    "declencheur": "the next remark that stings, from «p» or from anyone, today or tomorrow.",
+    "action": "before any answer, look for the true piece and say it first, even a tiny one. Notice what it changes in the next sentence.",
+    "variante": "at your next calm moment together, each tell 1 memory of an argument where a simple \"that's true\" would have changed everything. Without replaying the argument.",
+    "varianteBis": "the 3-piece sentence from level 3 comes back here, its window has arrived: say it again out loud once, cold. It is officially your replacement line for the 4th horseman.",
+    "varianteBisLabel": "Solo variation"
+   },
+   "aDemain": "tomorrow, the assembly: the tone that makes a line live or die, and your map of the 4."
+  },
+  {
+   "numero": 5,
+   "titre": "tone, text and your map of the 4",
+   "rappels": [
+    {
+     "id": "GDC.4.S5.R1",
+     "type": "qcm",
+     "question": "Facing a partly fair remark, owning your part means:",
+     "options": [
+      "taking it all on to get peace",
+      "saying the true piece first, even 2%, then discussing the rest",
+      "answering \"I'm sorry if you took it badly\"",
+      "listing your counterexamples"
+     ],
+     "bonneReponse": 1,
+     "feedback": "the 2% disarm more than 10 arguments: they prove you listened, and the rest gets discussed better.",
+     "contexte": "Yesterday."
+    },
+    {
+     "id": "GDC.4.S5.R2",
+     "type": "qcm",
+     "question": "\"you never think about others\" rises to your lips because «p» invited people over without warning. The targeted complaint says:",
+     "options": [
+      "\"you're so selfish, sometimes\"",
+      "\"when guests arrive without my knowing, I'm faced with a done deal, and I need us to check with each other before saying yes\"",
+      "\"fine, entertain without me\"",
+      "\"I would have asked, just so you know\""
+     ],
+     "bonneReponse": 1,
+     "feedback": "fact, feeling, need, zero judgment: the whole problem, without the person stuck on it."
+    }
+   ],
+   "fiche": {
+    "titre": "tone, text and your map of the 4",
+    "resume": "Last floor of the level: a replacement line is a **text** plus a **tone**. \"When you come home late without telling me, I worry\" can be a targeted complaint, or, with a sigh, contempt in disguise. 3 **traps** lurk: the **parrot** (reciting in the horseman's tone), the antidote-weapon (scoring points), the antidote-demand (requiring it from «p»). Then comes your **map of the 4**, 1 line per horseman.",
+    "contenu": "A word on feeling artificial, because it will happen: your first replacement lines will sound fabricated, to your ears and sometimes to the other person's. That's normal, and it isn't a trap: the parrot lies through tone, not through clumsiness. A new sentence said sincerely with words that are still stiff is worth infinitely more than the old fluent line. Fluency comes with use, never before.\n\nOn the map next: really write it, next to the one from level 3 or on the back. The order matters: put at the top the line for your dominant horseman, the one from day 1, doubled by the one that costs you the most if it's a different one. In the middle of an escalation you don't choose, you grab what's at the top of the pile. And give yourself a realistic rule of the game: 1 successful replacement per argument is a big win. You don't have to play all 4 cards at once, a single changed line changes the line coming back at you, and the whole ladder tilts a different way.\n\nOne last thread to what comes next: these 4 lines are loose parts. They still have to be assembled into a whole scene, from the start of a disagreement to its end. That's exactly the program of the next level, and your reference argument will serve as a complete testing ground.\n\nPromise for level 5: in level 5, you'll assemble everything in a single scene: leading a complete disagreement, from the 1st sentence to the last word, and turning your reference argument into a conversation that finally moves forward."
+   },
+   "exercices": [
+    {
+     "id": "GDC.4.S5.E1",
+     "type": "qcm",
+     "question": "The tone rises on both sides. 4 exits present themselves: which one is a real replacement line, text and tone aligned?",
+     "options": [
+      "\"when the keys disappear, I panic about the schedule: shall we pick a fixed spot for them tonight?\", said while searching with «p»",
+      "\"I won't say anything, you know very well why\", while rummaging noisily",
+      "\"when-the-keys-disappear-I-panic\", recited in an exasperated tone",
+      "\"I put mine away, just a remark\""
+     ],
+     "bonneReponse": 0,
+     "feedback": "fact, feeling, need, and a body that cooperates. Option c is the parrot, d a discreet pedestal, b a wall that talks.",
+     "contexte": "The car keys are nowhere to be found, it's the 2nd time this month, and you leave in 10 minutes."
+    },
+    {
+     "id": "GDC.4.S5.E2",
+     "type": "remise_en_ordre",
+     "consigne": "Put a successful replacement in the middle of an escalation back in order.",
+     "items": [
+      "pull out the replacement line, even a bit stiff",
+      "spot the voice rising, your horseman in the credits",
+      "accept that it sounds new, and let what follows come",
+      "hold back the automatic line for 1 second"
+     ],
+     "ordreCorrect": [
+      1,
+      3,
+      0,
+      2
+     ],
+     "feedback": "the second of restraint is the real athletic move: it opens the space where the prepared sentence can come out."
+    },
+    {
+     "id": "GDC.4.S5.E3",
+     "type": "qcm",
+     "question": "Why does the parrot fail even though its text is flawless?",
+     "options": [
+      "because the sentence is too long",
+      "because the tone and the body say the opposite of the text, and that's what people believe",
+      "because you'd have to say it twice",
+      "it doesn't fail: only the text counts"
+     ],
+     "bonneReponse": 1,
+     "feedback": "a message is carried first by something other than its words. Antidote text plus horseman tone equals horseman."
+    },
+    {
+     "id": "GDC.4.S5.E4",
+     "type": "tri",
+     "consigne": "Sort these 6 uses: faithful replacement line, or hijacked antidote?",
+     "categories": [
+      "Faithful replacement line",
+      "Hijacked antidote"
+     ],
+     "items": [
+      {
+       "texte": "your targeted complaint, said in still-stiff words but a sincere tone",
+       "categorie": 0
+      },
+      {
+       "texte": "\"at least I make sentences with I\"",
+       "categorie": 1
+      },
+      {
+       "texte": "\"it's true, I forgot,\" then 1 second of silence",
+       "categorie": 0
+      },
+      {
+       "texte": "\"rephrase that properly, we learned how\"",
+       "categorie": 1
+      },
+      {
+       "texte": "your pause sentence, with a return ticket, said calmly",
+       "categorie": 0
+      },
+      {
+       "texte": "the perfect targeted complaint, served with a teacher's sigh",
+       "categorie": 1
+      }
+     ],
+     "feedback": "b is the weapon, d the demand, f the parrot. The sincere stiffness of a isn't a trap: it's a new sentence."
+    },
+    {
+     "id": "GDC.4.S5.E5",
+     "type": "auto_positionnement",
+     "kicker": "Verdict of the thread",
+     "rappelStockage": {
+      "exerciceId": "GDC.4.S1.E5",
+      "etiquette": "Your dominant horseman (day 1)",
+      "repli": "Think back to the dominant horseman you spotted on day 1: the one whose line goes at the top of the pile."
+     },
+     "question": "Assemble your map. Line no. 1, the one that goes at the top of the pile for the reference argument: the targeted complaint, the stepping-down sentence, the opening \"that's true,\" or the pause sentence? (Then, for the 1st live try, do you feel ready to watch for the chance, on board in principle but worried about the reflex, or not there yet, starting cold?)",
+     "options": [
+      "The targeted complaint",
+      "The stepping-down sentence",
+      "The opening \"that's true\"",
+      "The pause sentence"
+     ],
+     "feedbackCommun": "the 3 outcomes are equally good: a map is also learned by rereading it cold. Whether you're ready (the sentence is prepared), on board but worried about the reflex, or not there yet (you'll start outside an argument), your answers are saved for the start of level 5.",
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "GDC.4.F5",
+    "texte": "a replacement line is a text plus a tone: the parrot recites in the horseman's voice, the weapon uses it to score points, the demand requires it from the other. One fix: aim at the goal, be heard without hurting. Your map of the 4 fits in 4 lines, dominant horseman at the top, and 1 successful replacement per argument is a win."
+   },
+   "action": {
+    "declencheur": "tonight to write, then the next real escalation with «p».",
+    "action": "write your map of the 4, 1 line per horseman in your own words, dominant line at the top, and slip it in with the one from level 3. At the next real escalation, try 1 replacement, just 1. Place your bet, checked at the start of level 5: the replacement will come out live. Or you'll see the horseman but the old line will leave faster. Or the chance won't come up this time. All 3 outcomes will feed what follows, none is a failure.",
+    "variante": "show your map to «p» cold, as information about you, not a contract: \"here's what I'm trying to change in how I argue.\"",
+    "varianteBis": "reread your map once a day until level 5, 20 seconds is enough. In the middle of an escalation, you grab what you've reread.",
+    "varianteBisLabel": "Solo variation",
+    "saisie": {
+     "id": "GDC.4.S5.PRED",
+     "etiquette": "Your bet for level 5",
+     "placeholder": "The replacement will come out live / I'll see the horseman but the old line will leave faster / no chance this time"
+    }
+   }
+  }
+ ],
+ "quiz": {
+  "seuil": 7,
+  "questions": [
+   {
+    "id": "GDC.4.Q1",
+    "type": "qcm",
+    "question": "The central principle of this level:",
+    "options": [
+     "becoming a calm person who no longer argues",
+     "you don't replace a temperament, you replace lines: 4 replacement sentences prepared cold",
+     "avoiding the subjects that cause friction",
+     "always letting «p» speak first"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.4.Q2",
+    "type": "vrai_faux",
+    "affirmation": "Giving up criticism means keeping to yourself what's wrong.",
+    "bonneReponse": false
+   },
+   {
+    "id": "GDC.4.Q3",
+    "type": "qcm",
+    "question": "Which of these sentences is a targeted complaint?",
+    "options": [
+     "\"you're so careless with the plants, it's crazy\"",
+     "\"when watering skips a week, I watch everything turn yellow, and I need us to set a shared reminder\"",
+     "\"leave it, I'll take care of the plants, like the rest\"",
+     "\"me, my plants, they're doing great\""
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.4.Q4",
+    "type": "qcm",
+    "question": "What makes contempt the most toxic horseman:",
+    "options": [
+     "its volume",
+     "its frequency",
+     "its floor: it doesn't aim at the fact, it aims at the other person's place, from above",
+     "its length"
+    ],
+    "bonneReponse": 2
+   },
+   {
+    "id": "GDC.4.Q5",
+    "type": "vrai_faux",
+    "affirmation": "Stepping down from the pedestal settles contempt once and for all.",
+    "bonneReponse": false
+   },
+   {
+    "id": "GDC.4.Q6",
+    "type": "qcm",
+    "question": "Facing a partly fair remark, owning your part:",
+    "options": [
+     "takes it all on to get peace",
+     "says the true piece first, even 2%, then discusses the rest",
+     "answers \"I'm sorry if you took it badly\"",
+     "waits for «p» to own their part first"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.4.Q7",
+    "type": "qcm",
+    "question": "The official antidote to stonewalling is:",
+    "options": [
+     "speaking louder to break through the silence",
+     "the pause from level 3, with announcement and return ticket",
+     "waiting for it to pass",
+     "leaving the room without a word, but nicely"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.4.Q8",
+    "type": "qcm",
+    "question": "Your targeted complaint is perfect on paper, but served with a sigh and eye rolls. Result:",
+    "options": [
+     "it works, only the text counts",
+     "it's the parrot: the tone says the opposite of the text, and the tone is what people believe",
+     "it half works",
+     "it's the antidote-demand"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.4.Q9",
+    "type": "qcm",
+    "question": "During a pause, the sign that it's no longer one:",
+    "options": [
+     "you walk at a good pace",
+     "your mind has an opponent: trial, plea or injustice replayed over and over",
+     "you listen to music",
+     "you check the time of your return"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.4.Q10",
+    "type": "qcm",
+    "question": "\"and while we're at it, there's also the budget, and your parents, and the vacation...\" Which escalation accelerator is that?",
+    "options": [
+     "generalization",
+     "switching targets",
+     "widening the file",
+     "disguised sarcasm"
+    ],
+    "bonneReponse": 2
+   }
+  ],
+  "messageValidation": "level 4 passed, and with it your entry into the Practice phase. Your observation gains have become moves: the targeted complaint against criticism, stepping down against contempt, the 2% against defensiveness, and your pause promoted to official antidote for stonewalling. Your map of the 4 joins the one from level 3: you're now trained for the live moment, 1 replacement at a time. In level 5, you'll put it all together in a single scene: leading a complete disagreement, from the 1st sentence to the last word, and turning your reference argument into a conversation that finally moves forward.",
+  "messageEchec": "not yet, and that's useful information rather than a problem: 4 new lines in 1 week is real volume, and consolidation is meant to be revisited. Reread the lesson cards for sessions 2, 3 and 4, let it rest for a day, then retake the quiz. You'll soon be ready to pass, and your map of the 4 will be waiting in the same place."
+ },
+ "sources": [
+  "Gottman, J. et Silver, N. : les 4 cavaliers (critique, mépris, défensive, mur) et leurs antidotes (la plainte sans blâme, la culture d'appréciation, la prise de responsabilité, l'auto-apaisement), en continuité directe avec la dimension Communication et écoute.",
+  "Rosenberg, M. : la communication non violente, pour la structure en « je » (fait, ressenti, besoin) de la plainte ciblée.",
+  "Le rôle du canal non verbal dans la réception d'un message, travaux classiques de psychologie de la communication, vulgarisés prudemment.",
+  "Gollwitzer, P. : les intentions d'implémentation, arrière-plan du format des actions du jour."
+ ],
+ "special": null
+}

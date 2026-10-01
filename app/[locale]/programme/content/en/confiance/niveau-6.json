@@ -1,0 +1,818 @@
+{
+  "id": "CFS.6",
+  "dimension": "confiance",
+  "niveau": 6,
+  "titre": "jealousy and insecurities",
+  "phase": "pratiquer",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "the alarm and the messenger",
+      "rappels": [
+        {
+          "id": "CFS.6.S1.R1",
+          "type": "qcm",
+          "question": "The steering question offered 3 routes:",
+          "options": [
+            "comfort, solutions, presence",
+            "the past, the present, the future",
+            "listening, talking, waiting"
+          ],
+          "bonneReponse": 0,
+          "feedback": "5 seconds of asking to leave from the right platform. It will come in handy this week on trickier ground.",
+          "contexte": "Level 5."
+        },
+        {
+          "id": "CFS.6.S1.R2",
+          "type": "vrai_faux",
+          "affirmation": "Validating someone's emotion necessarily means agreeing with their analysis.",
+          "bonneReponse": false,
+          "feedback": "false. You validate the emotion, not the analysis. Hold on to that nuance: it's at the heart of this level, in both directions.",
+          "contexte": "Level 5."
+        },
+        {
+          "id": "CFS.6.S1.R3",
+          "type": "qcm",
+          "question": "The difference between supporting and taking the wheel is:",
+          "options": [
+            "the amount of help given",
+            "making someone capable rather than doing it for them",
+            "the speed of execution"
+          ],
+          "bonneReponse": 1,
+          "feedback": "and in session 4 you'll see what the wheel becomes when it's taken over a whole life. This level draws the line.",
+          "contexte": "Level 5."
+        },
+        {
+          "id": "CFS.6.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Checking your prediction",
+          "rappelStockage": {
+            "exerciceId": "CFS.5.S5.PRED",
+            "etiquette": "Your level 5 bet (apply your support focus once)",
+            "repli": "Think back to the support focus you chose at the end of level 5: the steering question, validating before helping, invisible support, or leaving the wheel."
+          },
+          "question": "Your level 5 bet: apply your support focus once and note in 1 sentence what it produced. Where are you?",
+          "options": [
+            "Applied and noted",
+            "Applied, noticed afterward",
+            "No chance this week"
+          ],
+          "feedbacksParOption": [
+            "great. Your sentence tells of support that left from the right platform, or a wheel you let go of: keep it, it's exactly the muscle you'll use here.",
+            "completely valid. The gesture happened, and awareness always trails a beat behind at first.",
+            "perfectly fine too. Your focus is still chosen, and chances to support someone never stay away for long. If you like, note the next likely chance in 1 sentence."
+          ],
+          "stocke": true
+        }
+      ],
+      "fiche": {
+        "titre": "the alarm that means well",
+        "resume": "Welcome to the Mastery stage, levels 6 to 10. We start with the most intimate ground: **jealousy**. It isn't proof of love, it's **counterfeit money**: it measures the **fear of losing**, not love. It's your attachment alarm going off, and an alarm detects fear, never lies. This week: **listen to the messenger** without obeying it.",
+        "contenu": "Promise kept: level 5 ended with these words, \"In level 6, you enter mastery through the most delicate door: understanding what jealousy is trying to tell you, and calming insecurity at its source, without ever feeding it with checking.\" Here we are.\n\nWhy does the alarm ring so loudly for some people and so late for others? The volume was set in each person's history: attachment style, betrayals lived through, sometimes long before this couple. Understanding your setting helps enormously, on one condition: don't shrink yourself down to it. Jealousy is not an identity, \"I'm just like that.\" It's an inner weather that you can work on, and this level is exactly that training. Another reassuring point: a sensitive alarm is not a manufacturing defect, it's a protection system that learned to overreact, often for good historical reasons. You don't punish it, you retrain it. The week does that in 2 projects: taking apart the stories doubt writes, starting tomorrow, then defusing the checking loop, in session 3. And if, as you read all this, you're thinking mostly about «p»'s alarm rather than your own: session 4 is dedicated to you."
+      },
+      "exercices": [
+        {
+          "id": "CFS.6.S1.E1",
+          "type": "qcm",
+          "question": "Jealousy measures:",
+          "options": [
+            "the amount of love in the couple",
+            "the fear of losing, set by each person's history",
+            "the real likelihood of betrayal"
+          ],
+          "bonneReponse": 1,
+          "feedback": "neither a love thermometer nor a fact detector. It's a fear alarm, and a fear gets soothed, it doesn't get proven."
+        },
+        {
+          "id": "CFS.6.S1.E2",
+          "type": "qcm",
+          "question": "On the couch, «p» laughs while reading a message, then puts the phone down without a word. Something tightens in you. The accurate reading of that tightness is:",
+          "options": [
+            "proof that something is going on: that laugh hides a secret",
+            "information about my alarm: my fear is ringing, let's listen to the messenger before concluding",
+            "an order to check that phone at the first chance"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the tightness is real, and it's about you, not the message. It's the first reflex of mastery: hearing the alarm without obeying it or silencing it."
+        },
+        {
+          "id": "CFS.6.S1.E3",
+          "type": "vrai_faux",
+          "affirmation": "Jealousy is often the attachment alarm system going off: a fear detector, not a lie detector.",
+          "bonneReponse": true,
+          "feedback": "true. The heart of the bridge is right here: the alarm signals a need for security, never an established fact. You listen to the messenger, you don't condemn anyone over a ringtone.",
+          "contexte": "Bridge with Attachment and security, level 2 (no prerequisites)."
+        },
+        {
+          "id": "CFS.6.S1.E4",
+          "type": "association",
+          "consigne": "Match each sentence with what it really is.",
+          "gauche": [
+            "the more you love, the more you're jealous",
+            "I'm a jealous person, that's just how I am",
+            "my alarm is loud, my history set the volume",
+            "if the alarm is ringing, there must be a fire"
+          ],
+          "droite": [
+            "an accurate reading of the messenger",
+            "counterfeit money: jealousy measures fear, not love",
+            "mixing up a fear detector with a fact detector",
+            "a fixed identity, to trade for an inner weather you can work on"
+          ],
+          "paires": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          "feedback": "4 sentences you hear everywhere, only 1 that helps. Notice how gentle the right one is: it judges neither the alarm nor the person, it understands the setting."
+        },
+        {
+          "id": "CFS.6.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Red thread snapshot 1. Your most frequent trigger, the one that sets off the alarm most often, is:",
+          "options": [
+            "phones and screens: messages, laughter, notifications",
+            "the past: earlier stories, memories brought up",
+            "absences and hours: late arrivals, silences, evenings that drag on",
+            "third parties: a name that keeps coming up, a new closeness"
+          ],
+          "feedbacksParOption": [
+            "screens: the most modern and most frequent trigger, session 3 will be a big help to you.",
+            "the past: an alarm ringing over ghosts, session 2 will teach you to sort what exists from what gets written.",
+            "absences: emptiness is the favorite page of the novelist brain, you're going to learn to stop letting it write alone.",
+            "third parties: the most social trigger, and the one where the generous hypothesis changes the most."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "CFS.6.F1",
+        "texte": "jealousy doesn't measure love, it measures the fear of losing. It's an attachment alarm: a fear detector, never a lie detector. Listen to the messenger, don't obey the alarm."
+      },
+      "action": {
+        "declencheur": "when a wave of jealousy or insecurity moves through me today, even a tiny one.",
+        "action": "I name it, \"there's my alarm,\" and I note the exact trigger in 1 sentence, without doing anything else.",
+        "variante": "tonight, tell «p» about 1 memory when your couple felt solid, just for the pleasure of revisiting it.",
+        "varianteBis": "keep your trigger sentence handy, it will be useful starting tomorrow.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, we open the workshop of the novelist brain: the stories doubt writes."
+    },
+    {
+      "numero": 2,
+      "titre": "the stories of doubt",
+      "rappels": [
+        {
+          "id": "CFS.6.S2.R1",
+          "type": "qcm",
+          "question": "Jealousy measures:",
+          "options": [
+            "love, yours or theirs",
+            "the fear of losing",
+            "the reality of the facts"
+          ],
+          "bonneReponse": 1,
+          "feedback": "a fear alarm, set by each person's history. Today: what that alarm sets off in your head.",
+          "contexte": "Yesterday."
+        },
+        {
+          "id": "CFS.6.S2.R2",
+          "type": "vrai_faux",
+          "affirmation": "The attachment alarm is a reliable lie detector.",
+          "bonneReponse": false,
+          "feedback": "false. It detects fear, never facts. Which is why what's coming matters: learning to sort."
+        }
+      ],
+      "fiche": {
+        "titre": "the novelist brain",
+        "resume": "A wave of doubt has 3 beats: a small, real **trigger**, a laugh, a name, then a story the brain writes fast, because it hates blanks. The emotion that follows is real, but it's calibrated on the story, **not on the fact**. To sort: the **observable facts** on one side, the story on the other, then the most **generous** hypothesis that fits the facts, never a verdict.",
+        "contenu": "Why do dark stories win by default? Because the brain prefers to prepare for the worst: an old protective reflex, precious against physical dangers, costly against the blanks of everyday life. Knowing this already changes things: your first scenario isn't the most likely one, it's the most protective one, a huge difference. Second point: generosity of interpretation is not naivety. It has to fit the facts, and it stays open to revision: if new facts arrive, the hypothesis adjusts. It's exactly the opposite of denial, which refuses the facts, and of a verdict, which does without them. Last point, an important one: if your sorting reveals concrete, precise, repeated facts, not impressions, facts, then it's no longer a story to soothe, it's a direct conversation to have, openly. Level 8 will equip you for those conversations. This level takes care of the vast majority of waves: the ones where the novel outruns the facts."
+      },
+      "exercices": [
+        {
+          "id": "CFS.6.S2.E1",
+          "type": "qcm",
+          "question": "A new name has come up 3 times this week in «p»'s stories, a coworker on the new team. Your brain has already opened a file. The move of this level is:",
+          "options": [
+            "decide that the repetition proves the story: 3 times is no coincidence",
+            "sort: the fact on one side, a name that keeps coming up, the story on the other, then write the generous hypothesis: a new team, a project partner",
+            "toss a few trick questions at dinner to cross-check the versions"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the fact takes 5 words, the file takes 3 chapters: everything else is fiction. The generous hypothesis is also the most likely one: new teams produce new names."
+        },
+        {
+          "id": "CFS.6.S2.E2",
+          "type": "qcm",
+          "question": "The emotion of a wave of doubt is calibrated on:",
+          "options": [
+            "the triggering fact, always",
+            "the story written around the fact",
+            "nothing: it's random"
+          ],
+          "bonneReponse": 1,
+          "feedback": "that's why one small detail can set off a storm. The storm is real, and so is the novel: it's the link between them that we learn to see."
+        },
+        {
+          "id": "CFS.6.S2.E3",
+          "type": "association",
+          "consigne": "Match each item with its nature.",
+          "gauche": [
+            "a laugh in front of a screen",
+            "that laugh must be hiding something",
+            "the most generous story that fits the facts",
+            "it's certain, no point talking about it"
+          ],
+          "droite": [
+            "generosity of interpretation",
+            "an observable fact",
+            "a verdict in disguise",
+            "a written story"
+          ],
+          "paires": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          "feedback": "spot the word must: it's the signature of the novel. Facts never need a must, they're content to exist."
+        },
+        {
+          "id": "CFS.6.S2.E4",
+          "type": "vrai_faux",
+          "affirmation": "During a wave of doubt, your emotion is false and illegitimate, since the story may be.",
+          "bonneReponse": false,
+          "feedback": "false. The emotion is always real and always legitimate, you validate it, in yourself as in the other person. It's the story you question, never the emotion you deny."
+        },
+        {
+          "id": "CFS.6.S2.E5",
+          "type": "tri",
+          "consigne": "Sort each item: observable fact, or written story?",
+          "categories": [
+            "Observable fact",
+            "Written story"
+          ],
+          "items": [
+            {
+              "texte": "a return time later than planned",
+              "categorie": 0
+            },
+            {
+              "texte": "something is definitely going on",
+              "categorie": 1
+            },
+            {
+              "texte": "a name that came up 3 times this week",
+              "categorie": 0
+            },
+            {
+              "texte": "that gesture proves they're hiding something from me",
+              "categorie": 1
+            },
+            {
+              "texte": "a phone placed face down on the table",
+              "categorie": 0
+            },
+            {
+              "texte": "they find me less appealing than before",
+              "categorie": 1
+            }
+          ],
+          "feedback": "a camera films times, names, gestures. It never films intentions or proof: as soon as the word proves shows up, you're in the novel."
+        }
+      ],
+      "memo": {
+        "id": "CFS.6.F2",
+        "texte": "a wave of doubt is a small fact, a big story, and an emotion the size of the story. Sort the facts, validate the emotion, and write the most generous hypothesis that fits the facts, as a hypothesis, never as a verdict."
+      },
+      "action": {
+        "declencheur": "when my brain starts writing a story today, about «p» or about anyone.",
+        "action": "I sort into 2 columns, the observable facts on one side, the story on the other, then I write the most generous hypothesis that fits the facts.",
+        "variante": "tonight, tell «p» about 1 story your brain once wrote that reality proved wrong, so you can smile about it together.",
+        "varianteBis": "keep today's 2 columns, you'll compare them with reality when it shows up.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the most seductive trap of doubt: the check that soothes and makes things worse."
+    },
+    {
+      "numero": 3,
+      "titre": "the checking loop",
+      "rappels": [
+        {
+          "id": "CFS.6.S3.R1",
+          "type": "qcm",
+          "question": "The emotion of a wave of doubt responds to:",
+          "options": [
+            "the facts, always",
+            "the story written around the facts",
+            "the weather of the day"
+          ],
+          "bonneReponse": 1,
+          "feedback": "hence the sorting: the camera on one side, the novel on the other. Today, what to do with the itch that follows.",
+          "contexte": "Yesterday."
+        },
+        {
+          "id": "CFS.6.S3.R2",
+          "type": "vrai_faux",
+          "affirmation": "Generosity of interpretation means writing the most generous story that fits the facts, as a hypothesis open to revision.",
+          "bonneReponse": true,
+          "feedback": "true. Fits the facts, open to revision if the facts change: neither naivety nor verdict. The central tool of the level."
+        }
+      ],
+      "fiche": {
+        "titre": "the dose that isn't a cure",
+        "resume": "Doubt rises, you check, and relief comes, real but brief. That's the trap: that relief **rewards the alarm**, which then rings faster and more often. Doubt never looks for one proof, it looks for **the next one**: checking is a **dose, not a cure**. The alternative: name the wave and let it pass, or ask for **reassurance in plain words**.",
+        "contenu": "Why does naming work so well? Because putting words on it creates distance: you watch the wave instead of being inside it. Add one reassuring fact: a wave you don't feed has a short life. It rises, peaks, falls, almost always in less time than you'd imagine. Time one for a day, you'll be surprised by its curve. Each wave you ride out without checking raises your alarm threshold a notch: it's strength training in reverse, and it works fast. One last distinction, a valuable one: taking an interest in «p»'s day is nothing like checking. The open question seeks connection, \"tell me about your evening\"; the trick question seeks fault, \"oh really, where exactly were you, at what time, with whom.\" Same subject, opposite intentions: one feeds the bond, the other feeds the loop. Intention makes the gesture."
+      },
+      "exercices": [
+        {
+          "id": "CFS.6.S3.E1",
+          "type": "vrai_faux",
+          "affirmation": "Done well, checking ends up putting out doubt for good.",
+          "bonneReponse": false,
+          "feedback": "false. Doubt doesn't look for one proof, it looks for the next one. Checking soothes you for 5 minutes and lowers the alarm's threshold for a long time."
+        },
+        {
+          "id": "CFS.6.S3.E2",
+          "type": "qcm",
+          "question": "«p» is at an afterwork, the hours tick by, and the temptation to watch for their last connection is itching badly. The move that doesn't feed the loop is:",
+          "options": [
+            "watching for the connection, just once, to calm down",
+            "naming the wave, putting the phone down, letting it peak and then fall; you ask for reassurance in plain words when they're back, if the need is still there",
+            "sending 3 messages spaced out to test the reply speed"
+          ],
+          "bonneReponse": 1,
+          "feedback": "just once is the loop's favorite phrase: the relief from one check always pays for the next. The wave falls on its own, and each crossing raises your threshold."
+        },
+        {
+          "id": "CFS.6.S3.E3",
+          "type": "qcm",
+          "question": "Checking makes doubt worse because:",
+          "options": [
+            "it takes time",
+            "its relief rewards the alarm: the threshold drops, and it rings faster and more often",
+            "it's technically difficult"
+          ],
+          "bonneReponse": 1,
+          "feedback": "it's a learning loop: each dose trains the alarm to ring. The good news: the loop gets unlearned in the same place, one wave at a time."
+        },
+        {
+          "id": "CFS.6.S3.E4",
+          "type": "remise_en_ordre",
+          "consigne": "Put in order the loop that builds up doubt, starting from rising doubt.",
+          "items": [
+            "the alarm threshold drops",
+            "the check",
+            "more frequent and stronger doubts",
+            "the relief, brief and real"
+          ],
+          "ordreCorrect": [
+            1,
+            3,
+            0,
+            2
+          ],
+          "feedback": "the trap link is the 2nd one: the relief is real, which is what makes the loop so convincing. You don't fight an illusion, you defuse a reward."
+        },
+        {
+          "id": "CFS.6.S3.E5",
+          "type": "auto_positionnement",
+          "question": "Red thread snapshot 2. Your most tempting check, the one that itches the most, is:",
+          "options": [
+            "rereading or watching for conversations",
+            "monitoring times and connections",
+            "asking trick questions, casually",
+            "running the stories through a sieve, cross-checking the details"
+          ],
+          "feedbacksParOption": [
+            "conversations: the quietest of loops, and the most corrosive for you. Naming it is already half the defusing.",
+            "connections: the most modern loop, the app feeds it on purpose. Your session 5 protocol will replace it.",
+            "trick questions: the only one of the 4 that also damages the conversation on the other side. The open question will make the same trip, while feeding the bond.",
+            "the sieve of stories: the analyst's loop. Your sorting of facts against story is finally going to serve in the right direction."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "CFS.6.F3",
+        "texte": "checking is a dose, not a cure: it soothes for 5 minutes and lowers your alarm threshold for a long time. Name the wave and let it pass: it rises, peaks, falls, and each crossing rebuilds your strength."
+      },
+      "action": {
+        "declencheur": "when the temptation to check itches today.",
+        "action": "I name the wave, I put down the object of the temptation, and I let it peak and then fall, watch in hand if that helps.",
+        "variante": "tonight, replace 1 check with 1 real open question about «p»'s day, for the connection, not for the investigation.",
+        "varianteBis": "note how long your wave took to fall, the curve is yours.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the red line: what jealousy never justifies, in either direction."
+    },
+    {
+      "numero": 4,
+      "titre": "the red line",
+      "rappels": [
+        {
+          "id": "CFS.6.S4.R1",
+          "type": "qcm",
+          "question": "Checking makes doubt worse because:",
+          "options": [
+            "it takes too much effort",
+            "its relief rewards the alarm and lowers the threshold",
+            "it always comes too late"
+          ],
+          "bonneReponse": 1,
+          "feedback": "a dose, not a cure. Today, what happens when the dose becomes a regimen: the red line.",
+          "contexte": "Yesterday."
+        },
+        {
+          "id": "CFS.6.S4.R2",
+          "type": "vrai_faux",
+          "affirmation": "A truly complete check would end up putting out doubt for good.",
+          "bonneReponse": false,
+          "feedback": "false. Doubt doesn't look for one proof, it looks for the next one. No archive reassures for long."
+        }
+      ],
+      "fiche": {
+        "titre": "never love",
+        "resume": "Going through a phone, demanding passwords, tracking a location, isolating loved ones: that's **control**, never love, whatever it's dressed up as. Love **widens** the other person's life, control **narrows** it. You never have to prove your love by giving up your privacy. Facing «p»'s jealousy: **validate** the fear, offer reassurance, and **hold the line** on what can't be given up.",
+        "contenu": "A serious paragraph, to read even if all is well between you. Control almost always starts small, and almost always presents itself as love or protection. If you live under surveillance, a phone inspected, outings limited, loved ones kept at a distance, real fear of what a refusal would cost, that's not jealousy to work on as a couple: it's a situation not to carry alone. In France, call 3919 (free, anonymous) or 17 in immediate danger. Elsewhere, contact your local domestic violence helpline. The 3919 line is open 24 hours a day and is there to talk, even just to ask questions. Nothing above requires you to wait until you're sure: doubt is enough to call. And if you're the one doing the watching: the courage here is not to justify yourself, it's to stop the behaviors and talk to a therapist. An alarm can be retrained, control has to stop first. One last, gentler word: in the vast majority of couples, jealousy stays a wave, not a regimen. This page exists for the other case, and so that we all know where the line runs."
+      },
+      "exercices": [
+        {
+          "id": "CFS.6.S4.E1",
+          "type": "association",
+          "consigne": "Match each gesture with its true nature.",
+          "gauche": [
+            "demanding passwords",
+            "asking for a hug and reassuring words",
+            "it's because I care about you, to justify surveillance",
+            "I see your fear and I'm here, without giving up privacy"
+          ],
+          "droite": [
+            "the most common disguise of control",
+            "control, whatever the disguise",
+            "the welcome that validates and holds the line",
+            "healthy reassurance, asked for in plain words"
+          ],
+          "paires": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          "feedback": "the criterion runs through all 4: after the gesture, is the other person's life wider or narrower? Love widens, control narrows, the disguise changes nothing about the measure."
+        },
+        {
+          "id": "CFS.6.S4.E2",
+          "type": "vrai_faux",
+          "affirmation": "Handing over your phone at every doubt ends up reassuring the other person's alarm for good.",
+          "bonneReponse": false,
+          "feedback": "false. Proof extracted starves instead of feeding: the relief lasts 5 minutes, then the alarm demands the next dose. Reassurance that's offered soothes, surrender never does."
+        },
+        {
+          "id": "CFS.6.S4.E3",
+          "type": "qcm",
+          "question": "Tonight, «p» asks in a tight voice: can you show me your phone? Just so I can relax. The answer that truly helps is:",
+          "options": [
+            "hand over the phone with a sigh, to buy peace",
+            "I can see this worries you, and I'm here. Not the phones, but tell me what would feel good: some time just the two of us tonight?",
+            "explode: who do you think I am, exactly?"
+          ],
+          "bonneReponse": 1,
+          "feedback": "giving in feeds the other person's loop, exploding invalidates a real fear. The 3rd way does it all at once: the fear is seen, the reassurance offered, the line held. It's the expert version of the whole level."
+        },
+        {
+          "id": "CFS.6.S4.E4",
+          "type": "qcm_multi",
+          "question": "Check what belongs to the red line of control.",
+          "options": [
+            "going through a phone",
+            "demanding passwords",
+            "asking for reassurance in plain words",
+            "tracking location continuously",
+            "pushing friends or family away"
+          ],
+          "bonnesReponses": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "feedback": "the odd one out is reassurance in plain words: a request, one that can be refused, that leaves the other person's life intact. The other 4 seize what can only be given."
+        },
+        {
+          "id": "CFS.6.S4.E5",
+          "type": "qcm",
+          "question": "If you catch yourself on the side of control, checking, demanding, monitoring:",
+          "options": [
+            "it's a proof of love that runs a bit hot, it'll pass",
+            "it's a serious signal: the behaviors stop first, and you ask a therapist for help without shame",
+            "it's a fatality of character, nothing to be done"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the order matters: you don't negotiate the behaviors while you understand them, you stop them so you can understand them. And asking for help with this is an act of courage, not a confession."
+        }
+      ],
+      "memo": {
+        "id": "CFS.6.F4",
+        "texte": "going through a phone, demanding passwords, tracking location, isolating: control, never love, whatever the disguise. Security is given, it isn't seized. In France, 3919 and 17 are there, in doubt too. Elsewhere, contact your local domestic violence helpline."
+      },
+      "action": {
+        "declencheur": "if an urge for proof moves through me today, in either direction.",
+        "action": "I translate it into a need I can say out loud, what I really need, or what «p» really needs, and I say it, or invite them to say it, in plain words.",
+        "variante": "offer 1 free reassurance tonight, clear and warm words, without being asked.",
+        "varianteBis": "note in 1 sentence the line you hold, for yourself.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, we put it all together: calming insecurity at its source, and feeding the foundation."
+    },
+    {
+      "numero": 5,
+      "titre": "calming at the source",
+      "rappels": [
+        {
+          "id": "CFS.6.S5.R1",
+          "type": "qcm",
+          "question": "The red line of the level is:",
+          "options": [
+            "any form of jealousy, even a passing one",
+            "going through a phone, demanding passwords, tracking location, isolating: control, never love",
+            "asking for a hug when insecurity rises"
+          ],
+          "bonneReponse": 1,
+          "feedback": "love widens, control narrows. And reassurance asked for in plain words is exactly what you learn today.",
+          "contexte": "Yesterday."
+        },
+        {
+          "id": "CFS.6.S5.R2",
+          "type": "vrai_faux",
+          "affirmation": "A camera can film a return time, never an intention.",
+          "bonneReponse": true,
+          "feedback": "true. The facts on one side, the novel on the other. That sorting opens today's protocol.",
+          "contexte": "Back to session 2."
+        }
+      ],
+      "fiche": {
+        "titre": "the wave protocol, and the foundation that feeds",
+        "resume": "Facing a wave: **name** the alarm, **sort** the facts and the story, write the most generous hypothesis, then choose to let it pass or ask for **reassurance in plain words**. Reassurance **is offered and feeds**, checking is seized and starves. And feed the foundation: aim for a climate of at least **5 to 1**, 5 positive moments for 1 snag.",
+        "contenu": "3 final points, for finesse. First, security can't be stockpiled: no archive of proof reassures for long, security is renewed as a climate, the way you water a garden, not the way you fill a vault. Next, an honest nuance about reassurance: if the same reassurance is asked for again and again, every evening, at every outing, it changes nature and becomes a disguised check, one more dose. The sign: the relief gets shorter. In that case, the full protocol steps back in front, name, sort, write generously, and the wave gets ridden out rather than put out by the other person. Finally, if your sorting brings up concrete, repeated facts, the way is neither the wave nor the investigation: it's the direct conversation, openly, and level 8 will equip you for it. One last look before the quiz: many of this level's waves would calm down with clear agreements about what's shared and what stays private. That's exactly the project of level 7.\n\nThe promise of level 7: In level 7, you discover fair transparency: the difference between a secret that eats away and a private garden that breathes, and why trust doesn't need to see everything."
+      },
+      "exercices": [
+        {
+          "id": "CFS.6.S5.E1",
+          "type": "tri",
+          "consigne": "Sort each gesture: does it feed security, or does it feed doubt?",
+          "categories": [
+            "It feeds security",
+            "It feeds doubt"
+          ],
+          "items": [
+            {
+              "texte": "1 hug asked for in plain words",
+              "categorie": 0
+            },
+            {
+              "texte": "rereading last night's conversations",
+              "categorie": 1
+            },
+            {
+              "texte": "1 micro-moment offered every day",
+              "categorie": 0
+            },
+            {
+              "texte": "the trick questions at dinner",
+              "categorie": 1
+            },
+            {
+              "texte": "announced, predictable returns",
+              "categorie": 0
+            },
+            {
+              "texte": "watching for connection times",
+              "categorie": 1
+            }
+          ],
+          "feedback": "same energy, 2 opposite destinations. The left column fills the foundation, the right one digs out the threshold: that's the whole difference between watering and digging up the soil."
+        },
+        {
+          "id": "CFS.6.S5.E2",
+          "type": "qcm",
+          "question": "The 5 to 1 target is:",
+          "options": [
+            "a count to keep every week, with a notebook",
+            "a climate direction: aiming for far more positive moments than snags, without counting anything",
+            "a rule for splitting chores"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the register stays closed, here as everywhere: we don't count, we steer. A rich climate calms alarms far better than any proof."
+        },
+        {
+          "id": "CFS.6.S5.E3",
+          "type": "qcm",
+          "question": "Saturday, a group photo in a story: «p» appears next to someone you don't know. The wave rises all at once. The protocol is:",
+          "options": [
+            "zoom in, cross-check, explore the profile that posted it",
+            "name the wave, sort: the fact is a group photo, the rest is a story, write generously, then choose: let it pass, or ask in plain words tonight, \"I had a wave, I need a little us\"",
+            "a pointed silence until the question comes from the other side"
+          ],
+          "bonneReponse": 1,
+          "feedback": "zooming in is still checking, even on a Saturday, and a pointed silence is a request nobody can hear. The protocol rides out the wave and, if needed, ends on a real request: for us, not for proof."
+        },
+        {
+          "id": "CFS.6.S5.E4",
+          "type": "vrai_faux",
+          "affirmation": "Asking for reassurance in plain words is a weakness that feeds doubt.",
+          "bonneReponse": false,
+          "feedback": "false. It's a rung on the ladder, and it feeds security. It's checking that feeds doubt. One nuance only: the same reassurance asked for again and again becomes a dose once more, and the protocol steps back in front."
+        },
+        {
+          "id": "CFS.6.S5.E5",
+          "type": "auto_positionnement",
+          "kicker": "Red thread verdict",
+          "question": "Red thread verdict. Your anti-doubt move going forward, the one you choose as your focus, is:",
+          "options": [
+            "naming the wave, out loud or in a notebook",
+            "sorting facts against story before any reaction",
+            "asking for reassurance in plain words instead of checking",
+            "feeding the foundation: 1 micro-moment offered per day"
+          ],
+          "feedbacksParOption": [
+            "naming the wave: the shortest move of the level, and the one that creates the most distance. A great starting choice.",
+            "sorting: the analyst's tool turned the right way, your novel will no longer rule in secret.",
+            "reassurance in plain words: the tenderest rung, the one that replaces proof with words.",
+            "feeding the foundation: the invisible project, the one that calms waves before they're born."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "CFS.6.F5",
+        "texte": "calm things at the source: name, sort, write generously, then ask for reassurance in plain words instead of checking. And feed the foundation: a climate that aims for 5 to 1, micro-moments, shared laughter."
+      },
+      "action": {
+        "declencheur": "at my next wave of doubt, this week or after.",
+        "action": "I apply my chosen anti-doubt move 1 time, and I note in 1 sentence what it changed, in the intensity, the duration, or what followed.",
+        "variante": "if the wave was about your couple, share your sentence with «p» once the wave has fallen, if you feel like it.",
+        "varianteBis": "keep your sentence carefully, it opens level 7.",
+        "varianteBisLabel": "Solo variation",
+        "saisie": {
+          "id": "CFS.6.S5.PRED",
+          "etiquette": "Your bet for level 7",
+          "placeholder": "What my anti-doubt move changed when applied once at the next wave (intensity, duration or what followed), noted in 1 sentence: applied and noted, applied and noticed afterward, or no wave this week"
+        }
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "CFS.6.Q1",
+        "type": "qcm",
+        "question": "Jealousy measures:",
+        "options": [
+          "the amount of love, in one direction or the other",
+          "the fear of losing, at a volume set by each person's history",
+          "the reality of the facts"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "CFS.6.Q2",
+        "type": "vrai_faux",
+        "affirmation": "The attachment alarm is a lie detector.",
+        "bonneReponse": false
+      },
+      {
+        "id": "CFS.6.Q3",
+        "type": "qcm",
+        "question": "In a wave of doubt, the emotion is calibrated on:",
+        "options": [
+          "the triggering fact",
+          "the story written around the fact",
+          "the length of the relationship"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "CFS.6.Q4",
+        "type": "qcm",
+        "question": "Generosity of interpretation is:",
+        "options": [
+          "believing everything, all the time, on principle",
+          "writing the most generous hypothesis that fits the facts, open to revision if the facts change",
+          "refusing to look at the facts"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "CFS.6.Q5",
+        "type": "qcm",
+        "question": "«p» tells you on their own: someone from before our story wrote to me for my birthday. The answer that feeds security is:",
+        "options": [
+          "a full interrogation: when, why, show me",
+          "thank you for telling me. And if a wave moves through me, I'll ask you for a little us, in plain words",
+          "a cold silence, to make a point"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "CFS.6.Q6",
+        "type": "qcm",
+        "question": "Checking:",
+        "options": [
+          "puts out doubt when it's done well",
+          "soothes briefly and builds up doubt: the alarm threshold drops",
+          "has no effect"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "CFS.6.Q7",
+        "type": "qcm",
+        "question": "What belongs to the red line of control?",
+        "options": [
+          "going through a phone, demanding passwords, tracking location continuously, pushing loved ones away",
+          "asking for a hug when insecurity rises",
+          "taking an interest in the other person's day with an open question",
+          "offering reassurance without being asked"
+        ],
+        "bonneReponse": 0
+      },
+      {
+        "id": "CFS.6.Q8",
+        "type": "qcm",
+        "question": "Receiving «p»'s jealousy means:",
+        "options": [
+          "giving in to checks to prove your love",
+          "validating the fear, offering generous reassurance, and holding the line on what can't be given up",
+          "ridiculing the worry to make it go away"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "CFS.6.Q9",
+        "type": "qcm",
+        "question": "The steering question of support is:",
+        "options": [
+          "do you want comfort, ideas, or just for me to be here?",
+          "are you sure about what you're saying?",
+          "would you rather talk about it tomorrow?"
+        ],
+        "bonneReponse": 0
+      },
+      {
+        "id": "CFS.6.Q10",
+        "type": "vrai_faux",
+        "affirmation": "A warm no validates the wish, states what's impossible, and gives the real boundaries.",
+        "bonneReponse": true
+      }
+    ],
+    "messageValidation": "congratulations, level 6 passed: you've made it through the most delicate door of mastery, and with what a toolbox: the alarm read as a messenger, the sorting of facts from novels, the checking loop defused, the red line drawn in permanent marker, and reassurance asked for in plain words. Your anti-doubt move is chosen, your next wave already has a protocol. In level 7, you discover fair transparency: the difference between a secret that eats away and a private garden that breathes, and why trust doesn't need to see everything.",
+    "messageEchec": "not 7 out of 10 yet, and on this level, truly, no shame: jealousy stirs up old layers, and untangling them sometimes takes 2 passes. Reread the session 2 lesson card for sorting facts from stories, and the session 3 one for the checking loop, then come back when you feel ready. Your alarm only wants to be understood, and it will wait as long as it takes."
+  },
+  "sources": [
+    "John Gottman, What Makes Love Last : la confiance au quotidien et le climat des couples heureux, dont le repere d'environ 5 interactions positives pour 1 negative.",
+    "Sue Johnson, Hold Me Tight : la jalousie comme protestation d'attachement, la peur de perdre le lien sous la colere ou le controle de surface.",
+    "Robert Leahy, The Jealousy Cure : la jalousie comme emotion a ecouter sans lui obeir, et les strategies qui l'entretiennent, verifications et recherche compulsive de reassurance.",
+    "Phillip Shaver et Mario Mikulincer, les recherches sur l'attachement adulte : le volume de l'alarme regle par l'histoire d'attachement de chacun."
+  ],
+  "special": null
+}

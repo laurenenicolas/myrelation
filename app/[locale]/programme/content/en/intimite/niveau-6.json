@@ -1,0 +1,885 @@
+{
+  "id": "INT.6",
+  "dimension": "intimite_desir",
+  "niveau": 6,
+  "titre": "staying yourself under their gaze",
+  "phase": "pratiquer",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "standing tall in closeness",
+      "rappels": [
+        {
+          "id": "INT.6.S1.R1",
+          "type": "qcm",
+          "question": "What does your body do all the time (level 5), and what do you take away about the ground and the space?",
+          "options": [
+            "it waits for an order from willpower, and the ground and the space are the same thing",
+            "it reads the climate and only relaxes where the bond is safe. Safety is the ground, air is the space, you need both, and the enemy stays false fusion",
+            "it reads nothing, and only the space matters, never the ground",
+            "it reacts to novelty, and the ground smothers while the space saves"
+          ],
+          "bonneReponse": 1,
+          "feedback": "you need both, and they don't steal from each other: it's the foundation this level will plant truths on."
+        },
+        {
+          "id": "INT.6.S1.R2",
+          "type": "qcm",
+          "question": "Name the 4 pillars of safe ground (level 5):",
+          "options": [
+            "comfort, calm, luxury, routine",
+            "the welcomed no, the respected body, imperfection allowed, the return after tension",
+            "transparency, fusion, predictability, control",
+            "compliments, gifts, outings, surprises"
+          ],
+          "bonneReponse": 1,
+          "feedback": "4 proofs, repeated, that the body takes in one by one."
+        },
+        {
+          "id": "INT.6.S1.R3",
+          "type": "qcm",
+          "question": "The drainage rule (level 5), in one sentence:",
+          "options": [
+            "what closes within 24 hours doesn't seep in. The ground degrades through buildup, not through storms that got repaired",
+            "a storm always destroys the ground for good",
+            "it's better never to reopen a tension, time erases it",
+            "only big fights count, the small ones get forgotten"
+          ],
+          "bonneReponse": 0,
+          "feedback": "the ground degrades through the buildup of buried tensions, not through repaired storms."
+        },
+        {
+          "id": "INT.6.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Checking your prediction",
+          "rappelStockage": {
+            "exerciceId": "INT.5.S5.PRED",
+            "etiquette": "Your prediction from level 5",
+            "repli": "Think back to the ground gesture you chose, and what it has become this week."
+          },
+          "question": "In level 5, you started your ground gesture (the airlock, the ground check-in, or your chosen piece) and predicted its effect on the climate: more relaxation you can feel as a two, an improvement only in you, or no visible change. What did the climate actually do?",
+          "options": [
+            "The relaxation showed up for both of us",
+            "The improvement stayed with me",
+            "Nothing visible"
+          ],
+          "feedbacksParOption": [
+            "the ground answered live, the regular minutes are working: keep the ritual.",
+            "that's the normal start, the climate always spreads from one body to another with a delay: keep depositing.",
+            "accurate information: repeated proofs work under the surface before they show, and this level brings exactly the layer that was missing, each person's solidity."
+          ],
+          "stocke": true
+        }
+      ],
+      "fiche": {
+        "titre": "neither melting in, nor cutting off",
+        "resume": "The skill of this floor: **solidity**, the ability to **stay fully yourself under «p»'s gaze**. Neither melting in (taking on their tastes until you no longer know where you begin), nor cutting off (withdrawing, living beside them). The opposite of fusion is not distance, it is solidity: you can be very close and very yourself. Today's test: the **\"I\" statement**, no aggression, no apology.",
+        "contenu": "Promise kept: level 6 takes you one floor up. Staying fully yourself under «p»'s gaze, saying your truths without hurting the bond, and the balance rule that lets solid couples be both candid and desiring. Let's go up.\n\nwhy does this level come after the ground? Because solidity doesn't grow on mined soil. Saying \"I\" where a no costs a lot and tensions get buried is heroism, not growth. Level 5 prepared what was needed: a climate where imperfection is allowed and the cold doesn't last. Standing tall becomes learning instead of a risk. One crucial clarification before moving on: solidity is not \"me first.\" It says \"here is where I stand\" and stays within reach. Selfishness says \"here is where I stand, deal with it.\" The whole rest of the level rests on this nuance: yourself AND close, never yourself against close."
+      },
+      "exercices": [
+        {
+          "id": "INT.6.S1.E1",
+          "type": "vrai_faux",
+          "affirmation": "The opposite of fusion is distance.",
+          "bonneReponse": false,
+          "feedback": "distance is the other way to miss closeness: you no longer lose yourself in the other, you lose yourself far from the other. The real opposite of fusion is solidity: being there, right up close, and staying someone. It's more demanding than both escapes, and it's where desire breathes."
+        },
+        {
+          "id": "INT.6.S1.E2",
+          "type": "tri",
+          "consigne": "Sort each scene by what it reveals: fusion, cutting off, or solidity.",
+          "categories": [
+            "Fusion",
+            "Cutting off",
+            "Solidity"
+          ],
+          "items": [
+            {
+              "texte": "At the restaurant, you order \"the same thing\" out of reflex, even though another dish tempted you.",
+              "categorie": 0
+            },
+            {
+              "texte": "\"I'd like a summer just the two of us this year,\" said gently, looking at «p».",
+              "categorie": 2
+            },
+            {
+              "texte": "You no longer tell about your days: what's the point, you handle your world on your own.",
+              "categorie": 1
+            },
+            {
+              "texte": "\"Honestly, I really dislike this gray. Can we look at other colors?\"",
+              "categorie": 2
+            }
+          ],
+          "feedback": "notice the texture of the 2 solid ones: gentle, precise, no trial. The fusion in scene 1 looks like a detail: it's training to disappear. The cutting off in scene 3 looks like peace: it's an inner move-out. Both deprive «p» of the same thing: you."
+        },
+        {
+          "id": "INT.6.S1.E3",
+          "type": "qcm",
+          "question": "\"What are we doing this weekend?\" asks «p». For years, your automatic answer has been \"Whatever you want.\" Today, you want to try something else. What does solidity say?",
+          "options": [
+            "\"Whatever you want.\" It's simpler, and it makes them happy.",
+            "\"I'd like to go walk somewhere, get some air. And you, did you have a wish?\"",
+            "\"We always do what you want, for once we're doing what I want.\"",
+            "\"No idea.\" And wait for their suggestion so you can fall in line with it."
+          ],
+          "bonneReponse": 1,
+          "feedback": "option b makes both moves in the right order: take a position (I'd like), then invite (and you?). Option c hangs a trial on the \"I\": that's a counterattack, not a position. Options a and d are fusion in 2 costumes, the nice one and the passive one. An \"I\" statement doesn't need a raised voice, it just needs to exist."
+        },
+        {
+          "id": "INT.6.S1.E4",
+          "type": "qcm",
+          "question": "Why does the \"I\" statement feed desire, based on what you already know from the dimension?",
+          "options": [
+            "because it imposes your choices, and power attracts",
+            "because it makes 2 distinct people exist, so there's a gap, so there's movement toward",
+            "it doesn't feed it: desire prefers total harmony",
+            "because it creates conflict, and conflict excites"
+          ],
+          "bonneReponse": 1,
+          "feedback": "that's level 3 coming back: nobody desires their own arm, or their own echo. Each calm \"I\" statement redraws an outline, and momentum finds a \"toward\" again. Not power (a), not friction (d): just 2 visible \"I\"s under the same roof."
+        },
+        {
+          "id": "INT.6.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Under «p»'s gaze right now, you are more like: fully yourself, yourself with retouches (smoothed tastes, rounded opinions), a pre-approved version, or it depends strongly on the topic?",
+          "options": [
+            "Fully myself",
+            "Myself with retouches",
+            "A pre-approved version",
+            "It depends strongly on the topic"
+          ],
+          "feedbackCommun": "no answer is a fault, and the most common one is the last: almost everyone has solid zones and retouched zones. Your answer is saved: the 4 sessions ahead will show you where and how to gain solidity, and you'll give your verdict in session 5.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "INT.6.F1",
+        "texte": "solidity: staying fully yourself under «p»'s gaze, neither fusion nor cutting off. The opposite of fusion is not distance, and the test comes down to one small word: \"I.\""
+      },
+      "action": {
+        "declencheur": "the next \"what should we do?\" or \"what do you prefer?\" that comes up between you.",
+        "action": "answer once from yourself (\"I'd like...\") before asking «p» for their opinion. A preference, not an ultimatum.",
+        "variante": "give yourselves the evening game: each of you offers a real \"I\" statement on a small topic (a dish, a project, a wish), and the other welcomes it without negotiating.",
+        "varianteBis": "count today's automatic \"whatever you want\"s, and note what you would have answered from yourself.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the mechanism that explains almost everything: the borrowed gaze, and why seeking approval nonstop switches off exactly what you hope to switch on."
+    },
+    {
+      "numero": 2,
+      "titre": "the borrowed gaze",
+      "rappels": [
+        {
+          "id": "INT.6.S2.R1",
+          "type": "qcm",
+          "question": "Solidity (session 1), in one sentence, and its 2 opposites:",
+          "options": [
+            "melting into the other to become one. Its opposites are selfishness and pride",
+            "staying fully yourself under «p»'s gaze. Its 2 opposites: fusion (melting in) and cutting off (withdrawing)",
+            "keeping your distance on principle. Its only opposite is fusion",
+            "imposing your choices. Its opposites are gentleness and listening"
+          ],
+          "bonneReponse": 1,
+          "feedback": "2 opposite ways of not standing tall in closeness: melting in, or withdrawing."
+        },
+        {
+          "id": "INT.6.S2.R2",
+          "type": "qcm",
+          "question": "What is the opposite of fusion (session 1)?",
+          "options": [
+            "distance: moving away so you stop losing yourself",
+            "solidity, not distance: you can be very close and very yourself, and that's where desire breathes",
+            "cutting off: each of you living on your own side",
+            "indifference: expecting nothing anymore"
+          ],
+          "bonneReponse": 1,
+          "feedback": "being very close and very yourself at the same time: it's even the definition of a living couple."
+        }
+      ],
+      "fiche": {
+        "titre": "you can't desire an echo",
+        "resume": "There is a quieter way to lose yourself than fusion: the **borrowed gaze**, when your worth for the day depends on «p»'s approval. You then show only what's approvable, and you say yes to be loved rather than because you want to. Seeking approval nonstop **makes you less desirable, not more**: desire needs to meet someone real, **you can't desire a mirror**.",
+        "contenu": "the borrowed gaze is not a character flaw, it's a learned reflex, often learned long before the couple. It keeps itself going on a logic that seems unbeatable: the more approval I get, the safer I am. The trap: safety obtained by retouching demands endless checking, turns every conversation into an audit, and deprives the bond of contact with a real person. The way out isn't to stop loving «p»'s approval (it will stay sweet). It moves the seat of your worth from their gaze to yours, one \"I\" statement at a time. That's the work of session 3."
+      },
+      "exercices": [
+        {
+          "id": "INT.6.S2.E1",
+          "type": "qcm",
+          "question": "The borrowed gaze is:",
+          "options": [
+            "sometimes asking «p» for their opinion",
+            "making your worth for the day depend on «p»'s approval, to the point of showing only what's approvable",
+            "enjoying compliments",
+            "looking at «p» with admiration"
+          ],
+          "bonneReponse": 1,
+          "feedback": "liking approval is human (answers a, c, d: nothing to fix). The borrowed gaze begins when approval stops being a pleasure and becomes the thermometer of your worth: each opinion gets checked before it comes out, and the real person goes backstage."
+        },
+        {
+          "id": "INT.6.S2.E2",
+          "type": "qcm",
+          "question": "For 3 years, you've been watching a show you don't like with «p», saying \"I love it.\" Tonight the episode starts. What does this scene really cost, in the sense of this level?",
+          "options": [
+            "nothing: it's a kind compromise, the kind every couple needs",
+            "one evening a week, that's all",
+            "repeated training in showing the approvable rather than the real, and one person fewer on the couch",
+            "the price of the streaming subscription"
+          ],
+          "bonneReponse": 2,
+          "feedback": "the owned compromise (\"I don't love it, but I'm watching it to be with you\") is perfectly solid: it says the truth AND chooses closeness. The faked \"I love it\" trains you to disappear. The difference isn't about the show: it's about who is sitting on the couch."
+        },
+        {
+          "id": "INT.6.S2.E3",
+          "type": "tri",
+          "consigne": "Sort these 6 moves: borrowed gaze, or quiet solidity?",
+          "categories": [
+            "Borrowed gaze",
+            "Quiet solidity"
+          ],
+          "items": [
+            {
+              "texte": "Checking «p»'s expression before finishing your sentence, and softening it along the way.",
+              "categorie": 0
+            },
+            {
+              "texte": "\"I didn't like this movie, but I loved watching it with you.\"",
+              "categorie": 1
+            },
+            {
+              "texte": "Saying yes to Saturday's party out of fear of the cold shoulder, not out of desire.",
+              "categorie": 0
+            },
+            {
+              "texte": "\"Badminton, honestly, isn't for me. I'll watch you play from time to time.\"",
+              "categorie": 1
+            },
+            {
+              "texte": "Repeating «p»'s opinion as your own at dinner, when you think differently.",
+              "categorie": 0
+            },
+            {
+              "texte": "Keeping your different opinion and saying it after listening to theirs, without raising your voice.",
+              "categorie": 1
+            }
+          ],
+          "feedback": "notice moves 2 and 4: they may disappoint «p» by a notch, and they deliver something far more precious than approval: a real person, easy to locate, with outlines. That's exactly what desire comes looking for. Moves 1, 3 and 5, for their part, buy tranquility with presence, and the exchange rate is steep."
+        },
+        {
+          "id": "INT.6.S2.E4",
+          "type": "association",
+          "consigne": "Match each borrowed-gaze signal with what it does to the couple's desire.",
+          "gauche": [
+            "Showing only what's approvable.",
+            "Saying yes to be loved rather than because you want to.",
+            "Experiencing every disagreement as a rejection of yourself.",
+            "Constantly checking the thermometer of «p»'s gaze."
+          ],
+          "droite": [
+            "your yeses lose their value: «p» no longer knows which ones are true.",
+            "the gap disappears: no more surprise, no more outline, no more movement toward.",
+            "candor becomes impossible: every truth risks an identity wound.",
+            "presence empties out: you're there, but in audit mode, never in contact."
+          ],
+          "paires": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "feedback": "4 signals, 4 leaks from the same reservoir. Reread pair 2a: when yeses are sometimes retouches, even the real ones lose their weight, and the circle of level 2 runs on empty. Giving yeses their value back starts with giving noes their right."
+        },
+        {
+          "id": "INT.6.S2.E5",
+          "type": "vrai_faux",
+          "affirmation": "The more you get «p»'s approval, the more desirable you become in their eyes.",
+          "bonneReponse": false,
+          "feedback": "approval does the bond good, and the nonstop quest for approval does the opposite: it smooths the outlines, switches off surprises, and turns a person into an echo. «p»'s desire looks for someone to meet, not a mirror to walk through. The good news: each calm \"I\" statement redraws an outline, and that can be worked on starting tomorrow."
+        }
+      ],
+      "memo": {
+        "id": "INT.6.F2",
+        "texte": "the borrowed gaze: when your worth depends on «p»'s approval, you show only what's approvable, and the echo replaces the person. You can't desire a mirror: the seat of your worth moves from their gaze to yours."
+      },
+      "action": {
+        "declencheur": "today, at the first moment you feel your sentence being retouched along the way (a softened opinion, a smoothed taste, a comfort yes).",
+        "action": "note what you would have said without the retouch. Just noting it, with no obligation to say it: you're mapping your borrowed gaze.",
+        "variante": "tell «p» about an old, funny retouch (the show, the badminton) and what it taught you. Laugh about it together: that's already solidity.",
+        "varianteBis": "spot your thermometer: which signal from «p» (a silence, a frown, a tone) makes your inner weather vary the most?",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the practical heart of the level: saying an uncomfortable truth without breaking anything, and holding it without taking it back."
+    },
+    {
+      "numero": 3,
+      "titre": "the truth that stands tall",
+      "rappels": [
+        {
+          "id": "INT.6.S3.R1",
+          "type": "qcm",
+          "question": "The borrowed gaze (session 2), and its cost to desire:",
+          "options": [
+            "asking for an opinion now and then. It has no cost",
+            "when your worth depends on «p»'s approval, you show only what's approvable, and the echo replaces the person: you can't desire a mirror",
+            "complimenting the other too much. It makes them arrogant",
+            "looking at the other with admiration. It switches off desire"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the echo replaces the person, and desire looks for someone to meet."
+        },
+        {
+          "id": "INT.6.S3.R2",
+          "type": "qcm",
+          "question": "The \"I\" statement test (session 1), and its right texture:",
+          "options": [
+            "saying \"I\" in a raised voice to assert yourself",
+            "being able to say \"I'd like\" or \"I disagree\" without aggression and without apology: a gentle position, take a position then invite",
+            "talking only about yourself and cutting people off",
+            "keeping your preferences to yourself, out of respect"
+          ],
+          "bonneReponse": 1,
+          "feedback": "a gentle position, not a counterattack: take a position, then invite."
+        }
+      ],
+      "fiche": {
+        "titre": "speak from yourself, hold for 60 seconds, don't take it back",
+        "resume": "An uncomfortable truth is said in 3 moves. **Speak from yourself**: \"I'd like...\" rather than \"you never...\". **Hold the first 60 seconds** if «p» takes it hard, without counterattacking or collapsing. **Don't take it back**: \"forget it, it was nothing\" hurts you both. And the compass: **candor is not brutality**, it's said with care.",
+        "contenu": "holding the first 60 seconds is a physical skill before it's a moral one. The body that sees «p» take the hit sets off an alarm (fix it, retract, reassure), and it's this alarm, not the truth, that makes you say \"forget it.\" Calming yourself (a slow breath, feet on the floor, reminding yourself \"their discomfort is not my catastrophe\") lets the sentence live long enough for «p» to really meet it. A point of fairness: holding your truth is never imposing it. «p»'s version weighs just as much (\"for me, the friend group is what recharges me\"), and 2 truths laid down are worth more than one victory. And if the subject touches the direction of life itself (kids, place, plans), the conversation has a dedicated home: the Shared project dimension."
+      },
+      "exercices": [
+        {
+          "id": "INT.6.S3.E1",
+          "type": "qcm",
+          "question": "You go for it: \"I'd like a summer just the two of us this year.\" Silence. Then «p», taking it hard: \"But... we've always done it with the group. What will they say?\" What does solidity do in the next 60 seconds?",
+          "options": [
+            "\"No, forget it, it was just an idea.\" And restart the show.",
+            "\"Here we go, it's always the same, the group comes before us.\"",
+            "Breathe, stay, and: \"I know, it's a shake-up. It's not against them: it's a wish for us. Tell me how it feels.\"",
+            "\"Drop it, we'll talk again when you're less touchy.\""
+          ],
+          "bonneReponse": 2,
+          "feedback": "option c makes all 3 moves: the truth stays on the table, the calm holds, and «p»'s version gets invited without yours being rewound. Option a takes it back (and teaches you to disappear), b turns the window into a trial, d punishes «p» for having felt something. Note the detail that changes everything in c: «p»'s discomfort gets a welcome, not a fire extinguisher."
+        },
+        {
+          "id": "INT.6.S3.E2",
+          "type": "vrai_faux",
+          "affirmation": "Taking back your truth (\"forget it, it was nothing\") as soon as «p» takes it hard protects the couple.",
+          "bonneReponse": false,
+          "feedback": "it protects the minute and costs the couple: «p» loses a chance to know you, you train yourself to disappear, and the truth goes back under the level 5 rug. Peace bought by withdrawal is a false peace, and you know how to recognize it."
+        },
+        {
+          "id": "INT.6.S3.E3",
+          "type": "qcm",
+          "question": "\"Speaking from yourself,\" concretely, is:",
+          "options": [
+            "starting every sentence with \"I\" in a raised voice",
+            "talking about your wish or your feeling (\"I'd like...\") rather than building a case against «p» (\"you never...\")",
+            "talking only about yourself and cutting people off",
+            "saying things by text to avoid being seen"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the difference lies in the direction of the sentence: the window (here is what's happening in me) versus the trial (here is what's wrong with you). The same truth, said through the window, has every chance of being heard. Said through the trial, it sets off defense before it's even understood. The no-culprit grammar of level 3 is still at work here."
+        },
+        {
+          "id": "INT.6.S3.E4",
+          "type": "tri",
+          "consigne": "Sort these 6 sentences: candor that stands tall, or brutality disguised as candor?",
+          "categories": [
+            "Candor that stands tall",
+            "Brutality in disguise"
+          ],
+          "items": [
+            {
+              "texte": "\"I need us to talk about the rhythm of our weekends, it wears me out.\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"I'm just telling the truth: that outfit doesn't suit you at all.\"",
+              "categorie": 1
+            },
+            {
+              "texte": "\"What you said in front of your friends hurt me, I'd like us to talk about it.\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"At least I'm honest: you've become boring.\"",
+              "categorie": 1
+            },
+            {
+              "texte": "\"I've noticed I say yes out of habit on Sundays. Honestly, I'd sometimes like something else.\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"Don't hold it against me for being blunt, it's just my personality.\"",
+              "categorie": 1
+            }
+          ],
+          "feedback": "the test is foolproof: candor talks about yourself and opens a conversation. Brutality judges and gives itself an alibi (\"I'm just telling the truth,\" \"it's my personality\"). When a sentence demands an alibi, it's not a truth coming out, it's a blow."
+        },
+        {
+          "id": "INT.6.S3.E5",
+          "type": "auto_positionnement",
+          "question": "The truth you're holding back right now, if there is one: a wish never voiced, a disagreement avoided, an \"it doesn't work for me anymore\" that's waiting, or nothing to report?",
+          "options": [
+            "A wish never voiced",
+            "A disagreement avoided",
+            "An \"it doesn't work for me anymore\" that's waiting",
+            "Nothing to report"
+          ],
+          "feedbackCommun": "naming it here already takes it out of the borrowed gaze: it exists, whatever welcome it will get. Your answer is saved: session 5 will offer to make it (or not) your truth of the week, at your pace, in the form you choose, at the moment you choose. And \"nothing to report\" is a real answer: some chapters are up to date.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "INT.6.F3",
+        "texte": "a truth that stands tall: speak from yourself (the window, not the trial), hold the first 60 seconds (their discomfort is not your catastrophe), don't take it back. Candor talks about yourself. Brutality judges and invents alibis."
+      },
+      "action": {
+        "declencheur": "today or tomorrow, a calm moment, chosen by you.",
+        "action": "say a small but true truth (\"actually, I prefer...\", \"it weighs on me a little when...\") while holding the first 60 seconds without taking it back.",
+        "variante": "give yourselves the fair exchange: each offers a small truth, and the other welcomes it with the version question before answering.",
+        "varianteBis": "write your held-back truth in window version (\"I...\") and keep it: session 5 will bring you back to it.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, what makes all of this fundable: the balance rule, and why the most candid couples are the ones who deposit the most."
+    },
+    {
+      "numero": 4,
+      "titre": "the balance rule",
+      "rappels": [
+        {
+          "id": "INT.6.S4.R1",
+          "type": "qcm",
+          "question": "The 3 moves of a truth that stands tall (session 3):",
+          "options": [
+            "prepare the file, pick your evidence, win the debate",
+            "speak from yourself (the window, not the trial), hold the first 60 seconds, don't take it back. And the compass: candor, never brutality",
+            "wait for the right moment, soften to the extreme, drop it if it resists",
+            "say it by text, turn off the phone, see later"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the window rather than the trial, the calm held, the truth that doesn't get rewound."
+        },
+        {
+          "id": "INT.6.S4.R2",
+          "type": "qcm",
+          "question": "Why does the retouched version of you switch off «p»'s desire (session 2)?",
+          "options": [
+            "because it's too perfect, and perfection bores",
+            "because desire needs to meet someone, with outlines and surprises: an echo that approves of everything can't be met, you can't desire a mirror",
+            "because it makes the other jealous",
+            "it doesn't switch it off: approval always feeds desire"
+          ],
+          "bonneReponse": 1,
+          "feedback": "you can't desire a mirror: desire looks for a person, not an echo."
+        }
+      ],
+      "fiche": {
+        "titre": "candor has to be funded",
+        "resume": "Couples who last follow a **balance rule**: about **5 positive deposits for 1 withdrawal**. A withdrawal is what weighs (a truth, a friction). A deposit is what nourishes (a thank-you, some attention, a fit of laughter). Hence the idea: **candor is not a right you take, it's a luxury you fund**. A climate to maintain through small proofs, never a spreadsheet to keep.",
+        "contenu": "the balance rule sheds light on 2 mysteries of this level. Why does your truth land better some weeks? The balance varies: the same sentence sounds like a window on a full account, and like a last reproach on an empty one. Why does the borrowed gaze cling so hard? On a poor balance, every disagreement threatens the bond and retouching becomes survival. On a rich balance, a disagreement is just a disagreement. Practical conclusion: depositing is neither flattery nor calculation, it's building the space where truths become sayable and where \"I\" statements cost nothing. The balance is level 5's ground, heart edition: like the ground, it's fed in minutes."
+      },
+      "exercices": [
+        {
+          "id": "INT.6.S4.E1",
+          "type": "association",
+          "consigne": "Match each gesture of the week with its nature in the balance rule.",
+          "gauche": [
+            "The tea set down without a word next to your book.",
+            "\"I'd like us to revisit the rhythm of our weekends.\"",
+            "The 3:07 pm message: \"nothing urgent, I was thinking of you.\"",
+            "3 evenings of coldness after Sunday's remark."
+          ],
+          "droite": [
+            "a quiet deposit, the kind that fills the balance without a sound",
+            "a legitimate withdrawal: a truth that stings, fundable on a full account",
+            "a free deposit, with no occasion and no reason, the most powerful kind",
+            "an endured withdrawal, the kind that empties the account without buying anything"
+          ],
+          "paires": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "feedback": "notice the difference between the 2 withdrawals: b buys something precious (a truth laid down), d funds nothing, it just flees. Truths cost and enrich. Coldness costs and impoverishes. A solid couple chooses the withdrawals that are worth it, and deposits more than it withdraws."
+        },
+        {
+          "id": "INT.6.S4.E2",
+          "type": "qcm_multi",
+          "question": "Check everything that counts as a deposit in the balance rule.",
+          "options": [
+            "the specific thank-you (\"thank you for keeping my Thursday evening free\")",
+            "real attention for 5 minutes, phone turned face down",
+            "the strategic compliment thrown out just before asking for something",
+            "shared laughter, even over something silly",
+            "the tender gesture with no agenda, in passing"
+          ],
+          "bonnesReponses": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "feedback": "the odd one out is c, for a reason you've known since level 5: bodies detect every strategy. A self-interested deposit is a withdrawal in disguise: it teaches «p» that gentleness announces a bill. Real deposits buy nothing, and that's exactly what makes them powerful."
+        },
+        {
+          "id": "INT.6.S4.E3",
+          "type": "qcm",
+          "question": "Rush week: files, impossible schedules, energy at zero. No room for big deposits, and yet you feel the balance dropping. What does the balance rule do?",
+          "options": [
+            "nothing: you'll catch up with one big weekend when things calm down",
+            "miniature but daily deposits, chosen from what really touches «p»: the 3-word message, a hand on the shoulder in passing, the evening \"I'm thinking of us\"",
+            "warn «p» not to expect anything this month",
+            "force a big dinner despite the exhaustion, to make a statement"
+          ],
+          "bonneReponse": 1,
+          "feedback": "if you've followed the Love languages dimension, you recognize the low-bandwidth gestures and the rule of the other person's language. If not, the essentials fit in one sentence: each person has their favorite deposits, and a tiny gesture deposited in «p»'s language counts more than a big gesture deposited in yours. Busy weeks don't suspend the balance, they miniaturize it. And you've known the motto since level 5: small and kept beats big and canceled."
+        },
+        {
+          "id": "INT.6.S4.E4",
+          "type": "qcm",
+          "question": "What happens to the balance rule if you turn it into a spreadsheet (\"I deposited 5, you owe me...\")?",
+          "options": [
+            "it becomes more effective: what's measured improves",
+            "it flips: each deposit becomes a debt, so a withdrawal in disguise, and the balance collapses",
+            "nothing changes: what matters is the total",
+            "it becomes fairer"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the balance is a climate: it's fed by free gestures and dies at the first bill. The punitive bookkeeping of level 5 is lurking here in another costume. The healthy version: you deposit because you love, and you leave the total alone."
+        },
+        {
+          "id": "INT.6.S4.E5",
+          "type": "vrai_faux",
+          "affirmation": "In a solid couple, you avoid withdrawals as much as possible, truths included.",
+          "bonneReponse": false,
+          "feedback": "a couple with no withdrawals at all is a couple that retouches, you saw it in session 2. The target is not zero withdrawals: it's a full balance that makes the good withdrawals fundable. Truths, useful disagreements, the \"I\" statements that sting a little. You don't protect a couple by depriving it of truths: you fund it so it can afford to give them to each other."
+        }
+      ],
+      "memo": {
+        "id": "INT.6.F4",
+        "texte": "the balance rule: about 5 deposits for 1 withdrawal, as a climate, never as a spreadsheet. Candor is a luxury you fund, and miniature deposits in «p»'s language count double in busy weeks."
+      },
+      "action": {
+        "declencheur": "today, 3 occasions, wherever you like.",
+        "action": "make 3 free deposits, at least 1 of them in what really touches «p» (their language, not yours). No announcement, no bill.",
+        "variante": "tonight, each tell the other which deposit you received that touched you most this week: you've just swapped your instruction manuals.",
+        "varianteBis": "honestly estimate your shared balance for the month, and note the miniature deposit you can keep up every rush day.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the assembly: why the desire of couples who last is carried by 2 whole people, and your solidity verdict."
+    },
+    {
+      "numero": 5,
+      "titre": "2 whole people",
+      "rappels": [
+        {
+          "id": "INT.6.S5.R1",
+          "type": "qcm",
+          "question": "The balance rule (session 4), and its trap:",
+          "options": [
+            "1 deposit for 1 withdrawal, kept in exact parts. Its trap is doing too much",
+            "about 5 deposits for 1 withdrawal, as a climate. The trap: the spreadsheet, which turns each deposit into a debt and makes the balance collapse",
+            "zero withdrawals, never any friction. Its trap is boredom",
+            "the total doesn't matter. The trap is thinking too much"
+          ],
+          "bonneReponse": 1,
+          "feedback": "a climate, never a spreadsheet: the balance dies at the first bill."
+        },
+        {
+          "id": "INT.6.S5.R2",
+          "type": "qcm",
+          "question": "Why don't we desire an echo (session 2)?",
+          "options": [
+            "because an echo is too predictable and boring to look at",
+            "because desire needs to meet someone: outlines, tastes, surprises. A mirror that approves of everything gets walked through, it never gets met",
+            "because an echo never gives compliments",
+            "you can desire an echo, if you love it enough"
+          ],
+          "bonneReponse": 1,
+          "feedback": "a mirror is walked through, a person is met: that meeting is what desire comes looking for."
+        }
+      ],
+      "fiche": {
+        "titre": "the foundation of lasting desire",
+        "resume": "The desire of couples who last is carried by **2 whole people who choose each other**, not by 2 halves that complete each other or 2 reflections that approve of each other. Every calm \"I\" statement, every truth held, recreates the gap that desire needs in order to move. Hence the loveliest idea of the level: **becoming more solid is the most erotic gift you can give the couple**.",
+        "contenu": "this shift reverses the usual reflex: faced with a flagging desire, we look for what to add to the couple (outings, surprises, techniques). Part of the answer isn't added, it's built in each person. Someone who knows where they stand and funds their candor with deposits becomes someone again, in the full sense of level 3, continuously. One last safeguard before closing: solidity is built with the bond, never against it. If \"becoming more solid\" started to look like \"preparing your exit\" or \"owing nothing to anyone,\" it would no longer be differentiation, it would be cutting off in a self-improvement costume. The target stays the same since session 1: yourself AND close. Level 7 picks up with the other half of the work: the newness that expands you both.\n\nPromise for level 7: level 7 goes on the offensive: reviving. You'll discover why real novelty isn't the kind you buy but the kind that expands you both, and how shared newness gives desire back the gap it lives on, with concrete gestures starting this week."
+      },
+      "exercices": [
+        {
+          "id": "INT.6.S5.E1",
+          "type": "tri",
+          "consigne": "Sort these 6 visions of the couple: foundation of lasting desire, or trap in a romantic costume?",
+          "categories": [
+            "Foundation of lasting desire",
+            "Trap in a romantic costume"
+          ],
+          "items": [
+            {
+              "texte": "\"You're my other half: without you I'm nothing.\"",
+              "categorie": 1
+            },
+            {
+              "texte": "\"2 whole people who choose each other, again, this morning.\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"We agree on everything, that's what love is.\"",
+              "categorie": 1
+            },
+            {
+              "texte": "\"I love your world, you love mine, and we tell each other about them.\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"He completes me: he lives what I don't dare to live.\"",
+              "categorie": 1
+            },
+            {
+              "texte": "\"Our 2 'I's fit in the same kitchen without stepping on each other.\"",
+              "categorie": 0
+            }
+          ],
+          "feedback": "the 3 traps are the most romantic in appearance: the half (1), the total agreement (3), the completeness by proxy (5) all tell the same story, that of an incomplete person who needs the other in order to exist. Desire prefers the other story: 2 whole people who choose. Need reassures, choice ignites."
+        },
+        {
+          "id": "INT.6.S5.E2",
+          "type": "remise_en_ordre",
+          "consigne": "Put the complete logic of the level in order, from posture to desire.",
+          "items": [
+            "A full balance makes truths fundable: about 5 deposits for 1 withdrawal.",
+            "Solidity: staying yourself under the gaze, neither fusion nor cutting off.",
+            "2 whole people choose each other: the gap lives from within, and desire has a \"toward\" again.",
+            "Truths said from yourself, held for 60 seconds, never taken back, redraw the outlines."
+          ],
+          "ordreCorrect": [
+            1,
+            3,
+            0,
+            2
+          ],
+          "feedback": "reread the chain: a posture, truths, a funding, a desire. Not one link talks about seduction, and the whole chain leads there. Like a cousin of level 4's lesson, the best thing for your desire is called, here, becoming someone."
+        },
+        {
+          "id": "INT.6.S5.E3",
+          "type": "association",
+          "consigne": "Match each situation with the solidity reflex learned in this level.",
+          "gauche": [
+            "You feel your sentence being retouched along the way to please.",
+            "A truth has been waiting for weeks, and the moment seems right.",
+            "«p» takes it hard after your \"I\" statement.",
+            "The week looks rough, and the balance is average."
+          ],
+          "droite": [
+            "speak from yourself, and hold the first 60 seconds without taking it back",
+            "breathe, stay: their discomfort is not your catastrophe, and their version is invited",
+            "miniature daily deposits, in «p»'s language",
+            "note the version without the retouch, and move the seat of your worth toward yourself"
+          ],
+          "paires": [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          "feedback": "4 reflexes, one single movement: existing fully, with care. If these matches came without effort, solidity is no longer a concept: it's a toolbox of gestures that fits in an ordinary day."
+        },
+        {
+          "id": "INT.6.S5.E4",
+          "type": "vrai_faux",
+          "affirmation": "Working on your own solidity means moving away from working on the couple's desire.",
+          "bonneReponse": false,
+          "feedback": "it is the work itself: each outline you own recreates the gap, each truth held makes the couple more real, each deposit funds candor. You are the air that level 3 asked you to cultivate. Just one thing to watch: solidity is built with the bond, never against it, yourself AND close, all the way."
+        },
+        {
+          "id": "INT.6.S5.E5",
+          "type": "auto_positionnement",
+          "rappelStockage": {
+            "exerciceId": "INT.6.S1.E5",
+            "etiquette": "Your gut-level state under the gaze (session 1)",
+            "repli": "Think back to the state you estimated in session 1: fully yourself, yourself with retouches, or a pre-approved version?"
+          },
+          "question": "Go back to your answer from session 1 and give your verdict: your state under «p»'s gaze (fully yourself, retouched in zones, pre-approved version), your truth from session 3 (you say it this week, you postpone it by keeping it warm, or nothing pending), and your deposit plan (the miniature gesture you keep up every day).",
+          "options": [
+            "Fully myself",
+            "Retouched in zones",
+            "Pre-approved version"
+          ],
+          "feedbackCommun": "verdict confirmed or shifted, you now know where you stand: the very definition of the level. Your answer is saved, levels 8 and 10 will know how to find it, and your postponed truth stays yours: no deadline, just an owner.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "INT.6.F5",
+        "texte": "lasting desire is carried by 2 whole people who choose each other: need reassures, choice ignites. You are level 3's air, and becoming more solid is the most erotic gift you can give the couple."
+      },
+      "action": {
+        "declencheur": "this week, a simple occasion, chosen by you.",
+        "action": "give yourself an \"I\" statement of the week: a preference, a wish or an opinion expressed from yourself, without apology and without aggression (your truth from session 3 if you chose one, or a lighter \"I\" statement otherwise). And predict now what it will do for you: a quiet pride, a discomfort that passes, or nothing notable. You'll check your prediction at the start of level 7, and all 3 outcomes are successes. Quiet pride is the signature of an outline regained. Passing discomfort is the normal price of first times, and it melts with repetition. And nothing notable is accurate information: some \"I\" statements were already more mature than you thought, and solidity sometimes advances in silence.",
+        "variante": "invite «p» to set down their own \"I\" statement in return, and welcome each other without negotiating.",
+        "varianteBis": "write your \"I\" statement before saying it, in window version, and note afterward what your body did with it.",
+        "varianteBisLabel": "Solo variation",
+        "saisie": {
+          "id": "INT.6.S5.PRED",
+          "etiquette": "Your prediction for level 7",
+          "placeholder": "I give myself an \"I\" statement of the week and I predict what it will do for me: a quiet pride / a discomfort that passes / nothing notable"
+        }
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "INT.6.Q1",
+        "type": "qcm",
+        "question": "solidity, in the sense of this level, is:",
+        "options": [
+          "depending on no one and owing nothing",
+          "staying fully yourself under «p»'s gaze, neither fusion nor cutting off",
+          "keeping your distance to protect yourself",
+          "imposing your choices with confidence"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "INT.6.Q2",
+        "type": "vrai_faux",
+        "affirmation": "The opposite of fusion is distance.",
+        "bonneReponse": false
+      },
+      {
+        "id": "INT.6.Q3",
+        "type": "qcm",
+        "question": "the borrowed gaze is:",
+        "options": [
+          "sincerely admiring «p»",
+          "making your worth depend on «p»'s approval, to the point of showing only what's approvable",
+          "asking for an opinion before an important decision",
+          "liking compliments"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "INT.6.Q4",
+        "type": "qcm",
+        "question": "the 3 moves of a truth that stands tall:",
+        "options": [
+          "prepare the file, pick your evidence, win",
+          "speak from yourself, hold the first 60 seconds, don't take it back",
+          "wait for the right moment for years",
+          "say it by text and turn off your phone"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "INT.6.Q5",
+        "type": "vrai_faux",
+        "affirmation": "Taking back your truth to reassure «p» protects the couple.",
+        "bonneReponse": false
+      },
+      {
+        "id": "INT.6.Q6",
+        "type": "qcm",
+        "question": "the balance rule of couples who last:",
+        "options": [
+          "1 deposit for 1 withdrawal, strictly",
+          "about 5 positive deposits for 1 withdrawal, as a climate, never a spreadsheet",
+          "zero withdrawals: avoid all friction",
+          "the total doesn't matter at all"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "INT.6.Q7",
+        "type": "qcm",
+        "question": "\"candor is a luxury you fund\" means:",
+        "options": [
+          "that only rich couples can be candid",
+          "that the most candid couples are the ones who deposit the most: a full balance makes truths sayable",
+          "that you have to pay to tell the truth",
+          "that candor costs too much to practice"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "INT.6.Q8",
+        "type": "vrai_faux",
+        "affirmation": "The desire of couples who last is carried by 2 halves that complete each other.",
+        "bonneReponse": false
+      },
+      {
+        "id": "INT.6.Q9",
+        "type": "qcm",
+        "question": "the 4 pillars of safe ground, laid in level 5:",
+        "options": [
+          "comfort, calm, luxury, routine",
+          "the welcomed no, the respected body, imperfection allowed, the return after tension",
+          "total transparency, fusion, predictability, control",
+          "gifts, outings, surprises, compliments"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "INT.6.Q10",
+        "type": "qcm",
+        "question": "the middle distance, discovered in level 3:",
+        "options": [
+          "sleeping on separate sides of the bed",
+          "the point of the gaze where «p» becomes a whole, autonomous person again",
+          "moving away to make them worry",
+          "the silence after a fight"
+        ],
+        "bonneReponse": 1
+      }
+    ],
+    "messageValidation": "level 6 passed, and it's a major step up: you hold solidity, spotting the borrowed gaze, the 3 moves of the standing truth, the balance rule that funds all of it, and the foundation of lasting desire: 2 whole people who choose each other. Your prediction is set. And here is where you're headed: level 7 goes on the offensive: reviving. You'll discover why real novelty isn't the kind you buy but the kind that expands you both, and how shared newness gives desire back the gap it lives on, with concrete gestures starting this week.",
+    "messageEchec": "not yet, and that's in order: this level touches old reflexes, and reflexes don't move in one pass. Your 5 memo cards hold the essentials: solidity, the borrowed gaze, the truth in 3 moves, the balance rule, the 2 whole people. Reread them calmly and try again when you feel ready: your solidity, precisely, doesn't need this score to exist."
+  },
+  "sources": [
+    "Schnarch, D. : la différenciation (rester soi dans la proximité), l'intimité auto-validée contre l'intimité validée par l'autre, le regard emprunté et le désir porté par 2 personnes entières, socle des sessions 1, 2, 3 et 5.",
+    "Gottman, J. : la règle d'équilibre des interactions dans les couples stables (environ 5 positives pour 1 négative), présentée en climat et réservée à ce niveau conformément au plan maître, session 4.",
+    "Johnson, S. : le sol de sécurité du niveau 5 comme condition de la franchise, arrière-plan de la session 1.",
+    "Perel, E. : l'écart et la distance moyenne du niveau 3, dont la solidité est la version incarnée (« tu es l'air »), sessions 1 et 5.",
+    "Chapman, G. : les langages de l'amour et le dépôt dans le langage de l'autre, rappel croisé de la session 4.",
+    "Aron, A. : l'élargissement de soi et l'inédit partagé, annoncés pour le niveau 7 sans être déployés ici."
+  ],
+  "special": null
+}

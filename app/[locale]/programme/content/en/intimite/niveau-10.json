@@ -1,0 +1,759 @@
+{
+  "id": "INT.10",
+  "dimension": "intimite_desir",
+  "niveau": 10,
+  "titre": "your intimate lab",
+  "phase": "co-creer",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "how far you've come",
+      "rappels": [
+        {
+          "id": "INT.10.S1.R1",
+          "type": "qcm",
+          "question": "Is a desert a verdict on love?",
+          "options": [
+            "yes: when desire goes quiet, love is leaving",
+            "no, it's a season with brakes that have set up camp: a quiet desire rarely says anything about love. Read first, then take steps",
+            "yes, it's proof you're incompatible",
+            "it's an anomaly you have to force to end"
+          ],
+          "bonneReponse": 1,
+          "feedback": "a season, not a sentence: we read before we act."
+        },
+        {
+          "id": "INT.10.S1.R2",
+          "type": "qcm",
+          "question": "Do you owe each other desire?",
+          "options": [
+            "yes, after a certain time you owe each other things",
+            "never: it's met, not repaid. The tally is suspended out loud, and no tenderness is a down payment",
+            "only on special occasions",
+            "yes, it's a marital duty"
+          ],
+          "bonneReponse": 1,
+          "feedback": "nobody owes anything: desire comes back in the space where nothing is owed."
+        },
+        {
+          "id": "INT.10.S1.R3",
+          "type": "qcm",
+          "question": "The no-strings gesture rule:",
+          "options": [
+            "escalate quickly to restart the machine",
+            "announced out loud (\"just this, promise\") and the promise kept: that's what switches off the debt and reopens the doors",
+            "touch without saying anything, as a surprise",
+            "one big gesture, rare and memorable"
+          ],
+          "bonneReponse": 1,
+          "feedback": "it reopens everything precisely because it leads nowhere."
+        },
+        {
+          "id": "INT.10.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Checking your prediction",
+          "rappelStockage": {
+            "exerciceId": "INT.9.S5.PRED",
+            "etiquette": "Your prediction from level 9",
+            "repli": "Simply think back to your favorite gesture from the whole dimension."
+          },
+          "question": "In level 9, you chose your gesture (a no-strings gesture or your door if you were in a crossing, a maintenance gesture otherwise) and predicted its effect: a noticeable closeness, a sweet moment and nothing more, or no visible effect. Verdict?",
+          "options": [
+            "The closeness came",
+            "A sweet moment, nothing more",
+            "Nothing visible"
+          ],
+          "feedbacksParOption": [
+            "the path answers, and now you know why.",
+            "that's what a free gesture promised: a deposit.",
+            "faithful information: trends count, never single evenings, and this last level puts patience among your tools."
+          ],
+          "stocke": true
+        }
+      ],
+      "fiche": {
+        "titre": "the last step",
+        "resume": "This level teaches almost nothing new: **it assembles**. It does 3 things: it **measures the distance you've come** since your starting snapshot, it sets the **culture** that will guide what comes next (enthusiastic consent, session 2), and it builds **your intimate lab**, a simple object that will hold your tools, your map, and your ritual. The big idea: the biggest gain is what you do with whatever comes.",
+        "contenu": "Promise kept: level 10 closes the dimension: your intimate lab. You'll assemble everything the dimension taught you into a system of your own, measure how far you've come since your very first snapshot, and leave with a ritual that will keep your desire alive, with or without the program. Welcome to the last step.\n\nWhy \"lab\"? Because a lab is neither a protocol nor a rulebook: it's a place where you observe with curiosity, try small, and treat a mistake as information, never as a fault. That's exactly the spirit of the dimension: hypotheses instead of verdicts, small gestures that are free and kept, and the door law from the very first level (propose, welcome, never force) as the rule of the game. And now, the measure we promised: reopen your starting snapshot, the one from level 1, your official \"before.\" Read it slowly. What has moved isn't always spectacular: often it's a shared language (you know how to tell each other), a peace (the no no longer scares you), an aim (knowing where to press, where to ease off). That's the path. (Fallback if the snapshot isn't available: describe from memory where you were 10 levels ago, and compare.)"
+      },
+      "exercices": [
+        {
+          "id": "INT.10.S1.E1",
+          "type": "qcm",
+          "question": "What is this last level for?",
+          "options": [
+            "learning one last big technique",
+            "assembling: measuring the path, setting the culture of the yes that wants to, and building your intimate lab",
+            "taking a final exam",
+            "checking that everything has become perfect"
+          ],
+          "bonneReponse": 1,
+          "feedback": "nothing to pass, nothing to prove: the dimension was never measured in performance. It ends the way it lived, with tools, a culture, and the two of you at the controls."
+        },
+        {
+          "id": "INT.10.S1.E2",
+          "type": "remise_en_ordre",
+          "consigne": "Put the journey of the dimension in order, in 4 big stages.",
+          "items": [
+            "Protect and make it last: balance, breathing room, crossings.",
+            "Understand desire: the engine, the circle, the paradox of closeness.",
+            "Co-create what comes next: the lab, its culture, its ritual.",
+            "Cultivate everyday life: the ground, the deposits, real novelty."
+          ],
+          "ordreCorrect": [1, 3, 0, 2],
+          "feedback": "understand, cultivate, protect, co-create: the exact journey of your 10 levels. We never started with gestures, but with reading, and each stage made the next one possible."
+        },
+        {
+          "id": "INT.10.S1.E3",
+          "type": "vrai_faux",
+          "affirmation": "If hard seasons come back after the program, the dimension failed.",
+          "bonneReponse": false,
+          "feedback": "seasons will come back, that's life as a couple: the dimension never promised a fixed sky, it promised tools for every kind of weather."
+        },
+        {
+          "id": "INT.10.S1.E4",
+          "type": "association",
+          "consigne": "Match each future situation with the tool the dimension left you.",
+          "gauche": [
+            "A packed quarter is coming, and the ground is going to take a hit.",
+            "A gentle routine is settling in, a little too gentle.",
+            "Desire has been quiet for weeks, and worry is rising.",
+            "One of you comes home from a long absence."
+          ],
+          "droite": [
+            "the brand-new date and the idea stash: real novelty gets made",
+            "the evening buffer and the deposits: protect the small gaps before they disappear",
+            "the first 2 minutes: the return belongs to the bond, logistics can wait",
+            "reading the seasons, then the crossing plan: a season, not a verdict"
+          ],
+          "paires": [[0, 1], [1, 0], [2, 3], [3, 2]],
+          "feedback": "4 plausible futures, 4 answers already in your box: that's what measuring the path means. Session 5 will put it all away in the lab."
+        },
+        {
+          "id": "INT.10.S1.E5",
+          "type": "auto_positionnement",
+          "rappelStockage": {
+            "exerciceId": "INT.1.S5.E5",
+            "etiquette": "Your starting snapshot (level 1)",
+            "repli": "Describe from memory where you were 10 levels ago, and compare with today."
+          },
+          "question": "Starting snapshot in front of you (or from memory): what has moved the most since level 1: your shared language, your peace with the no, your aim (knowing where to press, where to ease off), or mostly your own reading?",
+          "options": [
+            "Your shared language",
+            "Your peace with the no",
+            "Your aim (where to press, where to ease off)",
+            "Mostly my own reading"
+          ],
+          "feedbackCommun": "all 4 answers are wins, and the last one as much as the others: one person who reads better already changes the system on their own. Your answer is saved, and it will open your lab verdict in session 5.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "INT.10.F1",
+        "texte": "the last step assembles: measuring the path from the starting snapshot, setting the culture of the yes that wants to, building the lab. The biggest gain isn't what changed between you: it's what you know how to do with whatever comes."
+      },
+      "action": {
+        "declencheur": "tonight, 10 quiet minutes.",
+        "action": "reread your starting snapshot (or rebuild it from memory) and note 3 things that have moved: one in your language, one in your gestures, one in your own reading.",
+        "variante": "read your starting snapshots separately, then share just one sentence: \"what changed the most for me is...\"",
+        "varianteBis": "add the thing that hasn't moved yet, without judging yourself: the lab is made for that too.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the motto over the lab's door: enthusiastic consent, or why couples where the no is easy are the ones where yeses are plentiful."
+    },
+    {
+      "numero": 2,
+      "titre": "the yes you want",
+      "rappels": [
+        {
+          "id": "INT.10.S2.R1",
+          "type": "qcm",
+          "question": "What is the last step for?",
+          "options": [
+            "taking one last exam",
+            "assembling: measuring the path, setting the culture, building the lab. Nothing to pass, tools and the two of you at the controls",
+            "making everything perfect before the end",
+            "learning one last big technique"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the dimension ends the way it lived: tools, a culture, you at the controls."
+        },
+        {
+          "id": "INT.10.S2.R2",
+          "type": "qcm",
+          "question": "The biggest gain of the dimension?",
+          "options": [
+            "what changed between you, measured in performance",
+            "not what changed between you: what you know how to do with whatever comes. Seasons will return and won't find you helpless",
+            "having reached a perfect, steady desire",
+            "never going through a hard season again"
+          ],
+          "bonneReponse": 1,
+          "feedback": "tools for every kind of weather, not a fixed sky."
+        }
+      ],
+      "fiche": {
+        "titre": "the lab's motto",
+        "resume": "The lab has a **motto**: the rule that governs everything that goes in: **only what both of you want comes in**. That's **enthusiastic consent**: not just the absence of a no, the presence of a yes. A **yes you want**, never a yes that gives in. 3 rules: anything can be proposed, anything can be declined with nothing owed, and the easier the no, the more yeses there are.",
+        "contenu": "Where does this paradox come from? From a mechanic you know well: pressure is the heaviest brake. When saying no costs something (a sulk, a debt, a negotiation), the whole system tenses up: you avoid situations where the question might come up, and opportunities get rarer. When a no is welcomed warmly, a proposal becomes light again, so frequent, so the yeses come too. Your desire snapshot (level 2) and your balance (level 3) already tell your version of this mechanic: where are you each, between impulse and effort? (Fallback if that data is missing: just ask yourself whether your last yes was a wish or a concession.) A note on fairness: this culture works in both directions, and for every register, from a kiss to Saturday's plan. And a note on safety, one last time: a yes obtained through wearing down, sulking, or blackmail is not a yes. If that's an established climate, the door is called a professional, early and without drama."
+      },
+      "exercices": [
+        {
+          "id": "INT.10.S2.E1",
+          "type": "vrai_faux",
+          "affirmation": "In the lab's culture, the goal is to get as few nos as possible.",
+          "bonneReponse": false,
+          "feedback": "the goal is for the no to be easy: that's what makes the yeses real and plentiful."
+        },
+        {
+          "id": "INT.10.S2.E2",
+          "type": "association",
+          "consigne": "Match each scene with what it reveals about the motto.",
+          "gauche": [
+            "\"Not for me tonight.\" And the evening stays sweet, with nothing owed.",
+            "A half-hearted yes, to spare the other person's disappointment.",
+            "\"I have a slightly silly idea, can I tell you?\" Laughter, and the proposal comes out.",
+            "Checking for the wish in their eyes before going on, rather than for the absence of a refusal."
+          ],
+          "droite": [
+            "the yes that gives in: allowed, but outside the culture, it tires the system",
+            "the complete no, welcomed: the motto in action, and a deposit along the way",
+            "the yes checked against a wish: the presence of a spark, not silence",
+            "anything can be proposed: the safety that frees speech"
+          ],
+          "paires": [[0, 1], [1, 0], [2, 3], [3, 2]],
+          "feedback": "scene 2 deserves attention: nobody demanded anything, and yet the motto is missing. The culture is played out in the ordinary quality of the yeses, not in the big limits."
+        },
+        {
+          "id": "INT.10.S2.E3",
+          "type": "qcm",
+          "question": "Why \"the easier the no, the more yeses there are\"?",
+          "options": [
+            "it's not true, it's the opposite",
+            "because a no that costs nothing keeps proposals light and frequent: the system relaxes, and real wishes have room to exist",
+            "because people say yes out of gratitude",
+            "by magic"
+          ],
+          "bonneReponse": 1,
+          "feedback": "pressure tenses, safety relaxes: you've seen it all through the dimension, from the welcomed no in level 5 to the dismantled debt in level 9."
+        },
+        {
+          "id": "INT.10.S2.E4",
+          "type": "qcm",
+          "question": "«p» suggests something that does nothing for you. In the lab's culture, what's the best answer?",
+          "options": [
+            "say yes anyway: it's the gesture that counts",
+            "\"not for me, that one. But I love that you suggest things: keep going.\"",
+            "refuse with a sigh to discourage the next one",
+            "pretend to think about it for days"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the complete no that protects the proposal: it's the most precious gesture of the culture. «p» will walk away wanting to suggest more."
+        },
+        {
+          "id": "INT.10.S2.E5",
+          "type": "remise_en_ordre",
+          "consigne": "Put the life of a proposal in the lab's culture in order.",
+          "items": [
+            "The yes if there's a wish, or the complete \"not for me\" with nothing owed.",
+            "The idea is proposed, freely, even if it's a little silly.",
+            "What comes next: a light try or the next proposal, the game goes on.",
+            "The welcome: thank you for the spark, whatever the answer to come."
+          ],
+          "ordreCorrect": [1, 3, 0, 2],
+          "feedback": "propose, welcome, answer, continue: the door law from level 1, now a full culture. The welcome, often skipped, is what keeps the lab open."
+        }
+      ],
+      "memo": {
+        "id": "INT.10.F2",
+        "texte": "the lab's motto: only what both of you want comes in. A yes you want, never a yes that gives in; anything can be proposed, anything can be declined with nothing owed; and the easier the no, the more yeses there are, and true ones."
+      },
+      "action": {
+        "declencheur": "at the next proposal, in either direction.",
+        "action": "play the motto: if you're proposing, welcome the answer like a deposit, whatever it is. If you're answering, check your wish before your reflex, and offer a true yes or a complete \"not for me.\"",
+        "variante": "tell each other the motto and adopt it out loud: \"at our place, we only do what both of us want.\"",
+        "varianteBis": "think back to your last yes that gave in, without judging yourself: note what a \"not for me\" would have changed.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the most joyful tool of the level: exploration conversations, or the art of talking about all this far from the fire, laughing."
+    },
+    {
+      "numero": 3,
+      "titre": "exploration conversations",
+      "rappels": [
+        {
+          "id": "INT.10.S3.R1",
+          "type": "qcm",
+          "question": "The lab's motto:",
+          "options": [
+            "the more motivated one decides",
+            "only what both of you want comes in: a yes you want, never a yes that gives in, and the \"not for me\" with nothing owed",
+            "everything is negotiated equally",
+            "what matters is avoiding nos"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the presence of a spark, not the absence of a refusal."
+        },
+        {
+          "id": "INT.10.S3.R2",
+          "type": "qcm",
+          "question": "Why does an easy no multiply the yeses?",
+          "options": [
+            "because people feel guilty",
+            "because it keeps proposals light and frequent: the system relaxes, and real wishes have room to exist",
+            "because yes becomes a courtesy",
+            "it's not true, it's the opposite"
+          ],
+          "bonneReponse": 1,
+          "feedback": "pressure tenses, safety relaxes: the most rewarding paradox of the dimension."
+        }
+      ],
+      "fiche": {
+        "titre": "calm and laughing",
+        "resume": "How does a couple find out what both want? Not by guessing, not in the heat of the moment: through **exploration conversations**. It's the most joyful tool in the dimension, with 2 golden rules: when things are calm (away from intimacy itself) and with a light touch (curiosity, not a case file). The concrete tool: the **curiosity map**, 3 columns (want, curious, not for me). Absolute rule: **no curiosity is owed**.",
+        "contenu": "Why does the map work better than guessing games? Because the dimension has shown you a hundred times: bodies and wishes can't be read in thoughts, they're spoken. It's a direct cousin of the love languages map, if you went through the Love languages dimension (if not, the essentials: everyone has a favorite way of receiving attention, and knowing it beats guessing it).\n\n2 precious uses for the exploration conversation. First, it's the natural place for a **postponed truth**: if, in level 6, you kept a never-spoken preference for later, a calm, light conversation is the right moment, a window, never a bill, and only if you want to. Second, it's the source of the **brand-new date**: the crossed-over \"curious\" column is an open-air stash of ideas. Last tip: start small and funny (\"dancing in the living room on a Saturday,\" \"a bath for two with no phones\"): the map isn't an inventory of the extraordinary, it's a catalog of your possible versions, from the simplest to the boldest."
+      },
+      "exercices": [
+        {
+          "id": "INT.10.S3.E1",
+          "type": "qcm",
+          "question": "You want to try your first exploration conversation. What's the best setting?",
+          "options": [
+            "in bed, in the moment: it's the topic, so you might as well handle it right there",
+            "walking on Sunday, maps filled out separately beforehand, light tone: \"shall we compare our answers?\"",
+            "on a tense evening, to lance the boil",
+            "by text, in the middle of «p»'s meeting"
+          ],
+          "bonneReponse": 1,
+          "feedback": "calm (the no doesn't hurt) and laughing (curiosity, not a case file): the 2 golden rules together. The first option is the exact counterexample: in the moment, every word weighs a ton."
+        },
+        {
+          "id": "INT.10.S3.E2",
+          "type": "qcm",
+          "question": "How is the curiosity map a cousin of the love languages map?",
+          "options": [
+            "they have nothing to do with each other",
+            "same principle: preferences aren't guessed, they're spoken. Knowing the other person's map beats playing guessing games",
+            "the love languages map replaces it",
+            "both are used to correct the other person"
+          ],
+          "bonneReponse": 1,
+          "feedback": "same principle as the love languages map: preferences are spoken, not guessed. Knowing the other person's map is always better than playing guessing games."
+        },
+        {
+          "id": "INT.10.S3.E3",
+          "type": "tri",
+          "consigne": "Sort these 6 uses of the curiosity map: the spirit of the lab, or the drift?",
+          "categories": ["The spirit of the lab", "The drift"],
+          "items": [
+            { "texte": "\"You put curious last month, so tonight we're doing it.\"", "categorie": 1 },
+            { "texte": "The \"not for me\" columns compared without a word of debate: boundaries set.", "categorie": 0 },
+            { "texte": "\"My want column is a bit empty right now, and that's my weather, not a fault.\"", "categorie": 0 },
+            { "texte": "Pulling out the other person's map during an argument, as evidence.", "categorie": 1 },
+            { "texte": "The crossed-over curious column becomes the stash for the next brand-new date.", "categorie": 0 },
+            { "texte": "Renegotiating a \"not for me\" every week \"just in case.\"", "categorie": 1 }
+          ],
+          "feedback": "the 3 drifts have the same engine: turning free speech into an obligation. The day the map becomes a contract, it dies, and free speech dies with it."
+        },
+        {
+          "id": "INT.10.S3.E4",
+          "type": "vrai_faux",
+          "affirmation": "The postponed truth from level 6, if there is one, has to be said during this level.",
+          "bonneReponse": false,
+          "feedback": "nothing is owed, not even to a program: the moment and the choice belong entirely to you. A truth freely offered is always worth more than a truth extracted."
+        },
+        {
+          "id": "INT.10.S3.E5",
+          "type": "auto_positionnement",
+          "question": "Your future curiosity map, by instinct: rather full of wants, rather rich in curiosities, rather built around your \"not for me\" answers, or still blurry?",
+          "options": [
+            "Rather full of wants",
+            "Rather rich in curiosities",
+            "Rather built around my \"not for me\" answers",
+            "Still blurry"
+          ],
+          "feedbackCommun": "all 4 maps are good maps: a sparse \"want\" column is weather, not a fault, and clear \"not for me\" answers are a service to the couple. Your answer is saved for the lab assembly in session 5.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "INT.10.F3",
+        "texte": "the exploration conversation: calm and laughing. The curiosity map: want, curious, not for me, each person's own, compared in peace. No curiosity is owed, the map is a gift of trust, and the crossed-over curious column feeds your brand-new dates."
+      },
+      "action": {
+        "declencheur": "this week, a light moment, chosen by you.",
+        "action": "fill out your curiosity map, alone and holding nothing back: 3 columns, from the simplest to the boldest. Don't show it yet, session 5 will give it its frame.",
+        "variante": "if the wish is there on both sides, suggest comparing while walking: \"what if we compared our maps on Sunday?\"",
+        "varianteBis": "also note the version of yourself your map sketches: that's the one the lab will serve.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the good news nobody announces: your intimacy is going to change, again, and that's exactly what we'll celebrate."
+    },
+    {
+      "numero": 4,
+      "titre": "an intimacy that evolves",
+      "rappels": [
+        {
+          "id": "INT.10.S4.R1",
+          "type": "qcm",
+          "question": "The 2 golden rules of the exploration conversation:",
+          "options": [
+            "in the moment and seriously",
+            "when things are calm (the no doesn't hurt, the yes doesn't commit you right away) and with a light touch (curiosity, not a case file). The map: want, curious, not for me",
+            "by surprise and in writing",
+            "only when there's a problem"
+          ],
+          "bonneReponse": 1,
+          "feedback": "far from the fire, speech is free: that's the climate of the curiosity map."
+        },
+        {
+          "id": "INT.10.S4.R2",
+          "type": "qcm",
+          "question": "Is a yes that gives in a big deal?",
+          "options": [
+            "yes, it's a fault to correct",
+            "it's not a fault, it's outside the culture: it tires the system. The motto wants yeses with a wish behind them, and nos with nothing owed",
+            "no, it's even the ideal of compromise",
+            "it doesn't exist in a couple that loves each other"
+          ],
+          "bonneReponse": 1,
+          "feedback": "allowed, but outside the culture: the ordinary quality of the yeses makes a couple that never wears out."
+        }
+      ],
+      "fiche": {
+        "titre": "desire has no golden age",
+        "resume": "Simple truth: **your intimacy is going to change, again**. Bodies change, desires shift, and today's won't be tomorrow's. Many people feel that as a loss, looking back. The lab looks ahead: **a desire that changes is not a desire that wears out**. It just needs some **upkeep**: a light ritual with 3 simple questions (the weather, the thank-you, the wish).",
+        "contenu": "A word of balance, because zeal lurks at the end of a program: **the lab serves life, never the other way around**. The sign that all is well is a light ritual, looked forward to, sometimes skipped without drama, then picked back up, that's all. The sign of excess: measuring everything, noting everything, ritualizing everything, not an ounce of spontaneity left. At this stage, the best way to use the tools is to put half of them down. Remember the rule of the crossings: sometimes, putting the tool down is the tool. Take your 4 upkeep verdicts again, with a simple fallback if one is missing (a sentence from memory is enough): the brakes map (what's camping out?), the ground verdict (does the floor hold?), the breathing verdict (is the movement alive?), the crossing (is the plan sleeping peacefully?). These 4 answers are the exact state of play your ritual will maintain: nothing new to learn, everything to keep alive."
+      },
+      "exercices": [
+        {
+          "id": "INT.10.S4.E1",
+          "type": "qcm_multi",
+          "question": "Check everything that belongs to a well-lived evolving intimacy.",
+          "options": [
+            "\"We're not 25 anymore, and honestly, it's better: we know each other.\"",
+            "Comparing every season to the supposed golden age of the early days.",
+            "The curiosity map updated when a version of you changes.",
+            "The upkeep ritual that skips the summer and resumes in September, with no excuses or drama.",
+            "Treating every change as the beginning of the end."
+          ],
+          "bonnesReponses": [0, 2, 3],
+          "feedback": "the odd ones out look backward or toward catastrophe: the 2 stances that turn a normal evolution into mourning. The lab looks ahead, toward successive versions to discover."
+        },
+        {
+          "id": "INT.10.S4.E2",
+          "type": "association",
+          "consigne": "Match each upkeep gain with the question it will keep asking the lab.",
+          "gauche": [
+            "The brakes map (level 4).",
+            "The ground verdict (level 5).",
+            "The breathing verdict (level 8).",
+            "The crossing plan (level 9)."
+          ],
+          "droite": [
+            "does the floor of everyday life hold: the small gaps, the buffer, the deposits?",
+            "what's camping out right now, and what do we loosen first?",
+            "is the plan sleeping peacefully, ready for the first real season?",
+            "is the movement alive: the gardens, the clean departures, the returns?"
+          ],
+          "paires": [[0, 1], [1, 0], [2, 3], [3, 2]],
+          "feedback": "4 readings, 4 shelves of the lab: nothing new to learn, everything to keep alive. That's exactly what your ritual will do: ask these questions again before the seasons ask them for you."
+        },
+        {
+          "id": "INT.10.S4.E3",
+          "type": "remise_en_ordre",
+          "consigne": "Put a successful lab appointment in order.",
+          "items": [
+            "The wish: we adjust one detail, or pick from the curious column.",
+            "The weather: how is our desire doing right now, with no grade and no verdict.",
+            "We wrap up, light: the lab serves life, the evening goes on.",
+            "The thank-you: what's felt good since last time."
+          ],
+          "ordreCorrect": [1, 3, 0, 2],
+          "feedback": "weather, thank-you, wish, and we wrap up: 4 steps, 20 minutes at most. We start by reading, never by correcting, and we finish light."
+        },
+        {
+          "id": "INT.10.S4.E4",
+          "type": "qcm",
+          "question": "Since the program ended, you have 11 tools on display, 3 rituals a week, a daily logbook, and spontaneity has disappeared. What does the lab say?",
+          "options": [
+            "perfect: the more active tools, the better",
+            "it's lab overload: the best way to use the tools is to put half of them down. One light ritual is enough, the rest sleeps on the shelf until its season",
+            "add a 12th tool to manage the other 11",
+            "throw everything out, since it's overflowing"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the level's trap of excess, and it's tempting. A living lab is a light lab: one ritual, a few chosen tools, the rest in reserve."
+        },
+        {
+          "id": "INT.10.S4.E5",
+          "type": "vrai_faux",
+          "affirmation": "A couple whose intimacy has changed several times is a couple that's wearing out.",
+          "bonneReponse": false,
+          "feedback": "it's a living couple: successive versions prove the bond evolves with your lives, not against them."
+        }
+      ],
+      "memo": {
+        "id": "INT.10.F4",
+        "texte": "intimacy evolves, and that's a strength: no golden age, successive versions to discover. Upkeep: a light ritual (weather, thank-you, wish), the 4 readings put on the shelf, and a guard against lab overload: it serves life, never the other way around."
+      },
+      "action": {
+        "declencheur": "today, 5 minutes.",
+        "action": "do your upkeep check in 4 questions: what's camping out (brakes), does the floor hold (ground), is the movement alive (breathing), is the plan sleeping peacefully (crossing)? One sentence per answer is enough.",
+        "variante": "ask each other about the version: \"our intimacy today, what's better about it than the one before?\"",
+        "varianteBis": "note the version of your intimacy you feel coming, with curiosity rather than fear.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the last learning session of the dimension: we assemble your lab, piece by piece, and write the final page."
+    },
+    {
+      "numero": 5,
+      "titre": "your intimate lab",
+      "rappels": [
+        {
+          "id": "INT.10.S5.R1",
+          "type": "qcm",
+          "question": "The lab appointment, in 3 steps:",
+          "options": [
+            "review, reproaches, resolutions",
+            "the weather (how is our desire doing), the thank-you (what felt good), the wish (what we adjust or try): light, 20 minutes at most, and we wrap up",
+            "accounts, scores, targets",
+            "there's no format"
+          ],
+          "bonneReponse": 1,
+          "feedback": "read first, thank before adjusting, finish light: an upkeep, not a board meeting."
+        },
+        {
+          "id": "INT.10.S5.R2",
+          "type": "qcm",
+          "question": "The motto, word for word:",
+          "options": [
+            "the more motivated one decides what comes in",
+            "only what both of you want comes into the lab: a yes you want, never a yes that gives in, and the \"not for me\" with nothing owed",
+            "everything has to be earned",
+            "avoid nos at all costs"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the presence of a spark, not the absence of a refusal: the rule engraved above the door."
+        }
+      ],
+      "fiche": {
+        "titre": "the assembly",
+        "resume": "Time to assemble. Your **intimate lab** is a simple object: a notebook, a few pages, whatever the format. It's built in a **short harvest** of 20 to 30 minutes. At the top, the motto, copied out. Then 5 sections: your 3 chosen tools, your curiosity map, your crossing plan, your dated ritual, and the **last page**: your 1-year prediction. Duo or solo version, what matters is the use.",
+        "contenu": "2 assembly tips, and the last page. First, resist being exhaustive: 3 chosen tools, not 11. A light lab is a lab that lives, you saw it in session 4. Next, date the first appointment before closing the notebook: a ritual without a date is a wish. Finally, the last page, the loveliest gesture of the dimension: your **1-year prediction**, written together: \"in 1 year, if our lab is alive, our intimacy will look like...\" One sentence or 3, yours. Nobody will come check it: not the program, not a later level. It's an appointment you give yourselves, on the last page, in 1 year: the handover is complete, the lab is yours.\n\nthe Intimacy and desire dimension closes, and your lab stays open: you know how to read your desire, prepare its ground, protect it, revive it, and get through its seasons. It's no longer a mystery that happens to you, it's a garden you tend together, in all kinds of weather."
+      },
+      "exercices": [
+        {
+          "id": "INT.10.S5.E1",
+          "type": "association",
+          "consigne": "Match each section of the lab with its function.",
+          "gauche": [
+            "The motto, copied out in full.",
+            "The 3 chosen tools.",
+            "The curious column crossed over from the 2 maps.",
+            "The last page."
+          ],
+          "droite": [
+            "the official stash of your next brand-new dates",
+            "the culture that governs everything that comes in",
+            "your 1-year prediction, handed over to the two of you, with no outside checking",
+            "the choice that keeps the lab light: the rest sleeps on the shelf"
+          ],
+          "paires": [[0, 1], [1, 3], [2, 0], [3, 2]],
+          "feedback": "a motto, chosen tools, a stash for the future, an appointment in 1 year: your lab fits on a few pages, and that's its strength."
+        },
+        {
+          "id": "INT.10.S5.E2",
+          "type": "tri",
+          "consigne": "Sort these 6 assembly moves: the lab that will live, or the one that will gather dust?",
+          "categories": ["The lab that will live", "The one that will gather dust"],
+          "items": [
+            { "texte": "The spiral notebook on the kitchen shelf, within easy reach.", "categorie": 0 },
+            { "texte": "A 40-page binder with a table of contents, never reopened.", "categorie": 1 },
+            { "texte": "The first appointment dated before closing up: Sunday in two weeks, 2 coffees.", "categorie": 0 },
+            { "texte": "Waiting for the perfect notebook to start.", "categorie": 1 },
+            { "texte": "The 3 chosen tools written on the first page, the rest in a shelf list.", "categorie": 0 },
+            { "texte": "Copying all the memos from the 10 levels, just to be thorough.", "categorie": 1 }
+          ],
+          "feedback": "the column that lives has 3 qualities: within reach, dated, light. The column that dies always has the same flaw, in 3 forms: too much volume, perfectionism, or exhaustiveness."
+        },
+        {
+          "id": "INT.10.S5.E3",
+          "type": "auto_positionnement",
+          "question": "You still need to choose the format of your upkeep ritual. This question has 2 right answers, and yours depends on your couple.",
+          "options": [
+            "The calm monthly: the first Sunday of the month, 20 minutes, all 3 steps (weather, thank-you, wish)",
+            "The light weekly: 10 minutes on Friday, just the weather and a thank-you, the wish when it comes"
+          ],
+          "feedbackCommun": "the last exercise with 2 right answers in the dimension, and it's a choice of temperament, not of virtue: deep-dive couples, full monthly; rhythm couples, light weekly. Changing formula along the way is allowed.",
+          "stocke": true
+        },
+        {
+          "id": "INT.10.S5.E4",
+          "type": "vrai_faux",
+          "affirmation": "To close the dimension properly, the lab has to be complete and final today.",
+          "bonneReponse": false,
+          "feedback": "a final lab would be a dead lab: yours is made to evolve with your versions. Today, it only needs a motto, 3 tools, a date, and a last page."
+        },
+        {
+          "id": "INT.10.S5.E5",
+          "type": "auto_positionnement",
+          "rappelStockage": {
+            "exerciceId": "INT.10.S1.E5",
+            "etiquette": "Your path so far (session 1)",
+            "repli": "Think back to what had moved the most since level 1: your language, your peace with the no, your aim, or your reading."
+          },
+          "question": "Facing your starting snapshot, give your lab verdict: is it ready and dated, ready but no date yet, under construction this week, or starting as a solo version?",
+          "options": [
+            "Ready and dated",
+            "Ready but no date yet",
+            "Under construction this week",
+            "Starting as a solo version"
+          ],
+          "feedbackCommun": "all 4 verdicts close the dimension well: a solo lab that starts beats an ideal duo lab that waits, and a date takes 30 seconds to set. Your answer is saved as the final data of the dimension.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "INT.10.F5",
+        "texte": "the lab: a motto, 3 chosen tools, the curiosity map, the crossing plan that sleeps, a dated ritual, and the 1-year prediction on the last page. Short harvest, free format, duo and solo versions: what matters is the use, and it's yours."
+      },
+      "action": {
+        "declencheur": "this week, 30 minutes together if possible, otherwise solo.",
+        "action": "the short harvest: assemble your lab (motto, 3 chosen tools, map, plan, dated ritual), then write the last page together: your 1-year prediction, in your own words. See you there.",
+        "variante": "finish with the opening appointment of the ritual, short version: one weather check, one thank-you, and wrap up light.",
+        "varianteBis": "build your complete solo version and slip in an open invitation: the lab will welcome «p» when the day comes, with no pressure.",
+        "varianteBisLabel": "Solo variation"
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "INT.10.Q1",
+        "type": "qcm",
+        "question": "the lab's motto:",
+        "options": [
+          "everything is negotiable",
+          "only what both of you want comes in: a yes you want, never a yes that gives in",
+          "the more motivated one decides",
+          "what matters is avoiding nos"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "INT.10.Q2",
+        "type": "vrai_faux",
+        "affirmation": "The easier it is to say no, the more yeses there are.",
+        "bonneReponse": true
+      },
+      {
+        "id": "INT.10.Q3",
+        "type": "qcm",
+        "question": "the 2 golden rules of the exploration conversation:",
+        "options": [
+          "late at night and seriously",
+          "when things are calm (away from the moment) and with a light touch (curiosity, not a case file)",
+          "by surprise and in writing",
+          "only when there's a problem"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "INT.10.Q4",
+        "type": "vrai_faux",
+        "affirmation": "A curiosity checked on the map is a promise.",
+        "bonneReponse": false
+      },
+      {
+        "id": "INT.10.Q5",
+        "type": "qcm",
+        "question": "an intimacy that changes over the years:",
+        "options": [
+          "wears out",
+          "is alive: no golden age to regret, successive versions to discover",
+          "proves there's a problem",
+          "has to be brought back to the way it was at the start"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "INT.10.Q6",
+        "type": "qcm",
+        "question": "the 3 steps of the lab appointment:",
+        "options": [
+          "review, reproaches, resolutions",
+          "the weather, the thank-you, the wish: light, and we wrap up",
+          "accounts, scores, targets",
+          "there's no format"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "INT.10.Q7",
+        "type": "qcm",
+        "question": "11 tools on display, 3 rituals a week, no more spontaneity:",
+        "options": [
+          "excellence",
+          "lab overload: we put half the tools down. One light ritual is enough, the rest sleeps until its season",
+          "a tool is missing",
+          "proof that the program failed"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "INT.10.Q8",
+        "type": "vrai_faux",
+        "affirmation": "The prediction on the last page will be checked by the program.",
+        "bonneReponse": false
+      },
+      {
+        "id": "INT.10.Q9",
+        "type": "qcm",
+        "question": "the debt, and its antidote (level 9):",
+        "options": [
+          "a reality to accept",
+          "an imaginary tally that turns tenderness into down payments: we suspend it out loud, because desire is met, not repaid",
+          "the other person's problem",
+          "a good motivation"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "INT.10.Q10",
+        "type": "qcm",
+        "question": "the door law, set in the very first level:",
+        "options": [
+          "lock the doors",
+          "propose, welcome, never force",
+          "always say yes to keep the door open",
+          "wait for the other person to push the door first"
+        ],
+        "bonneReponse": 1
+      }
+    ],
+    "messageValidation": "level 10 passed, and with it the whole dimension: 10 levels, from the first step to your lab. You know how to read desire, prepare its ground, stay yourself under another's gaze, revive it, breathe, get through hard seasons, and now co-create what comes next. Your finish screen is waiting, with your diploma and your seal. One last thing the program will tell you here: the Intimacy and desire dimension closes, and your lab stays open: you know how to read your desire, prepare its ground, protect it, revive it, and get through its seasons. It's no longer a mystery that happens to you, it's a garden you tend together, in all kinds of weather.",
+    "messageEchec": "not yet, and it hardly matters: the dimension is already in you, only the formality is missing. Reread your 5 memos (the last step, the motto, the map, the evolution, the lab) and try again when you feel ready: your finish screen won't leave without you."
+  },
+  "sources": [
+    "Nagoski, E. : la culture du consentement enthousiaste, le non sans coût qui détend le système, les freins et le contexte, socle des sessions 2 et 3.",
+    "Basson, R. : le cercle et l'entrée par disponibilité choisie, arrière-plan du fronton, session 2.",
+    "Perel, E. : les versions successives du couple et l'érotisme comme espace vivant, session 4.",
+    "Metz, B. et McCarthy, B. : le « suffisamment bon » contre l'âge d'or, la sexualité évolutive, session 4.",
+    "Gottman, J. : les rituels de connexion, fondement du rendez-vous d'entretien, sessions 4 et 5.",
+    "Chapman, G. : la carte des langages, rappel croisé de la session 3.",
+    "Synthèse de la dimension : l'architecture du laboratoire (fronton, moisson courte, versions duo et solo) est une synthèse propre au programme, assemblant les apports ci-dessus et les 9 niveaux précédents."
+  ],
+  "special": {
+    "type": "fin_dimension",
+    "sousTitre": "10 levels. One lab. A language of your own.",
+    "dimensionTitre": "Intimacy and desire",
+    "titreDiplome": "Expert in intimacy and desire",
+    "statsDiplome": "50 sessions · 10 quizzes passed · 1 intimate lab",
+    "pont": {
+      "texte": "Hard seasons have their own dimension: Conflict management teaches you to argue without hurting yourselves. The other dimensions of the program are waiting whenever you want, and they'll find ground already prepared in your relationship.",
+      "derniereLigne": "Your intimate lab joins your couple's charter: every finished dimension adds its page."
+    }
+  }
+}

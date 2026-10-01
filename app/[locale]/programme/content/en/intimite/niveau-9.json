@@ -1,0 +1,745 @@
+{
+  "id": "INT.9",
+  "dimension": "intimite_desir",
+  "niveau": 9,
+  "titre": "crossing the deserts",
+  "phase": "co-creer",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "reading the desert",
+      "rappels": [
+        {
+          "id": "INT.9.S1.R1",
+          "type": "qcm",
+          "question": "According to level 8, is desire a stable state?",
+          "options": [
+            "yes, a stable state you reach and keep",
+            "no, it's a movement between closeness and separation. The problem is never the position, it's standing still: living couples breathe",
+            "yes, a matter of ideal distance",
+            "no, a matter of luck"
+          ],
+          "bonneReponse": 1,
+          "feedback": "too stuck together, and the gap disappears. Too far apart, and the bond fades: desire needs movement."
+        },
+        {
+          "id": "INT.9.S1.R2",
+          "type": "qcm",
+          "question": "What are the 3 nutrients of the separate garden, from level 8?",
+          "options": [
+            "rest, silence, solitude",
+            "recharged identity, imported novelty, regained visibility: the garden is time invested in the couple",
+            "mystery, longing, jealousy",
+            "network, prestige, independence"
+          ],
+          "bonneReponse": 1,
+          "feedback": "time invested in the couple, never stolen from the couple."
+        },
+        {
+          "id": "INT.9.S1.R3",
+          "type": "qcm",
+          "question": "According to level 8, which couple is the closest?",
+          "options": [
+            "the one that never leaves each other",
+            "the one that knows how to come back, not the one that never separates: the first 2 minutes of a reunion matter for the bond",
+            "the one where each lives on their own",
+            "the one that never argues"
+          ],
+          "bonneReponse": 1,
+          "feedback": "staying glued together nonstop is holding your breath. Real intimacy knows how to come back."
+        },
+        {
+          "id": "INT.9.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Checking your prediction",
+          "rappelStockage": {
+            "exerciceId": "INT.8.S5.PRED",
+            "etiquette": "Your level 8 prediction",
+            "repli": "Think back to the last time you truly found each other again, even briefly."
+          },
+          "question": "In level 8, you chose your breathing gesture (a dated garden, a clean departure, or the first 2 minutes) and predicted its effect: a warmer reunion, an effect mostly in you, or nothing notable. What actually happened?",
+          "options": [
+            "The reunion got warmer",
+            "The effect stayed with me",
+            "Nothing notable"
+          ],
+          "feedbacksParOption": [
+            "the breathing answered: keep this movement.",
+            "that's a normal start: movement spreads, just with a little delay.",
+            "faithful information. This level comes at a good time: it's made for the passages that ask for more patience."
+          ],
+          "stocke": true
+        }
+      ],
+      "fiche": {
+        "titre": "a season, not a verdict",
+        "resume": "A **crossing** is a stretch of weeks or months when desire goes quiet and your bodies avoid each other. **Crossings are part of every couple's life.** Desire goes quiet for reasons, almost always the same: **brakes that camp out** on tired ground, not a dead engine. The worst reflex is panic: it teaches nothing and makes everything heavier. This level swaps it for a reading, then small steps.",
+        "contenu": "Promise kept: level 9 equips you for the passages when desire stays quiet for a long time: reading a crossing without panicking, taking apart the debt that poisons reunions, and finding your way back to each other in small steps, forcing nothing. We go gently, and for real.\n\nWhy start with the reading? Because a desert that's misread gets treated backwards: you force novelty when rest is what's needed, you take personally what belongs to a season. The grid rests on 3 simple questions: what changed in the season (an arrival, a loss, a workload, a tired body)? What would the ground from level 5 say? And what, in each of you, is camping on the brake? A word about the body, plainly: pain, dryness, drops linked to a medication or a hormonal stage can't be guessed, they get checked. A doctor, seen early and without drama, is often the shortest crossing. And if the desert is camping on a frozen conflict, its home is called Conflict management, and then a couples professional."
+      },
+      "exercices": [
+        {
+          "id": "INT.9.S1.E1",
+          "type": "vrai_faux",
+          "affirmation": "Desire going quiet for months proves that love is coming to an end.",
+          "bonneReponse": false,
+          "feedback": "the silence of desire rarely speaks about love. It speaks about seasons, tired ground, and brakes that camp out."
+        },
+        {
+          "id": "INT.9.S1.E2",
+          "type": "qcm",
+          "question": "Since the baby was born 8 months ago, desire has gone quiet on both sides. What reading does this level suggest?",
+          "options": [
+            "the couple won't survive parenthood",
+            "a classic season: exhausted bodies, saturated ground, brakes camping out for good reasons",
+            "one of you isn't making enough effort",
+            "it's permanent: might as well get used to it"
+          ],
+          "bonneReponse": 1,
+          "feedback": "a baby's first 8 months check every box for the brakes: fatigue, workload, bodies turned upside down, not a moment to yourself. No one to blame, a season to cross as a team."
+        },
+        {
+          "id": "INT.9.S1.E3",
+          "type": "association",
+          "consigne": "Match each situation with what it probably is.",
+          "gauche": [
+            "Since the death of «p»'s father, winter has settled between your bodies.",
+            "The quarter is saturated: 2 full calendars, evenings that collapse.",
+            "Since March and the new medication, nothing at all, and no one dares to talk about it.",
+            "The desert is camping on the argument from spring that was never closed."
+          ],
+          "droite": [
+            "a season of workload: the ground from level 5 overheating, nothing personal",
+            "a medical lead: an appointment, early and without drama, often the shortest crossing",
+            "a season of grief: desire goes quiet out of respect for the sorrow, it will return with life",
+            "a frozen conflict: its home is called Conflict management, then a professional if needed"
+          ],
+          "paires": [[0, 2], [1, 0], [2, 1], [3, 3]],
+          "feedback": "4 deserts, 4 readings, 4 paths: that's why the reading comes before the gestures. Situation 3 is the most common, and its way out the simplest: daring to name it, together and at the doctor's."
+        },
+        {
+          "id": "INT.9.S1.E4",
+          "type": "tri",
+          "consigne": "Sort these 6 reactions to a desert: a reading that helps, or panic that makes it worse?",
+          "categories": ["Reading that helps", "Panic that makes it worse"],
+          "items": [
+            { "texte": "\"We're going through something. What's changed for us these past few months?\"", "categorie": 0 },
+            { "texte": "\"It's not like before, so it's over, it's just math.\"", "categorie": 1 },
+            { "texte": "\"What's camping on your brake right now? And on mine?\"", "categorie": 0 },
+            { "texte": "\"If you really loved me, it wouldn't be like this.\"", "categorie": 1 },
+            { "texte": "\"The ground took a beating this quarter: shall we start with the floor?\"", "categorie": 0 },
+            { "texte": "Trying again every night to \"check\" that everything is still okay.", "categorie": 1 }
+          ],
+          "feedback": "panic reactions turn a season into a trial, readings look for causes, not culprits. The 6th is pressure in disguise: you'll see in session 3 what it does to the cycle."
+        },
+        {
+          "id": "INT.9.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Where are you two, honestly: no desert in sight (you're following this level as prevention), a dip of a few weeks, a real crossing of several months, or a crossing with tension around it?",
+          "options": [
+            "No desert in sight (prevention)",
+            "A dip of a few weeks",
+            "A real crossing of several months",
+            "A crossing with tension"
+          ],
+          "feedbackCommun": "all 4 answers are welcome, the first included: the best plans are made before the desert. Your answer is stored, it will shape what comes next and your session 5 verdict, without imposing anything on you.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "INT.9.F1",
+        "texte": "a crossing is a season with brakes that camp out, almost never a verdict: the silence of desire rarely speaks about love. The reading comes before the gestures, panic makes things worse, and a body that goes quiet gets checked."
+      },
+      "action": {
+        "declencheur": "tonight, 5 quiet minutes, on your own first.",
+        "action": "do your reading in 3 questions: the season, the ground from level 5, what's camping on the brakes, yours and probably «p»'s. Write down your hypotheses: they're hypotheses, not verdicts.",
+        "variante": "if the mood allows, do the reading together, starting with the season, the easiest of the 3 angles.",
+        "varianteBis": "also note what you feel at the idea of talking about it: this will be useful in session 3.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the takedown we promised: the debt, its counter, and why the fear of owing so often blocks the gestures that would bring you closer."
+    },
+    {
+      "numero": 2,
+      "titre": "the debt",
+      "rappels": [
+        {
+          "id": "INT.9.S2.R1",
+          "type": "qcm",
+          "question": "What is a desert, and what is it not?",
+          "options": [
+            "a verdict on the couple: love is leaving",
+            "a season with brakes that camp out on tired ground; almost never a verdict: the silence of desire rarely speaks about love",
+            "proof that you aren't compatible",
+            "a rare and worrying anomaly"
+          ],
+          "bonneReponse": 1,
+          "feedback": "a season, not a sentence: the right reading is the first form of care."
+        },
+        {
+          "id": "INT.9.S2.R2",
+          "type": "qcm",
+          "question": "What's the worst reflex in a desert?",
+          "options": [
+            "talking about it calmly",
+            "panic (\"we're done for\"): it informs nothing and adds the heaviest brake; reading first, steps after",
+            "seeing a doctor if the body has reasons",
+            "naming the season you're going through"
+          ],
+          "bonneReponse": 1,
+          "feedback": "panic turns a season into a trial: it's sure to make things worse."
+        }
+      ],
+      "fiche": {
+        "titre": "the counter that poisons everything",
+        "resume": "Here's the poison of crossings: **debt**. A counter ticks silently (\"it's been 7 weeks\") and turns every tender gesture into a possible down payment: the dodged cuddle, the shortened kiss. The result: the fear of owing wipes out the gestures that would bring you closer. The line to remember: **desire is met, not repaid**. The move that changes everything: **suspending the counter out loud**.",
+        "contenu": "Where does the debt come from, if no one signed it? From 3 sources. The imaginary norm: the idea of a \"normal\" frequency, when there are only different couples and different seasons. The inherited accounting language: \"marital duty,\" words that settled the debt into people's heads long after they left the law books. And love turned around: you feel in debt because you care about the other, and the other counts because they're afraid of no longer counting. That's why the takedown happens together and out loud: as long as the counter ticks in silence, each of you believes the other is keeping it. An important note, on the circle side: the open exit from level 2 (\"no beginning commits you to what follows\") has a twin here: no tenderness is a down payment. Together, they free everything: you can step in without having to continue, and touch without having to step in. It's in this debt-free space that desire can come back and land."
+      },
+      "exercices": [
+        {
+          "id": "INT.9.S2.E1",
+          "type": "qcm",
+          "question": "On the couch, you want a cuddle, a real, long one. And you don't offer it: \"it might give ideas, and I'm not sure I'll want what comes next.\" What just happened, in the sense of this level?",
+          "options": [
+            "reasonable caution",
+            "the debt at work: the fear of owing just wiped out the gesture that would have brought you closer",
+            "proof that you shouldn't touch at all anymore",
+            "nothing special"
+          ],
+          "bonneReponse": 1,
+          "feedback": "a simple example of the mechanism: no one demanded anything, and the counter was enough to confiscate a cuddle. The antidote comes in session 4: no tenderness is a down payment."
+        },
+        {
+          "id": "INT.9.S2.E2",
+          "type": "tri",
+          "consigne": "Sort these 6 thoughts or gestures: the debt at work, or the debt-free space?",
+          "categories": ["The debt at work", "The debt-free space"],
+          "items": [
+            { "texte": "\"It's been 7 weeks,\" calculated in the dark while turning off the lamp.", "categorie": 0 },
+            { "texte": "\"Let's stop counting, you and me. No tenderness is a down payment.\"", "categorie": 1 },
+            { "texte": "The kiss cut short on purpose, so as not to open a file.", "categorie": 0 },
+            { "texte": "The hand taken again during Friday's movie, just for the hand.", "categorie": 1 },
+            { "texte": "\"The weekend's coming, we really should...\"", "categorie": 0 },
+            { "texte": "\"Come here. Just this, nothing else, promise.\"", "categorie": 1 }
+          ],
+          "feedback": "the debt calculates and schedules deadlines, the debt-free space announces that it's free. The \"promise\" in the 6th isn't a detail: it's what reopens the door."
+        },
+        {
+          "id": "INT.9.S2.E3",
+          "type": "vrai_faux",
+          "affirmation": "In a couple, after a certain time without intimacy, one of you becomes indebted to the other.",
+          "bonneReponse": false,
+          "feedback": "never, no matter how much time has passed: desire is met, not repaid. There are only different couples and different seasons."
+        },
+        {
+          "id": "INT.9.S2.E4",
+          "type": "qcm",
+          "question": "The debt has 2 faces. Which ones, and who suffers?",
+          "options": [
+            "the debtor only: the creditor is right to wait",
+            "the creditor only: the debtor is exaggerating",
+            "both: the one who feels behind lives in guilt, the one who counts lives in waiting and the fear of no longer counting",
+            "no one: the debt is a harmless game"
+          ],
+          "bonneReponse": 2,
+          "feedback": "the takedown has no loser: the one who felt at fault finds free gestures again, the one who was counting finds real tenderness again, with no deadline."
+        },
+        {
+          "id": "INT.9.S2.E5",
+          "type": "association",
+          "consigne": "Match each source of the debt with its antidote.",
+          "gauche": [
+            "The imaginary norm (\"the normal frequency is...\").",
+            "The inherited accounting language (\"marital duty,\" \"doing your duty\").",
+            "The silent counter, kept on each side.",
+            "The tender gesture turned into a possible down payment."
+          ],
+          "droite": [
+            "the official suspension, out loud and together: as long as it's silent, each of you believes the other is keeping the counter",
+            "the circle's twin rule: no tenderness is a down payment",
+            "the real knowledge: there are only different couples and different seasons",
+            "the real vocabulary: desire is met, not repaid"
+          ],
+          "paires": [[0, 2], [1, 3], [2, 0], [3, 1]],
+          "feedback": "4 sources, 4 antidotes, one single movement: taking the debt out of the silence where it grows. The counter dies the day you say it out loud."
+        }
+      ],
+      "memo": {
+        "id": "INT.9.F2",
+        "texte": "the debt: a counter, deadlines, tender gestures turned into down payments, and 2 faces that both suffer. Desire is met, not repaid: suspend the counter out loud, no tenderness is a down payment."
+      },
+      "action": {
+        "declencheur": "today, a calm moment.",
+        "action": "spot your counter, if it exists: the calculation in the dark, the deadline lurking, the gesture held back. Write it down. If the mood allows, suggest the official suspension: \"let's stop counting, you and me.\"",
+        "variante": "each tell the other one gesture that the fear of owing has confiscated from you, and make it free starting tonight.",
+        "varianteBis": "write the suspension sentence in your own words, ready for the right moment.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the spiral that wears you both out: the pressure and withdrawal cycle, and its 2 ways out."
+    },
+    {
+      "numero": 3,
+      "titre": "the pressure and withdrawal cycle",
+      "rappels": [
+        {
+          "id": "INT.9.S3.R1",
+          "type": "qcm",
+          "question": "The debt, and its antidote, in short:",
+          "options": [
+            "a reality of couples: after a while, you owe each other things",
+            "a counter, deadlines, tender gestures turned into down payments; the antidote: desire is met, not repaid, and the counter gets suspended out loud",
+            "a problem only for the one who counts",
+            "a useful motivation to restart things"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the counter dies in the light: say it out loud, together."
+        },
+        {
+          "id": "INT.9.S3.R2",
+          "type": "qcm",
+          "question": "Why is panic the worst reflex?",
+          "options": [
+            "because it wakes the other one up",
+            "because it informs nothing and adds the heaviest brake; reading first, steps after",
+            "because it looks bad",
+            "it's not a problem, it motivates"
+          ],
+          "bonneReponse": 1,
+          "feedback": "it turns a season into a trial: the heaviest brake of all."
+        }
+      ],
+      "fiche": {
+        "titre": "the spiral that wears you both out",
+        "resume": "Nearly every crossing falls into the same pattern: the **pressure and withdrawal cycle**. One side carries an expectation that shows (a sigh, a bitter joke). The other pulls back (a dodged cuddle, a later bedtime). The more it shows, the more they withdraw, and the reverse: **both of you suffer**. Two doors lead out: **sincerely disarming** (expectation side) or **one tiny step** (withdrawal side). One is enough.",
+        "contenu": "Why does the disarming have to be sincere? Because a staged disarming, \"I'm not saying anything anymore\" with a face that says it all, is still pressure, and the worst kind: the kind that denies itself. Disarming for real means deciding that the other owes nothing, and letting that decision show: a light evening, a neutral bedtime, a free tenderness. It's a gift you give yourself too: counted waiting wears you out. Why is the tiny step enough? Because the withdrawal was built gesture by gesture, and comes undone the same way: a hand taken again, a real look, an \"I'm here\" prove to the cycle that it's no longer mandatory. These 2 doors work because they answer the fears on the other side: the disarming says \"you owe me nothing,\" the step says \"you still matter.\""
+      },
+      "exercices": [
+        {
+          "id": "INT.9.S3.E1",
+          "type": "association",
+          "consigne": "Match each scene with the part of the cycle it feeds.",
+          "gauche": [
+            "The pointed sigh when turning off the lamp, every night.",
+            "Going to bed late on purpose, waiting for the other to fall asleep.",
+            "\"Good night... as usual,\" dropped with a bitter smile.",
+            "The dodged cuddle, for fear of the deadline it might open."
+          ],
+          "droite": [
+            "the withdrawal that deepens: the body organizes avoidance",
+            "the invisible pressure: nothing is demanded, everything is felt",
+            "the bitter pressure: disappointment smuggled in through humor",
+            "withdrawal through debt: the gesture confiscated by the fear of owing"
+          ],
+          "paires": [[0, 1], [1, 0], [2, 2], [3, 3]],
+          "feedback": "none of these 4 scenes contains a real request or a real refusal: everything plays out in silence, and that's what wears you out. Naming it is already the start of a way out."
+        },
+        {
+          "id": "INT.9.S3.E2",
+          "type": "auto_positionnement",
+          "question": "The cycle is running between you. What's your best first move? This question has 2 right answers, and yours depends on your position in the cycle.",
+          "options": [
+            "Expectation side: disarm sincerely (no more sighs, no more counting, tenderness becomes free again)",
+            "Withdrawal side: one tiny step (a hand taken again, a real look, an \"I'm here\")"
+          ],
+          "feedbackCommun": "one of the rare exercises with 2 right answers: no universal right move, only your move, from your place. Waiting for the other to start keeps the spiral turning, and a big heart-to-heart adds one more deadline: the cycle dissolves in gestures, not in meetings.",
+          "stocke": true
+        },
+        {
+          "id": "INT.9.S3.E3",
+          "type": "qcm",
+          "question": "The cycle is named, the mood has softened. One calm evening, you dare the question underneath: what's really going on under our 2 roles? What might you find there?",
+          "options": [
+            "nothing: the cycle is purely logistical",
+            "under the withdrawal, often the fear of disappointing or being judged; under the expectation, often the fear of no longer counting: 2 fears answering each other without seeing each other",
+            "proof that one of you is wrong",
+            "things better left unsaid"
+          ],
+          "bonneReponse": 1,
+          "feedback": "under most behaviors that hurt, there's a fear that protects. Talking about it together, on a calm evening, changes the nature of the desert: you're no longer face to face, you're side by side in front of the same fears."
+        },
+        {
+          "id": "INT.9.S3.E4",
+          "type": "vrai_faux",
+          "affirmation": "A tactical disarming (going quiet while making it felt) is better than nothing.",
+          "bonneReponse": false,
+          "feedback": "it's actually the worst kind of pressure, the kind that denies itself. Disarming for real means deciding that «p» owes nothing, and letting that decision show."
+        },
+        {
+          "id": "INT.9.S3.E5",
+          "type": "auto_positionnement",
+          "question": "In the cycle, right now: are you more on the expectation side, more on the withdrawal side, do you alternate depending on the period, or are you not in this cycle?",
+          "options": [
+            "More on the expectation side",
+            "More on the withdrawal side",
+            "You alternate depending on the period",
+            "You're not in this cycle"
+          ],
+          "feedbackCommun": "no position is a fault: the 2 roles are ways of being afraid, not personality traits. Your answer is stored, and session 4 will give you the gesture for your position.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "INT.9.F3",
+        "texte": "the pressure and withdrawal cycle: the expectation that shows deepens the withdrawal, the withdrawal that deepens feeds the expectation, and both of you suffer. 2 valid ways out: disarm sincerely on the expectation side, one tiny step on the withdrawal side. A single open door stops the cycle."
+      },
+      "action": {
+        "declencheur": "tonight, according to the position you spotted.",
+        "action": "open your door. Expectation side: one whole evening with no pressure at all, not even the invisible kind. Withdrawal side: a sign of life, a hand, a held look, an \"I'm here.\" Otherwise, the gesture of your choice, free of charge.",
+        "variante": "if the cycle can be named without tension, name it: \"I think we're stuck in this, and I'd like us to get out of it together.\"",
+        "varianteBis": "write down the fear that probably hides under your role, and the one you guess under «p»'s.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the tool for coming back: no-strings gestures, their rule, and the trap to avoid."
+    },
+    {
+      "numero": 4,
+      "titre": "no-strings gestures",
+      "rappels": [
+        {
+          "id": "INT.9.S4.R1",
+          "type": "qcm",
+          "question": "The 2 ways out of the cycle, and their condition:",
+          "options": [
+            "forcing a conversation and waiting; the condition: patience",
+            "disarming on the expectation side, one tiny step on the withdrawal side; the condition: sincerity, a staged disarming is the worst kind of pressure",
+            "leaving for a few days; the condition: warning the other",
+            "waiting for the other to change; the condition: firmness"
+          ],
+          "bonneReponse": 1,
+          "feedback": "a staged disarming is still pressure, and the worst kind: the kind that denies itself."
+        },
+        {
+          "id": "INT.9.S4.R2",
+          "type": "qcm",
+          "question": "What do you do with the counter, and how?",
+          "options": [
+            "keep it to yourself, just in case",
+            "suspend it officially, out loud and together: \"we stop counting\"; as long as it ticks in silence, each of you believes the other is keeping it",
+            "show it to the other so they react",
+            "wait for it to stop on its own"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the counter never survives the light."
+        }
+      ],
+      "fiche": {
+        "titre": "the rule said out loud",
+        "resume": "The central tool for coming back: the **no-strings gesture**. You relearn touch through **tiny steps** (a hand taken again, a hand resting for 30 seconds) with a rule said out loud: \"just this, nothing else, promise.\" Those words **switch off the debt**: the gesture can't be a down payment anymore. 2 golden rules: **no is always a complete answer**, and the promise is always kept.",
+        "contenu": "The rhythm, and the trap. The rhythm: one no-strings gesture a week, offered, is enough. Here, gentle repetition matters more than intensity: small, free, and kept, in its most delicate version. No need to escalate: every step that becomes natural again is already a complete victory, not a stage, and it works precisely because it isn't one. The trap, a serious one: **no tool in this level should ever become pressure**. \"I suspended the counter, I did the gestures, your turn now\": that sentence turns the program into a second-generation debt, and cancels everything. Sometimes the best way to use a tool is to put it down: if your gestures are waiting for something in return, go back to disarming. And if the body has reasons to go quiet (pain, dryness, medication, a hormonal stage), the most useful step is a medical appointment, made together if possible: the courage to suggest it is worth all the gestures."
+      },
+      "exercices": [
+        {
+          "id": "INT.9.S4.E1",
+          "type": "qcm_multi",
+          "question": "Check everything that counts as a valid no-strings gesture, in the sense of this level.",
+          "options": [
+            "the hand taken again during the movie, announced: \"just the hand\"",
+            "the hand resting on the back for 30 seconds, \"just this\"",
+            "a long cuddle offered, with the rule said: \"nothing else, promise\"",
+            "a cuddle offered \"with no strings\" while secretly hoping for more",
+            "the head on the shoulder, without another word"
+          ],
+          "bonnesReponses": [0, 1, 2, 4],
+          "feedback": "the odd one out is d: the secret hope turns the gesture into a disguised down payment, and bodies can sense that kind of strategy. The promise is kept, or it isn't made."
+        },
+        {
+          "id": "INT.9.S4.E2",
+          "type": "vrai_faux",
+          "affirmation": "To get out of the desert faster, it's better to escalate the levels of contact quickly.",
+          "bonneReponse": false,
+          "feedback": "escalating brings back the deadline that no-strings gestures had just erased. Small, free, and kept: that's what reopens everything."
+        },
+        {
+          "id": "INT.9.S4.E3",
+          "type": "qcm",
+          "question": "You've applied everything: counter suspended, disarming, 3 no-strings gestures this week. Nothing's moving yet, and a sentence rises in you: \"I've done all the program's exercises, you could make an effort.\" What does this level say?",
+          "options": [
+            "say it: it's factual, and fairness exists",
+            "don't say it, and hear what it teaches you: your gestures were waiting for something in return, the debt came back through the program's door: it's time to put the tools down and return to true disarming",
+            "say it more kindly, but say it",
+            "double the dose of exercises to prove your good faith"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the classic trap of this level, because it looks fair: that sentence turns your gestures into a claim. Your tiredness is real and has the right to be said, but as a window, never as a bill."
+        },
+        {
+          "id": "INT.9.S4.E4",
+          "type": "remise_en_ordre",
+          "consigne": "Put a well-run week of coming back in order.",
+          "items": [
+            "A no-strings gesture offered, rule said out loud, promise kept.",
+            "The crossing named as a team: \"we're going through something, I'm not giving up on us.\"",
+            "The counter officially suspended, together.",
+            "The next step, only when the previous one has become natural again, and with no calendar."
+          ],
+          "ordreCorrect": [1, 2, 0, 3],
+          "feedback": "the team first, the debt next, the gesture after, patience always. Many crossings start to end on the day of \"I'm not giving up on us,\" even before the first gesture."
+        },
+        {
+          "id": "INT.9.S4.E5",
+          "type": "qcm",
+          "question": "In the middle of a crossing, you feel like accepting some closeness mostly to avoid the cold of the next day. What has the dimension said since level 2?",
+          "options": [
+            "it's a good reason: peace is worth it",
+            "it's the \"to avoid\" way in, and it deepens the desert: the body learns that intimacy is for buying peace, and the brake tightens",
+            "it changes nothing",
+            "it's the only way out of a desert"
+          ],
+          "bonneReponse": 1,
+          "feedback": "stepping in \"to avoid the cold\" brings relief for one evening, but teaches the body the wrong lesson. The only way in that repairs is the free one, chosen, even if it takes as long as it takes."
+        }
+      ],
+      "memo": {
+        "id": "INT.9.F4",
+        "texte": "the no-strings gesture: tiny steps, a rule said out loud (\"just this, promise\"), the promise kept, and no always a complete answer. Naming the crossing as a team changes everything, and no tool should become pressure: sometimes the best thing is to put it down."
+      },
+      "action": {
+        "declencheur": "this week, at the right moment, chosen by you.",
+        "action": "name the crossing as a team if you haven't yet, or offer a no-strings gesture: rule said out loud, promise kept no matter what.",
+        "variante": "choose the first step together, the gentlest one for the 2 of you, and let it become natural before talking about it again.",
+        "varianteBis": "if the body may have medical reasons to go quiet, prepare the appointment sentence: \"what if we talked to someone whose job it is?\"",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, putting it all together: your crossing plan, and the 2 doors that a brave couple keeps open."
+    },
+    {
+      "numero": 5,
+      "titre": "the team and the doors",
+      "rappels": [
+        {
+          "id": "INT.9.S5.R1",
+          "type": "qcm",
+          "question": "The rule of the no-strings gesture, and its absolute condition:",
+          "options": [
+            "escalate the steps quickly; the condition: go for it",
+            "tiny steps, announced (\"just this, promise\"), and the promise kept: a gesture that seeks something more destroys the tool; no remains a complete answer",
+            "one big gesture a month; the condition: mark it",
+            "touch without a word; the condition: surprise"
+          ],
+          "bonneReponse": 1,
+          "feedback": "it's because it leads nowhere that it reopens everything: the promise is kept, or it isn't made."
+        },
+        {
+          "id": "INT.9.S5.R2",
+          "type": "qcm",
+          "question": "The 2 faces of the debt:",
+          "options": [
+            "the rich and the poor",
+            "the debtor (the fault) and the creditor (the waiting, the fear of no longer counting): both suffer, and suspending the counter frees both at the same time",
+            "the strong and the weak",
+            "the active and the passive"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the counter never protected anyone: it starved you both."
+        }
+      ],
+      "fiche": {
+        "titre": "the plan, and the 2 doors",
+        "resume": "A **crossing plan** fits in 5 points: the reading, the team (\"I'm not giving up on us\"), the **counter suspended** out loud, your door in the cycle, and **one no-strings gesture** a week. Most deserts start to recede there. For the others, 2 doors stay open: the **doctor**, for the body, and the **couples professional**, for the bond. Pushing them early isn't failure, it's a couple skill.",
+        "contenu": "A reset of expectations, because it protects: comebacks are almost never linear. A good week, a dip, then 2 good ones: that's the normal pattern, and the counter must not sneak back in through the window of progress (\"it was getting better, why is it dropping again?\"). You measure a crossing by its trend over weeks, never by its latest evening. If you're following this level as prevention, your plan exists too: it's called upkeep (the ground, the breathing, the first-time date), with one more line: you'll know how to read the seasons, and you'll know they pass. One last word, to reread on the sand-colored evenings: a desert crossed together, counter suspended and gestures free, often leaves the couple stronger than before: not in spite of the crossing, but thanks to the way it was crossed.\n\nPromise for level 10: level 10 closes the dimension: your intimate lab. You'll assemble everything the dimension has taught you into a system of your own, measure the distance you've traveled since your very first snapshot, and leave with a ritual that will keep your desire alive, with or without the program."
+      },
+      "exercices": [
+        {
+          "id": "INT.9.S5.E1",
+          "type": "tri",
+          "consigne": "Sort these 6 crossing attitudes: the team that's walking, or the desert that's winning?",
+          "categories": ["The team that's walking", "The desert that's winning"],
+          "items": [
+            { "texte": "\"We're going through something. I'm not giving up on us.\" Said on a Sunday morning, with no solemnity.", "categorie": 0 },
+            { "texte": "Each on their own side of the bed and in their own silence, hoping it'll pass by itself.", "categorie": 1 },
+            { "texte": "The medical appointment made together, calendar open on the table.", "categorie": 0 },
+            { "texte": "\"It was better last week, why is it dropping again?\" at the first dip.", "categorie": 1 },
+            { "texte": "Friday's no-strings gesture, kept even on the gray weeks.", "categorie": 0 },
+            { "texte": "Waiting for the other to push a door open, on principle.", "categorie": 1 }
+          ],
+          "feedback": "the desert column isn't mean, it's passive: it waits, counts, hopes in silence, and the sand wins. The team names, offers, and pushes doors."
+        },
+        {
+          "id": "INT.9.S5.E2",
+          "type": "qcm",
+          "question": "6 months of a sincere plan: team named, counter suspended, free gestures, true disarming. The desert holds on, and weariness sets in on both sides. What does this level say?",
+          "options": [
+            "start the plan over from the beginning, more intensely",
+            "it's time for the 2nd door: a couples professional, suggested as a team (\"what if we got help, both of us?\")",
+            "accept that it's over",
+            "change nothing and wait another year"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the plan knows how to recognize its limits, and that's its strength: a desert that resists after 6 months of sincerity probably has roots that a program alone can't reach. The professional is suggested as a team, never as a verdict."
+        },
+        {
+          "id": "INT.9.S5.E3",
+          "type": "remise_en_ordre",
+          "consigne": "Put the complete crossing plan in order.",
+          "items": [
+            "The counter suspended out loud, and your door in the cycle opened.",
+            "The reading: season, ground, brakes, as hypotheses.",
+            "One no-strings gesture a week, free and kept, steps with no calendar.",
+            "The crossing named as a team: \"I'm not giving up on us.\""
+          ],
+          "ordreCorrect": [1, 3, 0, 2],
+          "feedback": "read, name, free up, walk: crossings are won first in words, and bodies follow the cleared path."
+        },
+        {
+          "id": "INT.9.S5.E4",
+          "type": "vrai_faux",
+          "affirmation": "A couple who sees a professional for a crossing has failed somewhere.",
+          "bonneReponse": false,
+          "feedback": "pushing a door early is a couple skill: it says \"our bond is worth help,\" not \"we don't know how.\""
+        },
+        {
+          "id": "INT.9.S5.E5",
+          "type": "auto_positionnement",
+          "rappelStockage": {
+            "exerciceId": "INT.9.S1.E5",
+            "etiquette": "Your situation facing the desert (session 1)",
+            "repli": "Think back to the situation you estimated in session 1: prevention, a dip, a crossing, or a crossing with tension?"
+          },
+          "question": "Take your answer from session 1 and give your verdict: your reading of the situation (prevention, dip, crossing, crossing with tension), your chosen first step (naming, suspending, your door in the cycle, a no-strings gesture, an outside door), and what you keep open (the doctor, the professional, or just an eye on the seasons).",
+          "options": [
+            "Prevention (no desert)",
+            "A dip of a few weeks",
+            "A real crossing",
+            "A crossing with tension"
+          ],
+          "feedbackCommun": "verdict confirmed or moved, you leave with what almost every couple lacks when facing the sand: a reading, a plan, doors. Your answer is stored, and level 10 will find it again for the final assembly.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "INT.9.F5",
+        "texte": "the crossing plan: read, name the team, suspend the counter, open your door in the cycle, one free gesture a week. And the 2 outside doors, doctor and professional, to push early and without drama: you can't force the rain, you walk together toward where it rains."
+      },
+      "action": {
+        "declencheur": "right now, with your verdict in front of you.",
+        "action": "choose your gesture for the week: if you're crossing, the announced no-strings gesture (or your door); otherwise, an upkeep gesture from the toolkit (the first-time date, the first 2 minutes, the evening transition). And predict what it will produce: a noticeable closeness, a sweet moment and nothing more, or no visible effect. You'll check your prediction at the start of level 10, and all 3 outcomes are successes: noticeable closeness is the path that answers; a sweet moment and nothing more is exactly what a free gesture promised, and it's already a deposit; and no visible effect is faithful information: crossings are measured in trends, never in evenings.",
+        "variante": "if the crossing is named, choose the gesture together: choosing together is already a closeness.",
+        "varianteBis": "note your prediction and the fear or hope that comes with it: both are information.",
+        "varianteBisLabel": "Solo variation",
+        "saisie": {
+          "id": "INT.9.S5.PRED",
+          "etiquette": "Your prediction for level 10",
+          "placeholder": "I choose my gesture for the week and predict what it will produce: a noticeable closeness / a sweet moment and nothing more / no visible effect"
+        }
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "INT.9.Q1",
+        "type": "qcm",
+        "question": "a crossing, in this level, is:",
+        "options": [
+          "proof that the couple is reaching the end",
+          "a season when brakes camp out on tired ground: a passage, almost never a verdict",
+          "a matter of willpower",
+          "a rare anomaly"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "INT.9.Q2",
+        "type": "vrai_faux",
+        "affirmation": "Desire going quiet for months proves that love is ending.",
+        "bonneReponse": false
+      },
+      {
+        "id": "INT.9.Q3",
+        "type": "qcm",
+        "question": "the debt is:",
+        "options": [
+          "a reality of couples: after a while, you owe each other things",
+          "an imaginary counter that manufactures deadlines and turns tender gestures into down payments: no one ever owes anything",
+          "a problem only for the one who counts",
+          "a useful motivation"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "INT.9.Q4",
+        "type": "vrai_faux",
+        "affirmation": "No tenderness is a down payment.",
+        "bonneReponse": true
+      },
+      {
+        "id": "INT.9.Q5",
+        "type": "qcm",
+        "question": "the pressure and withdrawal cycle:",
+        "options": [
+          "one is right, the other is wrong",
+          "the expectation that shows deepens the withdrawal, the withdrawal that deepens feeds the expectation: both of you suffer, in secret",
+          "a myth",
+          "a problem solved by one big heart-to-heart"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "INT.9.Q6",
+        "type": "qcm",
+        "question": "the ways out of the cycle:",
+        "options": [
+          "just one: waiting for the other to change",
+          "2, equally valid depending on your position: disarm sincerely on the expectation side, one tiny step on the withdrawal side: a single open door stops the cycle",
+          "forcing a crisis conversation",
+          "leaving for a few days without warning"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "INT.9.Q7",
+        "type": "qcm",
+        "question": "the no-strings gesture works because:",
+        "options": [
+          "it's romantic",
+          "its rule said out loud (\"just this, promise\") switches off the debt: the body can say yes to the hand without saying yes to everything, and the promise kept reopens the doors",
+          "it gradually leads to something else",
+          "it avoids talking"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "INT.9.Q8",
+        "type": "vrai_faux",
+        "affirmation": "When a desert resists, you have to force things a little to get the machine going again.",
+        "bonneReponse": false
+      },
+      {
+        "id": "INT.9.Q9",
+        "type": "qcm",
+        "question": "desire, as laid out in level 8, is:",
+        "options": [
+          "a stable state",
+          "a movement between closeness and separation: the problem is never the position, it's standing still",
+          "an ideal distance to find",
+          "a matter of luck"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "INT.9.Q10",
+        "type": "qcm",
+        "question": "the circle's open exit, as laid out in level 2:",
+        "options": [
+          "you should always see through what you start",
+          "no beginning commits you to what follows: you can step in through chosen availability and leave at any time, with no bill",
+          "better never to start",
+          "the exit depends on «p»'s mood"
+        ],
+        "bonneReponse": 1
+      }
+    ],
+    "messageValidation": "level 9 passed, maybe the most precious of the dimension: you know how to read a desert, take apart the debt, get out of the cycle through your door, offer free gestures that keep their word, and push the right doors early. Your prediction is set. And here's where you're headed: level 10 closes the dimension: your intimate lab. You'll assemble everything the dimension has taught you into a system of your own, measure the distance you've traveled since your very first snapshot, and leave with a ritual that will keep your desire alive, with or without the program.",
+    "messageEchec": "not yet, and this level is dense because it matters. Take it like a crossing, with no counter and no panic: your 5 memo cards hold the essentials (the season, the debt, the cycle, no-strings gestures, the plan and the doors). Reread them and try again when you feel ready, the path doesn't fade."
+  },
+  "sources": [
+    "Nagoski, E. : les fluctuations normales du désir, l'absence de norme de fréquence, les saisons, la poursuite qui enfonce le frein, socle des sessions 1 à 3.",
+    "Basson, R. : le cercle et sa sortie ouverte, fondement du démontage de la dette (l'entrée par disponibilité choisie, jamais par obligation), sessions 2 et 4.",
+    "Metz, B. et McCarthy, B. : le « suffisamment bon » contre la performance, la dépressurisation des attentes, arrière-plan des sessions 2 et 5.",
+    "Masters, W. et Johnson, V. : les paliers de contact sans objectif, adaptés en gestes sans suite, session 4.",
+    "Gottman, J. : la poursuite et le retrait dans les couples en difficulté, adaptés au cycle pression et retrait, session 3.",
+    "Johnson, S. : les peurs d'attachement sous les comportements (la conversation des dessous), rappel croisé de la session 3.",
+    "Kaplan, H. : les composantes du désir et leurs variations, arrière-plan clinique de la lecture des saisons, session 1."
+  ],
+  "special": null
+}

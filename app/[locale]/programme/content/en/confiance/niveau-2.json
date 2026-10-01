@@ -1,0 +1,725 @@
+{
+  "id": "CFS.2",
+  "dimension": "confiance",
+  "niveau": 2,
+  "titre": "micro-moments",
+  "phase": "comprendre",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "the invisible moments",
+      "rappels": [
+        {
+          "id": "CFS.2.S1.R1",
+          "type": "qcm",
+          "question": "When the word trust feels heavy, the reflex you learned in level 1 is to:",
+          "options": [
+            "replace it with the name of a specific brick",
+            "write it in capital letters",
+            "wait for it to pass"
+          ],
+          "bonneReponse": 0,
+          "feedback": "being specific turns an accusation into a project. This reflex stays your foundation for everything that follows.",
+          "contexte": "Level 1."
+        },
+        {
+          "id": "CFS.2.S1.R2",
+          "type": "qcm",
+          "question": "The second door of the vault, the one people often forget, protects:",
+          "options": [
+            "the couple's passwords",
+            "other people's secrets, the ones you keep in front of your partner",
+            "childhood memories"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the way each of you handles other people's confidences predicts what will happen to yours. A vault can be seen from the outside.",
+          "contexte": "Level 1."
+        },
+        {
+          "id": "CFS.2.S1.R3",
+          "type": "vrai_faux",
+          "affirmation": "Interpreting generously gives a final verdict on the other person's intentions.",
+          "bonneReponse": false,
+          "feedback": "false. It's a default hypothesis, updated as soon as the facts speak. Keep it handy, it will be very useful in the silences of this level.",
+          "contexte": "Level 1."
+        },
+        {
+          "id": "CFS.2.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Checking your prediction",
+          "rappelStockage": {
+            "exerciceId": "CFS.1.S5.PRED",
+            "etiquette": "Your bet from level 1 (catching the moment where your sensitive brick is at stake)",
+            "repli": "If you're starting the dimension at this level: welcome, there's no bet to check. Write down in 1 sentence the most recent moment when trust was at stake between you. Keep it, you'll use it starting in session 5."
+          },
+          "question": "Your bet from level 1: catching the moment where your sensitive brick is at stake, and writing it down in 1 sentence. How did it go? (If you're starting the dimension here: welcome. Instead, write down in 1 sentence the most recent moment when trust was at stake between you.)",
+          "options": [
+            "Noted live",
+            "Spotted afterward",
+            "No chance this week"
+          ],
+          "feedbacksParOption": [
+            "well done. You did the hardest thing in this level before even starting it. Keep your sentence, it will light up your session 5.",
+            "that's perfectly valid. Spotting it afterward is already observing, and this level explains why catching it live is so hard.",
+            "that's fine too. Some weeks your brick doesn't show up, and a bet with no opportunity isn't a lost bet. If you like, name the most recent moment now when trust was at stake between you."
+          ],
+          "stocke": true
+        }
+      ],
+      "fiche": {
+        "titre": "the pivotal moment",
+        "resume": "Trust doesn't grow through declarations. It's built in tiny instants, the **pivotal moments**, in 3 beats. **The signal**, a quiet invitation disguised as small talk; **the choice**, a few seconds to respond, often on autopilot; **the trace**, what repeated responses end up writing. These moments go unnoticed because their weight only shows over time. And you don't **keep score**.",
+        "contenu": "Promise kept: level 1 ended with these words, “At level 2, you discover the moments of a few seconds where trust is made or missed without a sound, and you learn to catch them on the fly.” Here we are.\n\nA pivotal moment has 3 beats. First **the signal**: a quiet invitation, almost always disguised as small talk, a \"you know what,\" a spoon held out, a hand resting on yours. Then **the choice**: you have a few seconds to respond, and that choice is often made without you, on autopilot. Finally **the trace**: no single response decides anything, but repeated responses write something, a climate, a given, the reflex of turning toward each other or not. These moments are invisible for 2 reasons: the signal never says what's at stake, and its importance only shows over time.\n\nWhy do big proofs weigh less than you'd think? Because they're rare, planned, and ambiguous: you can nail an anniversary and miss every ordinary Tuesday. Pivotal moments, on the other hand, happen dozens of times a week, with no staging. Their very ordinariness is what makes them reliable: nobody plays a role in a kitchen at 7 p.m. Trust gathers its information there, in what you do when nothing seems to be at stake.\n\nOne important note before going further: you train your eye, you don't **keep score**. The trace is a climate, not a notebook. And good news: there's nothing to get right for now. The whole week starts with a single skill, seeing the moments go by. The rest, the responses, the catch-ups, the practice window, comes session after session."
+      },
+      "exercices": [
+        {
+          "id": "CFS.2.S1.E1",
+          "type": "vrai_faux",
+          "affirmation": "A couple's trust is built mostly on big, planned occasions.",
+          "bonneReponse": false,
+          "feedback": "false. It's built in instants of a few seconds, repeated without staging. Big occasions show the climate, they rarely create it."
+        },
+        {
+          "id": "CFS.2.S1.E2",
+          "type": "association",
+          "consigne": "Match each beat of the pivotal moment to its definition.",
+          "gauche": [
+            "the signal",
+            "the choice",
+            "the trace",
+            "the pivotal moment"
+          ],
+          "droite": [
+            "a few seconds to respond, often on autopilot",
+            "the tiny instant where trust is made or missed",
+            "a quiet invitation, disguised as small talk",
+            "what repeated responses end up writing"
+          ],
+          "paires": [[0, 2], [1, 0], [2, 3], [3, 1]],
+          "feedback": "signal, choice, trace: you can now break down what, until yesterday, looked like empty space between 2 real activities."
+        },
+        {
+          "id": "CFS.2.S1.E3",
+          "type": "qcm",
+          "question": "Why do these moments go unnoticed so easily?",
+          "options": [
+            "because they have no real importance",
+            "because the signal is disguised as small talk and what's at stake only shows over time",
+            "because they only happen in struggling couples"
+          ],
+          "bonneReponse": 1,
+          "feedback": "a single instant seems harmless, and it almost is. It's repetition that writes, which is why you can miss the essential while thinking you're missing nothing."
+        },
+        {
+          "id": "CFS.2.S1.E4",
+          "type": "qcm",
+          "question": "What just happened?",
+          "options": [
+            "nothing special, a sentence like any other",
+            "a pivotal moment just opened: small talk waiting for a response",
+            "a veiled criticism about you being late"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the signal will never say \"I'm important.\" It sounds like kitchen noise, and yet it asks its real question. The rest of the level teaches you what to do with it, even on the nights you have no energy left.",
+          "contexte": "You come home, arms full, very tired. From the kitchen, «p» calls out: \"you know what, something crazy happened to me today.\""
+        },
+        {
+          "id": "CFS.2.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Photo 1 of the running thread. When a signal lands at a bad moment, your default response, honestly, is more like:",
+          "options": [
+            "I turn toward it anyway, at least for a moment",
+            "I put it off, and I come back to it",
+            "I let it slip by without even seeing it",
+            "I get irritated in spite of myself"
+          ],
+          "feedbacksParOption": [
+            "I turn toward it anyway: your autopilot is already working for you two. This level will fine-tune it.",
+            "I put it off and come back: you may already hold the most underrated answer of the level. Session 3 gives it a name.",
+            "I let it slip by without seeing it: thank you for your honesty. It's the most common case, and the easiest to fix.",
+            "I get irritated in spite of myself: seeing it is already softening it. Session 3 puts precise words on this reflex and on what it costs."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "CFS.2.F1",
+        "texte": "trust doesn't grow through big proofs but through instants of a few seconds: a signal, a choice, a trace. The most important moment of your day is probably the one you haven't seen yet."
+      },
+      "action": {
+        "declencheur": "when I hear a \"you know what,\" a \"look,\" a \"guess what,\" or any small talk that seems to be waiting for something today.",
+        "action": "I tell myself silently \"this is a moment,\" and I choose my response on purpose, whatever it is.",
+        "variante": "tonight, each tell the other about 1 pivotal moment you spotted during the day, yours or one from another couple.",
+        "varianteBis": "write down in 1 sentence the quietest signal you saw go by today.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, you tune your radar: the catalog of disguises that signals wear."
+    },
+    {
+      "numero": 2,
+      "titre": "disguised signals",
+      "rappels": [
+        {
+          "id": "CFS.2.S2.R1",
+          "type": "qcm",
+          "question": "The 3 beats of a pivotal moment, in order, are:",
+          "options": [
+            "the signal, the choice, the trace",
+            "the fight, the pause, the repair",
+            "the intention, the proof, the verdict"
+          ],
+          "bonneReponse": 0,
+          "feedback": "3 beats, a few seconds. Today, we settle on the first one: learning to see signals.",
+          "contexte": "Yesterday."
+        },
+        {
+          "id": "CFS.2.S2.R2",
+          "type": "vrai_faux",
+          "affirmation": "Pivotal moments clearly announce their importance when they arrive.",
+          "bonneReponse": false,
+          "feedback": "false. They disguise themselves as small talk, and their weight only shows over time. That's why a radar is useful, and we're tuning it today."
+        }
+      ],
+      "fiche": {
+        "titre": "the signal radar",
+        "resume": "A bid for connection rarely looks like a request. It looks like **small talk that's waiting for something**: a hook phrase, a held-out object, a gesture, a tiny invitation. Under every disguise, the same question is quietly asked: **can I count on you, right here, right now?** That's why your response matters more than the topic. The radar setting: respond to the **signal**, not the topic.",
+        "contenu": "The catalog of disguises is wide, and you'll recognize it right away. The **hook phrase**: \"you know what,\" \"guess what,\" \"something happened to me.\" The **held-out object**: \"look at this,\" \"taste this,\" \"listen.\" The **gesture**: a hand resting on yours, a coffee kept warm, a sigh hoping for a question. The **tiny invitation**: \"come see,\" \"are you asleep?\" Under each of these disguises, the same question is quietly asked: can I count on you, right here, right now? Nobody really needs you to look at that cloud. What's at stake is whether reaching out to you is a good idea.\n\nWhy this permanent disguise? Because it protects. Ignored small talk hurts less than a refused request: by dressing up their bid as a casual remark, each person keeps an honorable way out. It's elegant, and it's tricky, because the signal becomes easy to miss in good faith.\n\nAnother subtlety: each person has their own language. For some, the signal is audible and frequent. For others, it's a silence that moves closer, a presence that stays in the room. The more discreet someone is, the shorter their bids, and the more it costs them to make.\n\nOne last setting, inherited from level 1: your radar produces hypotheses, never verdicts. Not everything is a signal, and a doubt is checked with facts, not with a trial of intentions."
+      },
+      "exercices": [
+        {
+          "id": "CFS.2.S2.E1",
+          "type": "qcm",
+          "question": "You know bids for connection, those little reaches of everyday life. Seen from this dimension, each one quietly asks a question. Which one?",
+          "options": [
+            "do you love me more than anything in the world?",
+            "can I count on you, right here, right now?",
+            "have you finished your day?"
+          ],
+          "bonneReponse": 1,
+          "feedback": "a bid for connection is a tiny line cast toward you. Love languages taught you to notice them. Here, you discover what they create: each response adds or removes a little trust.",
+          "contexte": "Bridge with Love languages, level 5 (no prerequisite)."
+        },
+        {
+          "id": "CFS.2.S2.E2",
+          "type": "qcm",
+          "question": "«p» is making dinner and holds out a spoonful of sauce: \"taste this, tell me if it needs something.\" You're scrolling on your phone. What's the signal here?",
+          "options": [
+            "a kitchen emergency that requires your expert opinion",
+            "a tiny bid: an invitation to step into the moment",
+            "a veiled reproach about your phone"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the sauce is doing just fine without you. What's being held out is a way into the evening. Tasting is responding to the signal; judging the sauce is responding to the topic."
+        },
+        {
+          "id": "CFS.2.S2.E3",
+          "type": "tri",
+          "consigne": "Sort each sentence: likely signal, or simple information?",
+          "categories": [
+            "Likely signal",
+            "Simple information"
+          ],
+          "items": [
+            { "texte": "guess who I ran into at lunch", "categorie": 0 },
+            { "texte": "rent goes out of the account tomorrow", "categorie": 1 },
+            { "texte": "look at that cloud, it looks like a dragon", "categorie": 0 },
+            { "texte": "I saved you some coffee", "categorie": 0 },
+            { "texte": "the meeting has moved to 3 p.m.", "categorie": 1 },
+            { "texte": "\"are you asleep?\", whispered in the dark", "categorie": 0 }
+          ],
+          "feedback": "a signal expects something from you, information doesn't. When in doubt, ask yourself the radar question: would a 10-second response make a difference? If so, it's probably a bid."
+        },
+        {
+          "id": "CFS.2.S2.E4",
+          "type": "qcm_multi",
+          "question": "Check everything that describes a bid for connection well.",
+          "options": [
+            "it's disguised as small talk",
+            "it always announces its importance",
+            "it can be a held-out object, a gesture, a silence that moves closer",
+            "it quietly asks a question about trust",
+            "it demands an immediate enthusiastic response"
+          ],
+          "bonnesReponses": [0, 2, 3],
+          "feedback": "no announcement, no demand for enthusiasm: a signal asks for presence, not performance. That's what makes it accessible, even on low-energy days."
+        },
+        {
+          "id": "CFS.2.S2.E5",
+          "type": "vrai_faux",
+          "affirmation": "The disguise of signals is a protection: ignored small talk hurts less than a refused request.",
+          "bonneReponse": true,
+          "feedback": "true. Everyone dresses in the ordinary to keep an honorable way out. Your radar is there for exactly that: seeing the bid under the small talk, without forcing the other person to reveal themselves."
+        }
+      ],
+      "memo": {
+        "id": "CFS.2.F2",
+        "texte": "a bid for connection is disguised as small talk: a hook phrase, a held-out object, a gesture, a silence that moves closer. Respond to the signal, not the topic. The question quietly asked is: can I count on you, right here, right now?"
+      },
+      "action": {
+        "declencheur": "when small talk that's waiting for something comes near me today.",
+        "action": "I respond to the signal, not the topic: I really turn toward them, even for 10 seconds.",
+        "variante": "make 1 tiny bid yourself during the day, a photo, an anecdote, a \"taste this,\" to feel the moment from the other side.",
+        "varianteBis": "note the 2 disguises signals wear most often between you.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the heart of the level: the 3 possible responses to a signal, and what they really cost."
+    },
+    {
+      "numero": 3,
+      "titre": "the 3 responses",
+      "rappels": [
+        {
+          "id": "CFS.2.S3.R1",
+          "type": "qcm",
+          "question": "A bid for connection most often looks like:",
+          "options": [
+            "a solemn declaration",
+            "small talk that's waiting for something",
+            "a veiled criticism"
+          ],
+          "bonneReponse": 1,
+          "feedback": "hook phrase, held-out object, gesture, a silence that moves closer. Your radar is tuned, so we move on to the responses.",
+          "contexte": "Yesterday."
+        },
+        {
+          "id": "CFS.2.S3.R2",
+          "type": "vrai_faux",
+          "affirmation": "Under its disguise, every signal quietly asks: can I count on you, right here, right now?",
+          "bonneReponse": true,
+          "feedback": "true. That's why the response matters more than the topic. Now let's look at the 3 possible responses."
+        }
+      ],
+      "fiche": {
+        "titre": "turning toward, turning away, turning against",
+        "resume": "Facing a signal, there are only 3 responses. **Turning toward**: answering the signal, even for 10 seconds. **Turning away**: letting it pass, usually from distraction, rarely hostile, never neutral. **Turning against**: answering with irritation, sarcasm, or a lecture, the costliest response. And a **kept \"not now\"** belongs to the first family: it's turning toward your partner, on a delay.",
+        "contenu": "**Turning toward** means answering the signal, even in a small way. 10 seconds of real presence is often enough: a glance up, a question, tasting the sauce. **Turning away** means letting it pass, most often from distraction: the screen, fatigue, your head elsewhere. It's rarely hostile, and it's never neutral. For the person who made the bid, the effect is the same as if the signal had never existed. **Turning against** means meeting the bid with irritation, sarcasm, or a lecture: \"you pick now to tell me this?\" It's the costliest response, because it punishes the attempt itself.\n\nA precious discovery: the **kept \"not now\"** belongs to the first family. Honestly saying the moment is bad, giving a specific time, and keeping it without being reminded, is turning toward your partner, on a delay.\n\nWhy does distraction wear things down more than disagreement? Because a disagreement answers: it takes the bid seriously, even to dispute it. Distraction cancels it: for a few seconds, the person who reached out doesn't exist. Nobody minds over a single episode, and nobody holds up against years of episodes. This is the silent wear we talked about at the start of the level: no crisis, no fight, just bids that fall into the void and that, one day, are no longer made.\n\nOne serious word, finally, about the 3rd response. If \"turning against\" has become the climate, if mockery and contempt greet the smallest bid, if reaching out has become frightening, this is no longer a micro-moments project. In France, call 3919 (free, anonymous) or 17 in immediate danger. Elsewhere, contact your local domestic violence helpline."
+      },
+      "exercices": [
+        {
+          "id": "CFS.2.S3.E1",
+          "type": "qcm",
+          "question": "On the road, «p» turns down the radio: \"I was thinking about something weird at work.\" You're driving, and the traffic needs all your attention. Which of these responses turns toward «p»?",
+          "options": [
+            "\"hmm,\" eyes on the road, mind already elsewhere",
+            "\"tell me, I'm listening while I drive,\" or: \"hang on until the next light, I want to really listen\"",
+            "\"right now, with this traffic, seriously?\""
+          ],
+          "bonneReponse": 1,
+          "feedback": "both versions respond to the signal, one live, the other as an openly delayed response. The \"hmm\" turns away, the third turns against. Same steering wheel, 3 very different rides."
+        },
+        {
+          "id": "CFS.2.S3.E2",
+          "type": "qcm",
+          "question": "In real life, turning away most often looks like:",
+          "options": [
+            "a reasoned, head-on refusal",
+            "a distracted \"hmm,\" eyes on a screen",
+            "a slammed door"
+          ],
+          "bonneReponse": 1,
+          "feedback": "that's exactly the problem: it looks like nothing. No meanness, no decision, just an absence of a few seconds. That's why you can wear a lot down without doing anything wrong."
+        },
+        {
+          "id": "CFS.2.S3.E3",
+          "type": "remise_en_ordre",
+          "consigne": "Put in order the \"not now\" that turns toward your partner.",
+          "items": [
+            "give a specific time: 2 minutes, or after this stretch",
+            "say honestly that the moment is bad",
+            "then respond to the signal, not just the topic",
+            "keep the appointment without being reminded"
+          ],
+          "ordreCorrect": [1, 0, 3, 2],
+          "feedback": "honesty opens, the appointment commits, and keeping it without a reminder is where the value lies. Notice how this little protocol already looks like reliability? Level 3 is waiting for you."
+        },
+        {
+          "id": "CFS.2.S3.E4",
+          "type": "vrai_faux",
+          "affirmation": "Turning away is, most of the time, a hostile and deliberate act.",
+          "bonneReponse": false,
+          "feedback": "false. It's almost always distraction. Rarely hostile, never neutral: this nuance is what makes this level so useful, because you can fix a distraction, but not an intention that was never there."
+        },
+        {
+          "id": "CFS.2.S3.E5",
+          "type": "auto_positionnement",
+          "question": "Photo 2 of the running thread. When you turn away from a signal, it's mostly because of:",
+          "options": [
+            "the screen and attention already taken",
+            "fatigue, no energy left at the end of the day",
+            "irritation in the moment",
+            "fear of the conversation that might follow"
+          ],
+          "feedbacksParOption": [
+            "the screen: by far the most common. Session 5 will offer you a very concrete focus.",
+            "fatigue: your delayed response exists. The kept \"not now\" is made for exactly your empty evenings.",
+            "irritation: naming it already half disarms it. Tomorrow's catch-up will help you.",
+            "fear of what comes next: beautiful lucidity. Level 4 will gently open that door, at your pace."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "CFS.2.F3",
+        "texte": "3 possible responses to a signal: turning toward, turning away, turning against. And an honest \"not now,\" with a specific time kept without a reminder, is turning toward your partner, on a delay."
+      },
+      "action": {
+        "declencheur": "when a signal lands at a bad moment today, hands full, head full.",
+        "action": "I say the moment is bad, I give a specific time, and I keep it without being reminded.",
+        "variante": "tonight, ask «p» at what moment of the day a bid went by you without you seeing it.",
+        "varianteBis": "note your \"not now\" of the day, and mentally check off the appointment once it's kept.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the good news of the level: missing a moment doesn't mean losing it, if you know how to come back."
+    },
+    {
+      "numero": 4,
+      "titre": "coming back afterward",
+      "rappels": [
+        {
+          "id": "CFS.2.S4.R1",
+          "type": "qcm",
+          "question": "Which of these responses is not one of the 3 possible responses to a signal?",
+          "options": [
+            "turning toward",
+            "turning away",
+            "justifying yourself"
+          ],
+          "bonneReponse": 2,
+          "feedback": "the trio is turning toward, turning away, turning against. Justification often comes afterward, and today you'll see there's something better.",
+          "contexte": "Yesterday."
+        },
+        {
+          "id": "CFS.2.S4.R2",
+          "type": "vrai_faux",
+          "affirmation": "An honest \"not now,\" with a specific time kept without a reminder, counts as turning away.",
+          "bonneReponse": false,
+          "feedback": "false. It's turning toward, on a delay. Keeping the appointment without a reminder is where the value of the gesture lies."
+        }
+      ],
+      "fiche": {
+        "titre": "the catch-up",
+        "resume": "You're going to miss moments, like everyone. The good news: a missed moment writes nothing final, because **coming back afterward decides the trace**. The catch-up is turning toward on a delay, on your own initiative. It's **light**, no ceremony; **specific**, it names the exact moment; **quick if possible, never expired**. It's accountability in micro form: an **\"I\"**, not a \"yes, but.\"",
+        "contenu": "You're going to miss moments. Everyone does, even with the best radar in the world, and that's the good news of the level: a missed moment writes nothing final, because **coming back afterward decides the trace**. The catch-up is turning toward on a delay, on your own initiative: \"earlier, you wanted to show me something, show me now.\"\n\nIts 3 qualities. **Light**: no ceremony, no big apology for a distracted \"hmm.\" **Specific**: it names the exact moment, which proves you saw it. **Quick if possible, never expired**: tonight is better than tomorrow, and tomorrow is infinitely better than never. You'll recognize a brick from level 1 along the way: accountability, in micro form. No defense speech, no \"yes, but I was tired,\" just an **\"I\"**: \"I zoned out on your story earlier, I want the real version.\"\n\nWhy does the catch-up weigh almost as much as the instant itself? Because it shows something the live response doesn't: your radar keeps running afterward. Missing and then coming back proves the other person matters outside the moment, when nothing is demanding it. Many solid couples aren't couples who miss rarely, they're couples who come back well.\n\nOne boundary, to finish: the catch-up heals the micro-turn-aways of daily life. What leaves a real mark, the important promise broken, the confidence repeated, calls for a complete grammar of repair, and it has a whole level of its own, level 8. Here, we repair light, at the scale of moments. And you sweep in front of your own radar: the catch-up is practiced, it isn't demanded of «p»."
+      },
+      "exercices": [
+        {
+          "id": "CFS.2.S4.E1",
+          "type": "qcm_multi",
+          "question": "Check the qualities of a good catch-up.",
+          "options": [
+            "light, no ceremony",
+            "specific: it names the exact moment",
+            "solemn, with long apologies",
+            "quick if possible, but never expired",
+            "conditional on a catch-up in return"
+          ],
+          "bonnesReponses": [0, 1, 3],
+          "feedback": "solemnity crushes a micro-moment, and a condition reopens a ledger. A successful catch-up fits in 1 sentence and asks nothing in return."
+        },
+        {
+          "id": "CFS.2.S4.E2",
+          "type": "qcm",
+          "question": "Last night, on the couch, «p» held out their phone to show you a video. You said \"hmm\" without looking up. This morning, it comes back to you. The catch-up that holds up is:",
+          "options": [
+            "acting like nothing happened, it's in the past",
+            "\"last night you wanted to show me something and I was somewhere else: show me now\"",
+            "making a solemn apology about your relationship with screens"
+          ],
+          "bonneReponse": 1,
+          "feedback": "light, specific, not expired. The video probably has no importance at all, and that's exactly why your coming back carries so much: all that's left is the signal."
+        },
+        {
+          "id": "CFS.2.S4.E3",
+          "type": "association",
+          "consigne": "Match each next-day sentence to what it creates.",
+          "gauche": [
+            "\"earlier you said something happened to you: tell me\"",
+            "\"you should have said it louder\"",
+            "\"yeah yeah, I was listening\"",
+            "\"I zoned out on your story, I want the real version\""
+          ],
+          "droite": [
+            "a disguised turning away",
+            "a delayed turn toward",
+            "accountability, micro version",
+            "the fault sent back"
+          ],
+          "paires": [[0, 1], [1, 3], [2, 0], [3, 2]],
+          "feedback": "4 next days for the same missed moment. Only one reopens the door without a trial: the one that names the moment and owns it, without a defense speech."
+        },
+        {
+          "id": "CFS.2.S4.E4",
+          "type": "qcm",
+          "question": "Why does the catch-up weigh almost as much as the instant itself?",
+          "options": [
+            "because it erases the missed moment from memory",
+            "because it proves your radar is still running afterward: the other person matters outside the moment",
+            "because it saves you from having to turn toward the other person live"
+          ],
+          "bonneReponse": 1,
+          "feedback": "coming back when nothing demands it is the most reassuring information there is about your attention. Missing and then coming back well is often worth more than succeeding while distracted."
+        },
+        {
+          "id": "CFS.2.S4.E5",
+          "type": "tri",
+          "consigne": "Sort each situation: light catch-up, or the repair grammar of level 8?",
+          "categories": [
+            "Light catch-up",
+            "Repair grammar (level 8)"
+          ],
+          "items": [
+            { "texte": "a distracted \"hmm\" over a video last night", "categorie": 0 },
+            { "texte": "a confidence repeated to someone else", "categorie": 1 },
+            { "texte": "a missed \"look at the sky\" on a walk", "categorie": 0 },
+            { "texte": "an important promise broken that leaves a mark", "categorie": 1 },
+            { "texte": "a work anecdote zoned out on in the car", "categorie": 0 },
+            { "texte": "a forgotten anniversary date", "categorie": 1 }
+          ],
+          "feedback": "each size of snag has its tool. The catch-up heals micro-turn-aways; what leaves a mark is waiting for you in level 8, with a complete grammar."
+        }
+      ],
+      "memo": {
+        "id": "CFS.2.F4",
+        "texte": "missing a moment writes nothing final: coming back afterward decides the trace. A good catch-up is light, specific, never expired, and it starts with \"I,\" not \"yes, but.\""
+      },
+      "action": {
+        "declencheur": "when I realize, tonight or tomorrow morning, that I let a signal go by.",
+        "action": "I come back to it in 1 light sentence that names the moment: \"earlier, you wanted to show me something, show me.\"",
+        "variante": "if «p» attempts a catch-up with you today, welcome it simply, without bringing the missed moment back up.",
+        "varianteBis": "note the missed moment and the catch-up made, side by side. You'll quickly see which of the 2 weighs more.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, you choose your window: the anchor moment that will train you to the end of the dimension."
+    },
+    {
+      "numero": 5,
+      "titre": "your anchor moment",
+      "rappels": [
+        {
+          "id": "CFS.2.S5.R1",
+          "type": "qcm",
+          "question": "What decides the trace of a missed moment is:",
+          "options": [
+            "how serious the missed topic was",
+            "coming back afterward",
+            "the number of successful moments before"
+          ],
+          "bonneReponse": 1,
+          "feedback": "light, specific, never expired. The catch-up is your radar's insurance.",
+          "contexte": "Yesterday."
+        },
+        {
+          "id": "CFS.2.S5.R2",
+          "type": "vrai_faux",
+          "affirmation": "Signals are disguised as small talk because ignored small talk hurts less than a refused request.",
+          "bonneReponse": true,
+          "feedback": "true. The disguise is a protection. Your radar now knows how to see the bid under the ordinary, all that's left is to give it a training ground.",
+          "contexte": "Back to session 2."
+        }
+      ],
+      "fiche": {
+        "titre": "the practice window",
+        "resume": "Trying to catch every moment is the best way to catch none. Pick a **focus**: your **anchor moment**, where trust is most often at stake between you. 3 criteria: **recurring**, **specific** (a place, a time, a gesture), and **within your reach**. It's your practice window for the whole dimension. The rules: you observe yourself, you don't test «p», and you don't **keep score**.",
+        "contenu": "To choose your anchor moment well, 3 criteria. **Recurring**: it comes back several times a week. **Specific**: a place, a time, a gesture, coming home around 7 p.m., the dinner kitchen, the evening couch. **Within your reach**: what gets trained there is your response. What it's for: it's your practice window for the whole dimension, the ground where your sensitive brick breathes, and it will follow you all the way to the level 10 pacts. The rules of the anchor moment are not negotiable: you **observe yourself**, you don't test «p», you don't watch anyone, and you don't **keep score**. A window lets in light, it doesn't keep watch.\n\nWhy a single window? Because attention is a limited resource: 1 clear moment is worth more than 10 blurry ones, and what you learn in your window spills over on its own into the rest of the week. If no recurring moment jumps out at you, take coming home by default: it's the busiest intersection for couples who live together, where bids and fatigue cross. If you live apart or on different schedules, the window can be an evening call or a shared commute. And if your anchor moment involves a screen, start with yours: it's the only part of the scenery that obeys you.\n\nOne last word: the window is not a weekly exam of your couple, it's a place where your eye trains. On off days, it stays a window, not a courtroom.\n\nThe promise of level 3: At level 3, you put reliability under the microscope: why small words kept weigh more than big proofs, and how to promise less to deliver more."
+      },
+      "exercices": [
+        {
+          "id": "CFS.2.S5.E1",
+          "type": "remise_en_ordre",
+          "consigne": "Put in order the choice of an anchor moment.",
+          "items": [
+            "make it specific: a place, a time, a gesture",
+            "spot the recurring moment where it's most at stake between you",
+            "decide to observe it for 1 week, testing nothing",
+            "check that it's within your reach: what gets trained there is your response"
+          ],
+          "ordreCorrect": [1, 0, 3, 2],
+          "feedback": "recurring, specific, within your reach, observed without testing: your window is set by the rules, and it will serve you for a long time."
+        },
+        {
+          "id": "CFS.2.S5.E2",
+          "type": "qcm",
+          "question": "Running-late morning. «p» is circling the apartment: \"has anyone seen my keys?\" You have your coffee in one hand, and 2 options in the other. The minimal turning toward here is:",
+          "options": [
+            "sighing: \"as usual...\"",
+            "looking up for 10 seconds: \"check the dish by the door, I think I saw them there\"",
+            "keep drinking your coffee, everyone fights their own battle"
+          ],
+          "bonneReponse": 1,
+          "feedback": "10 seconds, and the moment is won. The sigh turns against, the coffee turns away. Rushed mornings are full of anchor moments: short, recurring, revealing."
+        },
+        {
+          "id": "CFS.2.S5.E3",
+          "type": "vrai_faux",
+          "affirmation": "The anchor moment is used to check «p»'s reaction every week.",
+          "bonneReponse": false,
+          "feedback": "false. The window trains you. You observe situations and your own response in it, never a person. Testing or watching would damage exactly what you're trying to grow."
+        },
+        {
+          "id": "CFS.2.S5.E4",
+          "type": "association",
+          "consigne": "Match each possible anchor moment to its typical signal.",
+          "gauche": [
+            "coming home",
+            "the evening kitchen",
+            "the ride for 2",
+            "the evening couch"
+          ],
+          "droite": [
+            "the radio turned down to talk",
+            "the \"you know what\" called out from the entryway",
+            "the phone held out, \"look at this\"",
+            "the spoon held out to taste"
+          ],
+          "paires": [[0, 1], [1, 3], [2, 0], [3, 2]],
+          "feedback": "you just reread your week of scenes on a single map. Each one can become your window: choose the one that comes back most often between you."
+        },
+        {
+          "id": "CFS.2.S5.E5",
+          "type": "auto_positionnement",
+          "kicker": "Running thread verdict",
+          "question": "Running thread verdict: your anchor moment, the one where trust is most often at stake between you, is:",
+          "options": [
+            "coming home",
+            "meals and the kitchen",
+            "rides and outings",
+            "the evening, couch and screens",
+            "the rushed morning"
+          ],
+          "feedbacksParOption": [
+            "coming home: the busiest intersection, where your bids and your fatigue cross every day.",
+            "meals and the kitchen: a ground rich in signals. The spoon held out isn't done talking to you.",
+            "rides and outings: in a car, bids are easy to hear. A lovely window.",
+            "the evening, couch and screens: the most demanding and most rewarding window. Start with your own screen.",
+            "the rushed morning: short, revealing moments, perfect for 10 well-placed seconds."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "CFS.2.F5",
+        "texte": "your anchor moment is your practice window: recurring, specific, within your reach, observed for 1 week without testing anything. You train your eye there, you don't keep score."
+      },
+      "action": {
+        "declencheur": "when my anchor moment comes up this week.",
+        "action": "I try turning toward 1 time live, or the catch-up if I miss it, and I note in 1 sentence what it changed.",
+        "variante": "on Sunday, read each other your sentences from the week, without debate, just to see.",
+        "varianteBis": "keep your sentence carefully, it opens level 3.",
+        "varianteBisLabel": "Solo variation",
+        "saisie": {
+          "id": "CFS.2.S5.PRED",
+          "etiquette": "Your bet for level 3",
+          "placeholder": "What my turning toward (or my catch-up) changed in the anchor moment, noted in 1 sentence: tried live, caught up afterward, or the moment didn't come up"
+        }
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "CFS.2.Q1",
+        "type": "qcm",
+        "question": "A couple's trust is built mostly:",
+        "options": [
+          "in big planned occasions",
+          "in choices of a few seconds, repeated every day",
+          "in solemn declarations"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "CFS.2.Q2",
+        "type": "qcm",
+        "question": "The 3 beats of a pivotal moment are:",
+        "options": [
+          "the signal, the choice, the trace",
+          "the proof, the doubt, the verdict",
+          "the waiting, the fight, the repair"
+        ],
+        "bonneReponse": 0
+      },
+      {
+        "id": "CFS.2.Q3",
+        "type": "vrai_faux",
+        "affirmation": "A bid for connection clearly announces its importance.",
+        "bonneReponse": false
+      },
+      {
+        "id": "CFS.2.Q4",
+        "type": "qcm",
+        "question": "In real life, turning away most often looks like:",
+        "options": [
+          "a head-on refusal",
+          "a distracted \"hmm,\" eyes elsewhere",
+          "a long explanation"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "CFS.2.Q5",
+        "type": "qcm",
+        "question": "The costliest response to a signal is:",
+        "options": [
+          "turning against: meeting the bid with irritation or mockery",
+          "turning away out of fatigue",
+          "asking for 2 minutes"
+        ],
+        "bonneReponse": 0
+      },
+      {
+        "id": "CFS.2.Q6",
+        "type": "qcm",
+        "question": "Evening walk. «p» stops and points at the sky: \"look at that pink.\" The minimal turning toward is:",
+        "options": [
+          "keep walking while letting out a \"yeah yeah\"",
+          "stop for 10 seconds and really look",
+          "answer that you need to keep moving"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "CFS.2.Q7",
+        "type": "vrai_faux",
+        "affirmation": "An honest \"not now,\" with a specific time kept without a reminder, counts as turning away.",
+        "bonneReponse": false
+      },
+      {
+        "id": "CFS.2.Q8",
+        "type": "qcm",
+        "question": "When a moment is missed, what decides the trace is:",
+        "options": [
+          "how serious the missed topic was",
+          "coming back afterward, light and specific",
+          "the passing of time"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "CFS.2.Q9",
+        "type": "qcm",
+        "question": "Your sensitive brick, spotted in level 1, is above all:",
+        "options": [
+          "the permanent weak point of your couple",
+          "the exact place where your trust can grow fastest",
+          "proof to present to «p»"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "CFS.2.Q10",
+        "type": "vrai_faux",
+        "affirmation": "Interpreting generously means choosing the most generous story that fits the facts, then updating it when the facts speak.",
+        "bonneReponse": true
+      }
+    ],
+    "messageValidation": "congratulations, level 2 passed. You're now equipped with a radar few people have: you can see the moments go by, you know the 3 responses and what they cost, and you know how to come back afterward. Your window is set, and your bet for the week is launched in your anchor moment. At level 3, you put reliability under the microscope: why small words kept weigh more than big proofs, and how to promise less to deliver more.",
+    "messageEchec": "not 7 out of 10 yet, and nothing serious: this level teaches you to see the invisible, and that often takes 2 passes. Reread the lesson card of session 2 for the signal radar and the one of session 3 for the 3 responses, then come back when you feel ready. The moments will keep going by, and that's just fine: you'll need plenty of them."
+  },
+  "sources": [
+    "John Gottman, What Makes Love Last : les sliding door moments, ces instants charnieres ou l'on se tourne vers l'autre, s'en detourne ou se retourne contre, et leur role central dans la construction de la confiance.",
+    "Janice Driver et John Gottman, Daily marital interactions and positive affect during marital conflict among newlywed couples, Family Process (2004) : l'observation des tentatives de connexion du quotidien et des reponses qui leur sont faites.",
+    "John Gottman, The Science of Trust : la confiance comme trace cumulative des interactions ordinaires, construite par la repetition des petits choix plutot que par les declarations."
+  ],
+  "special": null
+}

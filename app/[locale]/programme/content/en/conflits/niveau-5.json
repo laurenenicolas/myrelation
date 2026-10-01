@@ -1,0 +1,908 @@
+{
+ "id": "GDC.5",
+ "dimension": "gestion_conflits",
+ "niveau": 5,
+ "titre": "constructive conflict",
+ "phase": "pratiquer",
+ "sessions": [
+  {
+   "numero": 1,
+   "titre": "the complete scene: open, hold, land",
+   "rappels": [
+    {
+     "id": "GDC.5.S1.R1",
+     "type": "qcm",
+     "question": "\"When the laundry sits on the drying rack for 3 days, I need us to share the folding.\" Which of the 3 parts of the targeted complaint is missing here?",
+     "options": [
+      "the fact",
+      "the feeling, in \"I\" terms",
+      "the concrete need",
+      "none, it's complete"
+     ],
+     "bonneReponse": 1,
+     "feedback": "the fact and the need are there, the emotional stake is missing: without it, the request sounds like an order. The 3 parts make the complaint.",
+     "contexte": "Level 4."
+    },
+    {
+     "id": "GDC.5.S1.R2",
+     "type": "qcm",
+     "question": "The best moment to say your owned share, your 2%, is:",
+     "options": [
+      "at the end, if «p» was fair",
+      "first, before discussing anything else",
+      "never, it weakens your position",
+      "only if you're asked for it"
+     ],
+     "bonneReponse": 1,
+     "feedback": "said first, the share breaks the symmetry of the two pleas and reopens listening. Kept for the end, it arrives after the battle.",
+     "contexte": "Level 4 again."
+    },
+    {
+     "id": "GDC.5.S1.R3",
+     "type": "qcm",
+     "question": "Your targeted complaint is perfect on paper, but delivered with a sigh and a schoolteacher tone. That's:",
+     "options": [
+      "a success, only the words count",
+      "the parrot: antidote words, horseman tone, and the tone is what gets believed",
+      "the antidote at the service counter",
+      "coming back down off the pedestal"
+     ],
+     "bonneReponse": 1,
+     "feedback": "a backup line is words plus a tone. The body speaks louder than the sentence, and this level will use that both ways.",
+     "contexte": "Still level 4."
+    },
+    {
+     "id": "GDC.5.S1.P1",
+     "type": "auto_positionnement",
+     "kicker": "Checking your prediction",
+     "rappelStockage": {
+      "exerciceId": "GDC.4.S5.PRED",
+      "etiquette": "Your level 4 bet",
+      "repli": "Think back to the bet you placed at the end of level 4: trying 1 live swap of a line."
+     },
+     "question": "At level 4, you bet on your first live swap. Verdict?",
+     "options": [
+      "Done: the backup line took the place of the old one",
+      "Horseman spotted, but the old line fired faster",
+      "No chance, or not this time"
+     ],
+     "feedbacksParOption": [
+      "you hold one piece of the game, and the scene will give it its partners.",
+      "spotting is learned, speed is what comes next, and a prepared scene gives it.",
+      "perfect ground: this level teaches you to stop waiting for the chance and to create it."
+     ],
+     "stocke": true
+    }
+   ],
+   "fiche": {
+    "titre": "the complete scene: open, hold, land",
+    "resume": "Your arguments usually start without your consent and end without an ending. This level teaches 3 beats: **open** (the moment, the first sentence), **hold** (listen to understand, not to reload), **land** (finish, even on a tiny decision). The twist: a good argument isn't **won**, it **lands**, measured by the decision and the bond, never by who was right. Being right alone in a couple means you both lost.",
+    "contenu": "Why talk about a scene? Because a disagreement you lead is prepared the way a scene is rehearsed: not «p»'s lines, which you don't control, but your entrance, your lines, your exit. It's the natural next step of everything you've built: the map from level 4 gave you the lines, this level gives you the whole play. And as in theater, a memory lapse doesn't cancel the show: a missed beat can be recovered at the next one.\n\nA distinction that changes the view: leading isn't dominating. You lead your half of the scene, never «p»'s. The other half plays out across from you, with or without the same tools, and the scene holds as soon as one half is held. It's the same fairness logic as for the time-out and the lines: everything that follows is prescribed for yourself.\n\nLast framing: not every disagreement deserves a scene. Everyday annoyances are settled just fine with a targeted complaint on the fly. The complete scene is for the topics that keep coming back, the ones that weigh, above all the one from your reference argument, the first one. That's your testing ground for the week."
+   },
+   "exercices": [
+    {
+     "id": "GDC.5.S1.E1",
+     "type": "qcm_multi",
+     "question": "How do you measure that a disagreement went well? More than one answer expected.",
+     "options": [
+      "a decision was made, even a tiny one",
+      "you got your point of view admitted",
+      "the bond is intact: you're still a team when you walk out",
+      "«p» apologized",
+      "the topic moved forward, even without being settled",
+      "the discussion was short"
+     ],
+     "bonnesReponses": [
+      0,
+      2,
+      4
+     ],
+     "feedback": "decision, bond, progress: the landing trio. The other 3 measure a victory, and a one-sided victory gets paid for later."
+    },
+    {
+     "id": "GDC.5.S1.E2",
+     "type": "qcm",
+     "question": "Last night the scene played out: launched at midnight, exhausted, held together by crossed reproaches, closed on \"forget it, go to sleep.\" Which beat of the scene gave out first?",
+     "options": [
+      "the opening: topic launched at the worst moment, with no appointment",
+      "the middle: nobody was listening",
+      "the landing: no decision",
+      "none, it's the topic's fault"
+     ],
+     "bonneReponse": 0,
+     "feedback": "the middle and the end followed the slope of the opening: at midnight, worn out, no beginning holds. Tomorrow, you learn to choose your time.",
+     "contexte": "A couple with opposite rhythms: «p» lives late, you live early, and mismatched bedtimes have been weighing on you for months."
+    },
+    {
+     "id": "GDC.5.S1.E3",
+     "type": "vrai_faux",
+     "affirmation": "Leading a disagreement means keeping control of the conversation and bringing «p» around to your conclusion.",
+     "bonneReponse": false,
+     "feedback": "false. You lead your half of the scene: your moment, your lines, your exit. The conclusion gets built by 2, otherwise it doesn't hold."
+    },
+    {
+     "id": "GDC.5.S1.E4",
+     "type": "qcm",
+     "question": "What is the place of your map of the 4 in the complete scene?",
+     "options": [
+      "it replaces the scene",
+      "it equips the middle: the backup lines are for when a horseman crosses the stage",
+      "it's only for opening",
+      "it's no longer used at this level"
+     ],
+     "bonneReponse": 1,
+     "feedback": "the opening and the landing are the new beats of this level. The middle draws on everything you've learned, map first."
+    },
+    {
+     "id": "GDC.5.S1.E5",
+     "type": "auto_positionnement",
+     "question": "Running thread of the level. Of the 3 beats of the scene, which is hardest for you today: opening (I put it off or launch it at the wrong time), holding (I listen badly or I reload), or landing (our discussions fizzle out with no ending)? (Also note separately where your reference argument stands since the start of the dimension: hasn't come back, came back identical, or came back with some improvement somewhere.)",
+     "options": [
+      "Opening: I put it off or launch it at the wrong time",
+      "Holding: I listen badly or I reload",
+      "Landing: our discussions fizzle out with no ending"
+     ],
+     "feedbackCommun": "there's no right answer: your answers are saved, and the scene plan in session 5 will start with your weak beat.",
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "GDC.5.F1",
+    "texte": "an argument you endure starts without your consent and ends with no ending. A disagreement you lead has 3 beats: open (your moment, your first sentence), hold (listen to understand, map of the 4 in your pocket), land (a decision, even a tiny one). Success is measured by the decision plus the state of the bond, never by who was right."
+   },
+   "action": {
+    "declencheur": "tonight, 5 quiet minutes.",
+    "action": "think back to your last real disagreement with «p» and do the autopsy in 3 beats: which one existed, which one was missing? Most arguments have neither a chosen opening nor a landing: see it for yourself.",
+    "variante": "ask yourselves the evening question: \"our hard conversations, how do they usually end?\" A shared observation, no trial.",
+    "varianteBis": "rereading the map of the 4 comes back here, its time has come: reread it, 20 seconds. It's your stage equipment for the whole week.",
+    "varianteBisLabel": "Solo variation"
+   },
+   "aDemain": "tomorrow, the first beat: opening, or the art of making an appointment for a disagreement."
+  },
+  {
+   "numero": 2,
+   "titre": "opening, the disagreement's appointment",
+   "rappels": [
+    {
+     "id": "GDC.5.S2.R1",
+     "type": "qcm",
+     "question": "The success of a disagreement is measured by:",
+     "options": [
+      "who was right in the end",
+      "the decision made and the state of the bond",
+      "how long the discussion lasted",
+      "no raised voices"
+     ],
+     "bonneReponse": 1,
+     "feedback": "a decision, even a tiny one, and 2 people still on the same team: the rest is decoration.",
+     "contexte": "Yesterday."
+    },
+    {
+     "id": "GDC.5.S2.R2",
+     "type": "vrai_faux",
+     "affirmation": "Leading a scene means leading both halves, yours and «p»'s.",
+     "bonneReponse": false,
+     "feedback": "false. Your half only: your moment, your lines, your exit. And one half held is enough to change the whole scene."
+    }
+   ],
+   "fiche": {
+    "titre": "opening, the disagreement's appointment",
+    "resume": "Opening is decided before the first sentence, in 3 choices. The **moment**: never when the subject is burning, but a real **appointment**, topic announced and time proposed, for a ready ear, not an ambushed one. The **scope**: 1 scene, 1 topic, the rest waits for its own appointment. The **first sentence**: your targeted complaint, fact, feeling, need. Opened like this, a scene starts higher than most arguments ever end.",
+    "contenu": "Why does the announcement change what follows so much? Because a topic launched without warning triggers the defensive reflex on the other side before any content: the ambush is what gets dealt with, not your sentence. Announced, the same topic becomes a dated shared project. And the announcement works on you too: between it and the appointment, you choose your words while calm, exactly the principle of your backup lines.\n\n3 practical notes. First, the refusal: if «p» answers \"not tonight,\" you reschedule as you would for a time-out, another time, out in the open. A moved appointment is still an appointment, and a topic with no date joins the buried topics. Next, the size: a disagreement appointment isn't a diplomatic summit. 2 sentences of announcement are enough, and the format works for medium topics too, not only big ones. Finally, the trap: announcing isn't threatening. \"We need to talk,\" dropped with no topic and no time, is an announcement that does the opposite: it opens a night of worry instead of a discussion. The useful announcement names the topic and proposes the time in the same sentence.\n\nOne last word about your body: opening while calm doesn't mean opening without emotion. You can be worked up when you make the announcement. The difference is that you choose to deal with the topic when your body has come back down, and you've known how to make that decision since level 2."
+   },
+   "exercices": [
+    {
+     "id": "GDC.5.S2.E1",
+     "type": "remise_en_ordre",
+     "consigne": "Put the led opening in order.",
+     "items": [
+      "say your prepared first sentence, the targeted complaint",
+      "announce the topic and propose a time",
+      "choose the scope: 1 topic, and which one",
+      "show up at the appointment, body calmed down"
+     ],
+     "ordreCorrect": [
+      2,
+      1,
+      3,
+      0
+     ],
+     "feedback": "the scope is decided before the announcement: you announce a chosen topic, not a cloud."
+    },
+    {
+     "id": "GDC.5.S2.E2",
+     "type": "vrai_faux",
+     "affirmation": "Waiting for the appointment to deal with a topic that's burning you is avoidance.",
+     "bonneReponse": false,
+     "feedback": "false. Avoidance has no date. The appointment has one. It's actually the opposite: you guarantee the topic a real discussion instead of an explosion at random in the hallway."
+    },
+    {
+     "id": "GDC.5.S2.E3",
+     "type": "qcm",
+     "question": "The deadline is getting close and you feel your blood boil every time you walk past it. Which opening is a real appointment?",
+     "options": [
+      "\"we need to talk,\" while leaving the kitchen",
+      "\"I'd like us to set aside a moment for the tax return before Sunday: tomorrow after dinner?\"",
+      "you set the paperwork tray down on their plate at breakfast",
+      "\"I'm always the one handling the paperwork in this house\""
+     ],
+     "bonneReponse": 1,
+     "feedback": "topic named, time proposed, before the deadline. Option a worries without informing, c opens with an ambush, d opens with criticism.",
+     "contexte": "The tax return has been sitting in «p»'s paperwork tray for 3 weeks, and the deadline is getting close."
+    },
+    {
+     "id": "GDC.5.S2.E4",
+     "type": "association",
+     "consigne": "Match each opening with what it produces.",
+     "gauche": [
+      "\"we need to talk,\" with no topic or time",
+      "\"can we talk about the weekend schedule tonight?\"",
+      "the topic launched in the middle of an argument about something else",
+      "\"I'll note that we talk again Saturday morning, okay?\" after a refusal"
+     ],
+     "droite": [
+      "a rescheduled appointment: the topic stays alive",
+      "a night of worry: the announcement that does the opposite",
+      "a widening of the file: 2 topics, 0 handled",
+      "an appointment set: a ready ear at the agreed time"
+     ],
+     "paires": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       0
+      ]
+     ],
+     "feedback": "the useful announcement holds the topic and the time in the same sentence. Everything else opens something other than a discussion."
+    },
+    {
+     "id": "GDC.5.S2.E5",
+     "type": "qcm",
+     "question": "What is the scope rule, 1 scene 1 topic, for?",
+     "options": [
+      "to cut the discussion short",
+      "to vaccinate the scene against widening the file: whatever isn't today's topic waits for its own appointment",
+      "to avoid topics that upset",
+      "to hand the win to whoever picked the topic"
+     ],
+     "bonneReponse": 1,
+     "feedback": "6 topics at once, 0 settled: you saw it at level 2. The scope decides while calm what escalation used to decide in the heat."
+    }
+   ],
+   "memo": {
+    "id": "GDC.5.F2",
+    "texte": "opening is decided before the first sentence: the moment (never the one that burns, a disagreement that makes an appointment is half led), the announcement (topic plus time in the same sentence, otherwise it's \"we need to talk\" and a night of worry), the scope (1 scene, 1 topic), then your targeted complaint as the first line."
+   },
+   "action": {
+    "declencheur": "today or tomorrow, with a medium topic, not yet the reference argument.",
+    "action": "set a real disagreement appointment: topic named, time proposed, scope in mind. Then honor it.",
+    "variante": "give yourselves a house rule: every \"we need to talk\" must arrive with its topic and its time. Laughing out loud allowed at the first violation.",
+    "varianteBis": "write the announcement you would make for your reference argument, 2 sentences, without sending it yet. It will be used at the end of the week.",
+    "varianteBisLabel": "Solo variation"
+   },
+   "aDemain": "tomorrow, the 2nd beat: holding, or how to listen without giving in."
+  },
+  {
+   "numero": 3,
+   "titre": "holding, listening without giving in",
+   "rappels": [
+    {
+     "id": "GDC.5.S3.R1",
+     "type": "qcm",
+     "question": "The announcement that really opens a disagreement:",
+     "options": [
+      "\"we need to talk\"",
+      "the topic launched as soon as it burns",
+      "the topic and the time in the same sentence",
+      "a long message written at night"
+     ],
+     "bonneReponse": 2,
+     "feedback": "name it and date it: the topic arrives announced, not in ambush, and your words were chosen while calm.",
+     "contexte": "Yesterday."
+    },
+    {
+     "id": "GDC.5.S3.R2",
+     "type": "vrai_faux",
+     "affirmation": "The best moment to bring up a hot topic is when it burns you, as long as you're sincere.",
+     "bonneReponse": false,
+     "feedback": "false. Sincerity doesn't make the slot: in the heat, it's the urgency to say it that speaks. The appointment guarantees the topic a body and an ear that are available."
+    }
+   ],
+   "fiche": {
+    "titre": "holding, listening without giving in",
+    "resume": "The middle of the scene rests on one rare move: **listening to understand**, not to reload. It's called **restating**: say in your own words what you understood of their position, and check until you hear \"**that's right**.\" Without it, you have no target to answer. Today's twist: understanding isn't **giving in**. Restating «p»'s position costs you nothing, it lets you hear everything, and turns an opponent into a conversation partner.",
+    "contenu": "Why is listening so hard in the middle of a disagreement? A word from the Attachment and security dimension, which is its home turf: for your alarm system, a disagreement with the person who matters most looks like a threat to the bond itself, and a body that defends the bond doesn't listen anymore, it watches. Restating works exactly there: by proving the other person was heard, it sends both alarms the message the argument doesn't, we can disagree and still be a team. It's not a politeness technique, it's a safety move.\n\n2 notes on how to do it. First, the sincerity of the tone: you've known the parrot since level 4, and it lurks here too. A restatement served as a mocking imitation is contempt in disguise, not listening. Restate the way you check an address before leaving: for real. Next, the order: restate first, answer after, and the order isn't negotiable. A restatement that arrives after your counterattack repairs nothing, it decorates.\n\nAnd if «p» never restates in return? Nothing requires you to, and nothing stops you: one half of the scene held is enough, and the effect is contagious with a delay. A person who finally feels understood almost always ends up asking the question nobody ever asked them: \"and how do you see it?\""
+   },
+   "exercices": [
+    {
+     "id": "GDC.5.S3.E1",
+     "type": "qcm",
+     "question": "At the appointment you set, «p» says: \"it's my only time for myself all week, I need it to hold up.\" Which restatement opens what comes next?",
+     "options": [
+      "\"so your bike comes before our mornings, noted\"",
+      "\"so that slot is your pressure valve for the week, the thing that keeps you going, is that right?\"",
+      "\"well, I could use some time for myself too, you know\"",
+      "\"we're talking about our Sundays, not your well-being\""
+     ],
+     "bonneReponse": 1,
+     "feedback": "it says the other side's position back at their level and checks. Option a restates as an indictment, c changes the subject, d confuses scope with shutting down.",
+     "contexte": "The Sunday morning bike ride: «p» is attached to it, and you take those solo wake-ups badly every weekend."
+    },
+    {
+     "id": "GDC.5.S3.E2",
+     "type": "tri",
+     "consigne": "While «p» lays out their position, sort these 6 mental activities: listening to understand, or listening to reload?",
+     "categories": [
+      "Listening to understand",
+      "Listening to reload"
+     ],
+     "items": [
+      {
+       "texte": "looking for what this concretely makes «p» live",
+       "categorie": 0
+      },
+      {
+       "texte": "watching for the flaw in the argument",
+       "categorie": 1
+      },
+      {
+       "texte": "spotting the need under the position",
+       "categorie": 0
+      },
+      {
+       "texte": "preparing your counter-example",
+       "categorie": 1
+      },
+      {
+       "texte": "noting the word that keeps coming back, to use in your restatement",
+       "categorie": 0
+      },
+      {
+       "texte": "waiting for a breath to slip in your answer",
+       "categorie": 1
+      }
+     ],
+     "feedback": "the first 3 look at the other side's position. The other 3 are already looking at your reply."
+    },
+    {
+     "id": "GDC.5.S3.E3",
+     "type": "qcm",
+     "question": "Why can a simple scheduling disagreement put your body under siege?",
+     "options": [
+      "because the schedule is a serious subject",
+      "because for the alarm system, a disagreement with the person who matters most looks like a threat to the bond",
+      "because you lack arguments",
+      "because the body confuses disagreement with noise"
+     ],
+     "bonneReponse": 1,
+     "feedback": "the alarm defends the bond, not the schedule. Restating calms it by proving the team holds despite the disagreement.",
+     "contexte": "Link with the Attachment and security dimension."
+    },
+    {
+     "id": "GDC.5.S3.E4",
+     "type": "association",
+     "consigne": "«p» just said: \"I feel like my opinion counts for nothing in the decisions of the house.\" Match each answer with what it is.",
+     "gauche": [
+      "\"your opinion counts, stop it\"",
+      "\"so right now, you feel left out of the decisions, is that it?\"",
+      "\"counts for nothing, wow,\" with a smirk",
+      "\"and what about my opinion, are we talking about that?\""
+     ],
+     "droite": [
+      "a restatement that checks: the middle holds",
+      "a mocking parrot: contempt dressed up as listening",
+      "a defensive that shuts down in 3 words",
+      "a flip of the file: the scene changes topic"
+     ],
+     "paires": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "feedback": "only one answer makes you want to keep talking: that's the whole measure of the move."
+    },
+    {
+     "id": "GDC.5.S3.E5",
+     "type": "auto_positionnement",
+     "question": "Running thread of the level, midpoint data. What makes listening in a disagreement hardest for you: the urge to correct right away whatever is wrong, the body's alarm (I watch instead of hearing), or the feeling that understanding is already giving in? (Also note separately whether restating until \"that's right\" seems doable, doable when calm but hard in the middle of a disagreement, or unnatural for now.)",
+     "options": [
+      "The urge to correct right away whatever is wrong",
+      "The body's alarm: I watch instead of hearing",
+      "The feeling that understanding is already giving in"
+     ],
+     "feedbackCommun": "there's no right answer: your answers are saved, and the scene plan in session 5 will take them into account.",
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "GDC.5.F3",
+    "texte": "holding means listening to understand, not to reload: restate «p»'s position in your own words and check until \"that's right,\" before any answer. Understanding isn't giving in: it validates nothing, it gives you the target and it calms both alarms. Sincere tone required, the parrot lurks here too."
+   },
+   "action": {
+    "declencheur": "the next conversation where someone lays out an opinion different from yours, couple or not.",
+    "action": "restate before answering, 1 time, until you get a \"that's right\" or their correction. Notice what the next sentence becomes.",
+    "variante": "at the next small disagreement with nothing at stake, try the rule for two: each of you restates the other before answering. 2 minutes of play, years of use.",
+    "varianteBis": "think about «p»'s position in your reference argument and write down the most honest restatement of it you can, the one «p» would sign. You've just prepared the middle of your scene.",
+    "varianteBisLabel": "Solo variation"
+   },
+   "aDemain": "tomorrow, the heart of the match: building the solution together, or why a one-sided win costs so much."
+  },
+  {
+   "numero": 4,
+   "titre": "building, the solution for two",
+   "rappels": [
+    {
+     "id": "GDC.5.S4.R1",
+     "type": "vrai_faux",
+     "affirmation": "Restating «p»'s position until \"that's right\" is starting to give them the win.",
+     "bonneReponse": false,
+     "feedback": "false. Understanding isn't giving in: restating validates nothing, it gives you the real target and calms both alarms. You can only answer right to what you heard right.",
+     "contexte": "Yesterday."
+    },
+    {
+     "id": "GDC.5.S4.R2",
+     "type": "qcm",
+     "question": "The move that comes before any answer in a held middle:",
+     "options": [
+      "put down your counter-proposal while it's fresh",
+      "restate the other side's position and check",
+      "bring back your initial position",
+      "leave a polite silence"
+     ],
+     "bonneReponse": 1,
+     "feedback": "restate first, answer after, and the order isn't negotiable: a restatement that arrives after the counterattack repairs nothing, it decorates."
+    }
+   ],
+   "fiche": {
+    "titre": "building, the solution for two",
+    "resume": "Next: what to do with the disagreement. Instinct says impose your solution or swallow theirs, and both cost you later: in a couple, a **one-sided win** is a **deferred loss**. Building works differently, in 2 moves. The **point scored**: say aloud what's right in «p»'s position. The **third solution**: neither yours nor theirs, one that didn't exist before, built from the right pieces of both sides.",
+    "contenu": "Why does a one-sided win cost so much when it's so tempting? Because a couple's solution isn't a verdict, it's a project: it's only worth the energy both of you put into applying it. The side that gave in doesn't sabotage on purpose. They apply it without conviction, forget, drag their feet, and 3 weeks later you're back with the same topic plus a layer of \"but we had decided.\" Win the argument, lose the application: it's a bad deal every time.\n\n2 notes on the point scored. First, its sincerity: it's a real piece of reason, not a tactical politeness. If you find nothing right in the other side's position, it's almost always because the restatement stopped too early, so go back to \"that's right.\" Next, its reciprocity: you give it without demanding it, like everything else. A point scored that's demanded, \"at least admit I'm right about that,\" is a one-sided win moving in disguise.\n\nAnd when no third solution appears? It happens, and it's not a failure of the method: some disagreements have no solution for today, because they touch on who each person is. You may be tempted to force an outcome just to finish. Tomorrow offers better, a way to land that doesn't require having resolved anything."
+   },
+   "exercices": [
+    {
+     "id": "GDC.5.S4.E1",
+     "type": "vrai_faux",
+     "affirmation": "Looking for the right point in «p»'s position weakens your own.",
+     "bonneReponse": false,
+     "feedback": "false. The point scored takes nothing from your position: it takes the opposition out of the room. A discussion where both partial reasons are on the table makes better solutions than a duel of whole reasons."
+    },
+    {
+     "id": "GDC.5.S4.E2",
+     "type": "association",
+     "consigne": "Match each sentence with what it is.",
+     "gauche": [
+      "\"on that, you score a point: we never set a clear rule\"",
+      "\"fine, we'll do it your way, there\"",
+      "\"at least admit I'm right about that\"",
+      "\"what if we kept your Saturday slot, but blocked Sunday for us?\""
+     ],
+     "droite": [
+      "a third solution under construction: pieces of both positions",
+      "a sincere point scored: the other side's share of reason acknowledged",
+      "a one-sided win reversed: surrender that prepares resentment",
+      "a demanded point scored: the one-sided win moving in disguise"
+     ],
+     "paires": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       0
+      ]
+     ],
+     "feedback": "the point scored is given, not claimed. Surrender isn't a solution for two, it's a loss waiting its turn."
+    },
+    {
+     "id": "GDC.5.S4.E3",
+     "type": "qcm",
+     "question": "Restatements done, points scored on both sides. Which outcome is a third solution?",
+     "options": [
+      "\"the vegetable garden can wait, the patio is more useful, period\"",
+      "\"okay to your vegetable garden, but don't count on me to water it\"",
+      "\"vegetable garden on the north side, patio on the evening side: shall we sketch it Sunday?\"",
+      "\"we leave the yard as it is, that'll avoid the debate\""
+     ],
+     "bonneReponse": 2,
+     "feedback": "it existed in neither head at the start and borrows from both. Option a imposes, b gives in while arming resentment, d buries the topic along with the yard.",
+     "contexte": "The patch of yard behind the house: «p» dreams of a vegetable garden, you dream of a patio for summer evenings, and the appointment is set."
+    },
+    {
+     "id": "GDC.5.S4.E4",
+     "type": "tri",
+     "consigne": "Sort these 6 disagreement outcomes: solution for two, or one-sided win (disguised or not)?",
+     "categories": [
+      "Solution for two",
+      "One-sided win"
+     ],
+     "items": [
+      {
+       "texte": "a 1-month trial of the mixed formula, dated review",
+       "categorie": 0
+      },
+      {
+       "texte": "\"I'm the one giving in, as usual, but go ahead\"",
+       "categorie": 1
+      },
+      {
+       "texte": "a compromise where each names what they gain",
+       "categorie": 0
+      },
+      {
+       "texte": "\"we do it my way, you'll thank me\"",
+       "categorie": 1
+      },
+      {
+       "texte": "a decision built together, with each person's point scored inside it",
+       "categorie": 0
+      },
+      {
+       "texte": "\"if you want,\" while leaving the room",
+       "categorie": 1
+      }
+     ],
+     "feedback": "the test comes down to 1 question: will both of you want it to work?"
+    },
+    {
+     "id": "GDC.5.S4.E5",
+     "type": "qcm",
+     "question": "Why does a one-sided win always get paid for later?",
+     "options": [
+      "because «p» will necessarily take revenge",
+      "because a couple's solution is only worth the desire of both to apply it: without it, the topic comes back heavier",
+      "because it's forbidden to be right",
+      "it doesn't get paid for if the argument was good"
+     ],
+     "bonneReponse": 1,
+     "feedback": "win the argument, lose the application: the side that gave in didn't sign the project. The quality of the argument changes nothing."
+    }
+   ],
+   "memo": {
+    "id": "GDC.5.F4",
+    "texte": "a one-sided win is a deferred loss: the imposed solution is applied badly and the topic comes back heavier. Building takes 2 moves: the point scored, acknowledging «p»'s share of reason (the mirror of your 2%, which owned your share of fault), then the third solution, made from the right pieces of both positions. The test: both of you want it to work."
+   },
+   "action": {
+    "declencheur": "the next discussion where you disagree, even on a trivial detail.",
+    "action": "find and say 1 sincere point scored, \"on that, you score a point,\" before defending anything. Watch what happens to the tone on the other side.",
+    "variante": "think back together to 1 old decision imposed by one of you: was it really applied? Amused observation allowed, trial forbidden.",
+    "varianteBis": "for your reference argument, write the point «p» honestly scores. If nothing comes, your restatement from yesterday deserves a second pass.",
+    "varianteBisLabel": "Solo variation"
+   },
+   "aDemain": "tomorrow, the last beat: landing, or the art of finishing without having resolved everything."
+  },
+  {
+   "numero": 5,
+   "titre": "landing, ending without resolving everything",
+   "rappels": [
+    {
+     "id": "GDC.5.S5.R1",
+     "type": "qcm",
+     "question": "\"on that, you score a point\" is for:",
+     "options": [
+      "flattering to get what comes next",
+      "sincerely acknowledging «p»'s share of reason, and getting the discussion out of the duel",
+      "preparing your counterattack",
+      "closing the topic"
+     ],
+     "bonneReponse": 1,
+     "feedback": "the point scored is given without being claimed: it's the mirror of your 2%, and the other hand of the same movement.",
+     "contexte": "Yesterday."
+    },
+    {
+     "id": "GDC.5.S5.R2",
+     "type": "qcm",
+     "question": "The gym laundry has been lying around for days and you want to talk about it without an ambush. The right announcement:",
+     "options": [
+      "\"we need to talk\"",
+      "\"I'd like us to set aside 10 minutes for the laundry setup, tonight after the movie?\"",
+      "you drop the gym bag on the pillow",
+      "you wait for it to overflow so it's sincere"
+     ],
+     "bonneReponse": 1,
+     "feedback": "topic named, time proposed, scope clear: the ear on the other side will arrive ready, and so will yours."
+    }
+   ],
+   "fiche": {
+    "titre": "landing, ending without resolving everything",
+    "resume": "Last beat, the most neglected: most disagreements don't end, they fade, through exhaustion, burial or victory. A **landing** works differently, in 3 moves: announce you're coming down, set a dated **minimal decision** or a **shared observation** when nothing emerged, then acknowledge «p»'s effort. Closing twist: a disagreement can **succeed without being resolved**. What kills a couple is having no ending, not how small the steps are.",
+    "contenu": "The difference between a shared observation and a buried topic deserves 1 minute, because it comes down to 1 detail: the trace. Burial goes silent and lets the topic rot in the dark. The shared observation puts it on the table, out loud, together, and often with a later appointment, \"we'll talk again this fall.\" Some disagreements, you'll soon find out, come back by nature: they don't signal a couple in breakdown but 2 real people, and the dimension will give them a whole level. Until then, the shared observation is their best shelter.\n\n2 traps at the end of a scene. First, the endless runway: stretching the discussion until everything is settled, until the reserves are empty and fatigue undoes what the scene had built. Land before you run dry: a minimal decision at 9:30 pm beats a full shipwreck at midnight, and you've known the tank signals since level 2. Next, the lightning landing: wrapping up at top speed to escape the discomfort, \"okay anyway, we'll do it that way, right?\", which is a flight dressed up as a decision. A real ending goes through the 3 moves, even in express form.\n\nOne last word about acknowledgment, the move people skip out of modesty: it doesn't reward the content, it rewards the presence. \"Thanks for not walking away from the conversation\" can be said even after a rough disagreement, especially after a rough disagreement. It's the sentence that makes the next scene easier to open, for both of you.\n\nPromise for level 6: at level 6, you'll move from the argument to what comes after: the cold debrief that turns an incident into a lasting adjustment, and the repair moves that wipe the debt instead of letting it run."
+   },
+   "exercices": [
+    {
+     "id": "GDC.5.S5.E1",
+     "type": "tri",
+     "consigne": "Sort these 6 ways a discussion can end: landing, or fading out?",
+     "categories": [
+      "Landing",
+      "Fading out"
+     ],
+     "items": [
+      {
+       "texte": "\"we try your formula until Saturday, and we check in again\"",
+       "categorie": 0
+      },
+      {
+       "texte": "the topic dies because the movie starts",
+       "categorie": 1
+      },
+      {
+       "texte": "\"we see it differently, and we're still okay: we'll talk again in September\"",
+       "categorie": 0
+      },
+      {
+       "texte": "\"okay anyway, we'll do it that way, right?\", already getting up",
+       "categorie": 1
+      },
+      {
+       "texte": "\"thanks for taking the time, even if we didn't finish\"",
+       "categorie": 0
+      },
+      {
+       "texte": "each of you falls asleep upset, the topic left hanging",
+       "categorie": 1
+      }
+     ],
+     "feedback": "the dated decision, the observation made, the acknowledgment: 3 ways to really finish. The rest fades out without ending."
+    },
+    {
+     "id": "GDC.5.S5.E2",
+     "type": "qcm",
+     "question": "The positions are laid out, restated, points scored on both sides, and no magic formula has appeared. Which landing is the right one?",
+     "options": [
+      "\"we'll go wherever we're best received, deal with it\"",
+      "\"this year at your family's, next year at mine, and we check in again in September to see if it still works\"",
+      "keep going until 1 am, we have to decide tonight",
+      "\"forget it, we'll see in December\""
+     ],
+     "bonneReponse": 1,
+     "feedback": "a minimal decision, dated, with a review appointment: the scene lands and can take off again. Option a imposes, c drains the reserves, d buries.",
+     "contexte": "The holidays are coming and the appointment has taken place: at your parents' or at «p»'s family's, the positions are laid out."
+    },
+    {
+     "id": "GDC.5.S5.E3",
+     "type": "remise_en_ordre",
+     "consigne": "Put the landing in the order of its moves.",
+     "items": [
+      "acknowledge: 1 sentence for the other side's effort",
+      "announce the approach: \"shall we land on this?\"",
+      "set the minimal decision, or the shared observation",
+      "really close: the topic is finished for tonight"
+     ],
+     "ordreCorrect": [
+      1,
+      2,
+      0,
+      3
+     ],
+     "feedback": "the announcement prevents the lightning landing, the acknowledgment prepares the next scene, and the closing rules out a hallway relight."
+    },
+    {
+     "id": "GDC.5.S5.E4",
+     "type": "association",
+     "consigne": "Match each closing sentence with what it does.",
+     "gauche": [
+      "\"we try this for 1 month, review on the 1st of next month\"",
+      "\"thanks for not walking away from the conversation, it wasn't easy\"",
+      "\"we don't agree, and that's okay for tonight: we'll talk again after the vacation\"",
+      "\"fine, whatever, do your own thing\""
+    ],
+     "droite": [
+      "an acknowledgment: it rewards the presence, not the content",
+      "a dated minimal decision: the concrete step that moves things forward",
+      "a fade-out with a slam: the scene will start over in the same place",
+      "a shared observation with an appointment: the shelter for disagreements that come back"
+     ],
+     "paires": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     "feedback": "3 sentences end the scene, 1 alone condemns it to be replayed."
+    },
+    {
+     "id": "GDC.5.S5.E5",
+     "type": "auto_positionnement",
+     "kicker": "Verdict on the running thread",
+     "rappelStockage": {
+      "exerciceId": "GDC.5.S1.E5",
+      "etiquette": "Your hardest beat (day 1)",
+      "repli": "Think back to the beat of the scene you found hardest on day 1: opening, holding, or landing."
+     },
+     "question": "To lead the complete scene on your reference argument, the beat you'll work on first: the opening (the appointment and the first sentence), the middle (restating until \"that's right\"), the building (the point scored and the third solution), or the landing (really finishing, even small)? (Then, to play the whole scene, you feel confident, clear on the beats and your reserve, or not there yet, starting with a lighter topic?)",
+     "options": [
+      "The opening: the appointment and the first sentence",
+      "The middle: restating until \"that's right\"",
+      "The building: the point scored and the third solution",
+      "The landing: really finishing, even small"
+     ],
+     "feedbackCommun": "all 3 outcomes are equally good: a scene is also rehearsed on small topics. Whether you feel confident (the plan is clear), clear on the beats and your reserve, or not there yet (you'll start with a lighter topic), your answers are saved for the start of level 6.",
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "GDC.5.F5",
+    "texte": "a landing has 3 moves: announce the approach, set the minimal decision (1 concrete step, dated) or the shared observation (\"we see it differently, and we're still okay\"), acknowledge the other side's presence. A disagreement can succeed without being resolved: what kills is having no ending, not how small the steps are. Land before you run out of reserves."
+   },
+   "action": {
+    "declencheur": "tonight to write it, then the slot you'll choose this week.",
+    "action": "write the scene plan for your reference argument, 4 lines: your announcement (the one from session 2), your first sentence, your prepared restatement, your target minimal landing. Then set the appointment, and play the scene. Place your bet, checked at the start of level 6: the scene will go all the way, decision or observation made and bond intact; or it will begin but one beat will give out along the way; or the appointment won't be set yet this time. All 3 outcomes will feed what comes next, none is a failure.",
+    "variante": "if the appointment is accepted, offer «p» the choice of time and place: a co-scheduled scene already starts as a team.",
+    "varianteBis": "reread your scene plan the day before the appointment, 1 minute. You play better what you've reread.",
+    "varianteBisLabel": "Solo variation",
+    "saisie": {
+     "id": "GDC.5.S5.PRED",
+     "etiquette": "Your bet for level 6",
+     "placeholder": "The scene will go all the way (decision or observation, bond intact) / one beat will give out along the way / the appointment isn't set yet this time"
+    }
+   }
+  }
+ ],
+ "quiz": {
+  "seuil": 7,
+  "questions": [
+   {
+    "id": "GDC.5.Q1",
+    "type": "qcm",
+    "question": "The success of a disagreement is measured by:",
+    "options": [
+     "who was right",
+     "the decision made, even a tiny one, and the state of the bond at the end",
+     "how short the discussion was",
+     "the complete absence of tension"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.5.Q2",
+    "type": "vrai_faux",
+    "affirmation": "The best moment to bring up a hot topic is when it burns you, because the emotion is authentic.",
+    "bonneReponse": false
+   },
+   {
+    "id": "GDC.5.Q3",
+    "type": "qcm",
+    "question": "The announcement that really opens a disagreement contains:",
+    "options": [
+     "\"we need to talk,\" the rest will follow",
+     "the topic and the time in the same sentence",
+     "a reproach to show how important it is",
+     "as little information as possible, for the surprise effect"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.5.Q4",
+    "type": "qcm",
+    "question": "Restating until \"that's right\" is for:",
+    "options": [
+     "showing you're listening, out of politeness",
+     "getting the real target before answering, and proving that understanding isn't giving in",
+     "buying time to prepare your reply",
+     "gently giving «p» the win"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.5.Q5",
+    "type": "vrai_faux",
+    "affirmation": "For your alarm system, a disagreement with the person who matters most can look like a threat to the bond itself.",
+    "bonneReponse": true
+   },
+   {
+    "id": "GDC.5.Q6",
+    "type": "qcm",
+    "question": "The third solution is:",
+    "options": [
+     "«p»'s solution, accepted to be done with it",
+     "your solution, better explained",
+     "the one that didn't exist before the discussion, built from the right pieces of both positions",
+     "the absence of a solution"
+    ],
+    "bonneReponse": 2
+   },
+   {
+    "id": "GDC.5.Q7",
+    "type": "qcm",
+    "question": "Why is a one-sided win a deferred loss?",
+    "options": [
+     "because winning is bad",
+     "because the imposed solution is applied without conviction and the topic comes back heavier",
+     "because «p» will win the next one",
+     "it isn't, if your arguments were better"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.5.Q8",
+    "type": "qcm",
+    "question": "No solution emerged by the end of the scene. The landing that still works:",
+    "options": [
+     "keep going until you find one, even at midnight",
+     "the shared observation, said out loud, often with a later appointment",
+     "pretend to agree in order to finish",
+     "never reopen the topic again"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.5.Q9",
+    "type": "qcm",
+    "question": "Faced with a remark that's partly right, which of these replies is a real owned share, not a disguised defensive?",
+    "options": [
+     "\"yes but you do it too\"",
+     "\"I'm sorry if you took it badly\"",
+     "\"that's true, I booked without consulting you\"",
+     "\"fine, but that's not the point\""
+    ],
+    "bonneReponse": 2
+   },
+   {
+    "id": "GDC.5.Q10",
+    "type": "qcm",
+    "question": "The urge to bury the topic to get some peace is the signature of which slope (flaring up, debating, avoiding)?",
+    "options": [
+     "flaring up",
+     "debating",
+     "avoiding",
+     "none of the 3"
+    ],
+    "bonneReponse": 2
+   }
+  ],
+  "messageValidation": "level 5 passed. You now know how to lead a disagreement instead of enduring it: open with an appointment, topic and time included, hold by restating until \"that's right,\" build the third solution through points scored, and land on a minimal decision or a shared observation, bond intact. Your reference argument has its scene plan: you're seasoned now, and what comes next plays out after the last word. At level 6, you'll move from the argument to what comes after: the cold debrief that turns an incident into a lasting adjustment, and the repair moves that wipe the debt instead of letting it run.",
+  "messageEchec": "not yet, and that's useful information rather than a problem: a complete scene is 4 new moves to put in the right order, and the order comes with repetition. Reread the lesson cards for sessions 2, 3 and 4, let it rest for 1 day, then retake the quiz. You'll be ready to pass soon, and your scene plan will be waiting in the same place."
+ },
+ "sources": [
+  "Gottman, J. et Silver, N. : l'acceptation de l'influence du ou de la partenaire, la recherche du compromis par les zones de flexibilité de chacun, et la mesure du succès au maintien du lien plutôt qu'à la victoire.",
+  "Markman, H., Stanley, S. et Blumberg, S. : les protocoles de parole et d'écoute avec reformulation vérifiée, programmes de prévention (PREP).",
+  "Johnson, S. : le désaccord comme alarme du lien, en pont avec la dimension Attachement et sécurité, travaux sur l'attachement adulte.",
+  "Gollwitzer, P. : les intentions d'implémentation, arrière-plan du format des actions du jour."
+ ],
+ "special": null
+}

@@ -1,0 +1,725 @@
+{
+  "id": "CFS.3",
+  "dimension": "confiance",
+  "niveau": 3,
+  "titre": "reliability",
+  "phase": "comprendre",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "the microscope",
+      "rappels": [
+        {
+          "id": "CFS.3.S1.R1",
+          "type": "qcm",
+          "question": "The mark left by pivotal moments is:",
+          "options": [
+            "a notebook of points to balance out",
+            "what repeated responses end up writing: a climate",
+            "the memory of arguments avoided"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the mark is written by repetition, never by bookkeeping. This level shows you its main ink: a kept word.",
+          "contexte": "Level 2."
+        },
+        {
+          "id": "CFS.3.S1.R2",
+          "type": "qcm",
+          "question": "The \"not now\" that still turns toward the other person means:",
+          "options": [
+            "apologizing at length for being unavailable",
+            "being honest about the moment, giving a precise time, and keeping it without a reminder",
+            "promising to be available next time"
+          ],
+          "bonneReponse": 1,
+          "feedback": "did you notice that this little protocol looked like reliability? Here we are: this whole level is its enlargement.",
+          "contexte": "Level 2."
+        },
+        {
+          "id": "CFS.3.S1.R3",
+          "type": "vrai_faux",
+          "affirmation": "When a moment is missed, it's the follow-up afterward that decides the mark it leaves.",
+          "bonneReponse": true,
+          "feedback": "true. Light, precise, never expired. Keep that reflex handy: it has a cousin on the words side, and you'll meet it in session 4.",
+          "contexte": "Level 2."
+        },
+        {
+          "id": "CFS.3.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Checking your prediction",
+          "rappelStockage": {
+            "exerciceId": "CFS.2.S5.PRED",
+            "etiquette": "Your level 2 bet (the turning toward in your witness moment)",
+            "repli": "If you're starting the dimension at this level: welcome, there's no bet to check. Write down in 1 sentence the last word kept or broken between you, the one that comes to mind spontaneously. Keep it, it will shed light on your session 5."
+          },
+          "question": "Your level 2 bet: try 1 turning toward live in your witness moment, or the catch-up, and note in 1 sentence what it changed. Where are you? (If you're starting the dimension here: welcome. Instead, note in 1 sentence the last word kept or broken between you.)",
+          "options": [
+            "Tried it live",
+            "Caught up afterward",
+            "The witness moment didn't come up"
+          ],
+          "feedbacksParOption": [
+            "wonderful. You took your window seriously, and your sentence is precious: it tells what 10 seconds of presence can build.",
+            "that's completely valid. The follow-up afterward decides the mark: you lived it instead of reciting it, which is exactly the point.",
+            "that's fine too. Some weeks change the scenery. Your window is still there, and this level will feed it in another way, through words."
+          ],
+          "stocke": true
+        }
+      ],
+      "fiche": {
+        "titre": "your word as the unit of measure",
+        "resume": "Reliability isn't measured in vows. It's measured in **little promises**, the ones that take under 1 minute to say: I'll call you back, I'll bring the bread, I'll be there. They count because they're **frequent**, **checkable**, and **unstaged**. The big proof is rare, planned, ambiguous. This week you pick up the **microscope**: you look at your promises of under 1 minute, and nothing else.",
+        "contenu": "Promise kept: level 2 ended with these words, \"In level 3, you put reliability under the microscope: why small kept promises weigh more than big proofs, and how to promise less to keep more.\" Here we are.\n\nWhy small promises, and not big proofs? Because they're **frequent**: dozens of chances a week to write the mark. **Checkable**: kept or not, no debate possible. And **unstaged**: nobody plays a part when promising the bread. The big proof is rare, planned, ambiguous: you can nail an anniversary and let every ordinary Tuesday slip. The link with level 2 is direct: each small promise kept is a delayed turning toward being carried out, a signal honored outside the moment.\n\nThere's an asymmetry worth knowing: a broken promise weighs more in memory than a kept one, because disappointment leaves a deeper mark than comfort. No point getting indignant about it, so work with it: better to stack small, safe promises than to aim for spectacular, fragile commitments.\n\nThat's the whole program for the week. Tomorrow, you discover the promises you never made but that people expect from you. Then you disarm the reflex yes, the official supplier of broken promises. Then you learn to renegotiate a promise before breaking it. And you finish with the foundation: predictability, the idea planted since the start of the dimension, which finally becomes a concrete project. At the end: a word that's worth something, yours."
+      },
+      "exercices": [
+        {
+          "id": "CFS.3.S1.E1",
+          "type": "association",
+          "consigne": "Match each characteristic of small promises to what it brings.",
+          "gauche": [
+            "frequent",
+            "checkable",
+            "unstaged",
+            "tiny"
+          ],
+          "droite": [
+            "nobody plays a part when promising the bread",
+            "dozens of chances a week to write the mark",
+            "easy to keep, so easy to stack",
+            "kept or not, no debate possible"
+          ],
+          "paires": [[0, 1], [1, 3], [2, 0], [3, 2]],
+          "feedback": "4 reasons why trust prefers the microscope to the telescope. The spectacular impresses, the tiny builds."
+        },
+        {
+          "id": "CFS.3.S1.E2",
+          "type": "qcm",
+          "question": "Why do big proofs weigh less than you'd think in trust?",
+          "options": [
+            "because they cost too much",
+            "because they're rare, planned, and ambiguous",
+            "because they please nobody"
+          ],
+          "bonneReponse": 1,
+          "feedback": "a grand gesture can mean a thousand things. A kept \"I'll call you\" means only one, and that's its strength."
+        },
+        {
+          "id": "CFS.3.S1.E3",
+          "type": "vrai_faux",
+          "affirmation": "A promise of under 1 minute, like \"I'll bring the bread,\" is too small to count in trust.",
+          "bonneReponse": false,
+          "feedback": "false. It's exactly the opposite. Its smallness makes it frequent, checkable, and sincere: it's the basic material of the mark."
+        },
+        {
+          "id": "CFS.3.S1.E4",
+          "type": "qcm",
+          "question": "On the shopping list, the item «p» has been asking for for 3 weeks: the real soap, not the cheapest. You head to the supermarket saying \"noted.\" What's at stake in the soap aisle?",
+          "options": [
+            "nothing, it's just soap",
+            "a small, checkable promise: the exact place where the mark gets written",
+            "a test «p» set up to trap you"
+          ],
+          "bonneReponse": 1,
+          "feedback": "nobody talks about trust in the soap aisle, and that's why everything is at stake there. And no, it's not a test: it's everyday life writing, with no hidden intent. Hypothesis, never verdict."
+        },
+        {
+          "id": "CFS.3.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Red thread, snapshot 1. Your most fragile promise right now, the one that slips most often, is mostly:",
+          "options": [
+            "announced times: \"I'll be home around 7,\" \"I'll be there in 10 minutes\"",
+            "promised tasks: \"I'll take care of it,\" \"I'll do it\"",
+            "callbacks and answers: \"I'll call you back,\" \"I'll let you know\"",
+            "being there: \"I'll be there,\" \"I'll come with you\""
+          ],
+          "feedbacksParOption": [
+            "times: session 5 was written for you. The foundation is built the day before.",
+            "promised tasks: tomorrow, you'll discover the vagueness that weakens them, and the remedy fits in 2 words.",
+            "callbacks and answers: session 3 will introduce you to your official supplier, the reflex yes.",
+            "being there: session 4 teaches you to renegotiate in time. The living word is your ally."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "CFS.3.F1",
+        "texte": "reliability is measured under the microscope: promises of under 1 minute, frequent, checkable, unstaged. The mark gets written in the soap aisle, not on the big occasions."
+      },
+      "action": {
+        "declencheur": "when a little promise leaves my mouth today, an \"I'll call you,\" an \"I'll bring it,\" an \"I'll think about it.\"",
+        "action": "I count it in my head as a real promise, and I keep it before tonight.",
+        "variante": "thank «p» for 1 small promise kept this week, naming it precisely, asking for nothing in return.",
+        "varianteBis": "list your promises of the day in your notes, and check off the ones you kept before going to sleep.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the promises you never made: the ones people expect from you anyway."
+    },
+    {
+      "numero": 2,
+      "titre": "invisible promises",
+      "rappels": [
+        {
+          "id": "CFS.3.S2.R1",
+          "type": "qcm",
+          "question": "The unit of measure for reliability is:",
+          "options": [
+            "the vow of big occasions",
+            "the small everyday promise, frequent and checkable",
+            "the sincere intention, even unspoken"
+          ],
+          "bonneReponse": 1,
+          "feedback": "tiny, checkable, unstaged. Today, we go after the ghost promises: the ones you never spoke.",
+          "contexte": "Yesterday."
+        },
+        {
+          "id": "CFS.3.S2.R2",
+          "type": "vrai_faux",
+          "affirmation": "Big proofs weigh more in trust than ordinary Tuesdays.",
+          "bonneReponse": false,
+          "feedback": "false. Rare, planned, ambiguous: they show the climate more than they build it. The Tuesdays are what write it."
+        }
+      ],
+      "fiche": {
+        "titre": "the 3 factories of implicit promises",
+        "resume": "You're rarely blamed for what you promised. You're blamed for what the other person **thought they heard**. These invisible promises come from 3 factories: **habit**, what you do 3 Saturdays in a row becomes owed on the 4th; **vagueness**, \"I'll handle it,\" \"soon,\" which each person dates their own way; **inheritance**, what's expected because that was the custom before. The remedy: **make it explicit**, a promise with a **date and a size**.",
+        "contenu": "The most disorienting thing about reliability is that you're rarely blamed for what you promised. You're blamed for what the other person **thought they heard**. These invisible promises come from 3 factories. **Habit**: what you do 3 Saturdays in a row becomes owed on the 4th, without a word spoken: the coffee brought up, the lunchtime text, the hand on the passenger seat. **Vagueness**: \"I'll take care of it,\" \"don't worry,\" \"soon.\" Each person dates these words their own way, and 2 different calendars always end up colliding. **Inheritance**: what «p» expects because that was the custom before, elsewhere, in another story, and what you expect for the same reasons, because the implicit runs in both directions.\n\nThe remedy fits in 2 words: **make it explicit**. Turn vagueness into a promise with a **date and a size**: \"I'll handle the gift, I'm ordering it Thursday night.\" A dated promise can be kept. Vagueness can only disappoint someone, somewhere.\n\nHow do you spot your implicit promises? By the trail they leave: the \"but I thought that,\" the disappointments with no identifiable promise, the reproaches that feel unfair because, honestly, you never promised anything. That's the sign that a habit or a vagueness signed a contract in your place. The inventory goes both ways: you carry implicit promises, and you put some on others, those expectations never spoken that «p» may know nothing about. No fault and no trial anywhere: hypotheses to check, never verdicts.\n\nAnd when a habit becomes ambiguous, a question asked at a calm moment defuses everything, as an invitation, never as a trial: \"for Saturday mornings, are you counting on the coffee, or is it a bonus when it happens?\" 10 seconds of conversation, months of misunderstandings saved."
+      },
+      "exercices": [
+        {
+          "id": "CFS.3.S2.E1",
+          "type": "qcm",
+          "question": "For a month now, every Saturday, you've brought up the coffee at wake-up. This Saturday, you sleep in. At 10 a.m., you run into a disappointed face in the kitchen. No promise was ever spoken. What happened?",
+          "options": [
+            "«p» is exaggerating: nothing was promised, there's nothing to understand",
+            "a habit became an implicit promise, and it just got broken without you knowing",
+            "an argument is starting, you have to defend yourself"
+          ],
+          "bonneReponse": 1,
+          "feedback": "3 Saturdays signed a contract nobody read. Neither wrong nor right here: just an implicit factory to spot, and 1 calm question to defuse it."
+        },
+        {
+          "id": "CFS.3.S2.E2",
+          "type": "vrai_faux",
+          "affirmation": "You're mostly blamed for what you explicitly promised.",
+          "bonneReponse": false,
+          "feedback": "false. You're blamed for what the other person thought they heard. It's the best reason in the world to date and size your promises: being explicit protects everyone."
+        },
+        {
+          "id": "CFS.3.S2.E3",
+          "type": "qcm",
+          "question": "The 3 factories of implicit promises are:",
+          "options": [
+            "habit, vagueness, inheritance",
+            "fatigue, chance, bad luck",
+            "love, duty, politeness"
+          ],
+          "bonneReponse": 0,
+          "feedback": "what you repeat, what you leave vague, what comes from before. 3 factories, 1 remedy: make it explicit."
+        },
+        {
+          "id": "CFS.3.S2.E4",
+          "type": "tri",
+          "consigne": "Sort each sentence: a promise with a date and a size, or vagueness that makes implicit promises?",
+          "categories": [
+            "Promise with a date and a size",
+            "Vagueness that makes implicit promises"
+          ],
+          "items": [
+            { "texte": "I'm ordering the gift Thursday night", "categorie": 0 },
+            { "texte": "I'll take care of it", "categorie": 1 },
+            { "texte": "don't worry, it's handled", "categorie": 1 },
+            { "texte": "I'll call you after my 2 p.m. meeting", "categorie": 0 },
+            { "texte": "we'll see about that soon", "categorie": 1 },
+            { "texte": "I'm stopping by the dry cleaner's tomorrow at noon", "categorie": 0 }
+          ],
+          "feedback": "a dated promise can be kept or renegotiated. Vagueness gets dated by the other person's imagination, and their calendar is rarely yours."
+        },
+        {
+          "id": "CFS.3.S2.E5",
+          "type": "qcm_multi",
+          "question": "Check what really helps defuse invisible promises.",
+          "options": [
+            "spotting the \"but I thought that\" and the disappointments with no identifiable promise",
+            "turning vagueness into a promise with a date and a size",
+            "asking, at a calm moment and as an invitation, the question about an ambiguous habit",
+            "waiting for it to blow up to clarify",
+            "telling yourself the other person should have just asked"
+          ],
+          "bonnesReponses": [0, 1, 2],
+          "feedback": "being explicit is built at a calm moment and gently. The blow-up and the every-man-for-himself approach make the next batch of implicit promises."
+        }
+      ],
+      "memo": {
+        "id": "CFS.3.F2",
+        "texte": "an implicit promise is born from a habit, a vagueness, or an inheritance. You're rarely blamed for what you promised, almost always for what the other person thought they heard. The remedy: date it and size it."
+      },
+      "action": {
+        "declencheur": "when I hear myself say \"I'll take care of it,\" \"don't worry,\" or \"soon\" today.",
+        "action": "I immediately turn it into a promise with a date and a size, out loud.",
+        "variante": "ask, at a calm moment and as an invitation, the question about 1 ambiguous habit between you: \"are you counting on it, or is it a bonus?\"",
+        "varianteBis": "write down 2 implicit promises you probably carry, and 1 you may be putting on someone else. Hypotheses, not verdicts.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the official supplier of broken promises: your reflex yes, and how to disarm it."
+    },
+    {
+      "numero": 3,
+      "titre": "enemy number 1, the reflex yes",
+      "rappels": [
+        {
+          "id": "CFS.3.S3.R1",
+          "type": "qcm",
+          "question": "An implicit promise can come from:",
+          "options": [
+            "habit, vagueness, or inheritance",
+            "the sincerity of feelings",
+            "only the length of the relationship"
+          ],
+          "bonneReponse": 0,
+          "feedback": "3 silent factories. Today, we trace back to the source of many vague promises: the yes that comes out on its own.",
+          "contexte": "Yesterday."
+        },
+        {
+          "id": "CFS.3.S3.R2",
+          "type": "vrai_faux",
+          "affirmation": "Saying \"I'll take care of it\" with no date protects the relationship, because it's reassuring in the moment.",
+          "bonneReponse": false,
+          "feedback": "false. Vagueness reassures for 1 minute and disappoints afterward, because each person dates it their own way. A dated promise reassures twice: now, and the day it's kept."
+        }
+      ],
+      "fiche": {
+        "titre": "promise less to keep more",
+        "resume": "The **reflex yes** comes out on its own, before you've checked your calendar. Its engines: making someone **happy**, **closing** the conversation, dodging the disappointment of a no, and trusting **tomorrow's you**, who'll have time. Every yes you don't keep wears trust down. The fix: **promise less**, with the **sized yes**, the **dated yes**, and the **no that protects**. Reliability starts with promising less, not doing more.",
+        "contenu": "The reflex yes comes out on its own, before you've even checked your calendar or your energy. Its engines are well known: making someone **happy** in the moment, **closing** the conversation, avoiding the small disappointment of a no, and the most discreet of all, **future optimism**: tomorrow's you will surely have time. The problem is the delayed cost. Every yes you don't keep wears trust down, not like a debt you pay back, but like a climate that gets worse.\n\nThe solution isn't to become a hero of kept promises. It's to **promise less**. The **sized yes**: yes to a part, \"Sunday morning I'm here for 1 hour.\" The **dated yes**: \"yes, Thursday night.\" And the **no that protects**: an honest no is worth more than a ghost yes. That's the central idea of the level, and it's surprising: being reliable starts with promising less, not with doing more.\n\nOver-committing disguises itself as generosity, but it's a delayed disappointment: the pleasure of the yes is for now, the bill is for later, and trust pays it. The warm no, on the other hand, can be learned: it validates the wish, gives the real scope, and lets a no be a no, without endless apologies. Watch out for the other cliff: promising less doesn't mean committing to nothing. The permanent \"maybe,\" the systematic \"we'll see,\" deprive the couple of any foundation, and session 5 will show you why that foundation matters so much.\n\nOne serious word to finish: if saying no scares you, if every refusal is paid for with punishment, organized coldness, or retaliation, this is no longer a reliability project. In France, call 3919 (free, anonymous) or 17 in immediate danger. Elsewhere, contact your local domestic violence helpline. A free word is the condition for everything in this level."
+      },
+      "exercices": [
+        {
+          "id": "CFS.3.S3.E1",
+          "type": "qcm",
+          "question": "The most discreet engine of the reflex yes is:",
+          "options": [
+            "the fear of being alone",
+            "future optimism: tomorrow's you will surely have time",
+            "a taste for challenge"
+          ],
+          "bonneReponse": 1,
+          "feedback": "you're not lying when you say yes, you sincerely believe in tomorrow's you. Except tomorrow's you has exactly your life, and your calendar."
+        },
+        {
+          "id": "CFS.3.S3.E2",
+          "type": "qcm",
+          "question": "Your weekend is already packed. «p» asks: \"can you help me with the shelf this weekend?\" The yes is already in your mouth. The answer that protects your word is:",
+          "options": [
+            "\"yes, of course,\" and we'll see",
+            "\"happy to: Sunday morning I'm all yours for 1 hour, the rest of the weekend I can't\"",
+            "\"no, figure it out yourself\""
+          ],
+          "bonneReponse": 1,
+          "feedback": "the first creates a ghost, the last throws out the wish along with the scope. The sized yes promises less and keeps everything: 1 real hour is worth more than an imaginary weekend."
+        },
+        {
+          "id": "CFS.3.S3.E3",
+          "type": "qcm_multi",
+          "question": "Check the forms of promising less.",
+          "options": [
+            "the yes to a part: I can do this, not all of it",
+            "the dated yes: yes, Thursday night",
+            "the honest no that protects your word",
+            "the automatic yes to make someone happy",
+            "the permanent maybe"
+          ],
+          "bonnesReponses": [0, 1, 2],
+          "feedback": "sizing, dating, or refusing frankly: 3 ways to keep a word that's worth something. The automatic yes and the permanent maybe are the 2 cliffs, one on each side."
+        },
+        {
+          "id": "CFS.3.S3.E4",
+          "type": "remise_en_ordre",
+          "consigne": "Put the warm no in order.",
+          "items": [
+            "offer, if you can, the real scope: what you can keep",
+            "validate the other person's wish or need",
+            "say clearly what won't be possible",
+            "let a no be a no, without endless apologies"
+          ],
+          "ordreCorrect": [1, 2, 0, 3],
+          "feedback": "the warm no starts with a yes to the person, before the no to the request. That's what makes it audible, and that's what protects your word."
+        },
+        {
+          "id": "CFS.3.S3.E5",
+          "type": "auto_positionnement",
+          "question": "Red thread, snapshot 2. Your favorite reflex yes, the one that comes out most often, is mostly there to:",
+          "options": [
+            "make someone happy in the moment",
+            "close the conversation and move on",
+            "avoid the disappointment or friction of a refusal",
+            "trust tomorrow's me, who'll have time"
+          ],
+          "feedbacksParOption": [
+            "making someone happy: your generosity is real. It just deserves a scope to stay a gift.",
+            "closing the conversation: the express yes buys 1 minute of calm and sells the rest, you just saw it.",
+            "avoiding friction: the warm no was written for you. It refuses the request without refusing the person.",
+            "tomorrow's me: welcome to the most crowded club in the world. The dated promise is your antidote."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "CFS.3.F3",
+        "texte": "being reliable starts with promising less, not with doing more: the sized yes, the dated yes, the warm no that protects. An honest no reassures more than a ghost yes."
+      },
+      "action": {
+        "declencheur": "when a yes rises on its own today, before I've even checked.",
+        "action": "I take 3 seconds and answer sized: what I can really do, dated, or a warm no.",
+        "variante": "if «p» asks you for something today, offer a real scope instead of an automatic yes, and keep it.",
+        "varianteBis": "spot 1 ghost yes still in circulation, and decide: date it, size it, or hand it back.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the living word: how to renegotiate before missing, instead of apologizing afterward."
+    },
+    {
+      "numero": 4,
+      "titre": "renegotiate before you miss",
+      "rappels": [
+        {
+          "id": "CFS.3.S4.R1",
+          "type": "qcm",
+          "question": "Being reliable starts with:",
+          "options": [
+            "keeping more, at all costs",
+            "promising less: sizing, dating, or refusing warmly",
+            "avoiding committing to anything at all"
+          ],
+          "bonneReponse": 1,
+          "feedback": "a word is worth its calibration, not its volume. Today, we learn what to do when reality shifts anyway.",
+          "contexte": "Yesterday."
+        },
+        {
+          "id": "CFS.3.S4.R2",
+          "type": "vrai_faux",
+          "affirmation": "A sized yes, a part and a date, is worth less than a big enthusiastic yes.",
+          "bonneReponse": false,
+          "feedback": "false. 1 real hour is worth more than an imaginary weekend. Enthusiasm pleases for 1 minute, a kept scope reassures for a long time."
+        }
+      ],
+      "fiche": {
+        "titre": "the living word",
+        "resume": "Even a well-sized promise sometimes meets real life: the day blows up, the train's canceled. You have 2 honest options: keep it, or **renegotiate before the deadline**. Renegotiating early isn't failing, it's keeping your word another way, in 3 steps: **warn early**, **offer** a dated alternative, **confirm**. Apologies come after the deadline, renegotiation before. A 3rd free tool: the **announcement**, which makes your reliability **visible**.",
+        "contenu": "Even a well-sized promise sometimes meets real life: the day blows up, the train gets canceled, your energy collapses. You then have 2 honest options: keep it, or **renegotiate before the deadline**. Renegotiating early isn't failing: it's keeping your word another way. The promise changes form, not value. The move takes 3 steps. **Warn early**: as soon as you know, not at the appointed hour. **Offer** a dated alternative: \"tomorrow at 9 a.m. instead of tonight.\" **Confirm**: the new promise becomes THE promise, and it gets kept. The whole difference with an apology is there: an apology comes after the deadline, renegotiation before. You recognize the cousin of level 2's catch-up: the catch-up repairs signals after the fact, renegotiation protects promises before the deadline.\n\nThere's a 3rd tool, and it's free: the **announcement**. Saying what you're doing, \"I'm on it,\" \"it's booked,\" \"it's done,\" makes your reliability **visible**. A promise kept in silence protects. A promise kept and announced builds.\n\nWhy do we put off the renegotiation message when we already know, at 4 p.m., that it won't hold? Out of anticipated shame, and magical hope: maybe everything will fall back into place. The result: we trade a small immediate discomfort for a real disappointment at the appointed hour, and the silence ends up costing more than the news. The rule is simple: as soon as you know, the other person knows. A threshold worth knowing, too: renegotiating 1 time is a living word. Renegotiating the same promise 3 times is a yes that was badly sized from the start, back to yesterday's session.\n\nOne last adjustment on the announcement: informing isn't demanding. A \"it's done\" expects no medal and no thank-you, no score is kept. It's a service to the climate: fewer doubts to manage, fewer reminders to send, a word you can see living."
+      },
+      "exercices": [
+        {
+          "id": "CFS.3.S4.E1",
+          "type": "tri",
+          "consigne": "Sort each message: renegotiation before the deadline, or apology after?",
+          "categories": [
+            "Renegotiation before the deadline",
+            "Apology after"
+          ],
+          "items": [
+            { "texte": "4 p.m.: the day is blowing up, I can call the restaurant tomorrow at 9 a.m. instead of tonight, does that work?", "categorie": 0 },
+            { "texte": "9 p.m.: sorry, the reservation completely slipped my mind", "categorie": 1 },
+            { "texte": "Tuesday: for Saturday's shelf, I won't be able to do it all, how about Sunday morning?", "categorie": 0 },
+            { "texte": "Sunday night: sorry about the shelf, we'll do it some other time", "categorie": 1 },
+            { "texte": "Thursday morning: I won't have time for the dry cleaner today, I'm stopping by tomorrow at noon", "categorie": 0 },
+            { "texte": "Friday night: oh right, the dry cleaner... too late for today", "categorie": 1 }
+          ],
+          "feedback": "same situations, same surprises, 2 fates for your word. Before the deadline, it stays alive. After, all that's left is cleaning up."
+        },
+        {
+          "id": "CFS.3.S4.E2",
+          "type": "qcm",
+          "question": "You promised to call the restaurant before tonight to book Saturday. At 4 p.m., your day blows up and you already know you won't call. The next step that protects your word is:",
+          "options": [
+            "waiting until tonight, you never know, everything might fall back into place",
+            "warning now: \"I'm calling tomorrow at 9 a.m. as soon as they open, does that work?\"",
+            "letting it slide, «p» will figure it out eventually"
+          ],
+          "bonneReponse": 1,
+          "feedback": "magical hope costs the word, the 4 p.m. message saves it. Renegotiated in time, confirmed, kept tomorrow at 9 a.m.: it never stopped being reliable."
+        },
+        {
+          "id": "CFS.3.S4.E3",
+          "type": "association",
+          "consigne": "Match each sentence to what it makes.",
+          "gauche": [
+            "\"it's booked for Saturday at 8 p.m.\"",
+            "\"I'm on it, right now\"",
+            "\"can I do Tuesday instead of tomorrow?\"",
+            "\"yeah yeah, it'll get done\""
+          ],
+          "droite": [
+            "renegotiation in time",
+            "the announcement that closes: reliability made visible",
+            "vagueness that wears things down",
+            "the announcement of action: the word you can see living"
+          ],
+          "paires": [[0, 1], [1, 3], [2, 0], [3, 2]],
+          "feedback": "3 sentences build, only 1 wears things down. The announcement costs 5 words and saves reminders, doubts, and sighs on both sides."
+        },
+        {
+          "id": "CFS.3.S4.E4",
+          "type": "vrai_faux",
+          "affirmation": "Warning in time that you won't keep a promise is already an act of reliability.",
+          "bonneReponse": true,
+          "feedback": "true. As soon as you know, the other person knows: that's the living word. The failure isn't the unexpected, it's the silence that goes with it until the appointed hour."
+        },
+        {
+          "id": "CFS.3.S4.E5",
+          "type": "qcm",
+          "question": "Renegotiating the same promise 3 times in a row mostly signals:",
+          "options": [
+            "repeated bad luck",
+            "a yes that was badly sized from the start",
+            "a relationship in danger"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the living word moves 1 time, not in a loop. When renegotiation becomes a habit, the real project is upstream: promising less, better calibrated."
+        }
+      ],
+      "memo": {
+        "id": "CFS.3.F4",
+        "texte": "renegotiating before the deadline isn't failing: warn as soon as you know, offer a dated alternative, confirm. An apology comes after, renegotiation before, and that's the whole difference."
+      },
+      "action": {
+        "declencheur": "when I know, before the deadline, that a promise is going to slip today.",
+        "action": "I warn right away, with a dated alternative, without waiting on magical hope.",
+        "variante": "you already met this in level 2: if a signal lands badly today, use the not-now step again with an appointment you keep. It's the same muscle, on the moments side.",
+        "varianteBis": "send the renegotiation message you keep putting off, to yourself or to the person concerned, before tonight.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the peak of the level: predictability, the solid ground a couple can dance on."
+    },
+    {
+      "numero": 5,
+      "titre": "the predictable foundation",
+      "rappels": [
+        {
+          "id": "CFS.3.S5.R1",
+          "type": "qcm",
+          "question": "Renegotiating a promise before the deadline is:",
+          "options": [
+            "missing it with better manners",
+            "keeping it another way: it changes form, not value",
+            "buying time while waiting for it to pass"
+          ],
+          "bonneReponse": 1,
+          "feedback": "warn early, offer, confirm. The living word is still a word, and it arrives on time for its new deadline.",
+          "contexte": "Yesterday."
+        },
+        {
+          "id": "CFS.3.S5.R2",
+          "type": "vrai_faux",
+          "affirmation": "Saying \"I'll take care of it,\" with no date, creates an implicit promise that each person dates their own way.",
+          "bonneReponse": true,
+          "feedback": "true. 2 imaginary calendars always end up colliding. A shared date is the only calendar that disappoints no one.",
+          "contexte": "Back to session 2."
+        }
+      ],
+      "fiche": {
+        "titre": "predictability, a couple's solid ground",
+        "resume": "Put the whole level together and you get a quiet treasure: **predictability**. Knowing what will happen, the promises kept, the true times, and knowing what will **never** happen. And here's the surprise: predictability isn't the enemy of spontaneity, it's its **condition**. You can only dance on **solid ground**. A surprise is a pleasure when the foundation holds, and a worry when it shakes.",
+        "contenu": "Predictability is knowing what will happen: promises kept, true times, reliable habits. And knowing what will **never** happen, those safe lines you've set since the start of the dimension, and before it. If you've done Conflict management, you planted this idea in level 9: predictability creates security. Here, it becomes a concrete project, built promise by promise. And here's the surprise at the end of the phase: predictability isn't the enemy of spontaneity, it's its **condition**. You can only dance on **solid ground**. A surprise is a pleasure when the foundation holds. The same surprise is a worry when it shakes. The couples who improvise best are the ones who know, without thinking about it, that the essentials will hold.\n\nPredictable doesn't mean scheduled. The foundation doesn't plan your life, it carries the chosen unexpected: spontaneity is a luxury of security, not its opposite. Predictability is also given in real time, and you already have the tool: the early message when things slip, a direct cousin of yesterday's renegotiation. A true time announced early is always worth more than a polite time that gets missed.\n\nYou've reached the end of the Understand phase of the dimension: the grid of the 7 bricks in level 1, the moments radar in level 2, the promise microscope here. You now know how to see trust in high definition. What begins in level 4 is the other side: building it actively, starting with the move that gives it birth. Your entry snapshot, your sensitive brick, and your witness moment are waiting for you there.\n\nThe promise of level 4: In level 4, you move to practice with the most fruitful paradox of the dimension: trust doesn't come before vulnerability, it's born from it, in small chosen doses."
+      },
+      "exercices": [
+        {
+          "id": "CFS.3.S5.E1",
+          "type": "qcm_multi",
+          "question": "Check what predictability really brings.",
+          "options": [
+            "solid ground on which spontaneity becomes possible",
+            "the end of pleasant surprises",
+            "knowing also what will never happen",
+            "saving doubts, reminders, and double-checking",
+            "the obligation to plan everything"
+          ],
+          "bonnesReponses": [0, 2, 3],
+          "feedback": "the foundation doesn't schedule anything, it carries. It's because the essentials will hold that the unexpected can be a pleasure."
+        },
+        {
+          "id": "CFS.3.S5.E2",
+          "type": "remise_en_ordre",
+          "consigne": "Put the time promise that holds in order.",
+          "items": [
+            "warn as soon as it slips, not at the appointed hour",
+            "announce a realistic time, not a polite time",
+            "arrive at the new time",
+            "give the new time, precisely"
+          ],
+          "ordreCorrect": [1, 0, 3, 2],
+          "feedback": "the foundation is built the day before, with the announcement, and saved along the way, with the early message. The polite time is just vagueness in nice clothes."
+        },
+        {
+          "id": "CFS.3.S5.E3",
+          "type": "qcm",
+          "question": "You know the 3 ARE pillars: being accessible, responsive, engaged. The reliability of this level is:",
+          "options": [
+            "their cautious opposite",
+            "their translation into words: pillars you can hear and check every day",
+            "a version reserved for the early days of a relationship"
+          ],
+          "bonneReponse": 1,
+          "feedback": "accessible, responsive, engaged: that's the security of the bond seen from the inside. The dated promise, kept or renegotiated in time, is the same security, audible and checkable from the outside.",
+          "contexte": "Bridge to Attachment and security, level 5 (no prerequisite)."
+        },
+        {
+          "id": "CFS.3.S5.E4",
+          "type": "qcm",
+          "question": "Departure planned for 9 a.m. for the weekend at your friends', 2 hours of driving. Friday night, you can tell 9 a.m. won't hold with what you still have to finish. The foundation reflex is:",
+          "options": [
+            "leave 9 a.m. posted and see Saturday morning",
+            "announce the real time Friday night, 10:30, and stick to it",
+            "say nothing, everyone always leaves late"
+          ],
+          "bonneReponse": 1,
+          "feedback": "a real 10:30 is worth more than a polite 9. The foundation is built the day before: a realistic time announced early, then kept, and leaving becomes a pleasure instead of a race."
+        },
+        {
+          "id": "CFS.3.S5.E5",
+          "type": "auto_positionnement",
+          "kicker": "Red thread verdict",
+          "question": "Red thread verdict. Your reliability focus for the week, the one that would change the most, is:",
+          "options": [
+            "promising less: sizing my yeses",
+            "dating my vague promises: turning the \"I'll take care of it\" into dated promises",
+            "renegotiating early: warning before the deadline, not after",
+            "announcing what I do: making my reliability visible"
+          ],
+          "feedbacksParOption": [
+            "promising less: calibration is the root of everything else. A great choice of foundation.",
+            "dating my vague promises: the most profitable remedy of the level. 5 more words per sentence, fewer misunderstandings.",
+            "renegotiating early: as soon as you know, the other person knows. Your word is about to come alive this week.",
+            "announcing: the invisible reliability already existed in you. You're just going to turn the light on it."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "CFS.3.F5",
+        "texte": "predictability is the solid ground on which spontaneity can dance: true times, dated promises, an early message as soon as things slip. The foundation is built the day before."
+      },
+      "action": {
+        "declencheur": "when my chosen focus meets a real promise this week.",
+        "action": "I apply it 1 time, a sized yes, a dated vague promise, a renegotiation in time, or an announcement, and I note in 1 sentence what it did.",
+        "variante": "on Sunday, swap your sentences from the week, no debate, just to see.",
+        "varianteBis": "keep your sentence carefully, it opens level 4.",
+        "varianteBisLabel": "Solo variation",
+        "saisie": {
+          "id": "CFS.3.S5.PRED",
+          "etiquette": "Your bet for level 4",
+          "placeholder": "What my reliability focus did when applied 1 time (sized yes, dated vague promise, renegotiation in time, or announcement), noted in 1 sentence: applied and noted, applied and spotted afterward, or no occasion this week"
+        }
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "CFS.3.Q1",
+        "type": "qcm",
+        "question": "The unit of measure for reliability is:",
+        "options": [
+          "the solemn oath",
+          "the small everyday promise, frequent and checkable",
+          "the intention, even a silent one"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "CFS.3.Q2",
+        "type": "vrai_faux",
+        "affirmation": "You're mostly blamed for what the other person thought they heard, not for what you explicitly promised.",
+        "bonneReponse": true
+      },
+      {
+        "id": "CFS.3.Q3",
+        "type": "qcm",
+        "question": "The 3 factories of implicit promises are:",
+        "options": [
+          "habit, vagueness, inheritance",
+          "routine, fatigue, forgetfulness",
+          "chance, mood, weather"
+        ],
+        "bonneReponse": 0
+      },
+      {
+        "id": "CFS.3.Q4",
+        "type": "qcm",
+        "question": "You both promised to water the neighbors' plants while they're away on vacation. Wednesday, you realize nobody will go before Friday. The reliability reflex is:",
+        "options": [
+          "hoping «p» is thinking about it on their end",
+          "saying it out loud Wednesday and settling who goes Thursday",
+          "going Friday in silence and telling no one"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "CFS.3.Q5",
+        "type": "qcm",
+        "question": "The forms of promising less are:",
+        "options": [
+          "the yes to a part, the dated yes, and the warm no that protects your word",
+          "the automatic yes to make someone happy",
+          "the permanent maybe, to keep every door open",
+          "the big enthusiastic yes, undated"
+        ],
+        "bonneReponse": 0
+      },
+      {
+        "id": "CFS.3.Q6",
+        "type": "qcm",
+        "question": "Renegotiating a promise before the deadline is:",
+        "options": [
+          "missing it politely",
+          "keeping it another way, by updating it in time",
+          "showing that you can't be counted on"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "CFS.3.Q7",
+        "type": "vrai_faux",
+        "affirmation": "Predictability kills a couple's spontaneity.",
+        "bonneReponse": false
+      },
+      {
+        "id": "CFS.3.Q8",
+        "type": "qcm",
+        "question": "Renegotiating the same promise 3 times in a row mostly signals:",
+        "options": [
+          "bad luck",
+          "a yes that was badly sized from the start",
+          "a memory problem"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "CFS.3.Q9",
+        "type": "qcm",
+        "question": "A bid for connection most often disguises itself as a:",
+        "options": [
+          "solemn declaration",
+          "banality that's waiting for something",
+          "veiled reproach"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "CFS.3.Q10",
+        "type": "vrai_faux",
+        "affirmation": "Integrity is mostly played out without a witness, in the small arrangements nobody will check.",
+        "bonneReponse": true
+      }
+    ],
+    "messageValidation": "congrats, level 3 passed, and with it the whole Understand phase of the dimension. The grid of the 7 bricks, the moments radar, the promise microscope: you're now armed with a high-definition view of trust, the kind very few couples take the time to acquire. Your focus for the week is launched, your sentence is waiting for you. In level 4, you move to practice with the most fruitful paradox of the dimension: trust doesn't come before vulnerability, it's born from it, in small chosen doses.",
+    "messageEchec": "not 7 out of 10 yet, and no surprise: this level separates fine nuances, the implicit, the sized, the renegotiated. Reread the session 3 card for promising less and the session 4 card for the living word, then come back when you feel ready. Your promises of the week keep counting, and that's a good thing: it's your training ground."
+  },
+  "sources": [
+    "John Gottman, The Science of Trust : la confiance construite par la fiabilite des petits engagements du quotidien, bien davantage que par les demonstrations exceptionnelles.",
+    "Brene Brown, Dare to Lead : la fiabilite comme composante de la confiance, dire ce qu'on fait et faire ce qu'on dit, en tenant compte de ses limites reelles au moment de s'engager.",
+    "John Rempel, John Holmes et Mark Zanna, Trust in close relationships (1985) : la previsibilite et la fiabilite comme premiers etages du jugement de confiance dans le couple.",
+    "Sue Johnson, Hold Me Tight : l'accessibilite, la reactivite et l'engagement comme piliers de la securite du lien, dont la parole tenue est la traduction quotidienne.",
+    "William Ury, The Power of a Positive No : dire non en protegeant a la fois la relation et la valeur de sa parole."
+  ],
+  "special": null
+}

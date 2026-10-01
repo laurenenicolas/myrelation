@@ -1,0 +1,823 @@
+{
+ "id": "CFS.5",
+ "dimension": "confiance",
+ "niveau": 5,
+ "titre": "supporting without smothering",
+ "phase": "pratiquer",
+ "sessions": [
+  {
+   "numero": 1,
+   "titre": "the question that changes everything",
+   "rappels": [
+    {
+     "id": "CFS.5.S1.R1",
+     "type": "qcm",
+     "question": "The founding paradox said that trust:",
+     "options": [
+      "always comes before vulnerability",
+      "grows out of risky vulnerabilities taken in small doses",
+      "does just fine without proof"
+     ],
+     "bonneReponse": 1,
+     "feedback": "every opening that's well received becomes lived proof. This level works on receiving when things get hard: support.",
+     "contexte": "Level 4."
+    },
+    {
+     "id": "CFS.5.S1.R2",
+     "type": "qcm",
+     "question": "A complete request for help is:",
+     "options": [
+      "big, vague, and implicit",
+      "small, specific, and easy to refuse",
+      "reserved for real emergencies"
+     ],
+     "bonneReponse": 1,
+     "feedback": "and a no is never made to pay. You'll find the same logic today, on the side of offering support.",
+     "contexte": "Level 4."
+    },
+    {
+     "id": "CFS.5.S1.R3",
+     "type": "vrai_faux",
+     "affirmation": "When someone confides a fear, the rule for the first seconds is: zero solutions in the first minute.",
+     "bonneReponse": true,
+     "feedback": "true. Room first, plan after. This level gives you what comes next: what to do after the first minute, and in what dose.",
+     "contexte": "Level 4."
+    },
+    {
+     "id": "CFS.5.S1.P1",
+     "type": "auto_positionnement",
+     "kicker": "Checking your prediction",
+     "rappelStockage": {
+      "exerciceId": "CFS.4.S5.PRED",
+      "etiquette": "Your level 4 bet (risking 1 micro-vulnerability from your rung)",
+      "repli": "If you're starting the dimension at this level: welcome, there's no bet to check. In 1 sentence, write down the last time support did you good, or was missing. Keep it, it will light up your session 5."
+     },
+     "question": "Your level 4 bet: risk 1 micro-vulnerability from the rung you chose, in your test moment if the chance came up, and note in 1 sentence what happened. Where are you? (If you're starting the dimension here: welcome. Instead, note in 1 sentence the last time support did you good, or was missing.)",
+     "options": [
+      "Risked and noted",
+      "Risked, noticed afterward",
+      "No chance this week"
+     ],
+     "feedbacksParOption": [
+      "wonderful. One dose given, one sentence kept: you've just built trust in the literal sense, and your sentence tells how it was received.",
+      "fully valid. The gesture happened, and that's what counts. Awareness sharpens with each dose.",
+      "perfectly fine too. Your rung is still chosen, it doesn't expire. If you like, note the next likely chance now, in 1 sentence."
+     ],
+     "stocke": true
+    }
+   ],
+   "fiche": {
+    "titre": "the right platform before the right train",
+    "resume": "Support that lands badly is almost never a lack of love. It's a train that left from the wrong **platform**. When someone is struggling, there are 3 tracks: **comfort**, **solutions**, **presence**, and each asks something different of you. Hence the tool of this level, the **routing question**: do you want comfort, ideas, or just me nearby? 5 seconds, and your support leaves from the right platform.",
+    "contenu": "Promise kept: level 4 ended with these words, \"In level 5, you learn the art of support that really does good: the question that changes everything, the right dose, and why the best help sometimes goes unnoticed.\" Here we are.\n\nWhy is this question asked so rarely? Because of the guessing myth: to love would be to know without asking. It's romantic, and it's false: guessing often misses, and misses in silence, each person walking away disappointed without understanding why. Asking, on the other hand, succeeds out loud. When asking isn't possible, because the moment is overflowing, you can lean on clues: fast speech often looks for an ear first, practical questions lean more toward ideas. But a clue is a hypothesis, never a verdict: you check as soon as you can. One last adjustment: the routing can change along the way. You start with a shoulder and, 10 minutes later, ideas become welcome. Asking again is allowed, and even elegant: and now, do you want us to look at solutions, or not yet?"
+   },
+   "exercices": [
+    {
+     "id": "CFS.5.S1.E1",
+     "type": "qcm",
+     "question": "«p» comes home from the garage waving a quote: 900 dollars for the brakes, they think I'm a bank! Support that leaves from the right platform is:",
+     "options": [
+      "immediately sending 3 cheaper garages you found on your phone",
+      "what bad luck... do you want us to look for solutions, or do you want to vent first?",
+      "that's the normal price for brakes, you know"
+     ],
+     "bonneReponse": 1,
+     "feedback": "the first option may fix things at the wrong platform, and the last one invalidates instead of supporting. 5 seconds of asking, and your help arrives exactly where it's expected."
+    },
+    {
+     "id": "CFS.5.S1.E2",
+     "type": "association",
+     "consigne": "Match each track of support to its typical phrase.",
+     "gauche": [
+      "comfort",
+      "solutions",
+      "presence",
+      "the routing question"
+     ],
+     "droite": [
+      "I'm staying right here, take your time",
+      "come here, what a day...",
+      "shoulder, ideas, or just me nearby?",
+      "shall we look at the options together?"
+     ],
+     "paires": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     "feedback": "3 tracks, 3 languages, and 1 question to choose. Notice presence: it does nothing, and it does an enormous amount."
+    },
+    {
+     "id": "CFS.5.S1.E3",
+     "type": "qcm",
+     "question": "Support most often misses because of:",
+     "options": [
+      "a lack of love",
+      "the wrong platform: good intentions served on the wrong track",
+      "a lack of means"
+     ],
+     "bonneReponse": 1,
+     "feedback": "that's excellent news: a platform can be asked about. A lack of love can't be fixed in 5 seconds, but the routing can."
+    },
+    {
+     "id": "CFS.5.S1.E4",
+     "type": "vrai_faux",
+     "affirmation": "Guessing the other person's need without ever asking is the real proof of love.",
+     "bonneReponse": false,
+     "feedback": "false. Guessing often misses, and misses in silence. Asking succeeds out loud, and it's what the best supporters do."
+    },
+    {
+     "id": "CFS.5.S1.E5",
+     "type": "auto_positionnement",
+     "question": "Red thread, snapshot 1. When «p» or someone close to you is struggling, your default reflex, in all honesty, is more like:",
+     "options": [
+      "I fix: solutions, fast",
+      "I comfort: warmth first",
+      "I downplay: it's nothing, it'll be fine",
+      "I step back: I leave them alone"
+     ],
+     "feedbacksParOption": [
+      "I fix: a great energy, which only needs the routing question to land right every time.",
+      "I comfort: warmth is your mother tongue, you only need to check the platform.",
+      "I downplay: the intention soothes, and session 2 will show you why validation works better than minimizing.",
+      "I step back: respecting space is precious, and the routing question will keep you from stepping back on the days someone was hoping you'd step in."
+     ],
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "CFS.5.F1",
+    "texte": "support rarely misses for lack of love, it misses because of the wrong platform. The question that changes everything: do you want comfort, ideas, or just me being here?"
+   },
+   "action": {
+    "declencheur": "when someone puts a struggle in front of me today.",
+    "action": "before any move, I ask the routing question: comfort, ideas, or just a presence?",
+    "variante": "put the question into your own words, shoulder or toolbox?, and try it tonight.",
+    "varianteBis": "note the default reflex you noticed in yourself today, in 1 sentence.",
+    "varianteBisLabel": "Solo variation"
+   },
+   "aDemain": "tomorrow, the 3 moves of support, in order, and the most underrated of the 3."
+  },
+  {
+   "numero": 2,
+   "titre": "the 3 moves, in order",
+   "rappels": [
+    {
+     "id": "CFS.5.S2.R1",
+     "type": "qcm",
+     "question": "The routing question offers 3 tracks:",
+     "options": [
+      "comfort, solutions, presence",
+      "past, present, future",
+      "talking, writing, waiting"
+     ],
+     "bonneReponse": 0,
+     "feedback": "5 seconds of asking, and support leaves from the right platform. Today: what to do once you're on the track.",
+     "contexte": "Yesterday."
+    },
+    {
+     "id": "CFS.5.S2.R2",
+     "type": "vrai_faux",
+     "affirmation": "Guessing without asking is still the ultimate proof of love.",
+     "bonneReponse": false,
+     "feedback": "false. Guessing misses in silence, asking succeeds out loud. And the routing can be asked again along the way."
+    }
+   ],
+   "fiche": {
+    "titre": "listen, validate, help",
+    "resume": "Once you're on the right platform, support comes down to 3 moves, in order. **Listen** for real, without preparing your reply. **Validate**: say the reaction makes sense, even if you disagree with the analysis. **Help**, finally, at the dose asked for. Many successful acts of support stop **at the 2nd move**: validation alone often brings the pressure down.",
+    "contenu": "Validating when you disagree is the textbook case for couples: «p» is fuming, and you think the reaction is out of proportion. The trap would be to choose between lying (you're completely right) and invalidating (you're overreacting). The 3rd way goes one floor down: you validate the primary emotion, the tiredness, the sense of injustice, without adopting the analysis. It annoys you that much, and that makes sense, it's been 3 times this week: nothing false in that, and everything in it supports. Watch out for phrases that invalidate without meaning to: it's nothing, look on the bright side, there's much worse. They aim to soothe, but what they really say is your reaction is too much. Finally, remember why help without listening fails: it produces perfect solutions to the wrong problem. The first 10 minutes of listening are the most profitable investment in all of support."
+   },
+   "exercices": [
+    {
+     "id": "CFS.5.S2.E1",
+     "type": "qcm",
+     "question": "You can validate without agreeing. Concretely, you validate:",
+     "options": [
+      "the full analysis of the situation",
+      "the emotion: it makes sense given what's happening, even if your reading differs",
+      "nothing at all as long as you don't agree"
+     ],
+     "bonneReponse": 1,
+     "feedback": "your reaction makes sense is not you're right about everything. That nuance lets you support without betraying yourself, and it works in both directions.",
+     "contexte": "Bridge to Communication and listening, level 2 (no prerequisite)."
+    },
+    {
+     "id": "CFS.5.S2.E2",
+     "type": "tri",
+     "consigne": "Sort each phrase: does it validate, or does it invalidate without meaning to?",
+     "categories": [
+      "It validates",
+      "It invalidates without meaning to"
+     ],
+     "items": [
+      {
+       "texte": "your reaction makes sense, given the day you had",
+       "categorie": 0
+      },
+      {
+       "texte": "it's nothing, it'll pass",
+       "categorie": 1
+      },
+      {
+       "texte": "that really seems to weigh on you",
+       "categorie": 0
+      },
+      {
+       "texte": "there's much worse in life",
+       "categorie": 1
+      },
+      {
+       "texte": "anyone would be annoyed in your place",
+       "categorie": 0
+      },
+      {
+       "texte": "aren't you overreacting a little?",
+       "categorie": 1
+      }
+     ],
+     "feedback": "phrases that invalidate almost all mean to soothe. Yet they say the same thing: your reaction is too much. Validation says the opposite, and it's what soothes."
+    },
+    {
+     "id": "CFS.5.S2.E3",
+     "type": "qcm",
+     "question": "«p» is fuming at the neighbor: parked in our spot again, it's driving me crazy! Honestly, you think the reaction is a bit strong. The answer that validates without lying is:",
+     "options": [
+      "you're overreacting, it's just a parking spot",
+      "it annoys you that much, and that makes sense: it's been 3 times this week. If you want, afterward, we can think about what to do",
+      "me, I don't care about parking spots"
+     ],
+     "bonneReponse": 1,
+     "feedback": "you validated neither the neighborhood war nor the size of the reaction: you validated the annoyance, real and understandable. And the solution waits politely to be invited."
+    },
+    {
+     "id": "CFS.5.S2.E4",
+     "type": "qcm_multi",
+     "question": "Check what belongs to the 3 moves done well.",
+     "options": [
+      "listening without preparing your reply while the other person talks",
+      "validating before any solution",
+      "helping at the dose asked for",
+      "starting with the action plan to save time",
+      "finishing the other person's sentences to speed things up"
+     ],
+     "bonnesReponses": [
+      0,
+      1,
+      2
+     ],
+     "feedback": "the order does half the work: the ear, then validation, then the concrete part. A plan that starts first almost always arrives at the wrong problem."
+    },
+    {
+     "id": "CFS.5.S2.E5",
+     "type": "vrai_faux",
+     "affirmation": "Many successful acts of support stop before the 3rd move.",
+     "bonneReponse": true,
+     "feedback": "true. Heard and validated, the weight often comes down on its own. Concrete help is a bonus, not a required stop, and the routing question is what says so."
+    }
+   ],
+   "memo": {
+    "id": "CFS.5.F2",
+    "texte": "the 3 moves in order: listen without preparing your reply, validate without necessarily agreeing, help at the dose asked for. Many successful acts of support stop at the 2nd move."
+   },
+   "action": {
+    "declencheur": "when I disagree with someone's reaction today.",
+    "action": "I validate the emotion first in 1 sentence, your reaction makes sense, given..., before any nuance or solution.",
+    "variante": "tonight, give «p» 1 pure validation, with no advice attached behind it, and watch what changes.",
+    "varianteBis": "note 1 invalidating phrase you use without meaning to, and its validating version.",
+    "varianteBisLabel": "Solo variation"
+   },
+   "aDemain": "tomorrow, the best-kept secret of support: help that doesn't show."
+  },
+  {
+   "numero": 3,
+   "titre": "invisible support",
+   "rappels": [
+    {
+     "id": "CFS.5.S3.R1",
+     "type": "qcm",
+     "question": "The default order of the 3 moves of support is:",
+     "options": [
+      "help, listen, validate",
+      "listen, validate, help",
+      "validate, help, listen"
+     ],
+     "bonneReponse": 1,
+     "feedback": "the ear, validation, then the concrete part if it's asked for. Today, an expert variation: help that fades away.",
+     "contexte": "Yesterday."
+    },
+    {
+     "id": "CFS.5.S3.R2",
+     "type": "vrai_faux",
+     "affirmation": "Validating someone's reaction necessarily means agreeing with their analysis.",
+     "bonneReponse": false,
+     "feedback": "false. You validate the emotion, not the analysis. The nuance that lets you support without betraying yourself."
+    }
+   ],
+   "fiche": {
+    "titre": "help that fades away",
+    "resume": "During stressful times, the most effective help is often the kind **nobody notices**. Help that's too visible can cost: it **points out** that someone can't manage alone, it **creates a debt**, it adds pressure. **Invisible support** avoids this in 3 forms: doing without announcing, lightening the load, helping in passing. Nothing to do with the promises from level 3: those are meant to be announced.",
+    "contenu": "Invisible doesn't mean hidden. You don't conceal anything important, you just remove the ceremony: if «p» notices and asks, you simply say, yes, I took care of that, without making a scene. And invisible has its limits: it applies mostly to help nobody asked for, in stressful times. When «p» has explicitly asked for a hand, seeing it arrive is reassuring, and visibility becomes a quality again. That's the reliability of level 3. Finally, know the anti-form, over-signaled support: I did the dishes again, you know. Every gesture exists, and every announcement turns it into a bill. The register stays closed throughout this dimension, and here more than ever: help counted out loud stops being support and becomes a debt. The most elegant gesture of the level fits in 1 sentence: lightening someone's week without them being able to say exactly why it was gentler."
+   },
+   "exercices": [
+    {
+     "id": "CFS.5.S3.E1",
+     "type": "vrai_faux",
+     "affirmation": "The most effective help is always the most visible: it has to show for it to count.",
+     "bonneReponse": false,
+     "feedback": "false. In stressful times, discreet help avoids pointing things out, creating debt, and adding pressure. The finest support sometimes leaves no trace, except a lighter week."
+    },
+    {
+     "id": "CFS.5.S3.E2",
+     "type": "qcm",
+     "question": "What help that's too visible can whisper, despite the best intentions in the world, is:",
+     "options": [
+      "I love you more than anything",
+      "you wouldn't make it without me",
+      "I'm a good person"
+     ],
+     "bonneReponse": 1,
+     "feedback": "nobody means it while helping, and yet it's sometimes what gets heard. Invisible help whispers nothing at all."
+    },
+    {
+     "id": "CFS.5.S3.E3",
+     "type": "qcm",
+     "question": "«p» is preparing for an important job interview on Friday, and the stress is plain to see. Invisible support, this week, is:",
+     "options": [
+      "every evening: so, did you work on your answers? I printed 12 typical questions for you",
+      "taking over the dinners and screening interruptions without mentioning it, while staying available",
+      "a daily pep talk at breakfast"
+     ],
+     "bonneReponse": 1,
+     "feedback": "the first option monitors while thinking it helps, and the last one adds noise. The invisible one clears the runway: «p» lands on Friday without having to handle anything but Friday."
+    },
+    {
+     "id": "CFS.5.S3.E4",
+     "type": "association",
+     "consigne": "Match each form to its example.",
+     "gauche": [
+      "doing without announcing",
+      "lightening the load",
+      "help in passing",
+      "over-signaled support, the anti-form"
+     ],
+     "droite": [
+      "I was walking past the post office, I mailed your registered letter",
+      "the laundry taken care of in silence",
+      "I did the dishes again, you know",
+      "the quiet evening set up without a word"
+     ],
+     "paires": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     "feedback": "3 forms that lighten, 1 that bills. The difference isn't in the gesture, it's in the spotlight."
+    },
+    {
+     "id": "CFS.5.S3.E5",
+     "type": "auto_positionnement",
+     "question": "Red thread, snapshot 2. The support you prefer to receive when things get rocky is:",
+     "options": [
+      "solutions, fast and well",
+      "a shoulder first, the rest later",
+      "a presence without words",
+      "the invisible kind: lighten things around me without ceremony"
+     ],
+     "feedbacksParOption": [
+      "solutions: valuable to know, and even more valuable to say out loud, session 5 will invite you to.",
+      "a shoulder first: comfort before plans, note it down, it's your user manual.",
+      "a presence without words: the most discreet track, and the hardest to guess: say it out loud, one day.",
+      "the invisible kind: so you know exactly why it's so sweet to give."
+     ],
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "CFS.5.F3",
+    "texte": "the best help sometimes goes unnoticed: doing without announcing, lightening the load, helping in passing. Help that's too visible can whisper you wouldn't make it without me, and over-signaled help becomes a bill."
+   },
+   "action": {
+    "declencheur": "when I spot stress in «p» this week, with no explicit request for help.",
+    "action": "I do 1 invisible gesture, a task taken over in silence or a lighter load, without mentioning it.",
+    "variante": "if «p» notices and asks, say it simply, without ceremony or a bill.",
+    "varianteBis": "note the gesture you made, and how it felt not to mention it.",
+    "varianteBisLabel": "Solo variation"
+   },
+   "aDemain": "tomorrow, the finest line of support: helping without taking the wheel."
+  },
+  {
+   "numero": 4,
+   "titre": "supporting without taking the wheel",
+   "rappels": [
+    {
+     "id": "CFS.5.S4.R1",
+     "type": "qcm",
+     "question": "Help that's too visible can cost because it:",
+     "options": [
+      "costs money",
+      "points things out, creates debt, and adds pressure",
+      "takes too much time"
+     ],
+     "bonneReponse": 1,
+     "feedback": "hence the elegance of the invisible: lightening without a spotlight. Today, the other fine line: the driver's seat.",
+     "contexte": "Yesterday."
+    },
+    {
+     "id": "CFS.5.S4.R2",
+     "type": "vrai_faux",
+     "affirmation": "Invisible support means hiding important things from «p».",
+     "bonneReponse": false,
+     "feedback": "false. You conceal nothing, you remove the ceremony. If the question comes, you answer simply, without a bill."
+    }
+   ],
+   "fiche": {
+    "titre": "making capable, not doing it for them",
+    "resume": "To support is to **make capable**. Taking the wheel is **doing it for them**: correcting how «p» does things, deciding the plan without a mandate, tracking progress like a project manager. Fair support does the opposite: it **offers** instead of imposing, and helps with the piece you were handed, in «p»'s way. You also keep the right to name your **limits**: I can't tonight, I can tomorrow.",
+    "contenu": "Unrequested support deserves a word of its own: stepping into a problem nobody handed you often costs more than it brings, even when brilliantly carried out. The rule is the exact cousin of the refusable request from level 4, in the other direction: you offer, you don't impose, and a no is respected without being made to pay. An important safety note: leaving the wheel never means watching someone put themselves in danger. A real danger, you talk about it and you act. A difference in method, you let it live. And a serious word to finish: if the wheel is taken on everything, your outings, your money, your choices, your relationships, that's no longer clumsy support, it's control. Violence is not a conflict. In France, call 3919 (free, anonymous) or 17 in immediate danger. Elsewhere, contact your local domestic violence helpline. Support always leaves the other person freer, never less."
+   },
+   "exercices": [
+    {
+     "id": "CFS.5.S4.E1",
+     "type": "remise_en_ordre",
+     "consigne": "Put in order the support that leaves the wheel.",
+     "items": [
+      "help with the piece you were handed, not with everything",
+      "offer without imposing: do you want a hand? with what?",
+      "give the wheel back: the result belongs to the driver",
+      "respect the other person's way, even when it differs from yours"
+     ],
+     "ordreCorrect": [
+      1,
+      0,
+      3,
+      2
+     ],
+     "feedback": "offer, frame, respect, give back. At every step, the other person stays in charge, and that's exactly what makes your help support instead of replace."
+    },
+    {
+     "id": "CFS.5.S4.E2",
+     "type": "vrai_faux",
+     "affirmation": "Correcting how «p» does things while you help is a welcome bonus of efficiency.",
+     "bonneReponse": false,
+     "feedback": "false. It's signal number 1 of a taken wheel. Efficiency gains 10 minutes, but the message costs far more: your way is worthless."
+    },
+    {
+     "id": "CFS.5.S4.E3",
+     "type": "qcm",
+     "question": "«p» is organizing a surprise party for a friend: a list on paper, invitations sent out one by one. You would have made a spreadsheet and sent everything at once. The fair help is:",
+     "options": [
+      "take over the list, make the spreadsheet, send the invitations yourself",
+      "offer: do you want me to take a piece? which one?, then do that piece in the style of the organization already underway",
+      "supervise from afar: who did you follow up with just now? how many replies are left?"
+     ],
+     "bonneReponse": 1,
+     "feedback": "the party isn't yours, and neither is the method. Your spreadsheet is surely very good: it will wait for a party you organize. Here, the gift is the piece taken on in their way."
+    },
+    {
+     "id": "CFS.5.S4.E4",
+     "type": "qcm",
+     "question": "Unrequested support, when it's truly support:",
+     "options": [
+      "imposes itself, since it's for the other person's good",
+      "is offered, and respects a no without making the other pay",
+      "is carried out in secret, no matter what"
+     ],
+     "bonneReponse": 1,
+     "feedback": "the exact cousin of the refusable request, in the other direction. A no respected today makes a yes possible tomorrow."
+    },
+    {
+     "id": "CFS.5.S4.E5",
+     "type": "tri",
+     "consigne": "Sort each phrase: support, or wheel taken?",
+     "categories": [
+      "Support",
+      "Wheel taken"
+     ],
+     "items": [
+      {
+       "texte": "do you want a hand with a piece?",
+       "categorie": 0
+      },
+      {
+       "texte": "give it here, I'll do it, it'll go faster",
+       "categorie": 1
+      },
+      {
+       "texte": "I'll let you choose, I'm here if you need me",
+       "categorie": 0
+      },
+      {
+       "texte": "that's not how you do it",
+       "categorie": 1
+      },
+      {
+       "texte": "tell me where I can help, you stay in charge",
+       "categorie": 0
+      },
+      {
+       "texte": "where are you on that? what have you done since yesterday?",
+       "categorie": 1
+      }
+     ],
+     "feedback": "the difference comes down to 1 question: after your help, does the other person feel more capable, or more watched? Support gives strength back, the wheel takes it."
+    }
+   ],
+   "memo": {
+    "id": "CFS.5.F4",
+    "texte": "to support is to make capable. Taking the wheel is doing it for them. Offer without imposing, respect the other person's way, and keep the right to say I can't do that, but I can do this."
+   },
+   "action": {
+    "declencheur": "when the urge to take the wheel itches today, correcting, deciding, supervising.",
+    "action": "I offer a piece instead of taking the whole thing: do you want a hand? with what?",
+    "variante": "a variation already met in level 3: if you can't help right then, offer a warm no with your real limits, I can't tonight, I can tomorrow for 30 minutes.",
+    "varianteBis": "note the moment you left the wheel today, and what it asked of you or gave you.",
+    "varianteBisLabel": "Solo variation"
+   },
+   "aDemain": "tomorrow, the final judge of support, and the end of the foundations stage."
+  },
+  {
+   "numero": 5,
+   "titre": "support, seen from the other shore",
+   "rappels": [
+    {
+     "id": "CFS.5.S5.R1",
+     "type": "qcm",
+     "question": "The difference between supporting and taking the wheel is:",
+     "options": [
+      "the amount of help provided",
+      "making capable rather than doing it for them",
+      "how long it takes"
+     ],
+     "bonneReponse": 1,
+     "feedback": "after your help, does the other person feel more capable, or more watched? The whole line lies there.",
+     "contexte": "Yesterday."
+    },
+    {
+     "id": "CFS.5.S5.R2",
+     "type": "vrai_faux",
+     "affirmation": "The phrase your reaction makes sense, given the day you had is a phrase of validation.",
+     "bonneReponse": true,
+     "feedback": "true. And it's often this, not the solution, that brings the pressure down. The most underrated move of support.",
+     "contexte": "Back to session 2."
+    }
+   ],
+   "fiche": {
+    "titre": "understood, validated, supported",
+    "resume": "What makes support actually support isn't the effort put in, it's what the other person **feels**. 3 signatures: feeling **understood**, feeling **validated**, feeling **supported**. None requires a lot of help: you can help a lot and support little. The last piece of the kit is about you: **receiving** means telling your own routing, tonight I mostly need a shoulder, a gift to «p»'s support.",
+    "contenu": "Why does what's felt come before effort? Because support is an experience, not accounting. Nobody feels supported by a statement of hours of help, and the register stays closed to the end of this stage: counted support stops being support. Good news along the way: your project of the week trains both roles at once, the better you route, the better you'll be able to name your own platform. And take 1 minute to measure the road: the foundations stage ends here. The grid of the 7 bricks taught you what to look at, the pivotal moments where it plays out, the kept word how it's proven, vulnerability how it's built, and support how it's given and received. Levels 6 to 10 await you on mastery ground: jealousy, fair transparency, repair, rebuilding, and the team you're about to seal. You arrive with a real toolbox.\n\nThe promise of level 6: In level 6, you enter mastery through the most delicate door: understanding what jealousy is trying to tell you, and calming insecurity at its source, without ever feeding it with checking."
+   },
+   "exercices": [
+    {
+     "id": "CFS.5.S5.E1",
+     "type": "association",
+     "consigne": "Match each signature of successful support to its inner phrase.",
+     "gauche": [
+      "understood",
+      "validated",
+      "supported",
+      "the volume of help"
+     ],
+     "droite": [
+      "my reaction makes sense to you",
+      "it's not the volume that decides the score",
+      "you got what's happening to me",
+      "you're on my side, I can feel it"
+     ],
+     "paires": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "feedback": "3 signatures, all free, none proportional to effort. The judge sits on the other side, and doesn't count the hours."
+    },
+    {
+     "id": "CFS.5.S5.E2",
+     "type": "qcm",
+     "question": "Your week is overflowing everywhere. You say so, and «p» immediately pulls out 3 organizing solutions. You, tonight, wanted a shoulder. The move of the level is:",
+     "options": [
+      "listen to the solutions through gritted teeth, it's kind after all",
+      "thanks... honestly, tonight I mostly need a shoulder. Solutions tomorrow?",
+      "give up: there's no point explaining"
+     ],
+     "bonneReponse": 1,
+     "feedback": "you just offered the user manual, and saved «p»'s support along the way: the energy was there, only the platform was wrong. Saying your need is rung 4 of the ladder, in action."
+    },
+    {
+     "id": "CFS.5.S5.E3",
+     "type": "qcm_multi",
+     "question": "Check what makes up the complete kit of support.",
+     "options": [
+      "the routing question",
+      "the 3 moves in order, at the dose asked for",
+      "the invisible kind when unrequested help would risk weighing",
+      "the wheel left alone and limits stated",
+      "the weekly count of help provided"
+     ],
+     "bonnesReponses": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "feedback": "4 pieces, and one absent for good: the count. Support counted out loud becomes a debt, and the register stays closed."
+    },
+    {
+     "id": "CFS.5.S5.E4",
+     "type": "qcm",
+     "question": "The final judge of support is:",
+     "options": [
+      "the effort you put in",
+      "what the other person feels: understood, validated, supported",
+      "the number of problems solved"
+     ],
+     "bonneReponse": 1,
+     "feedback": "you can help a lot and support little, help little and support enormously. The score is played on the other shore, and that's just fine."
+    },
+    {
+     "id": "CFS.5.S5.E5",
+     "type": "auto_positionnement",
+     "kicker": "Red thread verdict",
+     "question": "Red thread verdict. Your support project for the week, the one that would change the most, is:",
+     "options": [
+      "ask the routing question before any move",
+      "validate before helping, even in disagreement",
+      "try 1 invisible support, with no spotlight",
+      "leave the wheel, or state 1 limit with a warm no"
+     ],
+     "feedbacksParOption": [
+      "the routing question: 5 seconds that change the destination of everything else, a formidable choice.",
+      "validate before helping: the most underrated move in a couple becomes your weapon of the week.",
+      "invisible support: the most elegant of projects, nobody will know, everybody will breathe.",
+      "the wheel or the limit: making capable, or protecting your reserve: both make support grow."
+     ],
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "CFS.5.F5",
+    "texte": "the judge of support isn't your effort, it's what the other person feels: understood, validated, supported. And telling your own routing is a gift: you hand over the user manual of your support."
+   },
+   "action": {
+    "declencheur": "when my support project meets an opportunity this week.",
+    "action": "I apply it 1 time, and I note in 1 sentence what it produced, in the other person or in me.",
+    "variante": "on Sunday, swap your sentences if you feel like it, with no score and no count.",
+    "varianteBis": "keep your sentence carefully, it opens level 6.",
+    "varianteBisLabel": "Solo variation",
+    "saisie": {
+     "id": "CFS.5.S5.PRED",
+     "etiquette": "Your bet for level 6",
+     "placeholder": "What my support project produced when applied 1 time (in the other person or in me), noted in 1 sentence: applied and noted, applied and noticed afterward, or no chance this week"
+    }
+   }
+  }
+ ],
+ "quiz": {
+  "seuil": 7,
+  "questions": [
+   {
+    "id": "CFS.5.Q1",
+    "type": "qcm",
+    "question": "The routing question offers:",
+    "options": [
+     "3 tracks: comfort, solutions, presence",
+     "2 options: help or leave",
+     "1 single universal right answer"
+    ],
+    "bonneReponse": 0
+   },
+   {
+    "id": "CFS.5.Q2",
+    "type": "vrai_faux",
+    "affirmation": "Guessing the other person's need without asking is the real proof of love.",
+    "bonneReponse": false
+   },
+   {
+    "id": "CFS.5.Q3",
+    "type": "qcm",
+    "question": "The default order of the 3 moves of support is:",
+    "options": [
+     "help, validate, listen",
+     "listen, validate, help",
+     "validate, listen, help"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "CFS.5.Q4",
+    "type": "vrai_faux",
+    "affirmation": "Validating someone's reaction means agreeing with their whole analysis.",
+    "bonneReponse": false
+   },
+   {
+    "id": "CFS.5.Q5",
+    "type": "qcm",
+    "question": "«p» comes home by bike in the storm, clothes soaked, grumbling about the chain that came off along the way. The right first move is:",
+    "options": [
+      "I told you to take the bus",
+      "what a hassle... come here, tell me. Towel first, solutions after if you want them",
+      "you need to oil your chain more often, maintenance is what counts"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "CFS.5.Q6",
+    "type": "qcm",
+    "question": "Invisible support is often the most effective because it:",
+    "options": [
+     "costs less energy",
+     "creates no debt, doesn't point out inability, and adds no pressure",
+     "avoids any conversation"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "CFS.5.Q7",
+    "type": "qcm",
+    "question": "The signals of a taken wheel are:",
+    "options": [
+     "offering a piece and respecting the other person's way",
+     "correcting the way, deciding the plan, supervising progress",
+     "listening without saying anything"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "CFS.5.Q8",
+    "type": "qcm",
+    "question": "The final judge of support is:",
+    "options": [
+     "the amount of help provided",
+     "what the other person feels: understood, validated, supported",
+     "the speed of the solution"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "CFS.5.Q9",
+    "type": "vrai_faux",
+    "affirmation": "A real request for help accepts a no without making the other person pay.",
+    "bonneReponse": true
+   },
+   {
+    "id": "CFS.5.Q10",
+    "type": "qcm",
+    "question": "When a pivotal moment is missed, what decides the trace it leaves is:",
+    "options": [
+     "how serious the missed subject was",
+     "the follow-up afterward, light and precise",
+     "chance"
+    ],
+    "bonneReponse": 1
+   }
+  ],
+  "messageValidation": "congratulations, level 5 passed, and with it the whole foundations stage of the dimension: the grid to see, the moments to place, the word to prove, the door to build, support to give and receive. You've arrived at the top of the foundations with a real toolbox, and your support project is underway. In level 6, you enter mastery through the most delicate door: understanding what jealousy is trying to tell you, and calming insecurity at its source, without ever feeding it with checking.",
+  "messageEchec": "not 7 out of 10 yet, and nothing alarming: this level asks you to unlearn old generous reflexes, and that sometimes takes 2 passes. Reread the lesson card from session 1 for the routing question and the one from session 3 for invisible support, then come back when you feel ready. The chances to support will never run out: it's your permanent training ground."
+ },
+ "sources": [
+  "Harry Reis et Margaret Clark : la reactivite percue du partenaire, se sentir compris, valide et epaule comme coeur actif du soutien qui fait du bien.",
+  "Niall Bolger, Adam Zuckerman et Ronald Kessler, Invisible support and adjustment to stress (2000) : l'observation de couples en periode d'examen decisif, ou le soutien le plus efficace est celui que la personne aidee ne remarque pas.",
+  "Niall Bolger et David Amarel, Effects of social support visibility on adjustment to stress (2007) : la demonstration experimentale du cout de l'aide trop visible et du benefice de l'aide discrete.",
+  "Edward Deci et Richard Ryan, la theorie de l'autodetermination : le soutien qui preserve l'autonomie nourrit, celui qui la remplace affaiblit."
+ ],
+ "special": null
+}

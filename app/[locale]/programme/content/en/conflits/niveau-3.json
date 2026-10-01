@@ -1,0 +1,878 @@
+{
+ "id": "GDC.3",
+ "dimension": "gestion_conflits",
+ "niveau": 3,
+ "titre": "the pause that saves",
+ "phase": "comprendre",
+ "sessions": [
+  {
+   "numero": 1,
+   "titre": "stopping isn't running away",
+   "rappels": [
+    {
+     "id": "GDC.3.S1.R1",
+     "type": "qcm",
+     "question": "Under the sentence that lights the fire, the layer that explains why the same argument keeps coming back:",
+     "options": [
+      "the spark",
+      "the terrain",
+      "the cause, the need that was touched",
+      "the costume"
+     ],
+     "bonneReponse": 2,
+     "feedback": "the terrain sets how flammable the day is. The cause is what brings the argument back until the need is heard.",
+     "contexte": "Back to level 2."
+    },
+    {
+     "id": "GDC.3.S1.R2",
+     "type": "vrai_faux",
+     "affirmation": "If 1 really important point is still left to say, it's worth finishing the discussion despite the flooding.",
+     "bonneReponse": false,
+     "feedback": "false. Past the circuit breaker, going on makes things worse, without exception. The subject will wait, and this level teaches you exactly how to make it wait.",
+     "contexte": "Still from level 2."
+    },
+    {
+     "id": "GDC.3.S1.R3",
+     "type": "qcm",
+     "question": "Which of these signs is not a sign of the tipping point?",
+     "options": [
+      "no new information left in the replies",
+      "the \"I\" taking over and the subject moving forward",
+      "the past walking into the room",
+      "the channel suddenly changing"
+     ],
+     "bonneReponse": 1,
+     "feedback": "it's the opposite of a sign: as long as \"I\" is talking and the subject is moving forward, the discussion holds. The tipping point announces itself when \"you\" takes over.",
+     "contexte": "Last recap."
+    },
+    {
+     "id": "GDC.3.S1.P1",
+     "type": "auto_positionnement",
+     "kicker": "Checking your prediction",
+     "rappelStockage": {
+      "exerciceId": "GDC.2.S5.PRED",
+      "etiquette": "Your bet from level 2",
+      "repli": "Think back to the bet you made at the end of level 2: spotting the tipping point during a friction, afterward, or not this time."
+     },
+     "question": "In level 2, you bet on your ability to spot the tipping point live, at the next friction. Verdict?",
+     "options": [
+      "I saw it while it was happening, as the subject disappeared",
+      "I recognized it afterward, replaying the movie",
+      "I didn't see it, or no real friction came up"
+     ],
+     "feedbacksParOption": [
+      "you've got the exit, and this level teaches you how to take it.",
+      "the normal path: this week speeds up the move to live.",
+      "the pause also works on a simpler signal, the rise itself: so you're starting with the same equipment as everyone else."
+     ],
+     "stocke": true
+    }
+   ],
+   "fiche": {
+    "titre": "stopping isn't running away",
+    "resume": "How does your reference argument usually end? Rarely on its own: someone leaves, shuts down, or you both run out of steam. These exits hurt, and the other person feels **abandoned**. A **pause** is different: an announced stop with a **return time**. Leaving to come back isn't running away, it's a commitment. The protocol has 3 **moves**: ask, get through it, come back.",
+    "contenu": "Why does the other person take unannounced exits so hard? Because in the middle of an argument, everyone is on alert. Watching the other person disappear without a word adds the worst piece of information: I don't matter enough to be spoken to. The classic result: the person who stays follows the one who leaves, and what was meant to calm things down has poured on gasoline. It's not a whim of «p»'s, or yours when the roles reverse: it's the alarm mechanism from level 1.\n\nThe return ticket defuses exactly that. \"we'll pick it back up at 9 p.m.\" turns the departure into reassuring information: the discussion matters, and it will happen. Note the direction of the move: a pause is prescribed to yourself, never to the other person. The end of the level comes back to this misuse.\n\nOne last point about the frame: the pause is a tool for arguments, not a safety tool. If what you feel facing the other person is fear, this is no longer an argument. The answer isn't a pause, it's the resources recalled at the start."
+   },
+   "exercices": [
+    {
+     "id": "GDC.3.S1.E1",
+     "type": "association",
+     "consigne": "Match each way of leaving an argument with what it really is.",
+     "gauche": [
+      "\"I can't do this anymore, I'm overloaded, we'll pick it up at 8:30\" and then you leave",
+      "you leave the room without a word, door shut a little too hard",
+      "you stay but only answer in one-word replies",
+      "\"fine, whatever you want\", and the subject never comes back"
+     ],
+     "droite": [
+      "running away: a departure with no return",
+      "the pause: a departure with a return ticket",
+      "abandoning in place: the body stays, the discussion is gone",
+      "the burial: the discussion is closed without ever having happened"
+     ],
+     "paires": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "feedback": "only 1 of these 4 exits protects you, «p» and the discussion: the one that announces its return."
+    },
+    {
+     "id": "GDC.3.S1.E2",
+     "type": "vrai_faux",
+     "affirmation": "If your intention is good and your need to breathe is real, an exit with no return time is still a pause.",
+     "bonneReponse": false,
+     "feedback": "false. Intention doesn't travel: with no return ticket, a departure reads as abandonment. It's announcing the return that makes the pause, not what you feel as you leave."
+    },
+    {
+     "id": "GDC.3.S1.E3",
+     "type": "qcm",
+     "question": "You say it, it escalates fast, the past is coming in from both sides. You can feel words that are too big on their way. Which exit is a real pause?",
+     "options": [
+      "you grab your jacket and go for a walk, you'll explain later",
+      "\"I'd rather stop there\", and you change the subject for good",
+      "\"I'm overloaded right now and I care about this conversation, we'll pick it back up at 7\"",
+      "you stay but stop answering, the silence will calm things down eventually"
+     ],
+     "bonneReponse": 2,
+     "feedback": "the other 3 interrupt with no return: silent walk, burial, wall. Only c sets out all 3 pieces of information: your state, the value of the discussion, the return time.",
+     "contexte": "The anniversary of the day you met was 2 days ago, and «p» didn't think of it."
+    },
+    {
+     "id": "GDC.3.S1.E4",
+     "type": "qcm",
+     "question": "Why do we say it's the return that makes the departure legitimate?",
+     "options": [
+      "because coming back proves you were right to leave",
+      "because the announced return turns the stop into a commitment to the discussion, instead of an abandonment",
+      "because leaving is always illegitimate",
+      "because the departure doesn't matter at all"
+     ],
+     "bonneReponse": 1,
+     "feedback": "with no return, stopping says \"this discussion doesn't deserve my presence\". With an announced return, it says \"this discussion deserves a body able to have it\". Same move, opposite message."
+    },
+    {
+     "id": "GDC.3.S1.E5",
+     "type": "auto_positionnement",
+     "question": "Level thread, about what really happens. First, when your reference argument stops before its natural end, it's most often: someone leaves without a word, someone goes silent in place, the subject gets buried, or a real pause with a return already in place? Then, the key question: facing the idea of asking for a pause, what's your main reservation?",
+     "options": [
+      "That «p» takes it as a rejection or an abandonment",
+      "Not managing to really come back",
+      "Looking like I'm running away or losing the discussion",
+      "No reservation, more like relief"
+     ],
+     "feedbackCommun": "there's no right answer: your answer is saved, and the protocol in session 5 will answer exactly that reservation.",
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "GDC.3.F1",
+    "texte": "an exit with no announced return is running away, the same exit with a return time is a pause: the ticket makes the difference, not the intention. A pause is prescribed to yourself, never to the other person, and it plays out in 3 moves: ask, get through it, come back."
+   },
+   "action": {
+    "declencheur": "tonight, in a calm moment, 5 minutes for you.",
+    "action": "take the last occurrence of your reference argument, already broken into 4 acts, and look only at the ending: how did it stop? Sort the exit: running away, abandoning in place, burial, or real pause.",
+    "variante": "ask each other the question together, in a matter-of-fact tone: \"how do our arguments usually end?\", and compare your 2 answers without judging anyone.",
+    "varianteBis": "write the sentence you would have liked to hear at the moment it stopped. Keep it: it probably looks like the one you'll learn tomorrow.",
+    "varianteBisLabel": "Solo variation"
+   },
+   "aDemain": "tomorrow, the 1st move: asking for the pause, at the right moment, without breaking the connection."
+  },
+  {
+   "numero": 2,
+   "titre": "asking for the pause without breaking the connection",
+   "rappels": [
+    {
+     "id": "GDC.3.S2.R1",
+     "type": "vrai_faux",
+     "affirmation": "What separates a pause from running away is how sincere the need to breathe is.",
+     "bonneReponse": false,
+     "feedback": "false. It's the announced return. The need can be sincere: with no ticket, the other person receives an abandonment.",
+     "contexte": "Yesterday."
+    },
+    {
+     "id": "GDC.3.S2.R2",
+     "type": "qcm",
+     "question": "The complete protocol of the pause fits in 3 moves. Which ones, in order?",
+     "options": [
+      "leave, breathe, apologize",
+      "ask, get through it, come back",
+      "warn, sleep, forget",
+      "go quiet, wait, hope"
+     ],
+     "bonneReponse": 1,
+     "feedback": "ask (today's sentence), get through it (tomorrow), come back (the day after)."
+    }
+   ],
+   "fiche": {
+    "titre": "asking for the pause without breaking the connection",
+    "resume": "The first move has 2 parts: when, and how. The right moment isn't when you crack, it's **right at the tipping point**, while some calm is left. The how has 3 **pieces**: your state, the value of the bond, and the **return ticket**, the one the other person remembers when the door closes. Prepare your sentence while you're calm: it comes out better under pressure.",
+    "contenu": "Why does the wording weigh so much? Because a request for a pause lands in an ear that's on alert. The Communication and listening dimension teaches this with the soft startup: the same information gets through or breaks things depending on whether it describes your state or targets the other person. \"I'm overloaded, we'll pick it up at 9\" describes. \"with you it's impossible, I'm done\" targets. Both open a pause, but only one leaves the discussion able to resume.\n\n3 practical notes. The short version: a 3- or 4-word formula in reserve, \"pause, back at 9\", for the days when the long one won't come out. The agreed signal: when you're calm, the two of you can choose a word or a gesture that means \"I'm asking for the pause\" and bypasses the wording in the middle of an escalation. It's an option, not a condition. The refusal: if «p» answers \"no, we finish now\", hold your pause without raising your voice, repeating pieces 2 and 3: I care about this discussion, and I'm back at 9. You can't force the other person to take a pause, but you can always announce yours and keep it.\n\nA word about the first time: the very first request almost always surprises, because it changes a habit. A cold reception doesn't prove the tool fails, only that it's new. It's the return, tomorrow, that will make the case."
+   },
+   "exercices": [
+    {
+     "id": "GDC.3.S2.E1",
+     "type": "remise_en_ordre",
+     "consigne": "Put the 3 pieces of the request sentence in the order that flows most naturally.",
+     "items": [
+      "the value of the bond: I care about this discussion",
+      "the state, in \"I\": right now, I'm overloaded",
+      "the return ticket: we'll pick it up at 9"
+     ],
+     "ordreCorrect": [
+      1,
+      0,
+      2
+     ],
+     "feedback": "the state explains, the bond reassures, the ticket commits. The order can get shuffled without drama: what isn't negotiable is that the 3rd piece is there."
+    },
+    {
+     "id": "GDC.3.S2.E2",
+     "type": "qcm",
+     "question": "The soft startup teaches that a delicate subject gets through if it describes your experience instead of targeting the other person. Applied to the request for a pause, which version is the faithful translation?",
+     "options": [
+      "\"you drive me crazy, I'm leaving\"",
+      "\"we're stopping, you're impossible tonight\"",
+      "\"right now I'm overloaded and I care about this discussion, we'll pick it up at 9\"",
+      "\"take a pause, it'll do you good\""
+     ],
+     "bonneReponse": 2,
+     "feedback": "versions a and b target the other person, d prescribes the pause to them. Only c describes, protects the bond and sets the ticket.",
+     "contexte": "A bridge to Communication and listening."
+    },
+    {
+     "id": "GDC.3.S2.E3",
+     "type": "qcm",
+     "question": "You spot the tipping point: dinner has disappeared, you're talking about who does everything around here. You want to ask for the pause. Which wording is most likely to leave the discussion able to resume?",
+     "options": [
+      "\"stop, I can't listen to you anymore, we'll see later\"",
+      "\"I'm overloaded right now, and this conversation matters to me: we'll pick it up at 8:45, after dinner\"",
+      "\"you're doing it again like always, I'd rather stay quiet\"",
+      "you put down the spoon and walk out without a word, the message is clear"
+     ],
+     "bonneReponse": 1,
+     "feedback": "it has the 3 pieces, with a precise, close ticket. Option a leaves with no time, c accuses and buries, d is the classic running away that the level replaces.",
+     "contexte": "Kitchen, evening grocery run. The week's menu turns into a debate, then into a trial."
+    },
+    {
+     "id": "GDC.3.S2.E4",
+     "type": "tri",
+     "consigne": "Sort these 6 requests by whether they protect the bond or cut it.",
+     "categories": [
+      "It protects the bond",
+      "It cuts it"
+     ],
+     "items": [
+      {
+       "texte": "\"I can feel myself rising, pause on my side, back at 9:30\"",
+       "categorie": 0
+      },
+      {
+       "texte": "\"it's always the same with you, I'm done wasting my time\"",
+       "categorie": 1
+      },
+      {
+       "texte": "\"pause. I care about us, we'll pick it up after the movie\"",
+       "categorie": 0
+      },
+      {
+       "texte": "\"talk to the wall if you like, I'm out\"",
+       "categorie": 1
+      },
+      {
+       "texte": "\"I need to come down, and I want us to finish this discussion tonight\"",
+       "categorie": 0
+      },
+      {
+       "texte": "\"anyway, there's no point talking\"",
+       "categorie": 1
+      }
+     ],
+     "feedback": "the 3 good ones talk about you and what comes next. The other 3, about the other person and the end."
+    },
+    {
+     "id": "GDC.3.S2.E5",
+     "type": "vrai_faux",
+     "affirmation": "Agreeing on a pause signal (a word, a gesture) when you're calm makes the request easier to get out in the middle of an escalation.",
+     "bonneReponse": true,
+     "feedback": "true. A signal already chosen jumps over the moment when words are missing: it carries the 3 pieces at once, set down when you were calm. It's an option that helps, not a condition: your sentence is enough."
+    }
+   ],
+   "memo": {
+    "id": "GDC.3.F2",
+    "texte": "ask right at the tipping point, not at the flooding: too late to ask well is never too late to take. The sentence has 3 pieces, the state in \"I\", the value of the bond, the return ticket, and the 3rd is the one that stays when the door closes. A short version in reserve, an agreed signal if you want: the request is prepared when you're calm."
+   },
+   "action": {
+    "declencheur": "tonight, when you're calm, in front of your mirror or in the car.",
+    "action": "write your request sentence in 3 pieces in your own words, then say it out loud 2 times: what your mouth has said calmly will come out under pressure.",
+    "variante": "suggest to «p», outside of any argument, choosing your pause signal together: a word of your own, or a gesture. Choosing it when you're calm does half the work.",
+    "varianteBis": "also prepare your short version, 3 or 4 words, and save it in your phone where you'll find it.",
+    "varianteBisLabel": "Solo variation"
+   },
+   "aDemain": "tomorrow, the 2nd move: getting through the pause without turning it into an argument with yourself."
+  },
+  {
+   "numero": 3,
+   "titre": "getting through the pause without ruminating",
+   "rappels": [
+    {
+     "id": "GDC.3.S3.R1",
+     "type": "qcm",
+     "question": "Of the 3 pieces of the request sentence, which is the most important, the one the other person will still hear when the door closes?",
+     "options": [
+      "the state in \"I\"",
+      "the value of the bond",
+      "the return ticket"
+     ],
+     "bonneReponse": 2,
+     "feedback": "the state explains, the bond reassures, but it's the return time that turns the departure into a commitment. Without it, the other 2 pieces ring hollow.",
+     "contexte": "Yesterday."
+    },
+    {
+     "id": "GDC.3.S3.R2",
+     "type": "vrai_faux",
+     "affirmation": "The best moment to ask for the pause is when you feel you really can't take any more.",
+     "bonneReponse": false,
+     "feedback": "false. It's right at the tipping point, when there's still enough calm to ask well. At the flooding, it's too late to ask well, never too late to take it."
+    }
+   ],
+   "fiche": {
+    "titre": "getting through the pause without ruminating",
+    "resume": "You've left the room, now what? The trap that drains a pause is **rumination**: replaying the trial, rehearsing your comeback, giving yourself the good role. Your body stays on alert, so you come back more wound up than you left. A real pause does the opposite: it puts your **attention elsewhere**, a walk, a task for your hands, music. The level 1 scan tells you when to go back.",
+    "contenu": "Rumination disguises itself well, so here are its 3 favorite costumes. The trial: you replay the scene and pile up evidence against «p». The closing argument: you sharpen your lines for the return, you win the match in your head. The injustice: you keep going over \"after everything I do\", and the anger recharges with every lap. What the 3 have in common: the argument stays alive, the body stays on alert. The test is simple: if your thinking has an opponent, it isn't a pause, it's training.\n\nAs for duration, you met it in Communication and listening: the body needs at least 20 minutes to really come down, and changing rooms isn't enough if your head is still in the ring. Keep the logic in mind: it's the scan that decides, not the clock alone. And if the 4 points are still tough at the agreed time, you come back anyway: tomorrow will show that coming back can mean rescheduling.\n\nOne last trick: give your head a task instead of forbidding it the argument. \"don't think about the conflict\" always fails. \"count your steps\", \"name 5 sounds\", \"sort things by size\" often work, because an occupied mind has no room left for the trial. That's also why rereading the message thread that lit the fire is the worst pause activity there is."
+   },
+   "exercices": [
+    {
+     "id": "GDC.3.S3.E1",
+     "type": "qcm_multi",
+     "question": "Of these 6 ways to spend a pause, which really help you come down? Several answers expected.",
+     "options": [
+      "walking at a good pace while counting your steps",
+      "rereading the message thread that started the argument",
+      "a playlist that fills all the space, at a comfortable volume",
+      "mentally rehearsing your 3 best arguments for the return",
+      "tidying, sorting, cooking, any task for your hands",
+      "replaying the scene to check that you were right"
+     ],
+     "bonnesReponses": [
+      0,
+      2,
+      4
+     ],
+     "feedback": "the other 3 carry an opponent: b relights the spark, d prepares the closing argument, f runs the trial. The criterion: attention absorbed somewhere else."
+    },
+    {
+     "id": "GDC.3.S3.E2",
+     "type": "tri",
+     "consigne": "Sort these 6 pause thoughts: regulation, or rumination?",
+     "categories": [
+      "Regulation",
+      "Rumination"
+     ],
+     "items": [
+      {
+       "texte": "\"what do I feel right now, throat, chest, jaw, stomach?\"",
+       "categorie": 0
+      },
+      {
+       "texte": "\"and when I go back, I'm going to throw last month at them\"",
+       "categorie": 1
+      },
+      {
+       "texte": "\"breathe in for 4, out for 6, 10 more times\"",
+       "categorie": 0
+      },
+      {
+       "texte": "\"after everything I do, this is really something\"",
+       "categorie": 1
+      },
+      {
+       "texte": "\"I name 5 sounds: the street, the fridge, a bird, my steps, the wind\"",
+       "categorie": 0
+      },
+      {
+       "texte": "\"objectively, who started it? Let's go back to the beginning\"",
+       "categorie": 1
+      }
+     ],
+     "feedback": "regulation looks at the present and the body. Rumination looks at the argument and wants a verdict."
+    },
+    {
+     "id": "GDC.3.S3.E3",
+     "type": "qcm",
+     "question": "You asked for your pause: back in 30 minutes, and you go for a walk. 4 thoughts show up. Which one signals that your pause has just turned into an argument with yourself?",
+     "options": [
+      "\"my shoulders are still tight, I'll keep walking\"",
+      "\"when I get back, I'll start by saying I'm here\"",
+      "\"next time I'll say: and on top of that you never apologize, that'll hit home\"",
+      "\"look, 3 birds on that wire, I'll take a breath\""
+     ],
+     "bonneReponse": 2,
+     "feedback": "preparing the line that will hit home is the closing argument: the argument goes on. Thought b, on the other hand, prepares the return without ammunition.",
+     "contexte": "Saturday drive. A detour «p» improvised made you very late, tempers rose, and on arrival you asked for your pause."
+    },
+    {
+     "id": "GDC.3.S3.E4",
+     "type": "qcm",
+     "question": "What is the body scan inherited from level 1 for during the pause?",
+     "options": [
+      "to distract you like any other activity",
+      "to measure the come-down: if throat, chest, jaw and stomach have softened, the return is doable",
+      "to check that you were right to leave",
+      "to replace the return time"
+     ],
+     "bonneReponse": 1,
+     "feedback": "on the way out, the scan named the alarm. Here, it works as a gauge. It doesn't replace the time: it tells you what state you'll be in when you get there."
+    },
+    {
+     "id": "GDC.3.S3.E5",
+     "type": "auto_positionnement",
+     "question": "Level thread, midway data. Build your typical crossing: your most realistic regulation activity, the one you'll really do? (Also note separately your favorite rumination costume: the trial that piles up evidence, the closing argument that rehearses comebacks, the injustice that goes over \"after everything I do\", or the channel-surfing that acts as if nothing happened.)",
+     "options": [
+      "Walking or moving outside",
+      "A task for my hands, tidying, cooking, fixing something",
+      "Music or guided breathing, somewhere quiet",
+      "Something else of my own, already in mind"
+     ],
+     "feedbackCommun": "there's no right answer: your answers are saved, and they'll join your protocol card in session 5.",
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "GDC.3.F3",
+    "texte": "a pause spent preparing your answer is an argument with yourself: if your thinking has an opponent, it isn't a pause. The crossing occupies your attention, walking, hands, music, breathing, and is checked with the level 1 scan. The come-down gets measured, it doesn't get decreed."
+   },
+   "action": {
+    "declencheur": "the next rise in tension, even a slight one and even outside the couple, or failing that, tonight when you're calm.",
+    "action": "give yourself 10 minutes of practice crossing: your activity from part A, scan before, scan after. Compare the 4 points: you've just measured your first come-down.",
+    "variante": "swap the activities that help each of you come down best, and what doesn't work for each. Knowing what «p»'s crossing looks like will keep you from reading it as sulking.",
+    "varianteBis": "write down your rumination costume from part B, with its typical sentence: naming it is already seeing it coming.",
+    "varianteBisLabel": "Solo variation"
+   },
+   "aDemain": "tomorrow, the 3rd move, the one that counts double: coming back at the agreed time, through the right door."
+  },
+  {
+   "numero": 4,
+   "titre": "coming back, the move that counts double",
+   "rappels": [
+    {
+     "id": "GDC.3.S4.R1",
+     "type": "qcm",
+     "question": "During the pause, preparing the lines that will hit home on your return is:",
+     "options": [
+      "a good use of time",
+      "the closing argument: the argument going on alone, better armed",
+      "regulation, since you're out of the room",
+      "necessary so you don't forget anything"
+     ],
+     "bonneReponse": 1,
+     "feedback": "if your thinking has an opponent, it isn't a pause, it's training. You'd come back on time, but with extra ammunition.",
+     "contexte": "Yesterday."
+    },
+    {
+     "id": "GDC.3.S4.R2",
+     "type": "vrai_faux",
+     "affirmation": "Leaving the room is enough, the body comes down on its own as soon as the argument gets farther away.",
+     "bonneReponse": false,
+     "feedback": "false. Coming down takes time and attention occupied elsewhere, and it's measured by the scan. Changing rooms without changing your thoughts is just moving the argument."
+    }
+   ],
+   "fiche": {
+    "titre": "coming back, the move that counts double",
+    "resume": "Here's the move nobody practices, and it decides everything: the **return**. It matters more than the departure, because it builds the **credit** for every future pause. 3 rules hold it. Come back at the **agreed time**, or reschedule, but never disappear. Come in low: acknowledge, then restart the subject gently, never where the shouting stopped. If it heats up again, a 2nd pause is allowed, not a failure.",
+    "contenu": "Why does coming back in low change everything? Because the argument's memory didn't take a break: if your 1st sentence replays the last line from before the stop, both bodies find the ladder at the exact rung where they left it. Restarting from the subject in a soft version means resuming the discussion without resuming the escalation. The grammar is the one from the request: the state in \"I\", the bond, and the subject calmly set on the table.\n\n2 situations come with instructions. If «p» doesn't want to resume at the agreed time: you impose nothing, you reschedule, \"okay, not now, tomorrow at 7?\" A discussion postponed with a new time stays alive. Without a date, it joins the buried subjects. The rule for postponing: always a new time, never a \"later\" with no appointment, never beyond 24 hours, where postponing turns into avoidance. If you're the one who no longer feels like resuming, because the pause did its work and the subject suddenly looks tiny: come back anyway and say it in 1 sentence, \"I thought about it, we blew up over a detail, but I wanted to come back as promised\". The subject can close again, the ticket is always honored: it's the ticket you pay back, not the argument.\n\nA last word on consistency: the credit of the return is built through small deadlines kept, every \"we'll talk tonight\" followed through, every \"I'll call you back in 10 minutes\" honored. Coming back from a pause is just the under-pressure version of a reliability that gets trained when you're calm."
+   },
+   "exercices": [
+    {
+     "id": "GDC.3.S4.E1",
+     "type": "qcm",
+     "question": "The pause happened. You're back at 8:30, as announced. Which first sentence comes in through the right door?",
+     "options": [
+      "\"so, like I was saying, I'm always the one who handles everything in this house\"",
+      "\"I'm here, thank you for waiting. Shall we pick up this vet thing?\"",
+      "you come back and wait for «p» to speak first, it's the least they can do",
+      "\"fine, let's forget it\""
+     ],
+     "bonneReponse": 1,
+     "feedback": "b acknowledges, then puts the subject back at the bottom of the ladder. Option a comes in through the exit door, c turns the return into a test, d buries it.",
+     "contexte": "The subject: the vet appointment that got forgotten while the dog is limping, and it had been agreed."
+    },
+    {
+     "id": "GDC.3.S4.E2",
+     "type": "vrai_faux",
+     "affirmation": "If you haven't finished coming down at the agreed time, you can let the time pass and come back later, when you're really calm.",
+     "bonneReponse": false,
+     "feedback": "false. The time is kept even when calm doesn't show up: you come back and reschedule openly, \"I'm here as promised, haven't finished coming down, can we give ourselves 30 more minutes?\" Ticket honored, credit protected. Letting the time slip by in silence destroys it."
+    },
+    {
+     "id": "GDC.3.S4.E3",
+     "type": "remise_en_ordre",
+     "consigne": "Put the 4 steps of a successful return in order.",
+     "items": [
+      "put the subject back in a soft version, at the bottom of the ladder",
+      "come back at the agreed time, exactly",
+      "acknowledge: I'm here, thank you for waiting",
+      "if it heats up again, call a 2nd pause without drama"
+     ],
+     "ordreCorrect": [
+      1,
+      2,
+      0,
+      3
+     ],
+     "feedback": "the last step isn't needed every time, but planning for it removes the shame of using it."
+    },
+    {
+     "id": "GDC.3.S4.E4",
+     "type": "qcm",
+     "question": "Why do we say the return counts double?",
+     "options": [
+      "because you have to speak twice as loud when you come back",
+      "because it closes today's pause and funds the credit of all future pauses",
+      "because it lasts twice as long as the departure",
+      "because it's the only move in the protocol"
+     ],
+     "bonneReponse": 1,
+     "feedback": "every ticket honored makes the next request easier to grant, for you and for «p»: the return builds the trust for the pauses to come."
+    },
+    {
+     "id": "GDC.3.S4.E5",
+     "type": "association",
+     "consigne": "Match each return situation with its right response.",
+     "gauche": [
+      "«p» answers \"not now, I don't feel like it\"",
+      "the discussion restarts and the tone rises again within 2 replies",
+      "the subject suddenly looks tiny to you, almost settled",
+      "your scan is still tense at the agreed time"
+     ],
+     "droite": [
+      "come back anyway, say so, and reschedule a precise time",
+      "suggest a new precise time, never a \"later\" with no date",
+      "call a 2nd pause, with a new ticket",
+      "come back as promised, say it in 1 sentence, and close the subject together"
+     ],
+     "paires": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       0
+      ]
+     ],
+     "feedback": "none of these 4 situations is a failure: all 4 responses honor the ticket, and that's what counts."
+    }
+   ],
+   "memo": {
+    "id": "GDC.3.F4",
+    "texte": "the return counts double: it closes today's pause and funds the credit of the next ones. 3 rules: come back at the exact time, even to reschedule. Come in low, acknowledge then restart the subject, never through the exit door. And if it heats up again, a 2nd pause is allowed. A postponement always has a new time, within 24 hours."
+   },
+   "action": {
+    "declencheur": "the next time you give «p» a small everyday appointment, \"we'll talk tonight\", \"I'll call you back in 10 minutes\".",
+    "action": "honor it to the minute, on purpose. You're building up, when you're calm, the exact move of the return from a pause: reliability.",
+    "variante": "tell «p» about the ticket rule and ask each other what would make a return truly reassuring: being on time, the 1st sentence, something else.",
+    "varianteBis": "write your typical 1st return sentence, following the model acknowledge then restart the subject, in your own words. It will join your card tomorrow.",
+    "varianteBisLabel": "Solo variation"
+   },
+   "aDemain": "tomorrow, the last piece: the 3 counterfeits of the pause, and putting your protocol together on 1 card."
+  },
+  {
+   "numero": 5,
+   "titre": "your protocol and its counterfeits",
+   "rappels": [
+    {
+     "id": "GDC.3.S5.R1",
+     "type": "qcm",
+     "question": "Beyond closing the day's pause, what does an honored return ticket do?",
+     "options": [
+      "nothing more, the pause is over",
+      "it funds the credit of the next pauses: the next request will be met with trust",
+      "it proves you were right to leave",
+      "it closes the subject without talking about it again"
+     ],
+     "bonneReponse": 1,
+     "feedback": "the return counts double: it closes today and puts tomorrow's pauses in credit.",
+     "contexte": "Yesterday."
+    },
+    {
+     "id": "GDC.3.S5.R2",
+     "type": "qcm",
+     "question": "Of these 4 requests, which one leaves the discussion able to resume?",
+     "options": [
+      "\"I'm done, it's unbearable talking to you\"",
+      "\"go ahead and take a pause, it'll calm you down\"",
+      "\"I'm overloaded, I care about this discussion, we'll pick it up at 9\"",
+      "\"fine, whatever you want\", followed by silence"
+     ],
+     "bonneReponse": 2,
+     "feedback": "the state in \"I\", the bond, the ticket: the 3 pieces. Option a targets, b prescribes the pause to the other person, d buries."
+    }
+   ],
+   "fiche": {
+    "titre": "your protocol and its counterfeits",
+    "resume": "Last lesson of the level: any tool can be hijacked. The pause has 3 **counterfeits**: the **punishment pause**, silence until the other gives in, the **hiding pause**, endless pauses, never a conversation, and the **expulsion pause** (\"go calm down\"), a verdict, not a stop. 2 details always give them away: no announcement in \"I\", no return kept. Your **protocol** fits on 1 card, in 5 lines.",
+    "contenu": "A word about fairness: you'll recognize the counterfeits on both sides, and the useful reflex is the same as with the accelerators, start with your own. If you tend to avoid: the hiding pause is wide open to you. If your reflex is to go quiet: the punishment sets in without anyone choosing it. If your reflex is to attack: the expulsion comes out on its own. Your level 1 card tells you which one to watch. And if you think you recognize a counterfeit in «p», the rule is hypothesis, not verdict: \"I get the feeling this pause has no return planned, can we pick a time?\" opens a door. \"you're punishing me, admit it\" closes 2.\n\nA note for what comes next: if the same argument keeps calling for pauses in a row even though every ticket is honored, it's neither the tool failing nor the hiding place settling in. It's often the sign of another category of problems, the ones that don't get settled in a single conversation, and the dimension devotes a whole level to them. Returns kept that still aren't enough is information, not a defeat.\n\nFinally, the card. Really write it, on paper or in your phone: in the middle of an escalation, you don't remember a whole level, you remember 1 card. It's the 1st piece of a bigger document that the dimension will help you build at the very end, the complete protocol of your couple. This one starts with your own emergency exit.\n\nPromise for level 4: in level 4, you'll go from slow motion to live: the four horsemen, which you can already spot, will find their antidotes in the middle of an escalation, and your reference argument will receive its first replacement lines."
+   },
+   "exercices": [
+    {
+     "id": "GDC.3.S5.E1",
+     "type": "tri",
+     "consigne": "Sort these 6 behaviors: real pause, or counterfeit?",
+     "categories": [
+      "Real pause",
+      "Counterfeit"
+     ],
+     "items": [
+      {
+       "texte": "\"I'm overloaded, back at 9\", and the return happens at 9",
+       "categorie": 0
+      },
+      {
+       "texte": "3 days of silence, ending when the other person apologizes",
+       "categorie": 1
+      },
+      {
+       "texte": "\"pause\", said with the agreed signal, then a walk and a return on time",
+       "categorie": 0
+      },
+      {
+       "texte": "\"we'll talk about it later\", for the 5th time, with no later ever coming",
+       "categorie": 1
+      },
+      {
+       "texte": "\"go get some air, you're unbearable right now\"",
+       "categorie": 1
+      },
+      {
+       "texte": "\"haven't finished coming down, shall we say 9:30?\", said at the promised time",
+       "categorie": 0
+      }
+     ],
+     "feedback": "the 3 real ones share the 2 details: an announcement in \"I\" and a return kept or rescheduled openly."
+    },
+    {
+     "id": "GDC.3.S5.E2",
+     "type": "association",
+     "consigne": "Match each counterfeit with its signature.",
+     "gauche": [
+      "the punishment pause",
+      "the hiding pause",
+      "the expulsion pause",
+      "the real pause"
+     ],
+     "droite": [
+      "prescribed to the other person: it's not a stop, it's a judgment",
+      "with no return ticket, it ends when the other person gives in",
+      "announced in \"I\", return kept on time",
+      "in a series, it promises a conversation that never comes"
+     ],
+     "paires": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     "feedback": "the signatures show in the same 2 details: who announces what, and what the return becomes."
+    },
+    {
+     "id": "GDC.3.S5.E3",
+     "type": "qcm",
+     "question": "It's escalating, the tipping point is here. Which one is the real pause?",
+     "options": [
+      "\"fine, go ahead without me\", and you leave the room for the evening",
+      "\"I'm overloaded and I care about this discussion: we'll pick it back up at 9, after we've eaten\"",
+      "\"you should go think about what you just did\"",
+      "\"we'll see about that later\", like last week, like last month"
+     ],
+     "bonneReponse": 1,
+     "feedback": "a is a punishment starting, c an expulsion, d the hiding place that lasts. Option b announces in \"I\" and sets the ticket: both details are there.",
+     "contexte": "You find out that «p» accepted a dinner for the 2 of you on Saturday at colleagues' place, without asking you, when that Saturday was set aside."
+    },
+    {
+     "id": "GDC.3.S5.E4",
+     "type": "qcm",
+     "question": "\"go calm down\" looks like a request for a pause. Why isn't it one?",
+     "options": [
+      "because the sentence is too short",
+      "because a pause is prescribed to yourself: sent onto the other person, it becomes a verdict on their state, not a stop on yours",
+      "because the word pause is missing",
+      "because a pause must always last a long time"
+     ],
+     "bonneReponse": 1,
+     "feedback": "the direction of the move makes all the difference: \"I'm overloaded\" is about you and commits you. \"go calm down\" judges the other person and commits no one. Same need for calm, opposite message."
+    },
+    {
+     "id": "GDC.3.S5.E5",
+     "type": "auto_positionnement",
+     "kicker": "Level thread verdict",
+     "rappelStockage": {
+      "exerciceId": "GDC.3.S1.E5",
+      "etiquette": "Your reservation from day 1",
+      "repli": "Think back to the main reservation you named on day 1 about the idea of asking for a pause."
+     },
+     "question": "Put your card together from your answers this week. Is your card complete? Check the 5 lines: signal or sentence, short version, crossing, scan, 1st return sentence. (Then, facing your reservation from day 1, where are you for the 1st real attempt?)",
+     "options": [
+      "Complete, the 5 lines are ready",
+      "Almost, 1 line is missing and I'll finish it tonight",
+      "The frame is there, the exact words are still to be set"
+     ],
+     "feedbackCommun": "all the outcomes are worth the same: a complete card, a card in progress or a clear-eyed reservation prepare the same thing, the 1st attempt. Whether the reservation has melted, is still there with something to answer it, or remains whole (you'll try anyway, starting small), your answers are saved for the start of level 4.",
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "GDC.3.F5",
+    "texte": "3 counterfeits carry the name of the pause: punishment (no ticket, it ends when the other person gives in), hiding (pauses in a series, never a conversation), expulsion (\"go calm down\", a judgment, not a stop). 2 details expose them all: the announcement in \"I\" and the return kept. Your card fits in 5 lines: signal, short version, crossing, scan, 1st return sentence."
+   },
+   "action": {
+    "declencheur": "the next real escalation with «p», when you see the tipping point or feel the tide, or until then, tonight, to write the card.",
+    "action": "write your card in 5 lines, then, at the next real opportunity, try the complete pause: ask with your sentence, get through it with your activity, come back at the agreed time, coming in low. Place your bet, checked at the start of level 4: the complete pause will succeed, request made and return kept. One of the 3 moves will slip along the way. Or the opportunity won't come up this time. All 3 outcomes will feed what comes next, none of them is a failure.",
+    "variante": "present your card to «p» when you're calm, as information, not a contract: \"here's how I plan to handle it the next time I get overloaded\". Announced in advance, the pause won't surprise anyone.",
+    "varianteBis": "put your card where you'll find it in 5 seconds, wallpaper, wallet, fridge door.",
+    "varianteBisLabel": "Solo variation",
+    "saisie": {
+     "id": "GDC.3.S5.PRED",
+     "etiquette": "Your bet for level 4",
+     "placeholder": "The complete pause will succeed / one of the 3 moves will slip along the way / no opportunity this time"
+    }
+   }
+  }
+ ],
+ "quiz": {
+  "seuil": 7,
+  "questions": [
+   {
+    "id": "GDC.3.Q1",
+    "type": "qcm",
+    "question": "What turns an exit from an argument into a pause rather than running away?",
+    "options": [
+     "how sincere the need to breathe is",
+     "the return ticket: an announced time to resume",
+     "how long you're gone",
+     "closing the door gently"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.3.Q2",
+    "type": "vrai_faux",
+    "affirmation": "The best moment to ask for the pause is right at the tipping point, not when the flooding is here.",
+    "bonneReponse": true
+   },
+   {
+    "id": "GDC.3.Q3",
+    "type": "qcm",
+    "question": "\"right now, I can't take any more, I'm leaving.\" Which piece is missing from this request for it to protect the discussion?",
+    "options": [
+     "a clear accusation, so the other person understands",
+     "the return ticket, and a word for the bond",
+     "a firmer tone",
+     "nothing, it's complete"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.3.Q4",
+    "type": "qcm",
+    "question": "During the pause, you sharpen the arguments you'll serve up on your return. That's:",
+    "options": [
+     "responsible preparation",
+     "the closing argument: the argument going on alone, and a body that stays on alert",
+     "regulation, since you're out of the room",
+     "the protocol working"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.3.Q5",
+    "type": "vrai_faux",
+    "affirmation": "Changing rooms is enough: once the argument is out of sight, the body comes down on its own.",
+    "bonneReponse": false
+   },
+   {
+    "id": "GDC.3.Q6",
+    "type": "qcm",
+    "question": "At the agreed time, you haven't finished coming down. The protocol says:",
+    "options": [
+     "let the time slip, calm comes first",
+     "come back anyway, say so, and reschedule a precise time",
+     "send a message of apology and wait until tomorrow",
+     "come back and pick the argument up where it stopped"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.3.Q7",
+    "type": "qcm",
+    "question": "The 1st sentence of a good return sounds like:",
+    "options": [
+     "\"so, I was saying you're overreacting\"",
+     "\"I'm here, thank you for waiting, shall we pick this discussion back up?\"",
+     "nothing: coming back is enough, the other person can start",
+     "\"fine, we'll forget everything\""
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.3.Q8",
+    "type": "qcm",
+    "question": "3 days of silence, no return planned, and it will end when the other person apologizes. That's:",
+    "options": [
+     "a slightly long pause",
+     "the punishment pause: with no ticket, its end depends on the other person's surrender",
+     "proof of great calm",
+     "the hiding pause"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.3.Q9",
+    "type": "qcm",
+    "question": "The tipping point of an argument generally happens:",
+    "options": [
+     "at the peak, in the outbursts",
+     "at the very bottom of the movie, in the first replies of the rise",
+     "after the flooding",
+     "at the moment of the aftermath"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.3.Q10",
+    "type": "qcm",
+    "question": "In the first 10 seconds of a friction, what arrives first?",
+    "options": [
+     "clear thinking, which analyzes the situation",
+     "the wave in the body, before any clear thought",
+     "the deliberate choice of a reflex",
+     "nothing, it all arrives at once"
+    ],
+    "bonneReponse": 1
+   }
+  ],
+  "messageValidation": "level 3 passed, and with it the observation phase of the dimension. You know how to stop without running away: asking right at the tipping point with your sentence in 3 pieces, getting through it without an opponent, coming back at the agreed time by coming in low, spotting the 3 counterfeits by their 2 details. Your card fits in a pocket: you're now equipped, and your reference argument has an emergency exit. In level 4, you'll go from slow motion to live: the four horsemen, which you can already spot, will find their antidotes in the middle of an escalation, and your reference argument will receive its first replacement lines.",
+  "messageEchec": "not yet, and that's useful information rather than a problem: a protocol settles in over several passes, like any new move. Reread the lesson cards for sessions 2, 3 and 4, let it rest for 1 day, then retake the quiz. You'll soon be ready to pass, and this tool will go with you through all the levels to come."
+ },
+ "sources": [
+  "Gottman, J. et Levenson, R. : le time-out structuré, la submersion physiologique qui le justifie et le temps de récupération réel, travaux sur la physiologie du conflit de couple.",
+  "Markman, H., Stanley, S. et Blumberg, S. : la pause avec signal convenu, engagement de retour et règle de reprise, programmes de prévention des conflits (PREP).",
+  "Gottman, J. : le démarrage en douceur (formuler en termes d'état plutôt que d'accusation), en rappel de la dimension Communication et écoute.",
+  "Nolen-Hoeksema, S. : les repères sur la rumination.",
+  "Gollwitzer, P. : les intentions d'implémentation, arrière-plan du format des actions du jour."
+ ],
+ "special": null
+}

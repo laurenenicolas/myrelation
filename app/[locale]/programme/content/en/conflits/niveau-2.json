@@ -1,0 +1,856 @@
+{
+  "id": "GDC.2",
+  "dimension": "gestion_conflits",
+  "niveau": 2,
+  "titre": "the anatomy of a fight",
+  "phase": "comprendre",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "your fight is a movie on replay",
+      "rappels": [
+        {
+          "id": "GDC.2.S1.R1",
+          "type": "vrai_faux",
+          "affirmation": "Clear thinking arrives before the wave in your body.",
+          "bonneReponse": false,
+          "feedback": "false. The order is: trigger, body wave, automatic thought, reflex. Your body is always one step ahead of your will.",
+          "contexte": "Back to level 1, in the first 10 seconds of a fight."
+        },
+        {
+          "id": "GDC.2.S1.R2",
+          "type": "qcm",
+          "question": "What wears a couple down is not their fighting style, it's:",
+          "options": [
+            "how loud the disagreements get",
+            "an unbalanced style, or a mismatch between the 2 tendencies",
+            "how often the friction happens",
+            "having a style at all"
+          ],
+          "bonneReponse": 1,
+          "feedback": "blowing up, discussing, avoiding: all 3 tendencies can make happy couples. What wears you down is an inner imbalance or a poorly matched pair.",
+          "contexte": "Still from level 1."
+        },
+        {
+          "id": "GDC.2.S1.R3",
+          "type": "qcm",
+          "question": "\"That's just how I am, you have to live with it\": which use of your profile is this?",
+          "options": [
+            "the map, which helps you anticipate",
+            "the cage, which helps you make excuses",
+            "neither, it's just a statement of fact"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the level 1 map lets you see your slips coming. The cage turns the same knowledge into an excuse. This level will use your map, not your cage."
+        },
+        {
+          "id": "GDC.2.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Checking your prediction",
+          "rappelStockage": {
+            "exerciceId": "GDC.1.S5.PRED",
+            "etiquette": "Your level 1 bet",
+            "repli": "Think back to the bet you made at the end of level 1: seeing your default reflex during a friction, afterward, or not at all."
+          },
+          "question": "In level 1, you bet on your ability to catch your default reflex live, during a friction. Verdict?",
+          "options": [
+            "I saw it live, as it was taking shape",
+            "I recognized it afterward, thinking back with a cool head",
+            "I didn't see it, or no real friction came up"
+          ],
+          "feedbacksParOption": [
+            "seeing it live in the 1st week is rare: your observation post is already in place.",
+            "that's the normal path: first you see it afterward, then earlier and earlier.",
+            "that's information too: the movie runs too fast for the naked eye, so this level plays it in slow motion."
+          ],
+          "stocke": true
+        }
+      ],
+      "fiche": {
+        "titre": "your fight is a movie on replay",
+        "resume": "Researchers have observed that a couple's fights are **repetitive**. The topic changes, but the **script** stays the same: same roles, same lines, same ending. You replay 1 fight in different costumes. A movie that replays can be learned by heart, so you can see it coming. This level gives you the **slow-motion** method: cutting the movie into 4 **acts**, the **spark**, the **buildup**, the **overflow** and the **aftermath**.",
+        "contenu": "The 4 acts, in order. **The spark**: the word or gesture that sets everything off. **The buildup**: each line adds to the one before. **The overflow**: your bodies hit their limit and nothing useful gets said anymore. **The aftermath**: what's left once the storm has passed. Your reference fight will be the movie you study all week: by the end, you'll know every frame. If you haven't picked it yet, take your most recent disagreement and name it now: slow motion works on any movie.\n\nWhy does the script replay so faithfully? Because a fight isn't an exchange of arguments, it's a chain of reactions, and each of your reactions is stable: your level 1 map showed you yours, and «p» has theirs. When 2 stable mechanisms meet, they produce the same choreography every time.\n\nThe slow-motion method has one requirement: you work with a cool head, on yesterday's movie, never in the middle of a fight, because nobody analyzes a game while playing it. This week, you'll look back at past scenes, frame by frame, without trying to fight better in real time.\n\nA word on act 4, the aftermath. You're going to learn to spot it, not yet to play it: repair is a full skill that gets a whole level later in the dimension. Until then, simply notice what your fights leave behind."
+      },
+      "exercices": [
+        {
+          "id": "GDC.2.S1.E1",
+          "type": "remise_en_ordre",
+          "consigne": "Put the 4 acts of a fight's movie in order, as you've just learned them.",
+          "items": [
+            "the overflow",
+            "the spark",
+            "the aftermath",
+            "the buildup"
+          ],
+          "ordreCorrect": [
+            1,
+            3,
+            0,
+            2
+          ],
+          "feedback": "not every fight goes all the way to the overflow, but the order of the acts never changes."
+        },
+        {
+          "id": "GDC.2.S1.E2",
+          "type": "qcm",
+          "question": "The tone is rising. You've already had this fight, over other purchases, other amounts. Which take shows you're watching the movie rather than being stuck in it?",
+          "options": [
+            "this time it's different, the amount is too big",
+            "the familiar script is starting, I can already predict the next 3 lines",
+            "there's no link with the previous times",
+            "the real problem is the amount, not the script"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the amount changes, the script doesn't. Recognizing the movie the moment it starts is the skill this level builds.",
+          "contexte": "Looking at the joint account statement, you discover a big purchase «p» never mentioned to you."
+        },
+        {
+          "id": "GDC.2.S1.E3",
+          "type": "vrai_faux",
+          "affirmation": "Changing the topic of a fight changes the fight.",
+          "bonneReponse": false,
+          "feedback": "false. The topic is the costume, the script is the body. As long as the script stays the same, the dishwasher, the budget or the schedules produce the same choreography."
+        },
+        {
+          "id": "GDC.2.S1.E4",
+          "type": "qcm",
+          "question": "Why is the repetition of your fights good news?",
+          "options": [
+            "because it proves the problem is unique and simple",
+            "because a script that replays can be learned by heart, so you can see it coming",
+            "because it shows nothing can change",
+            "because it points to the person at fault"
+          ],
+          "bonneReponse": 1,
+          "feedback": "you can't rewrite a movie you've never seen all the way through. The repetition gives you dozens of screenings of the same script: that many training sessions."
+        },
+        {
+          "id": "GDC.2.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Red thread of the level, go with your gut (this week's slow motion will check it). In your reference fight, first decide where you think the real problem lies (the spark, the buildup, the overflow or the aftermath). Then the key question: the tipping point, the moment it stops being about the topic, where would you place it?",
+          "options": [
+            "Right at the spark, almost immediately",
+            "In the first lines of the buildup",
+            "At the peak, just before the overflow",
+            "No idea for now"
+          ],
+          "feedbackCommun": "there's no right answer: your answer is saved, and session 5's verdict will compare it with the reconstructed movie.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "GDC.2.F1",
+        "texte": "you don't live 30 fights, you replay 1 script in different costumes. The movie has 4 acts: the spark, the buildup, the overflow, the aftermath. A script you know by heart is a script you can see coming, and your reference fight is the movie showing all week."
+      },
+      "action": {
+        "declencheur": "tonight, in a calm moment, 5 minutes for yourself.",
+        "action": "replay in writing the last time your reference fight happened, cutting it into 4 acts, 1 line per act: the spark, the 1st line of the buildup, the peak you reached, and what was left the next day.",
+        "variante": "suggest that «p» do the same breakdown on their own, then compare your 2 movies: the gaps between your versions tell you as much as the acts themselves.",
+        "varianteBis": "also note the costume of the day (the apparent topic) and ask yourself what other topic would have produced the same movie.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, we zoom in on act 1: you'll find out that the sentence that lights the fire is almost never what burns."
+    },
+    {
+      "numero": 2,
+      "titre": "the spark is not the fire",
+      "rappels": [
+        {
+          "id": "GDC.2.S2.R1",
+          "type": "qcm",
+          "question": "Of these 4 acts, which one comes 2nd in the movie of a fight?",
+          "options": [
+            "the overflow",
+            "the buildup",
+            "the aftermath",
+            "the backdrop"
+          ],
+          "bonneReponse": 1,
+          "feedback": "spark, buildup, overflow, aftermath: the buildup is the 2nd act, the one where each line adds to the one before.",
+          "contexte": "Yesterday."
+        },
+        {
+          "id": "GDC.2.S2.R2",
+          "type": "vrai_faux",
+          "affirmation": "Since the script replays, the best strategy is to analyze it live, in the middle of the fight.",
+          "bonneReponse": false,
+          "feedback": "false. Slow motion is done with a cool head, on yesterday's movie. Live, you'll soon have something much better to do with that moment: that's the whole point of level 3."
+        }
+      ],
+      "fiche": {
+        "titre": "the spark is not the fire",
+        "resume": "Zoom in on act 1. What starts your reference fight, the remark, the sigh, the misplaced object, is the **spark**. Under the spark lies the **backdrop** (fatigue, hunger, stress, built-up tension), and under the backdrop, the **cause**: the need that got touched. When you argue about the spark, you're fighting over the match while the fire feeds elsewhere. Every reference fight has its **favorite matches**: know them.",
+        "contenu": "A match only burns what's flammable. That's why the same sentence sets things on fire today when it slid right past last Sunday: the backdrop wasn't the same. The cause is the need that got touched, the one you learned to read beneath complaints in level 1. So 3 levels, and a conclusion that changes everything: when you argue about the spark, \"I didn't sigh,\" \"yes, you did sigh,\" the fire is feeding somewhere else. Last piece of act 1: your favorite matches. Every reference fight has its 2 or 3 recurring sparks, surprisingly faithful. Knowing them means knowing where to look when things start to crack.\n\nThe backdrop deserves a closer look. A couple who fight on a Tuesday night at 7:30 pm, on an empty stomach, after 2 busy weeks, aren't fighting only because of a sigh: they're fighting because each one's tank is full. Reading the backdrop before reading the spark often means understanding half the fight before it starts.\n\nDirect bridge to what the Attachment and security dimension calls your alarm system: everyone carries personal triggers, sensitive buttons installed long before the relationship, which is why a word that's harmless to one person is a match for the other. Your favorite matches aren't random: without knowing it, they aim at your buttons.\n\nFinally, watch out for the single-level trap: concluding \"it's not the sigh, it's my fatigue\" and stopping there. The backdrop explains why it catches fire, it doesn't make the cause disappear. If the same need gets touched fight after fight, fatigue is only the wind: the fuel is waiting for you on the need level, and the dimension will come back to it."
+      },
+      "exercices": [
+        {
+          "id": "GDC.2.S2.E1",
+          "type": "qcm_multi",
+          "question": "Spot everything that belongs to the backdrop. Several answers expected.",
+          "contexte": "Tuesday night, 7:40 pm, you've barely walked in. \"You could have warned me about tonight,\" and off you go.",
+          "options": [
+            "each person's tense workday",
+            "the sentence \"you could have answered my message\"",
+            "the meal not eaten yet",
+            "the discussion from 3 days ago left hanging",
+            "the need to matter to the other person"
+          ],
+          "bonnesReponses": [
+            0,
+            2,
+            3
+          ],
+          "feedback": "the sentence is the spark, the need is the cause. The backdrop is everything that made the evening flammable before the 1st word."
+        },
+        {
+          "id": "GDC.2.S2.E2",
+          "type": "qcm",
+          "question": "Everyone carries an alarm system with personal triggers, inherited from their own history. Applied to act 1, this mostly explains why:",
+          "options": [
+            "every match works on everyone",
+            "your favorite matches aim at your own sensitive buttons, and «p»'s aren't the same",
+            "the backdrop doesn't matter",
+            "fights are impossible to predict"
+          ],
+          "bonneReponse": 1,
+          "feedback": "a match is never universal: it's tuned to the history of the person it sets alight, so your 2 lists don't look alike.",
+          "contexte": "Bridge with the Attachment and security dimension."
+        },
+        {
+          "id": "GDC.2.S2.E3",
+          "type": "qcm",
+          "question": "You feel the sentence \"are you ever planning to sleep?\" taking shape. In slow motion, which level is the most useful to spot before it comes out?",
+          "options": [
+            "the spark: the screen light, 3rd time it lights up",
+            "the backdrop: your exhausting day and the 6 am alarm getting closer",
+            "the cause: your need to protect this moment of rest for the 2 of you",
+            "all 3 levels at once, or nothing"
+          ],
+          "bonneReponse": 1,
+          "feedback": "at this exact moment, seeing your own backdrop (exhaustion, the alarm clock getting closer) best explains why this light, tonight, is a match. The cause will come later with a cool head.",
+          "contexte": "11:15 pm. You turn off the light, about to fall asleep. «p»'s screen lights up a 3rd time, the glow sweeping across the ceiling."
+        },
+        {
+          "id": "GDC.2.S2.E4",
+          "type": "association",
+          "consigne": "Match each element of this recurring fight to its level.",
+          "gauche": [
+            "\"the trash again, of course\"",
+            "the week of looking after the nephews that wore everyone out",
+            "the need to count on what was agreed",
+            "the recycling bag left in the middle of the hallway"
+          ],
+          "droite": [
+            "the backdrop",
+            "a spark",
+            "the cause",
+            "another spark"
+          ],
+          "paires": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "feedback": "one fight can have several matches. It usually has only 1 cause, and that's what makes it come back."
+        },
+        {
+          "id": "GDC.2.S2.E5",
+          "type": "vrai_faux",
+          "affirmation": "If you identify the backdrop (fatigue, stress, accumulation), the cause no longer matters.",
+          "bonneReponse": false,
+          "feedback": "false. The backdrop explains why it catches fire today, the cause explains why it catches fire at all. Dealing with one without ever looking at the other lets the fight come back."
+        }
+      ],
+      "memo": {
+        "id": "GDC.2.F2",
+        "texte": "act 1 has 3 levels: the spark (the match of the day), the backdrop (what makes the house flammable), the cause (the need that got touched). Arguing about the match while the fire feeds elsewhere is the classic trap. And your reference fight has its favorite matches: know them."
+      },
+      "action": {
+        "declencheur": "the next jab or annoyance with «p», even a tiny one, today or tomorrow.",
+        "action": "before any reply, silently take stock of the backdrop in 3 points: fatigue, hunger or stress, the week's accumulation, and count what's there.",
+        "variante": "tonight, with a cool head, list together the 3 favorite matches of your reference fight, in a playful tone: you both already know them by heart.",
+        "varianteBis": "take your breakdown from yesterday and add the 3 levels under act 1: the match, the state of the backdrop, the need that got touched.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, act 2: how 2 people who don't want an escalation build one anyway, rung by rung."
+    },
+    {
+      "numero": 3,
+      "titre": "an escalation is built by 2",
+      "rappels": [
+        {
+          "id": "GDC.2.S3.R1",
+          "type": "qcm",
+          "question": "In act 1, the level everyone forgets, which sets the day's flammability:",
+          "options": [
+            "the spark",
+            "the backdrop",
+            "the cause",
+            "the costume"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the backdrop: fatigue, hunger, stress, accumulation. It's the level that decides whether the match catches.",
+          "contexte": "Yesterday."
+        },
+        {
+          "id": "GDC.2.S3.R2",
+          "type": "vrai_faux",
+          "affirmation": "Everyone has their own favorite matches, tuned to their sensitive buttons, and «p»'s list doesn't look like yours.",
+          "bonneReponse": true,
+          "feedback": "true. A match is never universal. That's the bridge we saw yesterday with the alarm system from the Attachment and security dimension."
+        }
+      ],
+      "fiche": {
+        "titre": "an escalation is built by 2",
+        "resume": "Act 2, the buildup. An **escalation** is built by 2: nobody wants it, and yet each of you adds a notch, because each line answers the **tone** of the previous one, not its content. 3 **accelerators** make everything worse: **generalization** (\"always,\" \"never\"), **widening the file** (old grievances) and **switching targets** (going from the behavior to the person). And since an escalation is built by 2, it can be undone by 1.",
+        "contenu": "You go up a notch because «p» just went up a notch, and on the other side it's exactly the same: rung after rung, the ladder builds itself, with no architect. Why do we answer the tone rather than the content? Because your level 1 alarm doesn't read arguments, it reads threats. When the voice across from you rises, your body registers an attack and your reflex answers the attack, not the sentence. The result: 2 people can get violently worked up while agreeing on the substance, and only realize it the next day.\n\nThe 3 accelerators each deserve a closer look. **Generalization** is the sneakiest, because it presents itself as proof (\"it's not the 1st time\") while changing the nature of the trial: you're no longer judging a fact, you're judging a whole person, and nobody can plead guilty to being entirely at fault. **Widening the file** has a mechanical effect: every grievance added is one more fight to run at the same time, so none of them can come to a conclusion. **Switching targets**, finally, is the one that leaves marks: a behavior can change, but a person attacked for who they are can only defend themselves. None of the 3 is an argument: they're steps on a staircase, and each one makes the way back down longer. A rung that nobody answers with another rung stays a step that leads nowhere.\n\nAn important point: spotting the accelerators isn't a shooting game aimed at «p». You'll see them on both sides, and the most useful observation will be catching your own: the only rungs you can remove from the ladder. The map, not the cage: spotting them is for defusing them, not for excusing them."
+      },
+      "exercices": [
+        {
+          "id": "GDC.2.S3.E1",
+          "type": "tri",
+          "consigne": "Sort these 6 lines by whether or not they add a rung to the escalation.",
+          "categories": [
+            "It adds a rung",
+            "It doesn't"
+          ],
+          "items": [
+            {
+              "texte": "\"you never listen anyway\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"I'm talking about tonight's dinner, not the rest\"",
+              "categorie": 1
+            },
+            {
+              "texte": "\"and while we're at it, let's talk about last Saturday\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"wait, let me rephrase what I meant\"",
+              "categorie": 1
+            },
+            {
+              "texte": "\"you're really acting in bad faith\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"we don't agree on this specific point\"",
+              "categorie": 1
+            }
+          ],
+          "feedback": "lines without a rung aren't surrenders: they keep the disagreement going without going up a notch. That's the whole difference between holding your position and raising the ladder."
+        },
+        {
+          "id": "GDC.2.S3.E2",
+          "type": "association",
+          "consigne": "Match each line to its accelerator.",
+          "gauche": [
+            "\"you only think about yourself, it's just who you are\"",
+            "\"and last weekend, and the groceries, and your mother\"",
+            "\"you forget, always, absolutely always\"",
+            "\"so if I understand correctly, Your Highness can't be bothered to let me know\""
+          ],
+          "droite": [
+            "generalization",
+            "switching targets",
+            "widening the file",
+            "sarcasm, a cousin of switching targets that attacks the person through irony"
+          ],
+          "paires": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "feedback": "sarcasm wasn't on the list of 3: remember it as an accelerator in disguise, it climbs the ladder with a smile."
+        },
+        {
+          "id": "GDC.2.S3.E3",
+          "type": "remise_en_ordre",
+          "consigne": "Put this typical 5-rung buildup in order, from the 1st rung to the last.",
+          "items": [
+            "\"you're really selfish\" (switching targets)",
+            "\"you didn't pick up the bread\" (the spark, a dry statement)",
+            "\"and the insurance, and your sister's gift, it's always me\" (widening)",
+            "\"of course, you never think of anything\" (generalization)",
+            "\"oh, so you never miss anything, I suppose?\" (answering the tone)"
+          ],
+          "ordreCorrect": [
+            1,
+            4,
+            3,
+            2,
+            0
+          ],
+          "feedback": "look at the path: starting from a loaf of bread, the movie ends in a trial of the person, without either of you wanting it. Each of you only answered the previous rung."
+        },
+        {
+          "id": "GDC.2.S3.E4",
+          "type": "qcm",
+          "question": "On the way home, «p» drops in a sharp tone: \"you seemed to be having a great time.\" You feel accused and the comeback rises: \"so now we can't talk to anyone?\" What just happened, in slow motion?",
+          "options": [
+            "you answered the content of the sentence, calmly",
+            "you answered the tone with one more notch: the 2nd rung was just laid",
+            "you defused the escalation",
+            "nothing important happened"
+          ],
+          "bonneReponse": 1,
+          "feedback": "«p»'s sentence laid the 1st rung, your comeback to the tone lays the 2nd. At this point, nobody has talked about the real subject yet, and the ladder already has 2 steps.",
+          "contexte": "Evening at friends' place: you spent a long time next to someone you'd just met, a lively conversation, laughter."
+        },
+        {
+          "id": "GDC.2.S3.E5",
+          "type": "auto_positionnement",
+          "question": "Red thread of the level, midpoint check. Think about the buildups in your reference fight. Your favorite accelerator, the one that comes out on its own when things escalate? (Also note separately your entry rung: instantly from the 1st line, at the 2nd or 3rd rung, or late, after holding it in for a long time.)",
+          "options": [
+            "Generalization, \"always,\" \"never\"",
+            "Widening the file, grievances that invite themselves in",
+            "Switching targets, from the behavior to the person",
+            "Sarcasm, attacking with a smile"
+          ],
+          "feedbackCommun": "there's no right answer: the only rungs you can remove from the ladder are your own. Your answer is saved and will feed the full movie in session 5.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "GDC.2.F3",
+        "texte": "an escalation is built by 2: each line answers the tone, not the content, and adds a rung. The 3 accelerators, generalization, widening the file, switching targets, are steps, not arguments. And since the ladder is built by 2, it can be undone by 1: a rung nobody answers stays a step that leads nowhere."
+      },
+      "action": {
+        "declencheur": "the next discussion that heats up, with «p» or with anyone, at work, with family, today or tomorrow.",
+        "action": "count the rungs in silence. One mission: spot 1 generalization, 1 widening or 1 switch of target live, in the other person or in yourself.",
+        "variante": "with a cool head, tell «p» about your favorite accelerator that you spotted today, speaking about yourself: \"when things escalate, I do this.\" Nothing to ask in return, it's sharing, not a contract.",
+        "varianteBis": "take the last buildup of your reference fight and spot the rungs that contained no new information, just an answer to the volume.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, act 3: the overflow, that moment when your body turns off the sound and talking more produces nothing."
+    },
+    {
+      "numero": 4,
+      "titre": "the overflow, when your body turns off the sound",
+      "rappels": [
+        {
+          "id": "GDC.2.S4.R1",
+          "type": "qcm",
+          "question": "Of these 4 options, which is not one of the 3 escalation accelerators?",
+          "options": [
+            "generalization, \"always,\" \"never\"",
+            "widening the file",
+            "rephrasing, \"wait, let me say again what I meant\"",
+            "switching targets"
+          ],
+          "bonneReponse": 2,
+          "feedback": "rephrasing adds no rung, it almost removes one. The 3 accelerators: generalization, widening the file, switching targets, plus sarcasm in disguise.",
+          "contexte": "Yesterday."
+        },
+        {
+          "id": "GDC.2.S4.R2",
+          "type": "vrai_faux",
+          "affirmation": "Since an escalation is built by 2, a rung that nobody answers with another rung stays a step that leads nowhere.",
+          "bonneReponse": true,
+          "feedback": "true. That's the reversal from session 3: the ladder is built by 2, so it can be undone by 1."
+        }
+      ],
+      "fiche": {
+        "titre": "the overflow, when your body turns off the sound",
+        "resume": "Act 3. When the buildup goes on, your body eventually stops keeping up: that's **flooding**, pounding heart, thoughts on a loop, the other's words turning into noise. The level 1 alarm is the starting bell, flooding is the **circuit breaker**. Past this threshold, one rule with no exception: **continuing makes it worse**, whatever the topic. Everyone has their own **flooding signs**: learning them means seeing act 3 begin.",
+        "contenu": "Your flooded brain physically can't listen anymore, or add nuance, or find the right word: all it knows how to do is defend itself. Hence today's surprising idea: the moment you most want to finish the discussion, \"let's settle this now,\" is exactly the one where it can no longer produce anything. What you take for perseverance is fuel on the fire. Your own flooding signs are reliable: learning them by heart means knowing how to read the moment act 3 begins, in you as in «p».\n\nWhat does flooding look like from the inside? Often a paradox: you still hear the words, but you can't do anything with them. Some live it as acceleration: voice rising, sentences tumbling over each other, a physical need to move. Others live it as shutdown: a fixed gaze, answers of 3 words, a growing urge to leave the room. Both faces are the same state. And it's contagious: a flooded body almost always ends up pulling the other one in, because its volume and speed become the other's backdrop.\n\nThe myth to take apart is called \"let's finish this discussion.\" It rests on a false idea: that the discussion still exists. Past the circuit breaker, there's no discussion anymore, only 2 defense systems trading ammunition. What's said in that state commits you to nothing true and hurts anyway: the sentences of act 3 are the ones you regret in act 4. Stopping, then, isn't losing the thread, it's noticing there's no thread left.\n\nThe real question remains: how do you stop without running away, and come back when without losing anything? That's exactly the tool of level 3, the structured pause, which has nothing to do with a slammed door. This week, your mission stops before that: watching the tide rise, in yourself first. One last point that matters: flooding is overload, not fear. If what you feel facing «p» is fear, this is no longer a fight. Violence is not a conflict. In France, call 3919 (free, anonymous) or 17 in immediate danger. Elsewhere, contact your local domestic violence helpline."
+      },
+      "exercices": [
+        {
+          "id": "GDC.2.S4.E1",
+          "type": "qcm",
+          "question": "The arguments are going in circles, and you realize you've just reread the same opinion 3 times without taking in a word. «p» keeps talking, you hear the voice as if through a pane of glass, and a single thought fills everything: \"I'm not letting go.\" In slow motion, where are you in the movie?",
+          "options": [
+            "in the middle of the buildup, still able to listen and add nuance",
+            "in act 3: flooding is here, continuing will produce nothing more",
+            "at the spark, everything is still to play for",
+            "in the aftermath, the storm has passed"
+          ],
+          "bonneReponse": 1,
+          "feedback": "rereading without retaining, hearing without listening, and the \"I'm not letting go\" that replaces the topic: the circuit breaker has tripped. Choosing the destination will wait for a brain that's available.",
+          "contexte": "You've been comparing 2 destinations for this summer for 40 minutes."
+        },
+        {
+          "id": "GDC.2.S4.E2",
+          "type": "vrai_faux",
+          "affirmation": "Once flooding has set in, you can still argue well if the topic is really important.",
+          "bonneReponse": false,
+          "feedback": "false. A topic's importance doesn't reopen a flooded brain, it just adds pressure. Past the threshold, continuing makes it worse, no exception: it's a limit of the body, not a question of willpower."
+        },
+        {
+          "id": "GDC.2.S4.E3",
+          "type": "qcm",
+          "question": "What's the difference between the level 1 alarm and this session's flooding?",
+          "options": [
+            "none, they're 2 words for the same thing",
+            "the alarm is the starting bell, flooding is the circuit breaker that cuts off listening",
+            "the alarm is more serious than flooding",
+            "flooding comes before the alarm"
+          ],
+          "bonneReponse": 1,
+          "feedback": "with the alarm, you can still choose. With flooding, there's nothing left to choose until your body has come back down."
+        },
+        {
+          "id": "GDC.2.S4.E4",
+          "type": "tri",
+          "consigne": "Sort these signs by whether they point to flooding or to a plain disagreement that can still be discussed.",
+          "categories": [
+            "Likely sign of flooding",
+            "Plain disagreement, still discussable"
+          ],
+          "items": [
+            {
+              "texte": "you answer in 3 words, your eyes fixed on a point in the room",
+              "categorie": 0
+            },
+            {
+              "texte": "you disagree and explain why, calmly",
+              "categorie": 1
+            },
+            {
+              "texte": "the same sentence loops in your head while the other person talks",
+              "categorie": 0
+            },
+            {
+              "texte": "you ask for a clarification of what was just said",
+              "categorie": 1
+            },
+            {
+              "texte": "your urge to leave the room becomes physical, almost irresistible",
+              "categorie": 0
+            },
+            {
+              "texte": "you suggest another angle on the topic",
+              "categorie": 1
+            }
+          ],
+          "feedback": "a disagreement is a position, flooding is a state. You can debate a position, not a state."
+        },
+        {
+          "id": "GDC.2.S4.E5",
+          "type": "association",
+          "consigne": "Match each inner sentence to what it reveals about act 3.",
+          "gauche": [
+            "\"I'm not letting go, not this time\"",
+            "\"I only hear the volume, not the words anymore\"",
+            "\"if I leave now, I've lost\"",
+            "\"we're finishing this discussion, even if it takes until 3 am\""
+          ],
+          "droite": [
+            "the myth of perseverance: confusing continuing with moving forward",
+            "defense has replaced the topic",
+            "proof that listening is cut off, the circuit breaker has tripped",
+            "the fear that stopping means defeat, when there's no match left"
+          ],
+          "paires": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          "feedback": "the 4 sentences tell the same scene: the discussion is over, only the defense is still talking."
+        }
+      ],
+      "memo": {
+        "id": "GDC.2.F4",
+        "texte": "flooding is the circuit breaker: past this threshold, continuing makes it worse, whatever the content and however important the topic. The alarm opens the movie, flooding closes it. Your own signs are reliable: knowing them means seeing act 3 begin instead of discovering it the next morning."
+      },
+      "action": {
+        "declencheur": "the next strong buildup, with «p» or elsewhere, today or in the coming days.",
+        "action": "spot your own flooding sign, the one that announces the circuit breaker, and name it silently: \"the tide.\" Nothing else to do: just watch it arrive.",
+        "variante": "tonight, with a cool head, trade your flooding signs: \"when I'm overloaded, it looks like this.\" Knowing «p»'s sign will soon keep you from reading it as indifference.",
+        "varianteBis": "think back to the last time your reference fight went all the way to act 3 and note what you said after the circuit breaker: how many of those sentences did you really mean?",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the centerpiece of the level: the tipping point, the exact moment your fight stops being about the topic."
+    },
+    {
+      "numero": 5,
+      "titre": "the tipping point",
+      "rappels": [
+        {
+          "id": "GDC.2.S5.R1",
+          "type": "vrai_faux",
+          "affirmation": "Once the flooding threshold has been crossed, continuing the discussion makes things worse, no exception.",
+          "bonneReponse": true,
+          "feedback": "true. The circuit breaker isn't up for debate, you just note it: you wait for your body to come back down.",
+          "contexte": "Yesterday."
+        },
+        {
+          "id": "GDC.2.S5.R2",
+          "type": "qcm",
+          "question": "When the backdrop's tank is full (fatigue, stress, accumulation), what happens?",
+          "options": [
+            "sparks lose their power",
+            "the same spark catches much faster than usual",
+            "the cause disappears",
+            "nothing, the backdrop plays no role"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the backdrop sets the day's flammability: tank full, the match catches for sure. So the same sentence sets a loaded evening on fire and slides past on a quiet morning."
+        }
+      ],
+      "fiche": {
+        "titre": "the tipping point",
+        "resume": "In every fight, there's a moment when the **topic** disappears: you were talking about tidying up, and suddenly you're talking about the 2 of you, about being **right**, about being respected. That's the **tipping point**. It doesn't happen at the peak, but way down at the bottom, in the first lines of the buildup. After it, each of you defends your **place**, and a place can't be negotiated. And the tipping point leaves 4 **clues**, always the same.",
+        "contenu": "Here's the centerpiece the level promised you. Before the tipping point, the discussion can still reach a conclusion: it's about something negotiable. After, nobody talks about the dishwasher anymore: each of you defends your place, and a place isn't negotiated in the middle of a living room. Everything that follows the tipping point, accelerators, escalation, flooding, is no longer discussion: it's **defense** disguised as discussion. And the tipping point happens well before the volume rises: in the shouting of act 3, you're only suffering the consequences. Good news: its clues can be spotted with the naked eye once you know them.\n\nThe 4 tipping clues, to learn like road signs. The lines no longer bring new information: each person repeats their position louder or drier. \"You\" replaces \"I\": the sentences no longer describe what you're living but what the other person is. The past walks into the room: a grievance from 3 weeks or 3 years ago invites itself into a story from this morning. The channel suddenly changes: the volume jumps or silence drops all at once. 1 clue alone is enough to suspect a tipping point, 2 almost always confirm it.\n\nWhy does the tipping point come so early? Because of what you've known since level 1: your reflex fires before your reflection does. As soon as the alarm reads a threat to your place, being judged, not mattering, being treated unfairly, the reflex takes the wheel. And the reflex never defends a point of view, it defends a person. The tipping point is the exact moment your reflex becomes the spokesperson. When the past walks into the room, it's often because an older wound is speaking through today's fight: the dimension will devote a whole level to it. Just remember that this clue always deserves to be noted.\n\nWhat do you do with a tipping point once you've spotted it? This week, nothing but see it: that's already huge, because seeing the tipping point as it happens is seeing the last exit before the highway. The move that uses this exit, stopping cleanly, calming down, coming back, is exactly what level 3 will teach you. Slow motion first, the steering wheel after.\n\nPromise for level 3: in level 3, you'll learn what to do with this tipping point: ask for a real pause, get through it without ruminating, and come back at the agreed time, so that stopping is never running away again."
+      },
+      "exercices": [
+        {
+          "id": "GDC.2.S5.E1",
+          "type": "vrai_faux",
+          "affirmation": "The tipping point is generally at the peak of the fight, when things blow up.",
+          "bonneReponse": false,
+          "feedback": "false. It happens way down at the bottom, in the first lines of the buildup. The blowups of act 3 are only its consequence, much later."
+        },
+        {
+          "id": "GDC.2.S5.E2",
+          "type": "remise_en_ordre",
+          "consigne": "Reconstruct the complete movie of a typical reference fight, from the 1st frame to the last.",
+          "items": [
+            "the accelerators pour in, generalizations and old files",
+            "the backdrop's tank has been full for days",
+            "the tipping point: the topic disappears, each person defends their place",
+            "the spark goes off, a favorite match as usual",
+            "flooding cuts off listening, nothing useful gets said anymore",
+            "the 1st comeback answers the tone, the ladder begins"
+          ],
+          "ordreCorrect": [
+            1,
+            3,
+            5,
+            2,
+            0,
+            4
+          ],
+          "feedback": "look at where the tipping point sits: frame 4 of 6, right after the 1st comeback, well before the blowups."
+        },
+        {
+          "id": "GDC.2.S5.E3",
+          "type": "qcm",
+          "question": "\"You could have asked me,\" you say. \"It's better this way, you'll see.\" And you: \"that's not the point, you always decide without me.\" In slow motion, what just happened in your last line?",
+          "options": [
+            "nothing, the discussion is still about the shelf",
+            "2 tipping clues just lit up: the \"you\" that describes the other person, and the \"always\" that lets the past in",
+            "flooding is already here",
+            "it's the spark of the movie"
+          ],
+          "bonneReponse": 1,
+          "feedback": "in 1 line, the subject left the shelf: it's now about who decides in this couple. The tipping point just happened, in a low voice, very far from the shouting.",
+          "contexte": "You come home and discover that «p» has rearranged the whole living room shelf without telling you: your things have moved."
+        },
+        {
+          "id": "GDC.2.S5.E4",
+          "type": "qcm",
+          "question": "After the tipping point, what does each person defend, deep down?",
+          "options": [
+            "their version of the day's facts",
+            "their place: being right, being heard, not giving in",
+            "the original topic, with more energy",
+            "nothing, the fight no longer has an object"
+          ],
+          "bonneReponse": 1,
+          "feedback": "you don't answer a place with facts. The original topic, meanwhile, waits patiently for you to come back for it with a cool head."
+        },
+        {
+          "id": "GDC.2.S5.E5",
+          "type": "auto_positionnement",
+          "kicker": "Red thread verdict",
+          "rappelStockage": {
+            "exerciceId": "GDC.2.S1.E5",
+            "etiquette": "Your day 1 guess",
+            "repli": "Think back to where you placed the tipping point at the very start of the week, going with your gut."
+          },
+          "question": "Take the complete movie you've just reconstructed and think about the last times your reference fight really happened. Where would you place the tipping point now? (Then compare with your day 1 guess: right, refined, or much earlier than you thought.)",
+          "options": [
+            "Right at the spark, almost immediately",
+            "In the first lines of the buildup",
+            "In the middle of the buildup, when the accelerators come in",
+            "Just before the overflow"
+          ],
+          "feedbackCommun": "all 3 outcomes are worth the same: confirming, refining or discovering, you win all 3 times. Your verdict is saved and will be a starting point for level 3.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "GDC.2.F5",
+        "texte": "every fight has its tipping point: the moment the topic disappears and each person defends their place. It happens way down at the bottom of the movie, in the first lines, and it leaves 4 clues: no new information, \"you\" replacing \"I,\" the past walking into the room, the channel changing all at once. Seeing the tipping point means seeing the last exit before the highway."
+      },
+      "action": {
+        "declencheur": "within 7 days, a friction will probably come up, with «p» or around you. It's the normal material of life as a pair.",
+        "action": "one mission, spot the tipping point live: the moment the discussion stops being about the topic. Use the 4 clues, 1 is enough to suspect it, 2 confirm it. Place your bet now, it will be checked at the start of level 3: you'll see the tipping point while it happens, you'll recognize it afterward by thinking back over the movie, or you won't see it this time. The 3 outcomes will each teach you something different, and none of them is a failure.",
+        "variante": "share the level's discovery with «p» in 1 sentence: \"our fights tip much earlier than I thought,\" and tell them where you now place the tipping point of your reference fight.",
+        "varianteBis": "take your saved answers from the week, day 1, day 3 and today, and write 1 sentence that begins with \"our reference fight tips at the moment when.\"",
+        "varianteBisLabel": "Solo variation",
+        "saisie": {
+          "id": "GDC.2.S5.PRED",
+          "etiquette": "Your bet for level 3",
+          "placeholder": "I'll see the tipping point live / I'll recognize it afterward / not this time"
+        }
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "GDC.2.Q1",
+        "type": "qcm",
+        "question": "Why do we say you don't live 30 fights but replay 1 script?",
+        "options": [
+          "because the topic of the fights never changes",
+          "because roles, lines and trajectory stay the same under different costumes",
+          "because all fights last the same amount of time",
+          "because one fight a month is enough"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "GDC.2.Q2",
+        "type": "vrai_faux",
+        "affirmation": "Changing the topic of a fight is enough to change the fight.",
+        "bonneReponse": false
+      },
+      {
+        "id": "GDC.2.Q3",
+        "type": "qcm",
+        "question": "The same remark sets off a blaze on a busy weeknight and slides past with no effect on a rested morning. Which level of act 1 best explains this difference?",
+        "options": [
+          "the spark",
+          "the backdrop",
+          "the cause",
+          "chance"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "GDC.2.Q4",
+        "type": "qcm",
+        "question": "\"you always forget everything,\" \"and while we're at it, last Saturday,\" \"the problem is you\": these 3 lines illustrate, in order:",
+        "options": [
+          "generalization, widening the file, switching targets",
+          "3 valid arguments",
+          "the backdrop, the spark, the cause",
+          "3 repair attempts"
+        ],
+        "bonneReponse": 0
+      },
+      {
+        "id": "GDC.2.Q5",
+        "type": "vrai_faux",
+        "affirmation": "An escalation is built by 2, so it can be undone by 1: a rung that nobody answers with another rung stays a step that leads nowhere.",
+        "bonneReponse": true
+      },
+      {
+        "id": "GDC.2.Q6",
+        "type": "qcm",
+        "question": "Past the flooding threshold, what is the rule \"let's finish this discussion\" worth?",
+        "options": [
+          "it's proof of a couple who never give up",
+          "it makes things worse, no exception: there's no discussion anymore, only 2 defenses",
+          "it works if the topic is really important",
+          "it shortens the fight"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "GDC.2.Q7",
+        "type": "qcm",
+        "question": "Among these signs, which one is a tipping clue?",
+        "options": [
+          "each person brings new information with every line",
+          "\"I\" dominates the sentences",
+          "a grievance from 3 weeks ago invites itself into a story from this morning",
+          "the tone stays steady from start to finish"
+        ],
+        "bonneReponse": 2
+      },
+      {
+        "id": "GDC.2.Q8",
+        "type": "qcm",
+        "question": "After the tipping point, what is the fight about?",
+        "options": [
+          "still the original topic, but louder",
+          "the 2 of you: being right, being heard, not giving up your place",
+          "the backdrop",
+          "nothing, it stops"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "GDC.2.Q9",
+        "type": "qcm",
+        "question": "When the alarm sounds, the 5 reflexes, attacking, justifying yourself, shutting down, fleeing, appeasing at all costs, are above all:",
+        "options": [
+          "permanent character traits",
+          "learned protections, each one guarding a precious need",
+          "deliberate, thought-out choices",
+          "proof of what you feel for the other person"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "GDC.2.Q10",
+        "type": "qcm",
+        "question": "Doing the exact opposite of the family playbook you inherited means:",
+        "options": [
+          "having freed yourself from it for good",
+          "still following it, in reverse",
+          "a guarantee of a peaceful couple",
+          "impossible in practice"
+        ],
+        "bonneReponse": 1
+      }
+    ],
+    "messageValidation": "level 2 passed. You now know how to read your reference fight like a movie: 4 acts, 3 levels under the spark, 3 accelerators in the buildup, the circuit breaker of flooding, and above all the tipping point located right at the bottom, where nobody thought to look for it. In level 3, you'll learn what to do with this tipping point: ask for a real pause, get through it without ruminating, and come back at the agreed time, so that stopping is never running away again.",
+    "messageEchec": "not yet, and that's useful information rather than a problem: the anatomy of a fight is learned over several passes, like any slow motion. Reread the lesson cards for sessions 2, 3 and 4, let 1 day go by, then retake the quiz. You'll soon be ready to pass, and this movie you now know how to read will carry every tool in the levels ahead."
+  },
+  "sources": [
+    "Gottman, J. et Levenson, R. : les disputes comme séquences répétitives et prévisibles, l'escalade par réciprocité négative et la submersion physiologique (flooding), travaux d'observation des interactions de couple.",
+    "Markman, H., Stanley, S. et Blumberg, S. : les accélérateurs d'escalade (généralisation, élargissement du dossier, glissement du comportement vers la personne), programme PREP de prévention des conflits.",
+    "Levine, A. et Heller, R. : la vulgarisation de la théorie de l'attachement adulte (le système d'alarme et les déclencheurs personnels), en rappel de la dimension Attachement et sécurité.",
+    "Wile, D. et Gottman, J. : le moment de bascule comme passage du désaccord de contenu à la défense identitaire, travaux sur les conversations de conflit.",
+    "Gollwitzer, P. : les intentions d'implémentation, arrière-plan du format des actions du jour."
+  ],
+  "special": null
+}

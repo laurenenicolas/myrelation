@@ -1,0 +1,868 @@
+{
+  "id": "GDC.1",
+  "dimension": "gestion_conflits",
+  "niveau": 1,
+  "titre": "your relationship with conflict",
+  "phase": "comprendre",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "conflict is not the enemy",
+      "rappels": [
+        {
+          "id": "GDC.1.S1.R1",
+          "type": "vrai_faux",
+          "affirmation": "The main goal of an I-message is to force the other person to change.",
+          "bonneReponse": false,
+          "feedback": "false. Its goal is to describe what you're going through without accusing, to keep the conversation open. If the other person changes, that's a consequence, not a demand.",
+          "contexte": "Warm-up from another dimension. An I-message means talking about what you're going through: \"I feel overwhelmed when the schedule changes without me\" rather than \"you always change everything without warning.\""
+        },
+        {
+          "id": "GDC.1.S1.R2",
+          "type": "qcm",
+          "question": "How long does the body need, at minimum, to really come back down?",
+          "options": [
+            "2 minutes",
+            "20 minutes",
+            "2 hours",
+            "none, better to finish the conversation at all costs"
+          ],
+          "bonneReponse": 1,
+          "feedback": "20 minutes. Any less, and the alarm is still on and the conversation restarts off-track. And finishing at all costs means talking to a brain that has stopped listening. Remember this number, it will be useful a lot in this dimension.",
+          "contexte": "Another lesson from another dimension: when your body gets overwhelmed in the middle of a conversation (racing heart, looping thoughts), your brain stops listening."
+        },
+        {
+          "id": "GDC.1.S1.R3",
+          "type": "vrai_faux",
+          "affirmation": "\"You're doing this to provoke me\" is a well-formed hypothesis.",
+          "bonneReponse": false,
+          "feedback": "false. It's a verdict in disguise. A hypothesis would say: \"I get the feeling you're trying to get a reaction out of me, am I wrong?\"",
+          "contexte": "Last warm-up: when you think you know why «p» acts that way, your reading is a hypothesis to check, never a verdict to impose."
+        },
+        {
+          "id": "GDC.1.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Your opening prediction",
+          "question": "The dimension starts here. Before any lesson, what do you think your most frequent move is when a fight breaks out?",
+          "options": [
+            "Attack, raise your voice",
+            "Justify yourself, throw it back",
+            "Go quiet, shut down",
+            "Flee, change the subject or leave the room",
+            "Give in quickly so it stops"
+          ],
+          "feedbackCommun": "your answer is saved. The verdict in session 5 will tell you whether you already knew yourself or whether a blind spot was waiting for you: both discoveries are worth the same.",
+          "stocke": true
+        }
+      ],
+      "fiche": {
+        "titre": "a fight is a signal, not proof",
+        "resume": "Research shows something surprising: strong couples don't fight less than others. What sets them apart is how they get through a disagreement, and above all how they **repair** it afterward. A fight is a **collision between 2 legitimate needs**, not proof that your relationship is in trouble. Read as a **signal**, it becomes information. This week, you pick your **reference fight**: the one that keeps coming back.",
+        "contenu": "The myth of the cloud-free couple dies hard, and it does damage. Many couples who say they never fight have mostly buried the touchy subjects: the apparent peace hides frozen files that resurface elsewhere, as distance, sarcasm, a tired bond. On the other hand, couples who clash regularly can be very solid, because for them disagreement gets said out loud, moves around and gets repaired. So the right question isn't \"do we fight\" but \"what do our fights leave behind\": clarity and reunion, or debris.\n\nAs long as you read every friction as a **verdict** (\"we're not meant for each other\"), it hurts twice: for what it says, and for what it seems to announce. Read as a **signal** (\"a need was just touched, which one?\"), the same friction becomes information. This shift in reading is the foundation of the whole dimension.\n\nAnother important shift: separating the person from the mechanism. In the levels ahead, we'll never look at who started it or who's right. We'll look at how the machine runs away, because that's the only place where the 2 of you have power. Your **reference fight** will serve exactly that purpose: it's the fight that keeps coming back in different forms, the one you'll observe throughout the dimension. It's nobody's trial, it's your mechanics laid out on the table.\n\nOne last landmark for the week: this work isn't an obligation to be harmonious. You'll probably still fight during the level, maybe even about the reference fight, and that's good news: each time, it's material to observe. You have nothing to get right this week, only to look more closely."
+      },
+      "exercices": [
+        {
+          "id": "GDC.1.S1.E1",
+          "type": "qcm",
+          "question": "What best sets apart the couples who last?",
+          "options": [
+            "they rarely fight",
+            "they agree on the essentials",
+            "they repair well after friction",
+            "they avoid sensitive subjects"
+          ],
+          "bonneReponse": 2,
+          "feedback": "the number of disagreements says very little about a couple's future. The quality of the repair says a lot. You've just met the criterion that will guide all 10 levels."
+        },
+        {
+          "id": "GDC.1.S1.E2",
+          "type": "vrai_faux",
+          "affirmation": "A couple who fights often is a couple in danger.",
+          "bonneReponse": false,
+          "feedback": "false. Danger isn't measured by the number of frictions but by what they leave behind. A couple who clashes and finds each other again can be stronger than a silent couple where everything is buried."
+        },
+        {
+          "id": "GDC.1.S1.E3",
+          "type": "association",
+          "consigne": "Match each fight sentence to the need that's probably hiding underneath.",
+          "gauche": [
+            "\"you're home late again\"",
+            "\"leave me alone for 5 minutes\"",
+            "\"we never do anything together anymore\"",
+            "\"that's not at all what I said\""
+          ],
+          "droite": [
+            "the need for connection and shared moments",
+            "the need to matter, to be a priority",
+            "the need for your words to be heard as they are",
+            "the need to catch your breath before continuing"
+          ],
+          "paires": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          "feedback": "behind almost every complaint, there's a need that couldn't find a better way out."
+        },
+        {
+          "id": "GDC.1.S1.E4",
+          "type": "qcm",
+          "question": "When «p» finally arrives, you feel the sentence \"of course, like always\" forming all by itself. The most useful way to read this moment:",
+          "options": [
+            "it's proof that «p» doesn't respect you",
+            "one of your needs was just touched, now to find which one",
+            "better to say nothing at all to save the evening",
+            "it's the right moment to bring up the other late arrivals this month"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the lateness is the trigger, not the root. What's burning is probably your need to matter. Naming it will change something. Attacking or going silent won't.",
+          "contexte": "You're waiting for «p» at a restaurant. 25 minutes late, no message."
+        },
+        {
+          "id": "GDC.1.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Red thread of the level. Choose the family of your recurring fight, the one that will become the reference fight for the whole dimension (answer with your reality of the past few months). Then, separately, give it a little name, like an old acquaintance (\"the Sunday night fight\", \"the dishwasher match\"): naming it already puts it in front of you both instead of keeping it between you.",
+          "options": [
+            "Organization and daily chores",
+            "Time spent together, lateness, priorities",
+            "Screens and attention",
+            "Family and close ones",
+            "Money and spending"
+          ],
+          "autre": {
+            "label": "Another one, clearly identified"
+          },
+          "feedbackCommun": "there's no right answer: your reality is what counts, and it's saved. Keep the little name in mind: each level will come back to this reference fight from a new angle.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "GDC.1.F1",
+        "texte": "a fight is a signal, not proof. Couples who last don't fight less, they repair better. Your reference fight is chosen and named: it's no longer a battlefield, it's your observation ground for the whole dimension."
+      },
+      "action": {
+        "declencheur": "the next annoyance involving «p», even a tiny one, today or tomorrow.",
+        "action": "before reacting, tell yourself in your head \"signal, not verdict\", then ask yourself which need of yours was just touched.",
+        "variante": "tell «p» you're starting a course on fights, share the name of your reference fight, and add: \"I want to understand it, not win it.\"",
+        "varianteBis": "write 3 lines about the last time the reference fight happened, only the facts, the way a camera would have filmed them.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, you'll discover there are 3 very different ways to fight, and none of them is the right one."
+    },
+    {
+      "numero": 2,
+      "titre": "the 3 ways to fight",
+      "rappels": [
+        {
+          "id": "GDC.1.S2.R1",
+          "type": "vrai_faux",
+          "affirmation": "How often you fight is the best indicator of a couple's health.",
+          "bonneReponse": false,
+          "feedback": "false. What counts is the quality of the repair, not the number of frictions."
+        },
+        {
+          "id": "GDC.1.S2.R2",
+          "type": "qcm",
+          "question": "What is your reference fight for?",
+          "options": [
+            "to practice winning it",
+            "to observe your mechanics without putting anyone on trial",
+            "to prove your good faith",
+            "to prove «p» wrong, methodically"
+          ],
+          "bonneReponse": 1,
+          "feedback": "it's an observation ground, not a courtroom. A trial, even a well-run one, is still a trial."
+        }
+      ],
+      "fiche": {
+        "titre": "3 styles, no winner",
+        "resume": "Research has found 3 main **conflict styles**, and all 3 can make happy couples. **Volatile** couples flare up fast and make up fast, **validating** couples talk it through and look for common ground, **avoidant** couples let the wave pass and lean on what brings them together. No style is the right one. Only 2 things do damage: **imbalance** within a style, and a **mismatch** between 2 opposite leanings.",
+        "contenu": "For volatile couples, disagreement is a contact sport, but tenderness comes back as fast as the storm. For validating couples, it's a calm negotiation where each person listens. For avoidant couples, it's a wave you let pass, playing it down and letting time do its work. Each style has its strength and its risk. The volatile strength is vitality: nothing rots in silence, everything gets said. Its risk: words that go further than the thought behind them and leave marks, if the warmth of the bond doesn't follow. The validating strength is security: everyone knows their voice will be heard. Its risk: lukewarmness, compromises found so fast that the real needs never had time to be expressed. The avoidant strength is everyday peace and real tolerance for differences. Its risk: subjects buried alive, which dig distance and resurface years later, unrecognizable.\n\nSo what does the damage isn't the style. It's the **imbalance**, when the hard moments weigh more than the soft ones within the style. And it's the **mismatch**, when the 2 leanings oppose each other: one wants to settle everything in the heat of the moment while the other needs space.\n\nA useful note: your style isn't carved in stone. Plenty of people are validating at work and volatile at home, or the reverse, because style is always played by 2: it's a dance, not a personality trait. That's why the mismatched duo needs particular work: nobody is wrong, but each move from one makes the other's worse. Your style is a **natural lean**, not a box: you can walk against your lean, but first you need to know which one it is.\n\nTo spot your lean this week, 3 clues beat a long test: what you do in the first 30 seconds of a disagreement, what you feel when «p» wants to talk about it right away (momentum or suffocation), and what happens to your sensitive subjects (settled, negotiated or vanished). Your answers draw your lean more reliably than the idea you have of yourself."
+      },
+      "exercices": [
+        {
+          "id": "GDC.1.S2.E1",
+          "type": "vrai_faux",
+          "affirmation": "There's a better fighting style than the others, one every couple should aim for.",
+          "bonneReponse": false,
+          "feedback": "false. Volatile, validating or avoidant, all 3 work as long as the style stays balanced and roughly shared by both people in the couple."
+        },
+        {
+          "id": "GDC.1.S2.E2",
+          "type": "qcm",
+          "question": "In this session's vocabulary, the pursue-withdraw cycle most often comes from the meeting of which styles?",
+          "options": [
+            "2 volatile",
+            "2 avoidant",
+            "1 volatile with 1 avoidant",
+            "2 validating"
+          ],
+          "bonneReponse": 2,
+          "feedback": "one moves forward while the other moves back. The couple most at risk isn't the loudest one, it's the most mismatched.",
+          "contexte": "Bridge to the Attachment and security dimension. There, the pursue-withdraw cycle is the dance where the more one insists on talking, the more the other moves away, each move feeding the other."
+        },
+        {
+          "id": "GDC.1.S2.E3",
+          "type": "tri",
+          "consigne": "Sort these 6 sentences by the lean they reveal.",
+          "categories": [
+            "Volatile lean",
+            "Avoidant lean"
+          ],
+          "items": [
+            {
+              "texte": "\"we settle this now, not tomorrow\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"it's fine, no big deal, let's forget it\"",
+              "categorie": 1
+            },
+            {
+              "texte": "\"I won't let this point go, trust me\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"it'll pass on its own, it always does\"",
+              "categorie": 1
+            },
+            {
+              "texte": "\"tell me to my face what you think\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"let's change the subject, dinner's getting cold\"",
+              "categorie": 1
+            }
+          ],
+          "feedback": "none of these sentences is a problem in itself. It all depends on the balance of the style and what the person across from you does with it."
+        },
+        {
+          "id": "GDC.1.S2.E4",
+          "type": "qcm",
+          "question": "You feel the tension rising. Which of these responses illustrates the validating style, the calm negotiation?",
+          "options": [
+            "\"fine, I won't tell you anything anymore,\" followed by a long silence",
+            "\"put that phone down right now or I'll throw it out the window\"",
+            "\"I'm telling you about a moment that matters to me, can you give me 5 minutes of attention?\"",
+            "turning up the TV and stewing"
+          ],
+          "bonneReponse": 2,
+          "feedback": "careful, it's not the only valid response in life. The question trains you to recognize the validating signature: naming what's happening and asking for what you need.",
+          "contexte": "Couch evening. You're telling your day, «p» answers with yes or no, phone in hand."
+        },
+        {
+          "id": "GDC.1.S2.E5",
+          "type": "qcm_multi",
+          "question": "Which of these signs show that a volatile style is still a healthy style? Several answers expected.",
+          "options": [
+            "the outbursts fade fast and tenderness returns within the hour",
+            "each person can voice disagreement without fear",
+            "the words from fights leave wounds you still talk about months later",
+            "humor and affection stay clearly more frequent than friction",
+            "one of the 2 is afraid of the other's reactions"
+          ],
+          "bonnesReponses": [
+            0,
+            1,
+            3
+          ],
+          "feedback": "answer c signals a volatile style going off the rails. Answer e describes no style at all: fear of the other person belongs to no healthy way of fighting, and we'll come back to it seriously in level 9. Remember this already: violence is not a conflict. In France, 3919 (free, anonymous) and 17 in immediate danger are the right numbers to call. Elsewhere, contact your local domestic violence helpline."
+        }
+      ],
+      "memo": {
+        "id": "GDC.1.F2",
+        "texte": "3 styles, volatile, validating, avoidant, and none is the right one. What damages a couple isn't its style: it's the imbalance within the style, or the mismatch between the 2 leanings. And fear of the other person belongs to no style."
+      },
+      "action": {
+        "declencheur": "tonight, when you think back to your last friction.",
+        "action": "place your own move on the lean, more flaring up, more talking it through, more avoiding, then make a hypothesis about «p»'s lean. A hypothesis, not a verdict.",
+        "variante": "ask «p» for their version: \"do you see yourself more as flaring up, talking it through or avoiding?\", and welcome the answer without correcting it, even if it surprises you.",
+        "varianteBis": "compare your lean at home with your lean at work or with your close ones. Same move or not? Write 1 sentence about what that teaches you.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, we go beneath the words: what your body does in the first 10 seconds of a fight often decides everything that follows."
+    },
+    {
+      "numero": 3,
+      "titre": "what a fight sets off in you",
+      "rappels": [
+        {
+          "id": "GDC.1.S3.R1",
+          "type": "vrai_faux",
+          "affirmation": "A couple of 2 avoidants, who let waves pass and lean on what brings them together, can be a happy and lasting couple.",
+          "bonneReponse": true,
+          "feedback": "true. The avoidant style works if it's shared and balanced. The danger starts when buried subjects dig distance."
+        },
+        {
+          "id": "GDC.1.S3.R2",
+          "type": "qcm",
+          "question": "The most flammable pair of leanings, the one that sets up the pursue-withdraw dance:",
+          "options": [
+            "volatile with volatile",
+            "volatile with avoidant",
+            "validating with avoidant",
+            "avoidant with avoidant"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the more one pushes to talk in the heat of the moment, the more the other pulls away, and each move justifies the other's. The pair of 2 avoidants has its own risks, but not that one."
+        }
+      ],
+      "fiche": {
+        "titre": "the alarm rings before the arguments",
+        "resume": "When a fight starts, your **body** reacts before your thinking does: heart speeding up, jaw tightening, shorter breath. That's the **alarm**, an old survival system. Right behind it, a **protective reflex** kicks in: **attack**, **justify yourself**, **shut down**, **flee**, or **smooth things over at any cost**. This reflex isn't your personality, it's a **learned protection**. The goal isn't to judge it, but to spot it.",
+        "contenu": "Your alarm can't tell a real danger from a remark about the dishes. Why does a harmless remark set off such a reaction? Because your alarm was tuned long before «p», on situations where reacting fast mattered more than reacting right. It's excellent at saving you from real danger, and out of proportion when faced with a jab about your lateness. The key point is the window: between the trigger and the words coming out of your mouth, a few seconds go by where everything is decided. Today, that window is occupied by the reflex. The whole dimension will work on putting a choice back in there.\n\nThe 5 reflexes, one by one. **Attacking** to take back control. **Justifying yourself** to throw the ball back. **Shutting down** to get to safety. **Fleeing** the room or the subject. **Smoothing things over at any cost**, giving in so it stops. In the same person, it's almost always the same one that comes out. And each one protects something precious: your need for respect, for safety, for calm or for connection. You can't choose in place of a reflex you can't see.\n\nAnother useful thing to see: each reflex wins in the short term and costs in the long term. Attacking gives you back your strength in the moment, and damages trust afterward. Silence puts you out of harm's way, and leaves «p» without an answer, facing a wall. Smoothing things over saves the evening, and erases you a little more each time. Seeing what your reflex costs you isn't condemning yourself: it's the first time you can put its price next to its service.\n\nThe signal varies from person to person: throat tightening, ears heating up, cold hands, a sudden urge to tidy up, speech speeding up, silence falling all at once. None is better than another. The only mistake would be looking for other people's signal instead of yours: it's a fingerprint, it's personal."
+      },
+      "exercices": [
+        {
+          "id": "GDC.1.S3.E1",
+          "type": "association",
+          "consigne": "Match each protective reflex to what it most often protects.",
+          "gauche": [
+            "attacking, raising your voice",
+            "shutting down, closing off",
+            "smoothing things over at any cost, giving in fast",
+            "fleeing, changing the subject or leaving the room"
+          ],
+          "droite": [
+            "your need to bring the pressure down right away",
+            "your need not to be crushed, to keep your place",
+            "your need for immediate safety, behind a wall",
+            "your need for the bond to survive the evening, whatever it costs"
+          ],
+          "paires": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          "feedback": "and the 5th reflex, justifying yourself, protects your need to be recognized as a good person."
+        },
+        {
+          "id": "GDC.1.S3.E2",
+          "type": "remise_en_ordre",
+          "consigne": "Put in order what happens inside you in the first 10 seconds of a fight.",
+          "items": [
+            "the words come out, or silence settles in",
+            "the word or tone that stings, the trigger",
+            "the automatic thought, something like \"it's always the same\"",
+            "the wave in your body, heat, heart, jaw",
+            "the protective reflex kicks in"
+          ],
+          "ordreCorrect": [
+            1,
+            3,
+            2,
+            4,
+            0
+          ],
+          "feedback": "the body reacts before clear thinking, and the reflex takes its place before any decision. That's why willpower alone is never enough in the middle of a fight."
+        },
+        {
+          "id": "GDC.1.S3.E3",
+          "type": "qcm",
+          "question": "Your dominant reflex in a fight is:",
+          "options": [
+            "a personality trait, stable and final",
+            "a learned protection, which can be spotted and changed",
+            "proof of what you truly feel for «p»",
+            "a matter of willpower, you just have to hold back"
+          ],
+          "bonneReponse": 1,
+          "feedback": "neither fate nor a test of love: a learned mechanism, so one that can be relearned. And since it fires before thinking, spotting it matters more than blaming yourself for it."
+        },
+        {
+          "id": "GDC.1.S3.E4",
+          "type": "qcm",
+          "question": "You feel the heat rising and the sentence \"I can't count on anyone here\" forming all by itself. What's happening inside you at this exact moment?",
+          "options": [
+            "you're noting a household fact, calmly",
+            "your alarm has been set off and your reflex is getting into place",
+            "you're just tired, it has nothing to do with the conflict",
+            "you're freely and calmly choosing your next words"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the laundry is the trigger, the wave is already there and the reflex is ready. Seeing it live is exactly the training of this level.",
+          "contexte": "You'd agreed that «p» would start the washing machine before leaving. You come home, nothing has run, the basket is overflowing."
+        },
+        {
+          "id": "GDC.1.S3.E5",
+          "type": "auto_positionnement",
+          "question": "Red thread of the level, midway point. After 3 days of observation, what's your real dominant reflex? (Also note separately what it mostly protects in you: your place and your respect, your calm, your safety, or the bond and the peace of the home.)",
+          "options": [
+            "Attack, raise your voice",
+            "Justify yourself, throw it back",
+            "Go quiet, shut down",
+            "Flee, change the subject or leave the room",
+            "Smooth things over at any cost, give in fast"
+          ],
+          "feedbackCommun": "lean on what you've really seen of yourself, not on the image you have of yourself. No reflex is a flaw, each one protects a need. Your answer is saved and will feed the verdict in session 5.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "GDC.1.F3",
+        "texte": "the alarm rings before thought, and your reflex answers before your decision. Attacking, justifying yourself, shutting down, fleeing, smoothing things over at any cost: none is a flaw, each one protects a need. Spotting it live opens a space between the alarm and your response. That's where everything is going to play out."
+      },
+      "action": {
+        "declencheur": "the next rise in tension, even a small one: a remark, a tone, a sigh.",
+        "action": "observe your body for 3 seconds, find where it rings, throat, chest, jaw or belly, and name it silently: \"alarm\".",
+        "variante": "outside any fight, tell «p» where your body rings first (\"for me, when it rises, it tightens right here\") and ask where it rings for «p».",
+        "varianteBis": "think back to the last time your reference fight happened and recall, from memory, where the signal rang in your body.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, we go back in time: your very first school of fighting was the living room of your childhood."
+    },
+    {
+      "numero": 4,
+      "titre": "your first school of fighting",
+      "rappels": [
+        {
+          "id": "GDC.1.S4.R1",
+          "type": "vrai_faux",
+          "affirmation": "The reflex of going quiet in a fight most often protects a need for immediate safety.",
+          "bonneReponse": true,
+          "feedback": "true. Silence is a shelter. The problem isn't the shelter, it's staying there at every disagreement."
+        },
+        {
+          "id": "GDC.1.S4.R2",
+          "type": "qcm",
+          "question": "Between the trigger and the words coming out, in order, what happens is:",
+          "options": [
+            "clear thought, then decision, then emotion",
+            "the wave in the body, the automatic thought, the reflex",
+            "nothing, the words come out directly",
+            "a long inner reflection"
+          ],
+          "bonneReponse": 1,
+          "feedback": "this chain is automatic, which is why spotting it matters more than willpower. Reflection will come, but later, when you've cooled down."
+        }
+      ],
+      "fiche": {
+        "titre": "the first handbook, you didn't write it",
+        "resume": "You learned conflict without knowing it, by watching the adults at home. That model left you an **inheritance**, a handbook: shouting teaches that conflict is **dangerous**, silences that it costs you **withdrawn love**, and parents who never argued leave blank pages, especially about **repair**. **Replaying** it or doing the **opposite** is still following it. Freedom starts when you see the model.",
+        "contenu": "Long before your first relationship, you went through years of training in conflict without knowing it, by watching how the adults at home got through, or avoided, disagreement. Shouting and slammed doors often teach that conflict is dangerous. Silences lasting days teach that disagreement is paid for in withdrawn love. And here's the most surprising lesson: parents who never argued in front of you are also an inheritance, and a heavy one. You didn't learn that disagreement is survivable, and above all you never saw a repair, those apologies and reunions that happened behind closed doors. Facing the handbook, 2 classic paths: replaying it as is, or taking the exact opposite. In both cases, it's still the handbook deciding for you.\n\nA clarification that changes everything: understanding your inheritance isn't putting your family on trial or finding yourself an excuse. \"I flare up fast because everyone shouted at home\" explains your reflex, it doesn't justify it, and above all it doesn't condemn you to it. This exploration has another, immediate benefit: your couple crosses 2 handbooks. If at your home disagreement exploded then passed, and in «p»'s family it was settled in silence and distance, then your 2 ways of living conflict are almost foreign languages. What you read as coldness may be, in «p»'s handbook, the polite way of handling a disagreement.\n\nAlso keep one thing in mind: what's most often missing from an inheritance isn't the fight, it's the repair. As an adult, you can give yourself the scenes you didn't see, and this dimension will train you to do that. If, on the other hand, stirring up your childhood brings up heavy things, this work has its place elsewhere: the Attachment and security dimension, or a professional if the weight is great.\n\nA common and puzzling case: mixed handbooks. 1 parent who exploded, the other who shut down, and you in the middle, with 2 contradictory lessons. If you recognize yourself, your reflex may change depending on who's across from you: you flare up with someone who goes quiet, you go quiet with someone who flares up. That isn't inconsistency, it's a double inheritance, and seeing it will spare you from looking for a single label."
+      },
+      "exercices": [
+        {
+          "id": "GDC.1.S4.E1",
+          "type": "qcm",
+          "question": "«p» doesn't react, as if it were the usual weather. For you, it's chilling. What have you probably just seen?",
+          "options": [
+            "proof that this family is toxic",
+            "the conflict handbook of «p»'s family, an inheritance different from yours, right before your eyes",
+            "a sign that «p» is hiding something from you",
+            "a situation to fix by explaining to them how to communicate better"
+          ],
+          "bonneReponse": 1,
+          "feedback": "nothing to fix in the moment: you're observing another way of living disagreement, the one «p» grew up in. Precious information, not a verdict.",
+          "contexte": "Meal with «p»'s family. «p»'s mother and father trade dry jabs, then move on to dessert as if nothing happened."
+        },
+        {
+          "id": "GDC.1.S4.E2",
+          "type": "tri",
+          "consigne": "Sort these inner sentences by their relationship to the family handbook.",
+          "categories": [
+            "Inheritance replayed",
+            "Opposite of the inheritance"
+          ],
+          "items": [
+            {
+              "texte": "\"at home it was shouting, so I shout, at least it's honest\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"at home it was shouting, so the slightest raised voice is forbidden here\"",
+              "categorie": 1
+            },
+            {
+              "texte": "\"at home we went quiet, so I go quiet\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"at home we went quiet, so I force discussions until the middle of the night\"",
+              "categorie": 1
+            },
+            {
+              "texte": "\"at home the cold lasted days, so I give the cold shoulder too\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"at home the cold lasted days, so I can't stand 1 hour of silence and I force contact\"",
+              "categorie": 1
+            }
+          ],
+          "feedback": "in all 6 cases, it's still the original handbook deciding."
+        },
+        {
+          "id": "GDC.1.S4.E3",
+          "type": "vrai_faux",
+          "affirmation": "Growing up without ever seeing your parents argue is a neutral inheritance, neither helpful nor harmful.",
+          "bonneReponse": false,
+          "feedback": "false. It's a handbook with blank pages: neither proof that disagreement is survivable, nor any model of repair. Many people raised this way panic at the first real fight in a couple, convinced it's all over."
+        },
+        {
+          "id": "GDC.1.S4.E4",
+          "type": "association",
+          "consigne": "Match each family pattern to the belief it most often installs.",
+          "gauche": [
+            "shouting, outbursts, slamming doors",
+            "polar freezes lasting several days",
+            "never a visible fight",
+            "fights followed by visible reconciliations"
+          ],
+          "droite": [
+            "\"disagreement is paid for in withdrawn love\"",
+            "\"conflict is a storm you can get through\"",
+            "\"conflict is dangerous, it destroys\"",
+            "\"couples who love each other don't fight\""
+          ],
+          "paires": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "feedback": "the 4th line exists too: some inheritances are a stroke of luck, and as an adult, you can give yourself the one you didn't receive."
+        },
+        {
+          "id": "GDC.1.S4.E5",
+          "type": "qcm",
+          "question": "What is knowing your inheritance really for?",
+          "options": [
+            "to explain to «p» why you're right to react that way",
+            "to spot the moments when the handbook answers for you, so you can take back the wheel",
+            "to establish your family's responsibility",
+            "to predict whether your couple will last"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the inheritance explains, it doesn't excuse and it doesn't condemn. Seeing it at work live is the only way to stop letting it write your fights."
+        }
+      ],
+      "memo": {
+        "id": "GDC.1.F4",
+        "texte": "your first handbook for fighting was written in the living room of your childhood: shouting, silences or blank pages. Replaying it or taking the exact opposite is still following it. Seeing it is starting to write your own, and the page most often missing is called repair."
+      },
+      "action": {
+        "declencheur": "tonight, in a calm moment, without screens.",
+        "action": "answer 2 questions in writing, 1 sentence each: in your childhood home, what did disagreement look like? And reconciliation, did you see it, or did it happen behind closed doors?",
+        "variante": "swap your answers with «p», out of simple curiosity: each person tells their handbook, nobody compares or ranks the families.",
+        "varianteBis": "write the typical fight scene of your childhood in 3 lines, then the sentence you promised yourself, something like \"me, never.\" See whether that promise still decides for you today.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, you put the 3 pieces together, lean, reflex, inheritance: your portrait facing conflict, and the first thing to do with it."
+    },
+    {
+      "numero": 5,
+      "titre": "your map of conflict",
+      "rappels": [
+        {
+          "id": "GDC.1.S5.R1",
+          "type": "vrai_faux",
+          "affirmation": "Taking the exact opposite of the family model means you've freed yourself from it.",
+          "bonneReponse": false,
+          "feedback": "false. The opposite is still a response to the handbook: it sets the direction, even backwards. Freedom starts when you see the model, not when you run from it."
+        },
+        {
+          "id": "GDC.1.S5.R2",
+          "type": "qcm",
+          "question": "The 3 conflict styles observed in couples who last:",
+          "options": [
+            "volatile, validating, avoidant",
+            "passive, aggressive, passive-aggressive",
+            "winner, loser, neutral",
+            "fast, slow, mixed"
+          ],
+          "bonneReponse": 0,
+          "feedback": "and none of the 3 is the right one: only the balance of the style and the match of the 2 leanings count."
+        }
+      ],
+      "fiche": {
+        "titre": "a map, not a cage",
+        "resume": "Combine your 3 pieces from the week: your **style lean** (flare up, talk it through, or avoid), your **protective reflex** and your **inheritance**. This profile isn't for boxing you in or excusing you. It's for **predicting**: you know where you'll slip before you slip. The change ahead fits in 1 moment: when the alarm wants to answer for you, slip in a **choice**.",
+        "contenu": "Your lean, your reflex and your inheritance together make up your relationship with conflict. Knowing this map changes something discreet but huge: a person who knows their map is no longer surprised by their own reactions, they see them coming. And the change isn't about becoming someone else: it's about putting a choice into 1 single moment, the one where the alarm rings and the reflex wants to answer for you. 1 moment, not 100. That's the moment the next 9 levels will equip, tool by tool.\n\nWhy spend 1 week observing before handing over any tool? Because a tool given to someone who can't see their reflex ends up serving the reflex. The person who attacks will turn the pause into a punishment, the person who avoids will use it to hide: same tool, 2 diversions. First see clearly, then the tools: that's the order that works.\n\n2 safeguards to finish. Your map describes your own mechanics: «p»'s doesn't belong to you. You can make hypotheses about their lean and their reflex, never impose them as diagnoses. The difference between \"I get the feeling you're running away\" and \"you're running away, like always\" will get real work further along in the dimension. And finally, your map moves: tiredness, stress, a busy period shift the lean and shorten the fuse. That's not a failure of observation, it's one more thing to observe.\n\nOne last word on what's next: the answers you saved this week don't go to sleep. Level 2 will reopen them to set its slow motion on your own reflex, and the following levels to measure the distance covered. Nothing you produce here is lost, everything gets reused.\n\nIn level 2, you'll run your reference fight in slow motion, frame by frame: you'll see the exact moment it tips, and that moment will become your best lever."
+      },
+      "exercices": [
+        {
+          "id": "GDC.1.S5.E1",
+          "type": "tri",
+          "consigne": "Sort these ways of using your profile.",
+          "categories": [
+            "Map use",
+            "Cage use"
+          ],
+          "items": [
+            {
+              "texte": "\"I know I flare up fast, so I say so when I feel it rising\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"I flare up, that's how it is, you have to deal with it\"",
+              "categorie": 1
+            },
+            {
+              "texte": "\"I know I avoid, so I suggest a specific time to talk about it again\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"I'm avoidant anyway, it'll never change\"",
+              "categorie": 1
+            },
+            {
+              "texte": "\"my inheritance shouts loud, I know it, I keep an eye on it\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"with the childhood I had, nobody can ask anything of me\"",
+              "categorie": 1
+            }
+          ],
+          "feedback": "the same self-knowledge in all 6 sentences: only the direction changes, predicting or locking yourself in."
+        },
+        {
+          "id": "GDC.1.S5.E2",
+          "type": "qcm",
+          "question": "Imagine your map says: volatile lean, attack reflex, shouting inheritance. What does it let you predict, right now?",
+          "options": [
+            "nothing, every situation is unique",
+            "the sentence that's already itching to come out, and the exact moment it will if you do nothing",
+            "that «p» is wrong, so flaring up is legitimate",
+            "that you have to swallow everything and smile"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the map doesn't tell you what to do yet: it shows you your slip 3 seconds before it happens. Those 3 seconds are all the space the next levels need.",
+          "contexte": "Saturday planned together for 2 weeks. The night before, «p» announces they have to help a friend move and suggests postponing."
+        },
+        {
+          "id": "GDC.1.S5.E3",
+          "type": "remise_en_ordre",
+          "consigne": "Put in order the 5 steps of a conflict well handled, the version this dimension will teach you step by step.",
+          "items": [
+            "repair, once the storm has passed",
+            "feel the alarm ring in your body",
+            "come back to the subject when cooled down, at the agreed time",
+            "name the need that was touched instead of attacking",
+            "ask for a real break if you're overwhelmed"
+          ],
+          "ordreCorrect": [
+            1,
+            3,
+            4,
+            2,
+            0
+          ],
+          "feedback": "today, you know how to do the 1st step: feel the alarm. Each of the next steps has its own level in the dimension. Many people can get through 1 or 2 of these steps, almost nobody all 5 in order: that's why it's learned."
+        },
+        {
+          "id": "GDC.1.S5.E4",
+          "type": "qcm",
+          "question": "The most accurate sentence:",
+          "options": [
+            "\"knowing my profile excuses me\"",
+            "\"knowing my profile lets me predict, so choose\"",
+            "\"my profile also describes «p»'s mechanics, we're bound to be alike\"",
+            "\"a profile is final\""
+          ],
+          "bonneReponse": 1,
+          "feedback": "the excuse closes, the prediction opens. And your map says nothing about «p»'s, which remains a hypothesis to explore."
+        },
+        {
+          "id": "GDC.1.S5.E5",
+          "type": "auto_positionnement",
+          "kicker": "Red thread verdict",
+          "rappelStockage": {
+            "exerciceId": "GDC.1.S1.P1",
+            "etiquette": "Your opening prediction (day 1)",
+            "repli": "Think back to the dominant reflex you'd guessed on the very first day, before the lessons."
+          },
+          "question": "Last pass, with a cool head: what's your dominant reflex, confirmed at the end of the week? (Then compare it with your day 1 prediction: right, to refine, or beside a blind spot.)",
+          "options": [
+            "Attack, raise your voice",
+            "Justify yourself, throw it back",
+            "Go quiet, shut down",
+            "Flee, change the subject or leave the room",
+            "Smooth things over at any cost, give in fast"
+          ],
+          "feedbackCommun": "the 3 outcomes are worth the same: confirming, refining or discovering yourself, you win all 3 times. Your verdict is saved and will serve as the starting point for level 2.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "GDC.1.F5",
+        "texte": "your profile, lean, reflex, inheritance, is a map, never a cage: it's for predicting, not excusing. The change doesn't ask you to become someone else: it fits in 1 moment, the one where the alarm wants to answer for you. The whole dimension will equip that moment."
+      },
+      "action": {
+        "declencheur": "within 7 days, a friction will probably show up, small or big. That's normal life in a couple.",
+        "action": "let it play out without forcing anything, with 1 single mission: catch your dominant reflex live, during, not after. Place your bet now, it'll be checked at the start of level 2: you'll see your reflex during the friction, you'll only see it afterward, or you won't see it at all. The 3 outcomes will teach you something different, and none is a failure.",
+        "variante": "tell «p» your full map in 3 sentences, lean, reflex, inheritance, and listen to theirs if it comes, without finishing it for them.",
+        "varianteBis": "reread your 3 saved answers from the week, day 1, day 3 and today, then write 1 summary sentence that begins with \"facing conflict, I'm someone who\".",
+        "varianteBisLabel": "Solo variation",
+        "saisie": {
+          "id": "GDC.1.S5.PRED",
+          "etiquette": "Your bet for level 2",
+          "placeholder": "I'll see my reflex during the friction / only afterward / not at all"
+        }
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "GDC.1.Q1",
+        "type": "qcm",
+        "question": "What best predicts the strength of a couple?",
+        "options": [
+          "how rarely they fight",
+          "the quality of the repair after friction",
+          "agreement on the big subjects",
+          "the absence of sensitive subjects"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "GDC.1.Q2",
+        "type": "vrai_faux",
+        "affirmation": "An avoidant-style couple, who play things down and let waves pass, is doomed in the long run.",
+        "bonneReponse": false
+      },
+      {
+        "id": "GDC.1.Q3",
+        "type": "qcm",
+        "question": "The most flammable pair of leanings:",
+        "options": [
+          "2 volatile",
+          "1 volatile with 1 avoidant",
+          "2 avoidant",
+          "1 validating with 1 volatile"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "GDC.1.Q4",
+        "type": "qcm",
+        "question": "Your dominant reflex in a fight is above all:",
+        "options": [
+          "a final personality trait",
+          "a learned protection, which can be spotted and changed",
+          "a conscious, calm choice",
+          "a reflection of your feelings for «p»"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "GDC.1.Q5",
+        "type": "vrai_faux",
+        "affirmation": "In the first seconds of a fight, the body reacts before clear thinking.",
+        "bonneReponse": true
+      },
+      {
+        "id": "GDC.1.Q6",
+        "type": "qcm",
+        "question": "Growing up without ever seeing your parents argue:",
+        "options": [
+          "is the ideal inheritance",
+          "is a neutral inheritance",
+          "is also an inheritance, with blank pages, especially about repair",
+          "guarantees a calm couple in adulthood"
+        ],
+        "bonneReponse": 2
+      },
+      {
+        "id": "GDC.1.Q7",
+        "type": "qcm",
+        "question": "Taking the exact opposite of the family model is:",
+        "options": [
+          "freeing yourself from it for good",
+          "still following it, backwards",
+          "proof of enough maturity",
+          "impossible"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "GDC.1.Q8",
+        "type": "qcm",
+        "question": "Your profile facing conflict is first for:",
+        "options": [
+          "excusing yourself, since it's your nature",
+          "predicting your slips so you can choose",
+          "diagnosing «p»'s mechanics",
+          "predicting the future of the couple"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "GDC.1.Q9",
+        "type": "qcm",
+        "question": "When your body gets overwhelmed in the middle of a discussion, racing heart, looping thoughts, the break that really lets the body come down lasts at least:",
+        "options": [
+          "2 minutes",
+          "20 minutes",
+          "all night",
+          "the time it takes to count to 10"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "GDC.1.Q10",
+        "type": "qcm",
+        "question": "The pursue-withdraw cycle, that dance where the more one insists, the more the other pulls away, is best fought by:",
+        "options": [
+          "pointing to the person who pursues as the problem",
+          "pointing to the person who withdraws as the problem",
+          "naming the cycle as your common enemy, to fight together",
+          "letting time settle the question"
+        ],
+        "bonneReponse": 2
+      }
+    ],
+    "messageValidation": "level 1 passed. You leave with your complete map, style lean, protective reflex, inheritance, and a named reference fight that you now see as mechanics to understand, no longer a trial to win. In level 2, you'll run your reference fight in slow motion, frame by frame: you'll see the exact moment it tips, and that moment will become your best lever.",
+    "messageEchec": "not yet, and that's useful information rather than a problem: this level lays the foundations of the whole dimension, so better to make them solid. Reread the lesson cards for sessions 2, 3 and 4, let 1 day go by, then retake the quiz. You'll be ready to pass soon, and what you consolidate now will carry the 9 levels that follow."
+  },
+  "sources": [
+    "Gottman, J. et Levenson, R. : les 3 styles de conflit (volatile, validant, évitant) et le constat que la qualité de la réparation prédit mieux la stabilité du couple que la fréquence des désaccords, travaux d'observation longitudinale.",
+    "Gottman, J. : la submersion physiologique (flooding) et la pause de récupération, mobilisées en rappel de la dimension Communication et écoute.",
+    "Johnson, S. : le cycle poursuite-retrait, issu de la thérapie centrée sur les émotions, utilisé en rappel croisé.",
+    "Bowlby, J. : la transmission des modèles familiaux de gestion du désaccord (modèles internes opérants), vulgarisée avec prudence.",
+    "Gollwitzer, P. : les intentions d'implémentation, arrière-plan du format des actions du jour."
+  ],
+  "special": null
+}

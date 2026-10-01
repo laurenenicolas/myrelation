@@ -1,0 +1,795 @@
+{
+  "id": "CFS.7",
+  "dimension": "confiance",
+  "niveau": 7,
+  "titre": "healthy transparency",
+  "phase": "pratiquer",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "seeing everything isn't everything",
+      "rappels": [
+        {
+          "id": "CFS.7.S1.R1",
+          "type": "qcm",
+          "question": "Jealousy measures:",
+          "options": [
+            "the love present in the couple",
+            "the fear of losing, at a volume set by each person's history",
+            "the reality of the facts"
+          ],
+          "bonneReponse": 1,
+          "feedback": "an alarm, not a fact detector. This level tackles one of its favorite playgrounds: what you can't see.",
+          "contexte": "Level 6."
+        },
+        {
+          "id": "CFS.7.S1.R2",
+          "type": "vrai_faux",
+          "affirmation": "Done well, checking up eventually puts doubt to rest for good.",
+          "bonneReponse": false,
+          "feedback": "false. A dose, not a cure: doubt always goes looking for the next proof. The real answer to a blank comes in session 4.",
+          "contexte": "Level 6."
+        },
+        {
+          "id": "CFS.7.S1.R3",
+          "type": "qcm",
+          "question": "The red line from level 6 is:",
+          "options": [
+            "any form of jealousy",
+            "snooping, demanding passwords, tracking location, isolating: control, never love",
+            "asking for reassurance out loud"
+          ],
+          "bonneReponse": 1,
+          "feedback": "love widens, control narrows. This line will be the foundation for the whole level.",
+          "contexte": "Level 6."
+        },
+        {
+          "id": "CFS.7.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Checking your prediction",
+          "rappelStockage": {
+            "exerciceId": "CFS.6.S5.PRED",
+            "etiquette": "Your level 6 bet (using your anti-doubt move once)",
+            "repli": "If you're starting the dimension at this level: welcome, there's no bet to check. In 1 sentence, how do you relate to transparency today: more of an everything-out-loud person, more of a secret-garden person, or somewhere in between? Keep it, it will shed light on your session 5."
+          },
+          "question": "Your level 6 bet: use your anti-doubt move once at the next wave, and note in 1 sentence what it changed. Where are you? (If you're starting the dimension here: welcome. Instead, note in 1 sentence how you relate to transparency today: more of an everything-out-loud person, more of a secret-garden person, or somewhere in between?)",
+          "options": [
+            "Used it and noted it",
+            "Used it, spotted it afterward",
+            "No wave this week"
+          ],
+          "feedbacksParOption": [
+            "great. Your sentence tells of a wave you got through differently, and that's exactly how an alarm threshold gets stronger again.",
+            "completely valid. The move happened, and awareness always arrives a little late at first.",
+            "that's a happy outcome, celebrate it as one. Your move is still chosen, and it will wait for the next swell without wearing out."
+          ],
+          "stocke": true
+        }
+      ],
+      "fiche": {
+        "titre": "quality, not volume",
+        "resume": "Healthy transparency is not a **volume**, saying everything or nothing. It is a **quality**: what concerns the relationship gets said. The rest splits into 2 zones, what you **offer** and what breathes in a **private garden**: your thoughts, your notebook, your friendships. A garden takes nothing from the couple, it feeds the person who walks in it. Total fusion smothers what it wanted to protect.",
+        "contenu": "Promise kept: level 6 ended with these words, \"In level 7, you'll discover healthy transparency: the difference between a secret that gnaws at you and a private garden that breathes, and why trust doesn't need to see everything.\" Here we are.\n\nWhere does the false dilemma come from? From mixing up 2 legitimate fears: the fear of secrets, which has good reasons to exist, since some secrets really do damage, and the fear of being swallowed up, just as well founded, since nobody breathes in a house without a single room of their own. The dilemma forces you to choose between the 2 fears. Healthy transparency honors both: zero secrets that concern the relationship, and a fully legitimate garden. A useful clarification right away: the garden is not a right to lie. You can say \"I care about it, it's mine,\" without ever saying \"it doesn't exist.\" The difference between those 2 sentences is exactly the subject of this week. Tomorrow, the 3 tests that sort almost everything. In session 3, what gets said and what gets offered. In session 4, the line inherited from level 6. In session 5, the two of you setting your dials."
+      },
+      "exercices": [
+        {
+          "id": "CFS.7.S1.E1",
+          "type": "vrai_faux",
+          "affirmation": "A couple's transparency is measured by the volume of what is shown: the more you show, the more transparent you are.",
+          "bonneReponse": false,
+          "feedback": "false. It's a quality, not a volume: what concerns the relationship gets said, and said well. A couple can show each other everything and still say the essential badly."
+        },
+        {
+          "id": "CFS.7.S1.E2",
+          "type": "qcm",
+          "question": "You know the garden. The key thing to remember here is:",
+          "options": [
+            "a living space needs air and a bit of mystery to stay fertile",
+            "any space that isn't shared is a threat",
+            "the garden is for hiding what you don't own up to"
+          ],
+          "bonneReponse": 0,
+          "feedback": "the private garden in this level is a cousin of that one: it takes nothing from the couple, it nourishes the person, and a nourished person comes back with something to offer.",
+          "contexte": "Bridge with Intimacy and desire (no prerequisite)."
+        },
+        {
+          "id": "CFS.7.S1.E3",
+          "type": "qcm",
+          "question": "Almost every evening, «p» writes a few pages in a notebook, then puts it away, neither showing it nor really hiding it. That notebook is:",
+          "options": [
+            "a worrying secret, to be cleared up quickly",
+            "a private garden: it takes nothing from you, it nourishes, and nothing about you is locked away in it on principle",
+            "a silent test to see whether you'll snoop"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the notebook ticks every box of the garden: it costs the relationship nothing, and it does good to whoever writes in it. Reading it on the sly, on the other hand, would tick every box of the red line. We'll come back to it in session 4."
+        },
+        {
+          "id": "CFS.7.S1.E4",
+          "type": "tri",
+          "consigne": "Sort each item: does trust need it, or does trust not need it?",
+          "categories": [
+            "Trust needs it",
+            "Trust doesn't need it"
+          ],
+          "items": [
+            {
+              "texte": "that what concerns the relationship gets said",
+              "categorie": 0
+            },
+            {
+              "texte": "reading every conversation",
+              "categorie": 1
+            },
+            {
+              "texte": "that offered transparency is welcomed well",
+              "categorie": 0
+            },
+            {
+              "texte": "permanent access to passwords",
+              "categorie": 1
+            },
+            {
+              "texte": "clear agreements about your dials",
+              "categorie": 0
+            },
+            {
+              "texte": "that every thought be reported",
+              "categorie": 1
+            }
+          ],
+          "feedback": "the right-hand column looks like security and produces surveillance. Trust feeds on the left: things said, a warm welcome, agreements."
+        },
+        {
+          "id": "CFS.7.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Snapshot 1 of the running thread. Your natural dial today, honestly, is more like:",
+          "options": [
+            "say everything, almost continuously: wide transparency",
+            "reserved: a wide garden, carefully chosen words",
+            "it varies by topic",
+            "it varies with how much trust there is at the moment"
+          ],
+          "feedbacksParOption": [
+            "say everything: a precious generosity, and this level will teach you that a garden doesn't betray it.",
+            "reserved: a respectable privacy, and you'll see how to announce it so it breathes instead of intrigues.",
+            "by topic: the most common dial, and tomorrow's 3 tests will give you its logic.",
+            "by trust: your dial tells the state of the relationship, and this level will give you finer settings than the mood of the moment."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "CFS.7.F1",
+        "texte": "healthy transparency is a quality, not a volume: trust doesn't need to see everything, it needs what concerns it to be said. And a couple with no private space at all is not stronger, it is more fragile."
+      },
+      "action": {
+        "declencheur": "when the question \"should I say it?\" or \"why am I not being shown?\" crosses my mind today.",
+        "action": "I set down the level's compass, what concerns the relationship gets said, the rest can breathe, and I note where my situation falls.",
+        "variante": "tonight, each share 1 example of a garden that does you good, without justifying it.",
+        "varianteBis": "note your natural dial as you observed it today, in 1 sentence.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the tool that sorts almost everything: a secret that gnaws, or a garden that breathes?"
+    },
+    {
+      "numero": 2,
+      "titre": "secret or garden?",
+      "rappels": [
+        {
+          "id": "CFS.7.S2.R1",
+          "type": "qcm",
+          "question": "Healthy transparency is:",
+          "options": [
+            "a volume: showing everything, all the time",
+            "a quality: what concerns the relationship gets said, and said well",
+            "an innate talent"
+          ],
+          "bonneReponse": 1,
+          "feedback": "what's said, what's offered, the garden: 3 zones. Today, the tool that sorts almost everything among them.",
+          "contexte": "Yesterday."
+        },
+        {
+          "id": "CFS.7.S2.R2",
+          "type": "vrai_faux",
+          "affirmation": "A couple with no private space at all is necessarily stronger.",
+          "bonneReponse": false,
+          "feedback": "false. Total fusion smothers what it wanted to protect. The garden nourishes the person, and the person nourishes the relationship."
+        }
+      ],
+      "fiche": {
+        "titre": "the 3 tests",
+        "resume": "A **secret** concerns the relationship, is kept out of fear, and **gnaws at you**. A **private garden** takes nothing from anyone and **nourishes**. To tell them apart, 3 tests: the **impact** if «p» found out, the weight of covering it up, and how it feels, nourishing or draining. The same content can be a garden for one person and a secret for another: impact decides, never the topic.",
+        "contenu": "A word about surprises, to clear up a common worry: the party being planned, the gift hidden in the closet. Technically, you're hiding something. In reality, it's a **garden with an end date**: kind, dated, and its weight is joyful. The 3 tests confirm it: the future impact is a pleasure, keeping it is a game, and it nourishes. Nothing to do with the secret that gnaws at you. Another practical case, trickier: the past. A **digested** past, which no longer affects the present, belongs to the garden. You don't have to dig up every chapter to be an honest person. A past that **still acts** on the couple's present, a debt, a tie that continues, a wound that governs your reactions, goes back through the impact test, and often moves into the zone of what gets said. Finally, if a classification stays truly undecided after the 3 tests, there is a 4th clue, very reliable: if you've been repeating \"I could say it, but later\" for weeks, the weight has already answered for you."
+      },
+      "exercices": [
+        {
+          "id": "CFS.7.S2.E1",
+          "type": "tri",
+          "consigne": "Sort each item: secret, or garden?",
+          "categories": [
+            "Secret",
+            "Garden"
+          ],
+          "items": [
+            {
+              "texte": "a hidden debt weighing on the joint account",
+              "categorie": 0
+            },
+            {
+              "texte": "your thoughts and daydreams on the commute",
+              "categorie": 1
+            },
+            {
+              "texte": "a friendship kept up while denying it",
+              "categorie": 0
+            },
+            {
+              "texte": "your notebook, your playlist, your solo walks",
+              "categorie": 1
+            },
+            {
+              "texte": "the birthday surprise being planned",
+              "categorie": 1
+            },
+            {
+              "texte": "regular contact disguised as rare contact",
+              "categorie": 0
+            }
+          ],
+          "feedback": "spot the pattern: the 3 secrets require cover-up and touch the relationship. The 3 gardens require nothing and take nothing. The surprise is a garden with an end date: its weight is joyful and dated."
+        },
+        {
+          "id": "CFS.7.S2.E2",
+          "type": "qcm",
+          "question": "300 euros of gear for your hobby, taken from the joint account, and that little urge to let the line on the statement slip by unnoticed. The honest classification is:",
+          "options": [
+            "a garden: my hobby is my business",
+            "a secret: the impact touches the shared budget and keeping it would take cover-up, so it gets said, and young",
+            "neither: we'll see if the question comes up"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the hobby is a garden, the line on the joint account is not: impact sorts, not the topic. And saying it this week costs 1 conversation. Saying it in 3 months will cost the conversation, plus the silence."
+        },
+        {
+          "id": "CFS.7.S2.E3",
+          "type": "vrai_faux",
+          "affirmation": "The same content can be a garden for one person and a secret for another.",
+          "bonneReponse": true,
+          "feedback": "true. It all depends on the impact and the weight in that particular couple. That's why dials are set by two people, never by copying another couple."
+        },
+        {
+          "id": "CFS.7.S2.E4",
+          "type": "qcm",
+          "question": "The 3 tests for sorting, in order, are:",
+          "options": [
+            "impact, weight, vitality",
+            "age, size, frequency",
+            "what loved ones think, morality, habit"
+          ],
+          "bonneReponse": 0,
+          "feedback": "if «p» found out, what would change? Do I have to cover up to keep it? Does it nourish me or gnaw at me? 3 questions, and almost everything sorts itself."
+        },
+        {
+          "id": "CFS.7.S2.E5",
+          "type": "qcm_multi",
+          "question": "Check what belongs to the private garden.",
+          "options": [
+            "thoughts and daydreams that belong only to you",
+            "a digested past, with no effect on the present",
+            "a friendship lived out in the open",
+            "an account quietly fed without the couple knowing",
+            "the surprise being planned for Saturday"
+          ],
+          "bonnesReponses": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "feedback": "the odd one out pays for its discretion with constant cover-up: the weight gives it away. The other 4 breathe without costing a single lie."
+        }
+      ],
+      "memo": {
+        "id": "CFS.7.F2",
+        "texte": "secret or garden? 3 tests: the impact on the other person, the weight to carry, what it does to you. The secret concerns the relationship and gnaws at you. The garden takes nothing from anyone and breathes. Impact decides, never the topic."
+      },
+      "action": {
+        "declencheur": "when I hesitate today between saying and keeping, on any subject.",
+        "action": "I run the 3 tests, impact, weight, vitality, and I sort: the zone of what gets said, or a garden that breathes.",
+        "variante": "tonight, each tell 1 surprise from the past, received or planned, and what was joyful about carrying it.",
+        "varianteBis": "note today's classification and the test that decided it.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the zone of what gets said and its secret fuel: a warm welcome."
+    },
+    {
+      "numero": 3,
+      "titre": "what gets said, what gets offered",
+      "rappels": [
+        {
+          "id": "CFS.7.S3.R1",
+          "type": "qcm",
+          "question": "What distinguishes a secret from a garden is:",
+          "options": [
+            "the subject involved",
+            "the impact on the other person and the weight to carry",
+            "how long the relationship has lasted"
+          ],
+          "bonneReponse": 1,
+          "feedback": "never the topic. Hence the 3 tests: impact, weight, vitality. Today: what to do with whatever moves into the zone of what gets said.",
+          "contexte": "Yesterday."
+        },
+        {
+          "id": "CFS.7.S3.R2",
+          "type": "vrai_faux",
+          "affirmation": "The birthday surprise being planned is a secret that gnaws at you.",
+          "bonneReponse": false,
+          "feedback": "false. A garden with an end date: kind, dated, with a joyful weight. The 3 tests sort it without hesitation."
+        }
+      ],
+      "fiche": {
+        "titre": "you get the transparency you welcome",
+        "resume": "What **concerns the relationship** gets said, no debate. The rest, **offered transparency**, is given freely, without being asked, and it nourishes most. A simple rule: **you get the transparency you welcome, not the kind you demand**. A well-received confession pays for the next ones, a punished one discourages them all. An unspoken thing that weighs on you gets said **young**, it ages badly.",
+        "contenu": "Why is the welcome so decisive? Because at the moment of confessing, the other person runs a silent calculation: what is it going to cost me to say it? If experience has shown that the price is a trial, the calculation will conclude with silence, not out of dishonesty, but out of learning. Welcoming doesn't mean applauding the content. You can welcome the confession, \"thank you for telling me right away,\" and deal with the problem, \"let's look together at how to make up for it.\" Both fit in the same sentence, and it's exactly the nuance of validating without agreeing, applied to honesty. On the practical side of the young unspoken thing: pick a calm moment, state the fact simply, add why you hadn't said it sooner, \"I was afraid of your reaction,\" \"I let it drag,\" and welcome the reaction without fighting it. 4 sentences almost always do the job. And if the unspoken thing is old and heavy, of a different caliber than late fees: level 8 will equip you for repairs, and you don't have to improvise alone facing a mountain."
+      },
+      "exercices": [
+        {
+          "id": "CFS.7.S3.E1",
+          "type": "qcm",
+          "question": "«p» tells you straight away when coming home: \"I missed the rent transfer, there are fees, I preferred to tell you right away.\" The welcome that builds is:",
+          "options": [
+            "how can you forget something like that, seriously?",
+            "thank you for telling me right away. Shall we look together at how to make up for it?",
+            "yeah, right. I'll end up handling everything around here anyway"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the spontaneous confession is a gift of trust: a trial would tax it, sarcasm would discourage it. The welcome doesn't validate the oversight, it funds the honesty of the next 10 times."
+        },
+        {
+          "id": "CFS.7.S3.E2",
+          "type": "vrai_faux",
+          "affirmation": "Punishing a confession with a trial makes the next confession more likely.",
+          "bonneReponse": false,
+          "feedback": "false. Exactly the opposite: the other person's silent calculation learns the price, and concludes with silence. You get the transparency you welcome."
+        },
+        {
+          "id": "CFS.7.S3.E3",
+          "type": "association",
+          "consigne": "Match each behavior with its nature.",
+          "gauche": [
+            "making up falsehoods",
+            "knowingly letting someone believe something false on a subject that concerns the other",
+            "not recounting every detail of your day",
+            "saying spontaneously what matters, without being asked"
+          ],
+          "droite": [
+            "normal sorting, which owes no one a report",
+            "active lying, which breaks the integrity brick",
+            "offered transparency, the kind that nourishes most",
+            "the omission that covers up, a disguised secret"
+          ],
+          "paires": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          "feedback": "the false dilemma lumped these 4 behaviors into 2 camps. The finer map shows 4, and only the first 2 damage trust."
+        },
+        {
+          "id": "CFS.7.S3.E4",
+          "type": "qcm",
+          "question": "An unspoken thing that starts to weigh on you:",
+          "options": [
+            "waits for the perfect moment, in a few months",
+            "gets said young: every week makes it heavier and more suspect",
+            "dilutes on its own over time"
+          ],
+          "bonneReponse": 1,
+          "feedback": "young, it costs 1 conversation. Old, it costs the conversation plus the silence that came before it. The best moment was early, the 2nd best is now."
+        },
+        {
+          "id": "CFS.7.S3.E5",
+          "type": "auto_positionnement",
+          "question": "Snapshot 2 of the running thread, in full confidence: you don't have to name the content, only the category. Your unspoken thing that weighs on you today is:",
+          "options": [
+            "none right now, my zone of what gets said is up to date",
+            "a small one: an expense, a slip, a detail covered up",
+            "a conversation avoided for a while",
+            "a wave of insecurity never voiced"
+          ],
+          "feedbacksParOption": [
+            "none: a lovely zone of what gets said. Session 5 will offer you a project on the giving side or the welcoming side.",
+            "a small one: the best size to practice on, 4 sentences will do, and session 5 invites you to it.",
+            "a conversation avoided: the most common of the silent debts, and the young-unspoken protocol applies to it piece by piece.",
+            "a wave never voiced: level 6 gave you reassurance out loud, this level gives you the occasion: the 2 meet here."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "CFS.7.F3",
+        "texte": "you get the transparency you welcome, not the kind you demand: a well-received confession funds all the next ones, a punished one discourages them all. And an unspoken thing that weighs on you gets said young, it always ages badly."
+      },
+      "action": {
+        "declencheur": "when an occasion for spontaneous transparency comes up today, a slip, a detail that matters, a wave.",
+        "action": "I offer it right away, in 1 simple sentence, without waiting to be asked.",
+        "variante": "if «p» offers you transparency today, welcome it first, \"thank you for telling me,\" before any other reaction.",
+        "varianteBis": "note what your offered transparency cost you, and what it brought you.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the line inherited from level 6, and the art of answering blanks without writing a novel."
+    },
+    {
+      "numero": 4,
+      "titre": "the garden and the line",
+      "rappels": [
+        {
+          "id": "CFS.7.S4.R1",
+          "type": "qcm",
+          "question": "You get the transparency:",
+          "options": [
+            "you demand, by insisting enough",
+            "you welcome: each well-received confession funds the next ones",
+            "you earn through seniority"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the other person's silent calculation remembers the price of the last confession. Today, the other side: what is never demanded.",
+          "contexte": "Yesterday."
+        },
+        {
+          "id": "CFS.7.S4.R2",
+          "type": "vrai_faux",
+          "affirmation": "Actively lying and not recounting every detail of your day are the same thing.",
+          "bonneReponse": false,
+          "feedback": "false. Making up falsehoods breaks integrity. Sorting your day is normal. The finer map distinguishes 4 behaviors, not 2 camps."
+        }
+      ],
+      "fiche": {
+        "titre": "what is offered can't be extracted",
+        "resume": "Demanding **total transparency**, passwords, reports, permanent access, is **control**, never love. Transparency is **offered**, it is not **extracted**: extracted, it feeds the loop and creates the very secret it wanted to prevent. Facing a blank, a short account, a missing detail: sort the facts, write the generous hypothesis, and if the wish to know is real, ask an open question, never a demand.",
+        "contenu": "A serious paragraph, in the direct line of level 6. If total transparency is demanded of you daily, accounts to give about outings, spending, messages, friendships, with a price to pay for every shadowy zone, this is not a couple's dial to negotiate: it is the red line, and it carries the same name as in level 6, control. In France, call 3919 (free, anonymous) or 17 in immediate danger. Elsewhere, contact your local domestic violence helpline. They are there to talk it through, even if you only have questions. And in the other direction, the same courage: if you catch yourself demanding accounts, stopping the demands comes before any discussion, and asking a therapist for help is nothing to be ashamed of. For all other couples, the vast majority, keep the everyday version of the rule: when you're dying to know, offer an opportunity instead of setting a trap. An open \"tell me about it\" in the evening gathers, over the weeks, far more than any interrogation has ever extracted."
+      },
+      "exercices": [
+        {
+          "id": "CFS.7.S4.E1",
+          "type": "qcm",
+          "question": "Demanding passwords, accounts, and access to everything, in the name of transparency:",
+          "options": [
+            "is the normal price of an honest couple",
+            "is the red line from level 6: control, never love, whatever the argument",
+            "is proof of commitment"
+          ],
+          "bonneReponse": 1,
+          "feedback": "\"if you have nothing to hide, show me\" is the sneakiest disguise of the line: it turns a basic right, privacy, into a confession. Transparency is offered, it is not extracted."
+        },
+        {
+          "id": "CFS.7.S4.E2",
+          "type": "association",
+          "consigne": "Facing a blank, match each response with its nature.",
+          "gauche": [
+            "the blank itself: a short account, a missing detail",
+            "the level 6 sorting",
+            "the open question",
+            "the demand for a report"
+          ],
+          "droite": [
+            "\"tell me, how was it?\": the encounter",
+            "a page where the novel loves to write",
+            "the interrogation that creates silence",
+            "the fact on one side, the story on the other"
+          ],
+          "paires": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          "feedback": "2 tools fill the blank without damaging it, sorting and the open question. The demand fills the blank with silence for the next 10 times."
+        },
+        {
+          "id": "CFS.7.S4.E3",
+          "type": "qcm",
+          "question": "«p» comes home from lunch with a longtime friend: it was good. And not much more. The blank itches. The level's answer is:",
+          "options": [
+            "the inventory: who was there, what did you talk about, until exactly what time?",
+            "sort: the fact, one lunch and a short account. The novel, everything else. Generosity, and if the wish is real, 1 open question: \"tell me, how's he doing?\"",
+            "sulk at the blank until it finally comes out"
+          ],
+          "bonneReponse": 1,
+          "feedback": "a short account is a tiny fact, not proof: some happy lunches fit in 3 words. The open question offers a door. The inventory installs a security checkpoint."
+        },
+        {
+          "id": "CFS.7.S4.E4",
+          "type": "vrai_faux",
+          "affirmation": "Transparency is offered, it is not extracted: extracted, it feeds control instead of feeding trust.",
+          "bonneReponse": true,
+          "feedback": "true. And the perverse effect always follows: under surveillance, everything becomes a hiding place, even the innocent. Control creates the secret it feared."
+        },
+        {
+          "id": "CFS.7.S4.E5",
+          "type": "remise_en_ordre",
+          "consigne": "Put the full response to an itchy blank in order.",
+          "items": [
+            "write the most generous hypothesis that fits the facts",
+            "notice the blank and name the itch: \"huh, a blank, and my novel is warming up\"",
+            "choose: let it breathe, or ask 1 open question, never a demand",
+            "sort: the fact on one side, the novel on the other"
+          ],
+          "ordreCorrect": [
+            1,
+            3,
+            0,
+            2
+          ],
+          "feedback": "the level 6 protocol, adjusted to the level 7 terrain. Notice the end: 2 honorable exits, and neither is called an investigation."
+        }
+      ],
+      "memo": {
+        "id": "CFS.7.F4",
+        "texte": "transparency is offered, it is not extracted: demanding to see everything is control, and control creates the very secret it claimed to prevent. Facing the blank: sorting, generosity, the open question."
+      },
+      "action": {
+        "declencheur": "when a blank itches today, a short account, a missing detail.",
+        "action": "I run the protocol, name it, sort, write generously, then let it breathe or ask 1 open question, never a demand.",
+        "variante": "tonight, offer 1 opportunity instead of a trap, an open \"tell me about it,\" and let whatever comes come.",
+        "varianteBis": "note today's blank, and the novel you didn't write.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, we set your dials as a pair, and you learn to announce your garden."
+    },
+    {
+      "numero": 5,
+      "titre": "the couple's dials",
+      "rappels": [
+        {
+          "id": "CFS.7.S5.R1",
+          "type": "qcm",
+          "question": "The demand for total transparency, passwords and reports:",
+          "options": [
+            "is a dial like any other",
+            "falls under the red line of control, inherited from level 6",
+            "proves a demanding love"
+          ],
+          "bonneReponse": 1,
+          "feedback": "what is offered can't be extracted. Today, what is truly set together: the legitimate dials.",
+          "contexte": "Yesterday."
+        },
+        {
+          "id": "CFS.7.S5.R2",
+          "type": "vrai_faux",
+          "affirmation": "The 3 tests for sorting are impact, weight, and vitality.",
+          "bonneReponse": true,
+          "feedback": "true. If the other person found out, what would change? Do I cover up to keep it? Does it nourish me or gnaw at me? They'll be used one last time today.",
+          "contexte": "Back to session 2."
+        }
+      ],
+      "fiche": {
+        "titre": "your settings, yours",
+        "resume": "There is **no universal standard** of transparency: each couple sets its own **dials** (exes, nights out, money, phones), and what matters is that they are **chosen by both of you**, not imposed or guessed. Hence the dials conversation, 10 quiet minutes. One last tool: **announcing your garden** instead of hiding it. A declared garden is no longer a blank where the novel gets written.",
+        "contenu": "3 finer points to close the level. First, dials **move**: a birth, a move, a hardship shifts them, and that's normal. The dials conversation is not a contract carved in stone, it's an appointment you take up again when life changes. The full and lasting version will be written at level 10, in your charter. Next, an asymmetry of dials is not an injustice: you can have a wide garden and «p» a tiny one, or the other way around. As long as both are chosen and announced, nothing is wrong. The problem is never the size of the garden, it's the cover-up it demands or the fear it shelters. Finally, if this conversation brings up an unspoken thing heavier than expected, a real stone, not late fees, don't force it through that evening: level 8 arrives for exactly that, with the full grammar of repair. Name the stone, promise it an appointment, and arrive at level 8 with it.\n\nThe promise of level 8: In level 8, you consolidate the whole path and learn to repair trust that has been damaged: acknowledge without justifying, repair without punishing yourself, start again without pretending."
+      },
+      "exercices": [
+        {
+          "id": "CFS.7.S5.E1",
+          "type": "qcm_multi",
+          "question": "Check what makes up healthy transparency, full version.",
+          "options": [
+            "what concerns the relationship gets said, and young when it weighs on you",
+            "spontaneous transparency is offered",
+            "the garden is announced in the open instead of taken on the sly",
+            "confessions are welcomed without a trial",
+            "everything is shown on request"
+          ],
+          "bonnesReponses": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "feedback": "4 pieces that hold together, and one intruder: everything shown on request, which belongs to the red line, not to trust."
+        },
+        {
+          "id": "CFS.7.S5.E2",
+          "type": "qcm",
+          "question": "You dream of keeping your Wednesday evenings for a drawing class, all your own. But announcing it feels a little intimidating. The level's move is:",
+          "options": [
+            "invent late meetings on Wednesdays, it's simpler",
+            "announce it in the open: \"I'd like to keep my Wednesday evenings for myself, a drawing class, it recharges me and it takes nothing from us\"",
+            "give it up in silence, and regret it in silence too"
+          ],
+          "bonneReponse": 1,
+          "feedback": "taken on the sly, your garden becomes a secret with fake meetings to maintain. Given up, it becomes a grudge. Announced, it breathes, and it leaves no blank for the other person's novel."
+        },
+        {
+          "id": "CFS.7.S5.E3",
+          "type": "qcm",
+          "question": "Announcing your garden protects it because:",
+          "options": [
+            "it forces the other person to accept it without discussion",
+            "a declared garden is no longer a blank where the novel gets written: it's a known place on the map",
+            "it saves you from having to tend it"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the novel only writes on blanks. An announced Wednesday is a peaceful fact. A mysterious Wednesday is a page offered to doubt."
+        },
+        {
+          "id": "CFS.7.S5.E4",
+          "type": "vrai_faux",
+          "affirmation": "Control creates the very secret it claimed to prevent.",
+          "bonneReponse": true,
+          "feedback": "true. Under surveillance, everything becomes a hiding place, even the innocent. Trust obtains through welcome what control will never extract."
+        },
+        {
+          "id": "CFS.7.S5.E5",
+          "type": "auto_positionnement",
+          "kicker": "Running thread verdict",
+          "question": "Running thread verdict. Your transparency project for the week is:",
+          "options": [
+            "say 1 young unspoken thing, in 4 simple sentences",
+            "announce 1 garden in the open, instead of taking it on the sly",
+            "offer 1 spontaneous transparency a day",
+            "welcome «p»'s next transparency without a trial"
+          ],
+          "feedbacksParOption": [
+            "the young unspoken thing: the most courageous of the 4, and the most rewarding: it costs 1 conversation now, instead of the silence plus the conversation later.",
+            "the announced garden: elegance itself: you offer an up-to-date map instead of a blank to turn into a novel.",
+            "the daily offering: the project that nourishes fastest, 1 sentence a day is enough.",
+            "the welcome: the invisible project that funds all the others: you get the transparency you welcome."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "CFS.7.F5",
+        "texte": "announce your garden instead of taking it on the sly: a declared garden is no longer a blank where the novel gets written. And set your dials together: there is no universal standard, only settings chosen as a pair."
+      },
+      "action": {
+        "declencheur": "when my transparency project meets its occasion this week.",
+        "action": "I apply it once, and I note in 1 sentence what it changed, in me, in the other person, or between us.",
+        "variante": "propose the dials conversation to each other, 10 quiet minutes, using the 4 steps on the lesson card.",
+        "varianteBis": "keep your sentence carefully, it opens level 8.",
+        "varianteBisLabel": "Solo variation",
+        "saisie": {
+          "id": "CFS.7.S5.PRED",
+          "etiquette": "Your bet for level 8",
+          "placeholder": "What my transparency project, applied once, changed (in me, in the other person, or between us), noted in 1 sentence: used and noted, used and spotted afterward, or no occasion this week"
+        }
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "CFS.7.Q1",
+        "type": "qcm",
+        "question": "Healthy transparency is:",
+        "options": [
+          "a volume: showing everything",
+          "a quality: what concerns the relationship gets said, the rest can be offered or breathe",
+          "an obligation to report"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "CFS.7.Q2",
+        "type": "qcm",
+        "question": "What distinguishes a secret from a private garden is:",
+        "options": [
+          "the topic: some topics are always secrets",
+          "the impact on the other person and the weight to carry",
+          "the duration"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "CFS.7.Q3",
+        "type": "vrai_faux",
+        "affirmation": "A surprise being planned is a secret that gnaws at you.",
+        "bonneReponse": false
+      },
+      {
+        "id": "CFS.7.Q4",
+        "type": "qcm",
+        "question": "The 3 tests for sorting are:",
+        "options": [
+          "impact, weight, vitality",
+          "age, size, price",
+          "friends' opinions, habit, morality"
+        ],
+        "bonneReponse": 0
+      },
+      {
+        "id": "CFS.7.Q5",
+        "type": "qcm",
+        "question": "A friend confides in you about a very hard time and asks for discretion. That evening, «p» senses you're preoccupied and asks about it. The right answer is:",
+        "options": [
+          "tell everything: in a couple, you tell each other everything",
+          "lie: nothing at all, everything's fine",
+          "the vault for other people's confidences, said plainly: a friend is going through a hard time, I can't say more, and it doesn't concern our relationship"
+        ],
+        "bonneReponse": 2
+      },
+      {
+        "id": "CFS.7.Q6",
+        "type": "qcm",
+        "question": "You get the transparency:",
+        "options": [
+          "you demand with enough persistence",
+          "you welcome: each well-received confession funds the next ones",
+          "you monitor"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "CFS.7.Q7",
+        "type": "vrai_faux",
+        "affirmation": "Demanding passwords and access to everything on principle falls under the red line of control.",
+        "bonneReponse": true
+      },
+      {
+        "id": "CFS.7.Q8",
+        "type": "qcm",
+        "question": "An unspoken thing that starts to weigh on you:",
+        "options": [
+          "waits for the perfect moment",
+          "gets said young: it always ages badly",
+          "is made up for with gifts"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "CFS.7.Q9",
+        "type": "qcm",
+        "question": "Checking up, when facing a doubt:",
+        "options": [
+          "puts the doubt to rest when it's complete",
+          "calms briefly and strengthens the doubt: the alarm threshold drops",
+          "has no effect"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "CFS.7.Q10",
+        "type": "vrai_faux",
+        "affirmation": "Reciprocity in vulnerability is triggered, it is not demanded.",
+        "bonneReponse": true
+      }
+    ],
+    "messageValidation": "congratulations, level 7 passed: you're now a gardener of a trust that breathes. You hold the finer map of the terrain, what gets said, what gets offered, what breathes, the 3 tests for sorting, the welcome that funds honesty, the line that is never crossed, and the art of announcing a garden instead of offering a blank to the novel. Your transparency project is under way, and your dials only need 10 quiet minutes. In level 8, you consolidate the whole path and learn to repair trust that has been damaged: acknowledge without justifying, repair without punishing yourself, start again without pretending.",
+    "messageEchec": "not 7 out of 10 yet, and this level is subtler than it looks: it takes apart a dilemma everyone has carried for a long time. Reread the lesson card from session 2 for the 3 tests and the one from session 3 for the welcome, then come back when you feel ready. Your garden isn't going anywhere: it's waiting for you, and it has every right to exist."
+  },
+  "sources": [
+    "Sissela Bok, Secrets : la distinction ethique entre le secret et la vie privee, et le poids que le secret fait porter a qui le garde.",
+    "Anita Vangelisti, les travaux sur les secrets dans les familles et les couples : ce qui separe les secrets qui pesent sur la relation des sujets simplement prives.",
+    "Esther Perel, Mating in Captivity : l'espace personnel et la part de mystere comme oxygene du lien, contre la fusion qui etouffe ce qu'elle voulait proteger.",
+    "John Gottman, What Makes Love Last : la confiance nourrie par la transparence offerte au quotidien, et abimee par la surveillance."
+  ],
+  "special": null
+}

@@ -1,0 +1,872 @@
+{
+  "id": "GDC.7",
+  "dimension": "gestion_conflits",
+  "niveau": 7,
+  "titre": "perpetual problems",
+  "phase": "pratiquer",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "the discovery, 2 in 3 will come back",
+      "rappels": [
+        {
+          "id": "GDC.7.S1.R1",
+          "type": "qcm",
+          "question": "Your 2 memories of the fight differ. The debrief starts from the idea that:",
+          "options": [
+            "one of you is wrong",
+            "there are 2 movies, both true and both incomplete, and the goal is for each of you to see the other's",
+            "the truth will come out in the details",
+            "it's better not to compare"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the trial looks for a winner, the debrief looks for 2 viewers: this level will put the 2 movies to deeper use.",
+          "contexte": "Level 6."
+        },
+        {
+          "id": "GDC.7.S1.R2",
+          "type": "qcm",
+          "question": "The adjustment that holds, at the end of a debrief:",
+          "options": [
+            "\"I won't do it again\"",
+            "\"we'll be careful\"",
+            "\"here's what I'll do instead,\" concrete and checkable in 1 month",
+            "\"you change first\""
+          ],
+          "bonneReponse": 2,
+          "feedback": "instead, on your side, observable: this level will show what happens to the adjustment when the problem itself never goes away.",
+          "contexte": "Level 6 again."
+        },
+        {
+          "id": "GDC.7.S1.R3",
+          "type": "qcm",
+          "question": "Right in the middle of a buildup, «p» tries a clumsy bit of self-mockery. The best reflex:",
+          "options": [
+            "\"don't change the subject\"",
+            "treat it as a bid: a 1 second truce, then gently back to the topic",
+            "ignore it",
+            "outbid it with jabs"
+          ],
+          "bonneReponse": 1,
+          "feedback": "catching a bid matters more than throwing one, and when in doubt, hypothesis over verdict. Bids are about to become vital on this level's topics.",
+          "contexte": "Level 6 still."
+        },
+        {
+          "id": "GDC.7.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Checking your prediction",
+          "rappelStockage": {
+            "exerciceId": "GDC.6.S5.PRED",
+            "etiquette": "Your level 6 bet",
+            "repli": "Think back to the bet you made at the end of level 6: using the after-protocol at the next snag."
+          },
+          "question": "In level 6, you bet on using the after-protocol at the next snag. Verdict?",
+          "options": [
+            "The debrief happened, calm and followed through",
+            "A repair came out (full apology, gesture or bid), no debrief yet",
+            "No chance to, or not this time"
+          ],
+          "feedbacksParOption": [
+            "perfect: you're about to find out why some flawless debriefs still aren't enough.",
+            "the debt is settled, the incident can wait: nothing lost.",
+            "good for your week, and today's work doesn't need a fresh snag."
+          ],
+          "stocke": true
+        }
+      ],
+      "fiche": {
+        "titre": "the discovery, 2 in 3 will come back",
+        "resume": "In couples that last, about **2 in 3 conflicts** are **perpetual**: they keep returning in new outfits because they come from a difference between 2 people, not an incident. Key idea: a **conflict** gets solved, a **difference** gets managed. Mixing them up wears you out, the fix fails and each blames the other. Happy couples have as many as anyone, but make them a dialogue, not a war.",
+        "contenu": "This proportion is a relief once you really take it in: the fights that keep coming back aren't a failure, they're just the nature of a couple. 2 real people stay 2 real people, and changing partners doesn't make the differences disappear, it only changes which ones you get. The goal was never zero disagreement. It's being able to live with the ones that remain.\n\nDon't get the meaning wrong: perpetual doesn't mean you have to put up with everything in silence. A difference gets managed, arranged, discussed for a lifetime. And some topics never fit this grid. Violence is not a difference of personality, it stays outside the frame, always.\n\nOne last point: intensity tells you nothing. A conflict that's easy to solve can be loud, and a difference can stay silent for 10 years. Session 2 will give you the full test. For now, keep this question in mind: does this disagreement have a solution we just haven't found yet, or does it have none because it's not that kind of problem?"
+      },
+      "exercices": [
+        {
+          "id": "GDC.7.S1.E1",
+          "type": "qcm",
+          "question": "The grid for this level distinguishes:",
+          "options": [
+            "small and big disagreements",
+            "the conflict, an incident that gets solved, and the difference, a lasting gap that gets managed",
+            "faults and reasons",
+            "calm fights and loud ones"
+          ],
+          "bonneReponse": 1,
+          "feedback": "mixing the 2 creates wear and tear: you don't repair a difference the way you repair an incident."
+        },
+        {
+          "id": "GDC.7.S1.E2",
+          "type": "association",
+          "consigne": "Match each disagreement to its likely box.",
+          "gauche": [
+            "the mechanic's appointment forgotten last week",
+            "one lives the home as an open party, the other as a quiet refuge, and always has",
+            "the dishwasher loaded any old way on Tuesday",
+            "one plans the vacation in January, the other decides the night before, every year"
+          ],
+          "droite": [
+            "difference: 2 ways of living in the world, to manage",
+            "conflict: an incident, to debrief and settle",
+            "difference: 2 relationships with time, to manage",
+            "conflict: a specific snag, fixable in 1 conversation"
+          ],
+          "paires": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          "feedback": "incidents have a date; differences have a history."
+        },
+        {
+          "id": "GDC.7.S1.E3",
+          "type": "vrai_faux",
+          "affirmation": "A couple that's really doing well ends up with no disagreements that come back.",
+          "bonneReponse": false,
+          "feedback": "false. Happy couples have as many perpetual problems as anyone: they make something else of them, a dialogue instead of a war. The goal was never zero disagreement."
+        },
+        {
+          "id": "GDC.7.S1.E4",
+          "type": "qcm",
+          "question": "This is probably:",
+          "options": [
+            "a poorly debriefed conflict: you need a 5th system",
+            "a difference: 2 relationships with time, and the systems fail because they treat an incident that doesn't exist",
+            "«p»'s bad will",
+            "your bad will"
+          ],
+          "bonneReponse": 1,
+          "feedback": "4 good solutions dead one after another is the classic sign you're trying to solve what should simply be managed. The rest of the level teaches you what to do instead.",
+          "contexte": "For 3 years, the same scene: you suggest planning the weekend by Tuesday, «p» prefers to wait and see, and every Saturday morning the debate comes back, despite 4 organization systems tried and then dropped."
+        },
+        {
+          "id": "GDC.7.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Red thread of the level, to start. Your perpetual problem candidate no. 1, the disagreement that comes back most often between you: what does it touch on? Time and organization, order and the home, the world, outings and family, money and priorities, or something not yet clear? (Also note how you feel facing it today: combative, still wanting to find the solution; worn out from going in circles; or curious to understand why it keeps coming back.)",
+          "options": [
+            "Time, organization, punctuality",
+            "Order, tidiness, the home",
+            "The world, outings, family, other people",
+            "Money, priorities, projects",
+            "Something else, or not clear yet"
+          ],
+          "feedbackCommun": "there's no right answer here: your 2 answers are saved, and session 5 will put your candidate through the full test.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "GDC.7.F1",
+        "texte": "about 2 in 3 conflicts are perpetual: they come back because they come from a difference between 2 people, not an incident. A conflict gets solved, a difference gets managed, and mixing them up wears the couple out for nothing. Happy couples have as many perpetual problems, they make them a dialogue, not a war."
+      },
+      "action": {
+        "declencheur": "tonight, 5 quiet minutes.",
+        "action": "list your 3 most frequent recurring disagreements, and put a provisional label on each: conflict or difference. In pencil, not marker, session 2 will refine it.",
+        "variante": "each make the list on your own, then compare. The overlaps between your 2 lists already say a lot.",
+        "varianteBis": "for your candidate no. 1, note how long it has existed. A disagreement older than most of your furniture is rarely a simple incident.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the full test to recognize a perpetual problem for sure, and stop wearing yourself out on it."
+    },
+    {
+      "numero": 2,
+      "titre": "the test, recognizing a perpetual problem",
+      "rappels": [
+        {
+          "id": "GDC.7.S2.R1",
+          "type": "qcm",
+          "question": "About 2 in 3 conflicts, in couples that last, are:",
+          "options": [
+            "avoidable with practice",
+            "perpetual: they come from a difference between 2 people and get managed instead of solved",
+            "the sign of a bad start",
+            "fixable with better communication"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the proportion doesn't measure failure, it describes nature: 2 real people stay 2 real people.",
+          "contexte": "Yesterday."
+        },
+        {
+          "id": "GDC.7.S2.R2",
+          "type": "vrai_faux",
+          "affirmation": "A perpetual problem is recognized by its intensity: it's louder than an ordinary conflict.",
+          "bonneReponse": false,
+          "feedback": "false. A fixable conflict can scream, a difference can whisper for years. The grid reads the nature of the disagreement, not the volume."
+        }
+      ],
+      "fiche": {
+        "titre": "the test, recognizing a perpetual problem",
+        "resume": "4 **signs**, you need several, not just 1: the **comeback in costume** (same scenario, new subject each time), **fixed positions** (each defends the same side from the start), the **solution graveyard** (several systems tried sincerely, all dead within weeks) and **weariness** (the topic tires you before it starts). 3 signs out of 4, and it's almost surely perpetual: put away the solving box, open the managing box.",
+        "contenu": "Why is the solution graveyard the most reliable sign? Because it rules out the easy explanation, bad will. When 2 people acting in good faith bury 4 systems in a row, the problem is no longer the follow-through, it's the diagnosis: you were trying to treat an incident that didn't exist. This finding blames no one, it clears everyone at once, you, «p», and the 4 systems.\n\nA word on what this test is not: an excuse. \"It's a perpetual problem\" must never become the line that buries every request, the map turned into a cage. You've known this trap since level 1. The perpetual problem describes the root of the disagreement, never a specific incident: forgetting an appointment is still a conflict to debrief, even when it grows on the ground of a difference about time. The incident gets settled, the ground gets managed, and both happen at the same time.\n\nOne last landmark, for borderline cases: some disagreements are mixed, a core of difference surrounded by fixable incidents. That's actually the most common case, and session 4 will give you the exact vocabulary to split it up. Until then, at the slightest doubt, handle today's incident with the tools from levels 4 to 6, and simply note the ground for this level."
+      },
+      "exercices": [
+        {
+          "id": "GDC.7.S2.E1",
+          "type": "tri",
+          "consigne": "Sort these 6 clues: sign of a perpetual problem, or sign of a simple conflict?",
+          "categories": [
+            "Sign of a perpetual problem",
+            "Sign of a simple conflict"
+          ],
+          "items": [
+            {
+              "texte": "the fight comes back under 4 different disguises in 1 year",
+              "categorie": 0
+            },
+            {
+              "texte": "it's the first time this topic has come up",
+              "categorie": 1
+            },
+            {
+              "texte": "3 systems tried, 3 abandoned",
+              "categorie": 0
+            },
+            {
+              "texte": "a good debrief was enough, the topic never came back",
+              "categorie": 1
+            },
+            {
+              "texte": "each of you could recite the other's lines by heart",
+              "categorie": 0
+            },
+            {
+              "texte": "the snag has a precise date and cause",
+              "categorie": 1
+            }
+          ],
+          "feedback": "incidents have a date and an exit, perpetual problems have a wardrobe and a subscription."
+        },
+        {
+          "id": "GDC.7.S2.E2",
+          "type": "vrai_faux",
+          "affirmation": "Labeling a disagreement \"perpetual\" means you never have to deal with the incidents it produces again.",
+          "bonneReponse": false,
+          "feedback": "false. The perpetual problem describes the ground, not today's incident: a forgotten appointment gets debriefed, a jab gets repaired, even on a difference's ground. It's a map, never an excuse."
+        },
+        {
+          "id": "GDC.7.S2.E3",
+          "type": "qcm",
+          "question": "What does the test say?",
+          "options": [
+            "the schedule was badly made, you need a 4th one",
+            "at least 3 signs (costumes, fixed positions, graveyard): it's a difference, so you change tools",
+            "«p» sabotages the schedules",
+            "you sabotage the schedules"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the graveyard clears everyone, schedules included: you were trying to treat an incident that didn't exist. The managing box opens tomorrow.",
+          "contexte": "In your home, it's the full house against the quiet house: «p» invites people over, you protect the silence, and it has gone on since you started living together. This month, the 3rd version of the guest schedule, already on life support."
+        },
+        {
+          "id": "GDC.7.S2.E4",
+          "type": "qcm",
+          "question": "The most reliable sign of a perpetual problem:",
+          "options": [
+            "the volume of the fights",
+            "the solution graveyard: several sincere systems, all dead",
+            "the length of the silences",
+            "how often you apologize"
+          ],
+          "bonneReponse": 1,
+          "feedback": "it rules out bad will as an explanation: when 2 people in good faith bury 4 systems, it was the diagnosis that was wrong, not their effort."
+        },
+        {
+          "id": "GDC.7.S2.E5",
+          "type": "association",
+          "consigne": "Match each reaction to an identified perpetual problem with its effect.",
+          "gauche": [
+            "launching a 5th, stricter system",
+            "declaring \"it's a perpetual problem\" to close every request",
+            "putting away the solving box, opening the managing box",
+            "concluding that the couple is broken"
+          ],
+          "droite": [
+            "the map turned into a cage: the phrase is used to bury the discussion",
+            "in fact, 2 in 3 perpetual problems exist everywhere, it's not a breakdown",
+            "guaranteed wear and tear: same diagnosis, same graveyard",
+            "the right move: change tools, not goals"
+          ],
+          "paires": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "feedback": "a perpetual problem is neither fixed nor buried: it gets managed, and that can be learned."
+        }
+      ],
+      "memo": {
+        "id": "GDC.7.F2",
+        "texte": "4 signs of a perpetual problem: the comeback in costume, fixed positions, the solution graveyard, weariness in advance. 3 out of 4 is enough. If 5 good solutions are dead, it wasn't a problem to solve: you put away the solving box and open the managing box. Today's incident still gets handled, the perpetual problem is a ground, not an excuse."
+      },
+      "action": {
+        "declencheur": "tonight, with yesterday's list at hand.",
+        "action": "run your candidate no. 1 through the 4 signs test, and confirm or correct the label. Count the solutions in the graveyard honestly, each one clears everyone a little more.",
+        "variante": "tell each other, with a smile, the best dead solution of your shared history. Humor already prepares the work of session 4.",
+        "varianteBis": "note the last 3 disguises of your perpetual problem. Seeing them lined up makes the scenario impossible to miss next time.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the discovery underneath: the dream hiding under every stubborn position."
+    },
+    {
+      "numero": 3,
+      "titre": "the dream under the position",
+      "rappels": [
+        {
+          "id": "GDC.7.S3.R1",
+          "type": "qcm",
+          "question": "The 4 signs of a perpetual problem:",
+          "options": [
+            "volume, length, frequency, seriousness",
+            "costumes, fixed positions, solution graveyard, weariness in advance",
+            "shouting, silences, doors, apologies",
+            "none, you just feel it"
+          ],
+          "bonneReponse": 1,
+          "feedback": "3 out of 4 is enough, and the graveyard is the most reliable: it clears everyone, diagnosis included.",
+          "contexte": "Yesterday."
+        },
+        {
+          "id": "GDC.7.S3.R2",
+          "type": "vrai_faux",
+          "affirmation": "Once a perpetual problem is identified, the only reasonable way out is to stop talking about it.",
+          "bonneReponse": false,
+          "feedback": "false. You stop trying to solve it, not talking about it: a perpetual problem is managed in a lifelong dialogue, and the incidents it produces are handled with the tools from levels 4 to 6."
+        }
+      ],
+      "fiche": {
+        "titre": "the dream under the position",
+        "resume": "Why are positions so stubborn? They aren't preferences, they're the visible part of a **dream**: a story, a value, a need the position protects. Under \"I want to plan\" may live a childhood of canceled plans. Negotiating **positions** unlocks nothing. Listening to the **dreams** beneath does: the question becomes \"what does this protect for you?\"",
+        "contenu": "How do you hold this conversation, in practice? Cool-headed, by appointment, far from any incident, with just 1 rule: while a dream is being told, the other person doesn't plead, doesn't correct, doesn't even reassure too fast. They listen and rephrase until the \"yes, that's it.\" The questions that open things up: \"what does this protect for you?\", \"where does that need come from?\", \"what would the worst look like if you gave in completely?\" You may be surprised by what comes out: most dreams have never been told, even after years, because no one had asked the question without a weapon in hand.\n\n2 safeguards. First, fairness: the 2 dreams are equal from the start. The one that seems smaller, order, punctuality, calm, protects something as alive as the big ones; ranking dreams is the fastest way to shut the conversation down. Second, the boundary: listening to a dream doesn't mean you have to analyze it. Where it comes from belongs to «p», and if the story touches deep fears, the Attachment and security dimension is its territory. Here, it's enough to know what the position protects, not to heal it.\n\nAnd if «p» doesn't want to tell it, or not yet? The usual rule: nothing is forced. Start with your own dream, discover it, tell it if you want. A dream offered opens more doors than a pushy question, and sometimes the other movie tells itself, weeks later."
+      },
+      "exercices": [
+        {
+          "id": "GDC.7.S3.E1",
+          "type": "qcm",
+          "question": "Your best reply:",
+          "options": [
+            "\"we're not counting every euro, your argument doesn't hold up\"",
+            "\"so under the pace there's security, never living through that fear again, is that it?\"",
+            "\"and my evenings, what do they protect, do you think?\"",
+            "\"you should see someone about that\""
+          ],
+          "bonneReponse": 1,
+          "feedback": "rephrase the dream until the \"yes, that's it,\" without pleading or correcting. Option a challenges what «p» lived through, c takes the floor back for you, d brushes off what was just shared.",
+          "contexte": "The perpetual problem about work: «p» chains projects and late evenings, you defend evenings together, same positions for years. At the dream appointment, you ask \"what does this pace protect for you?\" «p» answers: \"I watched my parents count every euro, I never want to live that again.\""
+        },
+        {
+          "id": "GDC.7.S3.E2",
+          "type": "association",
+          "consigne": "Match each stubborn position to a plausible dream underneath. Hypotheses, never verdicts.",
+          "gauche": [
+            "\"I want us to plan everything\"",
+            "\"I want to keep the house quiet\"",
+            "\"I want us to go out, to see people\"",
+            "\"I want us to keep a cash reserve\""
+          ],
+          "droite": [
+            "a refuge: a place where the world stops",
+            "solid ground: tomorrow taken care of",
+            "a safety net: never falling back like before",
+            "air: existing outside too, not shrinking"
+          ],
+          "paires": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          "feedback": "4 ordinary positions, 4 living things underneath: that's why they don't give way to arguments."
+        },
+        {
+          "id": "GDC.7.S3.E3",
+          "type": "qcm_multi",
+          "question": "While «p» tells their dream, what stays in the cloakroom? More than one answer expected.",
+          "options": [
+            "the defense of your position",
+            "rephrasing until the \"yes, that's it\"",
+            "correcting the facts of their story",
+            "the question \"where does that need come from?\"",
+            "the \"yes but concretely, what do we do\"",
+            "listening without reassuring too fast"
+          ],
+          "bonnesReponses": [
+            0,
+            2,
+            4
+          ],
+          "feedback": "the dream conversation has only one goal, seeing the movie underneath; the solution, if there is one, comes afterward, and elsewhere."
+        },
+        {
+          "id": "GDC.7.S3.E4",
+          "type": "qcm",
+          "question": "Why does negotiating a perpetual problem's positions always fail?",
+          "options": [
+            "because no one knows how to negotiate",
+            "because giving in on your position means giving in on what it protects: the dream holds firm, so the position does too",
+            "because you'd need a mediator",
+            "it doesn't fail with good will"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the position is the visible part: as long as what's underneath hasn't been heard, what's on top won't budge. It's a loyalty, not a whim."
+        },
+        {
+          "id": "GDC.7.S3.E5",
+          "type": "auto_positionnement",
+          "question": "Red thread of the level, midpoint check. Under your own position in your perpetual problem no. 1, what do you guess is there: a precise story whose origin you can see, a strong value without a single story, or nothing clear yet, and it intrigues you? (Also note how the idea of discovering the dream across from you feels today: curious, with a question already in mind; cautious, taking small steps; or not ready yet, you start with your own.)",
+          "options": [
+            "A precise story, I see where it comes from",
+            "A strong value, without a single story",
+            "Nothing clear yet, and it intrigues me"
+          ],
+          "feedbackCommun": "there's no right answer: your 2 choices are saved, and the session 5 contract will build on them.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "GDC.7.F3",
+        "texte": "the position in a perpetual problem is the visible part of a dream: a value, a story or a piece of identity that it protects. You unlock nothing by negotiating positions, but by listening to dreams: \"what does this protect for you?\", then rephrasing until the \"yes, that's it,\" without pleading. The 2 dreams are equal from the start."
+      },
+      "action": {
+        "declencheur": "tonight, alone with a sheet of paper, 10 minutes.",
+        "action": "write the dream under your own position in your perpetual problem no. 1: what it protects, where it comes from if you know. No one will read it, it's your own digging.",
+        "variante": "if the moment is right, offer «p» the dream conversation, by appointment, offering yours first. A dream offered opens more than a pushy question.",
+        "varianteBis": "also write your hypothesis, in pencil, about «p»'s dream. Hypothesis over verdict: it waits to be confirmed by «p».",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the big reversal: demilitarizing the topic, and negotiating the shell without touching the core."
+    },
+    {
+      "numero": 4,
+      "titre": "demilitarizing, the core and the shell",
+      "rappels": [
+        {
+          "id": "GDC.7.S4.R1",
+          "type": "qcm",
+          "question": "Under the stubborn position of a perpetual problem lives:",
+          "options": [
+            "stubbornness",
+            "a dream: a value, a story, a piece of identity that the position protects",
+            "a negotiating strategy",
+            "nothing, a position is a position"
+          ],
+          "bonneReponse": 1,
+          "feedback": "it's a loyalty, not a whim: as long as what's underneath isn't heard, what's on top won't budge.",
+          "contexte": "Yesterday."
+        },
+        {
+          "id": "GDC.7.S4.R2",
+          "type": "qcm",
+          "question": "The question that opens the dream conversation:",
+          "options": [
+            "\"why are you like this?\"",
+            "\"what does this protect for you?\"",
+            "\"so what do we do, concretely?\"",
+            "\"do you plan to change one day?\""
+          ],
+          "bonneReponse": 1,
+          "feedback": "then rephrase until the \"yes, that's it,\" without pleading or correcting. The solution, if there is one, comes afterward, and elsewhere."
+        }
+      ],
+      "fiche": {
+        "titre": "demilitarizing, the core and the shell",
+        "resume": "Once the dreams are heard, you don't solve the problem, you **demilitarize** it. Peace comes not from a solution but from taking the weapons out: **progress is measured by tone**. 2 tools. The **split**: the **core** (each person's dream, never negotiable) and the **shell** (schedules, frequency, exceptions, everything around it). And the **nickname**: naming the topic, \"our Saturday classic,\" so it stops being an ambush.",
+        "contenu": "Why is tone the real gauge? Because a perpetual problem doesn't threaten a couple through its content, but through its escalation: it's the four horsemen, contempt in the lead, that turn a livable difference into a permanent front. Demilitarized, the same disagreement becomes harmless: it comes back, you recognize it, you arrange a piece of the shell, and the evening goes on. The goal isn't for the topic to disappear, it's for it to cost almost nothing to get through.\n\nThe bargaining kitty, seen in the Love languages dimension, does exactly this job for the shell: each person puts in what they can offer and what they ask for. 2 rules. Deposits are voluntary: you offer what you can offer without betraying yourself, never a piece of the core. An exchange where one person gave up their dream isn't an agreement, it's a surrender that will come back. And exchanges are dated and open to revision: \"this season, a planned weekend for a free weekend, and we revisit it in June\" beats an eternal agreement, because a shell is alive.\n\nThe adjustment \"instead,\" seen in level 6, applies differently here: on a perpetual problem, it never targets the root, only the tone and the shell. \"next time our classic comes back, I'll call it by its nickname instead of escalating\" is a good adjustment. \"I'm going to convince them once and for all\" leads straight back to the graveyard."
+      },
+      "exercices": [
+        {
+          "id": "GDC.7.S4.E1",
+          "type": "vrai_faux",
+          "affirmation": "Making peace with a perpetual problem means finally finding the solution no one had seen.",
+          "bonneReponse": false,
+          "feedback": "false. Peace is demilitarization: the topic comes back, but it costs almost nothing to get through. Progress is measured by tone, not by settlement."
+        },
+        {
+          "id": "GDC.7.S4.E2",
+          "type": "qcm",
+          "question": "The split of a perpetual problem distinguishes:",
+          "options": [
+            "faults and reasons",
+            "the core, each person's non-negotiable dream, and the shell, everything that can be arranged around it",
+            "the past and the present",
+            "the serious and the light"
+          ],
+          "bonneReponse": 1,
+          "feedback": "you never touch the core, you negotiate the shell: schedules, frequency, exceptions, taking turns. An agreement made on a core is a surrender, not an agreement."
+        },
+        {
+          "id": "GDC.7.S4.E3",
+          "type": "qcm",
+          "question": "Which proposal negotiates the shell without touching the cores?",
+          "options": [
+            "\"fine, we stop inviting people, end of story\"",
+            "\"invite whoever you want, I'll adapt,\" said through clenched teeth",
+            "\"2 open Saturdays a month, 2 refuge Saturdays, and Sunday morning as a sanctuary for everyone: shall we try it until summer?\"",
+            "\"separate apartments, that way no more debate\""
+          ],
+          "bonneReponse": 2,
+          "feedback": "frequency, exceptions, a revision date: pure shell, no dream sold off. Options a and b sacrifice a core, d sacrifices the home.",
+          "contexte": "The full house against quiet house perpetual problem, with both dreams already heard: a refuge for one, air for the other."
+        },
+        {
+          "id": "GDC.7.S4.E4",
+          "type": "qcm",
+          "question": "The bargaining kitty, where each person puts in what they can offer and what they ask for, applies to a perpetual problem with 1 strict rule:",
+          "options": [
+            "you put everything in, core included, to prove your good faith",
+            "deposits stay on the shell, voluntary, dated and open to revision: never a piece of a dream",
+            "«p» has to put in first",
+            "a deposit is an eternal commitment"
+          ],
+          "bonneReponse": 1,
+          "feedback": "a kitty where someone has put in their core creates a surrender, not an agreement: the shell gets traded, the dream gets respected.",
+          "contexte": "Bridge to the Love languages dimension, level 9."
+        },
+        {
+          "id": "GDC.7.S4.E5",
+          "type": "remise_en_ordre",
+          "consigne": "Put the demilitarization of a perpetual problem in order.",
+          "items": [
+            "negotiate a piece of shell, dated and open to revision, with the bargaining kitty",
+            "listen to the 2 dreams, rephrased until the \"yes, that's it\"",
+            "recognize the perpetual problem with the 4 signs test",
+            "give it a nickname, and name it instead of replaying it"
+          ],
+          "ordreCorrect": [
+            2,
+            1,
+            3,
+            0
+          ],
+          "feedback": "you identify, you listen, you disarm, and only then do you arrange: negotiating the shell before hearing the cores leads straight back to the graveyard."
+        }
+      ],
+      "memo": {
+        "id": "GDC.7.F4",
+        "texte": "you don't solve a perpetual problem, you demilitarize it: progress is measured by tone. The split: the core (the dream, never negotiated) and the shell (schedules, frequency, exceptions), the only material of the bargaining kitty, in voluntary, dated, revisable deposits. The nickname turns the ambush into an old companion. The adjustment for a perpetual problem targets tone and shell, never the root."
+      },
+      "action": {
+        "declencheur": "tonight, cool-headed, with yesterday's digging at hand.",
+        "action": "split your perpetual problem no. 1 on a sheet into 2 columns: each person's core as you understand it today, and 3 pieces of shell that can be arranged. Stay in pencil for «p»'s core.",
+        "variante": "find the nickname for your classic together. A good nickname makes you both smile: if it stings either of you, it's a disguised sarcasm, look for another.",
+        "varianteBis": "write your perpetual problem adjustment, 1 sentence about what you'll do instead, on the tone or the shell, checkable in 1 month.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the assembly: the perpetual problem contract, and the verdict on your witness fight."
+    },
+    {
+      "numero": 5,
+      "titre": "the perpetual problem contract",
+      "rappels": [
+        {
+          "id": "GDC.7.S5.R1",
+          "type": "qcm",
+          "question": "Progress on a perpetual problem is measured by:",
+          "options": [
+            "the topic disappearing",
+            "tone: the day the classic can be discussed without weapons, the war is over, disagreement intact",
+            "the number of solutions found",
+            "who gives in more often"
+          ],
+          "bonneReponse": 1,
+          "feedback": "demilitarize, don't solve: the topic comes back, it costs almost nothing to get through.",
+          "contexte": "Yesterday."
+        },
+        {
+          "id": "GDC.7.S5.R2",
+          "type": "qcm",
+          "question": "For years, the Sunday night fight keeps coming back, sometimes about Monday's suitcase, sometimes about bedtime, sometimes about what to watch on TV, identical positions, 3 organizations buried, tiredness at the mere announcement of the topic. The diagnosis:",
+          "options": [
+            "a poorly debriefed conflict",
+            "a perpetual problem: costumes, fixed positions, graveyard, weariness, all 4 signs",
+            "bad will on both sides",
+            "a TV problem"
+          ],
+          "bonneReponse": 1,
+          "feedback": "4 signs out of 4: you put away the solving box, you open the managing box, dreams first.",
+          "contexte": "Back to the test (session 2)."
+        }
+      ],
+      "fiche": {
+        "titre": "the perpetual problem contract",
+        "resume": "Last assembly of the phase: the **contract** for your perpetual problem no. 1, 5 lines to file with your other cards. The **nickname**, the 2 **cores** in 1 sentence each, the **adjusted shell** (dated, open to revision), the **gridlock signal** and its agreed gesture, and the usual escape route if things heat up. Bonus: a tamed perpetual problem becomes a place of intimacy, knowing «p» where few go.",
+        "contenu": "A word on your witness fight, since its moment has come: run it through the 4 signs test, honestly. If it's a perpetual problem, everything the dimension taught you stays true: the incidents it produces get handled and debriefed, and its root changes regime, dreams, shell, nickname, contract. If it's a fixable conflict, that's excellent news of a different kind: the tools from levels 4 to 6 will eventually get the better of it. Both verdicts are wins, because both finally give you the right toolkit.\n\nOn the contract, one clarification: it's a living document, not an agreement carved in marble. The shell gets renegotiated on the planned dates, the cores get sharper as the dreams are told, the nickname can change if the humor wears thin. Rereading it from time to time, cool-headed, is part of how it's used.\n\nAnd one last boundary: some perpetual problems touch topics that have a whole dimension of their own, desire, trust, life plans. The contract makes them livable day to day, their deeper exploration will happen there, with their own tools. Managing isn't running away: it's giving each project its right address.\n\nPromise for level 8: in level 8, you'll consolidate the whole phase and go down one floor: old wounds, the ones that load today's fights with old ammunition, and how to defuse their echo."
+      },
+      "exercices": [
+        {
+          "id": "GDC.7.S5.E1",
+          "type": "remise_en_ordre",
+          "consigne": "Put the perpetual problem contract in the order of its 5 lines.",
+          "items": [
+            "the adjusted shell, dated and open to revision",
+            "the nickname",
+            "the gridlock signal and the agreed gesture",
+            "the 2 cores, in 1 sentence each",
+            "the escape route: escalation means the usual tools"
+          ],
+          "ordreCorrect": [
+            1,
+            3,
+            0,
+            2,
+            4
+          ],
+          "feedback": "the nickname opens, the cores set the root, the shell gets arranged, the signal keeps watch, the escape route reassures: 5 lines, and the classic has a user manual."
+        },
+        {
+          "id": "GDC.7.S5.E2",
+          "type": "qcm",
+          "question": "The gridlock signal of a perpetual problem is:",
+          "options": [
+            "the topic coming back, in itself",
+            "the sign that the topic is being remilitarized, often contempt returning or a new miracle solution in the graveyard",
+            "the silence of an evening",
+            "the wish to talk about it"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the topic coming back is normal, it's a perpetual problem. The weapons coming back is not: the agreed gesture is to say the nickname and postpone to the appointment."
+        },
+        {
+          "id": "GDC.7.S5.E3",
+          "type": "qcm",
+          "question": "The contract says:",
+          "options": [
+            "settle the root once and for all, while we're at it",
+            "say the nickname, \"well, our usual concert,\" smile if possible, and postpone the piece of shell to Saturday",
+            "give in silently, it's a perpetual problem after all",
+            "bring out the arguments from 2019, they were good"
+          ],
+          "bonneReponse": 1,
+          "feedback": "a tired Tuesday is not a slot for a perpetual problem: you name, you disarm, you postpone. Option c confuses managing with going quiet, a and d reopen the graveyard.",
+          "contexte": "Your classic about noise and calm shows up on a tired Tuesday night: «p» turns up the volume, you feel the usual line coming, and the teacher tone with it."
+        },
+        {
+          "id": "GDC.7.S5.E4",
+          "type": "tri",
+          "consigne": "Sort these 6 attitudes toward your perpetual problem: lifelong dialogue, or endless war?",
+          "categories": [
+            "Lifelong dialogue",
+            "Endless war"
+          ],
+          "items": [
+            {
+              "texte": "the nickname that makes you both smile",
+              "categorie": 0
+            },
+            {
+              "texte": "the 6th miracle solution imposed from above",
+              "categorie": 1
+            },
+            {
+              "texte": "the shell renegotiated in June, as planned",
+              "categorie": 0
+            },
+            {
+              "texte": "the other's dream recited by heart, with respect",
+              "categorie": 0
+            },
+            {
+              "texte": "the topic dragged out in the middle of a fight about something else",
+              "categorie": 1
+            },
+            {
+              "texte": "the sigh and eye roll from the very first sentence",
+              "categorie": 1
+            }
+          ],
+          "feedback": "dialogue knows the topic and disarms it, war reloads it on every pass."
+        },
+        {
+          "id": "GDC.7.S5.E5",
+          "type": "auto_positionnement",
+          "kicker": "Red thread verdict",
+          "rappelStockage": {
+            "exerciceId": "GDC.7.S1.E5",
+            "etiquette": "Your perpetual problem candidate (day 1)",
+            "repli": "Think back to the disagreement you pointed to on day 1 as your perpetual problem no. 1."
+          },
+          "question": "Red thread of the level, the verdict. Your witness fight, on the 4 signs test, is: a perpetual problem, pretty clearly; a fixable conflict after all; mixed (a perpetual ground that produces fixable incidents); or still uncertain (the test needs some distance)? And the nickname of your perpetual problem no. 1: found and it suits you, in progress with some leads, or not yet, you start with the contract?",
+          "options": [
+            "A perpetual problem, pretty clearly",
+            "A fixable conflict, after all",
+            "Mixed: a perpetual ground that produces fixable incidents",
+            "Still unsure, the test needs some distance"
+          ],
+          "feedbackCommun": "all 3 outcomes are worth the same everywhere: a contract is written in pencil. Your answers are saved for the start of level 8.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "GDC.7.F5",
+        "texte": "the perpetual problem contract in 5 lines: the nickname, the 2 cores, the adjusted shell with a date, the gridlock signal and its gesture, the usual escape route. A living document, to reread cool-headed. A tamed perpetual problem becomes a place of intimacy: knowing the dream under the other's position means knowing «p» where almost no one goes."
+      },
+      "action": {
+        "declencheur": "tonight to write, then the next 2 weeks.",
+        "action": "write the contract for your perpetual problem no. 1, 5 lines, hypotheses in pencil for «p»'s core, and file it with your other cards. Then, when the moment is right, try the dream conversation, offering yours first. Place your bet, checked at the start of level 8: the perpetual problem will have its nickname set together and 1 dream conversation held, or it will be identified and written into a contract on your side, conversation not yet, or the candidate will stay unclear this time. All 3 outcomes will feed what comes next, none is a failure.",
+        "variante": "read the contract together, calmly, and correct the cores in 2 voices: that's the version that counts.",
+        "varianteBis": "note the next costume your perpetual problem will show up in, in advance. Recognizing it ahead of time is already welcoming it disarmed.",
+        "varianteBisLabel": "Solo variation",
+        "saisie": {
+          "id": "GDC.7.S5.PRED",
+          "etiquette": "Your bet for level 8",
+          "placeholder": "Nickname set together and 1 dream conversation held / identified and written into a contract on your side, conversation not yet / the candidate will stay unclear this time"
+        }
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "GDC.7.Q1",
+        "type": "qcm",
+        "question": "In couples that last, perpetual conflicts represent:",
+        "options": [
+          "a minority, a sign of mismatched couples",
+          "about 2 in 3 conflicts: they come from differences between 2 people and get managed instead of solved",
+          "all conflicts",
+          "almost nothing after the first year"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "GDC.7.Q2",
+        "type": "vrai_faux",
+        "affirmation": "You recognize a perpetual problem by its intensity: it makes more noise than an ordinary conflict.",
+        "bonneReponse": false
+      },
+      {
+        "id": "GDC.7.Q3",
+        "type": "qcm",
+        "question": "The most reliable sign of a perpetual problem:",
+        "options": [
+          "how often you fight",
+          "the solution graveyard: several sincere systems, all dead",
+          "the volume",
+          "how long the silences last afterward"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "GDC.7.Q4",
+        "type": "qcm",
+        "question": "Under the stubborn position of a perpetual problem lives:",
+        "options": [
+          "pride",
+          "a dream: a value, a story or a piece of identity that the position protects",
+          "a tactic",
+          "the influence of relatives"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "GDC.7.Q5",
+        "type": "vrai_faux",
+        "affirmation": "To unlock a perpetual problem, you need to negotiate the positions with more method.",
+        "bonneReponse": false
+      },
+      {
+        "id": "GDC.7.Q6",
+        "type": "qcm",
+        "question": "The split between core and shell means:",
+        "options": [
+          "the serious against the light",
+          "each person's non-negotiable dream against everything that can be arranged around it, schedules, frequency, exceptions",
+          "the past against the present",
+          "my side against yours"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "GDC.7.Q7",
+        "type": "qcm",
+        "question": "Progress on a perpetual problem is measured:",
+        "options": [
+          "by the topic disappearing",
+          "by tone: demilitarized, the topic comes back but costs almost nothing to get through",
+          "by the number of agreements signed",
+          "by who gave in last"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "GDC.7.Q8",
+        "type": "qcm",
+        "question": "The perpetual problem contract fits in 5 lines:",
+        "options": [
+          "the faults, the proof, the penalties, the deadlines, the appeals",
+          "the nickname, the 2 cores, the adjusted shell, the gridlock signal, the escape route",
+          "the problem, the solution, the date, the signature, the witness",
+          "nothing, a perpetual problem isn't written down"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "GDC.7.Q9",
+        "type": "qcm",
+        "question": "The forbidden debrief question, the one that closes both movies:",
+        "options": [
+          "what did you live through?",
+          "where did it press?",
+          "who started it?",
+          "what are we settling?"
+        ],
+        "bonneReponse": 2
+      },
+      {
+        "id": "GDC.7.Q10",
+        "type": "qcm",
+        "question": "Since level 2, you know you're not living 30 different fights but:",
+        "options": [
+          "2 or 3 depending on the month",
+          "1 single scenario, replayed in different costumes",
+          "as many as there are topics",
+          "none if you get organized"
+        ],
+        "bonneReponse": 1
+      }
+    ],
+    "messageValidation": "level 7 passed, and with it the Practice phase nears its consolidation. You now know how to tell what gets solved from what gets managed, listen to the dream under the position, demilitarize a topic instead of exhausting it, negotiate the shell while respecting the cores, and your classic has a contract, maybe already a nickname. You're now at peace with a truth that brings relief: a couple that's doing well hasn't finished differing, it has finished making war over it. In level 8, you'll consolidate the whole phase and go down one floor: old wounds, the ones that load today's fights with old ammunition, and how to defuse their echo.",
+    "messageEchec": "not yet, and that's useful information rather than a problem: this level overturns an old belief, and an overturning settles in over several passes. Reread the lesson cards for sessions 2, 3 and 4, let it rest for 1 day, then retake the quiz. You'll soon be ready to pass, and your classic's contract will be waiting in the same place."
+  },
+  "sources": [
+    "Gottman, J. et Silver, N. : l'observation longitudinale des couples, la distinction entre problemes resolubles et problemes perpetuels (dont provient la proportion d'environ 2 conflits sur 3, unique donnee chiffree du niveau), la notion d'enlisement et le travail sur les reves a l'interieur du conflit ; la negociation par zones (noyau non negociable, ecorce amenageable) s'appuie sur les memes travaux sur le compromis.",
+    "Markman, H., Stanley, S. et Blumberg, S. : l'ecoute reformulee des programmes de prevention (PREP), croisee avec la conversation du reve.",
+    "Gollwitzer, P. : les intentions d'implementation, arriere-plan du format des actions du jour."
+  ],
+  "special": null
+}
