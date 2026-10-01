@@ -21,7 +21,10 @@ param(
   [int]$MaxResumeWords = 80,
   # Désactive le contrôle des noms d'auteurs (utile pour comparer des fichiers
   # de traduction dont les métadonnées citent des chercheurs, ex. quiz.json).
-  [switch]$NoAuthorCheck
+  [switch]$NoAuthorCheck,
+  # Langue du fichier contrôlé : en anglais, les noms d'auteurs qui sont aussi
+  # des mots courants (Real, Clear, Overall, Brown…) sont retirés de la liste.
+  [string]$Lang = 'fr'
 )
 
 $ErrorActionPreference = 'Stop'
@@ -46,7 +49,10 @@ try { $n = $new | ConvertFrom-Json } catch { Err "nouveau : JSON invalide ($($_.
 # profiles.json).
 $fixedKeys = @('id', 'exerciceId', 'dimension', 'phase', 'type', 'key', 'store_as', 'trigger', 'insert_after', 'scoring', 'scoring_dimension', 'scoring_method', 'scoring_logic', 'ecr_axis', 'cavalier', 'attachment', 'cycle', 'pattern', 'weight', 'color_ref', 'picker_style', 'computed', 'branching_logic', 'icon', 'color_primary', 'compatibility_top_3', 'compatibility_difficult', 'version', 'language', 'country')
 $hiddenKeys = @('source', 'sources')
+$ambiguousEn = @('Real', 'Clear', 'Cloud', 'Brown', 'Overall', 'Gable', 'Fisher', 'Holmes', 'Murray', 'Simpson', 'Stanley', 'Weiss', 'Katz', 'Lambert', 'Heller', 'Levine', 'Rogers', 'Townsend', 'Reis', 'Ryan', 'Aron', 'Doss', 'Beavin', 'Jackson')
 $authors = @('Gottman', 'Levenson', 'Bandura', 'Dweck', 'Watzlawick', 'Beavin', 'Jackson', 'Rogers', 'Farson', 'Gilovich', 'Savitsky', 'Medvec', 'Bowlby', 'Ainsworth', 'Hazan', 'Shaver', 'Fraley', 'Chapman', 'Perel', 'Sue Johnson', 'Bodenmann', 'Rosenberg', 'Sternberg', 'Basson', 'Nagoski', 'Aron', 'Amato', 'Waite', 'Stanley', 'Markman', 'Notarius', 'Brown', 'Carrère', 'Buehlman', 'Katz', 'Weiss', 'Bowen', 'Schnarch', 'Fisher', 'Hatfield', 'Gable', 'Reis', 'Seligman', 'Fredrickson', 'Deci', 'Ryan', 'Kahneman', 'Tversky', 'Baumeister', 'Duhigg', 'Clear', 'Feeney', 'Mikulincer', 'Bartholomew', 'Coan', 'Porges', 'Siegel', 'Levine', 'Heller', 'Kabat-Zinn', 'Neff', 'Gilbert', 'Emmons', 'McCullough', 'Algoe', 'Lambert', 'Finkel', 'Rusbult', 'Murray', 'Holmes', 'Simpson', 'Overall', 'Karney', 'Bradbury', 'Christensen', 'Jacobson', 'Doss', 'Hendrix', 'Tatkin', 'Real', 'Lerner', 'Cloud', 'Townsend', 'Brené')
+
+if ($Lang -eq 'en') { $authors = @($authors | Where-Object { $ambiguousEn -notcontains $_ }) }
 
 function Walk($a, $b, $path) {
   if ($null -eq $a -and $null -eq $b) { return }
