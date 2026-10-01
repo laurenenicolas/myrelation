@@ -87,6 +87,19 @@ Un fichier anglais par niveau : `app/[locale]/programme/content/en/<dim>/niveau-
 - **Contrôle obligatoire** : `.\scripts\programme-check.ps1 -File app/[locale]/programme/content/en/<dim>/niveau-N.json -Ref app/[locale]/programme/content/<dim>/niveau-N.json -Lang en` → 0 erreur (les avertissements « marqueur ⟨fém|masc⟩ retiré » sont attendus en anglais).
 - **Enregistrement** : `V2_LEVELS_EN` dans `lib/v2-registry.ts` (imports `../content/en/<dim>/niveau-N.json`), fait par le responsable de l'intégration, pas par les traducteurs.
 
+## Contrat de la phase 6 : les contenus longs (`content/dimensions`, `content/blog`, `content/recherche`)
+
+Un fichier anglais par contenu, dans le sous-dossier `en/` du même dossier, **même nom de fichier, même nom d'export, même `slug`** (les adresses anglaises sont `/en/dimensions/<slug>`, `/en/blog/<slug>`, `/en/recherche/<slug>`, le slug français reste). Types : `content/dimensions/types.ts` (`DimensionPage`), `content/blog/types.ts` (`BlogPost`, `Block`), `content/recherche/types.ts` (`AuthorPage`, `Work`, `Pillar`).
+
+- **Fixes** : `slug`, `key`, `dimension`, `related`, `posts`, `dimensions`, `pillar`, `published`, `updated`, `readingMinutes`, `works[].year`, `works[].kind`, `programme.levels[].n`, `programme.exercise.level`, le nombre et l'ordre des blocs (`blocks[].type` dans le même ordre), le nombre de `signs`, `intro`, `research`, `measure`, `faq`, `references`, `works`, `keyIdeas`, `steps`, `items`, `href` d'un bloc `cta` (passera par `localePath` à l'affichage).
+- **Traduits** : tout le reste (`name`, `shortName`, `metaTitle` ≤ 48 caractères car le suffixe « · MyLoveLab » s'ajoute, `metaDescription` ≤ 155, `h1`, `lead`, paragraphes, `faq[].q/a`, `keyword` = la requête anglaise visée, `role`, `years` (« né en 1942 » → « born in 1942 »), `keyIdeas`, `usedFor`, `works[].title` reste le titre original, `works[].note` traduite, `works[].fr` conservé tel quel).
+- **Références bibliographiques** (`references[]`) : conservées telles quelles, à une exception : un titre de traduction française entre parenthèses à la fin (ex. « (Les couples heureux ont leurs secrets) ») est retiré.
+- **Noms de chercheurs** : contrairement au programme, ces pages publiques les citent : on les garde.
+- **Titres des 10 niveaux** d'une page dimension (`programme.levels[].title`) : reprendre le `titre` du JSON anglais `app/[locale]/programme/content/en/<dossier>/niveau-N.json` (avec la majuscule initiale), pour que la page publique et le programme disent la même chose.
+- **Style** : voir « Règles de traduction (anglais) » ; pages publiques = vouvoiement neutre « you », ton de magazine sérieux, termes fixes du site (the test, the program, the 7 dimensions, relationship profile, Secure/Anxious/Avoidant/Disorganized…).
+- **Format** : TypeScript valide, `import type { … } from '../types';`, apostrophes typographiques ’ dans les textes (comme le français) pour ne pas casser les chaînes entre guillemets simples, `**gras**` inline conservé aux mêmes endroits, UTF-8 sans BOM.
+- **Contrôle** : `.\scripts\content-en-check.ps1 -File content/blog/en/<fichier>.ts -Ref content/blog/<fichier>.ts` → 0 erreur. Enregistrement dans `content/<type>/en/index.ts` par le responsable de l'intégration.
+
 ## Contrôle
 
 - Page : `scripts/seo-check.ps1 -Base <preview> -Pages @('/en/a-propos')` → titre, description, h1, canonical `https://www.mylovelab.fr/en/…`.

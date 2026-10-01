@@ -28,6 +28,8 @@ const STR = {
     restartSorting: 'Recommencer le classement',
     restartMatching: 'Recommencer les associations',
     restartOrder: 'Recommencer l’ordre',
+    quoteOpen: '« ',
+    quoteClose: ' »',
   },
   en: {
     validateAnswer: 'Check my answer',
@@ -39,6 +41,8 @@ const STR = {
     restartSorting: 'Start the sorting over',
     restartMatching: 'Start the matching over',
     restartOrder: 'Start the order over',
+    quoteOpen: '“',
+    quoteClose: '”',
   },
 };
 
@@ -240,7 +244,7 @@ function VraiFauxView({
     <div>
       <Contexte texte={exo.contexte} g={g} />
       <p className={styles.qKicker}>{s.trueOrFalse}</p>
-      <h2 className={styles.q}>&laquo;&nbsp;{g(exo.affirmation)}&nbsp;&raquo;</h2>
+      <h2 className={styles.q}>{s.quoteOpen}{g(exo.affirmation)}{s.quoteClose}</h2>
       {[true, false].map((v) => {
         let cls = styles.opt;
         if (revealed && v === exo.bonneReponse) cls += ` ${styles.good}`;
