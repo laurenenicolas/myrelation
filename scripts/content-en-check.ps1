@@ -38,9 +38,10 @@ function Field($t, $name) {
 }
 function ArrayOfStrings($t, $name) {
   # name: ['a', 'b'] sur une ligne, ou multi-lignes jusqu'au ] fermant au même niveau
-  $m = [regex]::Match($t, "(?s)(?m)^\s{2}${name}:\s*\[(.*?)^\s{2}\]|(?m)^\s{2}${name}:\s*\[([^\]\n]*)\]")
+  $m = [regex]::Match($t, "(?m)^\s{2}${name}:\s*\[([^\]\n]*)\]")
+  if (-not $m.Success) { $m = [regex]::Match($t, "(?s)(?m)^\s{2}${name}:\s*\[(.*?)^\s{2}\]") }
   if (-not $m.Success) { return $null }
-  $body = if ($m.Groups[1].Success) { $m.Groups[1].Value } else { $m.Groups[2].Value }
+  $body = $m.Groups[1].Value
   return [regex]::Matches($body, "'((?:[^'\\]|\\.)*)'") | ForEach-Object { $_.Groups[1].Value }
 }
 function CountTopStrings($t, $name) {
