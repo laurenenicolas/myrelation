@@ -2,6 +2,8 @@
 
 Décision de Laurène (30 sept. 2026) : traduire tout le site en anglais, programme compris, avec un sélecteur de langue. Le français reste la langue par défaut et **aucune adresse française ne change** (elles sont en cours d'indexation).
 
+**État au 1er octobre 2026 : les 7 phases sont en production.** Pages publiques, test (50 questions, 24 portraits), interface du programme, 70 niveaux (420 sessions), 7 pages dimension, 15 articles, 19 pages auteur ; `EN_PUBLIC = true` (index, hreflang, sélecteur FR/EN, sitemap de 160 adresses). Les traductions ont été produites par des agents et validées par structure (`scripts/programme-check.ps1 -Lang en`, `scripts/content-en-check.ps1`, `scripts/programme-en-harmonize.ps1`) ; **aucune relecture humaine** n'a encore été faite. Conventions dans `docs/i18n-style-guide.md`.
+
 ## Adresses
 
 - Français : `/`, `/test`, `/programme/...` (inchangées).
