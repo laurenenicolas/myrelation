@@ -64,16 +64,19 @@ export function LandingHeader() {
           </Link>
           <LangSwitch />
         </nav>
-        <button
-          type="button"
-          onClick={() => setOpen((o) => !o)}
-          className="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-lg"
-          aria-label={s.openMenu}
-          aria-expanded={open}
-          aria-controls="mobileMenu"
-        >
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" strokeWidth="2" strokeLinecap="round"/></svg>
-        </button>
+        <div className="md:hidden flex items-center gap-2">
+          <LangSwitch />
+          <button
+            type="button"
+            onClick={() => setOpen((o) => !o)}
+            className="inline-flex items-center justify-center w-10 h-10 rounded-lg"
+            aria-label={s.openMenu}
+            aria-expanded={open}
+            aria-controls="mobileMenu"
+          >
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" strokeWidth="2" strokeLinecap="round"/></svg>
+          </button>
+        </div>
       </div>
       <div id="mobileMenu" className={`${open ? '' : 'hidden '}md:hidden border-t border-black/5 bg-warm`}>
         <div className="px-5 py-4 flex flex-col gap-1 text-base">
@@ -82,7 +85,6 @@ export function LandingHeader() {
           <a href="#science" onClick={() => setOpen(false)} className="py-3 px-2 rounded-lg hover:bg-warm-dark">{s.science}</a>
           <Link href={p('/test')} className="mt-2 btn-primary w-full">{s.cta}</Link>
           <Link href={p('/programme')} className="mt-1 text-center py-2 text-xs text-ink-soft hover:text-ink">{s.program}</Link>
-          <LangSwitch className="self-center py-2" />
         </div>
       </div>
     </header>

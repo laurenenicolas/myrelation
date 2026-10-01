@@ -72,7 +72,7 @@ export function SiteFooter({ locale = 'fr' }: { locale?: Locale }) {
             </svg>
             Instagram
           </a>
-          <LangSwitch />
+          <LangSwitch direction="up" />
         </div>
       </div>
     </footer>
