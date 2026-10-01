@@ -11,7 +11,7 @@ export const DEFAULT_LOCALE: Locale = 'fr';
  * false : pages /en en noindex, pas de hreflang, sélecteur de langue masqué,
  * /en absent du sitemap. À passer à true quand toute la traduction est en ligne.
  */
-export const EN_PUBLIC = false;
+export const EN_PUBLIC = true;
 
 export function isLocale(value: string | undefined): value is Locale {
   return value === 'fr' || value === 'en';
