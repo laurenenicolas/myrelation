@@ -1,0 +1,721 @@
+{
+  "id": "LAM.2",
+  "dimension": "langages_amour",
+  "niveau": 2,
+  "titre": "your language and where it comes from",
+  "phase": "comprendre",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "the clues that don't cheat",
+      "rappels": [
+        {
+          "id": "LAM.2.S1.R1",
+          "type": "qcm",
+          "question": "Your sincere gesture doesn't land with «p». According to level 1, the first thing to check:",
+          "options": [
+            "The amount of effort",
+            "The channel used",
+            "The sincerity of the gesture",
+            "The wear and tear on the relationship"
+          ],
+          "bonneReponse": 1,
+          "feedback": "The level 1 reflex is in place. Today we flip the question: what is YOUR channel, proven by something more than a feeling."
+        },
+        {
+          "id": "LAM.2.S1.R2",
+          "type": "qcm",
+          "question": "The mirror reflex, from level 1, says your spontaneous generosity first describes:",
+          "options": [
+            "«p»'s needs",
+            "Your own needs",
+            "Your politeness",
+            "Your mood of the day"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Keep this clue handy: today it becomes one of the 4 clues in your diagnosis."
+        },
+        {
+          "id": "LAM.2.S1.R3",
+          "type": "qcm",
+          "question": "According to the research from level 1, what nourishes a couple the most:",
+          "options": [
+            "Having the same languages",
+            "Responding well to the need that was expressed",
+            "Guessing everything without talking",
+            "Never having any mismatch"
+          ],
+          "bonneReponse": 1,
+          "feedback": "And to ask well, you need to know what to ask for. That's exactly the work of this level."
+        },
+        {
+          "id": "LAM.2.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Checking your prediction",
+          "rappelStockage": {
+            "exerciceId": "LAM.1.S5.PRED",
+            "etiquette": "Your level 1 bet",
+            "repli": "Think back to the bet you made at the end of level 1 about how this level would turn out."
+          },
+          "question": "Your bet is placed. This level is the one that will settle it: the verdict comes in session 5, with evidence. Until then, one quick question: this morning, does your bet still hold?",
+          "options": [
+            "I'm sticking with it",
+            "I'd hesitate more today",
+            "I have no idea anymore"
+          ],
+          "feedbacksParOption": [
+            "Perfect, a bet you stand behind makes the verdict more interesting. See you in session 5.",
+            "Very good sign: you've been observing all week, and observation already shakes up certainties. That's exactly the mindset of this level.",
+            "Ideal position for what's next: you approach the clues with nothing to defend. The verdict in session 5 will be all the sharper."
+          ],
+          "stocke": true
+        }
+      ],
+      "fiche": {
+        "titre": "the clues that don't cheat",
+        "resume": "What you think you prefer may be wrong. It's a **blind spot**, not a lie. What we say we prefer is filtered by self-image. Your **reactions** don't cheat. This level combines **4 clues**: **what hurts you** too much, **what you keep asking for**, **what fills you up**, **what you give** spontaneously. When 3 out of 4 point to the same channel, you have your top language.",
+        "contenu": "Promise kept: Your instinct is set, and it's time to put it to the test. At level 2, you identify your real language from clues that don't cheat (your reactions, your gaps, the way you give) and you trace it back to its origin: you'll understand why it's this one and not another.\n\nThe research on introspection is clear: we explain our own preferences very poorly. What we say is filtered by what sounds good, by habit, by self-image. The 4th clue, what you give spontaneously, is your sending reflex from level 1. And one important point: **lack leaves clearer traces than pleasure does**. The clues are clearest on the side of the hurts.\n\nWhy? Because the negative weighs more than the positive in memory and attention: a great evening fades, a missed date stays. This bias, annoying day to day, becomes a **measuring tool** here: your strongest reactions show your most vital channels.\n\nThis week's method also changes direction: we stop asking \"what do I like?\" and we **reread our memory** (\"when did I react strongly, ask for something, melt, give?\"). You won't guess anything: you'll reread dated facts, and dated facts don't lie.\n\nThe path: the traces of lack (session 2), the traces of fullness (session 3), the origin of your language (session 4), the verdict and your profile (session 5). Your level 1 bet will be settled by a file, not by a feeling."
+      },
+      "exercices": [
+        {
+          "id": "LAM.2.S1.E1",
+          "type": "vrai_faux",
+          "affirmation": "To find out your language, the most reliable method is to ask yourself directly what you prefer.",
+          "bonneReponse": false,
+          "feedback": "Asking yourself directly what you prefer gets blurred by self-image and by answers that sound good. Your past reactions are already there, dated, impossible to disguise: those are what you'll learn to reread."
+        },
+        {
+          "id": "LAM.2.S1.E2",
+          "type": "tri",
+          "consigne": "Sort each item: reliable clue or blurred clue.",
+          "categories": ["Reliable clue", "Blurred clue"],
+          "items": [
+            { "texte": "Your answer on an online test on a Sunday night", "categorie": 1 },
+            { "texte": "The comment that stayed on your mind all evening", "categorie": 0 },
+            { "texte": "What you keep asking for despite the lapses", "categorie": 0 },
+            { "texte": "What you say in front of friends when the conversation turns to relationships", "categorie": 1 },
+            { "texte": "The small gesture that made you smile all morning", "categorie": 0 },
+            { "texte": "What you think you \"should\" prefer", "categorie": 1 }
+          ],
+          "feedback": "What reliable clues have in common: they are dated behaviors, not opinions. This week, you're not learning to question yourself better, you're learning to reread yourself better."
+        },
+        {
+          "id": "LAM.2.S1.E3",
+          "type": "qcm",
+          "contexte": "At lunch break, a coworker laughs as she shows her test result: \"Receiving gifts? Whatever, I hate getting gifts.\" Ten minutes later, she mentions she's kept for years the bookmark her grandmother brought back from a trip.",
+          "question": "What should you take from this?",
+          "options": [
+            "The test is right, she's lying to herself",
+            "She's right, tests are worthless",
+            "What she says and what she does tell 2 different stories, and the behavior (the bookmark she kept) is the strongest clue",
+            "She needs to retake the test"
+          ],
+          "bonneReponse": 2,
+          "feedback": "Neither the test nor the statement settles it: the bookmark isn't trying to make a good impression. One nuance, though: a kept object can also be about the bond with the grandmother. It's the agreement of several clues that makes the verdict, never a single clue. That's exactly the eye you'll turn on yourself."
+        },
+        {
+          "id": "LAM.2.S1.E4",
+          "type": "association",
+          "consigne": "Match each clue with what it reveals.",
+          "gauche": [
+            "What hurts you out of proportion",
+            "What you keep asking for",
+            "The small gesture that filled you up",
+            "The way you give spontaneously"
+          ],
+          "droite": [
+            "The vital channel that was just touched",
+            "The language that keeps insisting despite the lapses",
+            "The channel that nourishes you fastest",
+            "The mirror of your needs (a memory from level 1)"
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "Your reading grid is in place. Sessions 2 and 3 fill each box with your own material: within 4 days, this table will speak about you with a precision no test could have given you."
+        },
+        {
+          "id": "LAM.2.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Think back to the last time you felt distant from «p». What was missing the most?",
+          "options": [
+            "Words (hearing that you matter)",
+            "Full-on time (being together for real, without distractions)",
+            "Practical help (feeling supported in daily life)",
+            "Thoughtful things (seeing that «p» thinks of you from afar)",
+            "Contact (being touched, held in arms)"
+          ],
+          "feedbackCommun": "Noted. First clue in the file, and not just any clue: lack is the clearest of the 4. Session 5 will put it next to the others before giving its verdict.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "LAM.2.F1",
+        "texte": "What you say you like is blurred by your self-image. Your reactions don't cheat. Four clues: what hurts you, what you ask for, what fills you up, what you give."
+      },
+      "action": {
+        "declencheur": "tonight, before bed.",
+        "action": "spot the last time a comment or an oversight stayed on your mind longer than the event deserved, and note the channel it touched in 1 word. That's your material for tomorrow.",
+        "variante": "tell «p» about the 4-clue principle and each say which one intrigues you most about yourself. Shared curiosity, no diagnosis.",
+        "varianteBis": "if nothing comes up tonight, keep the question in mind: the next sting will make itself known, and this time you'll know what to do with it.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "Tomorrow, you learn to read your out-of-proportion reactions: what you took for your worst flaws are actually your most reliable clues."
+    },
+    {
+      "numero": 2,
+      "titre": "the traces of lack",
+      "rappels": [
+        {
+          "id": "LAM.2.S2.R1",
+          "type": "qcm",
+          "question": "The most solid clue for finding your language:",
+          "options": [
+            "What you say spontaneously",
+            "What you think you should like",
+            "Your dated behaviors (reactions, requests, impulses)",
+            "What the people close to you think"
+          ],
+          "bonneReponse": 2,
+          "feedback": "Dated facts don't try to make a good impression. Today we open the first column of the file: the traces of lack."
+        },
+        {
+          "id": "LAM.2.S2.R2",
+          "type": "vrai_faux",
+          "affirmation": "Lack leaves clearer traces than pleasure does.",
+          "bonneReponse": true,
+          "feedback": "The negative weighs more in memory. Annoying day to day, valuable for the investigation: your stings show your vital channels."
+        }
+      ],
+      "fiche": {
+        "titre": "the traces of lack",
+        "resume": "Two detectors today. The first: **disproportion**. When your reaction outweighs the event (a small comment that ruins the evening), **a vital channel has just been touched**. The second: **the request on repeat**. What you ask for again and again despite lapses and years isn't a whim: **it's a language that keeps insisting**. Collection rule: we note, we don't judge. You're looking for **channels**, not culprits.",
+        "contenu": "The event is small, the channel is big, and it's the gap between the 2 that makes the signal. A tiny oversight that tightens your throat isn't a flaw in your character. Same for the requests that keep coming back (\"text me when you get there\", \"tell me about your day\", \"come sit for 5 minutes\") despite the awkwardness of asking again: whims wear out, languages insist.\n\nThe move in the heat of the moment, the next time it stings too hard: just one question, \"**which channel was just touched?**\", instead of \"who's wrong?\". Once the word is down, the charge drops a notch and the clue is filed away. You turn a ruined evening into useful information.\n\nTwo precautions. First, disproportion **informs**, it doesn't justify anything and doesn't accuse anyone: not you (\"I'm too much\"), not «p» (\"it's their fault\"). Second, we reread **cooled-down** scenes, never today's: the investigation is done with a cool head, otherwise it becomes a list of complaints, and that's not the same thing at all.\n\nOne last point: if almost all your disproportionate reactions already point to the same channel, you probably have your language before session 5 even starts. Note it, and still let the other clues speak: a file is solid when several clues agree."
+      },
+      "exercices": [
+        {
+          "id": "LAM.2.S2.E1",
+          "type": "qcm",
+          "question": "A disproportionate reaction most often signals:",
+          "options": [
+            "A lack of maturity",
+            "A vital channel that was just touched",
+            "Fatigue, nothing else",
+            "A serious relationship problem"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Fatigue turns up the volume, that's true, but the direction of the sting (what exactly it targets) is still the best indicator of the channel. You can stop judging yourself for your reactions: they work for you."
+        },
+        {
+          "id": "LAM.2.S2.E2",
+          "type": "qcm",
+          "contexte": "For years, you've asked «p» for a quick message when «p» leaves the office late. «p» forgets half the time, you ask again, and it bugs you to still have to ask.",
+          "question": "What's the most useful reading?",
+          "options": [
+            "You're too demanding, you need to let go",
+            "«p» just doesn't care, that's all",
+            "A request that survives lapses, years, and awkwardness is a language that keeps insisting: the question is which one",
+            "You should stop asking to test «p»"
+          ],
+          "bonneReponse": 2,
+          "feedback": "And notice the nuance: that message could be about words (a note for you), practical help (knowing so you can plan) or connection (knowing you're on «p»'s mind). What the request aims at in you, only you can say: the session teaches you to ask the question, not to answer it for you."
+        },
+        {
+          "id": "LAM.2.S2.E3",
+          "type": "remise_en_ordre",
+          "consigne": "Put in order what happens when a small thing stings.",
+          "items": [
+            "You name the channel and file the clue away",
+            "A small event triggers a big reaction",
+            "You ask yourself \"which channel was just touched?\" instead of \"who's wrong?\"",
+            "You notice the gap between the size of the event and the size of your reaction"
+          ],
+          "ordreCorrect": [1, 3, 2, 0],
+          "feedback": "4 steps, 10 seconds in real life. The decisive moment is c: changing the question in the heat of the moment is the whole skill. The first few times, you do it from memory, after the fact. Doing it live will come on its own."
+        },
+        {
+          "id": "LAM.2.S2.E4",
+          "type": "vrai_faux",
+          "affirmation": "A request repeated for years is probably a whim you should get past.",
+          "bonneReponse": false,
+          "feedback": "What survives refusals, lapses and time is rarely a whim. Whims wear out, languages insist: your persistence is data, not a weakness."
+        },
+        {
+          "id": "LAM.2.S2.E5",
+          "type": "qcm_multi",
+          "question": "Among these inner thoughts, which ones point to the quality time channel?",
+          "options": [
+            "\"We're in the same room, but we're not together.\"",
+            "\"Nobody notices everything I do around here.\"",
+            "\"Another evening each on our own screen.\"",
+            "\"I wish we'd save a real Sunday, just us.\"",
+            "\"I'm the only one who thinks about groceries, paperwork, appointments.\""
+          ],
+          "bonnesReponses": [0, 2, 3],
+          "feedback": "The other 2 point elsewhere: recognition in words (b), shared practical work (e). Same exercise, other languages. The skill you just gained: hearing the channel behind the inner complaint. One day you'll turn it toward «p», but one thing at a time."
+        }
+      ],
+      "memo": {
+        "id": "LAM.2.F2",
+        "texte": "When your reaction outweighs the event, a vital channel has just been touched: disproportion is data, not a flaw. A request that keeps coming back despite everything is a language that keeps insisting."
+      },
+      "action": {
+        "declencheur": "the next time a small thing stings more than it should.",
+        "action": "instead of dwelling on the wrong, ask yourself in the moment: \"which channel was just touched?\" and write down the word, nothing else. Investigation first, the rest can wait.",
+        "variante": "tell «p» ONE old, cooled-down disproportion (never today's) and what it teaches you about your channel. You describe, you don't accuse.",
+        "varianteBis": "list from memory 3 disproportionate reactions from the past few months and look for the common channel. If there is one, your file just got a lot thicker.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "Tomorrow, we look at the other side: after what's missing, what fills you up. Get ready to think back to a tiny gesture you've never forgotten."
+    },
+    {
+      "numero": 3,
+      "titre": "the traces of fullness",
+      "rappels": [
+        {
+          "id": "LAM.2.S3.R1",
+          "type": "qcm",
+          "question": "When your reaction goes far beyond the event, it's a sign that:",
+          "options": [
+            "You're short on sleep, period",
+            "A vital channel was just touched",
+            "The relationship is in danger",
+            "You have to apologize first"
+          ],
+          "bonneReponse": 1,
+          "feedback": "The gap between the size of the event and the size of the reaction, that's the signal. Today, the same gap will work... in the other direction."
+        },
+        {
+          "id": "LAM.2.S3.R2",
+          "type": "vrai_faux",
+          "affirmation": "What survives lapses and time is rarely a whim.",
+          "bonneReponse": true,
+          "feedback": "Whims wear out, languages insist. Second column of the file today: what fills you up."
+        }
+      ],
+      "fiche": {
+        "titre": "the traces of fullness",
+        "resume": "Lack detects, fullness confirms. Third clue: **disproportionate joy**, the tiny gesture that had an outsized effect on you. Remember the rule: **it's not the size of the gesture, it's the channel**. Fourth clue, already in your file: **the way you give**. Then, **convergence**: if all 4 clues point to the same channel, you have your top language. If they diverge, it's a rich profile, not a failure.",
+        "contenu": "Some examples of disproportionate joy: the tea set down without a word next to your computer, the \"remember your 9am appointment\" you get from bed, the hand on your shoulder at exactly the right moment. A big evening on the wrong channel passes without leaving a trace. A sticky note on the right channel carries you for a week. Look for your **gaps**: small gesture, big effect. And the way you give, as you've known since level 1, usually votes for its own language.\n\nWhy do you have to go looking for fullness actively? Because the memory of the positive is more discreet: good traces fade faster than bad ones. Hence the evening exercise: without a deliberate effort, your file would be lopsided, all hurts. The full investigation looks at both columns.\n\nPutting it together: place side by side your main lack (session 1), your disproportionate reactions (session 2), your biggest outsized joy and your sending reflex from level 1. Three voices out of 4 for the same channel: the verdict is almost won. Two against 2: you're probably one of the profiles with 2 top languages, and that's common. Receiving and giving don't always go through the same door, you may have already discovered that at the end of level 1: some people mostly lack time together and mostly melt for words. Two ways in instead of one: nobody has ever complained.\n\nAnd the provisional stays accepted: everything you set down this week is a snapshot of the moment, never an engraving."
+      },
+      "exercices": [
+        {
+          "id": "LAM.2.S3.E1",
+          "type": "association",
+          "consigne": "Match each small gesture with the channel it uses.",
+          "gauche": [
+            "\"You handled that tough call, seriously\" slipped in at night",
+            "The tea set down without a word next to your computer during a video call",
+            "The 30-second neck massage during the credits",
+            "\"Come on, let's go for a 10-minute walk\" in the middle of a gray afternoon",
+            "The chocolate bar from your favorite brand slipped into your bag"
+          ],
+          "droite": ["Words of affirmation", "Acts of service", "Physical touch", "Quality time", "Receiving gifts"],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3], [4, 4]],
+          "feedback": "None of these gestures takes more than 2 minutes, and each one can carry someone for a whole day... if the channel is the right one. That's why the investigation is worth it: it makes small gestures precise."
+        },
+        {
+          "id": "LAM.2.S3.E2",
+          "type": "vrai_faux",
+          "affirmation": "The bigger a gesture is, the more reliable a clue it is to your language.",
+          "bonneReponse": false,
+          "feedback": "The clue is the gap between the size of the gesture and the size of the effect. A sticky note that carries you for a week beats a big evening quickly forgotten. Look for your gaps, not the big gestures."
+        },
+        {
+          "id": "LAM.2.S3.E3",
+          "type": "qcm",
+          "contexte": "For your birthday, «p» had planned a lovely dinner at a restaurant: great, warm, nothing to complain about. The following Sunday, «p» hands you a playlist made in secret: your high school songs, the ones from when you started dating, hours of sorting. Months later, it's the playlist that keeps coming back to you, not the restaurant.",
+          "question": "What does that tell you?",
+          "options": [
+            "That you lack gratitude for the dinner",
+            "That the playlist came through a channel that nourishes you more: a concrete trace of hours of thought",
+            "That restaurants are useless",
+            "That «p» should stop planning dinners"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Both gestures were love, and you can keep both. But the gap between what stays and what fades is valuable data: what lasts for months points to the channel that nourishes you. Note it in the file, without taking anything away from the dinner."
+        },
+        {
+          "id": "LAM.2.S3.E4",
+          "type": "tri",
+          "consigne": "Sort each memory into the right column of the file: trace of lack or trace of fullness.",
+          "categories": ["Trace of lack", "Trace of fullness"],
+          "items": [
+            { "texte": "The comment that stayed on your mind all evening", "categorie": 0 },
+            { "texte": "The fit of laughter while putting away groceries that carried you for 2 days", "categorie": 1 },
+            { "texte": "The request you've been making for 3 years", "categorie": 0 },
+            { "texte": "The photo of the two of you that you put back as your wallpaper", "categorie": 1 },
+            { "texte": "The tiny oversight that tightened your throat", "categorie": 0 },
+            { "texte": "The \"I picked up your favorite sweater from the dry cleaner\" that made you smile until evening", "categorie": 1 }
+          ],
+          "feedback": "Your file now has its 2 columns, and it's their crossing that makes the diagnosis solid: lack shows where it hurts, fullness shows where it feels good, and your language is usually found in both places."
+        },
+        {
+          "id": "LAM.2.S3.E5",
+          "type": "auto_positionnement",
+          "question": "Your 4 clues combined (lack, disproportionate reactions, joys, the way you give): which language comes out on top for now?",
+          "options": [
+            "Words of affirmation",
+            "Quality time",
+            "Acts of service",
+            "Receiving gifts",
+            "Physical touch"
+          ],
+          "feedbackCommun": "Noted. This is your provisional summary, not yet the verdict: tomorrow you trace this language back to its origin (you might be surprised), and the official verdict comes in session 5, facing your level 1 bet.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "LAM.2.F3",
+        "texte": "The small gesture that filled you up out of all proportion weighs more than a big successful occasion: the clue is the channel, not the size. Three clues that converge make a provisional verdict."
+      },
+      "action": {
+        "declencheur": "tonight, in a quiet moment.",
+        "action": "find the tiny gesture that did you a world of good recently (a word, a cup of tea brought to you, a hand resting on you) and compare its channel to today's summary: does it hold up or does it wobble?",
+        "variante": "each share your \"small gesture that changed everything\" from this month. You pick up a first-hand clue about «p»'s language along the way, without asking a single question.",
+        "varianteBis": "if nothing comes from the relationship, look in any relationship: the channel of a small gesture that stuck with you is still a clue about you.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "Tomorrow, you go back to the source: why this language is yours and not another. The answer is hiding in the dialect of the home where you grew up."
+    },
+    {
+      "numero": 4,
+      "titre": "the dialect of your first home",
+      "rappels": [
+        {
+          "id": "LAM.2.S4.R1",
+          "type": "qcm",
+          "question": "The most telling clue on the fullness side:",
+          "options": [
+            "The size of the gesture",
+            "The gap between the size of the gesture and the size of the effect",
+            "The price of the gesture",
+            "How often you go out"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Small gesture, big effect: that's the mark of a channel that nourishes. Today, we look for where that channel comes from."
+        },
+        {
+          "id": "LAM.2.S4.R2",
+          "type": "vrai_faux",
+          "affirmation": "The way you give spontaneously usually votes for its own language.",
+          "bonneReponse": true,
+          "feedback": "The level 1 mirror, now the 4th piece of the file. Only the origin is missing, and the picture will be complete."
+        }
+      ],
+      "fiche": {
+        "titre": "the dialect of your first home",
+        "resume": "Everyone grows up in a home where affection had **its own dialect**: it was said, cooked, repaired, gifted, hugged. Two paths lead from that dialect to your language today. **Inheritance**: you speak the language you were spoken to. **The gap**: you cherish the language that was missing. Often both at once. Understanding your origin doesn't lock anything in: it explains **the intensity** and gives you permission to widen your range.",
+        "contenu": "No language falls from the sky. Inheritance is your silent obvious. The gap is your treasure. And often, the 2 live side by side on different channels. Hence the surprising idea of the day: **2 identical childhoods can produce 2 opposite languages**, one inherited, the other carved out by what was missing. A learned language isn't a fate: it's a starting point.\n\nWhat the research on family expressiveness says: everyone learns very early, by osmosis, how affection \"normally shows up\". And that \"normal\" varies enormously from one home to another: no drama is needed to inherit a particular dialect, simple repetition is enough.\n\nThree precautions, non-negotiable. One: everything you put into words here is a **hypothesis**, never a verdict. Two: we're drawing a map, not holding a trial: **no family to judge, no parent to blame**, just adults who spoke the language they had themselves received. Three: the limit. If this exploration stirs up deep wounds rather than habits, it's no longer this level's territory: the Attachment and security dimension works on that side (if you've followed it, you recognize the spirit: understanding sheds light, it neither excuses nor condemns), and a professional remains the right relay if the subject goes beyond what an app can hold.\n\nAnd don't forget the joyful use: your dialect of origin is also a **heritage**. Some inherited gestures deserve to be kept proudly, and passed on."
+      },
+      "exercices": [
+        {
+          "id": "LAM.2.S4.E1",
+          "type": "qcm",
+          "question": "Your language today most often comes from:",
+          "options": [
+            "Your zodiac sign",
+            "Early learning: the emotional dialect of your first home",
+            "Pure chance",
+            "A conscious, deliberate choice"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Learned, so never final: what was learned can be widened. That's exactly the basis of level 4, which will train you in the languages that don't come naturally."
+        },
+        {
+          "id": "LAM.2.S4.E2",
+          "type": "qcm",
+          "contexte": "Sorting through old photos, you realize that at your house, people almost never said things, but there was always someone to sew a hem, pump up a tire, pack a lunch for the road. Today, your top language comes out on the acts of service side... and you also melt for sweet words, far more than you would have thought.",
+          "question": "What's the finest reading?",
+          "options": [
+            "It's contradictory, one of the 2 results is wrong",
+            "Inheritance and gap live side by side: acts of service are your mother tongue, words are the language that was missing. Two origins, 2 channels, no lie",
+            "You have to pick one of the 2",
+            "It's proof of a family problem"
+          ],
+          "bonneReponse": 1,
+          "feedback": "It's the most common case and the most misunderstood. Your 2 channels each have their own story, and knowing them spares you one specific trap: thinking that \"melting for words\" is a weakness. No: it's an origin."
+        },
+        {
+          "id": "LAM.2.S4.E3",
+          "type": "vrai_faux",
+          "affirmation": "Two people who grew up in the same home necessarily develop the same language.",
+          "bonneReponse": false,
+          "feedback": "One inherits, the other cherishes the gap: same walls, opposite languages. That's why comparing siblings creates so many misunderstandings, and why your origin belongs only to you."
+        },
+        {
+          "id": "LAM.2.S4.E4",
+          "type": "qcm_multi",
+          "question": "Check the healthy uses of discovering your origin.",
+          "options": [
+            "Understanding why certain reactions weigh so heavily",
+            "Excusing yourself from making an effort (\"that's just how I am, it's my childhood\")",
+            "Helping «p» understand your user manual",
+            "Putting your family on trial",
+            "Spotting the inherited gestures you want to keep proudly"
+          ],
+          "bonnesReponses": [0, 2, 4],
+          "feedback": "Origin explains the intensity, never standing still. You recognize the excuse trap from level 1: it exists on this side too, in the \"it's my childhood\" version. Same antidote: start very small."
+        },
+        {
+          "id": "LAM.2.S4.E5",
+          "type": "remise_en_ordre",
+          "consigne": "Put the transmission loop in order.",
+          "items": [
+            "This language becomes your silent obvious",
+            "In your first home, affection shows up in a certain way",
+            "You speak it in turn, without thinking about it",
+            "On the other side, it's received as YOUR language, without seeing the home behind it"
+          ],
+          "ordreCorrect": [1, 0, 2, 3],
+          "feedback": "And the loop goes on: the language you speak today will become someone's obvious. All the more reason to choose it consciously, at least in part."
+        }
+      ],
+      "memo": {
+        "id": "LAM.2.F4",
+        "texte": "Your language comes from learning: inherited from a language you received, or cherished because it was missing. Understanding where it comes from explains the intensity, without judging you or anyone else."
+      },
+      "action": {
+        "declencheur": "at the next quiet moment (a commute, a shower, a walk).",
+        "action": "think back to how affection moved around you when you were little: was it said, done, given, touched, lived? Form ONE hypothesis about the origin (inheritance or gap) of your top language, without locking yourself into it.",
+        "variante": "if it feels comfortable for the 2 of you, tell each other about your \"family dialect\". With curiosity, not like a therapy session: you describe, you don't judge.",
+        "varianteBis": "write down 3 memories of affection received in your childhood and the channel of each. What emerges completes your file.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "Tomorrow, the verdict: your level 1 bet gets resolved, your profile is written in black and white, and you discover the real power of an identified language."
+    },
+    {
+      "numero": 5,
+      "titre": "the verdict and the profile",
+      "rappels": [
+        {
+          "id": "LAM.2.S5.R1",
+          "type": "qcm",
+          "question": "Two paths lead from the dialect of your first home to your language today:",
+          "options": [
+            "Chance and luck",
+            "Inheritance (the language received) and the gap (the language missed)",
+            "School and friends",
+            "Tests and questionnaires"
+          ],
+          "bonneReponse": 1,
+          "feedback": "And often both at once, on different channels. The picture is complete: time for the verdict."
+        },
+        {
+          "id": "LAM.2.S5.R2",
+          "type": "vrai_faux",
+          "affirmation": "The disproportion of a reaction is data, not a flaw.",
+          "bonneReponse": true,
+          "feedback": "A reminder planted in session 2, deliberately at a distance. If you still have it, your file doesn't just have a conclusion: it has a method you'll keep for life."
+        }
+      ],
+      "fiche": {
+        "titre": "a profile that speaks",
+        "resume": "Why know your language? First, to **ask better**: a painful vagueness (\"I feel alone\") becomes a precise request (\"real time for two this week, no screens\"). Then, to **let yourself be known**: telling «p» your language is **information, not an order**. Finally, this profile is a **snapshot of the moment**: it sheds light, it doesn't lock you in. Now, the verdict: your level 1 bet is waiting.",
+        "contenu": "What you name, you can ask for. What you keep quiet, you can only hope for. And telling your language means opening your user manual, not placing an order: you're not running a tab, the bargaining from level 1 stays banned. Preferences move, you learned that at level 1, and your profile will update as you go through the levels.\n\nThe typical information sentence, to adapt in your own words: \"I found out that what nourishes me the most right now is X. I'm telling you so you know me better, not to give you work.\" Everything is in there: the present (no label), the information (no order), the open door (no pressure). Why is informing better than hoping? Because nobody reads minds, and an informed person hits the mark far more often than a person who guesses.\n\nYour version 1 profile becomes an object you can consult in the app: your top language, your main lack, your sending reflex, your hypothesis about its origin. Level 3 will enrich it with «p»'s side, and level 8 will go further with the dictionary of your shared dialect as a couple.\n\nAnd if the verdict surprises you in a few minutes: all the better. A surprise is a discovery, not a mistake, and discoveries about yourself are exactly what you came here for.\n\nPromise for level 3: You know how to read yourself, now it's time to turn the magnifying glass around. At level 3, you learn to spot «p»'s language by pure observation: no test, no interrogation, just clues that «p» is already scattering in front of you every day."
+      },
+      "exercices": [
+        {
+          "id": "LAM.2.S5.E1",
+          "type": "qcm",
+          "question": "The very first use of an identified language:",
+          "options": [
+            "Demanding that people speak it to you",
+            "Turning a painful vagueness into a precise request",
+            "Winning arguments",
+            "Putting yourself in a box once and for all"
+          ],
+          "bonneReponse": 1,
+          "feedback": "\"I feel alone\" gives «p» nothing to hold on to. \"Real time for two this week\" gives something concrete. Same need, 2 results: precision is the first gift you give your relationship."
+        },
+        {
+          "id": "LAM.2.S5.E2",
+          "type": "vrai_faux",
+          "affirmation": "Telling «p» your language means imposing an obligation on them.",
+          "bonneReponse": false,
+          "feedback": "Informing isn't demanding: you open your user manual, «p» keeps full freedom over the gesture. And the less pressure the information comes with, the more likely it is to be used."
+        },
+        {
+          "id": "LAM.2.S5.E3",
+          "type": "qcm",
+          "contexte": "On the way to the market on Saturday, you take the plunge: \"I figured something out about myself: what nourishes me the most is practical help, lending a hand.\" «p» gives a wry laugh: \"So now I have one more mission?\"",
+          "question": "What's the most fitting next thing to say?",
+          "options": [
+            "\"Forget it, never mind\"",
+            "\"Yes, exactly, you should get on it\"",
+            "\"No, no mission: I'm giving you my user manual, not a list. What you already do counts, I just wanted you to know what touches me most\"",
+            "Never bring up the subject again"
+          ],
+          "bonneReponse": 2,
+          "feedback": "The defensive reaction in the first second is normal: many people hear \"request\" where there is \"information\". Your answer reassures without backing down: the information got through, the freedom stayed, and \"what you already do counts\" protects the rest of the conversation."
+        },
+        {
+          "id": "LAM.2.S5.E4",
+          "type": "qcm_multi",
+          "question": "Check what your version 1 profile really is.",
+          "options": [
+            "A snapshot of the moment",
+            "A definitive verdict on who you are",
+            "A tool for asking with precision",
+            "A list of demands to hand to «p»",
+            "Data that will update as you go through the levels"
+          ],
+          "bonnesReponses": [0, 2, 4],
+          "feedback": "A snapshot sheds light, a verdict locks you in. A tool helps, a list poisons. You've got the right stance: a profile that speaks for you, never against «p»."
+        },
+        {
+          "id": "LAM.2.S5.E5",
+          "type": "auto_positionnement",
+          "rappelStockage": {
+            "exerciceId": "LAM.2.S3.E5",
+            "etiquette": "Your provisional summary (session 3)",
+            "repli": "Think back to the language that came out on top across your clues this week."
+          },
+          "question": "The file is in front of you. Confirm your top language: it becomes the first stone of your love languages profile.",
+          "options": [
+            "Words of affirmation",
+            "Quality time",
+            "Acts of service",
+            "Receiving gifts",
+            "Physical touch"
+          ],
+          "feedbackCommun": "Verdict delivered, and it counts. If your bet is confirmed: won in the best possible way, it's no longer a feeling, it's a file. Your instinct and your clues tell the same story. If it surprises you: bet lost, discovery gained. You may have been living on a received idea of yourself, and your requests will finally aim at the right target. If nothing clearly stands out: you're one of the profiles with 2 top languages, common and an advantage, 2 ways in instead of one. In every case, it's the first stone of your love languages profile.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "LAM.2.F5",
+        "texte": "Your profile is first for asking better, never for demanding: informing «p» is not placing an order. It's a snapshot of the moment, and it will update."
+      },
+      "action": {
+        "declencheur": "right now, to close this session.",
+        "action": "set your hypothesis about «p»'s language (it will be saved and will open level 3) among the 5 channels, then your prediction: \"I predict that by the start of level 3, I'll catch at least 1 gesture from «p» in the language of my hypothesis.\" a) Yes, at least one, b) I'll see gestures, but on another channel, c) I won't notice anything clear.",
+        "variante": "tell «p» your freshly identified language in one information sentence (the model is in the lesson card), asking for nothing in return, and simply observe what it opens up.",
+        "varianteBis": "write the information sentence you would say, word for word. Writing it today is half the way to saying it someday.",
+        "varianteBisLabel": "Solo variation",
+        "saisie": {
+          "id": "LAM.2.S5.PRED",
+          "etiquette": "Your hypothesis about «p»'s language and your prediction",
+          "placeholder": "My hypothesis: «p»'s language is... / I predict that by level 3 (at least one gesture in that language / gestures on another channel / nothing clear)"
+        }
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "LAM.2.Q1",
+        "type": "qcm",
+        "question": "The most reliable method for identifying your language:",
+        "options": [
+          "Answering a questionnaire on a tired evening",
+          "Asking the people close to you",
+          "Rereading your dated behaviors: reactions, requests, spontaneous gestures",
+          "Picking the language that sounds best"
+        ],
+        "bonneReponse": 2
+      },
+      {
+        "id": "LAM.2.Q2",
+        "type": "vrai_faux",
+        "affirmation": "A disproportionate reaction is above all a character flaw to fix.",
+        "bonneReponse": false
+      },
+      {
+        "id": "LAM.2.Q3",
+        "type": "qcm",
+        "question": "A request you've been making for years, despite lapses and awkwardness, is most likely:",
+        "options": [
+          "A whim that should pass",
+          "A language that keeps insisting",
+          "A sign of immaturity",
+          "A habit with no meaning"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.2.Q4",
+        "type": "qcm",
+        "question": "A sting that goes far beyond the event mostly reveals:",
+        "options": [
+          "A vital channel that was just touched",
+          "A language that keeps insisting despite the lapses",
+          "The channel that nourishes you fastest",
+          "The mirror of your own needs"
+        ],
+        "bonneReponse": 0
+      },
+      {
+        "id": "LAM.2.Q5",
+        "type": "qcm",
+        "question": "On the joy side, the best clue to your language:",
+        "options": [
+          "The size of the gesture received",
+          "The price of the gesture received",
+          "The gap between the size of the gesture and the size of its effect on you",
+          "The number of gestures received"
+        ],
+        "bonneReponse": 2
+      },
+      {
+        "id": "LAM.2.Q6",
+        "type": "vrai_faux",
+        "affirmation": "Two people who grew up in the same home necessarily develop the same language.",
+        "bonneReponse": false
+      },
+      {
+        "id": "LAM.2.Q7",
+        "type": "qcm",
+        "contexte": "You tell «p»: \"I figured out that my language is quality time.\" «p» answers, a bit defensive: \"So I've been doing it wrong all along?\"",
+        "question": "What's the best next thing to say?",
+        "options": [
+          "\"A little, yes\"",
+          "\"No: nothing you do is erased. I'm giving you my user manual for going forward, not a report card on the past\"",
+          "Change the subject",
+          "List what could have been done better"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.2.Q8",
+        "type": "qcm",
+        "question": "Among these descriptions of your love languages profile, which one is right?",
+        "options": [
+          "A snapshot of the moment, which updates and helps you make precise requests",
+          "A verdict carved in stone about who you are",
+          "A list of demands to hand to «p»",
+          "A definitive compatibility test"
+        ],
+        "bonneReponse": 0
+      },
+      {
+        "id": "LAM.2.Q9",
+        "type": "qcm",
+        "question": "According to the research, what nourishes a couple's satisfaction the most:",
+        "options": [
+          "Having the same languages",
+          "The quality of the response to the need expressed",
+          "The total absence of mismatches",
+          "The number of gestures per week"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.2.Q10",
+        "type": "vrai_faux",
+        "affirmation": "The vocabulary of love languages is meant to sort everyone once and for all.",
+        "bonneReponse": false
+      }
+    ],
+    "messageValidation": "Level 2 complete. You leave with a method few people have: reading your language in your behaviors rather than in your statements, understanding where it comes from without judging anyone, and using it to ask with precision instead of hoping in silence. Your version 1 profile is set, and so is your hypothesis about «p». You know how to read yourself, now it's time to turn the magnifying glass around. At level 3, you learn to spot «p»'s language by pure observation: no test, no interrogation, just clues that «p» is already scattering in front of you every day.",
+    "messageEchec": "Not yet, and nothing to worry about: this level contains a real investigation method, and it deserves a second pass. Start with session 2 (the traces of lack) and session 3 (the traces of fullness), which carry most of the quiz, and come back whenever you like: your file doesn't disappear, it's waiting for you."
+  },
+  "sources": [
+    "Chapman, G. (The 5 Love Languages) : le modèle des 5 langages et l'idée que le langage se forme tôt, avec des dialectes propres à chaque personne et chaque famille. Cadre d'origine des sessions 1 et 4.",
+    "Nisbett, R. E. et Wilson, T. D. (1977, Psychological Review, \"Telling more than we can know\") : les limites de l'introspection directe, les personnes rendent mal compte des causes de leurs propres préférences et comportements. Fondement de la session 1 (les déclarations comme mauvais détecteur, les comportements datés comme indice fiable).",
+    "Paulhus, D. L. (désirabilité sociale) : les réponses déclaratives sont biaisées vers l'image de soi favorable. Appui complémentaire de la session 1.",
+    "Baumeister, R. F., Bratslavsky, E., Finkenauer, C. et Vohs, K. D. (2001, Review of General Psychology, \"Bad is stronger than good\") : le négatif pèse plus lourd que le positif dans l'attention et la mémoire. Fondement du \"le manque crie plus fort que le plaisir ne chante\" (sessions 1 et 2) et de la nécessité d'aller chercher activement les traces du plein (session 3).",
+    "Halberstadt, A. G. (expressivité familiale, dont le Family Expressiveness Questionnaire) : l'expression de l'affection s'apprend par imprégnation dans le climat expressif de la famille d'origine, avec de grandes variations entre familles. Fondement de la session 4 (le dialecte de la première maison), sans réduire la personne à cette origine.",
+    "Impett, E. A., Park, H. G. et Muise, A. (2024, revue critique) : les préférences d'expression d'amour sont un profil vivant, non une typologie figée. Appui du \"photo du moment\" en session 5, en continuité avec le niveau 1."
+  ],
+  "special": null
+}

@@ -1,0 +1,752 @@
+{
+  "id": "LAM.7",
+  "dimension": "langages_amour",
+  "niveau": 7,
+  "titre": "love languages under stress",
+  "phase": "pratiquer",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "when the translation breaks",
+      "rappels": [
+        {
+          "id": "LAM.7.S1.R1",
+          "type": "qcm",
+          "question": "The big idea about negative and positive, from level 6:",
+          "options": [
+            "A list of kind acts to check off every day",
+            "A balance law: the negative weighs more than the positive, to keep in mind, never to count",
+            "An average of interactions to display",
+            "A compatibility score"
+          ],
+          "bonneReponse": 1,
+          "feedback": "this law stays in your head, never on the fridge. And under pressure, as you're about to see, withdrawals happen on their own: all the more reason to understand what stress does."
+        },
+        {
+          "id": "LAM.7.S1.R2",
+          "type": "qcm",
+          "question": "The express patch is:",
+          "options": [
+            "A long explanation in the evening",
+            "A phrase in the heat of the moment that names things without pleading, within the minute",
+            "A compensation gift",
+            "A careful silence"
+          ],
+          "bonneReponse": 1,
+          "feedback": "keep it handy all week: in rough weather, the patch is the tool that pays off most, and this level is a rough-weather level."
+        },
+        {
+          "id": "LAM.7.S1.R3",
+          "type": "qcm",
+          "question": "In the middle of the storm, the treasurer's priority:",
+          "options": [
+            "Spectacular refilling",
+            "Staying watertight (limiting withdrawals) and 1 protected micro-ritual",
+            "Working out who's responsible",
+            "Waiting for it to pass without changing anything"
+          ],
+          "bonneReponse": 1,
+          "feedback": "not draining is already filling. Level 6 protected the tank during the storm; this one deals with what the storm does to the languages themselves. Different floor, same weather."
+        },
+        {
+          "id": "LAM.7.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Checking your prediction",
+          "rappelStockage": {
+            "exerciceId": "LAM.6.S5.PRED",
+            "etiquette": "Your prediction from level 6",
+            "repli": "Think back to the bet you made at the end of level 6: managing at least 1 watertight day, with no voluntary withdrawal on your part."
+          },
+          "question": "So, over that stretch: that watertight day?",
+          "options": [
+            "At least 1 clean day, no voluntary withdrawal",
+            "Almost: one withdrawal slipped out, but the patch followed",
+            "The week was too tense, I didn't get there"
+          ],
+          "feedbacksParOption": [
+            "success: a day without leaks is an invisible art, and you just practiced it. This level now explains how to hold it under real pressure, when withdrawals happen on their own.",
+            "the patch did its job, and that's already half of this level's path: spotting the leak live and sealing it in the moment. What's left is understanding why it leaked, and that's exactly the program.",
+            "welcome to the right place: this level exists precisely for weeks like that one. Stress makes withdrawals leak on their own, and you're going to find out why, without blame: it wasn't a lack of willpower, it was a language that took over."
+          ],
+          "stocke": true
+        }
+      ],
+      "fiche": {
+        "titre": "when the translation breaks",
+        "resume": "Under pressure, three things happen to your languages, and none of them is a loss of love. **Sending shrinks**: less bandwidth for gestures. **Receiving gets blurry**: you read everything sideways. And **a stress language** takes over, a protective dialect that is neither yours nor «p»'s. Under stress, love doesn't drop, **the translation breaks**.",
+        "contenu": "Promise kept: Your tank has its treasurer, so it's time to get ready for stormy days. In level 7, you discover what stress does to love languages: why yours get distorted under pressure, how to recognize «p»'s language when everything gets blurry, and the gestures that still work when nothing works.\n\nFirst the boundary, so we work in the right place: this level is about external stress: the workload, the deadlines, the exhaustion that distort your exchanges. If the tension comes from the couple itself (a disagreement, a hurt), that's the territory of the Conflict management dimension, with real tools for arguments.\n\nThe link with level 6, in one line: the storm drained the tank; here, we look at what it does to the languages themselves. A different floor of the same weather.\n\nWhy \"interpreter\"? Because under pressure, words and gestures rarely mean what they show. A silence can mean \"I'm overloaded\", a jab can mean \"this deadline is crushing me\", cleaning at 11 p.m. can mean \"I'm drowning\". You need a translation, in both directions.\n\nAnd the good news, to finish: distorted languages can be retranslated. Strong couples aren't the ones who never get distorted: see you in session 5."
+      },
+      "exercices": [
+        {
+          "id": "LAM.7.S1.E1",
+          "type": "qcm",
+          "contexte": "«p» has been studying for a big exam for 3 weeks: revising every evening, short answers, almost no bids anymore, and yesterday a very curt \"could you be careful about the noise?\" You catch yourself thinking: \"we're drifting apart.\"",
+          "question": "What does this level say?",
+          "options": [
+            "You're right: fewer gestures means less love",
+            "The translation broke, not the bond: reduced sending, blurred receiving, stress language taking over",
+            "«p» has changed love language",
+            "You need to force a big conversation tonight"
+          ],
+          "bonneReponse": 1,
+          "feedback": "it's all there: the bandwidth gone to the exam (sending), your reading turning dark (receiving), the jab in a foreign language (stress dialect). The feeling hasn't moved: it just isn't being translated. And the big conversation will wait for session 4, for a good reason."
+        },
+        {
+          "id": "LAM.7.S1.E2",
+          "type": "qcm",
+          "question": "The 3 distortions of stress:",
+          "options": [
+            "Less love, less time, less desire",
+            "Sending shrinks, receiving gets blurry, a stress language takes over",
+            "More arguments, more silences, more reproaches",
+            "Tiredness, hunger, sleep"
+          ],
+          "bonneReponse": 1,
+          "feedback": "hold on to the mechanism rather than the symptoms: what breaks sits upstream of the visible scenes. That's what makes this level optimistic: a translation can be repaired."
+        },
+        {
+          "id": "LAM.7.S1.E3",
+          "type": "vrai_faux",
+          "affirmation": "When gestures of love decrease under pressure, it's a sign the feeling is decreasing too.",
+          "bonneReponse": false,
+          "feedback": "this is the costliest confusion of busy periods: reading a translation breakdown as a love breakdown. Bandwidth is not the feeling: it's the channel for it, and channels get clogged."
+        },
+        {
+          "id": "LAM.7.S1.E4",
+          "type": "tri",
+          "consigne": "Sort each behavior: love language or stress language.",
+          "categories": ["Love language", "Stress language"],
+          "items": [
+            { "texte": "Setting a peeled clementine next to your keyboard", "categorie": 0 },
+            { "texte": "Answering in one-word replies all evening", "categorie": 1 },
+            { "texte": "Frantically tidying the kitchen at 11 p.m.", "categorie": 1 },
+            { "texte": "Offering to cook together tonight", "categorie": 0 },
+            { "texte": "Disappearing into the bedroom without a word", "categorie": 1 },
+            { "texte": "\"Tell me about your day, we have time\"", "categorie": 0 }
+          ],
+          "feedback": "the 3 in the stress column aren't about you: they're about the pressure. That's the whole rest of the level: learning to stop taking personally what is a weather report."
+        },
+        {
+          "id": "LAM.7.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Under pressure, your default mode, by instinct:",
+          "options": [
+            "Withdrawal: silence, closed door, one-word answers",
+            "Activism: lists, control, cleaning at 11 p.m.",
+            "Seeking contact: talking a lot, needing presence, right now",
+            "The jab: irritability that comes out over details"
+          ],
+          "feedbackCommun": "saved as a hypothesis, not a label: the week will put it to the test, and session 5 will ask you for the verdict. A valuable clue if you did level 6: your main tank leak is often the first symptom of your stress language. Same root, different floor.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "LAM.7.F1",
+        "texte": "Under stress, love doesn't drop, the translation breaks: sending shrinks, receiving gets blurry, a stress language takes over. The couple doesn't lack feeling, it lacks interpreters."
+      },
+      "action": {
+        "declencheur": "tonight, once things are calm.",
+        "action": "spot 1 distortion from today, in you or in «p», and name it to yourself: reduced sending, blurred receiving, or stress language. We diagnose before we translate.",
+        "variante": "ask «p» how you become under pressure, and listen without pleading: other people's mirror sees our dialects better than we do.",
+        "varianteBis": "think back to your last busy week and look for the message your stress language sent in spite of you.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, your portrait under pressure: the 4 protection dialects, the trap of the reversed message, and the one-line phrase that keeps your stress language from hurting."
+    },
+    {
+      "numero": 2,
+      "titre": "your stress language",
+      "rappels": [
+        {
+          "id": "LAM.7.S2.R1",
+          "type": "qcm",
+          "question": "The 3 distortions of stress:",
+          "options": [
+            "Less love, less patience, less time",
+            "Reduced sending, blurred receiving, stress language taking over",
+            "Arguments, silences, reproaches",
+            "None: stress changes nothing about the languages"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the mechanism first, the symptoms after. Today, a close-up on the third distortion: the dialect that speaks for you when the pressure rises."
+        },
+        {
+          "id": "LAM.7.S2.R2",
+          "type": "qcm",
+          "question": "When gestures decrease under pressure, the right diagnosis:",
+          "options": [
+            "The feeling is dropping",
+            "The translation is breaking: bandwidth is not the feeling",
+            "The love language has changed",
+            "The couple is wearing out"
+          ],
+          "bonneReponse": 1,
+          "feedback": "channels get clogged, the feeling stays. And the first channel to watch is your own: let's see what you send without knowing it."
+        }
+      ],
+      "fiche": {
+        "titre": "your stress language",
+        "resume": "Four protection dialects cover almost everyone: **withdrawal**, **activism**, seeking contact and the jab. The key point: **your stress language often sends the opposite message** of what you feel. Withdrawal says \"leave me alone\" when you'd like someone to stay; activism says \"I've got it\" when you're sinking. Hence the tool of this level: **the subtitle**, a short phrase that keeps this dialect from hurting «p».",
+        "contenu": "Where do these dialects come from? From far back: they're learned protections, effective elsewhere, blind here. Judging them is pointless; subtitling them changes everything.\n\nSubtitling isn't apologizing for existing: you're allowed to be under pressure. The subtitle separates the weather from the recipient, in the spirit of level 6 (\"my silences aren't aimed at you\"): it informs, it doesn't plead.\n\nThe format matters: short, factual, no case file. \"I'm in list mode until Saturday, nothing against you\" is enough. The 10-minute version, with history and justifications, becomes a demand for energy again: exactly what's missing on both sides.\n\nAnd if you did level 6: your main tank leak is often the first symptom of your dialect. The treasurer's jab and the stress jab are the same beast: here, you learn to see it coming from a floor higher up."
+      },
+      "exercices": [
+        {
+          "id": "LAM.7.S2.E1",
+          "type": "qcm",
+          "question": "The 4 protection dialects:",
+          "options": [
+            "Denial, anger, bargaining, acceptance",
+            "Withdrawal, activism, seeking contact, the jab",
+            "Silence, shouting, flight, attack",
+            "Morning, noon, evening, night"
+          ],
+          "bonneReponse": 1,
+          "feedback": "almost everyone has a dominant dialect, sometimes a backup one. None is a fault: they're protections. The problem is never the dialect, it's the absence of subtitles."
+        },
+        {
+          "id": "LAM.7.S2.E2",
+          "type": "association",
+          "consigne": "Match each dialect to the reversed message it sends in spite of you.",
+          "gauche": [
+            "Withdrawal",
+            "Activism",
+            "Seeking contact",
+            "The jab"
+          ],
+          "droite": [
+            "\"Leave me alone\", when you'd often like someone to stay close",
+            "\"I've got everything\", when you're sinking",
+            "\"Reassure me now\", in a way that can push people away",
+            "\"You annoy me\", when it's the deadline crushing you"
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "that's the trap: each dialect gets the opposite of what you need. Withdrawal pushes away the person who should stay, activism discourages help, the jab hurts the person who could support you. Hence the subtitle: one line that puts the translation back."
+        },
+        {
+          "id": "LAM.7.S2.E3",
+          "type": "qcm",
+          "contexte": "Saturday, old friends are coming for dinner. You've been going full speed on the preparations for 2 hours: lists, dusting, oven. «p» offers a hand, and you answer without looking up: \"leave it, I'll be faster.\" «p» walks away.",
+          "question": "What just happened?",
+          "options": [
+            "Nothing: it was true, you are faster",
+            "Your activism spoke: it said \"I've got it\" and sent \"I don't need you\", when a little help would have done you good",
+            "«p» should have insisted",
+            "The dinner matters more than the connection"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the dialect answered for you, and it got the opposite of what you needed. The subtitled version fit in one line: \"I'm in war-machine mode, nothing against you: can you take care of the bread and the glasses?\" The pressure stays, and so does the bond."
+        },
+        {
+          "id": "LAM.7.S2.E4",
+          "type": "vrai_faux",
+          "affirmation": "Subtitling your stress language ('I'm in withdrawal mode, it's not against you') is an admission of weakness.",
+          "bonneReponse": false,
+          "feedback": "it's the opposite: the subtitle is an act of steering. You can't always stop the dialect from coming out; you can almost always stop it from hurting. One line is enough, and it protects both sides."
+        },
+        {
+          "id": "LAM.7.S2.E5",
+          "type": "qcm_multi",
+          "question": "Check the well-formed subtitles.",
+          "options": [
+            "\"I'm in list mode until Saturday, nothing against you.\"",
+            "\"If I withdraw, it's also because for years you never ask how I'm doing, and already in 2019...\"",
+            "\"Big pressure this week: my silences aren't aimed at you.\"",
+            "\"I'm on edge because of the exam, not because of you.\"",
+            "\"Figure it out yourself, it's obvious.\""
+          ],
+          "bonnesReponses": [0, 2, 3],
+          "feedback": "short, factual, no case file: b reopens a trial (and asks for energy again), e isn't a subtitle but a slammed door. The 3 right ones fit in one breath: that's the format that gets through even under pressure."
+        }
+      ],
+      "memo": {
+        "id": "LAM.7.F2",
+        "texte": "Four protection dialects: withdrawal, activism, seeking contact, the jab. Your stress language often sends the opposite message of what you feel: subtitle it in one phrase, short, factual, no case file."
+      },
+      "action": {
+        "declencheur": "your next surge of pressure, even a small one.",
+        "action": "subtitle in one phrase: \"I'm in [withdrawal, list, contact or on-edge] mode, it's not against you.\" Short, factual, no case file.",
+        "variante": "on a calm evening, swap your stress languages (\"me, under pressure, what do I do?\"): fits of laughter likely, precious data.",
+        "varianteBis": "write your standard subtitle and keep it ready: prepared phrases come out better under pressure.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the reversal: «p»'s stress language, why it speaks louder while saying less clearly, and the interpreter's question that changes your answer without a word."
+    },
+    {
+      "numero": 3,
+      "titre": "«p»'s stress language",
+      "rappels": [
+        {
+          "id": "LAM.7.S3.R1",
+          "type": "qcm",
+          "question": "Your stress language often sends:",
+          "options": [
+            "Exactly what you feel",
+            "The opposite message of what you feel: it's a protection dialect, not a love dialect",
+            "A clear call for help",
+            "Nothing at all"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the withdrawal that would like presence, the activism that sinks while saying \"I've got it\". Now turn the telescope around: «p» has a dialect too, and sometimes you take it literally."
+        },
+        {
+          "id": "LAM.7.S3.R2",
+          "type": "qcm",
+          "question": "The well-formed subtitle:",
+          "options": [
+            "Long and argued, with the history",
+            "Short, factual, no case file: \"I'm in withdrawal mode, it's not against you\"",
+            "Implied, so as not to bother",
+            "Reserved for big crises"
+          ],
+          "bonneReponse": 1,
+          "feedback": "one breath, not a plea. And when it's «p» who doesn't subtitle? That's where the interpreter steps in: it's up to you to read what isn't written."
+        }
+      ],
+      "fiche": {
+        "titre": "«p»'s stress language",
+        "resume": "Today's reversal: under stress, **«p» speaks louder and says less clearly**. Irritability, silence, control are **barometers**, almost never messages about you. Behind the surface there's always an underneath, and **answering the surface makes it worse, answering the underneath calms it**. One question, in silence: **\"what's underneath?\"** Safeguard: you don't learn «p»'s language during their storms.",
+        "contenu": "Answering the underneath, concretely, isn't an interrogation: it's a silent reading that changes your reply. Sometimes one phrase is enough to show it (\"inventory day, huh?\") and the surface melts on its own: someone just saw the pressure instead of judging the tone.\n\nWhen the surface really stings: a jab is still a jab, and the patch from level 6 works in both directions. You can name it without blame: \"ouch. I'm putting that down to the week, not to us.\" You protect the bond without playing the doormat.\n\nThe trap of diagnosing out loud, now: \"you're saying that because you're stressed\" is one more surface, and it sounds like a trial. The interpreter's decoding happens in silence: it changes your reply, not the accusation.\n\nAnd the boundary: if the underneaths you guess at touch deep fears or a recurring need for reassurance, the Attachment and security dimension is the right terrain. Here, we translate the weather; there, we work on the climate."
+      },
+      "exercices": [
+        {
+          "id": "LAM.7.S3.E1",
+          "type": "vrai_faux",
+          "affirmation": "«p»'s irritability under pressure is generally a message about you.",
+          "bonneReponse": false,
+          "feedback": "it's a barometer, not an address: the pressure looks for an exit and takes the first door. Knowing this doesn't make the jab pleasant, but it spares you the worst reflex: answering the surface as if it were telling the truth."
+        },
+        {
+          "id": "LAM.7.S3.E2",
+          "type": "qcm",
+          "contexte": "«p» comes home from the shop's annual inventory, throws their bag on the chair and says: \"and of course, there's nothing for dinner.\"",
+          "question": "The best interpreter reply?",
+          "options": [
+            "\"There was shopping to do, you could have pitched in too\"",
+            "\"Don't talk to me in that tone\"",
+            "\"Inventory day, huh? Sit down, I'll improvise something for us\"",
+            "A huffy silence until bedtime"
+          ],
+          "bonneReponse": 2,
+          "feedback": "the surface said \"shopping reproach\", the underneath said \"exhaustion, hunger, need to put the bag down\". c answers the underneath: it sees the pressure instead of judging the tone. a, b and d answer the surface, and the surface loves being answered: that's how it swells."
+        },
+        {
+          "id": "LAM.7.S3.E3",
+          "type": "association",
+          "consigne": "Match each of «p»'s surfaces to its most likely underneath in a period of pressure.",
+          "gauche": [
+            "The long evening silence",
+            "Three-word answers",
+            "Irritability over details",
+            "Sudden control over trifles (shoes lined up, jars turned the right way)"
+          ],
+          "droite": [
+            "Overload: no room left for one more word",
+            "Saving energy: every sentence costs",
+            "Pressure looking for an exit, and taking the first door",
+            "The need to control at least something, when everything else is slipping"
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "four surfaces, four underneaths, zero messages about you. The interpreter doesn't guess right every time, and that's fine: looking for the underneath is already enough to change your reply, and it's your reply that changes the evening."
+        },
+        {
+          "id": "LAM.7.S3.E4",
+          "type": "qcm",
+          "question": "Why not update «p»'s profile during their storms?",
+          "options": [
+            "Because the profile has been finished since level 3",
+            "Because the stress language is a protection dialect, not their love language: dark weeks tell you about the pressure, not about the person",
+            "Because there's no time",
+            "On the contrary, you should note everything"
+          ],
+          "bonneReponse": 1,
+          "feedback": "judging someone's language by their worst weeks is like grading a singer who has lost their voice. The profile is fed by ordinary periods; storms are crossed with the day's tools."
+        },
+        {
+          "id": "LAM.7.S3.E5",
+          "type": "auto_positionnement",
+          "question": "By instinct, «p»'s dominant dialect under pressure:",
+          "options": [
+            "Withdrawal: silence, closed door, one-word answers",
+            "Activism: control, tidying, lists",
+            "Seeking contact: talking, reaching out, checking in",
+            "The jab: irritability over details"
+          ],
+          "feedbackCommun": "saved as a reading hypothesis, never as a diagnosis to hand down: it serves your interpreter's silence, not a labeling conversation. Session 5 will invite you to test it against the week, and the storm agreement, at the end, will let «p» give their own version: theirs always has the last word.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "LAM.7.F3",
+        "texte": "Under stress, «p» speaks louder and says less clearly: the surface is a barometer. Answer the underneath, never the surface, in silence, and don't learn «p»'s language during their storms: the profile freezes in rough weather."
+      },
+      "action": {
+        "declencheur": "the next surface behavior from «p» that stings or worries you.",
+        "action": "ask yourself the interpreter's question, in silence: \"what's underneath?\" Then answer the underneath: your reply will change on its own.",
+        "variante": "if the moment allows, a gentle reading out loud (\"big day, huh?\"): an outstretched hand, never a diagnosis.",
+        "varianteBis": "reread a recent tense exchange and rewrite it in 2 columns: the surface, the likely underneath. The interpreter trains very well after the fact.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the concrete side of zero days: the 4 gestures that get through when nothing else does, and why \"what can I do?\" is often the worst of good intentions."
+    },
+    {
+      "numero": 4,
+      "titre": "the gestures that still work",
+      "rappels": [
+        {
+          "id": "LAM.7.S4.R1",
+          "type": "qcm",
+          "question": "Faced with a surface behavior from «p» under pressure:",
+          "options": [
+            "Answer the surface, to clear the air",
+            "Look for the underneath, in silence, and answer that",
+            "Diagnose out loud: \"you're saying that because you're stressed\"",
+            "Throw the jab back, to even things out"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the surface swells when it's answered, the underneath calms when it's seen. Today: what to do, concretely, when even words are too much."
+        },
+        {
+          "id": "LAM.7.S4.R2",
+          "type": "qcm",
+          "question": "During «p»'s storms, their love language profile:",
+          "options": [
+            "Updates continuously",
+            "Freezes: the stress language is not their love language",
+            "Gets deleted",
+            "Gets replaced by the stress language"
+          ],
+          "bonneReponse": 1,
+          "feedback": "dark weeks tell you about the pressure, not about the person. Until fair weather returns, you need gestures that get through the fog: here they are."
+        }
+      ],
+      "fiche": {
+        "titre": "the gestures that still work",
+        "resume": "When bandwidth is at zero, big measures fail: the big conversation demands energy «p» no longer has. What still gets through: **low-bandwidth gestures**, silent presence, a brief touch, invisible service, an offering set down without a word. Golden rule: **the best gesture under stress asks for nothing in return, not even a thank-you**. And the **closed offer** removes a decision instead of adding one.",
+        "contenu": "Why \"what can I do?\" is exhausting, even though the intention is lovely: the question asks «p» to analyze, to choose, to put it into words. Three expenses, charged to someone with no change left. The closed offer does the decision work for them, and can be turned down in 2 seconds if it misses.\n\nThe closed offer isn't a power grab: it announces itself and cancels itself just as simply. \"I'm handling the meals this week, unless you'd rather do it differently\": everything is in the sentence, the way out included.\n\nAnd your listening, in all this? If «p» starts talking, the question from level 3 matters more than ever: solutions, or just an ear? Under stress, the answer is almost always the ear.\n\nOne last point, for you: the interpreter protects their own reserves. Playing the support while you're running dry yourself ends in a double shipwreck. Your low-bandwidth gestures work in your own direction too, and the watertightness of level 6 is still your friend: when you're exhausted, not draining is already helping yourself."
+      },
+      "exercices": [
+        {
+          "id": "LAM.7.S4.E1",
+          "type": "remise_en_ordre",
+          "consigne": "Put the interpreter's protocol for a pressure evening in order.",
+          "items": [
+            "A low-bandwidth gesture that asks for nothing: presence, brief touch, invisible service or a set-down offering",
+            "Spot the barometer: «p»'s surface says \"pressure\", not \"you\"",
+            "The debrief and the real conversations will wait for calm to return",
+            "Don't answer the surface: look for the underneath, in silence"
+          ],
+          "ordreCorrect": [1, 3, 0, 2],
+          "feedback": "read, translate, act small, put the words off until later. This protocol fits into an ordinary evening, and it has a rare property: it works even when it can't be seen. Especially when it can't be seen."
+        },
+        {
+          "id": "LAM.7.S4.E2",
+          "type": "qcm",
+          "contexte": "«p» is buried in the last days of exam prep: meals get skipped, and so does sleep. You want to help.",
+          "question": "The best opening?",
+          "options": [
+            "\"What can I do for you?\"",
+            "\"I'll handle the meals until the exam, you don't have to deal with anything. Unless you'd rather do it differently.\"",
+            "\"You should organize yourself better, you know\"",
+            "\"We should talk about us tonight, it'll take your mind off things\""
+          ],
+          "bonneReponse": 1,
+          "feedback": "the closed offer removes a decision instead of adding one, and its way out fits in the sentence. a is generous and costly (analyze, choose, put into words: three expenses), c is one more surface, d asks for the one thing that's missing: bandwidth."
+        },
+        {
+          "id": "LAM.7.S4.E3",
+          "type": "qcm",
+          "question": "Why does the discreet gesture work better than the visible one under stress?",
+          "options": [
+            "Because it costs less",
+            "Because it adds no debt: no thank-you to produce, no reply to find, nothing to pay for someone who has no change left",
+            "Because it avoids arguments",
+            "It doesn't work better: you have to get noticed"
+          ],
+          "bonneReponse": 1,
+          "feedback": "every visible gesture calls for a reaction, and the reaction costs. The discreet gesture deposits without billing: it's the only trade possible with someone whose energy account is at zero."
+        },
+        {
+          "id": "LAM.7.S4.E4",
+          "type": "qcm_multi",
+          "question": "Check the low-bandwidth gestures.",
+          "options": [
+            "Settling into the same room with your book, asking for nothing",
+            "The thermos set beside the keyboard, without a word",
+            "\"We need to talk about us tonight\"",
+            "Taking over the laundry chore without announcing it",
+            "The recap of the 5 things you did to help this week"
+          ],
+          "bonnesReponses": [0, 1, 3],
+          "feedback": "c asks for the very resource that's missing, e turns gifts into an invoice (the till, always the till). The other 3 share the signature of the level: they give without asking for anything, not even a thank-you."
+        },
+        {
+          "id": "LAM.7.S4.E5",
+          "type": "vrai_faux",
+          "affirmation": "A deep, big conversation is the best tool at the height of the pressure.",
+          "bonneReponse": false,
+          "feedback": "the big conversation is a fair-weather tool: it needs bandwidth on both sides. At the height of the pressure, it fails and leaves the impression that \"talking doesn't work\". Put it off until things are calm: that's session 5."
+        }
+      ],
+      "memo": {
+        "id": "LAM.7.F4",
+        "texte": "The best gesture under stress asks for nothing in return, not even a thank-you: silent presence, brief touch, invisible service, a set-down offering. And the closed offer removes a decision instead of adding one."
+      },
+      "action": {
+        "declencheur": "the next time «p» is buried, tonight maybe.",
+        "action": "one gesture that asks for nothing: presence, brief touch, invisible service or a set-down offering. Zero announcement, zero waiting for a thank-you.",
+        "variante": "replace one \"what can I do?\" with a closed offer: \"I'll handle X, you don't have to deal with anything, unless you'd rather do it differently.\"",
+        "varianteBis": "give yourself the treatment: identify your own low-bandwidth gesture, and serve it to yourself without guilt.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the return to calm: the light debrief that retranslates the distorted scenes, the storm agreement to build together, and the close of the whole Practice phase."
+    },
+    {
+      "numero": 5,
+      "titre": "retranslating each other",
+      "rappels": [
+        {
+          "id": "LAM.7.S5.R1",
+          "type": "qcm",
+          "question": "The golden rule of the gesture under stress:",
+          "options": [
+            "As visible as possible, to show your support",
+            "It asks for nothing in return, not even a thank-you: the less it shows, the better it works",
+            "Always accompanied by a conversation",
+            "One big gesture beats ten small ones"
+          ],
+          "bonneReponse": 1,
+          "feedback": "giving without billing is the only trade on zero days. Last day: what happens when the pressure drops, and why that's where strong couples show themselves."
+        },
+        {
+          "id": "LAM.7.S5.R2",
+          "type": "qcm",
+          "question": "Your stress language often sends:",
+          "options": [
+            "Your need, only louder",
+            "The opposite message of what you feel: the withdrawal that would like presence, the activism that sinks while saying \"I've got it\"",
+            "A clear signal for anyone who can read it",
+            "Nothing important"
+          ],
+          "bonneReponse": 1,
+          "feedback": "a reminder planted in session 2, deliberately at a distance: the dialect protects, it doesn't speak. If this reversal stuck with you, the subtitle and the reading of underneaths will come naturally: it's the heart of the level."
+        }
+      ],
+      "fiche": {
+        "titre": "retranslating each other",
+        "resume": "Strong couples aren't the ones who never get distorted under stress: **they're the ones who know how to retranslate afterward**. **The light debrief** replays a distorted scene once things are cool, in 3 sentences, without blame. **The storm agreement** records, in fair weather, each person's subtitle and gesture for windy days. The Practice phase closes, and what comes next can't be learned anymore: **it gets invented, together**.",
+        "contenu": "The light debrief has its rules: only when things are cool, never during; in the first person; 3 sentences. And if it reopens a real disagreement instead of a distortion, that's another project: the Conflict management dimension has the tools you need, no need to force it here.\n\nThe storm agreement is alive: 2 entries to start (your subtitle, your gesture), and it will grow in level 8, where you'll move from decoding to inventing. It's already, without saying so, your first piece of shared language.\n\nWhat you store today: your stress language confirmed or adjusted, your hypothesis about «p»'s, your gesture for hard days. The storm profile is born: it completes the fair-weather one, without ever replacing it.\n\nAnd the announcement of the Co-create phase, to finish: until now, you were learning languages that existed before you. From level 8 on, you write your own: the words, gestures and rituals that exist only in your home. The most beautiful part of the grammar begins.\n\nPromise for level 8: You know how to keep the bond when everything shakes, so it's time to invent your very own language. In level 8, you enter the Co-create phase: your couple's dialect, those gestures and words that exist only between you, how to spot them, nurture them, and write new ones together."
+      },
+      "exercices": [
+        {
+          "id": "LAM.7.S5.E1",
+          "type": "association",
+          "consigne": "The whole Practice phase: match each level to what it gave you.",
+          "gauche": [
+            "Level 4",
+            "Level 5",
+            "Level 6",
+            "Level 7"
+          ],
+          "droite": [
+            "The gestures: speaking «p»'s language in tiny acts",
+            "The openings: the bids, those deposits offered in 10 seconds",
+            "The treasury: the volume, the leaks, the tank's storms",
+            "The interpreter: translating the distorted languages of hard days"
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "four levels, one single movement: from the theory of languages to their practice in all kinds of weather. Only one thing is missing from this kit: a language of your own. That's precisely what comes next."
+        },
+        {
+          "id": "LAM.7.S5.E2",
+          "type": "qcm",
+          "question": "How do you recognize strong couples facing stress, according to this level?",
+          "options": [
+            "They never get distorted under pressure",
+            "They know how to retranslate afterward: light debrief once things are cool, storm agreement in fair weather",
+            "They avoid all busy periods",
+            "They have deep talks at the height of the pressure"
+          ],
+          "bonneReponse": 1,
+          "feedback": "distortion is universal, retranslation isn't: that's what makes the difference. A scene replayed cool in 3 sentences repairs more than a 2-hour explanation in the heat of the moment."
+        },
+        {
+          "id": "LAM.7.S5.E3",
+          "type": "vrai_faux",
+          "affirmation": "The storm agreement is best built in the middle of the storm, when the subject is burning.",
+          "bonneReponse": false,
+          "feedback": "it's a tool written in fair weather, precisely because it will be used when no one has the bandwidth left to invent it. Two entries each, on a calm day: the subtitle, the gesture. Five minutes that will save hours."
+        },
+        {
+          "id": "LAM.7.S5.E4",
+          "type": "qcm",
+          "contexte": "The exam is over, calm is coming back. On Sunday, you think back to your week of jabs over crumbs and cupboard doors.",
+          "question": "The best use of the moment?",
+          "options": [
+            "Say nothing: it's in the past",
+            "The light debrief: \"when I snapped about the crumbs, that was the exam talking, not us. Thank you for hanging in there.\"",
+            "A full trial of the past two weeks, to lay everything out",
+            "Promise it will never happen again"
+          ],
+          "bonneReponse": 1,
+          "feedback": "three sentences once things are cool, in the first person, and the scene changes meaning in both memories: the distortion becomes a story you got through together. c asks for an audience again, d promises bigger than life: the real-size promise applies here too."
+        },
+        {
+          "id": "LAM.7.S5.E5",
+          "type": "auto_positionnement",
+          "rappelStockage": {
+            "exerciceId": "LAM.7.S1.E5",
+            "etiquette": "Your stress language hypothesis (session 1)",
+            "repli": "Think back to the stress dialect you identified by instinct in session 1: withdrawal, activism, seeking contact or the jab."
+          },
+          "question": "After this week of observation: does your hypothesis hold?",
+          "options": [
+            "Confirmed: it really is my dominant dialect, and I'm starting to subtitle it",
+            "Adjusted: I found another dominant dialect, or a backup one",
+            "Surprised: I learned the most this week by observing «p»",
+            "Still blurry: I need a real period of pressure to decide"
+          ],
+          "feedbacksParOption": [
+            "hypothesis confirmed, subtitle on its way: the interpreter now works in both directions. Store your hard-day gesture: it joins your dialect in the storm profile.",
+            "adjusting is the mark of real observation: backup dialects exist, and knowing yourself on 2 floors is worth double. Store the hard-day gesture that fits you: the storm profile gets finer.",
+            "the interpreter started from the other side, and that's an excellent path: decoding «p» gave you the vocabulary to read yourself. Still store your adjusted hypothesis and your gesture: the storm agreement will need both halves.",
+            "honest and legitimate: some dialects only come out under real pressure. Keep the hypothesis on standby, the subtitle ready, and let the next busy period decide: level 8 is built in calm weather, you lose nothing by moving on."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "LAM.7.F5",
+        "texte": "Strong couples retranslate afterward: the light debrief once things are cool, in 3 sentences and in the first person, and the storm agreement written in fair weather. The Practice phase closes: you know how to speak, notice, maintain and translate."
+      },
+      "action": {
+        "declencheur": "now, to close this session.",
+        "action": "make your prediction (stored data): \"I predict that by the start of level 8, I'll subtitle my stress language live at least once.\" a) Yes, at least once live, b) I'll do it afterward, in the debrief rather than in the moment, c) The period looks too calm for the occasion.",
+        "variante": "if the day is calm, the storm agreement now: 2 entries each (your subtitle, your hard-day gesture, against those of «p»), noted somewhere you'll find again.",
+        "varianteBis": "write your half of the agreement and keep it ready: it will offer itself on the next calm day.",
+        "varianteBisLabel": "Solo variation",
+        "saisie": {
+          "id": "LAM.7.S5.PRED",
+          "etiquette": "Your prediction for level 8",
+          "placeholder": "I predict that by level 8, I'll subtitle my stress language live at least once (yes live / afterward in the debrief / period too calm)"
+        }
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "LAM.7.Q1",
+        "type": "qcm",
+        "question": "Under stress, what breaks first in a couple:",
+        "options": [
+          "Love",
+          "The translation: sending shrinks, receiving gets blurry, a stress language takes over",
+          "Memory",
+          "The desire to do well"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.7.Q2",
+        "type": "qcm",
+        "question": "The 4 protection dialects:",
+        "options": [
+          "Denial, anger, fear, flight",
+          "Withdrawal, activism, seeking contact, the jab",
+          "Silence, sports, work, sleep",
+          "The 4 main love languages"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.7.Q3",
+        "type": "vrai_faux",
+        "affirmation": "Your stress language faithfully expresses what you feel.",
+        "bonneReponse": false
+      },
+      {
+        "id": "LAM.7.Q4",
+        "type": "qcm",
+        "question": "The well-formed subtitle:",
+        "options": [
+          "Long, argued, with the full history",
+          "Short, factual, no case file: \"I'm in withdrawal mode, it's not against you\"",
+          "Implicit: the other person has to guess",
+          "Reserved for serious crises"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.7.Q5",
+        "type": "vrai_faux",
+        "affirmation": "«p»'s irritability under pressure is generally a message about you.",
+        "bonneReponse": false
+      },
+      {
+        "id": "LAM.7.Q6",
+        "type": "qcm",
+        "question": "The golden rule of the gesture under stress:",
+        "options": [
+          "As visible as possible",
+          "It asks for nothing in return, not even a thank-you: presence, brief touch, invisible service, a set-down offering",
+          "Always accompanied by explanations",
+          "As big as possible"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.7.Q7",
+        "type": "qcm",
+        "contexte": "«p» is buried under a deadline and skipping meals. You want to help.",
+        "question": "The best phrase:",
+        "options": [
+          "\"What can I do for you?\"",
+          "\"I'll handle the meals until Friday, you don't have to deal with anything. Unless you'd rather do it differently.\"",
+          "\"We should talk about how you organize yourself\"",
+          "\"Tell me if you need anything\""
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.7.Q8",
+        "type": "qcm",
+        "question": "What's the right interpreter reflex facing «p»'s stress language?",
+        "options": [
+          "Look for the underneath, in silence, before answering",
+          "Answer the surface, so nothing slips by",
+          "Diagnose out loud: \"you're saying that because you're stressed\"",
+          "Throw the jab back, to even things out"
+        ],
+        "bonneReponse": 0
+      },
+      {
+        "id": "LAM.7.Q9",
+        "type": "qcm",
+        "question": "The law of the negative and the positive, from level 6, says that:",
+        "options": [
+          "A list of kind acts to check off every day",
+          "The negative weighs more than the positive: a law to keep in mind, never a ledger to keep",
+          "Tensions always erase the happiness built up",
+          "It takes years to know a love language"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.7.Q10",
+        "type": "vrai_faux",
+        "affirmation": "One big monthly gesture nourishes more than a handful of daily micro-gestures.",
+        "bonneReponse": false
+      }
+    ],
+    "messageValidation": "Level 7 passed, and with it the whole Practice phase. You now know what stress does to languages (the translation breaks, not the love), how to subtitle your protection dialect, how to read «p»'s barometer by answering the underneath rather than the surface, how to give what still gets through when nothing does (gestures that ask for nothing, the closed offer), and how to retranslate each other afterward (the light debrief, the storm agreement). Your storm profile is born, your stress language is identified, and the kit is complete: speak, notice, maintain, translate. You know how to keep the bond when everything shakes, so it's time to invent your very own language. In level 8, you enter the Co-create phase: your couple's dialect, those gestures and words that exist only between you, how to spot them, nurture them, and write new ones together.",
+    "messageEchec": "Not yet, and this is the level you'll be happiest to have anchored the day the pressure rises. Go back over session 2 (the dialects and the subtitle) and session 3 (the surface and the underneath), which carry most of the quiz, then try again: busy periods will come back anyway, so you might as well welcome them as an interpreter."
+  },
+  "sources": [
+    "Bodenmann, G. (stress spillover et coping dyadique) : le débordement du stress externe dans le couple, la réduction des échanges positifs sous pression et le soutien dyadique. Fondement du niveau (les déformations) et de la session 4 (le soutien qui ne coûte pas).",
+    "Repetti, R. L. (retrait social après les journées de forte charge) : le repli au retour des journées exigeantes, comme réponse de récupération et non comme rejet du partenaire. Appui de la session 2 (le repli comme dialecte de protection au message inversé).",
+    "Neff, L. A. et Karney, B. R. (stress et perception du partenaire) : sous stress, la perception des comportements du partenaire se dégrade et les attributions se durcissent. Appui de la session 1 (la réception brouillée) et de la session 3 (le gel du profil pendant les tempêtes).",
+    "Chapman, G. (The 5 Love Languages) : le cadre des langues. La distinction entre langue d'amour et langue de stress, ainsi que la figure de l'interprète, sont des articulations propres au programme, cohérentes avec ce cadre et avec la recherche sur le stress dyadique."
+  ],
+  "special": null
+}

@@ -1,0 +1,744 @@
+{
+  "id": "LAM.5",
+  "dimension": "langages_amour",
+  "niveau": 5,
+  "titre": "bids for connection",
+  "phase": "pratiquer",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "invisible bids",
+      "rappels": [
+        {
+          "id": "LAM.5.S1.R1",
+          "type": "qcm",
+          "question": "According to level 4, a gesture you choose with effort in a language that isn't your own:",
+          "options": [
+            "Is worth less than a spontaneous gesture",
+            "Says more: the effort is the signature",
+            "Always sounds fake",
+            "Should stay secret"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the effort is the signature, and good news for this week: the gestures waiting for you here are the smallest in the program. Responses that take 10 seconds."
+        },
+        {
+          "id": "LAM.5.S1.R2",
+          "type": "qcm",
+          "question": "Still in level 4: a gesture with no visible reaction that evening:",
+          "options": [
+            "Is a failed gesture",
+            "Gets judged in the days that follow, never in the heat of the moment",
+            "Should be asked about",
+            "Proves it was the wrong channel"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the delay protects your experiments. And today you'll discover that «p» also sends quiet signals... probably far more than you think."
+        },
+        {
+          "id": "LAM.5.S1.R3",
+          "type": "qcm",
+          "question": "\"Did you see what I did?\" after a gesture is:",
+          "options": [
+            "A good way to check",
+            "The gesture turned into an invoice: once you ask for credit, it cancels out",
+            "Required",
+            "Harmless"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the register stays closed, and the rule holds this week too: we won't count anyone's bids. We're learning to see them, not to bill them."
+        },
+        {
+          "id": "LAM.5.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Checking your prediction",
+          "rappelStockage": {
+            "exerciceId": "LAM.4.S5.PRED",
+            "etiquette": "Your prediction from level 4",
+            "repli": "Think back to the bet you placed at the end of level 4: at least one of your gestures in «p»'s language would trigger a visible reaction by level 5."
+          },
+          "question": "So, how did your gestures go over this stretch?",
+          "options": [
+            "At least one visible reaction (an extra warm thank-you, a spontaneous return gesture, a smile that lingers)",
+            "My gestures seemed to go unnoticed in the moment",
+            "I didn't find a chance to make any"
+          ],
+          "feedbacksParOption": [
+            "success, and it's only the beginning: this level will widen your view. You'll learn to see dozens of reactions and invitations that slipped under your radar, in both directions.",
+            "delayed and muted responses are exactly this week's subject: quiet replies exist, you just needed the glasses. Here they are, and they also help you see what «p» is sending you.",
+            "this level comes at the perfect time: «p»'s bids for connection are ready-made openings. No need to create the moment: you just have to learn to see it, and to catch it in 10 seconds."
+          ],
+          "stocke": true
+        }
+      ],
+      "fiche": {
+        "titre": "invisible bids",
+        "resume": "A bid for connection is **a hand held out**: a small signal that asks, without saying so, for a moment of attention. \"Look at that dog,\" a sigh, \"are you asleep?\": the content is ordinary, but the real question is always the same, \"are you there, with me?\". We miss them not for lack of love, but because **they don't look like requests for love**. This week: learn to see them, before learning to answer them.",
+        "contenu": "Promise kept: You're speaking your first words in «p»'s language, so it's time to hear theirs. In level 5, you learn to spot bids for connection: those tiny signals «p» sends several times a day without naming them, easy to miss, and heavy in the temperature of a couple.\n\nWhy \"bid\" rather than \"request\"? Because a request is addressed to someone, while a bid is simply put out there, ready to be pulled back without drama if nobody takes it. That's all its discretion, and all its fragility. These signals go out several times a day in most couples, in soft seasons as in gray ones: the raw material for this level is already at your place, today.\n\nA word on continuity: some of the little phrases you learned to read in level 3 are also bids to catch. Same material, new job: yesterday you took notes, today you respond. And the link with your level 4 training will come on its own: catching a bid is the easiest tiny gesture in the world, the opening is provided, and so is the language.\n\nOne last marker before you start watching: seeing bids is not monitoring yourself. We look for a trend, never a police report, and this week starts with counting without correcting anything."
+      },
+      "exercices": [
+        {
+          "id": "LAM.5.S1.E1",
+          "type": "vrai_faux",
+          "affirmation": "A bid for connection always shows up as an explicit request for attention.",
+          "bonneReponse": false,
+          "feedback": "almost never, and that's the heart of the problem: it arrives dressed as something ordinary. Your radar isn't tuned to \"request for love,\" it's tuned to \"small everyday invitation,\" and it finds them everywhere."
+        },
+        {
+          "id": "LAM.5.S1.E2",
+          "type": "qcm",
+          "question": "The difference between the work of level 3 and the work of this level:",
+          "options": [
+            "None, it's observation in both cases",
+            "In level 3, you read clues, which you note down; here, you receive invitations, which you answer, and fast",
+            "This level takes less attention",
+            "Level 3 was more important"
+          ],
+          "bonneReponse": 1,
+          "feedback": "a clue tolerates delay, an invitation lives in the moment: a bid you don't catch falls. Good news: the response it needs takes 10 seconds, as you'll see in session 3."
+        },
+        {
+          "id": "LAM.5.S1.E3",
+          "type": "qcm",
+          "contexte": "You're reading, absorbed in your chapter. «p», at the window: \"Oh, look at that dog down there!\"",
+          "question": "What was really just asked?",
+          "options": [
+            "Your expert opinion on dogs",
+            "Nothing: it's background noise",
+            "A moment of shared attention: the dog is the pretext, the real question is \"are you there, with me?\"",
+            "That you come downstairs to see the dog"
+          ],
+          "bonneReponse": 2,
+          "feedback": "the subject is never the dog. And that's why these signals get missed so easily: we answer the question asked (a dog, meh) instead of the real question (me, right now). Your radar just changed frequency."
+        },
+        {
+          "id": "LAM.5.S1.E4",
+          "type": "tri",
+          "consigne": "Sort each of «p»'s lines: bid for connection or pure logistics.",
+          "categories": ["Bid for connection", "Pure logistics"],
+          "items": [
+            { "texte": "\"Oh, look at that dog down there!\"", "categorie": 0 },
+            { "texte": "\"The bank appointment is confirmed for Tuesday.\"", "categorie": 1 },
+            { "texte": "\"Listen to this song, it reminded me of our drive to the beach.\"", "categorie": 0 },
+            { "texte": "\"Did you get the mail?\"", "categorie": 1 },
+            { "texte": "A long sigh while sitting down on the couch.", "categorie": 0 },
+            { "texte": "\"Is there any milk left?\"", "categorie": 1 }
+          ],
+          "feedback": "the test comes down to one question: \"what is this asking for, right now?\" Bids ask for a moment of you; logistics asks for information. And answering logistics kindly stays free: nobody ever lost on that trade."
+        },
+        {
+          "id": "LAM.5.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Honestly, before any training: of the bids «p» puts out each day, how many do you think you catch?",
+          "options": [
+            "Almost all of them: I think I have a good eye",
+            "I'm sure I miss a few",
+            "I probably miss a lot",
+            "No idea: I'm just finding out they exist"
+          ],
+          "feedbackCommun": "noted, and every answer opens the same path: this week, we count before we correct. Session 5 will ask you exactly the same question after 4 days of watching: comparing the 2 answers will be your real result.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "LAM.5.F1",
+        "texte": "A bid for connection is a hand held out: ordinary content, vital function. The real question behind \"look at that dog\": are you there, with me, right now? We miss them because they don't look like requests for love."
+      },
+      "action": {
+        "declencheur": "as soon as this session ends, and until tonight.",
+        "action": "spot 1 bid from «p», just one, without changing anything about your reply: today we count, we don't correct yet.",
+        "variante": "nothing to announce for now: silent watching is the protocol for this level, and the usual transparency applies if «p» asks (\"I'm learning to pick up on your little signals better\").",
+        "varianteBis": "at a distance, bids come through messages: reread the day's exchanges and look for the invitation hiding under something ordinary.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the full wardrobe: the 5 favorite disguises of bids, and why the most important ones are precisely the best disguised."
+    },
+    {
+      "numero": 2,
+      "titre": "the art of disguise",
+      "rappels": [
+        {
+          "id": "LAM.5.S2.R1",
+          "type": "qcm",
+          "question": "The difference between a clue (level 3) and an invitation (this level):",
+          "options": [
+            "None",
+            "A clue gets noted and tolerates delay; an invitation gets answered, and fast, or it falls",
+            "An invitation is less important",
+            "A clue needs an immediate answer"
+          ],
+          "bonneReponse": 1,
+          "feedback": "sometimes the same material, always a new job. Today: learning to recognize the invitation under its disguises, because it always wears one."
+        },
+        {
+          "id": "LAM.5.S2.R2",
+          "type": "qcm",
+          "question": "\"Look at that dog down there!\" really asks for:",
+          "options": [
+            "An opinion on the dog",
+            "A moment of shared attention: are you there, with me, right now?",
+            "A walk",
+            "Nothing at all"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the subject is never the dog. And you'll see today that the more the real subject matters, the more insignificant the pretext looks."
+        }
+      ],
+      "fiche": {
+        "titre": "the art of disguise",
+        "resume": "A bid is **a low-risk test**: missing \"look at that dog\" hurts less than missing \"I need you\". Hence the rule: **the more a bid matters, the more it disguises itself**, as a mundane remark, a share, a sigh, an offhand question or a silent gesture. One question is enough to spot it: \"what is this asking for, right now?\". And the best place to watch is **«p»'s language**.",
+        "contenu": "The decoder comes down to one question, always the same: \"**what is this asking for, right now?**\", not \"what is this saying?\". The content can lie by being ordinary; the request can be felt as soon as you look for it.\n\nTwo precautions out in the field. First, beware of over-decoding: not everything is a bid, logistics exists, and \"the appointment is confirmed\" asks for information, nothing else. Erring on the generous side costs nothing: answering warmly to a simple piece of information has never hurt anyone. Second, the boundary: «p»'s big good news (the job offer, the accepted project) belongs to another art, the art of responding big, which belongs to the Trust and support dimension. Here, we work on everyday micro-signals.\n\nBids at a distance exist too: the lunchtime photo, the joke sent between 2 meetings follow the same rules, with a short delay. And bids in public (\"remember the waiter who did accents?\", tossed out in front of friends) come with a bonus: answering them is turning toward in front of witnesses, doubly nourishing."
+      },
+      "exercices": [
+        {
+          "id": "LAM.5.S2.E1",
+          "type": "association",
+          "consigne": "Match each disguise to its example.",
+          "gauche": [
+            "The mundane remark",
+            "The share",
+            "The exposed mood",
+            "The offhand question",
+            "The silent gesture"
+          ],
+          "droite": [
+            "\"Looks like it's going to snow Thursday.\"",
+            "The joke sent by message in the middle of the day",
+            "The long sigh while sitting down on the couch",
+            "\"What are you up to?\" from the hallway",
+            "«p» comes to sit on the arm of your chair while you read"
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3], [4, 4]],
+          "feedback": "5 disguises, 1 single function: checking that you're there. From now on, each of these outfits should light a little lamp: something just got held out."
+        },
+        {
+          "id": "LAM.5.S2.E2",
+          "type": "qcm",
+          "contexte": "While you set the table, «p» holds out a spoonful of the sauce in progress: \"Taste.\"",
+          "question": "The sharpest decoding?",
+          "options": [
+            "«p» doubts the sauce, nothing more",
+            "A bid in a silent gesture disguise: an invitation to a shared micro-moment, AND an opinion asked about the sauce: both coexist",
+            "A tasting chore",
+            "A trick cooking test"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the perfect disguise always has a real pretext: the sauce exists, and so does the invitation. Catching both takes 5 seconds: taste, comment, smile. The pretext is served, and the connection comes with it."
+        },
+        {
+          "id": "LAM.5.S2.E3",
+          "type": "vrai_faux",
+          "affirmation": "The more a bid matters to «p», the more likely it is to arrive disguised as something mundane.",
+          "bonneReponse": true,
+          "feedback": "shrinking it is a protection: silence after \"look at that dog\" can be survived, silence after \"I need you\" much less so. How discreet a bid is never measures how important it is: often, it's the opposite."
+        },
+        {
+          "id": "LAM.5.S2.E4",
+          "type": "qcm_multi",
+          "question": "Among these lines from «p», check the likely bids.",
+          "options": [
+            "\"The bank appointment is confirmed for Tuesday.\"",
+            "\"Remember the waiter who did accents?\"",
+            "\"Is there any milk left?\"",
+            "\"Listen to this, 2 seconds.\"",
+            "An emphatic \"pfff\" while closing the laptop."
+          ],
+          "bonnesReponses": [1, 3, 4],
+          "feedback": "option b invites a shared memory, d a shared moment, e a presence. The other two ask for information, nothing more. The decoder, always: \"what is this asking for, right now?\""
+        },
+        {
+          "id": "LAM.5.S2.E5",
+          "type": "qcm",
+          "question": "Where should you watch for «p»'s bids first?",
+          "options": [
+            "Everywhere, at random",
+            "In «p»'s observed language: a bid most often goes out in the language of the one sending it",
+            "Only in the evening",
+            "On big occasions"
+          ],
+          "bonneReponse": 1,
+          "feedback": "your level 3 still serves you: if «p»'s language leans toward quality time, watch for the \"come see\" and the evening stories; toward touch, the silent moves closer; toward words, the \"what do you think?\". The radar tunes to their frequency."
+        }
+      ],
+      "memo": {
+        "id": "LAM.5.F2",
+        "texte": "The more a bid matters, the more it disguises itself: a bid is a low-risk test. Five disguises: the mundane remark, the share, the mood, the offhand question, the silent gesture. Watch first in «p»'s language."
+      },
+      "action": {
+        "declencheur": "the next mundane remark from «p» (the weather, a photo, a sigh).",
+        "action": "run it through the decoder (\"what is this asking for, right now?\") and note its disguise: mundane remark, share, mood, question, gesture.",
+        "variante": "hold out a tiny bid yourself today, and notice what it feels like to be on the sending end: the fragility of the one reaching out is learned by reaching out.",
+        "varianteBis": "list from memory 3 typical bids from «p» and their favorite disguise: everyone has their own wardrobe.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the heart of the level: the 3 possible responses to a bid, the one that nourishes, the one that hurts... and the one that wears down in silence without anyone deciding anything."
+    },
+    {
+      "numero": 3,
+      "titre": "the 3 responses",
+      "rappels": [
+        {
+          "id": "LAM.5.S3.R1",
+          "type": "qcm",
+          "question": "Why do important bids arrive disguised as mundane remarks?",
+          "options": [
+            "Out of laziness",
+            "Because a bid is a low-risk test: we shrink it to survive a possible silence",
+            "For lack of vocabulary",
+            "To trap the other person"
+          ],
+          "bonneReponse": 1,
+          "feedback": "discretion protects the one reaching out. Now that you see the bids, the real question of the level: what do you do with them? Three possible responses, not one more."
+        },
+        {
+          "id": "LAM.5.S3.R2",
+          "type": "qcm",
+          "question": "A bid most often goes out:",
+          "options": [
+            "In the language of the person receiving it",
+            "In the language of the one sending it: «p»'s language tells you where to watch",
+            "In a neutral language",
+            "At random across channels"
+          ],
+          "bonneReponse": 1,
+          "feedback": "your radar is tuned to the right frequency. On to receiving: what your response builds, in 10 seconds, one way or the other."
+        }
+      ],
+      "fiche": {
+        "titre": "the 3 responses",
+        "resume": "Faced with a bid, there are **3 possible responses**: turning toward (answering, even briefly), turning away (ignoring it, often without meaning to), or turning against (answering with irritation). The most corrosive isn't irritation, it's **repeated ignoring**: it ends up saying \"you don't exist\". The good news: **that your response exists matters more than its quality**. A \"show me?\", ten seconds, is enough.",
+        "contenu": "Minimal turning toward is perfectly legitimate: you don't have to adore the dog. \"Haha, he's got a good face\" is enough: a bid asks for a presence, not a passion. That's even the key that makes the level doable: nobody can get enthusiastic 20 times a day, everybody can turn toward for 10 seconds.\n\nIrritation happens, to everyone, especially when tired. An isolated turning against can be repaired in one sentence: \"sorry, I was on edge: show me?\". And the boundary is clear: if irritation has become the ordinary mode of your exchanges, it's no longer about bids, it's the territory of the Conflict management dimension.\n\nWhy is turning away invisible to the one doing it? Because you don't feel yourself ignoring: you were just busy. That's the whole point of this week's exercise: making the invisible visible, without judging yourself. And the express rephrase remains your most profitable tool: one sentence, not a report; it proves you received it, it doesn't open a case file."
+      },
+      "exercices": [
+        {
+          "id": "LAM.5.S3.E1",
+          "type": "qcm",
+          "question": "The 3 possible responses to a bid:",
+          "options": [
+            "Yes, no, maybe",
+            "Turning toward, turning away, turning against",
+            "Answer, ignore, punish",
+            "Accept, refuse, negotiate"
+          ],
+          "bonneReponse": 1,
+          "feedback": "3 directions, and only one nourishes. Remember the second most of all: it's the one we take without choosing it, and it's the one you'll learn to spot in yourself."
+        },
+        {
+          "id": "LAM.5.S3.E2",
+          "type": "qcm_multi",
+          "question": "Check what counts as turning toward.",
+          "options": [
+            "Looking up and saying \"show me?\", even distracted",
+            "Continuing to scroll without a word",
+            "\"Haha, he's got a good face, that dog,\" without putting your book down for long",
+            "\"What, again?\"",
+            "A simple \"mmh?\" with a real look"
+          ],
+          "bonnesReponses": [0, 2, 4],
+          "feedback": "the bar is deliberately low, and that's backed by research: that your response exists matters more than its quality. An \"mmh?\" with a look catches the ball; silence lets it drop, however kind the silent one may be."
+        },
+        {
+          "id": "LAM.5.S3.E3",
+          "type": "qcm",
+          "contexte": "«p» comes home, still in their coat, and says: \"The new software crashed again, right in the middle of the demo, in front of the client.\"",
+          "question": "Your best first response?",
+          "options": [
+            "\"You should have saved a backup first\"",
+            "\"Mmh,\" without looking up from your screen",
+            "\"In the middle of the demo, in front of the client? Seriously?\"",
+            "\"My day was complicated too\""
+          ],
+          "bonneReponse": 2,
+          "feedback": "a sentence that echoes what you heard does 3 things: it proves you received it, it invites what comes next, it judges nothing. That's the express rephrase, 10 seconds. And if you later doubt whether to listen or to help, since level 3 you know the question that settles it."
+        },
+        {
+          "id": "LAM.5.S3.E4",
+          "type": "vrai_faux",
+          "affirmation": "Turning away (ignoring without meaning to) does less damage than turning against (answering with irritation).",
+          "bonneReponse": false,
+          "feedback": "irritation hurts but proves it was received; repeated ignoring erases. Nobody chooses to turn away, and that's exactly what makes it sneaky: it happens on its own, screen in hand."
+        },
+        {
+          "id": "LAM.5.S3.E5",
+          "type": "auto_positionnement",
+          "question": "Honestly, lately, your most frequent response to «p»'s bids:",
+          "options": [
+            "I turn toward, most of the time",
+            "I often turn away without meaning to: screen, head elsewhere",
+            "Sometimes I turn against, when I'm on edge",
+            "It depends so much on the day that I don't know"
+          ],
+          "feedbackCommun": "noted, no trial: this level works on a trend, not a record. Session 4 equips you precisely for the hard days (absorption, fatigue), and session 5 will cross this answer with your estimate of openness: the picture will be complete.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "LAM.5.F3",
+        "texte": "Three possible responses: turning toward, turning away, turning against. The most corrosive is ignoring, not irritation, and that your response exists matters more than its quality: 10 seconds is enough."
+      },
+      "action": {
+        "declencheur": "the next spoken bid from «p».",
+        "action": "turn toward in 10 seconds: look up and echo one sentence of what you heard. The express rephrase, nothing more.",
+        "variante": "it's already an action for two, by design.",
+        "varianteBis": "practice the move on the next message you receive: start your reply by rephrasing what «p» just sent, before anything else.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, real days: the screen, fatigue, the mental load... and the 2 tools that save bids when you truly can't answer right away."
+    },
+    {
+      "numero": 4,
+      "titre": "catching the ball",
+      "rappels": [
+        {
+          "id": "LAM.5.S4.R1",
+          "type": "qcm",
+          "question": "The 3 possible responses to a bid, and the one that wears down in silence:",
+          "options": [
+            "Turning toward",
+            "Turning away: invisible to the one doing it, corrosive over time",
+            "Turning against",
+            "None of them wears anything down"
+          ],
+          "bonneReponse": 1,
+          "feedback": "nobody decides to turn away, it just happens. Today: the 2 tools that keep real life from turning your attention into silence."
+        },
+        {
+          "id": "LAM.5.S4.R2",
+          "type": "qcm",
+          "question": "Faced with a bid, what matters most:",
+          "options": [
+            "The literary quality of your reply",
+            "That your response exists: 10 seconds is enough",
+            "Mandatory enthusiasm",
+            "The length of the exchange"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the bar is low, on purpose: everyone can turn toward for 10 seconds. And when even those 10 seconds are missing? That's today's program."
+        }
+      ],
+      "fiche": {
+        "titre": "catching the ball",
+        "resume": "The real opponent isn't bad will, it's **absorption**: the screen, fatigue, the mental load. Two tools for real days. **The honest \"not right now\"**, with a dated and kept return, catches the bid without answering it right away. **The catch-up**: a dropped bid can be picked back up, even the next day, by simply asking «p» \"what did you want to show me?\". We don't keep score for anyone.",
+        "contenu": "Trap number 1 has a screen in its hand: most turning away happens with a phone raised. No moralizing here, just a simple adjustment: when a bid arrives, screen turned face down for 10 seconds. The bid first, the notification will survive.\n\nYour own bids, next: you hold some out too, every day. Recognizing them in yourself sharpens your radar for «p». And if yours often fall, the vocabulary of this level lets you say so without a trial: a piece of information, never a demand, you've known the tune since level 2.\n\nThe catch-up has a window: the same day or the next. Beyond that, pick up the next one rather than digging up the old one: bids are fresh goods. And if the big picture worries you (bids rare on «p»'s side, yours systematically falling), the trend deserves calm words: the Communication and listening dimension is the right ground for that conversation."
+      },
+      "exercices": [
+        {
+          "id": "LAM.5.S4.E1",
+          "type": "qcm",
+          "contexte": "You're in the middle of filing your taxes online, maximum concentration. «p» arrives: \"Come look, 2 seconds, it's funny.\" You truly can't let go.",
+          "question": "The best response?",
+          "options": [
+            "Say nothing, finish your page first",
+            "\"Can't you see I'm busy...\" with a sigh",
+            "\"2 minutes, I'll finish this page and come over, save it for me!\"",
+            "Go along while grumbling inside"
+          ],
+          "bonneReponse": 2,
+          "feedback": "the bid is caught, the follow-up is dated, your focus is protected: everybody wins. One condition makes the tool credible: honoring the return. A \"not right now\" that's never followed up becomes silence again."
+        },
+        {
+          "id": "LAM.5.S4.E2",
+          "type": "vrai_faux",
+          "affirmation": "Clearly saying 'not right now, I'll find you in 2 minutes' is a form of turning toward.",
+          "bonneReponse": true,
+          "feedback": "it's a delayed turning toward: the signal is received, the follow-up is promised. The difference from silence is total: one catches the ball while setting it down, the other lets it roll under the furniture."
+        },
+        {
+          "id": "LAM.5.S4.E3",
+          "type": "remise_en_ordre",
+          "consigne": "Put the catch-up protocol in order.",
+          "items": [
+            "The ball is caught, often with a bonus: «p» discovers the bid hadn't disappeared",
+            "A bid slips past you in the moment: absorption, fatigue, bad timing",
+            "You notice afterward, later that day or the next",
+            "You go back to «p»: \"what did you want to show me earlier?\""
+          ],
+          "ordreCorrect": [1, 2, 3, 0],
+          "feedback": "4 steps, and the third makes all the difference: going back. Most people think a missed bid is lost; it just fell, and picking it up is part of the game."
+        },
+        {
+          "id": "LAM.5.S4.E4",
+          "type": "qcm",
+          "question": "Why does the catch-up sometimes touch more than the immediate response?",
+          "options": [
+            "Because it's rarer",
+            "Because it proves that even in the whirlwind, «p» doesn't leave your mind: attention survived the absorption",
+            "Because it costs more",
+            "It never touches more"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the immediate response says \"I'm here\"; the catch-up says \"you stay in my head even when I'm not there\". For many people, the second message is the more precious of the 2."
+        },
+        {
+          "id": "LAM.5.S4.E5",
+          "type": "qcm_multi",
+          "question": "Check what protects your bids (and «p»'s) in a busy week.",
+          "options": [
+            "Screen turned face down for 10 seconds when a bid arrives",
+            "The honest \"not right now,\" with a dated return... that gets honored",
+            "The evening catch-up: \"what did you want to show me?\"",
+            "A scoreboard of bids caught and missed, kept up to date",
+            "Recognizing your own bids to sharpen your radar"
+          ],
+          "bonnesReponses": [0, 1, 2, 4],
+          "feedback": "option d opens the register, and the register kills the game: we look for a trend, never bookkeeping. The other 4 fit into any real week, even the worst."
+        }
+      ],
+      "memo": {
+        "id": "LAM.5.F4",
+        "texte": "The honest \"not right now\" with a dated return is a delayed turning toward; silence remains a turning away. A dropped bid can be picked up the same day or the next, and the register stays closed."
+      },
+      "action": {
+        "declencheur": "the next time a bid arrives when you truly can't answer.",
+        "action": "replace silence with the honest \"not right now\" and a dated return... and honor the return. The return is what makes the tool.",
+        "variante": "if a bid dropped today, pick it up tonight: \"what did you want to show me earlier?\" See what it opens.",
+        "varianteBis": "notice the moment in your day when YOU held out a bid, and what became of it: sending sheds light on receiving.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the big picture: why these micro-exchanges weigh more than big evenings out, your verdict for the week, and the link with your level 4 training."
+    },
+    {
+      "numero": 5,
+      "titre": "the temperature of the couple",
+      "rappels": [
+        {
+          "id": "LAM.5.S5.R1",
+          "type": "qcm",
+          "question": "The honest \"not right now\" counts as turning toward on one condition:",
+          "options": [
+            "Saying it very loudly",
+            "Dating the return... and honoring it",
+            "Apologizing at length",
+            "Saving it for big occasions"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the honored return makes the tool, and the catch-up picks up the rest. Last day: understanding why all this tiny stuff weighs so much, and setting your verdict."
+        },
+        {
+          "id": "LAM.5.S5.R2",
+          "type": "vrai_faux",
+          "affirmation": "The more a bid matters to «p», the more it arrives disguised as something mundane.",
+          "bonneReponse": true,
+          "feedback": "a reminder planted in session 2, deliberately at a distance: shrinking a bid protects the one reaching out. If that law stayed with you, none of «p»'s mundane remarks will seem mundane anymore."
+        }
+      ],
+      "fiche": {
+        "titre": "the temperature of the couple",
+        "resume": "A couple's connection isn't first played out in big conversations, but **in the gaps**: those dozens of micro-exchanges where each person checks, without saying so, that the other is there. Every turning toward is **a small deposit**; every turning away, a small withdrawal. Answering a bid is **speaking «p»'s language in miniature**: the opening and the language are already there. The dust of small gestures weighs more than one exceptional evening a quarter.",
+        "contenu": "The evening review, your training for the coming week: going back over your day looking for bids after the fact trains your eye for the live ones. Two minutes is enough: 3 bids found, often 1 to catch up on the next day. The eye sharpens in delay before it sharpens live, that's the normal order.\n\nWhat you store today: «p»'s signature bid (their favorite disguise) and your most natural response. Your profile gets richer on the micro-exchange side, and level 6 will use it.\n\nAnd if your week held too many turnings away: no panic. The trend shifts fast, precisely because each unit is tiny: 10 seconds at a time, the temperature rises. That's exactly the arithmetic level 6 will lay out: what fills up, what drains, and the balance that researchers measured in couples who last. Your caught bids will find their true place there.\n\nPromise for level 6: You know how to catch bids on the fly, so it's time to look after the tank. In level 6, you enter the invisible accounting of daily life: what fills up, what drains, and the precise balance rule that researchers measured in couples who last."
+      },
+      "exercices": [
+        {
+          "id": "LAM.5.S5.E1",
+          "type": "qcm",
+          "question": "Where is a couple's connection mainly played out?",
+          "options": [
+            "In big, deep conversations",
+            "In the gaps: the dozens of everyday micro-exchanges",
+            "On vacation",
+            "On big, successful occasions"
+          ],
+          "bonneReponse": 1,
+          "feedback": "big conversations matter, but they rest on a floor: the temperature made of thousands of micro-exchanges. A couple who turns toward each other in the gaps approaches even the big subjects differently."
+        },
+        {
+          "id": "LAM.5.S5.E2",
+          "type": "association",
+          "consigne": "The link between levels 4 and 5: match each of «p»'s bids to the micro-gesture that catches it in their language.",
+          "gauche": [
+            "The long sigh while sitting down on the couch",
+            "\"Look what I found at the flea market!\"",
+            "\"Come look, 2 seconds!\" from the other room",
+            "\"The library closes at 6, I'll never make it this week\""
+          ],
+          "droite": [
+            "A hand on the shoulder, 5 seconds, without a word (touch)",
+            "\"Nice find! Tell me, where was it?\" (words)",
+            "Actually going, for 2 minutes (quality time)",
+            "\"Give me the book, I'll drop by tomorrow at noon\" (acts of service)"
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "each catch speaks a language, and the bid provides the opening: your level 4 provides the gesture, your level 5 provides the moment. The 2 trainings are now just one."
+        },
+        {
+          "id": "LAM.5.S5.E3",
+          "type": "vrai_faux",
+          "affirmation": "A couple who succeeds at big occasions can do without everyday micro-exchanges.",
+          "bonneReponse": false,
+          "feedback": "the opposite holds true: big occasions draw their warmth from the background temperature, and the background temperature is made in the gaps. The dust of the small outweighs the sparkle of the big."
+        },
+        {
+          "id": "LAM.5.S5.E4",
+          "type": "qcm",
+          "contexte": "Tonight, you go back over your day: the \"looks like it's going to snow Thursday\" at breakfast, the photo of a storefront freshly painted peacock blue sent at noon, the humming in the kitchen at 7 p.m.",
+          "question": "How many bids, and what to do about the ones that dropped?",
+          "options": [
+            "Zero bids: nothing but ordinary stuff",
+            "Three bids, all disguised: the ones that dropped can still be caught tomorrow (\"where was that blue storefront?\")",
+            "Just one: the photo",
+            "Three bids, but too late for all of them"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the most ordinary day is a field covered in bids, and the evening review makes them appear. Tomorrow's catch-up stays open: yesterday's bids make excellent conversations today."
+        },
+        {
+          "id": "LAM.5.S5.E5",
+          "type": "auto_positionnement",
+          "rappelStockage": {
+            "exerciceId": "LAM.5.S1.E5",
+            "etiquette": "Your estimate of how much you catch (session 1)",
+            "repli": "Think back to your starting estimate: how many of «p»'s bids did you think you caught, in session 1?"
+          },
+          "question": "After these days of watching: does your opening estimate still hold?",
+          "options": [
+            "Yes: I already saw the essentials, and now I respond better",
+            "No: I was missing far more than I thought, and I'm starting to see them",
+            "Reverse surprise: «p» puts out fewer bids than I imagined, or quietly",
+            "Too early: my watching was irregular this week"
+          ],
+          "feedbacksParOption": [
+            "the best starting case: a radar already tuned, which now gains in response what it already had in detection. Store «p»'s signature bid: it becomes your landmark.",
+            "the most common and most rewarding discovery of the level: the invisible became visible, and every bid you see is an opening offered. Store «p»'s signature bid: your radar now has its favorite frequency.",
+            "precious and delicate information: some people send bids quietly, others put their bids away after too many silences. In both cases, your own bids and your turnings toward reopen the game: caught bids tend to call for others. Level 6 will help you read the whole picture.",
+            "no penalty: watching is learned, and the evening review is made for irregular weeks. Do 3 evenings of review, and come back to set your verdict: the bids aren't going anywhere."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "LAM.5.F5",
+        "texte": "Connection is played out in the gaps: every turning toward is a tiny deposit, and the dust of the small outweighs the big gestures. Answering a bid is speaking «p»'s language in miniature."
+      },
+      "action": {
+        "declencheur": "right now, to close this session.",
+        "action": "set your prediction (stored data): \"I predict that by the start of level 6, I'll catch at least 1 of «p»'s bids that the old version of me would have let slip by.\" a) Yes, at least one, b) I'll see some go by, but too late to catch them live, c) I won't spot any. Then schedule the evening review for 3 days (2 minutes each).",
+        "variante": "tell «p» about your favorite bid of the week, the one you almost missed, and what it taught you. In a tone of gratitude, never an audit report.",
+        "varianteBis": "the written review: 3 bids found today, 1 to catch up on tomorrow, and «p»'s favorite disguise noted in the margin.",
+        "varianteBisLabel": "Solo variation",
+        "saisie": {
+          "id": "LAM.5.S5.PRED",
+          "etiquette": "Your prediction for level 6",
+          "placeholder": "I predict that by level 6, I'll catch at least 1 of «p»'s bids that the old version of me would have let slip by (yes at least one / too late to catch them / I won't spot any)"
+        }
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "LAM.5.Q1",
+        "type": "qcm",
+        "question": "A bid for connection is:",
+        "options": [
+          "An explicit request for attention",
+          "A hand held out: a micro-signal with ordinary content that asks for a moment of shared attention",
+          "A disguised reproach",
+          "A compatibility test"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.5.Q2",
+        "type": "vrai_faux",
+        "affirmation": "The ordinary content of a bid means it's unimportant.",
+        "bonneReponse": false
+      },
+      {
+        "id": "LAM.5.Q3",
+        "type": "qcm",
+        "question": "Why do important bids disguise themselves?",
+        "options": [
+          "For lack of vocabulary",
+          "Because a bid is a low-risk test: we shrink it to survive a possible silence",
+          "For fun",
+          "To complicate the other person's life"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.5.Q4",
+        "type": "qcm",
+        "question": "The 3 possible responses to a bid:",
+        "options": [
+          "Accept, refuse, postpone",
+          "Turning toward, turning away, turning against",
+          "Talk, stay silent, leave",
+          "Laugh, ignore, answer"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.5.Q5",
+        "type": "vrai_faux",
+        "affirmation": "Turning against (answering with irritation) is more corrosive over time than turning away (ignoring without meaning to).",
+        "bonneReponse": false
+      },
+      {
+        "id": "LAM.5.Q6",
+        "type": "qcm",
+        "question": "Faced with a bid, what matters most:",
+        "options": [
+          "The literary quality of the response",
+          "That the response exists: 10 seconds is enough",
+          "Spectacular enthusiasm",
+          "The length of the exchange"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.5.Q7",
+        "type": "qcm",
+        "contexte": "Fully focused on a file, «p» calls out: \"Come look, 2 seconds!\" You truly can't.",
+        "question": "The best response:",
+        "options": [
+          "Silence, the file comes first",
+          "\"Can't you see I'm busy...\"",
+          "\"2 minutes, I'll finish and come over, save it for me!\", then honor the return",
+          "Go along with a sigh"
+        ],
+        "bonneReponse": 2
+      },
+      {
+        "id": "LAM.5.Q8",
+        "type": "qcm",
+        "question": "Which of these behaviors truly catches the bid (a real turning toward)?",
+        "options": [
+          "The evening catch-up: \"what did you want to show me earlier?\"",
+          "Kindly silence, without a word or a look",
+          "\"What, again?\"",
+          "Waiting for «p» to insist before reacting"
+        ],
+        "bonneReponse": 0
+      },
+      {
+        "id": "LAM.5.Q9",
+        "type": "qcm",
+        "question": "The right size for a first gesture in a foreign language:",
+        "options": [
+          "Big, to make a statement",
+          "2 minutes at most, low stakes, repeatable: almost too small to count",
+          "One gesture per hour",
+          "Size doesn't matter at all"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.5.Q10",
+        "type": "vrai_faux",
+        "affirmation": "When your sincere gestures don't land, the first suspect is the amount of effort.",
+        "bonneReponse": false
+      }
+    ],
+    "messageValidation": "Level 5 passed. You now see what almost everyone goes through without noticing: bids disguised as mundane remarks, the law that shrinks them, the 3 possible responses and the one that wears down in silence, the \"not right now\" that still catches, and the catch-up that says \"you stay in my thoughts\". Your tendency is identified, «p»'s signature bid is in your profile, and you now know where a couple's temperature is made: in the gaps. You know how to catch bids on the fly, so it's time to look after the tank. In level 6, you enter the invisible accounting of daily life: what fills up, what drains, and the precise balance rule that researchers measured in couples who last.",
+    "messageEchec": "Not yet, and this level literally changes the frequency of your radar: a few more days are an investment, not a delay. Go back to session 2 (the disguises) and session 3 (the 3 responses), which carry most of the quiz, then try again after 2 evenings of review: «p»'s bids will keep going out, they're waiting for you."
+  },
+  "sources": [
+    "Gottman, J. (The Relationship Cure et recherche observationnelle) : les tentatives de connexion (bids), la triade se tourner vers, se détourner, se retourner contre, et le lien entre la fréquence du se-tourner-vers et le devenir des couples. Cœur du niveau, restitué qualitativement, sans reprise de chiffres dans le contenu.",
+    "Driver, J. et Gottman, J. (2004, Family Process) : l'étude des micro-échanges du quotidien, où les réponses aux tentatives dans les moments ordinaires prédisent la qualité des interactions, y compris en conflit. Fondement des sessions 3 et 5 (les interstices).",
+    "Reis, H. T. (réactivité perçue du partenaire) : se sentir vu, compris et pris en compte comme moteur central de la connexion ; l'existence de la réponse prime sur sa sophistication. Appui de la session 3 (l'existence bat la qualité).",
+    "McDaniel, B. T. et Coyne, S. M. (technoference) : l'intrusion des écrans dans les interactions de couple, associée à une moindre qualité relationnelle. Appui de la session 4 (le piège du téléphone), restitué sans chiffres.",
+    "Chapman, G. (The 5 Love Languages) : le lien tentative-langue (une perche part le plus souvent dans la langue de son émetteur) est une articulation propre au programme, cohérente avec le cadre des langages et celui des tentatives de connexion."
+  ],
+  "special": null
+}

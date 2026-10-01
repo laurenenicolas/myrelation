@@ -1,0 +1,771 @@
+{
+  "id": "LAM.4",
+  "dimension": "langages_amour",
+  "niveau": 4,
+  "titre": "speaking a foreign language",
+  "phase": "pratiquer",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "the passport",
+      "rappels": [
+        {
+          "id": "LAM.4.S1.R1",
+          "type": "qcm",
+          "question": "The mirror reflex says that everyone naturally gives:",
+          "options": [
+            "What the other person wants",
+            "In their own language",
+            "At random",
+            "As little as possible"
+          ],
+          "bonneReponse": 1,
+          "feedback": "And that's the whole point of this week: your natural impulse only knows one direction, and you're going to teach it a second one."
+        },
+        {
+          "id": "LAM.4.S1.R2",
+          "type": "qcm",
+          "question": "What nourishes a couple the most, according to the research from level 1:",
+          "options": [
+            "Being matched on the same language",
+            "Responding well to the need that was expressed",
+            "Making lots of grand gestures",
+            "Guessing everything without talking"
+          ],
+          "bonneReponse": 1,
+          "feedback": "That's the whole reason for this level: we don't change your languages, we learn to respond to each other. Being bilingual is the shortest path between your 2 profiles."
+        },
+        {
+          "id": "LAM.4.S1.R3",
+          "type": "qcm",
+          "question": "Telling «p» your language, according to level 2, is:",
+          "options": [
+            "Placing an order",
+            "Information, never a demand",
+            "A sign of weakness",
+            "Pointless"
+          ],
+          "bonneReponse": 1,
+          "feedback": "And the rule works both ways: practicing «p»'s language doesn't obligate «p» to anything either. Your practice is a gift with no bill attached."
+        },
+        {
+          "id": "LAM.4.S1.R4",
+          "type": "qcm",
+          "question": "«p»'s gestures toward loved ones are such a valuable clue because:",
+          "options": [
+            "They're bigger",
+            "They sit outside your couple dynamic: the impulse in its raw state",
+            "They're more frequent",
+            "They cost more"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Pull out your notebook from level 3: it changes jobs today. The gestures you noted there become your first conversation models."
+        },
+        {
+          "id": "LAM.4.S1.R5",
+          "type": "qcm",
+          "question": "The best window for reading «p»'s joy:",
+          "options": [
+            "The second the gesture happens",
+            "The days after: what comes back without being invited",
+            "Big occasions",
+            "There isn't one"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Hold on to this window: this week, it will be used to evaluate YOUR gestures. Golden rule coming up: never draw a conclusion the same evening."
+        },
+        {
+          "id": "LAM.4.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Checking your prediction",
+          "rappelStockage": {
+            "exerciceId": "LAM.3.S5.PRED",
+            "etiquette": "Your prediction from level 3",
+            "repli": "Think back to the bet you placed at the end of level 3 about your first gesture in «p»'s language."
+          },
+          "question": "So, in that stretch of time: what actually happened?",
+          "options": [
+            "I tried at least 1 gesture, and it landed",
+            "I tried, but it was clumsy, or the gesture didn't seem to be noticed",
+            "I didn't try"
+          ],
+          "feedbacksParOption": [
+            "Success: practice started on its own, and your first try landed. Note this gesture somewhere: it becomes your reference gesture, the one you repeat on days of doubt.",
+            "Honestly, the ideal raw material: this level teaches exactly the art of the clumsy gesture that improves, and the delayed reading that rescues gestures that seem \"unnoticed.\" You're a step ahead, not behind.",
+            "No delay at all: some passports wait a little before the first trip. This level is built exactly to unlock that step, and you'll find that the first step takes 2 minutes, not a speech."
+          ],
+          "stocke": true
+        }
+      ],
+      "fiche": {
+        "titre": "the passport, and the first sentence",
+        "resume": "Welcome to the **Practice** phase. You've learned to read your language and «p»'s: that knowledge is your **passport**. It opens the door, but it doesn't speak for you. Every language is learned by speaking it badly at first, never by reading its grammar. This level trains you through **tiny gestures**, with the right to be a beginner. One myth falls tomorrow: \"if it's not spontaneous, it doesn't count.\"",
+        "contenu": "Promise kept: You know how to read «p»'s language, and now it's time to learn to speak it. In level 4, you become bilingual: a practice built on tiny gestures in the languages that don't come naturally to you, without playing a role or betraying yourself, with «p»'s language as your first foreign language.\n\nWhy this session has 5 recaps instead of 3: we check the passport before the trip. You're taking 4 things with you: your profile (to choose the target language), your observation notebook (for your first models), the window of the days after (to evaluate your tries), and \"informing is not demanding\" (to answer if «p» asks questions). There's nothing new to learn in there: everything simply changes jobs, from reading to practicing.\n\nNow, the beginner's status. Nobody judges an adult learning Italian for rolling their r's badly in the first week: give yourself exactly the same grace. The clumsiness of the early days isn't a lack of sincerity, it's a stage of learning, and it passes."
+      },
+      "exercices": [
+        {
+          "id": "LAM.4.S1.E1",
+          "type": "qcm",
+          "question": "How is a language really learned?",
+          "options": [
+            "By reading its grammar until you know it by heart",
+            "By speaking it badly at first, then a little less badly, then well",
+            "By waiting until you feel ready",
+            "By watching other people speak it"
+          ],
+          "bonneReponse": 1,
+          "feedback": "For 3 levels, you studied the grammar, and that was essential. But no grammar ever made anyone speak: the Practice phase starts here, and it starts with the right to make mistakes."
+        },
+        {
+          "id": "LAM.4.S1.E2",
+          "type": "association",
+          "consigne": "Your passport: match each thing you've learned to its new job in your practice.",
+          "gauche": [
+            "Your love languages profile (levels 2 and 3)",
+            "Your observation notebook on loved ones (level 3)",
+            "The window of the days after (level 3)",
+            "\"Informing is not demanding\" (level 2)"
+          ],
+          "droite": [
+            "Choosing your practice language",
+            "Providing your first models of gestures",
+            "Evaluating your own tries without concluding too soon",
+            "Answering if «p» asks, without placing an order or apologizing"
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "Nothing new in this table, and that's on purpose: all your material already exists. The only novelty this week is how you use it: every tool for reading becomes a tool for practicing."
+        },
+        {
+          "id": "LAM.4.S1.E3",
+          "type": "qcm",
+          "contexte": "A friend has known her partner's language for months (\"the concrete, clearly\") but hasn't tried anything yet: \"I'm waiting for it to come naturally, otherwise it'll feel artificial.\"",
+          "question": "What does this level say about that?",
+          "options": [
+            "She's right: only the spontaneous counts",
+            "Natural comes AFTER practice, never before: waiting for spontaneity to start is like waiting to know how to swim before getting in the water",
+            "She should give up: it's not her language",
+            "She must first announce everything with great fanfare"
+          ],
+          "bonneReponse": 1,
+          "feedback": "In every language in the world, ease follows practice. Her \"artificial\" of today is the \"natural\" of 2 months from now, on one condition: starting. The full myth falls tomorrow, with proof."
+        },
+        {
+          "id": "LAM.4.S1.E4",
+          "type": "vrai_faux",
+          "affirmation": "A gesture you have to choose consciously counts for less than a gesture that comes to you on its own.",
+          "bonneReponse": false,
+          "feedback": "Effort doesn't take anything away from a gesture, it adds information: stepping out of your native language is something you only do for someone who matters. The full demonstration comes tomorrow."
+        },
+        {
+          "id": "LAM.4.S1.E5",
+          "type": "auto_positionnement",
+          "question": "At the threshold of practice, what holds you back the most?",
+          "options": [
+            "Fear of sounding fake",
+            "Fear of being clumsy",
+            "Not knowing what to do, concretely",
+            "Fear that «p» will notice the change and ask about it"
+          ],
+          "feedbackCommun": "Saved, and good news: every brake has its session this week. The fake (session 2), the concrete (session 3), the clumsiness and «p»'s questions (session 4). Session 5 will ask you exactly the same question: we'll measure the distance traveled.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "LAM.4.F1",
+        "texte": "Your knowledge from the first 3 levels is a passport: it opens the border, it doesn't speak for you. A language is learned by speaking it badly at first: the Practice phase starts with the right to be a beginner."
+      },
+      "action": {
+        "declencheur": "tonight, in a quiet moment.",
+        "action": "mentally reopen your notebook from level 3 and choose 1 gesture you observed in «p» (toward you or toward a loved one) that could become your first model gesture. Don't do it yet: just choose it, that's all.",
+        "variante": "if «p» asks what you're working on this week, one honest sentence is enough: \"I'm learning to speak your language.\" It demands nothing and says everything.",
+        "varianteBis": "if the notebook feels thin, dig up 1 gesture from your memories, even an old one: models don't expire.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "Tomorrow, we take down the toughest myth in the dimension: \"if it's not spontaneous, it doesn't count.\" Get your objections ready, they're expected."
+    },
+    {
+      "numero": 2,
+      "titre": "sounding right in a learned language",
+      "rappels": [
+        {
+          "id": "LAM.4.S2.R1",
+          "type": "qcm",
+          "question": "According to session 1, a language is learned:",
+          "options": [
+            "By waiting for inspiration",
+            "By speaking it badly at first",
+            "In theory only",
+            "All at once"
+          ],
+          "bonneReponse": 1,
+          "feedback": "The right to make mistakes is set. What's left is the classic objection: \"yes, but if I force myself, it isn't sincere.\" That's today's program."
+        },
+        {
+          "id": "LAM.4.S2.R2",
+          "type": "vrai_faux",
+          "affirmation": "Your passport (profile, notebook, window of the days after) is enough: it will speak for you.",
+          "bonneReponse": false,
+          "feedback": "It opens the border, nothing more. Speaking means making the gesture, and the first one comes in 2 days: today we settle the question of your voice."
+        }
+      ],
+      "fiche": {
+        "titre": "the accent, not the costume",
+        "resume": "The myth to take down: \"if I have to think about it, it isn't sincere.\" False: **effort doesn't fake a gesture, it signs it**. Playing a role imitates someone else; speaking a language expresses you, through another channel. Hence the rule of **the accent**: speak «p»'s language in your own voice. You're not asked to become «p», only to make yourself understood.",
+        "contenu": "Behind \"I don't want to force myself\" sometimes hides real wisdom: protecting your voice. But it's often also the trap of the excuse from level 1, in a new costume. The question to ask yourself: are you refusing to betray yourself, or are you refusing the discomfort of learning? The first answer protects something precious. The second only protects your comfort.\n\nAnd finally, what «p» picks up on: research shows that what really touches people is feeling seen and understood. A slightly stiff gesture that hits the mark is worth far more than a smooth gesture that misses. Your accent isn't an obstacle between «p» and you: it's the proof that it's really you speaking."
+      },
+      "exercices": [
+        {
+          "id": "LAM.4.S2.E1",
+          "type": "vrai_faux",
+          "affirmation": "Effort fakes a gesture of love.",
+          "bonneReponse": false,
+          "feedback": "It signs it. Stepping out of your native language is something you only do for someone who matters: effort is information, not betrayal."
+        },
+        {
+          "id": "LAM.4.S2.E2",
+          "type": "qcm",
+          "contexte": "A friend explains, convinced: \"My girlfriend loves little notes. But me, writing sweet stuff, that's not me. If I force myself, it's theater.\"",
+          "question": "The most accurate answer?",
+          "options": [
+            "He's right: he should never write anything",
+            "Theater would be imitating someone else. A note in HIS way (short, factual, funny if he's funny) is still his voice, through another channel: it's a language, not a role",
+            "He should just copy quotes he finds online",
+            "It's up to his girlfriend to change languages"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Nobody is asking him to write like a poet: he's asked to write like HIM. Three factual words in his own hand will touch her more than a borrowed page, precisely because they're recognizable."
+        },
+        {
+          "id": "LAM.4.S2.E3",
+          "type": "qcm",
+          "question": "The difference between playing a role and speaking a foreign language:",
+          "options": [
+            "None, it's the same",
+            "A role imitates someone else; a language expresses you, through another channel",
+            "A role is more honest",
+            "A language takes less effort"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Keep this compass all week: if a gesture makes you say \"that's not me talking,\" adjust the accent. If it makes you say \"that's me, in a new language,\" you're exactly in the right place."
+        },
+        {
+          "id": "LAM.4.S2.E4",
+          "type": "tri",
+          "consigne": "Sort each gesture: accent (you, in their language) or costume (someone else).",
+          "categories": ["Accent (you, in their language)", "Costume (someone else)"],
+          "items": [
+            { "texte": "Slipping a joke into your first sweet note, because humor is you", "categorie": 0 },
+            { "texte": "Copying word for word a declaration you saw online", "categorie": 1 },
+            { "texte": "Doing a favor with a simple \"there, one less thorn\"", "categorie": 0 },
+            { "texte": "Reciting a memorized compliment in a solemn tone that doesn't sound like you", "categorie": 1 },
+            { "texte": "Taking «p»'s hand for 5 seconds, even if your gesture still feels unnatural", "categorie": 0 },
+            { "texte": "Imitating how a couple of friends does things because \"it seems to work for them\"", "categorie": 1 }
+          ],
+          "feedback": "The accent keeps your voice, even in the stiffness of the early days; the costume borrows someone else's. «p» knows your voice better than anyone: it's what makes the gesture believable."
+        },
+        {
+          "id": "LAM.4.S2.E5",
+          "type": "qcm_multi",
+          "question": "Check what authenticity really allows.",
+          "options": [
+            "Adapting every gesture to your own way",
+            "Refusing all discomfort in the name of \"I don't force myself\"",
+            "Keeping your humor, even in a serious language",
+            "Giving up because the first try sounded weird",
+            "Moving forward with gestures that look like you, even imperfect ones"
+          ],
+          "bonnesReponses": [0, 2, 4],
+          "feedback": "\"I don't want to betray myself\" protects your voice; \"I don't want to force myself\" protects your comfort. The first is a compass, the second is the trap of the excuse from level 1, in a new costume."
+        }
+      ],
+      "memo": {
+        "id": "LAM.4.F2",
+        "texte": "Effort doesn't fake a gesture, it signs it: stepping out of your native language for «p» says more than an easy gesture. Speak «p»'s language with your accent: you're not asked to become «p»."
+      },
+      "action": {
+        "declencheur": "the next time you tell yourself \"that doesn't feel like me.\"",
+        "action": "instead of giving up, translate the gesture into your accent: add your touch (your humor, your brevity, your simplicity) and keep it in the program.",
+        "variante": "ask «p», out of pure curiosity, which gesture from you would feel \"very you\" even in a new language. The answer is often a gift.",
+        "varianteBis": "write your first gesture in 2 versions: the costume version (not you) and the accent version (you). Keep the second, toss the first.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "Tomorrow, we get concrete: the method of tiny gestures, your repertoire of first steps at 2 minutes, and the choice of your practice language."
+    },
+    {
+      "numero": 3,
+      "titre": "the method of tiny gestures",
+      "rappels": [
+        {
+          "id": "LAM.4.S3.R1",
+          "type": "qcm",
+          "question": "According to session 2, the effort you put into a gesture:",
+          "options": [
+            "Fakes it",
+            "Signs it: stepping out of your language is something you only do for someone who matters",
+            "Makes it pathetic",
+            "Has no effect"
+          ],
+          "bonneReponse": 1,
+          "feedback": "The question of your voice is settled. What's left is the question of your hands: what to do, exactly, and at what size. That's today."
+        },
+        {
+          "id": "LAM.4.S3.R2",
+          "type": "vrai_faux",
+          "affirmation": "Speaking «p»'s language with your accent is a flaw to correct.",
+          "bonneReponse": false,
+          "feedback": "Your accent is the proof that it's you speaking, and «p» would know your voice anywhere. The costume deceives, the accent signs."
+        }
+      ],
+      "fiche": {
+        "titre": "the method of tiny gestures",
+        "resume": "The golden rule: **start ridiculously small**. A **2-minute** gesture, low stakes: the big opening gesture piles up risks, while the micro-gesture can be practiced safely. The progression is called **the bilingual ladder**: the model gesture (a gesture of «p»'s, replayed), the adapted gesture (the same, your way), the invented gesture (your own). If your gesture seems almost too small to count, **it's exactly the right size**.",
+        "contenu": "The repertoire of first steps, 2 minutes on the clock, one per language. **Words of affirmation**: name 1 specific thing from the day (\"the way you handled the neighbor, hats off\"): no pompous adjective, the act is enough. **Quality time**: \"I'm sitting down with you for 10 minutes,\" phones in the other room, no ceremony. **Acts of service**: take 1 thorn out of «p»'s side without announcing it (the appointment put off for weeks, the object that needs gluing back together). **Gifts**: bring back 1 small thing you saw that made you think of «p» (the exact notebook, the magazine you flipped through at the checkout), with a simple \"I saw this, I thought of you.\" **Touch**: change seats, sit next to «p», shoulder against shoulder, no comment. Notice the common thread: **precision**. It's your level 1 put into practice.\n\nWhich language first? By default, «p»'s observed language: it's your promised first foreign language. If you share the same main language, take «p»'s secondary channel, or your most distant language: the practice works for all of them, and a broad bilingual profile always ends up being useful.\n\nOne last principle: **frequency beats intensity**. Three micro-gestures spread across the week weigh more than one average gesture packed into a single evening: languages settle in through repetition, never through a feat."
+      },
+      "exercices": [
+        {
+          "id": "LAM.4.S3.E1",
+          "type": "qcm",
+          "question": "The right size for your first gesture in a foreign language:",
+          "options": [
+            "A big opening gesture, to make a statement",
+            "A gesture of 2 minutes at most, low stakes, repeatable",
+            "A huge but one-time gesture",
+            "No gesture until you feel sure of yourself"
+          ],
+          "bonneReponse": 1,
+          "feedback": "The big opening gesture piles up every risk: likely clumsiness, high cost, discouragement if the reception disappoints. The micro-gesture can be practiced safely: if it fails, it costs nothing; if it works, it teaches you."
+        },
+        {
+          "id": "LAM.4.S3.E2",
+          "type": "remise_en_ordre",
+          "consigne": "Put the bilingual ladder in order.",
+          "items": [
+            "You invent your own gesture in their language",
+            "You pick from your notebook a gesture «p» does for loved ones",
+            "You replay that gesture for «p», just as it is: the model gesture",
+            "You redo it your own way: the adapted gesture, with your accent"
+          ],
+          "ordreCorrect": [1, 2, 3, 0],
+          "feedback": "From copying to creating, like in every language: we repeat sentences we've heard before writing our own. Your notebook from level 3 has officially just become a conversation manual."
+        },
+        {
+          "id": "LAM.4.S3.E3",
+          "type": "association",
+          "consigne": "Match each 2-minute first step to its language.",
+          "gauche": [
+            "Naming 1 specific thing from the day: \"the way you handled the neighbor, hats off\"",
+            "\"I'm sitting down with you for 10 minutes,\" phones in the other room",
+            "Quietly taking care of the appointment «p» has been putting off for weeks",
+            "Bringing back the magazine «p» always flips through at the checkout: \"I saw this, I thought of you\"",
+            "Sitting next to «p» on the couch, shoulder against shoulder, no comment"
+          ],
+          "droite": ["Words of affirmation", "Quality time", "Acts of service", "Receiving gifts", "Physical touch"],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3], [4, 4]],
+          "feedback": "5 gestures, none over 2 minutes or a few dollars, and each one speaks its own language clearly. The common thread is precision: the named act, the exact magazine, the thorn that was identified. Precision is what hits the mark."
+        },
+        {
+          "id": "LAM.4.S3.E4",
+          "type": "qcm",
+          "contexte": "For his first gesture in words of affirmation, a coworker plans a 3-page letter, \"to do things right.\"",
+          "question": "Your advice for the week?",
+          "options": [
+            "Perfect: the longer it is, the more sincere it is",
+            "Resize it: one precise sentence tonight is worth more than 3 pages at the end of the week. The letter may come one day, at the invented gesture stage, once the language is well worn in",
+            "Give up on words, too risky",
+            "Have an AI write the letter"
+          ],
+          "bonneReponse": 1,
+          "feedback": "The 3-page letter is the big opening gesture: maximum cost, likely clumsiness, guaranteed discouragement if the reception disappoints. One precise sentence, on the other hand, can be practiced. And sentence by sentence, the letter will almost write itself."
+        },
+        {
+          "id": "LAM.4.S3.E5",
+          "type": "auto_positionnement",
+          "rappelStockage": {
+            "exerciceId": "LAM.3.S5.E5",
+            "etiquette": "«p»'s observed language (profile version 2)",
+            "repli": "Think back to the main language you observed in «p» in level 3."
+          },
+          "question": "Choose your practice language. By default: «p»'s observed language. If you share the same main language, take «p»'s secondary channel, or your most distant language.",
+          "options": [
+            "Words of affirmation",
+            "Quality time",
+            "Acts of service",
+            "Receiving gifts",
+            "Physical touch"
+          ],
+          "feedbackCommun": "Saved, and added to your profile. One front at a time: the week belongs to this language, the others will wait their turn. Tonight's model gesture plays out inside it, 2 minutes, no more.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "LAM.4.F3",
+        "texte": "Start ridiculously small: 2 minutes at most, low stakes, repeatable. The bilingual ladder: the model gesture, the adapted gesture, the invented gesture. Too small to count is the right size."
+      },
+      "action": {
+        "declencheur": "today, before the day is over.",
+        "action": "do your model gesture (2 minutes at most) in your practice language. No announcement, no ceremony, no watching for the reaction.",
+        "variante": "nothing to tell «p»: the gesture IS the action for two.",
+        "varianteBis": "if «p» isn't there, almost every language has a long-distance version (a message that names a specific act, a thorn dealt with from afar, the small thing ordered online). Touch will wait for the return, and that's perfectly fine.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "Tomorrow, the art of clumsiness: the 3 possible receptions of your first gestures, and the sentence that answers \"what's gotten into you?\" without spilling everything."
+    },
+    {
+      "numero": 4,
+      "titre": "the art of clumsiness",
+      "rappels": [
+        {
+          "id": "LAM.4.S4.R1",
+          "type": "qcm",
+          "question": "According to session 3, the ideal first gesture is:",
+          "options": [
+            "Big and memorable",
+            "So small it seems barely to count: 2 minutes, low stakes, repeatable",
+            "Expensive, to prove something",
+            "Announced in advance"
+          ],
+          "bonneReponse": 1,
+          "feedback": "The size is settled. Today, we look at what happens AFTER the gesture: the 3 possible receptions, and what to do with each."
+        },
+        {
+          "id": "LAM.4.S4.R2",
+          "type": "qcm",
+          "question": "The bilingual ladder, in order:",
+          "options": [
+            "Invented, adapted, model",
+            "Model (replaying an observed gesture), adapted (with your accent), invented (your own)",
+            "Adapted, model, invented",
+            "There's no order"
+          ],
+          "bonneReponse": 1,
+          "feedback": "From copying toward creating, like every language. And at every rung, the same protection: the right to be clumsy. Which is exactly what we're talking about."
+        }
+      ],
+      "fiche": {
+        "titre": "the art of clumsiness",
+        "resume": "Rest easy: **clumsiness is proof that you're practicing**. Three possible receptions: it touches them (you note it and repeat), it goes unnoticed (normal, joy shows in the days after, **never conclude the same evening**), or it surprises «p» (answer with **simple transparency**, \"I'm trying to pay more attention to what feels good to you\"). Safeguard: **a gesture that's demanded is canceled**, the cash register stays closed.",
+        "contenu": "The practice journal, your tool for the week: 3 columns. The gesture (what, when), the reception in the moment (one word is enough), and what comes back in the days after. The first 2 columns get filled in the same evening; the third is the only one that allows a conclusion.\n\nWhy \"flat\" almost doesn't exist: a gesture that seems to have fallen flat always delivers a piece of data (the channel? the timing? the accent?), and often it hasn't fallen flat at all: it's working in silence. A curt thank-you isn't a rejection either: some people receive quietly, you've known that since level 3, and level 5 will teach you to hear their smallest responses.\n\nOne word on repetition, to finish: repeating the same micro-gesture doesn't wear it out. In a learned language, consistency is precisely what makes the gesture believable: we distrust a single grand gesture, and we trust the ones that keep coming back."
+      },
+      "exercices": [
+        {
+          "id": "LAM.4.S4.E1",
+          "type": "vrai_faux",
+          "affirmation": "Being clumsy in your first gestures is a bad sign.",
+          "bonneReponse": false,
+          "feedback": "It's the sign that you're really practicing: nobody is clumsy in their comfort zone. The clumsiness of the early days proves you've moved, and it melts away with repetition."
+        },
+        {
+          "id": "LAM.4.S4.E2",
+          "type": "qcm",
+          "contexte": "You booked the hair appointment «p» has been putting off for 3 weeks: your model gesture from yesterday, maybe. That evening, «p» looks at you with a half smile: \"Wait... what's gotten into you lately? Do you have something to make up for?\"",
+          "question": "The most accurate answer?",
+          "options": [
+            "\"Nothing at all, forget it\"",
+            "Denying it: \"I didn't do anything special\"",
+            "Simple transparency: \"I'm trying to pay more attention to what feels good to you\"",
+            "Walking through the whole theory of the 5 love languages and your full practice plan"
+          ],
+          "bonneReponse": 2,
+          "feedback": "Simple transparency answers the question without turning the evening into a lecture. Neither a guilty secret (a, b) nor a presentation (d): one true sentence, and life goes on. Notice the detail: this sentence informs without promising or demanding anything. You've known the tune since level 2."
+        },
+        {
+          "id": "LAM.4.S4.E3",
+          "type": "qcm_multi",
+          "question": "Check the right next steps after a first gesture.",
+          "options": [
+            "It touched them: note the gesture and the moment, then repeat",
+            "No reaction in the moment: conclude that the channel is wrong",
+            "No reaction in the moment: wait for the days after before drawing any conclusion",
+            "«p» asks questions: offer simple transparency",
+            "Ask for feedback: \"did you at least notice?\""
+          ],
+          "bonnesReponses": [0, 2, 3],
+          "feedback": "Option b forgets the delay (your gestures also show in the days after), option e opens the cash register: a gesture that's demanded is canceled. The rest is your practice routine: note, wait, answer simply."
+        },
+        {
+          "id": "LAM.4.S4.E4",
+          "type": "qcm",
+          "question": "Why does \"did you see what I did?\" cancel the gesture?",
+          "options": [
+            "Because it's rude",
+            "Because the gesture becomes a bill: it demands payment in recognition, and affection doesn't run a cash register",
+            "Because you should never talk about your gestures again",
+            "It doesn't cancel it"
+          ],
+          "bonneReponse": 1,
+          "feedback": "The nuance that saves everything: talking about it to share (\"it made me happy to do that for you\") stays open; demanding it to cash in closes everything. The difference lies in what the sentence expects in return."
+        },
+        {
+          "id": "LAM.4.S4.E5",
+          "type": "tri",
+          "consigne": "After a gesture with no visible reaction, sort these thoughts: practice data or verdict of failure.",
+          "categories": ["Practice data", "Verdict of failure"],
+          "items": [
+            { "texte": "\"The timing was off, «p» had barely gotten home from work: try again earlier in the evening\"", "categorie": 0 },
+            { "texte": "\"Clearly, this just isn't for me\"", "categorie": 1 },
+            { "texte": "\"Maybe too subtle: next time, I'll say it simply instead of leaving it to be guessed\"", "categorie": 0 },
+            { "texte": "\"It was pointless\"", "categorie": 1 },
+            { "texte": "\"Maybe it was the secondary channel: retest it on the main language\"", "categorie": 0 },
+            { "texte": "\"A week of effort for nothing\"", "categorie": 1 }
+          ],
+          "feedback": "Same evenings, 2 readings. Data prepares the next try; verdicts close the practice room. And remember: half of the \"for nothing\" are really \"not yet.\" The delay is working for you."
+        }
+      ],
+      "memo": {
+        "id": "LAM.4.F4",
+        "texte": "Clumsiness proves you're really practicing. Your gestures are evaluated in the days after, never the same evening, and a gesture that's demanded is canceled: the cash register stays closed."
+      },
+      "action": {
+        "declencheur": "the evening of your next gesture.",
+        "action": "fill in the first 2 columns of the journal (the gesture, the reception in the moment) and forbid yourself any conclusion: the third column gets filled in during the days after.",
+        "variante": "if «p» noticed and asks, offer simple transparency: \"I'm trying to pay more attention to what feels good to you.\" One sentence, then life goes on.",
+        "varianteBis": "if no gesture has happened yet, fill in the first line of the journal with the PLANNED gesture and its time slot: a gesture with a date is twice as likely to exist as a floating one.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "Tomorrow, your first bilingual review: the brake you started with goes back through inspection, and you leave with a 10-minute framework that really keeps the language alive."
+    },
+    {
+      "numero": 5,
+      "titre": "your first bilingual review",
+      "rappels": [
+        {
+          "id": "LAM.4.S5.R1",
+          "type": "qcm",
+          "question": "One of your gestures triggers no reaction the same evening. The practice reading:",
+          "options": [
+            "The channel is wrong, switch languages right away",
+            "Wait for the days after: your gestures also show up with a delay",
+            "Ask for feedback to be sure",
+            "Abandon the week"
+          ],
+          "bonneReponse": 1,
+          "feedback": "The delay protects your tries, and the cash register stays closed. Last day: we do the accounts, but not those ones: the practice review."
+        },
+        {
+          "id": "LAM.4.S5.R2",
+          "type": "vrai_faux",
+          "affirmation": "A gesture chosen with effort says more than an easy gesture.",
+          "bonneReponse": true,
+          "feedback": "A recap planted in session 2, deliberately at a distance: effort signs the gesture. If that idea stayed with you, the myth of \"spontaneous or nothing\" won't come back."
+        }
+      ],
+      "fiche": {
+        "titre": "your first bilingual review",
+        "resume": "Practice week is over, time for the review: has your starting brake melted, changed names, or is it still there? The goal isn't to make «p»'s language automatic, because **an automatism falls asleep**. What matters is **a chosen attention that renews itself**. Being a beginner bilingual isn't shameful: it's the **cruising status**. To keep the language alive, one framework is enough: the **debrief for two**, 10 minutes, 3 questions.",
+        "contenu": "How to run the debrief without turning it into an exam: 2 rules. Each person answers for themselves (never \"you, what you were missing is...\"), and no answer gets debated: you thank, you note, you adjust the following week. Ten minutes, not one more: brevity is what makes the ritual last.\n\nThe solo version of the debrief exists: the same 3 questions, in writing, answering for yourself and noting your hypothesis for «p», to be checked afterward by observation. A solo debrief is better than no debrief.\n\nYour profile, finally: today it gains a practice line (the language you worked on, your most successful gesture). And a word on the imbalance, because it crosses everyone's mind: yes, you may be practicing alone for now, and that's common at the start of the journey. Right gestures tend to call for one another, and level 5 will teach you to see «p»'s responses, even discreet ones. But if the imbalance keeps weighing on you, it's no longer a practice topic: it's a topic to bring up with words, and the Communication and listening dimension is the right place for that.\n\nPromise for level 5: You've spoken your first words in «p»'s language, and now it's time to hear theirs. In level 5, you learn to spot bids for connection: those micro-signals «p» sends several times a day without naming them, easy to miss, and weighing heavily in a couple's temperature."
+      },
+      "exercices": [
+        {
+          "id": "LAM.4.S5.E1",
+          "type": "vrai_faux",
+          "affirmation": "Repeating the same micro-gesture every week wears out its value.",
+          "bonneReponse": false,
+          "feedback": "In a learned language, consistency is precisely what makes the gesture believable: it's the accumulation that speaks. We distrust a single grand gesture; we trust the ones that keep coming back."
+        },
+        {
+          "id": "LAM.4.S5.E2",
+          "type": "qcm",
+          "question": "The end goal of this practice:",
+          "options": [
+            "For «p»'s language to become a total automatism",
+            "A chosen attention that renews itself: automatism falls asleep, choice stays alive",
+            "Never speaking your own language again",
+            "Proving something to «p»"
+          ],
+          "bonneReponse": 1,
+          "feedback": "You've known the danger since level 1: regular channels become invisible. A chosen gesture, even the hundredth, keeps its address: it keeps saying \"I thought of you today.\" That's the whole difference between a habit and attention."
+        },
+        {
+          "id": "LAM.4.S5.E3",
+          "type": "qcm",
+          "contexte": "End of practice week. You offer «p» 10 minutes: \"What felt good this week? What was missing? What do we try next week?\" «p» plays along, answers, then asks you the same questions back.",
+          "question": "What did this moment just do?",
+          "options": [
+            "A disguised exam",
+            "A team debrief: 10 minutes that keep the language alive, correct the course, and give each person a chance to ask without drama. If you've explored the Communication and listening dimension, you recognize the weekly check-in: this debrief slips right into it",
+            "A fight narrowly avoided",
+            "A pointless formality"
+          ],
+          "bonneReponse": 1,
+          "feedback": "3 questions, none of them judges, each one gives direction. The framework is what turns solo practice into a team project, and it fits into any end of week. Remember the third question: it's the one that builds the following week."
+        },
+        {
+          "id": "LAM.4.S5.E4",
+          "type": "association",
+          "consigne": "Match each starting brake to the antidote you learned this week.",
+          "gauche": [
+            "Fear of sounding fake",
+            "Not knowing what to do, concretely",
+            "Fear of being clumsy",
+            "Fear that «p» will notice and ask"
+          ],
+          "droite": [
+            "The accent: your voice in their language (session 2)",
+            "The model gesture and the 2-minute repertoire (session 3)",
+            "Clumsiness as proof of practice, the journal, the delay (session 4)",
+            "Simple transparency: one sentence, and life goes on (session 4)"
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "Whatever your starting brake, its antidote came up this week. The level doesn't ask you to be cured of every fear: it asks you to know where to put each one when it comes back."
+        },
+        {
+          "id": "LAM.4.S5.E5",
+          "type": "auto_positionnement",
+          "rappelStockage": {
+            "exerciceId": "LAM.4.S1.E5",
+            "etiquette": "Your starting brake (session 1)",
+            "repli": "Think back to what held you back the most at the threshold of practice, in session 1."
+          },
+          "question": "The review settles in. Your starting brake, today:",
+          "options": [
+            "It melted: I made my first gestures",
+            "It changed names: a different one took its place",
+            "It's still there, but now I know what to do with it",
+            "I haven't tried yet: the brake won this week"
+          ],
+          "feedbacksParOption": [
+            "Proof by gesture: nothing dissolves a brake like a try you survived. Note your most successful gesture, it goes into your profile: it's your reference gesture, the one you repeat on days of doubt.",
+            "Classic progress and a good sign: a brake that changes names is a brake that's backing off. The newcomer very likely already has its antidote in one of the 4 sessions: find it, it's waiting for you.",
+            "Maybe the best answer of the bunch: a brake you've identified, with the antidote in hand, is no longer a wall: it's a step. The coming week belongs to the model gesture: 2 minutes, no more.",
+            "No shame, no delay: some passports wait before the first trip. Go back to the smallest step in the repertoire (the one that seems too small to count: that's the right one), and let level 5 come: you'll find that «p» holds out lifelines too, and that responding to them is often the easiest first gesture of all."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "LAM.4.F5",
+        "texte": "The goal isn't automatism: a chosen attention renews itself, an automatism falls asleep. Being a beginner bilingual is a cruising status, and the debrief for two (10 minutes, 3 questions) keeps the language alive."
+      },
+      "action": {
+        "declencheur": "right now, to close this session.",
+        "action": "make your prediction: \"I predict that by the start of level 5, at least 1 of my gestures in «p»'s language will trigger a visible reaction (an emphatic thank-you, a spontaneous response, a smile that lingers).\" a) Yes, at least one, b) My gestures will go unnoticed in the moment, c) I won't have found the chance to make any.",
+        "variante": "suggest the 10-minute debrief to «p» before the end of the week: 3 questions, each person answers for themselves, no answer gets debated.",
+        "varianteBis": "do the written version of the debrief: the 3 questions, your answers, and your hypothesis for «p» to check by observation.",
+        "varianteBisLabel": "Solo variation",
+        "saisie": {
+          "id": "LAM.4.S5.PRED",
+          "etiquette": "Your prediction for level 5",
+          "placeholder": "I predict that by level 5, one of my gestures will trigger a visible reaction (yes at least one / unnoticed in the moment / didn't find the chance)"
+        }
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "LAM.4.Q1",
+        "type": "qcm",
+        "question": "How is a language learned, according to this level?",
+        "options": [
+          "By reading its grammar all the way through",
+          "By speaking it badly at first, then a little less badly",
+          "By waiting for spontaneity",
+          "By only observing"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.4.Q2",
+        "type": "vrai_faux",
+        "affirmation": "A gesture that takes conscious effort is less sincere than a spontaneous one.",
+        "bonneReponse": false
+      },
+      {
+        "id": "LAM.4.Q3",
+        "type": "qcm",
+        "question": "The difference between playing a role and speaking a foreign language:",
+        "options": [
+          "None",
+          "A role imitates someone else; a language expresses you, through another channel",
+          "A role takes more effort",
+          "A language forces you to change your personality"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.4.Q4",
+        "type": "qcm",
+        "question": "The right size for a first gesture:",
+        "options": [
+          "Big, to make a statement",
+          "2 minutes at most, low stakes, repeatable: almost too small to count",
+          "One gesture per hour",
+          "Size doesn't matter"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.4.Q5",
+        "type": "qcm",
+        "question": "Naming a specific thing from the day (\"what you did for the neighbor, honestly, hats off\") is a first step in the language of:",
+        "options": [
+          "Words of affirmation",
+          "Receiving gifts",
+          "Quality time",
+          "Acts of service"
+        ],
+        "bonneReponse": 0
+      },
+      {
+        "id": "LAM.4.Q6",
+        "type": "vrai_faux",
+        "affirmation": "A gesture that goes unnoticed the same evening is a failed gesture.",
+        "bonneReponse": false
+      },
+      {
+        "id": "LAM.4.Q7",
+        "type": "qcm",
+        "contexte": "«p» notices your recent gestures and asks, with a half smile: \"What's gotten into you lately?\"",
+        "question": "The best answer:",
+        "options": [
+          "\"Nothing at all\"",
+          "Simple transparency: \"I'm trying to pay more attention to what feels good to you\"",
+          "Walking through the complete theory of the 5 love languages",
+          "Changing the subject"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.4.Q8",
+        "type": "qcm",
+        "question": "What damages the practice?",
+        "options": [
+          "Asking for a receipt (\"did you see what I did?\"), expecting a gesture in return right away, and concluding the same evening that a gesture failed",
+          "Repeating the same micro-gesture every week",
+          "Keeping your accent in «p»'s language",
+          "Starting with 2-minute gestures"
+        ],
+        "bonneReponse": 0
+      },
+      {
+        "id": "LAM.4.Q9",
+        "type": "qcm",
+        "question": "«p»'s gestures toward loved ones are so valuable for spotting their language because:",
+        "options": [
+          "They're more visible",
+          "They sit outside your couple dynamic: nobody asked for anything, nothing required it",
+          "They're more numerous",
+          "They cost more"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.4.Q10",
+        "type": "vrai_faux",
+        "affirmation": "Your love languages profile is a final verdict on who you are.",
+        "bonneReponse": false
+      }
+    ],
+    "messageValidation": "Level 4 passed. You're leaving the ranks of readers for those of speakers: you know why effort signs a gesture instead of faking it, how to speak «p»'s language with your accent, what size to start with (the one that seems too small to count), how to read your tries with a delay, how to answer questions without spilling everything, and how to keep the language alive with a 10-minute debrief. Your review is in your profile, your practice language is chosen. You've spoken your first words in «p»'s language, and now it's time to hear theirs. In level 5, you learn to spot bids for connection: those micro-signals «p» sends several times a day without naming them, easy to miss, and weighing heavily in a couple's temperature.",
+    "messageEchec": "Not yet, and this is the first practice level: the body learns more slowly than the head, which is perfectly normal. Go back over session 3 (the method of tiny gestures) and session 4 (reception and the delay), which carry most of the quiz, then try again: the practice room stays open, and your passport doesn't expire."
+  },
+  "sources": [
+    "Chapman, G. (The 5 Love Languages) : le cœur du modèle appliqué, apprendre à parler la langue de l'autre même quand elle n'est pas naturelle, par des actes délibérés. Cadre d'origine du niveau entier, retravaillé (échelle d'apprentissage, taille des gestes, accent personnel).",
+    "Reis, H. T. (réactivité perçue du partenaire, avec Shaver puis Clark) : ce qui nourrit la relation est de se sentir vu, compris et soigné ; un geste qui vise le besoin réel touche plus qu'un geste fluide qui vise à côté. Fondement de la session 2 (l'accent bat le costume, la justesse bat la fluidité).",
+    "Impett, E. A. (motivations d'approche dans le don au partenaire) : donner par élan vers l'autre plutôt que par évitement du conflit préserve l'effet du geste ; l'effort consenti n'abîme pas le don. Appui de la session 2 (l'effort signe le geste) et du garde-fou sur le geste réclamé.",
+    "Fogg, B. J. (Tiny Habits) : commencer par des comportements minuscules, ancrés à faible enjeu, comme voie royale du changement durable. Fondement de la session 3 (commencer ridiculement petit, le répertoire des 2 minutes).",
+    "Lally, P. et al. (2010, European Journal of Social Psychology) : la formation des habitudes passe par la répétition de petits actes en contexte stable, avec une montée progressive de l'aisance. Fondement de \"la fréquence bat l'intensité\" (session 3) et de la constance qui crédibilise (sessions 4 et 5)."
+  ],
+  "special": null
+}

@@ -1,0 +1,756 @@
+{
+  "id": "LAM.10",
+  "dimension": "langages_amour",
+  "niveau": 10,
+  "titre": "your shared language",
+  "phase": "co-creer",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "the roof",
+      "rappels": [
+        {
+          "id": "LAM.10.S1.R1",
+          "type": "qcm",
+          "question": "A request (level 9):",
+          "options": [
+            "Is the need itself",
+            "Is one translation of the need, among several possible ones: when it gets stuck, you retranslate",
+            "Gets refused or accepted, period",
+            "Is never up for discussion"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the negotiator's lever will stay in the charter: it fits in one line, and it reopens every closed game. Today, you give it its permanent place."
+        },
+        {
+          "id": "LAM.10.S1.R2",
+          "type": "qcm",
+          "question": "Winning, when your languages clash (level 9):",
+          "options": [
+            "Getting your original request",
+            "2 needs fed, often through a third translation: never a trade, the cash register stays closed",
+            "A compromise split down the middle",
+            "Being right"
+          ],
+          "bonneReponse": 1,
+          "feedback": "winning as 2 and the closed cash register: two principles that go straight up to the roof of the charter. You're about to see where they get written."
+        },
+        {
+          "id": "LAM.10.S1.R3",
+          "type": "qcm",
+          "question": "Hard zones and the trace test (level 9):",
+          "options": [
+            "Everything is negotiable, always",
+            "Portable part, tributaries, active acceptance: and only if the difference leaves a trace. The painless ones get a smile and a pass",
+            "You avoid the subject",
+            "You keep pushing until it changes"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the negotiator's judgment is the last thing you learned on this journey, and the first reflex of life afterward: knowing when to do nothing. Keep it: session 4 celebrates it."
+        },
+        {
+          "id": "LAM.10.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Checking your prediction",
+          "rappelStockage": {
+            "exerciceId": "LAM.9.S5.PRED",
+            "etiquette": "Your level 9 prediction",
+            "repli": "Think back to the bet you placed at the end of level 9: retranslating at least 1 request into a need, out loud or just for yourself."
+          },
+          "question": "So, over this stretch: did you retranslate one?",
+          "options": [
+            "Yes, and it changed the answer",
+            "Yes, but afterward, when I thought it over",
+            "The chance didn't come up"
+          ],
+          "feedbacksParOption": [
+            "retranslating live, and an answer that changes: the negotiator is born. This level gives them their permanent workbench: one page, for the 2 of you.",
+            "retranslating afterward counts just as much: requests come back, and your translation will be ready next time. That's exactly how reflexes settle in: cold first, then hot.",
+            "a week with no visible opposition: enjoy it, it's the best climate for what's coming. Level 10 gets built in calm weather, and it closes the dimension."
+          ],
+          "stocke": true
+        }
+      ],
+      "fiche": {
+        "titre": "the roof",
+        "resume": "Welcome to the last level: **you've already written everything**. The storm agreement, the code word and protected ritual, the language agreement: three floors, built one at a time. Only **the roof** is missing: what the charter protects (both your needs, your vital rituals) and what it celebrates (your dialect, your story). Protecting alone makes a rulebook, celebrating alone makes an album. Yours will do both, on one page.",
+        "contenu": "Promise kept: You know how to negotiate your differences, so all that's left is to bring it together. At level 10, you write your shared language: the complete charter of your relationship, what it protects, what it celebrates, and how to keep it alive after the program.\n\nWhy a roof? Because the floors say the \"how\" (how to get through a storm, how to plant a ritual, how to negotiate an opposition), and the \"why\" was missing. The roof answers: to protect this, to celebrate that. It's what you reread when you've forgotten why you're making the effort.\n\nThe level's plan, in 4 steps: set the roof today, write the page in session 2, set up its check-ins in session 3, learn to live without the manual in session 4, then close the dimension in session 5.\n\nAssembly has a golden rule: nothing gets rewritten, everything gets copied. If a floor feels like it needs a complete redo, that's a sign it deserves a real return to its level, not a last-minute scribble: the charter assembles what you've lived, it doesn't correct it.\n\nAnd if «p» hasn't followed the program: the charter is offered as a gift, never as an assignment. A page set on the table on a calm evening (\"I wrote this about us, do you want to see it?\") beats any lecture: the content is about the 2 of you, and it needs no prerequisites to touch someone."
+      },
+      "exercices": [
+        {
+          "id": "LAM.10.S1.E1",
+          "type": "qcm",
+          "question": "Level 10:",
+          "options": [
+            "Teaches the last big tools",
+            "Assembles: the complete charter already exists in separate pieces in your journey",
+            "Gives a final exam",
+            "Starts over from the beginning"
+          ],
+          "bonneReponse": 1,
+          "feedback": "ten levels wrote the pieces, this one puts them under the same roof. It's the level with the fewest new things and the biggest overview: exactly what you need to finish."
+        },
+        {
+          "id": "LAM.10.S1.E2",
+          "type": "qcm",
+          "contexte": "You open your program notebook to find the pieces of the charter.",
+          "question": "The storm floor: where is it already written?",
+          "options": [
+            "Nowhere: it still has to be invented",
+            "In the storm agreement from level 7, enriched in level 8: your subtitles, your gestures for hard days, the code word, the protected ritual",
+            "Only in the memos",
+            "In «p»'s head"
+          ],
+          "bonneReponse": 1,
+          "feedback": "it exists, and it may even have already helped: assembly means copying it to the right spot on the page. The whole level works this way: find, copy, connect."
+        },
+        {
+          "id": "LAM.10.S1.E3",
+          "type": "tri",
+          "consigne": "Sort each item: already written in your journey, or to write at level 10.",
+          "categories": ["Already written in your journey", "To write at level 10"],
+          "items": [
+            { "texte": "Your stress subtitles and your gestures for hard days", "categorie": 0 },
+            { "texte": "What your charter protects, in 1 line", "categorie": 1 },
+            { "texte": "The code word and the protected ritual", "categorie": 0 },
+            { "texte": "What your charter celebrates, in 1 line", "categorie": 1 },
+            { "texte": "The language agreement for your main opposition", "categorie": 0 },
+            { "texte": "The gable: your 2 languages, named as equals", "categorie": 1 }
+          ],
+          "feedback": "three pieces to copy, three lines to write: that's the exact size of the work left. One page, a few minutes with a pen, ten levels of material."
+        },
+        {
+          "id": "LAM.10.S1.E4",
+          "type": "vrai_faux",
+          "affirmation": "To write the charter, you have to start over from scratch: what was written along the way doesn't count.",
+          "bonneReponse": false,
+          "feedback": "it's exactly the opposite: the charter is only worth something because it was lived before it was assembled. A charter written from scratch in one evening would be a wish list, yours is a record of experience."
+        },
+        {
+          "id": "LAM.10.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Before assembling: what feels like the most precious thing to take away from the whole dimension, today?",
+          "options": [
+            "The map of languages: mine and «p»'s, finally readable",
+            "The translation tools: hard days, oppositions, retranslations",
+            "The dialect and the rituals: what exists only between us",
+            "The charter itself: everything in one place",
+            "I don't know yet: the week will tell me"
+          ],
+          "feedbackCommun": "saved as a common thread: session 5 will ask you again after the assembly, and treasures sometimes change nature when you reread them. Every answer is right here: it's your museum, you pick the centerpiece.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "LAM.10.F1",
+        "texte": "You've already written everything: level 10 assembles, it adds almost nothing. The charter = 3 floors already built + a roof to set: what it protects, what it celebrates. Nothing gets rewritten, everything gets copied."
+      },
+      "action": {
+        "declencheur": "tonight, 10 quiet minutes.",
+        "action": "the piece hunt: find your 3 floors (the enriched storm agreement, your dialect piece and your seed, the language agreement) and lay them side by side. Don't correct anything: just notice.",
+        "variante": "do the hunt together: each of you remembers different pieces, and the complete collection always surprises.",
+        "varianteBis": "if a piece is missing (a skipped level, an agreement never made), note it without drama: the charter fills up with what exists, and keeps one open slot for later.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the page: the gable with your 2 languages, the order of assembly, and the 2 ways of writing it that are both the right ones."
+    },
+    {
+      "numero": 2,
+      "titre": "a page that looks like you",
+      "rappels": [
+        {
+          "id": "LAM.10.S2.R1",
+          "type": "qcm",
+          "question": "The complete charter is:",
+          "options": [
+            "A new document to invent",
+            "3 floors already built (storm, dialect, languages) + a roof to set: assembly, not rewriting",
+            "A legal contract",
+            "A questionnaire"
+          ],
+          "bonneReponse": 1,
+          "feedback": "find, copy, connect: today's work fits in those 3 verbs, plus 3 new lines. Pen in hand."
+        },
+        {
+          "id": "LAM.10.S2.R2",
+          "type": "qcm",
+          "question": "The roof of the charter says:",
+          "options": [
+            "The rules and the penalties",
+            "What it protects and what it celebrates: the why above the how",
+            "Who's right in a dispute",
+            "The week's schedule"
+          ],
+          "bonneReponse": 1,
+          "feedback": "protecting without celebrating makes a rulebook, celebrating without protecting makes an album: the roof holds both. Now let's see what it sits on."
+        }
+      ],
+      "fiche": {
+        "titre": "a page that looks like you",
+        "resume": "The charter fits on **one page**: what doesn't fit on a page won't fit in a life. Its architecture: the gable (your 2 languages, as equals), the storm floor, the dialect floor, the languages floor, and the roof. Two ways to write it, both valid: a **session for two** or **two halves**, merged afterward. The choice depends on your temperament. There's no textbook right answer.",
+        "contenu": "Each floor reuses what already exists. The storm floor copies the enriched storm agreement: subtitles, gestures for hard days, code word, protected ritual. The dialect floor takes your favorite piece and the seed you're growing. The languages floor takes the agreement for your main opposition, with the accepted difference written out in plain words. The roof takes 2 lines: what the charter protects, what it celebrates.\n\nThe gable deserves special care: it's the first line you reread, and phrasing it as equals makes all the difference. \"A likes gestures, B struggles with words\" quietly ranks. \"A speaks gestures, B speaks words\" describes 2 official languages. The test: each person should be able to read their line with pride.\n\nThe page gets a date, and that matters: a dated charter admits it's a snapshot, not an eternal law. This year's version may differ from next year's: that's even the sign that it's alive. Keep the old versions: they'll become tender archives.\n\nAnd if «p» doesn't write: the solo half exists and is enough to start. A page written by a single hand is still a map of your shared territory: you offer it on a calm evening, and it grows richer with the other voice whenever that voice is ready. The charter has no co-signing deadline."
+      },
+      "exercices": [
+        {
+          "id": "LAM.10.S2.E1",
+          "type": "qcm",
+          "contexte": "You're writing the gable.",
+          "question": "Which wording is the right one?",
+          "options": [
+            "\"A loves properly, B needs to improve at expressing it\"",
+            "\"In our home, A mostly speaks the language of gestures, B mostly speaks the language of words: two official languages, neither one is a flaw\"",
+            "\"A is too emotional, B is too practical\"",
+            "\"Languages: to be determined\""
+          ],
+          "bonneReponse": 1,
+          "feedback": "two official languages, zero hierarchy: the gable sets the tone for the whole page. Versions a and c grade and judge, b describes and honors. Each person should be able to read their line with their head held high."
+        },
+        {
+          "id": "LAM.10.S2.E2",
+          "type": "association",
+          "consigne": "Match each floor of the page to the piece of your journey that fills it.",
+          "gauche": [
+            "The storm floor",
+            "The dialect floor",
+            "The languages floor",
+            "The roof"
+          ],
+          "droite": [
+            "The enriched storm agreement: subtitles, gestures for hard days, code word, protected ritual",
+            "The favorite piece from the inventory and the seed you planted",
+            "The language agreement: named needs, trial translation, accepted difference",
+            "The 2 new lines: what we protect, what we celebrate"
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "three copies, two new lines: the whole page is there. If a piece is missing, the slot stays open without drama: a charter with gaps beats an invented one."
+        },
+        {
+          "id": "LAM.10.S2.E3",
+          "type": "auto_positionnement",
+          "question": "To write the page, which method should you pick? The first 2 are both valid: take the one that fits you.",
+          "options": [
+            "A session for two: a calm evening, the page in the middle, you write together",
+            "Two halves: each of you writes your own version separately, then you merge what overlaps and talk through what differs",
+            "Hand it to the program: it generates, you sign",
+            "Wait until you're certain of everything"
+          ],
+          "feedbackCommun": "the last exercise in the program with 2 right answers, and it's about its last act: that's on purpose. A session for two suits couples who create out loud, two halves suit those who think better with a pen in hand, and the merge reveals touching overlaps. The manual stops here, for good: in your home, you're the ones who know. (Handing it to the program or waiting for certainty, on the other hand, never get the page written.)",
+          "stocke": true
+        },
+        {
+          "id": "LAM.10.S2.E4",
+          "type": "qcm_multi",
+          "question": "Check what belongs in a living charter.",
+          "options": [
+            "It fits on one page",
+            "It's dated: it's a snapshot, not a law",
+            "It sets penalties for slip-ups",
+            "It gets revised: old versions become tender archives",
+            "It lists everything, so nothing gets forgotten"
+          ],
+          "bonnesReponses": [0, 1, 3],
+          "feedback": "option c would let the cash register in through the back door (penalties imply keeping accounts), and option e would wear it out until it dies. Short, dated, revisable: the charter breathes, that's its definition."
+        },
+        {
+          "id": "LAM.10.S2.E5",
+          "type": "vrai_faux",
+          "affirmation": "An exhaustive 6-page charter protects better than a single page.",
+          "bonneReponse": false,
+          "feedback": "a 6-page charter will never be reread, and a charter nobody rereads doesn't exist. A single page slips into a kitchen drawer, gets reread in 2 minutes, is almost known by heart: that's the one that protects."
+        }
+      ],
+      "memo": {
+        "id": "LAM.10.F2",
+        "texte": "One page, dated, revisable: what doesn't fit on a page won't fit in a life. The gable names the 2 languages with equal dignity, and there are 2 valid ways to write it: a session for two or two halves merged."
+      },
+      "action": {
+        "declencheur": "this week, on the evening that suits you.",
+        "action": "write the page: the gable, the 3 floors copied over, the roof in 2 lines. Method of your choice: a session for two or your half first. Date it.",
+        "variante": "a session for two: one evening, the page in the middle, and the right to laugh while copying certain memories.",
+        "varianteBis": "write your complete half and keep it ready: you'll offer it as a gift, on a calm evening, with no prerequisites.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the check-in: the 3 questions that keep a charter alive, the rhythm that suits you, and the appointment that already exists in your week."
+    },
+    {
+      "numero": 3,
+      "titre": "the charter's check-ins",
+      "rappels": [
+        {
+          "id": "LAM.10.S3.R1",
+          "type": "qcm",
+          "question": "The page of the charter:",
+          "options": [
+            "Exhaustive and final",
+            "One page, dated, revisable: a snapshot that breathes, not a law",
+            "Six pages minimum",
+            "Secret"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the page exists or gets written this week. Now to keep it alive: a written charter doesn't maintain itself, and that's today's program."
+        },
+        {
+          "id": "LAM.10.S3.R2",
+          "type": "qcm",
+          "question": "The 2 writing methods:",
+          "options": [
+            "Generate and sign",
+            "A session for two or two halves merged: both valid, your temperament decides",
+            "Draw lots",
+            "Wait for certainty"
+          ],
+          "bonneReponse": 1,
+          "feedback": "yours is the right one, for good. And now that the page is alive, let's give it its appointments."
+        }
+      ],
+      "fiche": {
+        "titre": "the charter's check-ins",
+        "resume": "A language lives if you speak it, a charter lives **if you reopen it**. The upkeep check-in takes **5 minutes and 3 questions**: what's alive, what's asleep, what's missing. The rhythm chooses itself: monthly, seasonal, or at the big landmarks of the year. Safeguard: **the check-in is never a tribunal**. You reread a map, you count nothing.",
+        "contenu": "This appointment may already have a cradle in your home: the weekly check-in, if you followed the Communication and listening dimension. The charter check-in can slip in there, once a month or each season, as the last item.\n\nWhy so short? Because length kills appointments: 5 minutes always happen, 1 hour always gets postponed. The short format guarantees regularity, and regularity does all the work: a charter reread 4 times a year ages better than a charter worshipped once.\n\nThe seasonal rhythm has a special charm: changes of season are landmarks life provides for free, and the question \"what's missing?\" finds natural answers there (winter needs aren't summer needs, and neither are rituals).\n\nAnd a one-voice check-in exists too: rereading the page on your own, one evening, counts as a real appointment. You notice what you no longer say, what you could serve again: the charter works even at half voice."
+      },
+      "exercices": [
+        {
+          "id": "LAM.10.S3.E1",
+          "type": "vrai_faux",
+          "affirmation": "Once it's written, a good charter maintains itself.",
+          "bonneReponse": false,
+          "feedback": "no language survives without speakers: the page needs to be reopened to stay true. The good news is the format: 3 questions, 5 minutes, a few times a year: the best-value check-in in the program."
+        },
+        {
+          "id": "LAM.10.S3.E2",
+          "type": "qcm",
+          "question": "The 3 questions of the upkeep check-in:",
+          "options": [
+            "Who's right, who's wrong, who starts",
+            "What's alive, what's asleep, what's missing",
+            "How much, when, why",
+            "What's working, what's not working, whose fault is it"
+          ],
+          "bonneReponse": 1,
+          "feedback": "alive, asleep, missing: three states of a language, three gardener's gestures you've already learned (honor, offer lightly, plant). The check-in asks for nothing new: it gives a moment to the reflexes you already have."
+        },
+        {
+          "id": "LAM.10.S3.E3",
+          "type": "association",
+          "consigne": "Match each check-in question to the gesture it wakes up.",
+          "gauche": [
+            "What's alive?",
+            "What's asleep?",
+            "What's missing?"
+          ],
+          "droite": [
+            "Honor: a smile, a conscious use, no comment needed",
+            "The light offer: an invitation without pressure, and the answer will be given back",
+            "Plant: a new seed, 2 tries, use will decide"
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2]],
+          "feedback": "the 3 questions lead to the 3 gestures of level 8: the loop is closed, and that's the sign of a program ending well: nothing left to learn, everything to practice."
+        },
+        {
+          "id": "LAM.10.S3.E4",
+          "type": "qcm",
+          "contexte": "First charter check-in. Two minutes in, one of you pulls out a notebook: \"hold on, let's count who did what this month, it'll be more objective.\"",
+          "question": "What does the whole program say?",
+          "options": [
+            "Good idea: objectivity helps",
+            "The cash register just knocked on the door, disguised as rigor: you don't count, you reread. Reset with a smile: \"we're not in court, we're rereading\" and go back to the 3 questions",
+            "Count, but only once",
+            "Cancel all future check-ins"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the cash register has been trying its luck up to the last level, and this is its final appearance in the program: disguised as objectivity. The check-in rereads a map, it investigates nothing: the 3 questions are enough, and they never count."
+        },
+        {
+          "id": "LAM.10.S3.E5",
+          "type": "auto_positionnement",
+          "question": "Your check-in rhythm, the one with a real chance of lasting:",
+          "options": [
+            "Monthly, tied to a weekly check-in or a fixed landmark",
+            "Seasonal: at each change of season, 4 times a year",
+            "At the big landmarks of the year: the charter's anniversary, the eve of back-to-school",
+            "Spontaneous: when life asks for it, and one of us will suggest it"
+          ],
+          "feedbackCommun": "saved, and a friend's advice: the best rhythm isn't the most frequent one, it's the one you keep without effort. Session 5 will hand this appointment over to whom it belongs: you.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "LAM.10.F3",
+        "texte": "The charter check-in: 3 questions (what's alive, what's asleep, what's missing), 5 minutes, a rhythm you keep without effort. And never a tribunal: you reread a map, you count nothing."
+      },
+      "action": {
+        "declencheur": "right now, in 2 minutes.",
+        "action": "choose the rhythm and put the first check-in somewhere real: a calendar, a seasonal landmark, a line at the bottom of the charter. A scheduled check-in exists, one that stays in your head evaporates.",
+        "variante": "offer each other the first check-in as a little celebration: the charter gets reread better with something good to drink.",
+        "varianteBis": "treat yourself to a half-voice reread this week: 5 minutes, the page, and note what surprises you.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the next-to-last step: the signs that a language lives without its manual, the signals that deserve a return to the sources, and the program's final trap."
+    },
+    {
+      "numero": 4,
+      "titre": "life without the manual",
+      "rappels": [
+        {
+          "id": "LAM.10.S4.R1",
+          "type": "qcm",
+          "question": "The upkeep check-in:",
+          "options": [
+            "Long and solemn",
+            "3 questions, 5 minutes, never a tribunal: the cash register stays closed to the very end",
+            "Weekly, mandatory",
+            "Reserved for crises"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the check-in is set, and the cash register has made its last attempt. Today, the real question of the last level: what happens when the program stops?"
+        },
+        {
+          "id": "LAM.10.S4.R2",
+          "type": "qcm",
+          "question": "The ideal check-in rhythm:",
+          "options": [
+            "As frequent as possible",
+            "The one you keep without effort: monthly, seasonal or at the big landmarks",
+            "Daily",
+            "None"
+          ],
+          "bonneReponse": 1,
+          "feedback": "gentle regularity beats rare intensity, even in maintaining a charter. Now let's see what has to live on its own."
+        }
+      ],
+      "fiche": {
+        "titre": "life without the manual",
+        "resume": "The key sentence of the last level: **the goal of this program is to become useless**. Signs a language lives without a manual: gestures that start on their own, a dialect that invents, requests retranslated in the moment. 3 signals call for a return to the sources: low tank, dry dialect, nameless opposition. Final trap: **over-consulting**. When life is good, the right use of the manual is to close it.",
+        "contenu": "In concrete terms: the bid caught without a thought in front of the oven that just died, the code word that comes out by itself on a Tuesday when the train is late, the costly request, rephrased before the answer. And on the signal side: a tank that stays low despite the gestures points to level 6, a dialect that dries up for good points to level 8, the nameless opposition that keeps coming back points to level 9.\n\nWhy fading away is the success: a couple that checked its charter before every gesture wouldn't speak a language, it would recite a vocabulary list. Fluency is the goal: the tools have done their job when you no longer see them working.\n\nThe reminder signals aren't failures: they're the thermometer function of everything you've built. Answering with a targeted return (a level reread, a tool taken back out) is a maintenance gesture, exactly like reinflating a tire: nobody makes a drama out of it.\n\nAnd to be ready for the day things really wobble: the charter isn't a crisis tool. Dated wounds have their dimension (Conflict management), deep fears have theirs (Attachment and security): the charter is the document of ordinary days, and that's precisely its strength."
+      },
+      "exercices": [
+        {
+          "id": "LAM.10.S4.E1",
+          "type": "qcm_multi",
+          "question": "Check the signs that a language lives without its manual.",
+          "options": [
+            "The bid caught without a thought, on an evening when the oven broke",
+            "The code word that comes out by itself, on a Tuesday when the train is late",
+            "The charter checked before every tender gesture",
+            "The costly request, retranslated in the moment before answering",
+            "Waiting for one more level in order to keep going"
+          ],
+          "bonnesReponses": [0, 1, 3],
+          "feedback": "the 3 right ones have one thing in common: nobody thought about it, it just happened. Options c and e keep the manual between the 2 of you and life: and the manual has always worked to get out of that spot."
+        },
+        {
+          "id": "LAM.10.S4.E2",
+          "type": "qcm",
+          "contexte": "A soft Sunday afternoon: nothing to report, everything's flowing, «p» is reading next to you. Out of habit, you grab your phone to look in the program for \"the right exercise to enjoy this moment even more.\"",
+          "question": "What does the last level say?",
+          "options": [
+            "Good idea: there's surely a tool for that",
+            "Look in level 5, it's the best fit",
+            "Apply no tool: put the phone down, you already speak the language. The soft moment IS the result",
+            "Note the moment to analyze it later"
+          ],
+          "bonneReponse": 2,
+          "feedback": "the program's last trap of excess, and the tenderest one: wanting to optimize what already worked. Ten levels worked to produce exactly this afternoon: living it is the only instruction left. The manual closes here, with pride."
+        },
+        {
+          "id": "LAM.10.S4.E3",
+          "type": "vrai_faux",
+          "affirmation": "The goal of this program is to become indispensable to your relationship.",
+          "bonneReponse": false,
+          "feedback": "it's the exact opposite: the goal is to become useless. Gestures in place, charter set, check-ins handed over: the program's success is measured by the silence it can now keep."
+        },
+        {
+          "id": "LAM.10.S4.E4",
+          "type": "qcm",
+          "question": "The 3 signals that deserve a return to the sources:",
+          "options": [
+            "A busy week, a disagreement, some tiredness",
+            "The tank staying low, the dialect drying up, the nameless opposition coming back",
+            "Any day without a noted gesture",
+            "The slightest silence"
+          ],
+          "bonneReponse": 1,
+          "feedback": "three thermometers, three targeted returns (level 6, level 8, level 9): maintaining a language, not putting a couple on trial. Everything else is normal life, which is allowed to have average weeks."
+        },
+        {
+          "id": "LAM.10.S4.E5",
+          "type": "remise_en_ordre",
+          "consigne": "Put the full handover in order, from the program to you.",
+          "items": [
+            "The charter gathers the tools: one page, dated, in a kitchen drawer",
+            "The gestures become automatic: bids, translations, seeds start on their own",
+            "The program fades away: only your language remains, and it's yours",
+            "The check-ins keep the page alive: 3 questions, a few times a year"
+          ],
+          "ordreCorrect": [1, 0, 3, 2],
+          "feedback": "the gestures, the page, the check-ins, the fading: the handover in the order it's lived. You're at the next-to-last step: tomorrow, the last one."
+        }
+      ],
+      "memo": {
+        "id": "LAM.10.F4",
+        "texte": "The goal of the program is to become useless: gestures that start on their own are its success. Three reminder signals (low tank, dry dialect, nameless opposition), and the final trap: when life is soft, close the manual: you already speak the language."
+      },
+      "action": {
+        "declencheur": "today, at the first pleasant moment that comes along.",
+        "action": "do nothing special. Really: spot the moment, enjoy it, and notice afterward how many of the program's gestures were there without being called up.",
+        "variante": "tell each other about 1 gesture that has become automatic in the other (\"you do that without thinking now\"): the loveliest proof of the journey.",
+        "varianteBis": "list 3 gestures that now start on their own: it's your language certificate, written by life.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the last session of the dimension: the journey reread, your complete profile, and the sentence that closes the manual."
+    },
+    {
+      "numero": 5,
+      "titre": "the language goes on",
+      "rappels": [
+        {
+          "id": "LAM.10.S5.R1",
+          "type": "qcm",
+          "question": "The final trap of excess:",
+          "options": [
+            "Never reopening the program",
+            "Over-consulting: looking for a tool for every soft moment. When life is good, you close the manual",
+            "Too many check-ins",
+            "Too many rituals"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the manual closes with pride when life is soft: that was the last lesson. Time for one last look back."
+        },
+        {
+          "id": "LAM.10.S5.R2",
+          "type": "qcm",
+          "question": "The architecture of the page, set in session 2:",
+          "options": [
+            "A list of rules and penalties",
+            "The gable with your 2 languages as equals, the 3 floors copied over, the roof: protect and celebrate",
+            "An annual questionnaire",
+            "A photo album"
+          ],
+          "bonneReponse": 1,
+          "feedback": "a reminder planted in session 2, deliberately at a distance: if the architecture stayed with you, you could rewrite the page from memory in 10 years, and that's exactly the idea."
+        }
+      ],
+      "fiche": {
+        "titre": "the language goes on",
+        "resume": "Last session: you don't finish it, you close it. The journey: **understand** (the languages, the map), **practice** (the gestures, the hands), **co-create** (the dialect and the charter, the pen). The app shows your **end-of-dimension screen**: your complete profile and your assembled charter, a snapshot, not a diploma. Closing sentence: **your language goes on without the manual, and that's exactly how you know it's yours.**",
+        "contenu": "The end screen rereads, it doesn't grade: no couple score, no average. The program learned to distrust numbers from its very first level: it leaves true to that principle.\n\nWhat the charter becomes from here: a portable foundation. The program's other dimensions (whether you've already done them or not: Conflict management, Intimacy and desire, Trust and support, Shared project, and the 2 companions of this one) can lean on it: a shared language makes every other project gentler.\n\nAnd if one day the page gets lost, at the bottom of a moving box: no drama. The charter was never the paper: it's the language, and it lives in your gestures. The page can be rewritten in one evening, different and the same: the real archives are between the 2 of you."
+      },
+      "exercices": [
+        {
+          "id": "LAM.10.S5.E1",
+          "type": "auto_positionnement",
+          "question": "An honest assessment, rereading these 6 skills: spotting the language behind one of «p»'s gestures, catching everyday bids, subtitling your stress language in the moment, planting a ritual without decreeing it, retranslating a request into a need, leaving the painless alone. Overall, where are you?",
+          "options": [
+            "Most of them start on their own: the language is truly settled",
+            "A good automatic base, a few still under conscious construction",
+            "Still a lot of conscious gestures: practice goes on, and that's normal",
+            "It depends on the skill and the day, I couldn't say"
+          ],
+          "feedbackCommun": "this assessment has no answer key, and that's on purpose: the program's last self-portrait. The remaining projects aren't failures: they're your check-ins, ready-made, and the levels involved stay open for life.",
+          "stocke": true
+        },
+        {
+          "id": "LAM.10.S5.E2",
+          "type": "association",
+          "consigne": "Match each phase of the journey to what it leaves you.",
+          "gauche": [
+            "Understand (levels 1 to 3)",
+            "Practice (levels 4 to 7)",
+            "Co-create (levels 8 to 10)",
+            "The whole program"
+          ],
+          "droite": [
+            "The map: readable languages, yours, «p»'s",
+            "The hands: gestures, bids, the tank, hard days",
+            "The pen: the dialect, the negotiation, the charter",
+            "The fading: a language that lives without a manual"
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "the map, the hands, the pen, the fading: ten levels in 4 words. If someone ever asks what you did here, the answer is short: I learned our language, then we wrote it down."
+        },
+        {
+          "id": "LAM.10.S5.E3",
+          "type": "qcm",
+          "contexte": "The app shows the end screen: your complete profile and the assembled charter, with a graceful fallback for any missing piece. You reread the whole thing.",
+          "question": "What's the right way to receive this screen?",
+          "options": [
+            "As a diploma: the couple is certified",
+            "As a snapshot of a stage: everything in it is alive, everything can change, and that's its beauty",
+            "As a file to archive for good",
+            "As a list of things to fix"
+          ],
+          "bonneReponse": 1,
+          "feedback": "not a diploma, not a file, not a trial: a snapshot, dated like the charter. In a year, some lines will have changed: the stress language softens, dialects grow richer, oppositions change names. It's a family portrait: you look at it with tenderness, not with a ruler."
+        },
+        {
+          "id": "LAM.10.S5.E4",
+          "type": "vrai_faux",
+          "affirmation": "A finished dimension means the subject is closed: there will be nothing more to learn about your languages.",
+          "bonneReponse": false,
+          "feedback": "the dimension closes, the language goes on: it will invent words the program never planned, and that's the goal. The levels stay open for check-in returns, and life will do the rest: you're equipped, not certified."
+        },
+        {
+          "id": "LAM.10.S5.E5",
+          "type": "auto_positionnement",
+          "rappelStockage": {
+            "exerciceId": "LAM.10.S1.E5",
+            "etiquette": "Your expected treasure (session 1)",
+            "repli": "Think back to what you thought was the most precious thing to take from the dimension, in session 1."
+          },
+          "question": "After the assembly and the reread: your treasure to take away, confirmed or changed?",
+          "options": [
+            "Confirmed: it was that one all along, and the assembly made it clearer",
+            "Changed: rereading moved the treasure, and I like the surprise",
+            "Doubled: I can't choose between two, and I'm keeping them both",
+            "It's the whole charter: the whole is worth more than its pieces"
+          ],
+          "feedbacksParOption": [
+            "confirmed treasures are the sturdiest: you already knew what matters, and the dimension polished it. Saved: it will open the profile screen from now on.",
+            "moved treasures are the loveliest gifts of a reread: you only know what you built once you see it assembled. Saved, with its little story.",
+            "nobody said a museum had only one centerpiece: both are saved, with equal dignity, as it should be in your home.",
+            "an author's answer: the whole outweighing the pieces is the exact definition of a language. Saved: the charter officially becomes your dimension treasure."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "LAM.10.F5",
+        "texte": "The map, the hands, the pen, the fading: ten levels in 4 words. The end screen is a snapshot, not a diploma, and the closing sentence is yours: your language goes on without the manual, and that's exactly how you know it's yours."
+      },
+      "action": {
+        "declencheur": "right now, one last time in this dimension.",
+        "action": "make the final prediction, and note this: it's handed over to your charter, not the program anymore. \"I predict our first charter check-in will happen at the chosen rhythm, without the program needing to remind us.\" a) It will happen, the charter will live on its own, b) I'll have to make it happen, and I will, c) Life will decide, and we'll adjust. The check-in itself will do the verifying: the handover is complete.",
+        "variante": "celebrate the closing your own way: a dialect piece will do perfectly.",
+        "varianteBis": "slip the page into its place (the famous kitchen drawer, or better) and give yourself the closing sentence out loud, once.",
+        "varianteBisLabel": "Solo variation"
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "LAM.10.Q1",
+        "type": "qcm",
+        "question": "Level 10:",
+        "options": [
+          "Teaches the most advanced tools",
+          "Assembles: the charter already exists in separate pieces in the journey",
+          "Gives an exam",
+          "Starts everything over"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.10.Q2",
+        "type": "qcm",
+        "question": "The roof of the charter:",
+        "options": [
+          "The rules and the penalties",
+          "What it protects and what it celebrates",
+          "The schedule",
+          "The month's accounts"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.10.Q3",
+        "type": "vrai_faux",
+        "affirmation": "The longer and more exhaustive a charter is, the better it protects.",
+        "bonneReponse": false
+      },
+      {
+        "id": "LAM.10.Q4",
+        "type": "qcm",
+        "question": "The charter's upkeep check-in:",
+        "options": [
+          "Long, solemn, weekly",
+          "3 questions (what's alive, asleep, missing), 5 minutes, a rhythm you keep without effort",
+          "Reserved for crises",
+          "An accounting review"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.10.Q5",
+        "type": "qcm",
+        "contexte": "Right in the middle of a charter check-in, the idea pops up: \"let's count who did what this month, it'll be objective.\"",
+        "question": "The right response:",
+        "options": [
+          "Counting is fair",
+          "Reset with a smile: you're rereading a map, not investigating a case: the cash register stays closed to the very end",
+          "Count once a year only",
+          "Stop the check-ins"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.10.Q6",
+        "type": "vrai_faux",
+        "affirmation": "The goal of the program is to become indispensable to the couple.",
+        "bonneReponse": false
+      },
+      {
+        "id": "LAM.10.Q7",
+        "type": "qcm",
+        "question": "The 3 signals that deserve a return to the sources:",
+        "options": [
+          "Any imperfect week",
+          "The tank staying low, the dialect drying up, the nameless opposition coming back",
+          "The slightest silence",
+          "A day without a ritual"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.10.Q8",
+        "type": "qcm",
+        "question": "Which of these signs shows that a language lives without its manual?",
+        "options": [
+          "The bid caught without a thought, on an evening when the oven broke",
+          "The charter checked before every tender gesture",
+          "Waiting for one more level in order to keep going",
+          "Looking for an exercise to optimize every soft moment"
+        ],
+        "bonneReponse": 0
+      },
+      {
+        "id": "LAM.10.Q9",
+        "type": "qcm",
+        "question": "A request is:",
+        "options": [
+          "The need itself",
+          "One translation of the need, among several possible ones",
+          "A whim",
+          "Non-negotiable"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.10.Q10",
+        "type": "vrai_faux",
+        "affirmation": "Under stress, a gesture you offer can fairly expect a thank-you in return.",
+        "bonneReponse": false
+      }
+    ],
+    "messageValidation": "Level 10 passed, and with it the entire dimension: Love languages, 10 levels out of 10. You started with one question (what's my language?) and you finish with a page: the gable with your 2 languages as equals, the 3 floors lived before being copied, the roof that protects and celebrates, the check-ins that will keep it alive, and the judgment to know when to close the manual. The profile is complete, the prediction is handed over to your charter, and the closing sentence is yours: your language goes on without the manual, and that's exactly how you know it's yours. The program's other dimensions are waiting for you whenever you're ready, and they'll find prepared ground in your home: a shared language makes every project gentler. Thank you for learning this one all the way through: what comes next gets written at home.",
+    "messageEchec": "Not yet, and no worries: this last quiz is about the assembly, not your language (that one is already there). Go back over session 2 (the page and its architecture) and session 4 (life without the manual), which carry most of it, then try again after your first real assembly gesture: copying just one floor is often enough to clear everything up."
+  },
+  "sources": [
+    "Canary, D. J. et Stafford, L. (comportements de maintenance relationnelle) : l'entretien actif et régulier de la relation (assurances, partage des tâches, ouverture, réseau) comme prédicteur de sa qualité durable. Fondement de la session 3 (les rendez-vous) et de la session 4 (la maintenance douce).",
+    "Stanley, S. M. et Markman, H. J. (engagement et prévention, programmes de type PREP) : les rituels de couple structurés et les temps de dialogue réguliers comme protection de long terme, et la primauté des routines légères sur les interventions lourdes. Appui du rythme d'entretien et du format court.",
+    "Gottman, J. (le sens partagé) : la création d'une culture commune (rituels, symboles, buts) comme étage supérieur de la relation, et les rituels de connexion comme entretien du lien. Fondement du toit de la charte (protéger et célébrer) et de l'écran de fin.",
+    "Chapman, G. (The 5 Love Languages) : le cadre des langues, refermé ici. La charte à étages, le toit, les rendez-vous d'entretien, la passation et l'écran de fin sont des articulations propres au programme, cohérentes avec ce cadre et avec la recherche sur la maintenance relationnelle."
+  ],
+  "special": {
+    "type": "fin_dimension",
+    "sousTitre": "10 levels, 60 sessions, and a language that nobody else in the world speaks.",
+    "dimensionTitre": "Love languages",
+    "titreDiplome": "Expert in love languages",
+    "statsDiplome": "50 sessions · 10 quizzes passed · 1 shared language",
+    "pont": {
+      "texte": "Your language is written, and a shared language makes every other project gentler. The program's other dimensions are waiting for you whenever you're ready, and they'll find ground already prepared in your home.",
+      "derniereLigne": "Your love languages charter joins your relationship charter: every finished dimension adds its page."
+    }
+  }
+}

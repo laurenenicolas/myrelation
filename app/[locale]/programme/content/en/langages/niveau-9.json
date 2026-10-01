@@ -1,0 +1,756 @@
+{
+  "id": "LAM.9",
+  "dimension": "langages_amour",
+  "niveau": 9,
+  "titre": "when languages clash",
+  "phase": "co-creer",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "a clash with no one to blame",
+      "rappels": [
+        {
+          "id": "LAM.9.S1.R1",
+          "type": "qcm",
+          "question": "The 4 families of the dialect (level 8):",
+          "options": [
+            "Words, gestures, rituals, references",
+            "The past, the present, the future, plans",
+            "Gifts, outings, holidays, photos",
+            "The 4 main languages"
+          ],
+          "bonneReponse": 0,
+          "feedback": "your dialect is already taking shape, and it will help here too: couples who have their own language negotiate their differences better. You'll see why."
+        },
+        {
+          "id": "LAM.9.S1.R2",
+          "type": "qcm",
+          "question": "The light proposal when a ritual doesn't catch on (level 8):",
+          "options": [
+            "Insist with more ceremony",
+            "Don't use the tool: the information has come back, you plant seeds elsewhere",
+            "Put it on the calendar",
+            "Ask for explanations"
+          ],
+          "bonneReponse": 1,
+          "feedback": "you already know one trap of overdoing it, and this level shows you a second, even subtler one. Keep this reflex: knowing when not to use a tool is part of the tool."
+        },
+        {
+          "id": "LAM.9.S1.R3",
+          "type": "qcm",
+          "question": "The sower's rule (level 8):",
+          "options": [
+            "Repeat until it takes",
+            "2 tries at most, then leave the seed alone: a seed that's turned down is not a rejection of you",
+            "Only sow with written consent",
+            "Note who had the idea"
+          ],
+          "bonneReponse": 1,
+          "feedback": "this rule will follow you through the whole level: the solutions you invent here are offered as seeds, never as demands."
+        },
+        {
+          "id": "LAM.9.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Checking your prediction",
+          "rappelStockage": {
+            "exerciceId": "LAM.8.S5.PRED",
+            "etiquette": "Your level 8 prediction",
+            "repli": "Think back to the bet you made at the end of level 8: your new piece of dialect would be used at least once without you needing to remind anyone."
+          },
+          "question": "So, after this break: did that seed take on its own?",
+          "options": [
+            "Yes: the piece of dialect lived without a reminder",
+            "It was used, but with a nudge from me",
+            "Not yet: the seed hasn't settled in"
+          ],
+          "feedbacksParOption": [
+            "the seed took all by itself, and that's exactly what a dialect is: it belongs to both of you once it lives without its author. You'll be negotiating on familiar ground.",
+            "the nudge is part of sowing: rituals settle in over several tries, that's normal. Yours is on its way, and while it sprouts, this level teaches you another art.",
+            "seeds have their seasons: some take after several weeks. Nothing to force, level 9 keeps you busy while it grows."
+          ],
+          "stocke": true
+        }
+      ],
+      "fiche": {
+        "titre": "a clash with no one to blame",
+        "resume": "Some tensions keep coming back even though no one did anything wrong. These are **clashes of languages**, not conflicts. A conflict has an event and a dated wrong. A clash has a structure that repeats, with no fault on anyone's side. Trap number 1: **looking for someone to blame turns the clash into a conflict**. This level teaches you to negotiate without haggling: the register stays closed.",
+        "contenu": "Promise kept: You have your own language, so it's time to look at your differences head on. In level 9, you learn to negotiate without haggling: what to do when your languages clash, when one language asks for what the other can't give, and how to win together where each of you thought you had to lose.\n\nThe line, clearly drawn, so you work in the right place: if the tension comes from an act, a hurt, a dated grievance, it belongs to the Conflict management dimension, with real tools for arguments. Here, we deal with differences of structure: no one did anything wrong, and that's exactly what makes them so confusing.\n\nWhy this reclassifying brings relief: as long as a recurring tension passes for a conflict, someone has to apologize, and no one knows for what. Reclassified as a clash, the question changes: no longer \"who's wrong?\" but \"how do we make room for each other?\"."
+      },
+      "exercices": [
+        {
+          "id": "LAM.9.S1.E1",
+          "type": "qcm",
+          "contexte": "Every Saturday morning, the same friction: you suggest a quiet moment together, «p» goes from one household chore to the next. No one yells, no one did anything wrong, and yet you tuck away your disappointment every week.",
+          "question": "What is this?",
+          "options": [
+            "A simmering conflict: you need to lance the boil",
+            "A clash of languages: shared time on one side, acts of service on the other. A structure that repeats with no event, to be negotiated",
+            "A lack of love from «p»",
+            "A Saturday scheduling problem"
+          ],
+          "bonneReponse": 1,
+          "feedback": "no event, no dated grievance, the same friction every week: that's the signature of a clash. «p» speaks service, you speak presence, two languages stepping on each other with no one to blame, and it can be negotiated."
+        },
+        {
+          "id": "LAM.9.S1.E2",
+          "type": "vrai_faux",
+          "affirmation": "A tension that comes back every week with no triggering event is a conflict that has to be settled once and for all.",
+          "bonneReponse": false,
+          "feedback": "it's a clash of languages, a structure that repeats, not an isolated incident, and a structure isn't settled once and for all: it's negotiated. \"Settling\" it like a conflict means looking for a culprit who doesn't exist."
+        },
+        {
+          "id": "LAM.9.S1.E3",
+          "type": "qcm",
+          "question": "The clash versus conflict grid:",
+          "options": [
+            "A conflict is serious, a clash is light",
+            "A conflict has an event and a grievance, a clash has a structure that repeats with no event",
+            "A conflict is shouted, a clash is silent",
+            "There's no difference"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the grid comes down to one question: \"what happened?\" An answer you can date is a conflict, to be handled in the Conflict management dimension. Otherwise it's a clash: you're in the right place, and no one has to apologize."
+        },
+        {
+          "id": "LAM.9.S1.E4",
+          "type": "tri",
+          "consigne": "Sort each situation: language clash or conflict.",
+          "categories": ["Language clash", "Conflict"],
+          "items": [
+            { "texte": "Every evening, you'd like to tell about your day, but «p» needs silence when coming home", "categorie": 0 },
+            { "texte": "«p» forgot to tell you about a change of plans, and you waited for nothing", "categorie": 1 },
+            { "texte": "You need to hear words, and «p»'s verbal reserve almost never produces any", "categorie": 0 },
+            { "texte": "A promise with a date wasn't kept, and it still stings", "categorie": 1 },
+            { "texte": "You recharge together, «p» recharges alone", "categorie": 0 },
+            { "texte": "A harsh word slipped out during an argument last week", "categorie": 1 }
+          ],
+          "feedback": "the 3 conflicts have a date and a grievance, they're handled elsewhere with argument tools. The 3 clashes have no date and no culprit, they're structures to negotiate here."
+        },
+        {
+          "id": "LAM.9.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Gut feeling: your main language clash, the one that rubs most often?",
+          "options": [
+            "Words versus actions: the language that wants to hear against the one that prefers to do",
+            "Together versus solo: presence against the need for space",
+            "Touch versus reserve: easy contact against measured contact",
+            "Rhythms: the same language, but not the same dose",
+            "No clear clash for now"
+          ],
+          "feedbackCommun": "saved as your running thread: this level will work on it, tool after tool, and session 5 will ask where it stands. If you answered \"no clear clash,\" all is well: the tools in this level work for future clashes, and there will be some: it's the normal life of two languages under one roof.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "LAM.9.F1",
+        "texte": "A tension that returns with no event and no fault is a clash of languages, not a conflict: you don't solve it, you negotiate it. And looking for someone to blame turns the clash into a conflict: no one is wrong to have their language."
+      },
+      "action": {
+        "declencheur": "tonight, in a calm moment.",
+        "action": "spot 1 recurring tension and run it through the grid: event and grievance (conflict, to be handled elsewhere) or structure that repeats (clash of languages, your project for the week)? The reclassifying alone is a relief.",
+        "variante": "each of you offers your candidate for the main clash: the 2 lists rarely overlap on the first try, and the gap is valuable information.",
+        "varianteBis": "list 2 tensions that keep coming back and look for their triggering event: if there isn't one, you're holding a clash.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the lever that reopens every closed game: why a request is never the need it carries, and the question that retranslates the impossible."
+    },
+    {
+      "numero": 2,
+      "titre": "the request is not the need",
+      "rappels": [
+        {
+          "id": "LAM.9.S2.R1",
+          "type": "qcm",
+          "question": "The grid of this level (session 1):",
+          "options": [
+            "Serious versus light",
+            "A conflict has an event and a grievance, a clash has a structure that repeats with no event",
+            "Loud versus quiet",
+            "Recent versus old"
+          ],
+          "bonneReponse": 1,
+          "feedback": "sorted and cleared: you know your project is a structure, not a fault. Today, the tool that makes structures negotiable."
+        },
+        {
+          "id": "LAM.9.S2.R2",
+          "type": "qcm",
+          "question": "Looking for someone to blame in a language clash:",
+          "options": [
+            "Helps you decide",
+            "Turns it into a conflict: no one is wrong to have their language",
+            "Is unavoidable",
+            "Saves time"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the blame reflex is the first to unlearn, and the second arrives today: answering the request instead of the need. You'll see the difference."
+        }
+      ],
+      "fiche": {
+        "titre": "the request is not the need",
+        "resume": "The lever of this level: **a request is a translation of a need, never the need itself**. \"Come to bed with me\" is a request. The need is ending the day together. One need has many translations, a request is only one: when one hits a wall, the need stays open. For you: **\"what would this give me, deep down?\"** For «p»: rephrase until you hear \"that's it.\"",
+        "contenu": "Tracing a request back to the need is not psychoanalysis, and the nuance is a safeguard: you offer a reading, «p» confirms or corrects. The hypothesis is yours, the verdict always belongs to «p». \"Actually, you just need reassurance\" is not tracing it back: it's a verdict disguised as depth.\n\nIf you've gone through the Communication and listening dimension, you recognize rephrasing: here it is in its disagreement version. Before answering a request that costs you, rephrase it: \"if I understand correctly, you need...\" and let «p» confirm or correct.\n\nRephrasing in a disagreement has a strange power: it calms things down before it solves anything. A request rephrased accurately stops being an attack: it becomes information. And when a request seems impossible, it's almost always the translation that's impossible, not the need."
+      },
+      "exercices": [
+        {
+          "id": "LAM.9.S2.E1",
+          "type": "qcm",
+          "question": "A request is:",
+          "options": [
+            "The need, said politely",
+            "A translation of the need, among several possible ones",
+            "A disguised order",
+            "Always to be taken literally"
+          ],
+          "bonneReponse": 1,
+          "feedback": "and that's the best news of the level: when one translation hits the other person's language, the need stays open to others. The negotiator never fights over a translation: they work on the need."
+        },
+        {
+          "id": "LAM.9.S2.E2",
+          "type": "qcm",
+          "contexte": "Your request that has been failing for months: \"come to bed at the same time as me.\" «p» stays up late, it doesn't take. You apply today's question: \"what would this give me, deep down?\" Honest answer: a real end-of-day moment together, feeling that we find each other again.",
+          "question": "What just changed?",
+          "options": [
+            "Nothing: the request is still turned down",
+            "Everything: the need is named, and it has other possible translations than a shared bedtime: the game reopens",
+            "You have to insist more",
+            "You have to give up on the need"
+          ],
+          "bonneReponse": 1,
+          "feedback": "\"finding each other at the end of the day\" can be translated ten ways: the half hour after dinner, the 10 p.m. tea, or the first fifteen minutes in bed even if «p» gets up again afterward. The request was stuck, the need never was: you just proposed, without certainty, and let «p» confirm."
+        },
+        {
+          "id": "LAM.9.S2.E3",
+          "type": "association",
+          "consigne": "Match each request to the need it probably translates.",
+          "gauche": [
+            "\"Answer my messages during the day\"",
+            "\"Hold my hand in the street\"",
+            "\"Give me an hour when I get home\"",
+            "\"Tell me what you thought of my presentation\""
+          ],
+          "droite": [
+            "Staying connected even at a distance, feeling the thread through the day",
+            "Being chosen in front of everyone, belonging made visible",
+            "A decompression chamber to come back truly available",
+            "Being seen for your efforts, counting in the other's eyes"
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "four very concrete requests, four very negotiable needs: each has other translations than the one requested. Safeguard: these are starting hypotheses, the person making the request confirms their own."
+        },
+        {
+          "id": "LAM.9.S2.E4",
+          "type": "vrai_faux",
+          "affirmation": "Tracing a request back to «p»'s need means playing psychologist and analyzing for them.",
+          "bonneReponse": false,
+          "feedback": "it's the opposite of analysis, it's a rephrasing offered for confirmation: it always ends with the other person's voice, \"that's it\" or \"not quite, more like...\". Declaring the other person's need means leaving negotiation for the courtroom."
+        },
+        {
+          "id": "LAM.9.S2.E5",
+          "type": "qcm_multi",
+          "question": "Check the well-formed trace-backs when facing a request that costs you.",
+          "options": [
+            "\"If I understand correctly, you need us to really find each other at the end of the day, is that it?\"",
+            "\"Actually, you just need to control my schedule.\"",
+            "\"Tell me more: what would it give you if we did what you're asking?\"",
+            "\"What I hear is a need to feel like we're a team: am I beside you or close?\"",
+            "\"You're asking this because you're like your mother.\""
+          ],
+          "bonnesReponses": [0, 2, 3],
+          "feedback": "the 3 good ones offer and let the other confirm, b and e declare, and e even adds a family trial. Tracing back to the need can be heard in how it ends: it always ends with a question, never with a sentence."
+        }
+      ],
+      "memo": {
+        "id": "LAM.9.F2",
+        "texte": "A request is a translation of a need, never the need itself: one need has several possible translations. When a request seems impossible, retranslate: rephrase until you hear \"that's it,\" and let «p» confirm."
+      },
+      "action": {
+        "declencheur": "the next request that costs something, yours or «p»'s.",
+        "action": "trace it back to the need before answering: for you, \"what would this give me, deep down?\", for «p», rephrase until you hear \"that's it.\" The answer can wait until then.",
+        "variante": "each of you picks 1 old request and retranslates it into a need, out loud: surprises are common, and often joyful.",
+        "varianteBis": "take a request that has been failing for months and write 3 different translations of the same need: you've just built your negotiation options.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the heart of the level: why tit for tat is off limits here, what winning really means as a couple, and the art of the third-way translation that costs little and feeds a lot."
+    },
+    {
+      "numero": 3,
+      "titre": "winning together",
+      "rappels": [
+        {
+          "id": "LAM.9.S3.R1",
+          "type": "qcm",
+          "question": "A request is:",
+          "options": [
+            "The need itself",
+            "A translation of the need, among several possible ones: when the translation hits a wall, the need stays open",
+            "A whim to be sorted out",
+            "Always non-negotiable"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the lever is in place. Today, we use it to win: and you'll see that winning, as a couple, looks nothing like what people think."
+        },
+        {
+          "id": "LAM.9.S3.R2",
+          "type": "qcm",
+          "question": "Before answering a request that costs you:",
+          "options": [
+            "Answer fast, so it doesn't drag on",
+            "Rephrase it until you hear \"that's it\": the hypothesis is yours, the verdict belongs to «p»",
+            "Refuse it on principle",
+            "Accept it on principle"
+          ],
+          "bonneReponse": 1,
+          "feedback": "rephrasing calms things down before solving anything: a request that's understood stops being an attack. Now, the negotiating table: and the first thing to ban from it."
+        }
+      ],
+      "fiche": {
+        "titre": "winning together",
+        "resume": "Facing a clash, the classic reflex is **haggling**: \"I'll do this if you do that.\" It turns your languages into currency, and every gesture becomes a debt. Negotiation looks for the **third-way translation** instead: it feeds one person without costing the other what they can't give. An even split is often the worst outcome, since each loses half of what matters. **Winning is 2 needs fed**, not 2 requests half met.",
+        "contenu": "The third-way translation, in practice: the need to hear against a verbal reserve can go through a short note (three words at noon, one line at the bottom of a list), through a third-party witness (what «p» says about you to others, and that gets passed on to you), through the occasion card (your birthday card, kept). None forces a declaration, all of them feed. And there's rarely ONE right answer: there are yours.\n\nThe anti-register test, to keep on you: if you hear \"I do X if you do Y,\" the register is cracking open. Rephrase it as \"I'll try X, and you try Y: each for the other, not one against the other.\" The nuance looks thin, it's huge: on one side a contract to monitor, on the other 2 gifts on trial."
+      },
+      "exercices": [
+        {
+          "id": "LAM.9.S3.E1",
+          "type": "vrai_faux",
+          "affirmation": "Facing a language clash, the even split (each gives up half) is the best outcome.",
+          "bonneReponse": false,
+          "feedback": "with an even split, each loses half of what matters, and no one is fed: it's the solution that wears couples out while looking fair. The good outcome is lopsided: cheap in one language, very nourishing in the other."
+        },
+        {
+          "id": "LAM.9.S3.E2",
+          "type": "qcm",
+          "contexte": "In the middle of a discussion about your clash, a sentence comes to you: \"OK, I'll leave your evenings quiet IF you hold my hand outside.\"",
+          "question": "What does this level say?",
+          "options": [
+            "Great idea: everyone gets what they need",
+            "The register just cracked open: languages become currency, every gesture a debt. Rephrase: \"I'll try to leave you real bubbles of space, and you try the hand outside: each for the other, not one against the other\"",
+            "You need a written contract for it to hold",
+            "It's modern win-win"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the conditional \"if\" is the exact sound of the register opening: from then on, a slip becomes a breach of contract, and a freely given gesture becomes a payment. The rephrased version offers 2 gifts on trial: same gestures, opposite nature."
+        },
+        {
+          "id": "LAM.9.S3.E3",
+          "type": "auto_positionnement",
+          "question": "Your need to hear runs into «p»'s verbal reserve, who doesn't make declarations. Which third-way translation would you offer as a trial? The first 2 are valid: choose the one that feels like you.",
+          "options": [
+            "The short note: three words at noon, one line at the bottom of the grocery list",
+            "The third-party witness: what «p» says about you to others, passed on to you and kept",
+            "Demand it out loud anyway: it's the only real proof",
+            "Give up the need: it costs too much"
+          ],
+          "feedbackCommun": "the second exercise in the program with 2 right answers, and it lands at the heart of the subject: third-way translations are plural by nature. The short note feeds through its trace, the third-party witness through its disarmed sincerity (no one performs for the gallery). The manual stops here: the trial, at your place, will decide: maybe both, maybe a third one still. (Demanding or giving up, however, translate nothing: one forces, the other abandons.)",
+          "stocke": true
+        },
+        {
+          "id": "LAM.9.S3.E4",
+          "type": "association",
+          "consigne": "Match each clash to a plausible third-way translation.",
+          "gauche": [
+            "Need to hear versus verbal reserve",
+            "End of the day together versus need to stay up alone in the evening",
+            "Hand in the street versus reserve in public",
+            "Evening story versus need for silence when coming home"
+          ],
+          "droite": [
+            "Three words written at noon, which require no declaration",
+            "The first fifteen minutes in bed together, even if one gets up afterward",
+            "An arm squeezed for 3 seconds at the crosswalk, more discreet than a held hand",
+            "The story shifted by an hour: silence on arrival, conversation at the table"
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "four lopsided solutions: each costs little in the reluctant language and feeds a lot in the asking language. Notice what none of them does: force, trade, or split the difference. Creativity replaces the register."
+        },
+        {
+          "id": "LAM.9.S3.E5",
+          "type": "auto_positionnement",
+          "question": "Now the other way around: the request from «p» that costs you the most, the one your language doesn't know how to give?",
+          "options": [
+            "Words I don't know how to say",
+            "A presence or availability I can't manage to provide",
+            "More physical contact than comes naturally to me",
+            "A rhythm or an amount beyond my means",
+            "I don't see a request that really costs me"
+          ],
+          "feedbackCommun": "stored as a working hypothesis, and that takes courage: the negotiator also looks at what they don't know how to give. Session 4 will equip you: the portable part almost always exists. If you don't see a request that costs you, keep an eye open: those requests sometimes disguise themselves as irritations.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "LAM.9.F3",
+        "texte": "Winning is 2 needs fed, never a trade: haggling turns languages into currency and reopens the register. Look for the third-way translation, lopsided and creative: cheap on one side, nourishing on the other."
+      },
+      "action": {
+        "declencheur": "your main clash, the one from your running thread.",
+        "action": "look for 1 third-way translation: cheap in one language, nourishing in the other. Offer it as a hypothesis, on trial, never as a deal.",
+        "variante": "list 3 third-way translations together for the same clash, without picking any tonight: the choice ripens on its own, and the list is already a win.",
+        "varianteBis": "write the pocket version of the request you no longer dare to make: you're preparing tomorrow's session.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the hard zones: what to do when part of a need is truly out of reach, the 3 tools that remain, and the subtlest trap of the whole phase."
+    },
+    {
+      "numero": 4,
+      "titre": "the hard zones",
+      "rappels": [
+        {
+          "id": "LAM.9.S4.R1",
+          "type": "qcm",
+          "question": "Winning, in a language clash:",
+          "options": [
+            "Getting your original request",
+            "2 needs fed, often through a lopsided third-way translation",
+            "An even split",
+            "Having the last word"
+          ],
+          "bonneReponse": 1,
+          "feedback": "winning together is in place. But sometimes, even retranslated, a need still hits a wall: today, equipping the hard zones."
+        },
+        {
+          "id": "LAM.9.S4.R2",
+          "type": "qcm",
+          "question": "\"I do X if you do Y\":",
+          "options": [
+            "Healthy negotiation",
+            "The register cracking open: rephrase as \"each for the other, not one against the other\"",
+            "Proof of being organized",
+            "The only way forward"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the conditional \"if\" stays banned, even in the hard zones: especially in the hard zones. Today's tools won't need it."
+        }
+      ],
+      "fiche": {
+        "titre": "the hard zones",
+        "resume": "A need can stay partly out of reach. Three tools: **the portable part** (a pocket version of the request), **other tributaries** (a need fed by a friend or a sport, not only the couple), and **active acceptance** (naming a difference that stays and how to live with it). Trap of excess: use these tools only for differences that leave a trace. The painless ones get a smile, and pass.",
+        "contenu": "The portable part, in practice: it's offered without resentment (\"the big version isn't in me, the pocket version, yes, and gladly\"). Offered, it feeds. Pulled out of someone, it drains. It's the answer to the request you stored yesterday: what you can't give in full, you can often give in pocket size. The impossible weekly evening can become the Saturday breakfast, protected from the rest of the week.\n\nTributaries, with a clear safeguard: looking for a tributary is never a punishment or a hidden message. It's said simply (\"I have my river-long conversations with Léa, and it does me good\"), it's chosen by yourself, and it doesn't replace the couple: it relieves the couple of the impossible.\n\nAnd active acceptance is not resignation. Resignation suffers in silence and pays interest, acceptance names it out loud and closes the account."
+      },
+      "exercices": [
+        {
+          "id": "LAM.9.S4.E1",
+          "type": "remise_en_ordre",
+          "consigne": "Put the negotiator's full protocol in order, as the level built it.",
+          "items": [
+            "Look for a third-way translation: lopsided, cheap, nourishing, on trial",
+            "Check the grid: a structure that repeats, with no grievance? Then it really is a clash",
+            "If a part stays hard: pocket version, tributary, or named active acceptance",
+            "Trace the request back to the need, and have the trace-back confirmed"
+          ],
+          "ordreCorrect": [1, 3, 0, 2],
+          "feedback": "sort, retranslate, invent, make room: the protocol comes down to 4 moves, and none goes through the register. Notice the order: many hard zones melt as soon as you retranslate."
+        },
+        {
+          "id": "LAM.9.S4.E2",
+          "type": "qcm",
+          "question": "The 3 tools for the hard zones:",
+          "options": [
+            "Insistence, patience, time",
+            "The portable part, other tributaries, active acceptance",
+            "Compromise, drawing lots, taking turns",
+            "Distance, silence, humor"
+          ],
+          "bonneReponse": 1,
+          "feedback": "break it down, irrigate another way, name it: three ways to live with a need that a single language will never cover 100 percent. All three combine very well, and none opens an account."
+        },
+        {
+          "id": "LAM.9.S4.E3",
+          "type": "qcm",
+          "contexte": "While tidying the living room, you notice for the tenth time: «p» sorts books by size, you by author. It bothers neither your evenings nor your own shelves, no one has ever suffered from it. Armed with your new tools, you're thinking of opening a little language negotiation on \"our different relationships to order.\"",
+          "question": "What does this level say?",
+          "options": [
+            "Good idea: everything is negotiable, might as well practice",
+            "Open a formal active acceptance instead",
+            "Apply no tool: this difference leaves no trace. Smile, and move on",
+            "Offer a portable part: half the shelves by size"
+          ],
+          "bonneReponse": 2,
+          "feedback": "this is the level's trap of excess, the most tempting of the phase: new tools want to be used. But negotiating the painless means manufacturing a problem for the pleasure of solving it, and turning the couple into a permanent negotiating table. The trace test has spoken: no disappointment, no avoidance. The tool stays in the drawer, and that's its best use."
+        },
+        {
+          "id": "LAM.9.S4.E4",
+          "type": "vrai_faux",
+          "affirmation": "Feeding a need through a tributary outside the couple (a friend, a sport) means abandoning the couple.",
+          "bonneReponse": false,
+          "feedback": "it's relieving the couple of the impossible, and it's healthy ecology: no couple supplies 100 percent of everyone's needs. You choose the tributary yourself, you say it simply, and it makes coming back together lighter: no one arrives as a creditor."
+        },
+        {
+          "id": "LAM.9.S4.E5",
+          "type": "qcm_multi",
+          "question": "Check the situations that deserve a language negotiation.",
+          "options": [
+            "Your need to hear runs into verbal reserve, and you tuck away a disappointment every week",
+            "«p» folds napkins in triangles, you in rectangles, and everyone finds it funny",
+            "In the evening, you'd like to tell about your day, «p» wants silence, and you're starting to avoid coming home together",
+            "Your ways of shelving books differ, with no discomfort on either side",
+            "The rhythm of touch sets you apart, and the sadness afterward keeps coming back"
+          ],
+          "bonnesReponses": [0, 2, 4],
+          "feedback": "the trace test settles it: recurring disappointment, avoidance, sadness afterward for the first 3, nothing for the napkins and the books. Funny differences are a treasure of dialect, not a case file: you collect them, you don't investigate them."
+        }
+      ],
+      "memo": {
+        "id": "LAM.9.F4",
+        "texte": "For the hard zones: the portable part, other tributaries, active acceptance. And the trap of excess: apply the tools only to differences that cost something: negotiating the painless means creating a problem."
+      },
+      "action": {
+        "declencheur": "a difference you spotted this week.",
+        "action": "run it through the trace test: does it leave a disappointment, an avoidance, a sadness afterward? If so, one of the 3 tools. If not, apply nothing: smile, and move on.",
+        "variante": "name 1 difference that will stay together: active acceptance, out loud, once, and the subject is closed.",
+        "varianteBis": "identify 1 need you carry alone and the tributary that could feed it, without it being an abandonment: just ecology.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the closing: the language agreement in 3 lines, the charter that gains its floor, and the sentence that sums up what this level has changed."
+    },
+    {
+      "numero": 5,
+      "titre": "the language agreement",
+      "rappels": [
+        {
+          "id": "LAM.9.S5.R1",
+          "type": "qcm",
+          "question": "The hard zones are worked with:",
+          "options": [
+            "Insistence and time",
+            "The portable part, tributaries, active acceptance: and only if the difference leaves a trace",
+            "A detailed contract",
+            "Silence"
+          ],
+          "bonneReponse": 1,
+          "feedback": "and the drawer remains the best place for the tools when facing the painless. Last day: bringing it all together in 3 lines that hold."
+        },
+        {
+          "id": "LAM.9.S5.R2",
+          "type": "qcm",
+          "question": "The lever set in session 2:",
+          "options": [
+            "A request is refused or accepted, period",
+            "A request is a translation of the need, among several: when it hits a wall, you retranslate",
+            "Needs are non-negotiable",
+            "You have to guess needs without saying them"
+          ],
+          "bonneReponse": 1,
+          "feedback": "a reminder planted in session 2, deliberately at a distance: it's the lever of the whole level. If that sentence stayed with you, no clash will ever leave you helpless again: there will always be a translation to try."
+        }
+      ],
+      "fiche": {
+        "titre": "the language agreement",
+        "resume": "Last move of the level: writing **the language agreement**, 3 lines per clash. Each person's need named, the third-way translation chosen as a trial, and the part accepted as a difference. Not a contract, a map. It joins your charter, which today gains its languages floor. **A solid couple is not a couple without clashes, it's a couple that knows its own by name**.",
+        "contenu": "The language agreement lives like everything else: on trial, open to revision. A third-way translation that doesn't feed after 2 tries gets replaced without blame: it was a hypothesis, it has given its answer, the next one is waiting.\n\nAnd the announcement of the last level, plainly: your shared language. The charter that brings together storm, dialect, and languages, what it protects, what it celebrates, and how it will live when the program is no longer there to carry it. The dimension closes where it began: at your place.\n\nPromise for level 10: You know how to negotiate your differences, all that's left is to bring it all together. In level 10, you write your shared language: the complete charter of your couple, what it protects, what it celebrates, and how to keep it alive after the program."
+      },
+      "exercices": [
+        {
+          "id": "LAM.9.S5.E1",
+          "type": "association",
+          "consigne": "Your couple's charter, floor by floor: match.",
+          "gauche": [
+            "Level 7",
+            "Level 8",
+            "Level 9",
+            "Level 10"
+          ],
+          "droite": [
+            "The storm agreement: subtitles and gestures for hard days",
+            "The code word and the protected ritual: the dialect floor",
+            "The language agreement: needs named, translation on trial, difference accepted",
+            "The roof: the complete charter, the shared language"
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "three floors laid, a roof announced: the charter built itself without you thinking about it, one level at a time."
+        },
+        {
+          "id": "LAM.9.S5.E2",
+          "type": "qcm",
+          "contexte": "You're writing your first language agreement on the clash of presence versus solo.",
+          "question": "Which version is the right one?",
+          "options": [
+            "\"«p» will give me their Tuesday and Thursday evenings, in exchange I guarantee silence on the other days\"",
+            "\"Need of A: finding each other at the end of the day. Need of B: decompressing alone first. On trial: the shifted story, silence on arrival, conversation at the table. Stays different, and that's ok: our landing speeds\"",
+            "\"Finding: incompatible rhythms. No solution\"",
+            "\"B will make an effort\""
+          ],
+          "bonneReponse": 1,
+          "feedback": "three lines, two needs of equal dignity, a hypothesis on trial, a difference named without drama: the complete agreement. a is a register contract (\"in exchange,\" \"guarantee\"), c is a giving up with no acceptance, d is a trial in one line. Notice the detail that changes everything: the difference got a little name (\"our landing speeds\"): it's already on its way to becoming dialect."
+        },
+        {
+          "id": "LAM.9.S5.E3",
+          "type": "qcm",
+          "question": "A solid couple, according to this level:",
+          "options": [
+            "Has no clashes of languages",
+            "Knows its clashes by name: named, accommodated, sometimes simply accepted",
+            "Has won all its negotiations",
+            "Avoids the touchy subjects"
+          ],
+          "bonneReponse": 1,
+          "feedback": "a clash is the normal life of 2 languages under one roof, it's anonymity that makes it dangerous. Named, it joins the map of your home: you know where it lives, you no longer trip over it in the dark."
+        },
+        {
+          "id": "LAM.9.S5.E4",
+          "type": "vrai_faux",
+          "affirmation": "Naming a difference in black and white makes it more threatening: better to leave it vague.",
+          "bonneReponse": false,
+          "feedback": "it's the opposite: vagueness makes you pay interest (each of you replays the scene hoping for a different ending), the name closes the account. A difference put in writing stops being a diffuse threat: it becomes a trait, with its accommodations right beside it."
+        },
+        {
+          "id": "LAM.9.S5.E5",
+          "type": "auto_positionnement",
+          "rappelStockage": {
+            "exerciceId": "LAM.9.S1.E5",
+            "etiquette": "Your main clash (session 1)",
+            "repli": "Think back to the main clash of languages you identified in session 1."
+          },
+          "question": "After this week of negotiating: where does it stand?",
+          "options": [
+            "Retranslated: the need is named, a third-way translation is on trial",
+            "Broken down: the portable part is found, or the tributary identified",
+            "Named: it will remain a difference, and active acceptance has closed the subject",
+            "Reclassified: it was actually a conflict (a grievance I can date), I'll handle it with the right tools",
+            "Still whole: I need more time, or a real conversation together"
+          ],
+          "feedbacksParOption": [
+            "the level's royal road: request retranslated, hypothesis on trial: give it its 2 tries, and note what it feeds. Store your agreement: it joins the charter.",
+            "the pragmatic negotiator: the pocket version and the tributaries count as much as the big translations. Store the agreement: the charter grows richer.",
+            "active acceptance is the most grown-up move of the level: the difference has a name, the subject is closed, the interest stops running. Store it in full: it's a charter floor in its own right.",
+            "excellent sorting: a misfiled conflict finally gets handled in the right place (the Conflict management dimension will be waiting for you). Store the reclassification: it's part of the map.",
+            "old clashes have roots: a week doesn't dig them all up, and honesty beats a façade agreement. Keep the running thread open: level 10 will bring together even the projects in progress."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "LAM.9.F5",
+        "texte": "The language agreement in 3 lines: the needs named, the translation on trial, the difference accepted. A solid couple knows its clashes by name: the charter gains its languages floor."
+      },
+      "action": {
+        "declencheur": "now, to close this session.",
+        "action": "make your prediction (stored data): \"I predict that by the start of level 10, I'll have retranslated at least 1 request (mine or «p»'s) into a need, out loud or just for myself.\" a) Yes, and it will have changed the answer, b) Yes, but afterward, looking back, c) The occasion won't have come up. Then write the language agreement for your main clash: 3 lines, no more.",
+        "variante": "the light reread: the agreement joins the charter, on a calm evening, with no over-commenting.",
+        "varianteBis": "write your half of the agreement: your need named, the translation you offer, the part you accept.",
+        "varianteBisLabel": "Solo variation",
+        "saisie": {
+          "id": "LAM.9.S5.PRED",
+          "etiquette": "Your prediction for level 10",
+          "placeholder": "I predict that by level 10, I'll have retranslated at least 1 request into a need, out loud or just for myself (yes and it changed the answer / yes but afterward / no occasion)"
+        }
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "LAM.9.Q1",
+        "type": "qcm",
+        "question": "A clash of languages is recognized by:",
+        "options": [
+          "Its volume",
+          "Its structure: it repeats with no event and no dated grievance",
+          "Its seriousness",
+          "Its age"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.9.Q2",
+        "type": "vrai_faux",
+        "affirmation": "Looking for someone to blame helps resolve a clash of languages.",
+        "bonneReponse": false
+      },
+      {
+        "id": "LAM.9.Q3",
+        "type": "qcm",
+        "question": "A request is:",
+        "options": [
+          "The need itself",
+          "A translation of the need, among several possible ones",
+          "A whim",
+          "Non-negotiable by nature"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.9.Q4",
+        "type": "qcm",
+        "contexte": "«p»'s request seems impossible to meet.",
+        "question": "The negotiator's first move:",
+        "options": [
+          "Refuse clearly, so as not to give false hope",
+          "Accept through gritted teeth",
+          "Rephrase until you hear \"that's it\" to reach the need: the translation may be impossible, the need rarely is",
+          "Change the subject"
+        ],
+        "bonneReponse": 2
+      },
+      {
+        "id": "LAM.9.Q5",
+        "type": "qcm",
+        "question": "Haggling (\"I do X if you do Y\") is banned because:",
+        "options": [
+          "It's too complicated",
+          "It turns languages into currency and reopens the register: every gesture becomes a debt",
+          "It takes too long",
+          "It's outdated"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.9.Q6",
+        "type": "vrai_faux",
+        "affirmation": "The even split is generally the best outcome of a clash of languages.",
+        "bonneReponse": false
+      },
+      {
+        "id": "LAM.9.Q7",
+        "type": "qcm",
+        "question": "The 3 tools for the hard zones:",
+        "options": [
+          "Patience, humor, time",
+          "The portable part, other tributaries, active acceptance",
+          "Voting, taking turns, chance",
+          "Avoidance, silence, distance"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.9.Q8",
+        "type": "qcm",
+        "question": "Which of these differences deserves a language negotiation (it leaves a trace)?",
+        "options": [
+          "Verbal reserve against the need to hear, with a disappointment that returns every week",
+          "Folding napkins in triangles or rectangles, which amuses everyone",
+          "Sorting books by size or by author, with no discomfort on either side",
+          "Waking up at different times on weekends, without it weighing on you"
+        ],
+        "bonneReponse": 0
+      },
+      {
+        "id": "LAM.9.Q9",
+        "type": "qcm",
+        "question": "A couple's best rituals:",
+        "options": [
+          "Are decreed in a meeting",
+          "Are sown (silent trial or light announcement), 2 tries at most, and use decides",
+          "Are imposed on the calendar",
+          "Are copied from other couples"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.9.Q10",
+        "type": "vrai_faux",
+        "affirmation": "One grand make-up gesture is worth more than small regular attentions.",
+        "bonneReponse": false
+      }
+    ],
+    "messageValidation": "Level 9 passed, and it was the most demanding of the Co-create phase. You now know how to sort a clash from a conflict, trace a request back to the need and have it confirmed, win together without ever reopening the register (the third-way translation rather than trading or an even split), equip the hard zones while leaving the painless alone, and write a language agreement in 3 lines. The charter has its languages floor, your main clash has a name, and the sentence of the level is yours: a solid couple knows its clashes by name. You know how to negotiate your differences, all that's left is to bring it all together. In level 10, you write your shared language: the complete charter of your couple, what it protects, what it celebrates, and how to keep it alive after the program.",
+    "messageEchec": "Not yet, and this level touches on the most delicate thing: our differences. Go back over session 2 (the request and the need) and session 3 (winning together without haggling), which carry most of the quiz, then try again with a rested mind: both are waiting for you, unchanged."
+  },
+  "sources": [
+    "Fisher, R. et Ury, W. (Getting to Yes, négociation raisonnée) : la distinction entre positions et intérêts, fondement de la remontée de la demande au besoin, et la recherche de solutions à bénéfice mutuel plutôt que le compromis positionnel. Fondement des sessions 2 et 3.",
+    "Gottman, J. (problèmes solubles et problèmes perpétuels) : la distinction qualitative entre les désaccords ponctuels et les différences durables liées aux personnalités, et le passage du blocage au dialogue autour de ces différences. Fondement de la session 1 (l'opposition structurelle) et de la session 4 (l'acceptation active, le rêve dans le conflit).",
+    "Jacobson, N. S. et Christensen, A. (thérapie de couple intégrative comportementale) : l'acceptation de la différence comme levier de changement, complémentaire de la résolution de problème. Appui de la session 4 (l'acceptation active distincte de la résignation).",
+    "Chapman, G. (The 5 Love Languages) : le cadre des langues. La grille opposition contre conflit, la traduction tierce, le test de la trace et l'accord de langues sont des articulations propres au programme, cohérentes avec ce cadre et avec la recherche sur la négociation et l'acceptation."
+  ],
+  "special": null
+}

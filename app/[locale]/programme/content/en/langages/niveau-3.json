@@ -1,0 +1,745 @@
+{
+  "id": "LAM.3",
+  "dimension": "langages_amour",
+  "niveau": 3,
+  "titre": "your partner's language",
+  "phase": "comprendre",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "observe rather than assume",
+      "rappels": [
+        {
+          "id": "LAM.3.S1.R1",
+          "type": "qcm",
+          "question": "In level 2, you learned that the most reliable clue to finding a language is:",
+          "options": [
+            "What the person says about themselves",
+            "Their dated behaviors (reactions, requests, impulses)",
+            "What people around them think",
+            "A well-built test"
+          ],
+          "bonneReponse": 1,
+          "feedback": "This rule isn't just for you. Today, you apply it somewhere else: to «p»'s dated behaviors."
+        },
+        {
+          "id": "LAM.3.S1.R2",
+          "type": "qcm",
+          "question": "Still from level 2: a request that comes back for years, despite the slip-ups, is most often:",
+          "options": [
+            "A whim",
+            "A language that keeps insisting",
+            "An empty habit",
+            "A disguised reproach"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Keep this decoder handy. In session 4, you'll see that it also works for «p»'s little everyday phrases. Nothing new to learn."
+        },
+        {
+          "id": "LAM.3.S1.R3",
+          "type": "qcm",
+          "question": "On the joy side, the best clue to a language is:",
+          "options": [
+            "The size of the gesture received",
+            "The price of the gesture received",
+            "The gap between the size of the gesture and the size of its effect",
+            "How often big occasions come up"
+          ],
+          "bonneReponse": 2,
+          "feedback": "You measured that gap in yourself. In session 3, you learn to see it in «p», from the outside, without asking a single question."
+        },
+        {
+          "id": "LAM.3.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Checking your prediction",
+          "rappelStockage": {
+            "exerciceId": "LAM.2.S5.PRED",
+            "etiquette": "Your hypothesis and prediction from level 2",
+            "repli": "Think back to the hypothesis and the bet you made at the end of level 2 about «p»'s language."
+          },
+          "question": "So, this week between the two levels: how did it go?",
+          "options": [
+            "I caught «p» in at least 1 gesture in the language of my hypothesis",
+            "I saw gestures, but on a different channel than my hypothesis",
+            "I didn't notice anything clear"
+          ],
+          "feedbacksParOption": [
+            "Well done: you started observing before the level even began. Keep that scene, it will be useful for the session 5 portrait.",
+            "That's a surprise, and maybe a better one: your hypothesis is already shifting in contact with reality. Note the channel you actually saw. Observation just beat assumption, and that's all this level wants to teach you.",
+            "Nothing clear, and that's a real starting point: you were missing landmarks, not good will. Some languages are spoken quietly. This level gives you what you need to spot them."
+          ],
+          "stocke": true
+        }
+      ],
+      "fiche": {
+        "titre": "the naturalist's eye",
+        "resume": "You think you know «p»'s language. Maybe, but check: most of the time, you haven't **observed** it, you've **guessed** it through your own lens. The rule of this level: **observe rather than assume**. You take the stance of a **naturalist**: you watch «p» live, with no test or questionnaire. Three stations await: what «p» gives, what lights «p» up, what «p» asks for without showing it.",
+        "contenu": "Promise kept: You know how to read yourself, now it's time to turn the magnifying glass around. In level 3, you learn to spot «p»'s language through pure observation: no test, no interrogation, just the clues «p» already scatters in front of you every day.\n\nThe mirror from level 1 works when you read the other person too: you lend them your own lens, you **project**. And it gets worse: researchers have observed that **the confidence we have in our reading of someone grows faster than its accuracy**. In other words, feeling sure of yourself proves nothing. Hence the rule of the level: observe rather than assume.\n\nWhy no test? Because «p» didn't ask for one, because statements cheat (you've known that since level 2), and because looking at someone with this kind of attention is already **a gift**.\n\nThe naturalist's basic tool: separate **observation** from **interpretation**. \"«p» showed the photo of the redone patio to their sister on the phone\" is a dated fact. \"«p» loves it when people notice their work\" is a conclusion. This week, you fill a mental notebook with facts. The conclusions can wait for session 5, when they'll have something solid to stand on.\n\nOne rule that isn't up for negotiation: you observe to **love better**, never to monitor or to grade. The day you catch yourself counting points, close the notebook. And if «p» asks what you're doing in the app this week, the simple truth is enough: \"I'm learning to know you better by watching you live.\" Saying it doesn't spoil anything, quite the opposite.\n\nA promise closes here: in level 1, you were told that one day you'd be able to spot «p»'s language **without giving an exam**. We're there. The exam is replaced by attention, and everyone wins.\n\nThe route: **what «p» gives** (session 2), **what lights «p» up** (session 3), **what «p» asks for without seeming to** (session 4). Final portrait in session 5."
+      },
+      "exercices": [
+        {
+          "id": "LAM.3.S1.E1",
+          "type": "qcm",
+          "question": "You're sure you've known «p»'s language for a long time. What is that certainty worth at the start of the level?",
+          "options": [
+            "It's enough proof, no need to observe",
+            "It's a hypothesis to check: old certainties often come from projection, not observation",
+            "It makes the level pointless",
+            "It's worth more than a week of facts"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Feeling sure and seeing accurately are two different things, and confidence grows faster than accuracy. Good news: a week of facts is often enough to turn an impression into real knowledge."
+        },
+        {
+          "id": "LAM.3.S1.E2",
+          "type": "tri",
+          "consigne": "Sort each sentence: observation (a dated fact) or interpretation (a conclusion).",
+          "categories": ["Observation (a dated fact)", "Interpretation (a conclusion)"],
+          "items": [
+            { "texte": "\"«p» showed the photo of the redone patio to their sister on the phone\"", "categorie": 0 },
+            { "texte": "\"«p» loves compliments\"", "categorie": 1 },
+            { "texte": "\"«p» brought up the help they got with the patio 2 times this week\"", "categorie": 0 },
+            { "texte": "\"«p» couldn't care less about gifts\"", "categorie": 1 },
+            { "texte": "\"«p» kept the concert ticket in their wallet\"", "categorie": 0 },
+            { "texte": "\"«p» doesn't need hugs\"", "categorie": 1 }
+          ],
+          "feedback": "The naturalist fills the left column and distrusts the right one: a dated fact can't be argued with, a conclusion can always be argued with. Notice too that the 3 interpretations close a door, while the 3 observations open one."
+        },
+        {
+          "id": "LAM.3.S1.E3",
+          "type": "qcm",
+          "contexte": "At lunch, a coworker tells you, pleased with himself: \"I sent my girlfriend the love languages test. She answered in 2 minutes between 2 meetings: result, gifts. Well, at least I know what to do.\"",
+          "question": "What do you make of it, with this level's stance?",
+          "options": [
+            "He knows, the test has spoken",
+            "A test rushed through in 2 minutes by someone who didn't ask for it mostly gives noise: a week of observation would tell him much more",
+            "He just needs to retake the test when she's calm",
+            "Languages can't be detected from the outside"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Nothing against tests, but everything against imposed exams: she didn't ask for it, a rushed answer isn't worth much, and the useful information is already there, in everyday life. The naturalist's advantage: the results don't depend on anyone's mood."
+        },
+        {
+          "id": "LAM.3.S1.E4",
+          "type": "association",
+          "consigne": "Match each observation station of the week with what it reveals.",
+          "gauche": [
+            "What «p» gives spontaneously",
+            "What «p» retells, shows, or keeps",
+            "The little phrases «p» repeats",
+            "\"Solutions, or just a listening ear?\""
+          ],
+          "droite": [
+            "«p»'s self-portrait: the mirror from level 1, turned around",
+            "«p»'s warm channels: the joy that keeps coming back",
+            "The language that insists, gently",
+            "The only question of the level: care that informs, never an exam"
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "Your plan has 4 lines, and none of them asks you to give a test. The naturalist's week begins: sessions 2, 3 and 4 to fill the notebook, session 5 for the portrait."
+        },
+        {
+          "id": "LAM.3.S1.E5",
+          "type": "auto_positionnement",
+          "rappelStockage": {
+            "exerciceId": "LAM.2.S5.PRED",
+            "etiquette": "Your hypothesis from level 2",
+            "repli": "Think back to the hypothesis you made at the end of level 2 about «p»'s language."
+          },
+          "question": "Honestly: what is your hypothesis based on, this morning?",
+          "options": [
+            "Specific scenes I could put a date on",
+            "A general impression, hard to pin down",
+            "I think I lent «p» my own language",
+            "I don't have a clear hypothesis"
+          ],
+          "feedbackCommun": "Saved, and every answer is equally valid: this level doesn't judge your starting point, it changes the quality of your evidence. Session 5 will ask you the same question, with a week of facts added. What will matter is comparing the two answers.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "LAM.3.F1",
+        "texte": "You've probably never observed «p»'s language: you've guessed it through your own lens. This week, naturalist stance: dated facts, no test, and the conclusions can wait until you have evidence."
+      },
+      "action": {
+        "declencheur": "tonight, the first time «p» and you are in the same room (or at your next exchange, if you're long-distance).",
+        "action": "watch for 3 minutes like a naturalist and note 1 dated fact, just one: what «p» does or says, exactly, with no conclusion. That's your first line in the notebook.",
+        "variante": "if «p» notices your attention and asks about it, simply tell the truth: \"I'm learning to know you better by watching you live.\" You have nothing to hide.",
+        "varianteBis": "if «p» isn't around tonight, reread your latest messages and find 1 dated fact (an exact phrase, a gesture they told you about): the notebook accepts archives too.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "Tomorrow, the first observation station: «p»'s generosity. Their gestures toward other people will teach you things everyday life had never shown you."
+    },
+    {
+      "numero": 2,
+      "titre": "what «p» gives",
+      "rappels": [
+        {
+          "id": "LAM.3.S2.R1",
+          "type": "qcm",
+          "question": "The first reading mistake when it comes to «p»'s language is:",
+          "options": [
+            "Having a poor memory",
+            "Projecting: lending them your own lens instead of observing",
+            "Observing too much",
+            "Asking too many care questions"
+          ],
+          "bonneReponse": 1,
+          "feedback": "The mirror works in the other direction too. The antidote starts today: facts, on a terrain you've probably never looked at."
+        },
+        {
+          "id": "LAM.3.S2.R2",
+          "type": "vrai_faux",
+          "affirmation": "Observing «p» with attention, without a test or an interrogation, is already a gift in itself.",
+          "bonneReponse": true,
+          "feedback": "Attention like that can be felt, even without a word. Your investigation and your bond move forward together: that's the strength of the method."
+        }
+      ],
+      "fiche": {
+        "titre": "the mirror turned around",
+        "resume": "First observation station, first tool: **the mirror turned around**. Everyone gives in their own language first, you've known that since level 1. So **«p»'s spontaneous generosity is a self-portrait of «p»**. The best terrain, often forgotten: **«p»'s gestures toward the people close to them**, where nobody asked for anything. Three filters: spontaneous impulse counts, answering a request counts little, **obligation** doesn't count.",
+        "contenu": "Every spontaneous impulse from «p» becomes a signature. And here's today's surprising idea: **«p»'s gestures toward other people sometimes say more than the ones meant for you**. Their family, their friends: outside your couple, there's no request going on, no established habit, no old scores.\n\nWhy does the couple blur the reading? Because with you, «p»'s gestures also answer your requests, your habits, sometimes old discussions. The signal is mixed. With the people close to them, it's pure: nobody asked, nothing required it, and yet «p» gave. That's what a signature is.\n\nThree filters to sort things cleanly. **Spontaneous impulse** counts. **Answering a request** counts little. **Social obligation** (birthdays, politeness returned, calendar gifts) doesn't count.\n\nTwo precautions. First, **1 gesture equals 1 clue, never a verdict**: you're looking for what comes back across several scenes, not a single proof. Second, some gestures carry 2 channels at once (hours of quiet work that end up as a handmade gift): note both leads instead of forcing a choice. The naturalist prefers 2 true leads to 1 neatly filed box.\n\nOne last, gentler effect: while watching «p» give, you'll probably find some \"I love yous\" you've been receiving for a long time without reading them. Level 1 warned you: regular channels become invisible. Your own inventory may surprise you."
+      },
+      "exercices": [
+        {
+          "id": "LAM.3.S2.E1",
+          "type": "vrai_faux",
+          "affirmation": "«p»'s spontaneous generosity is first and foremost a self-portrait of «p».",
+          "bonneReponse": true,
+          "feedback": "The mirror from level 1, turned around: everyone gives by default in their own language, «p» too. From today on, every spontaneous impulse from «p» reads as a signature."
+        },
+        {
+          "id": "LAM.3.S2.E2",
+          "type": "association",
+          "consigne": "Match each of «p»'s gestures toward the people close to them with the channel it signs.",
+          "gauche": [
+            "«p» spent a Saturday morning putting their sister's shelf back together",
+            "«p» always brings back a little souvenir from trips for their best friend",
+            "«p» hugs their old buddy for a long time every time they meet again",
+            "«p» blocks out a one-on-one lunch with their father every month",
+            "«p» sends a long congratulations message whenever someone close to them succeeds"
+          ],
+          "droite": ["Acts of service", "Gifts", "Touch", "Quality time", "Words"],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3], [4, 4]],
+          "feedback": "5 scenes, 5 possible signatures. None was meant for you, and that's exactly what makes them valuable: with the people close to them, «p»'s impulse flows without the weight of your habits. This is your purest terrain."
+        },
+        {
+          "id": "LAM.3.S2.E3",
+          "type": "qcm",
+          "contexte": "For their mother's birthday, «p» gave a bouquet, like every year. Last month, with no occasion at all, «p» spent 3 evenings digitizing the old family slides, then sent the drive to their mother with a note.",
+          "question": "Which of the 2 gestures is the most reliable clue?",
+          "options": [
+            "The bouquet: it's a gift, so the language is gifts",
+            "The slides: an impulse with no occasion, hours given quietly. The bouquet, on the other hand, comes from calendar obligation",
+            "Neither: family gestures don't count",
+            "The 2 are exactly equal"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Be wary of the false obvious. The slides gesture looks like a gift, but look at what it contains: hours of quiet service and a trace of thought. Note the 2 possible channels. The naturalist prefers 2 true leads to 1 neatly filed box."
+        },
+        {
+          "id": "LAM.3.S2.E4",
+          "type": "qcm_multi",
+          "question": "Check what counts as a spontaneous impulse (a clean clue).",
+          "options": [
+            "The card for the coworker who's leaving, signed because the whole office was signing",
+            "«p» sewed the button back on your jacket without you asking",
+            "«p» brought you a glass of water after your second request",
+            "«p» set aside a newspaper article for their cycling-obsessed friend",
+            "«p» helped their cousin move because saying no would have looked bad"
+          ],
+          "bonnesReponses": [1, 3],
+          "feedback": "A single question is enough to filter: \"did someone ask, or did something require it?\" If the answer is yes, the clue is weak. The free impulse (b, d) counts the most, precisely because it owed nothing to anyone."
+        },
+        {
+          "id": "LAM.3.S2.E5",
+          "type": "qcm",
+          "question": "Why are «p»'s gestures toward the people close to them such a valuable observation terrain?",
+          "options": [
+            "Because there are more of them",
+            "Because they escape your couple dynamic: no requests going on, no habits, the impulse in its raw state",
+            "Because they count more than the couple's gestures",
+            "Because they're easier to provoke"
+          ],
+          "bonneReponse": 1,
+          "feedback": "In the couple, the signal is mixed: answers to your requests, habits, old discussions. With the people close to them, it's pure. And there's a bonus: watching «p» give, you'll probably rediscover gestures meant for you for a long time, ones you'd stopped reading."
+        }
+      ],
+      "memo": {
+        "id": "LAM.3.F2",
+        "texte": "«p»'s spontaneous generosity is a self-portrait of «p», and their gestures toward the people close to them are your purest terrain: outside the couple, the impulse is raw. A gesture of obligation doesn't count; 1 gesture equals 1 clue, never a verdict."
+      },
+      "action": {
+        "declencheur": "the next time «p» does something for someone (you or someone close to them) without anything requiring it.",
+        "action": "note the channel in 1 word, put it away, and don't draw anything else from it today: 1 gesture, 1 clue, no verdict.",
+        "variante": "ask «p» to tell you about the last favor they did for a friend, or the last thing they gave, just out of curiosity. Listen for the channel in the story: it's interest, not an exam.",
+        "varianteBis": "search your memory for «p»'s last 3 impulses toward the people close to them. If they share a channel, your first signature is already in the notebook.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "Tomorrow, the second station: «p»'s joy, and why it reads better 3 days after the gesture than in the minute that follows."
+    },
+    {
+      "numero": 3,
+      "titre": "what lights «p» up",
+      "rappels": [
+        {
+          "id": "LAM.3.S3.R1",
+          "type": "qcm",
+          "question": "The purest observation terrain for reading «p»'s language is:",
+          "options": [
+            "The couple's big occasions",
+            "«p»'s gestures toward the people close to them, outside the couple dynamic",
+            "«p»'s answers to tests",
+            "Moments of arguing"
+          ],
+          "bonneReponse": 1,
+          "feedback": "There, the impulse owes nothing to anyone. Today, we switch directions: after what «p» gives, what «p» receives with joy."
+        },
+        {
+          "id": "LAM.3.S3.R2",
+          "type": "vrai_faux",
+          "affirmation": "A calendar gift or a politeness returned is worth as much, as a clue, as an impulse with no occasion.",
+          "bonneReponse": false,
+          "feedback": "Obligation signs nothing, impulse signs everything. This filter will work in the other direction today: on the joy side too, politeness muddies things."
+        }
+      ],
+      "fiche": {
+        "titre": "the window of the days after",
+        "resume": "You can't feel «p»'s joy for them. But real joy **spills over** and leaves 4 traces: the spontaneous return, the story told again, what's kept and shown, and what becomes a ritual. In the moment, everyone smiles and says thank you: **politeness shows up in the moment, real joy comes back afterward**.",
+        "contenu": "Hence today's surprising idea: **the best observation window isn't the moment of the gesture**. In the moment, politeness blurs everything. Real joy, on the other hand, comes back on its own a few days later. And your level 2 tool turns around: **the enthusiasm gap** (a reaction far bigger than the gesture) points to a warm channel in «p» too.\n\nWhere to look, concretely: the stories «p» tells again (\"remember the time...\"), what «p» keeps and shows, what sets «p» in motion (telling people, taking a photo, calling someone to say so). A gesture that triggers one of these 4 signals touched a living channel. A gesture that triggers none, even if thanked very nicely, probably slipped by. Both pieces of information count.\n\nOne limit to set here: when «p» shares good news with you, how to respond is an entire chapter of the Trust and support dimension. Here, we observe, we don't study the response yet. Everything in its place.\n\nAnd the safeguard of this station: **no scoreboard**. The day observation turns into a grade (\"3 signals for my gift, 0 for their evening out\"), it's no longer attention. You're filing clues about «p»'s language, you're not grading «p» or anyone."
+      },
+      "exercices": [
+        {
+          "id": "LAM.3.S3.E1",
+          "type": "qcm",
+          "question": "The best window for reading «p»'s joy is:",
+          "options": [
+            "The second the gesture arrives",
+            "The days after: what comes back spontaneously in «p»'s words and actions",
+            "Big occasions only",
+            "There's no window, joy can't be seen"
+          ],
+          "bonneReponse": 1,
+          "feedback": "In the moment, almost everyone says thank you: that's politeness, not information. Real joy gets retold, shown, settled in. The naturalist watches with a delay, and that's what makes their observations reliable."
+        },
+        {
+          "id": "LAM.3.S3.E2",
+          "type": "remise_en_ordre",
+          "consigne": "Put the steps of delayed observation in order.",
+          "items": [
+            "You file the gesture's channel as a warm lead",
+            "A gesture reaches «p» (from you or from someone else)",
+            "You note the immediate reaction without concluding: it could be politeness",
+            "You watch the following days: spontaneous return, retelling, display, integration?"
+          ],
+          "ordreCorrect": [1, 2, 3, 0],
+          "feedback": "4 steps, zero questions asked: the whole investigation rests on your patience. And if nothing ever comes back, that's information too: the gesture slipped by, the channel was probably cold."
+        },
+        {
+          "id": "LAM.3.S3.E3",
+          "type": "qcm",
+          "contexte": "At dinner with friends, «p» brings up for the third time in a month the same story: the week their old roommate filled their freezer with homemade meals after their knee surgery.",
+          "question": "What do you hear, as a naturalist?",
+          "options": [
+            "«p» is rambling",
+            "A story told 3 times is a language speaking loudly: something concrete given in a vulnerable moment, that's a warm channel for «p»",
+            "«p» misses having a roommate",
+            "Nothing: an anecdote is just an anecdote"
+          ],
+          "bonneReponse": 1,
+          "feedback": "We rarely repeat a story by chance: we talk again about what did us good. File the scene for the portrait. It's worth more than a test answer, precisely because nobody asked for it."
+        },
+        {
+          "id": "LAM.3.S3.E4",
+          "type": "tri",
+          "consigne": "Sort each of «p»'s reactions: a sign of real joy or simple politeness.",
+          "categories": ["Sign of real joy", "Simple politeness"],
+          "items": [
+            { "texte": "\"Thanks, that's kind of you,\" then nothing more, ever", "categorie": 1 },
+            { "texte": "«p» brings it up again 4 days later, for no reason", "categorie": 0 },
+            { "texte": "«p» shows it to someone", "categorie": 0 },
+            { "texte": "A smile, and on to something else", "categorie": 1 },
+            { "texte": "The gesture becomes part of «p»'s daily life (the mug brought back from a trip, used every morning)", "categorie": 0 },
+            { "texte": "Emphatic thanks in front of witnesses, then total silence", "categorie": 1 }
+          ],
+          "feedback": "Nothing wrong with the politeness column: it speaks of «p»'s good manners, not their language. The left column draws the portrait: return, retelling, ritual. Three words to keep."
+        },
+        {
+          "id": "LAM.3.S3.E5",
+          "type": "auto_positionnement",
+          "question": "Two observation stations are behind you (what «p» gives, what lights «p» up). For now, which lead is the warmest for «p»'s language?",
+          "options": [
+            "Words of affirmation",
+            "Quality time",
+            "Acts of service",
+            "Receiving gifts",
+            "Physical touch",
+            "Too early to say"
+          ],
+          "feedbackCommun": "Saved. A lead, not a verdict: the requests station is still ahead tomorrow, and session 5 will cross everything. If you answered f, that's a naturalist's answer, not a delay. Some languages are spoken quietly, and what comes next is made for them.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "LAM.3.F3",
+        "texte": "Real joy doesn't read in the moment, it comes back afterward: what «p» retells, shows, keeps, or turns into a ritual points to a warm channel. Politeness shows up, joy spills over."
+      },
+      "action": {
+        "declencheur": "tonight, thinking back over the last 2 weeks.",
+        "action": "look for 1 thing «p» retold, showed, or kept spontaneously, trace it back to the original gesture, and note its channel. A single scene is enough.",
+        "variante": "tell «p» a memory you often bring up yourself, and see whether «p» follows with one of their own. One story calls for another, and you observe without asking anything.",
+        "varianteBis": "look at what «p» keeps on display (wallpaper, an object on the desk, a photo on the wall) and trace it back to the gesture or moment it came from: what we display tells what matters.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "Tomorrow, the last station: «p»'s requests that don't look like requests, and the only question this level allows you to ask."
+    },
+    {
+      "numero": 4,
+      "titre": "what «p» asks for (without seeming to)",
+      "rappels": [
+        {
+          "id": "LAM.3.S4.R1",
+          "type": "qcm",
+          "question": "To read «p»'s joy, the naturalist favors:",
+          "options": [
+            "The immediate reaction, the most sincere",
+            "The days after: spontaneous return, retelling, display, integration",
+            "Public thank-yous",
+            "Statements of principle"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Politeness shows up, joy comes back. Today, last station: the quiet requests, the ones that don't look like requests."
+        },
+        {
+          "id": "LAM.3.S4.R2",
+          "type": "vrai_faux",
+          "affirmation": "A reaction from «p» that goes beyond the gesture received can point to a warm channel.",
+          "bonneReponse": true,
+          "feedback": "That's the enthusiasm gap, observable version. You measured that gap in yourself in level 2. Now you know how to see it from the outside."
+        }
+      ],
+      "fiche": {
+        "titre": "the requests that don't look like requests",
+        "resume": "A request that insists is a language that insists: you apply the level 2 decoder to «p». What's new: **the most revealing requests don't look like requests**. \"Will you stay a bit?\", \"Look what I did\", \"Come here\". **What comes back draws the language**. One question is allowed: \"**Solutions, or just a listening ear?**\". Care, not an exam.",
+        "contenu": "For most people, the most revealing requests come through little everyday phrases. \"Will you stay a bit?\" (presence). \"Look what I did\" (words). \"Come here\" (contact). The usual joke, \"Did you bring me something back?\" (a sign you thought of them). Little phrases, big signal: what comes back draws the language.\n\nOne single question is allowed to break the silence rule: when «p» tells you about a worry, \"**Solutions, or just a listening ear?**\". It's not an exam, it's care. It helps «p» right away, and if you ask it over the weeks, the answer that comes back most often becomes one of your best clues.\n\nThe difference between care and exam, once and for all: this level forbids the test (\"what's your love language?\"), never attention (\"what would feel good right now?\"). A care question opens the present moment. An exam summons «p» into your investigation. If you've explored the Communication and listening dimension, you recognize the listening question: it comes from there, and it works just as well here.\n\nAbout «p»'s jabs, since you'll be thinking about them: same decoder as level 2, but in reverse. You note one line and put it away. No collecting: a jab tells you far less than a request that keeps coming back, and the naturalist prefers sunny terrain.\n\nFinally, a classic blind spot: the requests «p» addresses **to other people**, in front of you, count too. The \"stay a little longer\" tossed to a friend who's getting up, the \"tell me, I want all the details\" on the phone with their sister: the language speaks to everyone, not just to you."
+      },
+      "exercices": [
+        {
+          "id": "LAM.3.S4.E1",
+          "type": "vrai_faux",
+          "affirmation": "«p»'s most revealing requests rarely look like requests.",
+          "bonneReponse": true,
+          "feedback": "They hide in little everyday phrases, often in a light tone. What comes back draws the language: count the repetitions, not the volume."
+        },
+        {
+          "id": "LAM.3.S4.E2",
+          "type": "association",
+          "consigne": "Match each little phrase from «p» with the channel it hints at.",
+          "gauche": [
+            "\"Will you stay another 5 minutes?\" (as you get up from the couch)",
+            "\"So, what do you think?\" (showing you the repainted furniture)",
+            "\"Come here.\" (arms open, at the end of the day)",
+            "\"Did you bring me something back?\" (joking, every time you return)",
+            "\"Could you handle the boiler appointment? That would save me.\""
+          ],
+          "droite": ["Quality time", "Words", "Touch", "Gifts", "Acts of service"],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3], [4, 4]],
+          "feedback": "None of them demands, all of them inform. The joke that keeps coming back (number 4) is a great classic: humor often hides a real need. Note the phrases «p» repeats, that's where it plays out."
+        },
+        {
+          "id": "LAM.3.S4.E3",
+          "type": "qcm",
+          "contexte": "«p» comes home, drops their bag, and tells you: the health insurer rejected the reimbursement file again over a missing document, third round trip. You're torn between grabbing the file to sort it out yourself and simply listening.",
+          "question": "The most fitting move?",
+          "options": [
+            "Take the file and call in «p»'s place",
+            "Listen in silence, no matter what",
+            "Ask the question: \"Solutions, or just a listening ear?\" and follow the answer",
+            "Change the subject to lighten the mood"
+          ],
+          "bonneReponse": 2,
+          "feedback": "This question does 2 things at once: it helps «p» right away (the right support at the right time) and it informs you for a long time. Over the weeks, the answer that comes back most draws a tendency: some people want something concrete first, others want a presence first. Note today's answer in the notebook."
+        },
+        {
+          "id": "LAM.3.S4.E4",
+          "type": "qcm",
+          "question": "Which of these questions breaks the level's rule (no exam)?",
+          "options": [
+            "\"Solutions, or just a listening ear?\"",
+            "\"What would feel good right now?\"",
+            "\"Answer honestly: what's your love language?\"",
+            "\"Can I do something?\""
+          ],
+          "bonneReponse": 2,
+          "feedback": "The difference is clear: a care question opens the present moment, an exam summons «p» into your investigation. The other 3 aren't just allowed, they're valuable: they do good first, they inform afterward."
+        },
+        {
+          "id": "LAM.3.S4.E5",
+          "type": "qcm_multi",
+          "question": "Among these phrases from «p», which are disguised requests for recognition in words (words of affirmation)?",
+          "options": [
+            "\"Look, I finished the entryway closet.\"",
+            "\"Want to go for a walk?\"",
+            "\"Of course, nobody at the office said anything about the file I saved.\"",
+            "\"My risotto's pretty good, right?\"",
+            "\"Can you mail the envelope on your way?\""
+          ],
+          "bonnesReponses": [0, 2, 3],
+          "feedback": "Option c works in reverse: it's the level 2 decoder (the jab that aims at a channel), turned toward «p». Nothing new to learn. Options a and d hold out an opening: 2 great chances to respond in «p»'s language, starting in level 4. This week, we just note."
+        }
+      ],
+      "memo": {
+        "id": "LAM.3.F4",
+        "texte": "«p»'s most revealing requests don't look like requests: \"will you stay a bit?\", \"look what I did\". And \"solutions, or just a listening ear?\" remains a care question that informs, never an exam."
+      },
+      "action": {
+        "declencheur": "the next time «p» tells you about something that's bugging them.",
+        "action": "ask the question \"Solutions, or just a listening ear?\" and follow the answer. It counts double: it helps «p» now, and it feeds the portrait for a long time.",
+        "variante": "this is already an action for two. If the moment allows it, you can add afterward: \"Was that the right call?\" A gentle check, not a review.",
+        "varianteBis": "if the chance doesn't come up today, list from memory 3 little phrases «p» often repeats, and the channel behind each one: your notebook moves forward just as well.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "Tomorrow, the portrait: your hypothesis meets a week of facts, your profile moves to version 2, and you discover what happens when your 2 languages meet."
+    },
+    {
+      "numero": 5,
+      "titre": "the portrait, and the meeting",
+      "rappels": [
+        {
+          "id": "LAM.3.S5.R1",
+          "type": "qcm",
+          "question": "\"Look what I did,\" said by «p» while showing a finished piece of work, is most often:",
+          "options": [
+            "Bragging",
+            "A disguised request for recognition in words",
+            "Just information",
+            "A request for a favor"
+          ],
+          "bonneReponse": 1,
+          "feedback": "The requests that matter hide in conversation. You now have the ear to hear them. Last day of collecting, time for the portrait."
+        },
+        {
+          "id": "LAM.3.S5.R2",
+          "type": "vrai_faux",
+          "affirmation": "«p»'s gestures toward the people close to them are a purer observation terrain than the couple's gestures.",
+          "bonneReponse": true,
+          "feedback": "A reminder from session 2, brought back after a delay on purpose: outside the couple, the impulse owes nothing to anyone. If that reflex has stuck with you, you'll never read «p» the same way again."
+        }
+      ],
+      "fiche": {
+        "titre": "the portrait, and the meeting of profiles",
+        "resume": "Your level 2 hypothesis meets a week of facts: confirm it, or change it without regret, **revising on evidence is a win**. Your profile moves to **version 2**: your language and «p»'s observed language, side by side. Three possible cases: same language, different languages, or still blurry on «p»'s side. Your discovery stays **a hypothesis about «p»**, to offer as an **open question**.",
+        "contenu": "Revising on evidence is a win for observation, not a failure of intuition. Your version 2 profile puts your language and «p»'s observed language side by side. Three cases of meeting are possible.\n\n**Same language**: comfortable, but watch out for autopilot. Same language often means 2 **dialects** (level 8 will map yours). **Different languages**: not a verdict. You've known since level 1 that a couple doesn't need to be matched, it needs to **respond well to each other**, and level 4 trains you for that. **Still blurry on «p»'s side**: some people express themselves quietly. Level 5 will teach you to spot their smallest attempts at connection.\n\nThe main safeguard: your discovery is **a hypothesis about «p», never a truth to announce**. Your own language, you can say out loud (level 2). «p»'s language, you **offer as an open question**: \"I get the feeling that what touches you most is X: am I wrong?\" Nobody knows «p» better than «p».\n\nWhy do nothing right away? The urge to \"speak their language starting tonight\" comes from a good intention, but it arrives too early: a foreign language is spoken after practice (that's the whole program of level 4), and a forced gesture rings false in every language. This week, seeing was enough, and that's already a lot. The attention you've given «p» these past days is a form of love that many couples let fall asleep.\n\nThe version 2 profile can now be viewed in the app: your main language, «p»'s observed language, your secondary leads. You can correct it at any time, it will grow richer as the levels go on, and level 8 will go further with the dictionary of your dialect as two.\n\nAnd if the portrait stays dotted: an honest dotted portrait is better than a sharp, wrong one. The dimension keeps refining it (levels 5, 7 and 8).\n\nPromise for level 4: You can read «p»'s language, now it's time to learn to speak it. In level 4, you become bilingual: training with tiny gestures in the languages that don't come naturally to you, without playing a role or betraying yourself, with «p»'s language as your first foreign language."
+      },
+      "exercices": [
+        {
+          "id": "LAM.3.S5.E1",
+          "type": "qcm",
+          "question": "You hold your portrait of «p»'s language. What's the right way to talk to «p» about it?",
+          "options": [
+            "Announce it: \"I've figured out your language, it's official\"",
+            "Keep it secret forever",
+            "Offer it, if you bring it up, as an open question: \"I get the feeling that what touches you most is X: am I wrong?\"",
+            "Ask «p» to take the test to confirm"
+          ],
+          "bonneReponse": 2,
+          "feedback": "Your own language, you say it; «p»'s language, you offer. The open question leaves «p» the last word about «p». And that's exactly how your portrait is most likely to be confirmed, or completed, which is even better."
+        },
+        {
+          "id": "LAM.3.S5.E2",
+          "type": "qcm",
+          "contexte": "You go for it: \"I've got you figured out: for you, it's acts of service, done.\" «p» frowns: \"So you analyzed me, basically?\"",
+          "question": "The most fitting follow-up?",
+          "options": [
+            "\"Yes, and I'm right\"",
+            "\"No, forget what I said\"",
+            "\"Not analyzed: watched. I noticed that concrete help touches you, and I could be wrong. I wanted to aim better, not put you in a box\"",
+            "Pull out the list of observed scenes to prove it"
+          ],
+          "bonneReponse": 2,
+          "feedback": "The word \"box\" is exactly what «p» dreads, and your answer defuses it: an observation that accepts being wrong sounds like attention, a conclusion that defends itself sounds like a trial. Your portrait will survive an \"I could be wrong\" just fine, and so will your evening."
+        },
+        {
+          "id": "LAM.3.S5.E3",
+          "type": "vrai_faux",
+          "affirmation": "If you have the same main language, the work of the dimension is done.",
+          "bonneReponse": false,
+          "feedback": "Same language often means 2 dialects, and comfort has a trap: autopilot. Remember level 1: what matters isn't being matched, it's responding well to each other. And that holds true in both directions."
+        },
+        {
+          "id": "LAM.3.S5.E4",
+          "type": "association",
+          "consigne": "Match each case of profile meeting with the right reflex.",
+          "gauche": [
+            "Same main language on both sides",
+            "Two different languages",
+            "On «p»'s side, still blurry",
+            "Observation overturned your hypothesis"
+          ],
+          "droite": [
+            "Look for the dialects: same language doesn't mean same accent (see you in level 8)",
+            "No verdict: bilingualism can be learned, that's the whole program of level 4",
+            "Keep observing: some people express themselves quietly, level 5 will teach you to spot their smallest attempts at connection",
+            "The finest harvest of the level: you replace a projection with knowledge"
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "4 cases, no bad draw: each opens a specific next step. That's the mark of a useful portrait: it closes nothing, it points the way."
+        },
+        {
+          "id": "LAM.3.S5.E5",
+          "type": "auto_positionnement",
+          "rappelStockage": {
+            "exerciceId": "LAM.3.S3.E5",
+            "etiquette": "Your warmest lead (session 3)",
+            "repli": "Think back to the lead that stood out for «p»'s language as you observed."
+          },
+          "question": "The portrait takes shape. What is «p»'s observed main language?",
+          "options": [
+            "Words of affirmation",
+            "Quality time",
+            "Acts of service",
+            "Receiving gifts",
+            "Physical touch"
+          ],
+          "feedbackCommun": "Portrait set, and it matters. If observation confirms your level 2 hypothesis, it does more than confirm it: it changes its nature. It rested on an impression, it now rests on dated scenes. If observation moves it: hypothesis lost, portrait gained. You've just replaced a projection with reality, and your gestures will finally aim at the right channel. If nothing stands out: dotted portrait, and that's honest information. Some people express themselves quietly, keep your leads open, level 5 is made for the most discreet signals.",
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "LAM.3.F5",
+        "texte": "Your discovery is a hypothesis about «p», never a box to put them in: offer it as an open question, nobody knows «p» better than «p». Revising on evidence is a win, not a failure."
+      },
+      "action": {
+        "declencheur": "now, to close this session.",
+        "action": "make your prediction for level 4: \"I predict that by the start of level 4, I'll spontaneously try at least 1 gesture in «p»'s observed language.\" a) Yes, and I think it will hit home, b) Yes, but it will probably be a bit clumsy, c) I probably won't dare yet, and that's perfectly fine too.",
+        "variante": "if you feel like it, offer your portrait to «p» as an open question (\"I get the feeling that what touches you most is X: am I wrong?\") and welcome the answer without arguing: whatever «p» says, your version 2 profile gets richer.",
+        "varianteBis": "write down the open question you'd ask, word for word. It will wait patiently for its moment, and writing it today is already half the way.",
+        "varianteBisLabel": "Solo variation",
+        "saisie": {
+          "id": "LAM.3.S5.PRED",
+          "etiquette": "Your prediction for level 4",
+          "placeholder": "I predict that by level 4, I'll try a gesture in «p»'s language (it will hit home / a bit clumsy / not dared yet)"
+        }
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "LAM.3.Q1",
+        "type": "qcm",
+        "question": "To discover «p»'s language, this level recommends:",
+        "options": [
+          "Giving «p» a test",
+          "Observing dated facts, with no exam or interrogation",
+          "Sounding out «p»'s loved ones",
+          "Waiting for «p» to say it spontaneously"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.3.Q2",
+        "type": "vrai_faux",
+        "affirmation": "An old certainty about «p»'s language counts as proof.",
+        "bonneReponse": false
+      },
+      {
+        "id": "LAM.3.Q3",
+        "type": "qcm",
+        "question": "The purest observation terrain is:",
+        "options": [
+          "The couple's big occasions",
+          "«p»'s gestures toward the people close to them, outside the couple dynamic",
+          "«p»'s answers to questionnaires",
+          "Moments of tension"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.3.Q4",
+        "type": "qcm",
+        "question": "When «p» retells friends the same scene several times because it made them happy, as a naturalist you read in it:",
+        "options": [
+          "The retelling: a story that comes back, so a warm channel",
+          "Politeness: a weak clue",
+          "Bragging, nothing more",
+          "Just a chance in conversation"
+        ],
+        "bonneReponse": 0
+      },
+      {
+        "id": "LAM.3.Q5",
+        "type": "qcm",
+        "question": "The best window for reading «p»'s joy is:",
+        "options": [
+          "The second the gesture arrives",
+          "The days after",
+          "Birthdays",
+          "Vacations only"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.3.Q6",
+        "type": "vrai_faux",
+        "affirmation": "A gift given out of calendar obligation is as reliable a clue as an impulse with no occasion.",
+        "bonneReponse": false
+      },
+      {
+        "id": "LAM.3.Q7",
+        "type": "qcm",
+        "contexte": "«p» tells you about something annoying: the garage pushed back the service appointment again.",
+        "question": "The reflex that helps right now AND informs for a long time:",
+        "options": [
+          "Solve the problem without asking anything",
+          "Listen in silence, on principle",
+          "Ask the question \"Solutions, or just a listening ear?\" and follow the answer",
+          "Downplay it to calm things down"
+        ],
+        "bonneReponse": 2
+      },
+      {
+        "id": "LAM.3.Q8",
+        "type": "qcm",
+        "question": "What's the right way to use the portrait of «p»'s language?",
+        "options": [
+          "Offer it as an open question (\"am I wrong?\"), accept revising it on evidence, and use it to aim your own gestures better",
+          "Announce it as a final diagnosis",
+          "Demand that «p» confirm it",
+          "Use it to put «p» in a box once and for all"
+        ],
+        "bonneReponse": 0
+      },
+      {
+        "id": "LAM.3.Q9",
+        "type": "qcm",
+        "question": "Our languages most often come from:",
+        "options": [
+          "Chance",
+          "Early learning: inherited from a language received, or made precious because it was missing",
+          "Our zodiac sign",
+          "A conscious, deliberate choice"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "LAM.3.Q10",
+        "type": "vrai_faux",
+        "affirmation": "A gift with no market value can't be a great gesture of love.",
+        "bonneReponse": false
+      }
+    ],
+    "messageValidation": "Level 3 passed. You leave with a rare skill: reading «p»'s language in the facts rather than in your assumptions, thanks to the mirror turned around, the window of the days after, the requests that don't look like requests, and a care question that informs without examining. Your profile has moved to version 2, and your portrait of «p» keeps its true nature: an open hypothesis, in good hands. You can read «p»'s language, now it's time to learn to speak it. In level 4, you become bilingual: training with tiny gestures in the languages that don't come naturally to you, without playing a role or betraying yourself, with «p»'s language as your first foreign language.",
+    "messageEchec": "Not yet, and that's normal: this level is the most delicate of the Understand phase, it asks for a real change of perspective. Go back over sessions 2 and 3 (the 2 big observation stations), do another round of observation, and try again. «p»'s clues don't disappear, they're waiting for you in everyday life."
+  },
+  "sources": [
+    "Chapman, G. (The 5 Love Languages) : l'observation du partenaire au quotidien et l'idée que ses demandes et reproches révèlent son langage. Base retravaillée des sessions 2 et 4 (le décodeur des demandes est ici étendu aux demandes déguisées et aux gestes envers les tiers).",
+    "Ross, L., Greene, D. et House, P. (1977, Journal of Experimental Social Psychology, effet de faux consensus) : la tendance à surestimer combien les autres partagent nos préférences et nos manières de voir. Fondement de la session 1 (on prête sa propre grille à «p»).",
+    "Ickes, W. (empathic accuracy, notamment avec Simpson) : la justesse avec laquelle on lit les états internes de son partenaire est modeste en moyenne, et la confiance dans sa lecture corrèle mal avec sa justesse réelle. Fondement du contre-intuitif d'ouverture (une certitude ancienne n'est pas une preuve) et de la posture d'humilité du portrait.",
+    "Gottman, J. (méthode d'observation directe des couples en laboratoire et à domicile) : le paradigme naturaliste appliqué au couple, observer les comportements plutôt que recueillir des déclarations. Ses travaux sur les tentatives de connexion (bids) nourrissent le niveau 5, teasé en session 5.",
+    "Gosling, S. (behavioral residue, Snoop) : les traces matérielles (ce qu'on garde, expose, intègre à son environnement) comme indices fiables des préférences et de ce qui compte pour une personne. Fondement des signaux d'exposition et d'intégration (session 3).",
+    "Ekman, P. (règles d'affichage des émotions) : les conventions sociales normalisent l'expression émotionnelle à chaud, la politesse masquant la réaction spontanée. Appui de \"la politesse s'exprime sur le moment, la joie vraie revient après\" (session 3)."
+  ],
+  "special": null
+}
