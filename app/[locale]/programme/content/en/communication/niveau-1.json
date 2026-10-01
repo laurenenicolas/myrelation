@@ -1,0 +1,683 @@
+{
+  "id": "COM.1",
+  "dimension": "communication",
+  "niveau": 1,
+  "titre": "your communication map",
+  "phase": "comprendre",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "communication can be learned",
+      "rappelsTitre": "Starting point",
+      "rappels": [
+        {
+          "id": "COM.1.S1.P1",
+          "type": "auto_positionnement",
+          "question": "When a conversation gets tense with «p», which sounds most like you?",
+          "options": [
+            "I raise my voice and say everything that's on my heart",
+            "I defend myself point by point",
+            "I shut down and wait for it to pass",
+            "I say whatever it takes to make it stop"
+          ],
+          "feedbackCommun": "there's no right answer here. You just spotted your starting point, and we'll come back to it in session 3.",
+          "autre": { "label": "Something else, I don't see myself in these" },
+          "stocke": true
+        },
+        {
+          "id": "COM.1.S1.P2",
+          "type": "auto_positionnement",
+          "question": "When «p» tells you about a problem, your very first urge is often to:",
+          "options": [
+            "Offer a solution",
+            "Say what you think about it",
+            "Tell a similar story that happened to you",
+            "Reassure, play it down"
+          ],
+          "feedbackCommun": "keep your answer in mind, session 4 will surprise you.",
+          "autre": { "label": "Something else" },
+          "stocke": true
+        },
+        {
+          "id": "COM.1.S1.P3",
+          "type": "auto_positionnement",
+          "question": "The sentence that sounds most like you:",
+          "options": [
+            "\"In my family, we said things straight\"",
+            "\"At home, we avoided touchy subjects\"",
+            "\"There was a lot of yelling, then it blew over\"",
+            "\"We talked about everything except feelings\""
+          ],
+          "feedbackCommun": "keep that in mind, today's lesson card explains why this question matters so much.",
+          "autre": { "label": "None of these sound like me" },
+          "stocke": true
+        }
+      ],
+      "fiche": {
+        "titre": "your way of communicating is not who you are",
+        "resume": "You learned to communicate by watching the adults around you: **we repeat what we've seen**. The good news: **communication is a skill, not a personality trait**. Couples who do well do specific things, and those things can be learned. Your current style is **a starting point, not an identity**. This week, we change nothing: **we observe**.",
+        "contenu": "You learned to communicate long before you knew you were learning anything. By watching the adults around you, you **recorded a model**: raise your voice or go quiet, say things out loud or make people guess, repair or act like nothing happened. This is the main way all learning works: **we repeat what we've seen** work, or simply what we've seen.\n\nThe good news: **communication is a skill, not a personality trait**. Researchers have followed couples for decades, and their finding is clear: couples who do well aren't \"naturally gifted\" people. They do things that are **specific, observable, and learnable**. And believing you can improve really does change the results you get.\n\nSo your current style is **a starting point, not an identity**. This week, we change nothing: **we observe**. We look at what you already do, without judgment, because you can't change what you've never looked at.",
+        "source": "Sources : Bandura (apprentissage social), Gottman (observation des couples en laboratoire), Dweck (état d'esprit de développement)."
+      },
+      "exercices": [
+        {
+          "id": "COM.1.S1.E1",
+          "type": "vrai_faux",
+          "affirmation": "Communicating well is a talent: you either have it or you don't.",
+          "bonneReponse": false,
+          "feedback": "this is the idea that holds people back the most. Strong couples do specific things that can be learned. And just believing in progress already helps you make progress."
+        },
+        {
+          "id": "COM.1.S1.E2",
+          "type": "qcm",
+          "question": "Where do our communication reflexes mostly come from?",
+          "options": [
+            "Genetics",
+            "The models we observed growing up",
+            "Chance",
+            "Our intelligence"
+          ],
+          "bonneReponse": 1,
+          "feedback": "we communicate first the way we saw others communicate. That's good news: what was learned can be relearned."
+        },
+        {
+          "id": "COM.1.S1.E3",
+          "type": "tri",
+          "consigne": "Sort each item into the right column: \"changeable with practice\" or \"not changeable\".",
+          "categories": ["changeable with practice", "not changeable"],
+          "items": [
+            { "texte": "the way you listen", "categorie": 0 },
+            { "texte": "your tendency to raise your voice", "categorie": 0 },
+            { "texte": "the fact of having emotions", "categorie": 1 },
+            { "texte": "your reflexes when tension rises", "categorie": 0 },
+            { "texte": "your urge to avoid conflict", "categorie": 0 }
+          ],
+          "feedback": "emotions arrive, and you don't control them. What you can work on is what you do with them. The goal will never be to feel less, but to react better."
+        },
+        {
+          "id": "COM.1.S1.E4",
+          "type": "auto_positionnement",
+          "contexte": "You come home exhausted after a big day. The moment the door closes, «p» fires off: \"Did you see my messages? You didn't answer all day.\"",
+          "question": "What's your very first inner reaction?",
+          "options": [
+            "\"Here we go again, always blaming me\"",
+            "\"Wait, let me explain why I couldn't\"",
+            "An urge to turn around and go somewhere else",
+            "\"Sorry, sorry, I'm so sorry\" to cut it short"
+          ],
+          "feedbackCommun": "none of these reactions is a fault. They're 4 learned reflexes, and knowing which one is yours already puts you ahead of most people. We take a closer look in session 3.",
+          "autre": { "label": "Something else" },
+          "stocke": true
+        },
+        {
+          "id": "COM.1.S1.E5",
+          "type": "qcm",
+          "question": "What has research shown about couples who do well?",
+          "options": [
+            "They almost never argue",
+            "They're naturally compatible",
+            "They do specific things that can be learned",
+            "They avoid sensitive subjects"
+          ],
+          "bonneReponse": 2,
+          "feedback": "happy couples argue too. The difference isn't the absence of tension, it's concrete behaviors, which you'll learn one by one."
+        }
+      ],
+      "memo": {
+        "id": "COM.1.F1",
+        "texte": "Communication is a skill, not an identity. You learned your way of communicating by observing, and you can learn another by practicing. This week: observe, change nothing."
+      },
+      "action": {
+        "declencheur": "today, when you feel a conversation getting tense, with «p» or with anyone.",
+        "action": "don't change your reaction. Just note in your head your first reflex, as if you were watching yourself from the outside: \"look, this is what I do when things heat up\".",
+        "variante": "if the moment feels right, simply tell «p» that you're starting a program where you observe your own way of communicating. Nothing to ask of them, nothing to change in «p». Just saying it often creates a positive curiosity."
+      }
+    },
+    {
+      "numero": 2,
+      "titre": "the content and the music",
+      "rappels": [
+        {
+          "id": "COM.1.S2.R1",
+          "type": "vrai_faux",
+          "affirmation": "My communication style is fixed by my personality.",
+          "bonneReponse": false,
+          "feedback": "it's a skill learned by observing, so it can change with practice."
+        },
+        {
+          "id": "COM.1.S2.R2",
+          "type": "qcm",
+          "question": "Our communication reflexes mostly come from:",
+          "options": [
+            "The models we observed growing up",
+            "Our zodiac sign",
+            "Our level of education",
+            "«p»'s personality"
+          ],
+          "bonneReponse": 0
+        }
+      ],
+      "fiche": {
+        "titre": "every message has content and music",
+        "resume": "Every message travels on two levels: **the content**, the information, and **the music**, what the tone, timing, and look say about the bond. \"You forgot the bread\" is about bread, but the music may say \"I can't count on you.\" And **the music is what we respond to**. Also, **you can't not communicate**. A silence, a flat \"I'm fine,\" a phone checked while «p» talks: it all sends a message.",
+        "contenu": "Every message travels on **two levels** at the same time. The first is the information, **the content**. The second is everything that comes with the words and says something about the bond: the tone, the timing, the look, the sigh. Let's call it **the music**.\n\n\"You forgot the bread again.\" The content: there's no bread. The music, depending on the tone: \"I can't count on you.\" And **the music is what the other person responds to**. That's why so many arguments seem to be \"about nothing\": nobody really gets angry over bread. We get angry over **what the bread seems to say about the bond**.\n\nAnother consequence: **you can't not communicate**. Your silence, your flat \"I'm fine,\" your phone checked while «p» talks: it all sends music, whether you mean it to or not. This week, you simply learn to **hear the two tracks separately**. First in other people, which is easier. Then in yourself.",
+        "source": "Source : Watzlawick, Beavin et Jackson, Une logique de la communication (1967)."
+      },
+      "exercices": [
+        {
+          "id": "COM.1.S2.E1",
+          "type": "association",
+          "consigne": "Match each sentence to the music it might be playing.",
+          "gauche": [
+            "\"Fine, do what you want\" (curt tone)",
+            "\"Leave it, I'll do it\"",
+            "\"You're really going to do it like that?\"",
+            "\"Can we talk about it tonight?\" (calm tone)"
+          ],
+          "droite": [
+            "I give up and I resent you",
+            "you're too slow for me",
+            "I doubt you",
+            "I need a better moment, I'm not running from you"
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "the same words can soothe or attack, depending on the music. The words are rarely the problem, the tone often is."
+        },
+        {
+          "id": "COM.1.S2.E2",
+          "type": "qcm",
+          "question": "When a couple has a heated fight over the dishes, the real subject is most often:",
+          "options": [
+            "The dishes",
+            "Tiredness",
+            "What the gesture seems to say about the bond",
+            "A lack of organization"
+          ],
+          "bonneReponse": 2,
+          "feedback": "a dirty plate doesn't justify a fight this intense. The intensity comes from the music: \"does what I do matter to you?\"."
+        },
+        {
+          "id": "COM.1.S2.E3",
+          "type": "qcm",
+          "contexte": "You tell «p» you'll be home late on Friday, again. «p» answers in a flat tone, without looking up: \"Ok. Great.\"",
+          "question": "What does the music probably say?",
+          "options": [
+            "All good, message approved",
+            "A disappointment that isn't put into words",
+            "«p» didn't hear",
+            "Impossible to know, so you might as well ignore it"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the content says yes, the music says something else. One caution, though: music is something you interpret, you can't read it with certainty. The only way to be sure is to check, and that's what you learn in level 2."
+        },
+        {
+          "id": "COM.1.S2.E4",
+          "type": "vrai_faux",
+          "affirmation": "If I choose my words perfectly, my message will necessarily land well.",
+          "bonneReponse": false,
+          "feedback": "words are only one of the two tracks. An \"I'm listening\" said with eyes on a screen sends music that contradicts the words. And since you can't not communicate, the music always comes through."
+        },
+        {
+          "id": "COM.1.S2.E5",
+          "type": "tri",
+          "consigne": "Sort each item: \"content\" or \"music\".",
+          "categories": ["content", "music"],
+          "items": [
+            { "texte": "the words chosen", "categorie": 0 },
+            { "texte": "the tone used", "categorie": 1 },
+            { "texte": "the moment picked to talk", "categorie": 1 },
+            { "texte": "the information given", "categorie": 0 },
+            { "texte": "the sigh before answering", "categorie": 1 },
+            { "texte": "the facts reported", "categorie": 0 }
+          ],
+          "feedback": "from today on, you listen to two things at once: the words, and the music behind them."
+        }
+      ],
+      "memo": {
+        "id": "COM.1.F2",
+        "texte": "Every message has content (the information) and music (what the tone, timing, and body say about the bond). Arguments \"about nothing\" are almost always arguments about the music."
+      },
+      "action": {
+        "declencheur": "today, the next time a sentence from «p» stings, even slightly.",
+        "action": "before answering, ask yourself one question: \"what do I hear in the music, beyond the words?\" Then answer however you like. The goal isn't to answer better, it's to hear both tracks.",
+        "variante": "tonight, explain the idea of content and music to «p». Having words to talk about it already changes arguments."
+      }
+    },
+    {
+      "numero": 3,
+      "titre": "your reflexes under pressure",
+      "rappels": [
+        {
+          "id": "COM.1.S3.R1",
+          "type": "qcm",
+          "question": "The two levels of every message are:",
+          "options": [
+            "The true and the false",
+            "The content and the music",
+            "The spoken and the written",
+            "The positive and the negative"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.1.S3.R2",
+          "type": "vrai_faux",
+          "affirmation": "You can choose not to communicate at all.",
+          "bonneReponse": false,
+          "feedback": "silence, flat tone, avoiding eye contact: it all sends music. You can't not communicate."
+        }
+      ],
+      "fiche": {
+        "titre": "when tension rises, your body decides before you do",
+        "resume": "Past a certain level of tension, your heart races and your body switches to protection mode: this is **flooding**. Your brain stops trying to understand, **it tries to defend itself**. You fall back on one of 4 reflexes: **attacking**, **justifying**, **withdrawing**, or **over-accommodating** (saying yes to make it stop). None is bad in itself. The problem is when a reflex decides for you. Today, you learn to **spot it in the moment**.",
+        "contenu": "Researchers have measured what happens in the body during couple arguments: past a certain level of tension, the heart rate races and the body switches to protection mode. We call this state **flooding**. When you're flooded, your brain stops trying to understand: **it tries to defend itself**. It's a survival reflex, not a character flaw, and nobody escapes it.\n\nIn this state, you almost always fall back on one of 4 protection reflexes. **Attacking**: you list the other person's faults, you raise your voice. **Justifying**: you defend your case point by point, like in a courtroom. **Withdrawing**: you shut down, you answer with yes or no, you leave the room or bury yourself in your phone. **Over-accommodating**: you say \"yes, sorry, you're right\" just to make it stop.\n\nNone of these reflexes is bad in itself: each one protected you from something at some point. The problem starts when a reflex decides for you, every time, without you choosing it. The first skill, the one for this session, is to **recognize it while it's happening**. Later we'll see what to do with it, with the structured pause, in level 6 of this dimension and in the Conflict management dimension.",
+        "source": "Sources : Gottman et Levenson (mesures physiologiques pendant les interactions de couple), Gottman (submersion et comportements de protection)."
+      },
+      "exercices": [
+        {
+          "id": "COM.1.S3.E1",
+          "type": "association",
+          "consigne": "Match each inner scene to the matching reflex.",
+          "gauche": [
+            "\"in my head, I list everything «p» did wrong this month\"",
+            "\"I explain for the third time why it's not my fault\"",
+            "\"I stare at my phone and answer with yes, no, hm\"",
+            "\"I say sorry, you're right, just to not ruin the evening\""
+          ],
+          "droite": ["attack", "justification", "withdrawal", "over-accommodation"],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "the 4 reflexes in one evening. Recognizing them in yourself takes more honesty than recognizing them in «p», and yourself is exactly where you start."
+        },
+        {
+          "id": "COM.1.S3.E2",
+          "type": "qcm",
+          "question": "Flooding is:",
+          "options": [
+            "Crying during an argument",
+            "A state where the body goes into defense mode and understanding the other person becomes almost impossible",
+            "Talking for too long",
+            "A manipulation technique"
+          ],
+          "bonneReponse": 1,
+          "feedback": "it's a state of the body, and it can be measured. As long as you're flooded, no communication technique works: that's why you first learn to spot it."
+        },
+        {
+          "id": "COM.1.S3.E3",
+          "type": "qcm",
+          "contexte": "In the middle of a tense discussion with «p», you notice your heart pounding, you're preparing your answer while «p» is still talking, and you didn't really hear the last sentence.",
+          "question": "What's happening?",
+          "options": [
+            "You're focused on the debate",
+            "You're probably flooded: your body has gone into defense mode",
+            "«p» talks too much",
+            "Nothing special"
+          ],
+          "bonneReponse": 1,
+          "feedback": "preparing your answer instead of listening is the most reliable sign. At this stage, pushing on with the discussion at all costs rarely does anything but damage. The right way to stop, the structured pause, comes later in the program. For now, being able to name the state is enough."
+        },
+        {
+          "id": "COM.1.S3.E4",
+          "type": "auto_positionnement",
+          "question": "Under pressure, your main reflex, honestly:",
+          "options": ["Attack", "Justification", "Withdrawal", "Over-accommodation"],
+          "feedbacksParOption": [
+            "attacking often protects against a feeling of powerlessness: attacking is a way to take back control. Spotting it is already the start of letting go.",
+            "justifying protects your self-image: in the moment, being understood feels vital. The paradox is that the more you plead your case, the less you're heard.",
+            "withdrawing protects against overload: too much intensity, the system shuts down. It isn't indifference, but it's often what «p» sees in it. We'll work on that exact misunderstanding.",
+            "over-accommodating protects against the conflict itself: peace right now, at any price. And the price is paid later, in resentment or exhaustion. Seeing it is the beginning."
+          ],
+          "autre": {
+            "label": "I don't recognize myself in any of the four",
+            "feedback": "that's possible: reflexes often blend, or change depending on the situation. Keep observing this week, yours will end up showing itself."
+          },
+          "stocke": true
+        },
+        {
+          "id": "COM.1.S3.E5",
+          "type": "vrai_faux",
+          "affirmation": "When tension is at its peak, the best thing is to keep the discussion going at all costs to clear the air.",
+          "bonneReponse": false,
+          "feedback": "when you're flooded, the brain can't listen anymore, so nothing said builds anything. Recognizing the state comes before any technique. Clearing the air, yes, but not with a body in defense mode."
+        }
+      ],
+      "memo": {
+        "id": "COM.1.F3",
+        "texte": "Under pressure, your body chooses before you do: attack, justification, withdrawal, or over-accommodation. These are learned protections, not flaws. Naming them in the moment is how you take the wheel back."
+      },
+      "action": {
+        "declencheur": "today, when you feel tension rising in your body (clenched jaw, knotted stomach, racing heart), whatever the situation.",
+        "action": "name your reflex in your head, as if you were commenting from the outside: \"look, here comes my justification reflex\". Just name it. Naming a state already brings it down a notch.",
+        "variante": "in a calm moment, tell «p» what your main reflex is, talking only about yourself: \"I found out that under pressure, I tend to do this\". Don't ask «p» what theirs is: if «p» wants to share it, it will come on its own."
+      }
+    },
+    {
+      "numero": 4,
+      "titre": "your listening filters",
+      "rappels": [
+        {
+          "id": "COM.1.S4.R1",
+          "type": "qcm",
+          "question": "Which of these behaviors is not one of the 4 protection reflexes from yesterday?",
+          "options": ["Attack", "Justification", "Reflecting back", "Withdrawal"],
+          "bonneReponse": 2,
+          "feedback": "reflecting back is actually a listening tool, we'll work on it in level 2."
+        },
+        {
+          "id": "COM.1.S4.R2",
+          "type": "vrai_faux",
+          "affirmation": "Flooding is a choice: you decide to get angry.",
+          "bonneReponse": false,
+          "feedback": "it's a state of the body that kicks in before you decide anything. What you choose is what you do with it once you've spotted it."
+        }
+      ],
+      "fiche": {
+        "titre": "we think we're listening, we're mostly preparing our answer",
+        "resume": "Listening usually means **waiting for your turn to talk**: you're already preparing your answer. The 4 common filters: **solution** (\"You should just...\"), **judgment** (\"Don't act surprised\"), **comparison** (\"I've had it worse\"), **minimizing** (\"It's not that bad\"). Good intentions, same effect: **the other person doesn't feel heard**. This week, find **your default filter**, the one that comes out on its own.",
+        "contenu": "The psychologists who described active listening started from a simple observation: most of the time, what we call listening is **waiting for our turn to talk**. While the other person speaks, a filter is already turning what they say into material for our answer.\n\nThe 4 most common filters. **The solution filter**: you cut in to fix the problem (\"you should just tell them that...\"). **The judgment filter**: you evaluate (\"well, you say yes to everything, don't act surprised\"). **The comparison filter**: you bring it back to yourself (\"oh, I had it worse\"). **The minimizing filter**: you put it out (\"it's not that bad, it'll be better tomorrow\").\n\nThe trap is that these 4 filters almost always come from a good intention: helping fast, protecting, creating connection, reassuring. But they produce the same effect: the person **doesn't feel heard**, because what they're going through was replaced by something else before it even existed between you. Sometimes «p» really does want a solution, and in level 2 we'll see how to find out instead of guessing. This week, the goal is simpler: **find your default filter**, the one that comes out on its own.",
+        "source": "Source : Rogers et Farson, Active Listening (1957)."
+      },
+      "exercices": [
+        {
+          "id": "COM.1.S4.E1",
+          "type": "association",
+          "contexte": "«p» comes home and blurts out: \"Horrible day. My boss ruined my life in front of the whole team.\"",
+          "consigne": "Match each response to the filter it uses.",
+          "gauche": [
+            "\"You should ask for a meeting and clear things up\"",
+            "\"Well, you never say no, don't act surprised\"",
+            "\"Oh, my week was even worse, wait till I tell you\"",
+            "\"Oh come on, tomorrow everyone will have forgotten\""
+          ],
+          "droite": ["solution", "judgment", "comparison", "minimizing"],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "4 different responses, one result: what «p» is going through got replaced by advice, a verdict, your story, or an \"it's nothing\"."
+        },
+        {
+          "id": "COM.1.S4.E2",
+          "type": "qcm",
+          "question": "What do the 4 listening filters have in common?",
+          "options": [
+            "They're malicious",
+            "The other person doesn't feel heard, even when the intention is good",
+            "They save time",
+            "They only concern men"
+          ],
+          "bonneReponse": 1,
+          "feedback": "that's the whole paradox: we filter out of love, out of a wish to help, and the effect is the opposite of what we wanted. That's why we work on the effect, not the intention."
+        },
+        {
+          "id": "COM.1.S4.E3",
+          "type": "qcm",
+          "contexte": "«p» confides a worry about their family. After 10 seconds, you already have the solution in mind and it's burning on your lips.",
+          "question": "What does the solution filter do if it comes out now?",
+          "options": [
+            "It saves everyone time",
+            "It misses «p»'s first need: to be heard, before any solution",
+            "It proves how smart you are",
+            "It fixes the worry"
+          ],
+          "bonneReponse": 1,
+          "feedback": "a worry isn't a logistics problem. Sometimes the solution will be welcome, but later. How do you know what «p» wants? That's the first lesson of level 2."
+        },
+        {
+          "id": "COM.1.S4.E4",
+          "type": "auto_positionnement",
+          "question": "Your default filter, the one that comes out on its own:",
+          "options": ["Solution", "Judgment", "Comparison", "Minimizing"],
+          "feedbacksParOption": [
+            "the solution filter comes from wanting to help fast, and from how hard it is to see «p» hurting. It's love in a hurry. We'll teach it to wait 30 seconds.",
+            "the judgment filter often comes from fear for the other person: you criticize the situation thinking you're protecting the person. Seeing the nuance changes everything.",
+            "the comparison filter comes from wanting to connect: \"me too\" means \"you're not alone\". Said too early, it takes the other person's place. It's all about timing.",
+            "the minimizing filter comes from discomfort with emotions: you put out the fire in the other person so you don't feel it in yourself. Seeing it is already a way out."
+          ],
+          "autre": {
+            "label": "I don't recognize myself in any of the four",
+            "feedback": "maybe your filter changes depending on the moment, or maybe you already listen without filtering. Observe yourself this week: the goal is just to catch it in the act if it exists."
+          },
+          "stocke": true
+        },
+        {
+          "id": "COM.1.S4.E5",
+          "type": "tri",
+          "consigne": "Sort each response: \"filter\" or \"listening\".",
+          "categories": ["filter", "listening"],
+          "items": [
+            { "texte": "\"And then what happened?\"", "categorie": 1 },
+            { "texte": "\"You should have left right away\"", "categorie": 0 },
+            { "texte": "\"What touched you the most in all that?\"", "categorie": 1 },
+            { "texte": "\"It's nothing, it'll pass\"", "categorie": 0 },
+            { "texte": "\"Wait, one time I...\"", "categorie": 0 }
+          ],
+          "feedback": "listening responses have one thing in common: they leave the floor to the other person instead of taking it. Keep that criterion, it will serve you all the time."
+        }
+      ],
+      "memo": {
+        "id": "COM.1.F4",
+        "texte": "We almost always listen through a filter: solution, judgment, comparison, or minimizing. Good intention, same effect: the other person doesn't feel heard. Know your default filter."
+      },
+      "action": {
+        "declencheur": "today, when someone tells you about a problem, starting with «p».",
+        "action": "hold back your first answer for 3 seconds, just long enough to spot the filter that was about to come out. Then answer however you like, filter included. Today's goal isn't to answer better: it's to catch your filter in the act.",
+        "variante": "ask «p», with a smile: \"when I give you advice while you're telling me about your day, how does that feel?\" Listen to the answer without defending yourself. If the justification reflex shows up, you now know how to name it."
+      }
+    },
+    {
+      "numero": 5,
+      "titre": "the illusion of transparency",
+      "rappels": [
+        {
+          "id": "COM.1.S5.R1",
+          "type": "qcm",
+          "question": "«p» tells you about a problem and you answer: \"Well, just change jobs, it's easy.\" Which filter just spoke?",
+          "options": ["Comparison", "Minimizing", "Solution", "Judgment"],
+          "bonneReponse": 2
+        },
+        {
+          "id": "COM.1.S5.R2",
+          "type": "vrai_faux",
+          "affirmation": "The 4 listening filters generally come from a bad intention.",
+          "bonneReponse": false,
+          "feedback": "that's exactly the trap: good intention, missed effect. We fix the effect, not the people."
+        }
+      ],
+      "fiche": {
+        "titre": "your intention doesn't travel with your message",
+        "resume": "You know exactly what you feel, so you assume it shows. That's **the illusion of transparency**: we think we're see-through, **we aren't**. Your tired \"I'm fine\" feels like it screams \"I need help,\" and «p» hears \"I'm fine.\" Then comes the painful line: \"You should have seen it.\" But love **doesn't make anyone a mind reader**. Your map is complete, and what comes next fits in three words: **saying replaces guessing**.",
+        "contenu": "You know exactly what you feel. So you assume, without even thinking about it, that it shows and that it can be heard. Research has given a name to this bias: **the illusion of transparency**. In studies, people almost always overestimate how visible their stress, irritation, or expectations are to others. We think we're see-through. **We aren't**.\n\nIn a couple, this bias creates a misunderstanding on a loop: your tired \"I'm fine\" feels like it screams \"I need help,\" and «p» hears \"I'm fine.\" Your silent evening seems clear to you, and «p» sees a quiet evening. Then comes the line that hurts: \"you should have seen it\". It turns a simple lack of information into proof of lost love, when love **doesn't make anyone a mind reader**.\n\nYour level 1 map is complete: your heritage (where your style comes from), the music (what your tone says), your protection reflexes (what your body does under pressure), your filters (how you listen), and now the blind spot: **what's obvious inside is invisible outside**. The practical consequence fits in three words, and it's the bridge to level 2: **saying replaces guessing**.",
+        "source": "Source : Gilovich, Savitsky et Medvec, The illusion of transparency (1998)."
+      },
+      "exercices": [
+        {
+          "id": "COM.1.S5.E1",
+          "type": "qcm",
+          "question": "The illusion of transparency is:",
+          "options": [
+            "Believing that others are lying to us",
+            "Believing that what you feel is more visible than it really is",
+            "Being too honest",
+            "Not wanting to hide anything"
+          ],
+          "bonneReponse": 1,
+          "feedback": "you're the only person who lives what you feel from the inside. For everyone else, including «p», there's only what comes out: the words, the tone, the gestures."
+        },
+        {
+          "id": "COM.1.S5.E2",
+          "type": "qcm",
+          "contexte": "You spent the evening hoping «p» would notice something was wrong. «p» watched a show before going to bed.",
+          "question": "The most accurate conclusion:",
+          "options": [
+            "«p» doesn't care about you",
+            "Your signal was much less visible than you thought",
+            "This relationship is doomed",
+            "You need to sulk harder next time"
+          ],
+          "bonneReponse": 1,
+          "feedback": "from the inside, your evening was screaming. From the outside, it was a quiet evening. It's not your fault or «p»'s: it's the illusion of transparency. The solution exists, and it fits in one sentence said out loud."
+        },
+        {
+          "id": "COM.1.S5.E3",
+          "type": "vrai_faux",
+          "affirmation": "If «p» really loved me, «p» would guess what I feel without me having to say it.",
+          "bonneReponse": false,
+          "feedback": "it's one of the beliefs that does the most damage in a couple. Love makes you want to understand, it doesn't give you access to what you feel. Turning guessing into a test of love means building a chain of failures, for everyone."
+        },
+        {
+          "id": "COM.1.S5.E4",
+          "type": "association",
+          "consigne": "Match each discovery from this level to the question it taught you to ask.",
+          "gauche": [
+            "your heritage",
+            "the music",
+            "your protection reflexes",
+            "your listening filters",
+            "the illusion of transparency"
+          ],
+          "droite": [
+            "\"where did I learn to do this?\"",
+            "\"what is my tone saying right now?\"",
+            "\"who's deciding here, me or my protection?\"",
+            "\"am I listening or am I preparing my answer?\"",
+            "\"did I say it, or just think it really hard?\""
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3], [4, 4]],
+          "feedback": "5 questions, that's your whole map. You haven't changed anything about your communication yet, and still you'll never hear it the same way again."
+        },
+        {
+          "id": "COM.1.S5.E5",
+          "type": "qcm_multi",
+          "contexte": "The full scene. You come home drained. «p» asks: \"Something wrong?\" You answer \"no, nothing\" with a sigh, then spend the evening in silence. Three days later, in the middle of a tense moment, you blurt out: \"You never care about what I'm going through anyway.\"",
+          "question": "Which pieces of your map were at play that evening? (more than one answer possible)",
+          "options": [
+            "Music that contradicted the content (\"no, nothing\" + a sigh)",
+            "The illusion of transparency (believing your distress was visible)",
+            "The withdrawal reflex",
+            "The comparison filter"
+          ],
+          "bonnesReponses": [0, 1, 2],
+          "feedback": "three pieces of your map in one ordinary evening, and a reproach that explodes 3 days later. This is exactly the kind of chain the program will take apart, piece by piece. The comparison filter wasn't there: it's about listening, not about expressing yourself."
+        }
+      ],
+      "memo": {
+        "id": "COM.1.F5",
+        "texte": "Your intention doesn't travel with your message. What you feel very strongly inside can be invisible outside, even to «p». Saying replaces guessing."
+      },
+      "action": {
+        "declencheur": "today, the exact moment you catch yourself waiting for «p» to guess something: a tiredness, a wish, a need.",
+        "action": "say it out loud, in one simple sentence, without blame: \"I'm exhausted tonight, I could use a hand\" or \"I'd love for us to spend some time together this weekend\". Just once today. See what changes compared to the guessing version.",
+        "variante": "tell «p» about the illusion of transparency and ask: \"was there a recent moment where you thought it was obvious and I missed it?\" Listen to the answer with curiosity, not like someone on trial."
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "COM.1.Q1",
+        "type": "qcm",
+        "question": "Communication is above all:",
+        "options": [
+          "An innate talent",
+          "A skill that can be learned and practiced",
+          "A question of compatibility",
+          "A matter of personality"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.1.Q2",
+        "type": "qcm",
+        "question": "Our communication reflexes mostly come from:",
+        "options": [
+          "The models we observed growing up",
+          "Genetics",
+          "Chance",
+          "Our partner"
+        ],
+        "bonneReponse": 0
+      },
+      {
+        "id": "COM.1.Q3",
+        "type": "qcm",
+        "question": "The two levels present in every message are:",
+        "options": [
+          "Form and grammar",
+          "The content (the information) and the music (what the tone, timing, and body say about the bond)",
+          "The true and the false",
+          "The spoken and the written"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.1.Q4",
+        "type": "vrai_faux",
+        "affirmation": "When a couple argues over something small, the intensity generally comes from the music, not the content.",
+        "bonneReponse": true
+      },
+      {
+        "id": "COM.1.Q5",
+        "type": "qcm",
+        "question": "Flooding is:",
+        "options": [
+          "Too many tears",
+          "A state where the body goes into defense mode and listening becomes almost impossible",
+          "A way of talking too fast",
+          "A lack of love"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.1.Q6",
+        "type": "qcm",
+        "question": "Which of these behaviors is not one of the 4 protection reflexes?",
+        "options": ["Attack", "Justification", "Reflecting back", "Over-accommodation"],
+        "bonneReponse": 2
+      },
+      {
+        "id": "COM.1.Q7",
+        "type": "qcm",
+        "question": "What the 4 listening filters (solution, judgment, comparison, minimizing) have in common:",
+        "options": [
+          "They're reserved for arguments",
+          "The other person doesn't feel heard, even when the intention is good",
+          "They always do good",
+          "They prove you don't love the other person"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.1.Q8",
+        "type": "qcm",
+        "question": "«p» tells you about a rough time and you answer: \"Oh, I had it way worse, listen to this.\" Which filter just spoke?",
+        "options": ["Solution", "Judgment", "Comparison", "Minimizing"],
+        "bonneReponse": 2
+      },
+      {
+        "id": "COM.1.Q9",
+        "type": "qcm",
+        "question": "The illusion of transparency is:",
+        "options": [
+          "Believing that what you feel is more visible than it is",
+          "Saying everything without a filter",
+          "Reading the other person's mind",
+          "Being honest in all circumstances"
+        ],
+        "bonneReponse": 0
+      },
+      {
+        "id": "COM.1.Q10",
+        "type": "qcm",
+        "question": "\"If you loved me, you'd guess.\" The most accurate response to this belief:",
+        "options": [
+          "It's true, love makes you intuitive",
+          "Love doesn't make anyone a mind reader: saying replaces guessing",
+          "You need to send stronger signals",
+          "It's better to expect nothing from anyone"
+        ],
+        "bonneReponse": 1
+      }
+    ],
+    "messageValidation": "Level 1 complete. You now have your map: your heritage, your music, your reflexes, your filters, and your blind spot. In level 2, we go from observing to practicing: listening to understand, for real.",
+    "messageEchec": "Not yet, and that's normal: this level introduces a lot of new vocabulary. Your 5 memos hold everything you need. Reread them calmly and try again whenever you like."
+  },
+  "special": null
+}

@@ -1,0 +1,796 @@
+{
+  "id": "ATT.4",
+  "dimension": "attachement_securite",
+  "niveau": 4,
+  "titre": "negative cycles",
+  "phase": "pratiquer",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "the pieces come together",
+      "rappels": [
+        {
+          "id": "ATT.4.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Checking your prediction",
+          "rappelStockage": {
+            "exerciceId": "ATT.3.S5.PRED",
+            "etiquette": "Your level 3 prediction",
+            "repli": "Think back to the prediction you made at the end of level 3: seeing your 2 moves set each other off."
+          },
+          "question": "So, did you see the machine running?",
+          "options": [
+            "Yes, and it was uncanny: my move and «p»'s move answered each other exactly as predicted",
+            "I saw my own move, but not yet the link with «p»'s",
+            "The chance didn't come up, or I didn't see anything go by"
+          ],
+          "feedbacksParOption": [
+            "you just saw for real what many therapists consider the turning point of couples therapy: the loop. This level will give you its complete user manual, and you're starting with a head start.",
+            "that's the normal order of things: you see your own gear first, and the other half of the machine shows up later. This level is exactly the missing tool: it will connect the 2 halves right before your eyes.",
+            "no big deal: a calm week is good news, and this level sets up the spotlight. The next time tension shows up, you won't see the scene the same way."
+          ],
+          "stocke": true
+        },
+        {
+          "id": "ATT.4.S1.R1",
+          "type": "qcm",
+          "question": "When the bond feels uncertain, your system triggers, before any thinking:",
+          "options": [
+            "A rational analysis of the situation",
+            "Your first move: moving closer, pulling away, or the 2 fighting it out",
+            "A lunch break",
+            "Nothing at all in well-balanced people"
+          ],
+          "bonneReponse": 1,
+          "feedback": "keep that move in mind throughout this session: it's about to officially meet «p»'s."
+        },
+        {
+          "id": "ATT.4.S1.R2",
+          "type": "qcm",
+          "question": "Your attachment alarm goes off:",
+          "options": [
+            "Only for real threats",
+            "Faster than your thinking, and it prefers 100 false alarms to one missed threat",
+            "Only in the evening",
+            "After careful thought"
+          ],
+          "bonneReponse": 1,
+          "feedback": "remember the speed: it's what explains why a cycle starts before anyone has decided anything."
+        },
+        {
+          "id": "ATT.4.S1.R3",
+          "type": "qcm",
+          "question": "The alarm's 2 automatic buttons are:",
+          "options": [
+            "Attack and defense",
+            "Protest (turning the volume up) and deactivation (turning the volume off)",
+            "Silence and speech",
+            "Reason and emotion"
+          ],
+          "bonneReponse": 1,
+          "feedback": "these 2 buttons are the 2 basic steps of the dance this level is going to show you."
+        },
+        {
+          "id": "ATT.4.S1.R4",
+          "type": "qcm",
+          "question": "«p»'s distance speaks above all about:",
+          "options": [
+            "Your worth",
+            "The state of their system, probably an alarm managed by shutting down",
+            "The end of the relationship",
+            "Chance"
+          ],
+          "bonneReponse": 1,
+          "feedback": "this sentence takes on a new dimension today: in a cycle, «p»'s distance is often a response to your own move, and the reverse is true too."
+        },
+        {
+          "id": "ATT.4.S1.R5",
+          "type": "vrai_faux",
+          "affirmation": "After 3 levels, I can now tell «p» their attachment style with certainty.",
+          "bonneReponse": false,
+          "feedback": "still no, and still for the same reason: you read outputs, never the inside. Good news: this level doesn't need certainty about «p». It only needs your own position and a hypothesis. You have both."
+        }
+      ],
+      "fiche": {
+        "titre": "the two-person machine",
+        "resume": "Promise kept: your first move and «p»'s fit together like 2 gears. **Your move sets off «p»'s alarm, and theirs sets off yours.** You push, «p» pulls back. That pullback makes you push harder, and «p» pulls back further. **Nobody decided to dance.** **The problem is neither you nor «p»: it's the loop.** And a machine can be taken apart.",
+        "contenu": "Promise kept: your first move and «p»'s fit together like 2 gears. Together they form a cycle with a life of its own, and you're going to learn to watch it run live, to give it a name, and to make it your common enemy instead of staying each other's enemy.\n\nLet's put it together. For 3 levels, you've been collecting spare parts: your first move (level 1), your alarm and its 2 buttons (level 2), the reading of «p»'s system (level 3). Here is the machine they make, and it's the big discovery of couples research: **your move is a trigger for «p»'s alarm, and «p»'s move is a trigger for yours**. You move closer with insistence, «p»'s alarm rings, «p» steps back. That step back sets off your own alarm, so you take 2 steps forward, and «p» takes 3 steps back. **Nobody decided to dance.** The dance started on its own, faster than 2 thoughts put together.\n\nHence the conclusion that changes everything, and that therapists have placed at the heart of their method: in a couple caught in a cycle, **the problem is neither of the 2 people. The problem is the loop**, this third presence that feeds on both alarms and is **stronger than both wills as long as it stays invisible**. You don't have a personality problem. You don't even have, first of all, a communication problem. **You have a machine, and a machine can be taken apart**: its forms (session 2), its hidden engine (session 3), its name (session 4), its way out (session 5).",
+        "source": "Source : Sue Johnson (Serre-moi fort, les dialogues du démon et le cycle comme véritable adversaire)."
+      },
+      "exercices": [
+        {
+          "id": "ATT.4.S1.E1",
+          "type": "remise_en_ordre",
+          "consigne": "Put one full turn of the machine in order.",
+          "items": [
+            "That pullback sets off your own alarm",
+            "Your alarm rings over an uncertainty",
+            "«p»'s alarm rings in turn and «p» pulls back",
+            "Your first move starts: you move closer with insistence",
+            "You push harder: the next turn begins"
+          ],
+          "ordreCorrect": [1, 3, 2, 0, 4],
+          "feedback": "reread the loop: each move from one sets off the other's. That's why we look in vain for \"who started it\": the machine has no first link, only turns."
+        },
+        {
+          "id": "ATT.4.S1.E2",
+          "type": "qcm",
+          "question": "In a couple caught in a negative cycle, the problem is:",
+          "options": [
+            "The person who pursues",
+            "The person who withdraws",
+            "The cycle itself: a loop that feeds on both alarms and is stronger than both wills as long as it stays invisible",
+            "A lack of love"
+          ],
+          "bonneReponse": 2,
+          "feedback": "this is the most important reversal in the whole dimension. As long as the enemy is the other person, each of you defends yourself and the machine speeds up. As soon as the enemy is the loop, you can fight on the same side."
+        },
+        {
+          "id": "ATT.4.S1.E3",
+          "type": "association",
+          "consigne": "Match each piece you picked up in earlier levels to its role in the machine.",
+          "gauche": [
+            "Your first move (level 1)",
+            "The speed of your alarm (level 2)",
+            "Your map of triggers (level 2)",
+            "Your hypothesis about «p»'s move (level 3)"
+          ],
+          "droite": [
+            "It explains why the dance starts before any decision",
+            "It's your basic step in the dance",
+            "They're the matches that start the first turn",
+            "It's the other half of the machine, to keep as a hypothesis"
+          ],
+          "paires": [[0, 1], [1, 0], [2, 2], [3, 3]],
+          "feedback": "nothing you learned was decorative: each level set down a piece of this machine. This is exactly the moment your level 1 answer has been following you for."
+        },
+        {
+          "id": "ATT.4.S1.E4",
+          "type": "qcm",
+          "contexte": "You bring up the monthly budget on a Tuesday night. «p» answers \"we'll see later\" without looking up. You push, a little harder. «p» picks up their phone and leaves the room. You throw a curt sentence toward the hallway.",
+          "question": "In the sense of this session, what just happened?",
+          "options": [
+            "«p» is running from their responsibilities, period",
+            "You're too pushy, period",
+            "3 turns of the machine in 40 seconds: pushing, pulling back, pushing harder, pulling back further, and the 2 alarms set each other off",
+            "A normal conversation about money"
+          ],
+          "bonneReponse": 2,
+          "feedback": "the first 2 options are the readings each of you makes from inside the dance: each person sees the other's step, never the whole. The third is the view from the balcony, and it's the only one from which you can act. The budget itself stays on the table: you'll come back to it, but not while the machine is running."
+        },
+        {
+          "id": "ATT.4.S1.E5",
+          "type": "auto_positionnement",
+          "question": "In your most frequent loop, when tension rises, your dominant position is:",
+          "options": [
+            "Pursuit: I follow up, I insist, I want to settle it now, I raise my voice if I have to",
+            "Withdrawal: I close down, I cut it short, I move away, I put it off until later",
+            "Alternating: I pursue on some topics, I withdraw on others",
+            "I don't know yet: I need to observe with this level's glasses"
+          ],
+          "feedbacksParOption": [
+            "pursuit is the position that's seen the most and understood the least: people read aggression where there's mostly an alarm crying \"answer me\". Session 3 will show you what your pursuit protects, and session 5 the sidestep that changes everything.",
+            "withdrawal is the most misjudged position in the dance: people read indifference where there's most often protection. Session 3 will put things back in their place, and session 5 will give you a sidestep made to measure.",
+            "alternating is more common than you'd think: the position often depends on the topic and on who has the most to lose on it. Keep in the back of your mind one topic where you pursue and one where you withdraw: the session 4 map will make room for them.",
+            "an honest and perfectly valid answer: a position is easier to see with the vocabulary than before it. Come back and change your answer after session 2 if things become clear: the map can wait."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "ATT.4.F1",
+        "texte": "Your move sets off «p»'s alarm, «p»'s move sets off yours: the cycle is a machine with no first link. The problem is neither you nor «p»: it's the loop, and it doesn't survive being seen."
+      },
+      "action": {
+        "declencheur": "the next micro-tension with «p», even a tiny one (a tone, a sigh, a door).",
+        "action": "go up to the balcony for 10 seconds: instead of looking at what «p» just did, look for the turn before: \"whose move came before this move?\". You're not looking for a culprit, you're looking for the gear.",
+        "variante": "tonight, when things are calm, tell each other about an old argument with nothing at stake, and try to replay it together in machine turns (\"I did this, your alarm did that, so mine did that\"). No looking for who started it: that question has no answer, and that's today's very lesson."
+      },
+      "aDemain": "Tomorrow, the 3 faces of the machine: there are 3 possible dances, and the most dangerous one is the one that makes no noise."
+    },
+    {
+      "numero": 2,
+      "titre": "the 3 dances",
+      "rappels": [
+        {
+          "id": "ATT.4.S2.R1",
+          "type": "qcm",
+          "question": "Looking for \"who started it\" in a cycle is pointless because:",
+          "options": [
+            "It's always the same person",
+            "The machine has no first link: each move answers the move before, in a loop",
+            "Nobody ever remembers",
+            "Understanding it doesn't matter anyway"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.4.S2.R2",
+          "type": "vrai_faux",
+          "affirmation": "In a couple caught in a cycle, the real problem is the person whose alarm rings the loudest.",
+          "bonneReponse": false,
+          "feedback": "the problem is the loop itself, which feeds on both alarms. It's the loop you'll learn to recognize today under its 3 disguises."
+        }
+      ],
+      "fiche": {
+        "titre": "the most dangerous dance makes no noise",
+        "resume": "3 dances keep coming back. **Find the bad guy**: attack against attack, and the original topic disappears. **The protest polka**: pursuit against withdrawal, the most common, each step feeding the other. **Freeze and flee**: withdrawal against withdrawal, a calm that isn't really peace. **A couple that no longer argues isn't always at peace: sometimes, they've just stopped protesting.**",
+        "contenu": "Researchers have filmed couples in tension for years, and the same 3 dances show up everywhere. They have a name: **the demon dialogues**.\n\n**Find the bad guy**: attack against attack. Each of you pursues, the reproaches answer each other and go up a notch with every turn (\"you never do anything\" against \"and what about you\"), and the original topic disappears under the trial. It's the noisiest dance, often a doorway into the others.\n\n**The protest polka**: pursuit against withdrawal. It's the most common, and the machine from session 1 is its exact mechanism: one person turns the volume up (follow-ups, reproaches, questions), the other turns it off (silence, screens, leaving the room), and each step feeds the opposite step. Important point: **the position says nothing about how strong the feelings are**. The person withdrawing doesn't love less, they protect differently, as you've known since level 3.\n\n**Freeze and flee**: withdrawal against withdrawal. Nobody pursues anymore. The evenings are calm, polite, parallel. From the outside, it looks like peace. In reality it's **the most advanced dance**: it often appears when the person who was pursuing has finally given up, and both alarms have chosen to shut down. **A couple that never argues anymore isn't necessarily at peace: sometimes, they've just stopped protesting.**\n\nGood news to finish: **the 3 dances come apart with the same tools**, and real calm, the kind that isn't giving up, can be learned. That's the whole point of what comes next.",
+        "source": "Source : Sue Johnson (Serre-moi fort, les 3 dialogues du démon)."
+      },
+      "exercices": [
+        {
+          "id": "ATT.4.S2.E1",
+          "type": "association",
+          "consigne": "Match each dance to its signature.",
+          "gauche": [
+            "Find the bad guy",
+            "The protest polka",
+            "Freeze and flee"
+          ],
+          "droite": [
+            "Pursuit against withdrawal: a volume going up against a volume going off",
+            "Withdrawal against withdrawal: a polite calm that looks like peace without being it",
+            "Attack against attack: the reproaches go up a notch with every turn, and the original topic disappears"
+          ],
+          "paires": [[0, 2], [1, 0], [2, 1]],
+          "feedback": "keep the third one above all: it's the one nobody spots, precisely because it makes no noise. A comfortable silence and a silence of giving up look alike from the outside. The difference is on the inside, and session 3 will teach you to feel it."
+        },
+        {
+          "id": "ATT.4.S2.E2",
+          "type": "qcm",
+          "contexte": "For 2 weeks, your evenings have been calm. Each of you on a screen, the exchanges polite and practical (\"is there any rice left?\"), and nobody brings up the topic that caused trouble last month. No argument, no visible tension.",
+          "question": "Identify the dance:",
+          "options": [
+            "The couple is doing better: proof, no more arguments",
+            "Find the bad guy",
+            "The protest polka",
+            "Freeze and flee, probably: both volumes are off, and the calm looks more like giving up than peace"
+          ],
+          "bonneReponse": 3,
+          "feedback": "the word \"probably\" still applies: a calm can also be real rest. The clue that leans toward freeze and flee: the topic that caused trouble wasn't settled, it was abandoned. Peace settles topics or sets them aside, while giving up makes them disappear."
+        },
+        {
+          "id": "ATT.4.S2.E3",
+          "type": "qcm",
+          "contexte": "You're organizing the weekend at your parents'. You follow up with «p» for the third time about the departure time. «p»'s answers get shorter with each follow-up, until the final \"whatever you want\", dropped while leaving the kitchen.",
+          "question": "Which dance, and which steps?",
+          "options": [
+            "Find the bad guy: you're attacking each other",
+            "The polka: you're at the pursuit pole (the volume goes up), «p» at the withdrawal pole (the volume goes off), and each step feeds the other",
+            "Freeze and flee: nobody's talking anymore",
+            "No dance: it's just logistics"
+          ],
+          "bonneReponse": 1,
+          "feedback": "notice this detail of the polka: the final \"whatever you want\" sounds like an answer, when it's really the volume finishing its shutdown. And your next follow-up, perfectly understandable, will tell «p»'s alarm to shut down even more. That's why you don't get out of a polka by dancing it better: you get out by changing steps, session 5."
+        },
+        {
+          "id": "ATT.4.S2.E4",
+          "type": "vrai_faux",
+          "affirmation": "In the polka, the person withdrawing cares less about the relationship than the person pursuing.",
+          "bonneReponse": false,
+          "feedback": "the position doesn't measure attachment, it shows a protection strategy (you've known this since levels 1 and 3). Many people who withdraw care enormously about the bond: that's exactly why they run from the moments when they feel like they're failing at it."
+        },
+        {
+          "id": "ATT.4.S2.E5",
+          "type": "tri",
+          "consigne": "Sort each clue: \"protest polka\" or \"freeze and flee\".",
+          "categories": ["protest polka", "freeze and flee"],
+          "items": [
+            {
+              "texte": "Follow-ups getting louder against answers getting shorter",
+              "categorie": 0
+            },
+            {
+              "texte": "Two full calendars that no longer cross, with no one complaining",
+              "categorie": 1
+            },
+            {
+              "texte": "\"You never listen to me\" against headphones going back on",
+              "categorie": 0
+            },
+            {
+              "texte": "All the sensitive topics have quietly disappeared from the conversations",
+              "categorie": 1
+            },
+            {
+              "texte": "A door slamming after a barrage of questions",
+              "categorie": 0
+            },
+            {
+              "texte": "Polite, practical, parallel evenings, for weeks now",
+              "categorie": 1
+            }
+          ],
+          "feedback": "the criterion is simple: as long as one person is still turning the volume up, it's the polka. When nobody turns it up anymore, the dance has changed. And the polka is actually the better sign: someone is still protesting, so someone is still fighting for the bond."
+        }
+      ],
+      "memo": {
+        "id": "ATT.4.F2",
+        "texte": "3 dances: find the bad guy (attack-attack), the polka (pursuit-withdrawal, the most common), freeze and flee (withdrawal-withdrawal, the quietest and often the most advanced). Your position in the dance never tells how strong the feelings are."
+      },
+      "action": {
+        "declencheur": "tonight, in a calm moment.",
+        "action": "spot your dominant dance of the last 3 months, in one sentence: \"for us, it's mostly [find the bad guy / the polka / freeze and flee / a mix], especially when [context]\". Keep it: it's the second line of your session 4 map.",
+        "variante": "show each other the 3 dances from the lesson card and ask each other, lightly: \"which one are we dancing right now?\". If you agree with a smile, you've already gone up to the balcony together: it's exactly the move this level builds."
+      },
+      "aDemain": "Tomorrow, lifting the hood: what each of you hides under your dance step, and why the wall and the reproaches are made of the same material."
+    },
+    {
+      "numero": 3,
+      "titre": "the cycle's hidden engine",
+      "rappels": [
+        {
+          "id": "ATT.4.S3.R1",
+          "type": "qcm",
+          "question": "The quietest dance, and often the most advanced:",
+          "options": [
+            "Find the bad guy",
+            "The protest polka",
+            "Freeze and flee: nobody turns the volume up anymore",
+            "The tango"
+          ],
+          "bonneReponse": 2
+        },
+        {
+          "id": "ATT.4.S3.R2",
+          "type": "vrai_faux",
+          "affirmation": "The person at the pursuit pole necessarily cares more about the relationship.",
+          "bonneReponse": false,
+          "feedback": "the position shows a protection strategy, never an amount of love. And today you'll see that under both positions, you find exactly the same thing."
+        }
+      ],
+      "fiche": {
+        "titre": "the wall and the reproaches are made of the same material",
+        "resume": "Each position has **a surface and an underside**. Under pursuit: **\"do I still matter?\"**. Under withdrawal: **\"I let you down, I'd rather stay quiet than make it worse\"**. The cycle's fuel: **each person only sees the other's surface**. A surprising result: **in a cycle, both are afraid**. The wall and the reproaches are made of the same material: protection.",
+        "contenu": "Let's open the hood of the machine. If you've done the Communication and listening dimension, its level 8 taught you to hear the primary emotion under the words. Here is its exact role in the cycle, the piece this engine was waiting for.\n\nEach position has **a surface and an underside**. The person pursuing shows the reproach, the criticism, the insistence. Underneath, almost always the same primary fear: **\"do I still matter? am I losing you?\"**. The person withdrawing shows the wall, the flat calm, the \"everything's fine\". Underneath, an equally primary fear: **\"I never get it right, I let you down, so I'd rather stay quiet than make it worse\"**. Two fears that look alike: **losing the other, letting the other down**.\n\nHere is the cycle's exact fuel: **each person only sees the other's surface**. The person pursuing sees a wall, never the fear of letting down that builds it, so they pursue harder. The person withdrawing sees an attack, never the fear of losing that launches it, so they move further away. **The cycle runs on secondary emotions and starves the primary ones**: the longer the machine runs, the less chance the 2 fears have of meeting, even though they would understand each other at first glance.\n\nHence the most surprising idea of the level: **in a cycle, both are afraid, including the person who seems to feel nothing**. The wall is made of the same material as the reproaches: **protection**. The day one of the 2 fears shows itself openly, the machine stalls. That's exactly the sidestep of session 5.",
+        "source": "Sources : Sue Johnson (Serre-moi fort, les émotions primaires sous les positions), en prolongement des acquis de Communication niveau 8."
+      },
+      "exercices": [
+        {
+          "id": "ATT.4.S3.E1",
+          "type": "association",
+          "consigne": "Match each surface to its most likely underside.",
+          "gauche": [
+            "\"I can never count on you anyway\" (pursuit pole)",
+            "The silence, eyes on the phone, during the storm (withdrawal pole)",
+            "\"Forget it, there's no problem\" (withdrawal pole)",
+            "The third follow-up in an hour, sharper than the first 2 (pursuit pole)"
+          ],
+          "droite": [
+            "\"I'm losing you and nobody's answering\"",
+            "\"Whatever I say makes things worse: I'd rather not break anything more\"",
+            "\"If I show that it affects me, I'll go under too\"",
+            "\"Do I still matter enough for you to answer?\""
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "reread the 4 undersides: not one of them speaks against the other person. All 4 speak of fear for the bond. That's exactly what the surfaces hide, and it's why the translation you just did is the most valuable skill of this level."
+        },
+        {
+          "id": "ATT.4.S3.E2",
+          "type": "qcm",
+          "question": "The cycle's exact fuel is:",
+          "options": [
+            "A lack of love",
+            "The fact that each person only sees the other's surface: a wall instead of a fear of letting down, an attack instead of a fear of losing",
+            "Money topics",
+            "Fatigue only"
+          ],
+          "bonneReponse": 1,
+          "feedback": "and it's very good news: the fuel isn't a flaw in the people, it's a lack of visibility. You can't change a personality, but you can make a fear visible. And the machine doesn't survive that."
+        },
+        {
+          "id": "ATT.4.S3.E3",
+          "type": "qcm",
+          "contexte": "Guests arrive tomorrow. You ask for help getting ready, and «p» answers \"yeah yeah\" without moving from the couch. Twenty minutes later, you blow up (\"I do everything, as usual\") and «p» puts on headphones.",
+          "question": "Double reading: what does each person see, and what does each person live?",
+          "options": [
+            "You see laziness, «p» sees aggression, and both readings are right",
+            "You see a wall (\"yeah yeah\" then the headphones) without seeing what it protects. «p» sees an attack (\"I do everything\") without seeing the fear of not mattering that launches it: each of you reacts to a surface",
+            "There's nothing to read, it's just a bad evening",
+            "The double reading proves you're incompatible"
+          ],
+          "bonneReponse": 1,
+          "feedback": "notice that the whole scene rests on 2 surfaces answering each other. And note for later: \"I do everything, as usual\" is a sentence of fear disguised as a sentence of accounting. Session 5 will give you its open version, the one that stops the machine instead of feeding it."
+        },
+        {
+          "id": "ATT.4.S3.E4",
+          "type": "vrai_faux",
+          "affirmation": "The person withdrawing, behind their apparent calm, often feels as little as they show.",
+          "bonneReponse": false,
+          "feedback": "you've known the answer since level 2: deactivation isn't calm, it's an alarm forced off, and the body stays activated behind the facade. In the cycle, that changes everything: the wall isn't empty, it's full, and that's exactly why it holds so well."
+        },
+        {
+          "id": "ATT.4.S3.E5",
+          "type": "qcm_multi",
+          "question": "Why do the 2 primary fears almost never meet in an active cycle (2 answers)?",
+          "options": [
+            "Because each person only shows their surface: reproach or wall, never the fear",
+            "Because fears don't really exist",
+            "Because the longer the machine runs, the more dangerous showing your fear seems: the worst moment to open up is exactly the one when you'd need it most",
+            "Because the 2 fears are incompatible"
+          ],
+          "bonnesReponses": [0, 2],
+          "feedback": "the first describes the mechanism, the third describes the trap of the moment: the cycle makes vulnerability more and more necessary and less and less likely, at the same time. That's why you don't count on in-the-moment courage in the middle of the storm: you prepare the way out when things are calm, with a map. Which is exactly tomorrow."
+        }
+      ],
+      "memo": {
+        "id": "ATT.4.F3",
+        "texte": "Under pursuit: \"do I still matter?\". Under withdrawal: \"I'd rather stay quiet than make it worse\". Two fears that look alike and that the cycle keeps from meeting: it runs on surfaces and starves what's underneath."
+      },
+      "action": {
+        "declencheur": "the next time you see «p»'s surface (a wall, a reproach, an \"it's nothing\").",
+        "action": "do the hood translation, in your head: \"what fear, probably, is under this surface?\". Always with the word \"probably\", always for yourself: it's a reading to understand, not an announcement.",
+        "variante": "do the translation the other way too, on yourself: \"what fear is under MY last surface?\". It's the half of the work you control 100%, and it's the one that best prepares session 5.",
+        "varianteLabel": "Reinforced solo variation"
+      },
+      "aDemain": "Tomorrow, the move that changes the balance of power: giving the machine a name, and building the map you'll keep."
+    },
+    {
+      "numero": 4,
+      "titre": "naming the common enemy",
+      "rappels": [
+        {
+          "id": "ATT.4.S4.R1",
+          "type": "qcm",
+          "question": "Under the wall of the person withdrawing, you most often find:",
+          "options": [
+            "Genuine indifference",
+            "A primary fear: \"I let you down, I'd rather stay quiet than make it worse\"",
+            "Cold calculation",
+            "Nothing at all"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.4.S4.R2",
+          "type": "vrai_faux",
+          "affirmation": "The cycle runs on primary emotions.",
+          "bonneReponse": false,
+          "feedback": "it runs on surfaces (the secondary ones: reproaches, walls) and starves the primary ones (the fears). The day a fear shows itself openly, the machine stalls."
+        }
+      ],
+      "fiche": {
+        "titre": "a named enemy is an enemy with a size",
+        "resume": "The move that changes everything: **give your machine a name**. \"The spiral\", \"the merry-go-round\", \"Tuesday night's polka\". **The problem is the problem, the person is not the problem**: you go from \"you against me\" to **\"us against it\"**. A named enemy has a size, so it becomes beatable. Safeguard: **\"it's the cycle\" must never be used to sweep away a real topic**.",
+        "contenu": "You now know what the machine is, its 3 forms, its engine. Here is the move that changes the balance of power, borrowed from narrative therapy: **externalization**. The principle fits in one sentence: **the problem is the problem, the person is not the problem**. If you've done the Communication and listening dimension, you practiced this move in level 9 by naming your perpetual disagreement. Here it is applied to your loop. Therapists have made it a pillar of their method: **couples who get through it talk about the cycle, not only inside the cycle**.\n\nIn practice: **give your machine a name**. A real name, concrete, your own, with a touch of humor if possible: \"the spiral\", \"the merry-go-round\", \"Tuesday night's polka\", \"the vacuum\". This isn't a gimmick. Naming turns the loop into a third party: you go from **\"you against me\" to \"us against it\"**. And here's today's surprising idea: **giving a nearly funny name to what makes you suffer doesn't minimize anything, it shrinks the enemy**. A named enemy has a size, habits, peak hours: it becomes predictable, so beatable. Humor creates distance without hurting the bond.\n\nOne safeguard, and it's a serious one: **\"it's the cycle\" must never be used to sweep away the real topic**. The cycle is how you lose each other along the way, not proof that the road doesn't matter. The budget, the guests, the evening workload: these topics stay real and deserve their conversations, once the machine is stopped. Using the cycle's name to close a debate is **the level 3 weapon-reading under another name**, and it's just as off-limits.",
+        "source": "Sources : Michael White (l'externalisation, thérapie narrative), Sue Johnson (parler du cycle plutôt que dans le cycle)."
+      },
+      "exercices": [
+        {
+          "id": "ATT.4.S4.E1",
+          "type": "qcm",
+          "question": "Externalization means:",
+          "options": [
+            "Talking about your problems outside the couple",
+            "Treating the problem as a third party separate from the people: the problem is the problem, the person is not the problem",
+            "Finding an outside culprit",
+            "Avoiding topics that cause trouble"
+          ],
+          "bonneReponse": 1,
+          "feedback": "it's the same move you've been using since level 1 without knowing it: \"my system is lighting up\" instead of \"I'm a pain\" was already externalization. Today, it scales up to the couple."
+        },
+        {
+          "id": "ATT.4.S4.E2",
+          "type": "tri",
+          "consigne": "Sort each use of the cycle's name: \"use that unites\" or \"use that disqualifies\".",
+          "categories": ["use that unites", "use that disqualifies"],
+          "items": [
+            {
+              "texte": "\"The merry-go-round is starting up, can we take a 10-minute break?\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"That's your cycle talking again, what you're saying doesn't count\"",
+              "categorie": 1
+            },
+            {
+              "texte": "\"I think we danced the polka last night: want to replay the scene when things are calm?\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"No point talking about the budget, it's just the spiral\"",
+              "categorie": 1
+            },
+            {
+              "texte": "\"The vacuum got us twice this week: it's strong right now\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"See, you're doing it again, that's exactly what the app calls pursuit\"",
+              "categorie": 1
+            }
+          ],
+          "feedback": "the line is clear: the name that unites talks about \"us against it\" and leaves real topics open. The name that disqualifies talks about \"you\" and closes topics. Look at the fourth: sweeping away the budget in the spiral's name is letting the cycle win without even playing."
+        },
+        {
+          "id": "ATT.4.S4.E3",
+          "type": "qcm",
+          "contexte": "«p» tells you, calmly, that your repeated cancellations of your evenings together because of work are becoming a real problem. You feel the tension rising and you answer: \"careful, we're about to enter our cycle here\".",
+          "question": "Why is this answer a trap, even though it uses the right vocabulary?",
+          "options": [
+            "Because you should have said \"polka\" and not \"cycle\"",
+            "Because there's no cycle in sight: «p» is calmly raising a real topic, and invoking the cycle here is used to dodge the topic, not to protect the bond",
+            "Because you should never talk about the cycle in front of «p»",
+            "Because «p» has no right to criticize your work"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the test is simple: is a machine running (2 alarms, escalation, surfaces answering each other), or is a person calmly raising a topic? Here, it's a topic. The right answer sounds like: \"you're right to bring it up, and it stirs me a little: I'm listening\". The program's vocabulary protects the bond, never your comfort."
+        },
+        {
+          "id": "ATT.4.S4.E4",
+          "type": "vrai_faux",
+          "affirmation": "Giving our cycle a slightly funny name risks minimizing our pain.",
+          "bonneReponse": false,
+          "feedback": "it's the opposite that happens: the name shrinks the enemy, not the pain. An opponent without a name is everywhere and limitless. \"Sunday night's merry-go-round\" has outlines, schedules, weak points. And the smile it brings out is already a sidestep out of the dance."
+        },
+        {
+          "id": "ATT.4.S4.E5",
+          "type": "qcm_multi",
+          "question": "What should a good cycle map contain (2 answers)?",
+          "options": [
+            "The positions and triggers of both dancers, with «p»'s remaining hypotheses",
+            "The list of «p»'s faults, dated and signed",
+            "The cycle's name and the truce phrase that calls it out",
+            "A final verdict on each person's attachment style"
+          ],
+          "bonnesReponses": [0, 2],
+          "feedback": "a map is for finding your way, never for holding a trial (the second option) or for engraving labels (the last, and you've known the rule since level 1: magnifying glass, not stamp). Positions, matches, probable fears, name, truce: 5 lines, and you're equipped. Which is exactly today's action."
+        }
+      ],
+      "memo": {
+        "id": "ATT.4.F4",
+        "texte": "Naming the cycle turns it into a third party: you go from \"you against me\" to \"us against it\", and a named enemy has a size. But \"it's the cycle\" never sweeps away a real topic: the machine tells how you lose each other, not that the road doesn't matter."
+      },
+      "action": {
+        "declencheur": "tonight, 10 quiet minutes.",
+        "action": "write your cycle's map, 5 lines, to keep in your notes like a precious object:\n1. Our cycle is called: [a name of your own, concrete, with a touch of humor if possible]\n2. Our positions when it's running: me, rather [your position, session 1]; «p», probably [your level 3 hypothesis]\n3. Our favorite matches: [your main trigger, taken from your level 2 map] / [«p»'s, as a hypothesis]\n4. What each of us protects, probably: [your primary fear] / [«p»'s, a gentle hypothesis]\n5. Our truce phrase: \"[the short sentence that names the cycle and calls for a truce, for example: the merry-go-round is here, shall we get off?]\"",
+        "variante": "build the map together, each of you filling in only YOUR own lines (position, match, fear). The other person's boxes stay their territory. Plan to reread the map at your weekly check-in if you have one, or at a calm moment you choose together.",
+        "varianteBis": "fill in the whole map, marking «p»'s lines with an honest \"hypothesis\". A half-confirmed map already guides you much better than no map at all, and your own lines are enough for tomorrow's sidestep.",
+        "varianteBisLabel": "Solo variation (complete and fully valid)"
+      },
+      "aDemain": "Tomorrow, the big finale of the level: stepping out of the dance while it's playing, and discovering why a single dancer is enough to change the whole dance."
+    },
+    {
+      "numero": 5,
+      "titre": "changing steps mid-dance",
+      "rappels": [
+        {
+          "id": "ATT.4.S5.R1",
+          "type": "qcm",
+          "question": "\"No point talking about the budget, it's just the spiral.\" This sentence is:",
+          "options": [
+            "A good use of the cycle's name",
+            "A use that disqualifies: the cycle's name is used here to sweep away a real topic",
+            "The ideal truce phrase",
+            "Proof of mastering the program"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.4.S5.R2",
+          "type": "vrai_faux",
+          "affirmation": "On the cycle map, the lines about «p» are established facts.",
+          "bonneReponse": false,
+          "feedback": "they're hypotheses, marked as such, and they stay that way until «p» has confirmed them. The map guides, it doesn't judge."
+        }
+      ],
+      "fiche": {
+        "titre": "a single dancer is enough to change the dance",
+        "resume": "The exit in 3 steps. **Spot**: your level 2 signal detects the cycle. **Name**: your map's truce phrase. **Sidestep**: say the underside, or give a sign of life instead of the wall. **The cycle needs 2 moves to run: it doesn't survive a single dancer.** Success means seeing the machine and keeping the bond.",
+        "contenu": "The last piece, the most beautiful: **the live exit**. It comes in 3 steps, and you already have each of them.\n\n**Spot \"here we are\".** Your first signal from level 2 (the body, the thoughts, the gestures) is your cycle detector: when it lights up around «p» and the surfaces start answering each other, the machine is starting. Your level 1 reflex comes back, in couple version: **\"our cycle just lit up\"**.\n\n**Name it**, out loud if possible: it's your map's truce phrase (\"the merry-go-round is here, shall we get off?\"). Under your breath otherwise: naming it for yourself already stops your own gear.\n\n**Sidestep**: one single move out of your position. For pursuit: **say the underside instead of the surface** (\"I'm pushing because I'm afraid of no longer mattering\", instead of the next reproach). For withdrawal: **give a sign of life instead of the wall** (\"I'm here, I'm not running, I need 10 minutes and I'll come back\"). One step is enough, and here's why, it's the strongest idea of the level: **the cycle needs both moves to run. It doesn't survive a single dancer.** If your follow-up doesn't come, the withdrawal has nothing left to run from. If the wall opens a crack, the pursuit has nothing left to push against. You don't control the dance, but you control your step, and **your step is half the dance**.\n\nAnd let's agree once and for all on what winning means: **succeeding, tonight, means having seen the cycle and kept the bond**. Not solving the budget, not settling the guest question: those topics will get their conversation, when things are calm. Missing the exit and naming it afterward (\"yesterday, that was the merry-go-round, and I think my fear was saying...\") is worth almost as much: each cycle named, even late, teaches the machine that it's been seen. **A machine that's been seen is a machine that stalls earlier and earlier.**",
+        "source": "Sources : Sue Johnson (Serre-moi fort, sortir du cycle par la vulnérabilité), en écho aux fenêtres du niveau 2."
+      },
+      "exercices": [
+        {
+          "id": "ATT.4.S5.E1",
+          "type": "qcm",
+          "question": "The 3 steps of the live exit:",
+          "options": [
+            "Attack, defend, win",
+            "Spot \"here we are\", name it (the truce), sidestep out of your position",
+            "Stay quiet, wait, forget",
+            "Analyze, diagnose, announce"
+          ],
+          "bonneReponse": 1,
+          "feedback": "notice the resemblance to feel, name, choose from level 2: it's the same window, at the couple's scale. You're not learning a new move, you're widening one you already have."
+        },
+        {
+          "id": "ATT.4.S5.E2",
+          "type": "association",
+          "consigne": "Match each position to its sidestep.",
+          "gauche": [
+            "Pursuit (the volume going up)",
+            "Withdrawal (the volume going off)"
+          ],
+          "droite": [
+            "Giving a sign of life instead of the wall: \"I'm here, I'm not running, I need 10 minutes and I'll come back\"",
+            "Saying the underside instead of the surface: \"I'm pushing because I'm afraid of no longer mattering to you\""
+          ],
+          "paires": [[0, 1], [1, 0]],
+          "feedback": "both sidesteps follow the same principle: showing a piece of the underside (session 3's engine) instead of the next surface. It's surprising, and that's exactly why it works: the machine only knows how to dance with surfaces."
+        },
+        {
+          "id": "ATT.4.S5.E3",
+          "type": "qcm",
+          "contexte": "Saturday, putting together flat-pack furniture. The instructions are fighting back, the tone rises over the right way to do it, you feel your throat tighten (your signal) and your third curt remark getting ready.",
+          "question": "Window open: what does the guided version look like?",
+          "options": [
+            "Let the third remark go, it's ready",
+            "Spot it (\"the merry-go-round is starting\"), name it out loud with your truce phrase, and take your sidestep: \"I'm getting worked up over the instructions but I think what I really need is for us to get this done together\"",
+            "Leave the room without a word so as not to make things worse",
+            "Prove your assembly method is the right one, with figures to back it up"
+          ],
+          "bonneReponse": 1,
+          "feedback": "note that the sidestep doesn't fix the instructions: it stops the machine, and the furniture goes together much better as a team than one against one. And if the truce phrase pulls a smile out of you along the way, the cycle just lost big: it can't dance on shared humor."
+        },
+        {
+          "id": "ATT.4.S5.E4",
+          "type": "vrai_faux",
+          "affirmation": "If «p» isn't taking part in the program, working on the cycle is pointless: it takes 2 to stop a dance for 2.",
+          "bonneReponse": false,
+          "feedback": "it's the opposite, and it's the best news of the level: it takes 2 for the cycle to run, but one is enough for it to stall. If your step changes (a follow-up that becomes an underside, a wall that opens a crack), the machine loses half its fuel, and «p»'s step almost always changes in response, without having read a single line of the program."
+        },
+        {
+          "id": "ATT.4.S5.E5",
+          "type": "qcm_multi",
+          "question": "What counts as a win against the cycle (2 answers)?",
+          "options": [
+            "Having seen the machine and kept the bond, even if the evening's topic isn't settled",
+            "Having proven that «p» was wrong",
+            "Having named the cycle afterward, the next day, and set the topic aside for a calm conversation",
+            "Never having any tension again, starting this week"
+          ],
+          "bonnesReponses": [0, 2],
+          "feedback": "proving «p» wrong is a win INSIDE the cycle, so a win for the cycle. Never having tension again is an impossible promise, which only produces disappointment. The real wins are the first and the third: visible, repeatable, and they add up. Each cycle you see stalls earlier than the last: that's how, turn after turn, the machine stops."
+        }
+      ],
+      "memo": {
+        "id": "ATT.4.F5",
+        "texte": "Spot, name, sidestep: show a piece of the underside instead of the next surface. The cycle needs 2 moves to run: a single dancer changing steps is enough to make it stall. Success means seeing the machine and keeping the bond."
+      },
+      "action": {
+        "declencheur": "tonight, when you close the app.",
+        "action": "prepare your made-to-measure sidestep, one sentence, written in advance because mid-dance nothing can be improvised: if your position is pursuit, your underside sentence (\"I'm pushing because...\"). If it's withdrawal, your sign-of-life sentence (\"I'm here, I need... and I'll come back\"). Then your prediction for level 5: \"the next time [your cycle's name] starts, I predict I'll manage to [spot it / name it / take my sidestep / see it afterward]\". Level 5 will open by checking it.",
+        "variante": "read your 2 sidesteps to each other, when things are calm, once. Hearing them once in peacetime multiplies their chances of coming out in the middle of tension: the brain recognizes sentences it has already come across.",
+        "rappelStockage": {
+          "exerciceId": "ATT.4.S1.E5",
+          "etiquette": "Your position in the cycle (session 1)"
+        },
+        "saisie": {
+          "id": "ATT.4.S5.PRED",
+          "etiquette": "Your sidestep and your prediction",
+          "placeholder": "My sidestep: ... And the next time our cycle starts, I predict I'll manage to..."
+        }
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "ATT.4.Q1",
+        "type": "qcm",
+        "question": "In a couple caught in a negative cycle, the real adversary is:",
+        "options": [
+          "The person who pursues",
+          "The person who withdraws",
+          "The cycle itself: a loop that feeds on both alarms",
+          "The in-laws"
+        ],
+        "bonneReponse": 2
+      },
+      {
+        "id": "ATT.4.Q2",
+        "type": "qcm",
+        "question": "Looking for \"who started it\" is pointless because:",
+        "options": [
+          "Both are lying",
+          "The machine has no first link: each move answers the move before",
+          "It's always the withdrawal pole's fault",
+          "It's always the pursuit pole's fault"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.4.Q3",
+        "type": "qcm",
+        "question": "The 3 dances of the cycle:",
+        "options": [
+          "The tango, the waltz, the rock",
+          "Find the bad guy, the protest polka, freeze and flee",
+          "Attack, defense, flight",
+          "Denial, anger, acceptance"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.4.Q4",
+        "type": "qcm",
+        "question": "A couple that hasn't argued in months, where sensitive topics have disappeared from the conversations:",
+        "options": [
+          "Is necessarily at peace",
+          "May be dancing freeze and flee: a calm of giving up looks like peace without being it",
+          "Has solved all their problems",
+          "Never had a cycle"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.4.Q5",
+        "type": "qcm",
+        "question": "Under the surface of the person withdrawing (the wall, the \"it's nothing\"), you most often find:",
+        "options": [
+          "Real indifference",
+          "A primary fear: letting down, making things worse by talking",
+          "Contempt",
+          "Fatigue only"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.4.Q6",
+        "type": "qcm",
+        "question": "The cycle runs on:",
+        "options": [
+          "Primary emotions, which it loves",
+          "Surfaces (reproaches, walls), and it starves the primary fears, which never meet",
+          "Money topics exclusively",
+          "A lack of love"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.4.Q7",
+        "type": "qcm",
+        "question": "Naming your cycle (\"the merry-go-round\", \"the spiral\") is for:",
+        "options": [
+          "Minimizing the pain",
+          "Turning it into a third party: going from \"you against me\" to \"us against it\", and giving it a size",
+          "Shutting down awkward debates",
+          "Impressing «p»"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.4.Q8",
+        "type": "qcm",
+        "question": "«p» calmly raises a real topic that concerns you, and you answer \"we're entering our cycle here\". The problem:",
+        "options": [
+          "There isn't one, it's the right reflex",
+          "No machine is running: invoking the cycle is used here to dodge the topic, the couple version of using a reading as a weapon",
+          "You should have used the word \"polka\"",
+          "You should have said it louder"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.4.Q9",
+        "type": "qcm",
+        "question": "A gentle hypothesis is phrased:",
+        "options": [
+          "\"You're in full deactivation, it's obvious\"",
+          "\"I get the impression that [specific moment + impression], am I wrong?\", when things are calm and without technical vocabulary",
+          "\"We need to talk, right now\"",
+          "Only in writing"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.4.Q10",
+        "type": "qcm",
+        "question": "The window between the alarm and the steering wheel opens through:",
+        "options": [
+          "Pure willpower, on the first try",
+          "Repetition: feeling your first signal, naming, choosing, even afterward",
+          "The permanent absence of an alarm",
+          "Forbidding «p» from having any triggers"
+        ],
+        "bonneReponse": 1
+      }
+    ],
+    "messageValidation": "Level 4 passed, and it's the peak of the dimension: the piece of data you've carried since level 1, your first move, has found its place in the machine, the machine has a name, and you have a map and sidesteps. In level 5, a promise: stopping the cycle is a win, and keeping it from starting is a bigger one. You'll discover the 3 moves that build this security day to day, accessibility, responsiveness, engagement, so simple they fit in one question, are you there for me, and so powerful that therapists have made them the heart of their method. Your prediction is waiting for you there.",
+    "messageEchec": "Not yet, and it's the densest level of the dimension, the one where everything comes together: no surprise it takes 2 tries. Your 5 memo cards tell the whole story of the machine, from the first gear to the sidestep. Reread them calmly, then try again whenever you like: the questions will be waiting in a different order."
+  },
+  "special": null
+}

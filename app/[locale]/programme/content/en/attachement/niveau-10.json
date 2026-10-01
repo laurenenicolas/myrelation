@@ -1,0 +1,737 @@
+{
+  "id": "ATT.10",
+  "dimension": "attachement_securite",
+  "niveau": 10,
+  "titre": "becoming a secure base",
+  "phase": "co-creer",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "the home port",
+      "rappels": [
+        {
+          "id": "ATT.10.S1.R1",
+          "type": "qcm",
+          "question": "\"A hard time is an amplifier, not a judge\" means:",
+          "options": [
+            "A hard time reveals who was flawed",
+            "A hard time amplifies how you get through it: as a team it bonds you, in silos it wears you down",
+            "A hard time has no effect on a couple",
+            "You should go looking for hard times"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Keep the principle in mind: this last level is about the good days, and good days are amplifiers too."
+        },
+        {
+          "id": "ATT.10.S1.R2",
+          "type": "qcm",
+          "question": "The complete stress announcement contains:",
+          "options": [
+            "A sigh and some hope",
+            "The weather, the translation (\"it's not about you\"), a specific need",
+            "A list of complaints",
+            "A dignified silence"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.10.S1.R3",
+          "type": "vrai_faux",
+          "affirmation": "In a long-distance relationship, it's better to have big, intense conversations once in a while than small, regular signals.",
+          "bonneReponse": false,
+          "feedback": "Regularity beats intensity: the alarm loves what's predictable. Remember it, because this principle will be useful one last time today, in a completely different context."
+        },
+        {
+          "id": "ATT.10.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Checking your prediction",
+          "rappelStockage": {
+            "exerciceId": "ATT.9.S5.PRED",
+            "etiquette": "Your prediction from level 9",
+            "repli": "Think about the move from the program that you believe will stay with you the most."
+          },
+          "question": "So, now that you're at the last level: which move has really taken root between you?",
+          "options": [
+            "The one I predicted: it has become a reflex",
+            "A different one than expected: a move took hold without warning",
+            "Several are competing for the spot, I can't choose",
+            "None has really settled in yet"
+          ],
+          "feedbacksParOption": [
+            "Knowing yourself and your couple this well is exactly the skill that 10 levels build. Write it down somewhere: this move just earned the top spot in your charter.",
+            "That's the nicest kind of surprise: the moves that take hold on their own are the ones that answered a real need. This one was chosen by your daily life, not by your head: it will open the charter with perfect legitimacy.",
+            "Excellent problem: the session 5 charter has about ten spots. Keep your short list handy, it's already half written.",
+            "An honest answer, and more common than you'd think: moves settle in over months, not weeks. The session 5 charter is precisely the tool that turns \"learned\" into \"installed\": you'll see, that's its only job."
+          ],
+          "stocke": true
+        }
+      ],
+      "fiche": {
+        "titre": "the home port",
+        "resume": "Promise kept: after learning to receive security and then to build it, you will learn to give it and become a **secure base**. A bond has a double role: the **haven** to come back to, and the base to leave from. The central paradox: the more calmly you can depend on someone, the more **autonomous and daring** you become. The strongest couple goes far, and gladly comes back.",
+        "contenu": "Promise kept: after learning to receive security and then to build it, you will learn to give it: to become a secure base, the home port that people leave from to explore and come back to. And you will write the charter of your attachment: one page, yours, that gathers the whole journey.\n\nLook at the road you've covered: since level 1, almost everything you've built has faced the same direction, the haven. The place to come back to when things get rough: the answers of daily life, the calm of storms, the conversation underneath, the team of hard times. That's half of the work, the more urgent half. But an attachment bond plays a double role, and research established it from the very beginning: it is the haven you come back to, and the base you leave from. A home port isn't only for storms. It's first of all for departures.\n\nAnd here is the central paradox of this last level, one of the most surprising findings in research on couples: the more calmly you can depend on someone, the more autonomous, daring, and enterprising you become. Dependence that's well placed doesn't make you weak: it sets you free. People who are sure of their harbor sail farther, dare more, try more, precisely because they don't need to keep one eye on the shore. The strongest couple isn't the one that holds on the tightest: it's the one people leave from the farthest, and come back to the most gladly.\n\nThis last level flips the perspective once and for all: encouraging departures (session 2), staying available without clinging (session 3), avoiding the traps of the role (session 4), then writing your charter and heading out to open water (session 5)."
+      },
+      "exercices": [
+        {
+          "id": "ATT.10.S1.E1",
+          "type": "qcm",
+          "question": "The double role of a solid attachment bond:",
+          "options": [
+            "Loving and being loved",
+            "The haven you come back to when things get rough, and the base you leave from to explore when things are fine",
+            "Watching over and reassuring",
+            "Merging and lasting"
+          ],
+          "bonneReponse": 1,
+          "feedback": "And notice which of the 2 roles everyone forgets: the base. A couple is judged by how it gets through crises; research also judges it by how it launches its drives. This level completes exactly the missing half."
+        },
+        {
+          "id": "ATT.10.S1.E2",
+          "type": "qcm",
+          "question": "The dependence paradox, established by research:",
+          "options": [
+            "Depending on someone necessarily makes you fragile and passive",
+            "The more calmly you can depend on someone, the more autonomous and daring you become: well-placed dependence sets you free",
+            "You have to need no one to be strong",
+            "Autonomy and being in a couple are incompatible"
+          ],
+          "bonneReponse": 1,
+          "feedback": "It's the final rehabilitation of need, begun in level 1: having a harbor doesn't stop you from sailing, it's what lets you sail far. Total independence doesn't exist; calm dependence does, and it looks better than all the \"I don't need anyone\"s."
+        },
+        {
+          "id": "ATT.10.S1.E3",
+          "type": "association",
+          "consigne": "Match each situation with the role of the bond that's at play.",
+          "gauche": [
+            "«p» comes home after a terrible day and looks for your arms",
+            "«p» hesitates to accept an exciting assignment that will demand a lot of energy",
+            "You're going through a wave of anxiety on a Tuesday night",
+            "You dream of taking up running again and signing up for a first race"
+          ],
+          "droite": [
+            "The base: your drive needs a harbor that says \"go for it\"",
+            "The haven: their system comes to borrow some calm from yours",
+            "The base: their drive needs a harbor that says \"go, I'm here\"",
+            "The haven: your system comes looking for co-regulation"
+          ],
+          "paires": [[0, 1], [1, 2], [2, 3], [3, 0]],
+          "feedback": "You notice the perfect symmetry: each of you is in turn the harbor and the ship, in both roles. That's the definition of a secure couple at the end of the program: no one is the other's guard, each is the other's harbor."
+        },
+        {
+          "id": "ATT.10.S1.E4",
+          "type": "vrai_faux",
+          "affirmation": "A truly solid couple can be recognized by the fact that each person has fewer and fewer wishes and projects outside the bond.",
+          "bonneReponse": false,
+          "feedback": "The opposite is what's actually measured: security feeds exploration. A bond where individual drives fade isn't a peaceful bond, it's often a bond that squeezes. The rest of the level teaches you to do exactly the opposite: loosen your grip to get closer."
+        },
+        {
+          "id": "ATT.10.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Honestly, when «p» announces a drive (a new project, a passion, an outing, a challenge), your very first inner reflex looks like:",
+          "options": [
+            "Frank encouragement: I push the door open, sincerely happy for «p»",
+            "A discreet touch of alarm: \"what if it pulled them away from me, from us\"",
+            "Polite neutrality: I say \"great\" and move on",
+            "It depends on the drive: some make me happy, others worry me"
+          ],
+          "feedbacksParOption": [
+            "You already hold the central move of the level, and the coming sessions will refine it: the \"go for it\" comes in more and less nourishing versions, and there's a trap that even the most generous people miss.",
+            "Thank you for the honesty: that touch is a perfectly normal alarm reflex, and you'll see it rests on a precise confusion, one that can be taken apart in a single session. Your sincere \"go for it\" is one reading away.",
+            "Polite neutrality is the most discreet and the most costly reflex: «p»'s drive sets off again without a harbor. Session 2 will show you what a real welcome changes, and it costs 20 seconds.",
+            "A very sharp answer, and the hidden variable deserves a name: it's not the drives that change, it's what your alarm believes they threaten. Session 2 takes that apart piece by piece."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "ATT.10.F1",
+        "texte": "An attachment bond plays 2 roles: the haven you come back to, the base you leave from. The paradox crowned by research: the more calmly you can depend on someone, the more autonomous and daring you become. The solid couple is the one people leave from far, and come back to gladly."
+      },
+      "action": {
+        "declencheur": "today, a calm moment.",
+        "action": "take inventory of the drives, in 2 mental columns: one drive of «p»'s right now (a project, a wish, a passion, even a small one) and one drive of yours. Do nothing more: spotting them is enough, the week is devoted to them.",
+        "variante": "ask each other the question of the level tonight: \"what's your wish of the moment, the one that pulls at you?\". Listen to the answer without commenting on it or managing it: just welcome it. You've just opened the last chapter together."
+      },
+      "aDemain": "Tomorrow, the move that tells a harbor from an anchor: why the sincere \"go for it\" brings you closer than \"stay\"."
+    },
+    {
+      "numero": 2,
+      "titre": "the go-for-it that brings you closer",
+      "rappels": [
+        {
+          "id": "ATT.10.S2.R1",
+          "type": "qcm",
+          "question": "The dependence paradox:",
+          "options": [
+            "Depending makes you passive",
+            "The more calmly you can depend, the more autonomous and daring you become",
+            "You have to need no one",
+            "Dependence is a weakness to hide"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.10.S2.R2",
+          "type": "vrai_faux",
+          "affirmation": "The secure base role only applies when «p» is doing badly.",
+          "bonneReponse": false,
+          "feedback": "The haven is for storms, the base is for departures. «p»'s drives need a harbor just as much as their distress does, and that's today's program."
+        }
+      ],
+      "fiche": {
+        "titre": "the go-for-it that brings you closer",
+        "resume": "When «p» shares a new drive, an alarm may say: \"what if this pulls them away from me?\" A confusion to fix: **«p»'s drive speaks of their vitality, not of the bond**. Slowing it down out of fear is exactly the move that causes loss. The **full go-for-it** has 3 beats, 20 seconds: a sincere welcome, a real question, and your need named separately, never as a condition.",
+        "contenu": "Let's start with the trap, because it's wired into every one of us. When «p» announces a drive (a passion that takes up space, a circle of friends that's getting livelier, an all-consuming project), an alarm can go off: \"what if this pulled them away from me?\". That reading rests on a precise confusion, and since level 3 you've had everything you need to take it apart: «p»'s drive speaks of their vitality, not of the bond. A desire for open water is not a desire for somewhere else. Mixing up the 2 means reading a threat into a sign of life.\n\nAnd here is why the confusion costs so much: the alarm that slows things down squeezes, and what squeezes smothers. The anxious \"stay\", the sighs at the moment of leaving, the thousand conditions set turn each of «p»'s drives into a negotiation, then into guilt, then into a secret. The paradox is cruel: slowing things down out of fear of losing is exactly the move that causes loss. Conversely, the sincere \"go for it\" produces the opposite of the fantasy: it brings you closer. A drive that was welcomed comes back to be told at the harbor; a drive that was negotiated learns to sail without saying so.\n\nThe full \"go for it\" takes 3 beats, 20 seconds: the sincere welcome (\"what great news, go for it\"), real interest (a genuine question about the drive itself, not about what it means for you), and, if needed, your need named separately, without gluing it to the departure (\"and keep one evening a week for us, it matters to me\"). Supporting the drive and naming your need are 2 compatible moves: what does damage is merging them into a condition (\"go ahead if...\").\n\nA word about boundaries: the art of responding to «p»'s good news, in detail, is a whole territory that the Trust and support dimension will explore. Here, we install the basic move: the harbor door, wide open, in the right direction."
+      },
+      "exercices": [
+        {
+          "id": "ATT.10.S2.E1",
+          "type": "qcm",
+          "question": "«p»'s drive (a passion, a project, a circle of friends) speaks first of:",
+          "options": [
+            "What's missing in your couple",
+            "Their vitality: a desire for open water is not a desire for somewhere else",
+            "A planned distancing",
+            "A disguised reproach"
+          ],
+          "bonneReponse": 1,
+          "feedback": "It's the last big translation of the program, a cousin of the one in level 3: their distance spoke of their alarm, their drive speaks of their life. Both readings save couples, and the second one saves passions too."
+        },
+        {
+          "id": "ATT.10.S2.E2",
+          "type": "tri",
+          "consigne": "«p» announces they're signing up for a theater class on Thursday nights, your usual quiet evening. Sort each reaction: \"harbor\" or \"anchor\".",
+          "categories": ["Harbor", "Anchor"],
+          "items": [
+            { "texte": "\"What a great idea, go for it. Tell me: what would you play?\"", "categorie": 0 },
+            { "texte": "\"Yet another thing? We already barely see each other.\"", "categorie": 1 },
+            { "texte": "\"Go ahead... if you really think it's the right time.\"", "categorie": 1 },
+            { "texte": "\"Great. And I'd love for us to keep Tuesday nights, so: does that work?\"", "categorie": 0 },
+            { "texte": "A half-hearted \"awesome\", then your head elsewhere all evening", "categorie": 1 },
+            { "texte": "\"Grab a spot before they're gone. Thursday I'll have my own movie night.\"", "categorie": 0 }
+          ],
+          "feedback": "Look at number 4: it contains a need, and it's still a harbor, because the need is named separately, as a clear request, not glued to the departure as a condition. Compare with number 3: a \"go for it\" with a hidden agenda sewn into it is a disguised anchor, and «p»'s alarm picks it up every time."
+        },
+        {
+          "id": "ATT.10.S2.E3",
+          "type": "vrai_faux",
+          "affirmation": "Supporting «p»'s drive means keeping your own needs quiet so you don't spoil their excitement.",
+          "bonneReponse": false,
+          "feedback": "A harbor has docks and schedules: supporting isn't disappearing. \"Go for it\" and \"keep Tuesday for us\" fit in the same sentence, and it's that complete sentence that makes support last: support that forgets itself ends in resentment, and resentment in an anchor."
+        },
+        {
+          "id": "ATT.10.S2.E4",
+          "type": "qcm",
+          "contexte": "«p» comes home starry-eyed: an exciting assignment has come up at work, absorbing for 2 months, with heavier hours. Your alarm sounds its little note (\"and what about us?\").",
+          "question": "The harbor version, in the sense of this session?",
+          "options": [
+            "\"Are you sure that's reasonable? We won't see each other anymore.\"",
+            "A frank welcome (\"that's great news, you're going to love it\"), a real question about the assignment itself, and your need named separately, later or afterward: \"during these 2 months, I'd love for us to protect one real moment a week\"",
+            "\"Do what you want\", neutral tone, next topic",
+            "Agreeing on the surface and piling up resentment until November"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Note the order, it makes all the difference: the drive first, the need after, never welded together. And note what your alarm gets in this version: a protected moment, negotiated in the open, which is exactly what it wanted, without having to slow anyone down. Everyone wins, including it."
+        },
+        {
+          "id": "ATT.10.S2.E5",
+          "type": "qcm_multi",
+          "question": "Why does the sincere \"go for it\" bring you closer than \"stay\" (2 answers)?",
+          "options": [
+            "Because a drive that was welcomed comes back to be told at the harbor, while a drive that was negotiated learns secrecy",
+            "Because saying \"go for it\" avoids all conversations",
+            "Because slowing things down out of fear of loss turns departures into guilt, and guilt drives people apart far more surely than any Thursday class",
+            "Because indifference is proof of love"
+          ],
+          "bonnesReponses": [0, 2],
+          "feedback": "b and d confuse the harbor with disinterest: the \"go for it\" of this level is anything but neutral, it's curious, warm, and it knows its own needs. It's an active move: you don't just open the door, you hold it open with a smile, and that can be felt."
+        }
+      ],
+      "memo": {
+        "id": "ATT.10.F2",
+        "texte": "«p»'s drive speaks of their vitality, not of the bond: a desire for open water is not a desire for somewhere else. Slowing things down out of fear of loss is the move that causes loss. The full go-for-it: a frank welcome, a real question, and your need named separately, never as a condition."
+      },
+      "action": {
+        "declencheur": "the next drive of «p»'s, even a tiny one (a wish, an idea, an outing they mention).",
+        "action": "offer the full go-for-it in 20 seconds: the frank welcome, a real question about the drive itself. If you have a need of your own, name it separately, later, as a clear request, never sewn onto the departure.",
+        "varianteLabel": "Solo variation",
+        "variante": "notice the next time your own alarm sounds its note in front of one of «p»'s drives, and do the translation silently: \"their vitality, not our bond\". The note almost always drops a tone once it's translated: that's your level 2 working for your level 10."
+      },
+      "aDemain": "Tomorrow, the finest art of the role: staying available while «p» explores, without watching or clinging, and finally daring your own departures."
+    },
+    {
+      "numero": 3,
+      "titre": "quiet availability",
+      "rappels": [
+        {
+          "id": "ATT.10.S3.R1",
+          "type": "qcm",
+          "question": "\"Go ahead... if you really think it's the right time\" is:",
+          "options": [
+            "A harbor: the departure is allowed",
+            "A disguised anchor: the need is sewn onto the departure as a condition, and «p»'s alarm picks it up",
+            "A sign of wisdom",
+            "The best possible wording"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.10.S3.R2",
+          "type": "vrai_faux",
+          "affirmation": "Naming your need ('keep Tuesday night for us') damages your support for «p»'s drive.",
+          "bonneReponse": false,
+          "feedback": "Named separately, as a clear request, the need makes the support last. What does damage is the condition sewn onto the departure, never the request placed alongside it."
+        }
+      ],
+      "fiche": {
+        "titre": "quiet availability",
+        "resume": "«p» is exploring: the class, the assignment, the project. The art of the role rests on one distinction: **being interested is not controlling**. Being interested asks for the story (\"tell me about it\"); controlling demands accounts (\"where were you, with whom?\"). **Quiet availability**: reachable without watching, curious on return without interrogating during. And the mirror of this level: the secure base is also the one you use yourself.",
+        "contenu": "«p» is exploring, so: the class, the assignment, the evening out, the project. What does the harbor do in the meantime? Here is the finest art of the role, and it comes down to one distinction: being interested is not controlling. Being interested asks for the story (\"tell me, how was it?\"); controlling demands accounts (\"where were you, with whom, until what time?\"). Both ask questions, and the 2 worlds are opposite: the first says \"your life delights me\", the second says \"your life worries me\". «p»'s alarm never mixes up the 2.\n\nQuiet availability, concretely: you're reachable without being glued to your phone, present without keeping watch, curious on return without interrogating during. The message that accompanies without pulling (\"have a blast, tell me tonight\") is worth more than 6 messages during the evening: you know the principle from the distance in level 9, here it is applied to the good days. A signal that accompanies sets free; a barrage that checks is surveillance.\n\nAnd now the mirror, because this level would be incomplete without it: the secure base is also the one you use yourself. The dependence paradox works both ways: all the security built over 10 levels is capital, and capital is meant to be invested. Your wish to take up running again, the project that's been nagging at you, the training you've put off for 2 years: the harbor exists, it's solid, and you helped build it. Daring your own departures isn't an end-of-program luxury: it's proof that the program worked. Secure couples can be recognized by this: both ships sail, and the harbor is never empty for long."
+      },
+      "exercices": [
+        {
+          "id": "ATT.10.S3.E1",
+          "type": "qcm",
+          "question": "The difference between being interested and controlling:",
+          "options": [
+            "The number of questions asked",
+            "The direction: being interested asks for the story (\"tell me\"), controlling demands accounts (\"where, with whom, until when\")",
+            "There isn't one",
+            "The tone of voice only"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Remember the test in one sentence: does your question say \"your life delights me\" or \"your life worries me\"? The same curiosity, aimed at the story, becomes a gift; aimed at verification, it becomes a leash. And «p» feels the difference before even answering."
+        },
+        {
+          "id": "ATT.10.S3.E2",
+          "type": "tri",
+          "consigne": "«p» is at a concert evening with friends. Sort each move: \"quiet availability\" or \"clingy surveillance\".",
+          "categories": ["Quiet availability", "Clingy surveillance"],
+          "items": [
+            { "texte": "\"Have a blast! You can tell me the best moment tomorrow morning.\"", "categorie": 0 },
+            { "texte": "Six messages over the evening to \"check in\"", "categorie": 1 },
+            { "texte": "Your phone within reach, your own evening (a show, a book, your friends), a relaxed reply if «p» writes", "categorie": 0 },
+            { "texte": "Checking the time of their last connection, twice", "categorie": 1 },
+            { "texte": "On their return: \"so, how was it? Tell me everything.\"", "categorie": 0 },
+            { "texte": "On their return: \"who was there, exactly? And how did you get home?\"", "categorie": 1 }
+          ],
+          "feedback": "Look at number 3, the most underestimated: having your own evening is a secure base move. The harbor that lives its life while the ship sails sends the most reassuring message there is: all is well on both sides. Surveillance says the opposite, even wrapped in concern."
+        },
+        {
+          "id": "ATT.10.S3.E3",
+          "type": "vrai_faux",
+          "affirmation": "Using the security you've built to dare your own drives (sport, a project, training) is a bit selfish toward the couple.",
+          "bonneReponse": false,
+          "feedback": "It's actually the goal of the program: security is capital, and capital either sleeps or gets invested. Your departures feed the bond as much as your presence does: they bring energy, stories, and life back to the harbor. A couple where both ships sail isn't a couple neglecting each other, it's a couple that breathes."
+        },
+        {
+          "id": "ATT.10.S3.E4",
+          "type": "qcm_multi",
+          "contexte": "«p» is leaving for 3 days at a get-together with friends. You're sincerely glad for them, and a small part of your alarm switches on anyway.",
+          "question": "Two moves hold up. Which ones?",
+          "options": [
+            "Vulnerable honesty before the departure, as a precise, light request: \"I'm really glad you're going. A small part of me is kicking in a bit, nothing serious: a message in the evening would do me good\"",
+            "Discreet self-regulation: handling your wave with your own tools (breathing, your own evening, the translation \"their vitality, not our bond\") and offering a clean departure, without loading «p» with your alarm",
+            "Sending lots of messages during the 3 days \"to stay in touch\"",
+            "Sulking for the 2 days before they leave so the message gets across by itself"
+          ],
+          "bonnesReponses": [0, 1],
+          "feedback": "The trade-off: if your alarm is mild and your tools handle it well, version b is a lovely gift: a departure with no extra baggage. If the alarm is real, or if experience shows it grows in silence, version a comes first: a precise request before the departure is infinitely better than reproaches after the return, and it costs «p» 30 seconds a night. The criterion: intensity, and history. What never holds up: c (the barrage that watches while disguised as tenderness) and d (the silent test, whose outcome you've known since level 2). And notice the beauty of version a: in one sentence it uses the simple signal, the precise request, and the dated \"not now\" in reverse. Ten levels in 2 lines."
+        },
+        {
+          "id": "ATT.10.S3.E5",
+          "type": "qcm",
+          "contexte": "Your own drive, now: that Saturday-morning training you've been putting off for 2 years \"because it's your quiet morning\".",
+          "question": "With the whole level in hand, what's the right reading?",
+          "options": [
+            "Keep putting it off: the couple comes first, always",
+            "The harbor exists, you helped build it: dare the drive, naming the rearrangement in the open (\"I'm signing up for the term, and I'm protecting Sunday morning for us in exchange\"), that's the dependence paradox applied to you",
+            "Sign up in secret to avoid the conversation",
+            "Wait for «p» to suggest it on their own"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Notice that you've just received your own \"go for it\": the whole program was made for this too. And notice option d, the most tempting: waiting for the other person to guess your drive is the last avatar of the silent test. Your harbor is solid; drives, on the other hand, have to be declared. Time for you to cast off."
+        }
+      ],
+      "memo": {
+        "id": "ATT.10.F3",
+        "texte": "Being interested asks for the story, controlling demands accounts: «p»'s alarm never mixes up the 2. Quiet availability accompanies without pulling, and the harbor that lives its life reassures more than surveillance does. And your security is capital: invest it in your own departures."
+      },
+      "action": {
+        "declencheur": "the next time «p» goes exploring (an evening out, an activity, a day of their own), or starting today for your own drive.",
+        "action": "on the harbor side, offer the full quiet version: the message that accompanies without pulling, your own evening, and the \"tell me about it\" on their return. On the ship side, take one concrete step toward the drive you spotted in session 1: a sign-up, a message, a date set.",
+        "variante": "swap your respective drives and offer each other the full go-for-it, in turn. Two harbors giving each other permission at the same time: that's exactly what the end of the program looks like."
+      },
+      "aDemain": "Tomorrow, the traps of the role: why too much zeal turns the finest base into pressure, and how your security already spills over into the rest of your life."
+    },
+    {
+      "numero": 4,
+      "titre": "a base, not an engine",
+      "rappels": [
+        {
+          "id": "ATT.10.S4.R1",
+          "type": "qcm",
+          "question": "The question on their return that makes a harbor:",
+          "options": [
+            "\"Who was there, exactly?\"",
+            "\"Tell me, how was it?\": the story, not the accounts",
+            "\"What time did you get home?\"",
+            "\"Did you at least think of me?\""
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.10.S4.R2",
+          "type": "vrai_faux",
+          "affirmation": "When my alarm switches on before one of «p»'s departures, the only good option is to hide it completely.",
+          "bonneReponse": false,
+          "feedback": "Discreet self-regulation and vulnerable honesty both hold up: the criterion is intensity and history. A real alarm deserves its precise request before the departure, never its reproaches after."
+        }
+      ],
+      "fiche": {
+        "titre": "a base, not an engine",
+        "resume": "Last adjustment to the role: **zeal**. Pushing «p» toward their drives starts from good intentions and backfires: encouragement turns into pressure, and a prescribed exploration is no longer exploration. **A secure base makes departures possible, it doesn't organize them.** This security also spills out of the couple: the same moves work with a parent, a friend, a coworker, without making you anyone's therapist.",
+        "contenu": "Last adjustment to the role, and it targets the best students: zeal. When you discover the power of the \"go for it\", a temptation appears: becoming the engine of «p»'s drives. Pushing sign-ups, suggesting outings, organizing the other person's fulfillment (\"you should take up drawing again, you should see your friends more, you should dare ask for that raise\"). The intention is wonderful, and the effect flips: encouragement turned into an order becomes pressure again, and a prescribed exploration is no longer an exploration, it's one more duty. The truth of the role is simple: a secure base makes departures possible, it doesn't organize them. The harbor doesn't push ships out to sea; it's there, reliable, lit, and that's enough.\n\nSame logic for over-support: asking for news of «p»'s drive every day, getting more excited than the person concerned, turning their passion into a joint project. «p»'s drive belongs to them: your role is the open door, not co-management.\n\nAnd while you adjust this dosage, look at what's happening around you: security spills over. It's documented and you may have already noticed it: a person who has a solid harbor becomes more solid elsewhere too. Calmer with loved ones, more generous in friendship, steadier at work: the moves of the program (welcoming without fixing, encouraging without pushing, the reachable space, the proof of impact) work with an aging parent, a friend who's falling apart, a coworker drowning. You're nobody's therapist, and that's not the point: simply, what you've built together makes each of you a place where it's good to dock. Security you've earned doesn't stay put in the couple: it radiates."
+      },
+      "exercices": [
+        {
+          "id": "ATT.10.S4.E1",
+          "type": "qcm",
+          "question": "\"A secure base makes departures possible, it doesn't organize them\" means:",
+          "options": [
+            "You should never suggest anything to «p»",
+            "The harbor is reliable and open, but the drive belongs to «p»: encouraging is never pushing, exploration can't be prescribed",
+            "You should push «p» to go out more, for their own good",
+            "«p»'s fulfillment is your responsibility"
+          ],
+          "bonneReponse": 1,
+          "feedback": "The nuance protects both sides: «p» keeps ownership of their drives, and you're relieved of a job that doesn't exist (director of someone else's fulfillment). Suggesting once, lightly, is still allowed; it's the insistence that changes the nature of the move."
+        },
+        {
+          "id": "ATT.10.S4.E2",
+          "type": "association",
+          "consigne": "Match each move from the dimension with its version outside the couple.",
+          "gauche": [
+            "The proof of impact before the solution (level 5)",
+            "The reachable space (level 6)",
+            "The go-for-it without conditions (level 10)",
+            "Welcoming fear without judging it (level 7)"
+          ],
+          "droite": [
+            "Your friend in the middle of a breakup who's withdrawing: \"I'm here, I'm not going anywhere, give me a sign\"",
+            "Your sister hesitating about moving to another region: \"go for it if that's what you want, and I'll miss you, both are true\"",
+            "Your father telling you about his health worries: \"it touches me that you're telling me this\", before any advice",
+            "Your coworker admitting their anxiety about a presentation: \"thank you for telling me, it happens to the best\", never \"you shouldn't stress\""
+          ],
+          "paires": [[0, 2], [1, 0], [2, 1], [3, 3]],
+          "feedback": "Reread the right-hand column: you already know how to do all of it. The dimension gave you an alphabet, and it writes in every relationship. That's exactly what radiating means: not one more role, just you, with better reflexes, everywhere."
+        },
+        {
+          "id": "ATT.10.S4.E3",
+          "type": "qcm",
+          "contexte": "For 3 weeks, you've been encouraging «p» to pick up the guitar again: you sent 2 class ads, brought up the subject 4 times, spotted a used model. «p» answers \"yes, yes, someday\" with less and less enthusiasm. Tonight, you're about to bring it up again, ad in hand.",
+          "question": "In the sense of this level, the right move:",
+          "options": [
+            "Bring it up again: persistence always pays off in the end",
+            "Don't bring it up again: repeated encouragement has become pressure, and the drive, if it exists, belongs to «p»; the door is known, open, lit, and the best thing to do is to stop doing anything, welcoming whatever comes, guitar or not",
+            "Buy the guitar to force fate",
+            "Demand a final answer tonight"
+          ],
+          "bonneReponse": 1,
+          "feedback": "It's the trap of generous harbors: by dint of holding the door, you end up pulling people through. The fading \"yes, yes, someday\" is a crystal-clear signal: the drive isn't ripe, or it isn't theirs, or not right now, and all 3 answers deserve respect. Knowing when to stop encouraging is the last refinement of the role: the most secure base in the world is the one that also knows how to stay quiet."
+        },
+        {
+          "id": "ATT.10.S4.E4",
+          "type": "qcm",
+          "contexte": "Your close friend is going through a rough patch and calls you, falling apart, on a Sunday night. Before the program, you would have rattled off advice.",
+          "question": "With the dimension's alphabet, what's your version today?",
+          "options": [
+            "The list of 5 things they should do starting Monday",
+            "The proof of impact first (\"it touches me that you called, it sounds heavy\"), the steering question (\"do you want my opinion, or just to get it off your chest?\"), and the reachable space as you hang up (\"I'm here this week, at any hour\")",
+            "\"You shouldn't get yourself into such states\"",
+            "Changing the subject to take their mind off it"
+          ],
+          "bonneReponse": 1,
+          "feedback": "3 moves, all learned for your couple, all perfectly in place on a Sunday night phone call. That's radiating, live: the same person, the same tools, a friend who hangs up feeling less alone. And notice what you didn't do: fix them. You're nobody's therapist; you've become a good harbor, and that already changes everything."
+        },
+        {
+          "id": "ATT.10.S4.E5",
+          "type": "qcm_multi",
+          "question": "What sets a base apart from an engine (2 answers)?",
+          "options": [
+            "The base makes things possible, the engine prescribes: the drive stays «p»'s property",
+            "The base is indifferent to «p»'s drives",
+            "The base also knows how to stay quiet: suggesting once, lightly, then letting the drive ripen or not, with no follow-up",
+            "The engine is always preferable: it moves things along faster"
+          ],
+          "bonnesReponses": [0, 2],
+          "feedback": "b confuses tact with disinterest (the harbor of this level is warm, curious, present), and d forgets a simple law: you don't make a boat sail by pushing it from the dock, you make it sail by being a harbor that makes people want to come back. The harbor's patience is a form of love that few people know how to give: you, now, do."
+        }
+      ],
+      "memo": {
+        "id": "ATT.10.F4",
+        "texte": "Encouraging is never pushing: a base makes departures possible, it doesn't organize them, and it knows when to stay quiet. And security radiates: proof of impact, reachable space, go-for-it without conditions all work with everyone you love."
+      },
+      "action": {
+        "declencheur": "today, a relationship outside the couple (a parent, a friend, a coworker).",
+        "action": "offer one move from the alphabet to someone other than «p»: the proof of impact before the advice, or the steering question (\"my opinion, or just an ear?\"), or the reachable space. Watch the effect: it's your security radiating, live.",
+        "variante": "ask each other, with a smile: \"which drive am I pushing a little too hard right now?\". The answer stings for 5 seconds and it's precious: it's the one trap of the role that you never see yourself."
+      },
+      "aDemain": "Tomorrow, the last session of the program: your charter, one page that gathers 10 levels, and the open water waiting for you."
+    },
+    {
+      "numero": 5,
+      "titre": "your charter, and the open water",
+      "rappels": [
+        {
+          "id": "ATT.10.S5.R1",
+          "type": "qcm",
+          "question": "You've been encouraging «p» toward a drive for weeks, and the \"yes, yes, someday\"s are fading. The right move:",
+          "options": [
+            "Insist harder, ad in hand",
+            "Stop doing anything: the door is known and open, the drive belongs to «p», and the most secure base also knows how to stay quiet",
+            "Buy the gear to force fate",
+            "Set an ultimatum"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.10.S5.R2",
+          "type": "vrai_faux",
+          "affirmation": "The moves of the dimension (proof of impact, reachable space, go-for-it) only work in a couple.",
+          "bonneReponse": false,
+          "feedback": "Security radiates: the same alphabet writes itself with a parent, a friend, a coworker. You're nobody's therapist: you've become a good harbor, everywhere."
+        }
+      ],
+      "fiche": {
+        "titre": "your charter, and the open water",
+        "resume": "A truth from experience: **couples don't forget what they learned, they forget to use it**. In 6 months, with no support, only 3 moves will be left, picked at random. The **charter** exists against that: one page with your words, your moves, your check-ins, made in 3 steps: the harvest, the sort, the wording. And that's all: the open water awaits you.",
+        "contenu": "Last session, and a truth from experience to launch it: couples don't forget what they learned, they forget to use it. Ten levels, dozens of moves, and in 6 months, with no support, only 3 will be left, picked at random by memory. The charter exists against that: one page, just one, that gathers your words, your moves, and your check-ins, displayable, rereadable, alive. A page holds up better than all the memories.\n\nThe method, in 3 steps. First the harvest: your chosen move (the one from your prediction, it opens the charter by right), then a quick reread of the dimension's memos and your 8-line map, each of you noting your must-haves. Then the sort, and it's the golden rule: about ten items at most. A 30-line charter is a rulebook, and nobody rereads a rulebook; a 10-line charter is a pocket vow. Each item earns its place by answering one question: \"did we actually use it?\". Finally the wording, with your own phrasings: \"the sidestep\" might be called \"changing the dance\" at your place, your truce phrase is already yours. A charter is written in the language of the couple, not in the language of the program.\n\nThe format that works: a title of your own, then 3 sections. Our words (the vocabulary that translates: the alarm, the underneath, the accent, battery or bond). Our moves (the reflexes: the dated \"not now\", the return time, the full go-for-it, your truce). Our check-ins (what's scheduled: the weekly minute, the conversation underneath on request, the status check during heavy periods). If you went through the Communication dimension, your shared-language charter now has a sister: they look good displayed side by side.\n\nAnd that's all, and it's immense: the quiz is waiting for you, and so is the screen after it. The open water, above all. You have a harbor now: sail."
+      },
+      "exercices": [
+        {
+          "id": "ATT.10.S5.E1",
+          "type": "qcm",
+          "question": "The exact function of the charter:",
+          "options": [
+            "Proving you've finished the program",
+            "Fighting the real end-of-journey enemy: you don't forget what you learned, you forget to use it; a page you can reread turns what's learned into what's installed",
+            "Replacing conversations",
+            "Looking nice on the fridge"
+          ],
+          "bonneReponse": 1,
+          "feedback": "And note that it may very well end up on the fridge, it's even recommended: a visible charter works on its own. What matters is elsewhere: in 6 months, on an evening of friction, a line from this page will come back to you at the right moment. That's all we ask of it, and it's huge."
+        },
+        {
+          "id": "ATT.10.S5.E2",
+          "type": "qcm",
+          "question": "The golden rule of the sort:",
+          "options": [
+            "Put everything in: 10 levels deserve 40 lines",
+            "About ten items at most, each validated by one question: \"did we actually use it?\"",
+            "Keep only the level 10 moves",
+            "Let the app choose for you"
+          ],
+          "bonneReponse": 1,
+          "feedback": "The \"actually used\" criterion is the charter's best protection: it eliminates theoretical good intentions and keeps only what's been lived. A charter of survivors, not of memories: it's the one you'll reread, because every line has already proven it works for you."
+        },
+        {
+          "id": "ATT.10.S5.E3",
+          "type": "remise_en_ordre",
+          "consigne": "Put the building of the charter in order.",
+          "items": [
+            "The wording: each item rephrased in the language of the couple",
+            "The harvest: the chosen move, the memos reread, the 8-line map, each of you notes your must-haves",
+            "The display: the page put somewhere it will live",
+            "The sort: about ten items at most, validated by \"did we actually use it?\""
+          ],
+          "ordreCorrect": [1, 3, 0, 2],
+          "feedback": "Notice where the wording goes: after the sort, never before. You don't polish 30 phrasings only to throw out 20: you choose the survivors first, then dress them up. And the display isn't a detail: a charter kept in a drawer is a charter half written."
+        },
+        {
+          "id": "ATT.10.S5.E4",
+          "type": "qcm",
+          "contexte": "Sunday morning, coffee, you're writing the charter. Under \"our check-ins\", a smiling disagreement: you want to schedule the conversation underneath every week, «p» prefers it on request (\"otherwise it feels like a technical inspection\").",
+          "question": "In the sense of the whole program, the right outcome?",
+          "options": [
+            "Impose your version: you're the one who followed the levels most seriously",
+            "The charter settles it in the language of the couple: you write your real compromise (\"on request, and never more than 3 weeks without\"), because a line that looks like both of you will be followed, and an imposed line will be decoration",
+            "Giving up on the section",
+            "Writing both versions and letting the vagueness decide"
+          ],
+          "bonneReponse": 1,
+          "feedback": "You've just made the charter come alive before even displaying it: a disagreement welcomed, 2 underneaths heard (\"I need regularity\" versus \"I need it to stay alive\"), a compromise worded your way. That's exactly the difference between following a program and owning your tools. You're there."
+        },
+        {
+          "id": "ATT.10.S5.E5",
+          "type": "qcm_multi",
+          "question": "What becomes of the dimension after the final screen (2 answers)?",
+          "options": [
+            "It gets archived: everything is learned forever",
+            "It lives on in 3 supports: the displayed charter, the weekly minute in the notebook, and the couple's map that stays available to consult",
+            "It disappears if you don't retake the quiz every month",
+            "It continues as free practice: the moves are maintained by using them, the accent will come back on some tired evenings, and that's expected"
+          ],
+          "bonnesReponses": [1, 3],
+          "feedback": "a and c are the 2 symmetrical mistakes: the eternal diploma and the permanent exam. The truth is a garden, you've known it since level 8: modest check-ins, tools that get used, some leniency on accent evenings. You have everything you need, and the harbor never closes."
+        }
+      ],
+      "memo": {
+        "id": "ATT.10.F5",
+        "texte": "The charter: one page, about ten items that were actually used, in the language of the couple (our words, our moves, our check-ins), displayed. Couples don't forget what they learn: they forget to use it, and the charter is the antidote."
+      },
+      "action": {
+        "declencheur": "this week, a calm 30-minute moment for the 2 of you (or solo, see the version below).",
+        "action": "write your charter, in 3 steps: the harvest (the chosen move from your prediction first, the memos and the map reread, each of you with your must-haves), the sort (about ten at most, \"actually used\" criterion), the wording your way, under 3 sections: our words, our moves, our check-ins. Then display it: fridge, entryway, shared wallpaper. It's yours.",
+        "rappelStockage": {
+          "exerciceId": "ATT.9.S5.PRED",
+          "etiquette": "The move from the program that you had predicted",
+          "repli": "The move from the program that stays with you the most: it opens your charter."
+        },
+        "varianteLabel": "Solo variation",
+        "variante": "the personal charter is fully valid: your words, your moves, your check-ins with yourself (the weekly minute, your update, your brake). One dancer is enough, it was true in level 4, it's true to the end: your charter belongs to you, and it will radiate on its own."
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "ATT.10.Q1",
+        "type": "qcm",
+        "question": "The double role of an attachment bond:",
+        "options": [
+          "Loving and lasting",
+          "The haven you come back to, the base you leave from to explore",
+          "Watching over and reassuring",
+          "Merging and protecting"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.10.Q2",
+        "type": "qcm",
+        "question": "The dependence paradox:",
+        "options": [
+          "Depending makes you passive and fragile",
+          "The more calmly you can depend on someone, the more autonomous and daring you become",
+          "Autonomy requires needing no one",
+          "Dependence is always excessive"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.10.Q3",
+        "type": "qcm",
+        "question": "«p»'s drive (a passion, a project, a circle of friends) speaks first of:",
+        "options": [
+          "A lack in the couple",
+          "Their vitality: a desire for open water is not a desire for somewhere else",
+          "A planned distancing",
+          "A revenge"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.10.Q4",
+        "type": "qcm",
+        "question": "The full go-for-it:",
+        "options": [
+          "\"Go ahead if you think it's the right time\"",
+          "A frank welcome, a real question about the drive, and your need named separately, never as a condition",
+          "A half-hearted \"awesome\"",
+          "Agreement in exchange for a favor"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.10.Q5",
+        "type": "qcm",
+        "question": "The difference between being interested and controlling:",
+        "options": [
+          "The number of words",
+          "The direction: the story (\"tell me\") versus the accounts (\"where, with whom, until when\")",
+          "None",
+          "The time of the question"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.10.Q6",
+        "type": "vrai_faux",
+        "affirmation": "Encouraging strongly and often a drive that «p» lets fade ends up bringing it to life.",
+        "bonneReponse": false
+      },
+      {
+        "id": "ATT.10.Q7",
+        "type": "qcm",
+        "question": "The security built in the couple:",
+        "options": [
+          "Stays in the couple",
+          "Radiates: the same moves (proof of impact, reachable space, go-for-it) work with relatives, friends, coworkers",
+          "Makes you dependent on others",
+          "Wears out when you share it"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.10.Q8",
+        "type": "qcm",
+        "question": "The attachment charter:",
+        "options": [
+          "An exhaustive 30-line rulebook",
+          "One page, about ten items that were actually used, in the language of the couple, displayed",
+          "A legal document",
+          "A theoretical summary of the program"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.10.Q9",
+        "type": "qcm",
+        "question": "Your attachment profile, discovered at the very start of the journey, was:",
+        "options": [
+          "A stamp: a permanent label on who you are",
+          "A magnifying glass: a tool for reading yourself, never a verdict, and your position has moved, you're the proof",
+          "A medical diagnosis",
+          "A ready-made excuse"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.10.Q10",
+        "type": "qcm",
+        "question": "Beneath all its signals, your attachment system has always been asking one single question:",
+        "options": [
+          "\"Who's right?\"",
+          "\"Are you there for me?\", and you now know how to answer it, in both directions",
+          "\"When do we go on vacation?\"",
+          "\"Why me?\""
+        ],
+        "bonneReponse": 1
+      }
+    ],
+    "messageValidation": "Level 10 passed. Look at the road: you started from a profile and a question, and you arrive with a home port. You can read your system and «p»'s, stall a cycle, weave security into daily life, get through storms and hard times, lead the conversation that brings you closer, rewrite your story, and now give what you've built. Your charter is written, the open water awaits you. One last thing is waiting right after: it deserves a celebration.",
+    "messageEchec": "Not yet, and what a shame it would be to stop so close to the harbor. This last level comes down to one idea (the haven and the base) and one page (your charter): your 5 memo cards keep them safe. Reread them calmly, then come back: the questions will be waiting in a different order, and the next screen is worth the trip."
+  },
+  "sources": [
+    "La base sécure et le double rôle du personnage d'attachement (havre de sécurité et base d'exploration) : John Bowlby (le concept de secure base), Mary Ainsworth (l'exploration depuis la base dans la situation étrange)",
+    "Le paradoxe de la dépendance (accepter la dépendance rend plus autonome, plus audacieux et plus entreprenant) et le soutien de base sécure dans le couple adulte (soutenir les buts et explorations du ou de la partenaire sans intrusion) : Brooke Feeney (travaux sur le dependency paradox et le secure base support)",
+    "Le couple adulte comme relation d'attachement à part entière : Cindy Hazan et Phillip Shaver",
+    "La distinction entre soutien à l'exploration et contrôle (l'intrusion qui mine l'autonomie) : Brooke Feeney et collaborateurs, littérature sur le soutien à l'autonomie",
+    "Le rayonnement de la sécurité au-delà de la relation (la sécurité d'attachement associée à de meilleures relations sociales et à plus de disponibilité pour autrui) : Mario Mikulincer et Phillip Shaver (travaux sur la sécurité comme ressource)",
+    "La consolidation par support externe (l'écrit et l'affichage au service de l'installation des acquis) : principe général des sciences de l'apprentissage, formulé qualitativement",
+    "La frontière annoncée sur les réponses aux bonnes nouvelles (capitalisation) : Shelly Gable et collaborateurs, réservée à la dimension Confiance et soutien"
+  ],
+  "special": {
+    "type": "fin_dimension",
+    "sousTitre": "10 levels, 60 sessions, and a harbor that didn't exist a few weeks ago.",
+    "dimensionTitre": "Attachment and security",
+    "titreDiplome": "Expert in attachment and security",
+    "statsDiplome": "50 sessions · 10 quizzes passed · 1 home port",
+    "pont": {
+      "texte": "Your harbor is built, and a harbor is first of all for departures. The journey continues, and everything you've just learned will be useful from the very first session of what comes next.",
+      "derniereLigne": "Your attachment charter joins your couple charter: every finished dimension adds its page."
+    }
+  }
+}

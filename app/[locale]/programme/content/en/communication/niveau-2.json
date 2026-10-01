@@ -1,0 +1,650 @@
+{
+  "id": "COM.2",
+  "dimension": "communication",
+  "niveau": 2,
+  "titre": "listening to understand",
+  "phase": "comprendre",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "the choice to listen",
+      "rappels": [
+        {
+          "id": "COM.2.S1.R1",
+          "type": "qcm",
+          "question": "The two levels in every message are:",
+          "options": [
+            "The content and the music",
+            "The true and the false",
+            "The polite and the impolite",
+            "The short and the long"
+          ],
+          "bonneReponse": 0
+        },
+        {
+          "id": "COM.2.S1.R2",
+          "type": "qcm",
+          "question": "«p» tells you about a worry and you answer: \"Oh, it's not that bad.\" Which filter just spoke?",
+          "options": ["Solution", "Comparison", "Minimization", "Judgment"],
+          "bonneReponse": 2
+        },
+        {
+          "id": "COM.2.S1.R3",
+          "type": "vrai_faux",
+          "affirmation": "What I feel strongly on the inside is necessarily visible to «p».",
+          "bonneReponse": false,
+          "feedback": "that's the illusion of transparency. Saying it replaces guessing. This level gives you the tools for the listening side."
+        }
+      ],
+      "fiche": {
+        "titre": "listening is a decision, not a waiting game",
+        "resume": "Listening doesn't start with your ears, it starts with a decision. The rule seen in couples who last: **understand before advising**. As long as the other person doesn't feel understood, everything else misses. The simplest move: **ask what the other person wants**. \"Do you want solutions, or do you just need me to listen?\" It's **tailor-made instead of guesswork**.",
+        "contenu": "We think listening starts with the ears. It actually starts earlier, with a decision. Researchers followed couples for years. They drew one simple rule from it: **understand before advising**. As long as the other person doesn't feel understood, everything else (your opinion, your solutions, your answers) misses, even when it's right.\n\nThe most direct way to listen well is often the simplest: **ask what the other person wants**. \"Do you want us to look for solutions, or do you need me to just listen?\" The question feels odd the first time. But it changes everything. It keeps your solution filter from spoiling a moment when «p» just wanted an ear. And it saves you from listening in silence when «p» was actually waiting for your opinion. It's **tailor-made instead of guesswork**. It's also the answer to the question left open in level 1.\n\nOne last landmark: the listening that helps isn't the kind where you shine. It's the kind after which **the other person feels understood**. This week, each session adds a piece to this skill. Today, the first one: **decide, and if needed, ask**.",
+        "source": "Sources : Gottman (comprendre avant de conseiller, Les couples heureux ont leurs secrets), Rogers (écoute centrée sur la personne)."
+      },
+      "exercices": [
+        {
+          "id": "COM.2.S1.E1",
+          "type": "vrai_faux",
+          "affirmation": "Listening well mostly means letting the other person finish their sentences.",
+          "bonneReponse": false,
+          "feedback": "you can stay quiet and prepare your answer at the same time, you saw that in level 1. Being quiet isn't listening. Listening is an intention."
+        },
+        {
+          "id": "COM.2.S1.E2",
+          "type": "qcm",
+          "question": "According to research, before giving advice, you need:",
+          "options": [
+            "To wait for the right time of day",
+            "For the other person to first feel understood in what they're going through",
+            "To have lived the same thing yourself",
+            "To be right on the substance"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the best advice in the world is useless if the other person doesn't feel heard. The order isn't a detail: it's what makes it work."
+        },
+        {
+          "id": "COM.2.S1.E3",
+          "type": "qcm",
+          "contexte": "«p» comes home and tells you about a rough meeting, voice tense. You don't know whether «p» wants ideas or just needs to get it off their chest.",
+          "question": "The best option:",
+          "options": [
+            "Offer 3 solutions right away, it's efficient",
+            "Ask: \"do you want us to figure out what to do, or do you want me to listen first?\"",
+            "Listen in silence and guess",
+            "Lighten the mood by changing the subject"
+          ],
+          "bonneReponse": 1,
+          "feedback": "asking isn't admitting you don't know how. It's tailor-made. And guessing is the illusion of transparency in the other direction: you can't read «p»'s mind either."
+        },
+        {
+          "id": "COM.2.S1.E4",
+          "type": "tri",
+          "consigne": "For each situation, sort it: \"listen first\" or \"solution first\".",
+          "categories": ["listen first", "solution first"],
+          "items": [
+            {
+              "texte": "«p» hangs up after a hard call with their family and has tears in their eyes",
+              "categorie": 0
+            },
+            { "texte": "«p» asks you \"what would you do in my place?\"", "categorie": 1 },
+            {
+              "texte": "«p» drops \"rotten day\" while taking off their shoes",
+              "categorie": 0
+            },
+            {
+              "texte": "«p» asks you how to set up the new Wi-Fi router",
+              "categorie": 1
+            }
+          ],
+          "feedback": "a clear request changes everything: answering it isn't a filter, it's just answering. In every other case, if you're unsure, ask."
+        },
+        {
+          "id": "COM.2.S1.E5",
+          "type": "auto_positionnement",
+          "question": "When «p» tells you about a problem, your natural tendency, honestly:",
+          "options": [
+            "I go straight into fix-it mode",
+            "I listen, but I zone out after a minute",
+            "I listen well, but I never know what to say afterward",
+            "I bring it back to a story of my own"
+          ],
+          "feedbacksParOption": [
+            "your solution filter hides a strength: the wish to help is there. All that's missing is the right moment, and this level will give it to you.",
+            "zoning out isn't a fault. Often it means you're listening without knowing what to do with what you hear. This level's loop will show you.",
+            "good news: session 4 will give you ready-made phrases. And you need fewer than you think.",
+            "the \"me too\" is trying to create connection, you saw that in level 1. This level teaches you to save it for later in the conversation, where it really does create connection."
+          ],
+          "autre": {
+            "label": "Something else",
+            "feedback": "everyone has their own way of listening, and yours doesn't fit these boxes. That's fine. Keep it in mind this week: the tools in this level will help you pin it down."
+          },
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "COM.2.F1",
+        "texte": "Listening is a decision. When in doubt, ask: \"solutions, or just an ear?\" Understanding comes before advising, always in that order."
+      },
+      "action": {
+        "declencheur": "today, when someone (ideally «p») starts telling you something heavy.",
+        "action": "ask the question once, in your own words: \"do you want ideas, or do you just want me to listen?\" Then respect the answer, even if it goes against your filter.",
+        "variante": "tell «p» you learned this question. Suggest making it a code between you, usable both ways."
+      }
+    },
+    {
+      "numero": 2,
+      "titre": "reflecting back without parroting",
+      "rappels": [
+        {
+          "id": "COM.2.S2.R1",
+          "type": "qcm",
+          "question": "According to research, what has to come before advice?",
+          "options": ["Humor", "Understanding", "Compromise", "Silence"],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.2.S2.R2",
+          "type": "vrai_faux",
+          "affirmation": "When «p» clearly asks for a solution, offering one isn't a filter.",
+          "bonneReponse": true,
+          "feedback": "the filter is the solution nobody asked for. Answering a request is just answering."
+        }
+      ],
+      "fiche": {
+        "titre": "reflecting back, the most useful listening tool",
+        "resume": "Reflecting back means **saying in your own words the core of what you understood, then checking**: \"is that right?\" This tool does two things at once: it shows the other person they were heard, and it stops misunderstandings early. Two classic mistakes: **the parrot** (repeating word for word) and **wild interpretation** (rewriting what the other person feels). And while you reflect back, **you can't filter**.",
+        "contenu": "Reflecting back means **saying in your own words the core** of what you understood, **then checking**. The researchers who described active listening made it the heart of the method. There's a reason: it's the only tool that does two things at once. It shows the other person they were heard. And it stops misunderstandings early, before they blow up three days later (remember the illusion of transparency).\n\nTwo classic mistakes. **The parrot**: repeating word for word. It sounds mechanical and a bit odd. **Wild interpretation**: rewriting what the other person feels (\"actually, you're looking for a fight\"). That's no longer listening, it's a diagnosis. A good reflection is **short, in your own words, focused on the core** (often the emotion and the key point). And it ends with a check: **\"is that right?\"**.\n\nOne last advantage, and not the least: while you reflect back, **you can't filter**. Reflecting takes the place of advice that comes too fast.",
+        "source": "Source : Rogers et Farson, Active Listening (1957)."
+      },
+      "exercices": [
+        {
+          "id": "COM.2.S2.E1",
+          "type": "qcm",
+          "question": "A good reflection is:",
+          "options": [
+            "Repeating word for word",
+            "Restating the core in your own words, then checking",
+            "Explaining to the other person what they really feel",
+            "Summing up while giving your opinion"
+          ],
+          "bonneReponse": 1,
+          "feedback": "your words, the core, a check. Three ingredients, not one more."
+        },
+        {
+          "id": "COM.2.S2.E2",
+          "type": "association",
+          "contexte": "«p» says: \"I can't take my sister anymore. She only calls when she needs something.\"",
+          "consigne": "Match each reply to its label.",
+          "gauche": [
+            "\"You can't take your sister anymore, she only calls when she needs something.\"",
+            "\"Actually, you're looking for a fight with her.\"",
+            "\"You feel like you only matter when she needs you, is that right?\"",
+            "\"Just stop answering, problem solved.\""
+          ],
+          "droite": ["parrot", "wild interpretation", "accurate reflection", "solution filter"],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "the accurate reflection found the core: the feeling of only mattering when you're needed. That's what listening beyond the words looks like."
+        },
+        {
+          "id": "COM.2.S2.E3",
+          "type": "qcm",
+          "contexte": "You reflect back, and «p» answers: \"No, that's not it at all.\"",
+          "question": "What do you do?",
+          "options": [
+            "You defend yourself: \"but that's what you said\"",
+            "You welcome it: \"okay, tell me more, I want to understand\"",
+            "You give up on the conversation",
+            "You repeat the same reflection, more slowly"
+          ],
+          "bonneReponse": 1,
+          "feedback": "a corrected reflection is a success, not a failure. A misunderstanding was just settled on the spot, instead of growing in silence. That's exactly why we check."
+        },
+        {
+          "id": "COM.2.S2.E4",
+          "type": "vrai_faux",
+          "affirmation": "A reflection should mostly pick up the precise facts: dates, names, details.",
+          "bonneReponse": false,
+          "feedback": "the core is rarely in the details. It's in the emotion and the key point. \"You felt left out\" beats an exact account of the meeting."
+        },
+        {
+          "id": "COM.2.S2.E5",
+          "type": "qcm",
+          "contexte": "«p» confides: \"I feel like my efforts at work don't count for anything.\"",
+          "question": "The best reflection:",
+          "options": [
+            "\"You work too much, slow down a bit.\"",
+            "\"You give a lot and you feel invisible, is that right?\"",
+            "\"You were already saying that last week.\"",
+            "\"Oh, me too lately, wait till I tell you.\""
+          ],
+          "bonneReponse": 1,
+          "feedback": "the first is a solution filter, the third a judgment disguised as a memory, the fourth a comparison filter. The second takes the core and checks. Starting to see them everywhere? That's the goal."
+        }
+      ],
+      "memo": {
+        "id": "COM.2.F2",
+        "texte": "Reflecting back: the core, in your words, then \"is that right?\" Getting corrected is a win: one less misunderstanding."
+      },
+      "action": {
+        "declencheur": "when «p» tells you something that matters today, even something small.",
+        "action": "before any answer, give a one-sentence reflection. It starts with \"if I understand correctly...\" and ends with \"is that right?\" Then let «p» confirm or correct, without defending yourself.",
+        "variante": "afterward, ask «p» to reflect back to you once, in turn. You'll both feel what it's like to be listened to this way."
+      }
+    },
+    {
+      "numero": 3,
+      "titre": "questions that open things up",
+      "rappels": [
+        {
+          "id": "COM.2.S3.R1",
+          "type": "qcm",
+          "question": "The 3 ingredients of a good reflection:",
+          "options": [
+            "The facts, the dates, the proof",
+            "The core, your own words, a check",
+            "A summary, advice, a conclusion",
+            "Repetition, slowness, eye contact"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.2.S3.R2",
+          "type": "vrai_faux",
+          "affirmation": "If «p» corrects my reflection, it means I listened badly.",
+          "bonneReponse": false,
+          "feedback": "it means the check worked. Catching a misunderstanding in time is exactly the point."
+        }
+      ],
+      "fiche": {
+        "titre": "open, closed, or disguised",
+        "resume": "Not all questions are equal. **Closed ones** get a yes or no, good for details. **Open ones** give the floor back. **Disguised ones** (\"are you seriously going to reply with that?\") look like questions but carry **the music of a verdict**. The best question aims at **lived experience, not an investigation**. And keep asking «p» real questions: your map of them quietly goes out of date.",
+        "contenu": "After reflecting back, follow up. And not all questions are equal. **Closed questions** call for a yes or no (\"was it good?\"). They help pin down a point, but if they're all you use, the conversation shuts down. **Open questions** (\"how...\", \"what...\", \"tell me about...\") give the floor back. They say: \"there's room for your answer, whatever it is\".\n\nThen there's the fake question: **the disguised question**. \"Are you seriously going to reply with that?\" has the shape of a question and **the music of a verdict**. You've known that music since level 1: the other person doesn't answer your question, they answer your judgment. If you have an opinion, give an opinion. A question should be a real open door, not a trap with a question mark.\n\nResearch adds one thing: couples who stay close keep asking each other real questions over the years. This is called **keeping your map of the other person up to date**. We think we know «p» by heart, but «p» changes: their worries change, their wishes change. The best listening question aims at **lived experience, not an investigation**. \"What touched you the most in that?\" opens more doors than \"what time did he say that?\".",
+        "source": "Sources : Gottman (love maps), Rogers."
+      },
+      "exercices": [
+        {
+          "id": "COM.2.S3.E1",
+          "type": "tri",
+          "consigne": "Sort each question: open, closed, or disguised.",
+          "categories": ["open", "closed", "disguised"],
+          "items": [
+            { "texte": "\"How are you feeling about all of this?\"", "categorie": 0 },
+            { "texte": "\"Was it good?\"", "categorie": 1 },
+            { "texte": "\"Are you just going to let it slide again?\"", "categorie": 2 },
+            { "texte": "\"What would do you good right now?\"", "categorie": 0 },
+            { "texte": "\"What time did you finish?\"", "categorie": 1 },
+            { "texte": "\"Seriously, are you planning to go back?\"", "categorie": 2 }
+          ],
+          "feedback": "the test is simple: are all answers truly welcome? If only one answer is \"the right one,\" it wasn't a question."
+        },
+        {
+          "id": "COM.2.S3.E2",
+          "type": "qcm",
+          "question": "The problem with a disguised question is that:",
+          "options": [
+            "It's too long",
+            "Its music is a judgment: the other person answers the attack, not the question",
+            "It takes too much thought",
+            "It's rude in some cultures"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the substance asks a question, the music accuses. And you've known since level 1: we always answer the music."
+        },
+        {
+          "id": "COM.2.S3.E3",
+          "type": "qcm",
+          "contexte": "«p» tells you about a fight with a close friend. You want to follow up.",
+          "question": "The best question:",
+          "options": [
+            "\"They started it, right?\"",
+            "\"What hurt the most in what they said?\"",
+            "\"When was that, exactly?\"",
+            "\"Are you going to apologize?\""
+          ],
+          "bonneReponse": 1,
+          "feedback": "the first looks for someone to blame, the third investigates, the fourth is a disguised question. The second aims at lived experience. That's where the conversation becomes a real conversation."
+        },
+        {
+          "id": "COM.2.S3.E4",
+          "type": "vrai_faux",
+          "affirmation": "Closed questions should be banned from every couple conversation.",
+          "bonneReponse": false,
+          "feedback": "they help pin things down, and sometimes «p» just needs a simple question. The problem isn't the closed question. It's using only those."
+        },
+        {
+          "id": "COM.2.S3.E5",
+          "type": "association",
+          "consigne": "Match each question to the part of your map of «p» that it updates.",
+          "gauche": [
+            "\"What's your biggest stress right now?\"",
+            "\"What would really make you happy for your birthday this year?\"",
+            "\"Where do you picture us in 5 years?\""
+          ],
+          "droite": ["«p»'s present", "wishes that change", "the map of the future"],
+          "paires": [[0, 0], [1, 1], [2, 2]],
+          "feedback": "your map of «p» quietly goes out of date. These questions refresh it. And asking is already saying: \"you still interest me\"."
+        }
+      ],
+      "memo": {
+        "id": "COM.2.F3",
+        "texte": "Open questions give the floor back, closed ones pin things down, disguised ones judge. Aim at lived experience, not an investigation. And if you have an opinion, give an opinion, not a trap question."
+      },
+      "action": {
+        "declencheur": "today, the next time you're about to ask «p» a closed or disguised question.",
+        "action": "turn it into an open question that aims at lived experience. Start with \"what...\" or \"how...\". Once is enough.",
+        "variante": "tonight, ask «p» a question to update your map (\"what's taking up the most space in your head lately?\"). Listen to the answer with the tools from sessions 1 and 2."
+      }
+    },
+    {
+      "numero": 4,
+      "titre": "validating without giving in",
+      "rappels": [
+        {
+          "id": "COM.2.S4.R1",
+          "type": "qcm",
+          "question": "\"Are you just going to let it slide again?\" is a question that is:",
+          "options": ["Open", "Closed", "Disguised", "Rhetorical, so harmless"],
+          "bonneReponse": 2
+        },
+        {
+          "id": "COM.2.S4.R2",
+          "type": "vrai_faux",
+          "affirmation": "A good listening question aims at lived experience rather than details.",
+          "bonneReponse": true
+        }
+      ],
+      "fiche": {
+        "titre": "validating an emotion is not agreeing",
+        "resume": "Validating means recognizing that **what the other person feels makes sense from where they stand**. It is neither agreeing with the facts nor apologizing: you validate **the emotion, not the verdict**. Validating isn't admitting you're wrong. In contrast, when someone's experience is denied (\"you're overreacting\"), **it gets louder**. One last trap: \"I understand, but...\" erases everything. **Validation ends with a period**.",
+        "contenu": "Validating means **recognizing that what the other person feels makes sense** from their point of view, with their history and their way of seeing the situation. It's not agreeing with the facts, not apologizing, not giving up your version. Couples therapists, after thousands of hours with couples, sum up what each person is looking for in charged moments: a signal that says \"your experience matters to me, **your reaction makes sense**\".\n\nThe classic fear: \"if I validate, I'm admitting I'm wrong\". **That's false**, and it's the confusion that costs couples the most. You can say \"I understand that you were scared when I didn't answer all evening\" while knowing you did nothing wrong. You validate **the emotion, not the verdict**.\n\nThe opposite, **invalidation**, you already know under other names: \"you're overreacting\", \"it's nothing\", \"you're too sensitive\". Guaranteed effect: when an experience is denied, **it gets louder**. Many escalating fights are just emotions raising their voice because they were told to be quiet.\n\nOne last trap, the most discreet: the \"but\". \"I understand, but...\" **erases everything that came before**. **Validation ends with a period**. Your point of view will have its place, right after, in another sentence.",
+        "source": "Sources : Sue Johnson (EFT, Serre-moi fort), Gottman."
+      },
+      "exercices": [
+        {
+          "id": "COM.2.S4.E1",
+          "type": "qcm",
+          "question": "Validating is:",
+          "options": [
+            "Agreeing with the facts as presented",
+            "Recognizing that the other person's emotion makes sense from their point of view",
+            "Apologizing to close the subject",
+            "Repeating what the other person said"
+          ],
+          "bonneReponse": 1,
+          "feedback": "you validate what the other person feels, not a report of the facts. The facts can be discussed afterward, and much better."
+        },
+        {
+          "id": "COM.2.S4.E2",
+          "type": "vrai_faux",
+          "affirmation": "Validating «p»'s emotion means admitting I'm wrong on the substance.",
+          "bonneReponse": false,
+          "feedback": "this is the confusion to undo first. \"I understand that it hurt you\" and \"I was wrong\" are two separate sentences. The first never leads to the second."
+        },
+        {
+          "id": "COM.2.S4.E3",
+          "type": "tri",
+          "consigne": "Sort each sentence: validation or invalidation.",
+          "categories": ["validation", "invalidation"],
+          "items": [
+            { "texte": "\"You're overreacting.\"", "categorie": 1 },
+            { "texte": "\"It makes sense that it hurt you.\"", "categorie": 0 },
+            { "texte": "\"Honestly, it's not that bad.\"", "categorie": 1 },
+            { "texte": "\"Given what you're telling me, I understand your anger.\"", "categorie": 0 },
+            { "texte": "\"You're too sensitive.\"", "categorie": 1 },
+            { "texte": "\"I can see it still affects you.\"", "categorie": 0 }
+          ],
+          "feedback": "notice what invalidations have in common: they judge the intensity of the emotion instead of accepting that it exists. And a judged emotion always speaks louder."
+        },
+        {
+          "id": "COM.2.S4.E4",
+          "type": "qcm",
+          "contexte": "«p» is upset with you: you canceled your evening together at the last minute for work. You feel you had no choice.",
+          "question": "Your most useful first sentence:",
+          "options": [
+            "\"I had no choice, and you know it.\"",
+            "\"I understand your disappointment, that evening mattered.\"",
+            "\"We'll do it another time, it's fine.\"",
+            "\"You knew this week was packed.\""
+          ],
+          "bonneReponse": 1,
+          "feedback": "validating first doesn't stop you from explaining afterward. The order changes everything: an explanation after validation gets heard. The same explanation in place of validation feels like a defense. And no \"but\"."
+        },
+        {
+          "id": "COM.2.S4.E5",
+          "type": "qcm",
+          "question": "The word that cancels a validation:",
+          "options": ["\"Maybe\"", "\"Always\"", "\"But\"", "\"Anyway\""],
+          "bonneReponse": 2,
+          "feedback": "\"I understand, but\" is heard as \"I don't understand, and here's why you're wrong\". Validation, full stop. Your own sentence comes after."
+        }
+      ],
+      "memo": {
+        "id": "COM.2.F4",
+        "texte": "Validating an emotion isn't agreeing on the facts. \"I understand that...\", then a period. The \"but\" erases everything that came before."
+      },
+      "action": {
+        "declencheur": "the next emotion «p» expresses in front of you today, pleasant or not (irritation, tiredness, excitement, disappointment).",
+        "action": "validate it in one sentence, without a \"but\" and without advice (\"I understand that...\", \"it makes sense that...\"). Then leave 2 seconds of silence before anything else.",
+        "variante": "think back to a recent invalidation of yours (an \"it's nothing\" or a \"you're overreacting\"). Simply tell «p»: \"the other day I said it was nothing. I think it wasn't nothing for you.\" Nothing else to add."
+      }
+    },
+    {
+      "numero": 5,
+      "titre": "the complete listening loop",
+      "rappels": [
+        {
+          "id": "COM.2.S5.R1",
+          "type": "vrai_faux",
+          "affirmation": "Validating «p»'s emotion means giving in on the substance.",
+          "bonneReponse": false
+        },
+        {
+          "id": "COM.2.S5.R2",
+          "type": "qcm",
+          "question": "\"I understand you're tired of this situation, but you're doing too much.\" What's wrong?",
+          "options": [
+            "Nothing, it's a perfect validation",
+            "The \"but\" just erased the validation",
+            "There's no advice",
+            "The sentence is too short"
+          ],
+          "bonneReponse": 1
+        }
+      ],
+      "fiche": {
+        "titre": "the loop, from choice to response",
+        "resume": "Together, the pieces form **the complete listening loop, in 5 steps**: **decide** (and ask \"solutions or an ear?\"), **stay quiet usefully**, **reflect back** and check, **validate** without a \"but\", then **respond**, last. It takes 1 or 2 minutes. Practice it on **everyday small conversations** so it's ready for the big ones. If you feel flooded, say so and offer to resume at a set time.",
+        "contenu": "You now have all the pieces. Put together, they form **the complete listening loop, in 5 steps**. **One: decide** (my goal for the next 2 minutes is to understand) and, when in doubt, ask (\"solutions or an ear?\"). **Two: stay quiet usefully**, meaning let them finish and hold back your filter for 3 seconds, the move from level 1. **Three: reflect back** the core and check. **Four: validate** the emotion, without a \"but\". **Five: only now, respond**. Give your opinion, offer help, ask an open question, or simply ask \"what can I do for you?\".\n\nThe whole loop takes 1 or 2 minutes, and it really changes the temperature of a conversation. You practice it on **everyday small conversations**. That's where it becomes a reflex, ready for the day the conversation is a big one.\n\nThe hardest case: when the reproach is **aimed at you**. The loop still works, but your body protests (you've known your protective reflexes since level 1). If you feel flooded, the right way out isn't to pretend to listen with a clenched jaw. It's to say so and **offer to resume at a set time**. We learn this structured pause in detail in level 6. And in level 3, we switch roles: after learning to listen, you'll learn to speak without accusing.",
+        "source": "Sources : synthèse Rogers, Gottman, Sue Johnson."
+      },
+      "exercices": [
+        {
+          "id": "COM.2.S5.E1",
+          "type": "remise_en_ordre",
+          "consigne": "Put the 5 steps of the listening loop in order.",
+          "items": [
+            "validate the emotion without a \"but\"",
+            "decide and, if needed, ask what the other person wants",
+            "respond, help, or ask a question",
+            "reflect back the core and check",
+            "stay quiet usefully, holding back your filter for 3 seconds"
+          ],
+          "ordreCorrect": [1, 4, 3, 0, 2],
+          "feedback": "notice where \"respond\" sits: last. Everything you wanted to say from the start still has its place. It's just at the end of the loop."
+        },
+        {
+          "id": "COM.2.S5.E2",
+          "type": "qcm",
+          "contexte": "«p» comes home and says, tense: \"Your mom made another comment to me at lunch. And you never say anything.\" The reproach is aimed at you.",
+          "question": "Choose the best sequence.",
+          "options": [
+            "\"Wait, I wasn't even there at lunch, what did you want me to do?\"",
+            "\"Okay. Do you want us to figure out what to do about her, or do you want me to listen first? ... So you feel like you face her comments without my support, is that right? ... I understand, it's our team that's at stake for you. Here's what I suggest...\"",
+            "\"And what about how you are with your own family, want to talk about that?\"",
+            "\"That's just how she is, ignore her.\""
+          ],
+          "bonneReponse": 1,
+          "feedback": "the second runs the whole loop even though the reproach is aimed at you: ask, reflect back, validate, and only then respond. It's the hard case, and it's where the loop pays off most. The first is a defense, the third a counterattack, the fourth a minimization."
+        },
+        {
+          "id": "COM.2.S5.E3",
+          "type": "qcm",
+          "question": "While «p» is making a reproach, you feel your heart pounding and your answers preparing themselves. The healthiest move:",
+          "options": [
+            "Keep going no matter what, this is the moment of truth",
+            "Recognize it and offer to resume at a set time, rather than pretend to listen",
+            "Leave the room without a word",
+            "Raise your voice to even things out"
+          ],
+          "bonneReponse": 1,
+          "feedback": "you recognize the flooding from level 1. Listening while flooded is pretending. The clean pause (with an announced time to resume) will be detailed in level 6. For now, just know it exists and it's legitimate."
+        },
+        {
+          "id": "COM.2.S5.E4",
+          "type": "vrai_faux",
+          "affirmation": "The listening loop is for big conversations and crises.",
+          "bonneReponse": false,
+          "feedback": "most of its effect plays out in ordinary conversations: the story of a day, a small annoyance. It's also the only realistic training ground: no one learns a new move in the middle of a crisis."
+        },
+        {
+          "id": "COM.2.S5.E5",
+          "type": "association",
+          "consigne": "Match each session of this level to its reflex question.",
+          "gauche": [
+            "the choice to listen",
+            "reflecting back",
+            "questions",
+            "validation",
+            "the loop"
+          ],
+          "droite": [
+            "\"solutions or an ear?\"",
+            "\"if I understand correctly..., is that right?\"",
+            "\"open, closed, or disguised?\"",
+            "\"where's the but?\"",
+            "\"in what order?\""
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3], [4, 4]],
+          "feedback": "5 reflex questions, and now you have a real listening skill. Level 1 taught you to see yourself. This level taught you what to do on the other side of the message."
+        }
+      ],
+      "memo": {
+        "id": "COM.2.F5",
+        "texte": "The loop: decide (and ask), stay quiet usefully, reflect back, validate, then respond. Practice it on small conversations so it's ready for the big ones."
+      },
+      "action": {
+        "declencheur": "the first low-stakes conversation of the day with «p» (the story of their day, an anecdote, a small annoyance).",
+        "action": "run the complete loop once, discreetly, from the first step to the last. «p» doesn't need to know you're practicing: the effect will speak for itself.",
+        "variante": "suggest a small ritual tonight: 5 minutes each. One person talks, the other only listens, with the loop. Then you switch roles. It's short, and it's often the favorite moment of the week."
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "COM.2.Q1",
+        "type": "qcm",
+        "question": "According to research, what must always come before advice:",
+        "options": ["Humor", "Understanding", "An excuse", "Proof"],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.2.Q2",
+        "type": "qcm",
+        "question": "You don't know whether «p» wants ideas or an ear. The best move:",
+        "options": [
+          "Guess from their mood",
+          "Ask: \"solutions, or do you just want me to listen?\"",
+          "Offer solutions by default",
+          "Wait for it to pass"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.2.Q3",
+        "type": "qcm",
+        "question": "The 3 ingredients of a good reflection:",
+        "options": [
+          "Word for word, slowly, with a smile",
+          "The core, your own words, a check",
+          "The facts, the dates, the details",
+          "A summary, a diagnosis, advice"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.2.Q4",
+        "type": "vrai_faux",
+        "affirmation": "If «p» corrects my reflection, the listening has failed.",
+        "bonneReponse": false
+      },
+      {
+        "id": "COM.2.Q5",
+        "type": "qcm",
+        "question": "Which of these questions is disguised?",
+        "options": [
+          "\"How are you feeling about all of this?\"",
+          "\"What time did you finish?\"",
+          "\"Are you really going to let them talk to you like that?\"",
+          "\"What would do you good?\""
+        ],
+        "bonneReponse": 2
+      },
+      {
+        "id": "COM.2.Q6",
+        "type": "qcm",
+        "question": "Validating is:",
+        "options": [
+          "Agreeing on the facts",
+          "Recognizing that the other person's emotion makes sense from their point of view",
+          "Apologizing every time",
+          "Avoiding the touchy subject"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.2.Q7",
+        "type": "qcm",
+        "question": "The word that cancels a validation:",
+        "options": ["\"Again\"", "\"But\"", "\"Well\"", "\"Honestly\""],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.2.Q8",
+        "type": "qcm",
+        "question": "In the listening loop, which step comes right after reflecting back?",
+        "options": [
+          "Responding and giving your opinion",
+          "Validating the emotion",
+          "Changing the subject",
+          "Asking a closed question"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.2.Q9",
+        "type": "qcm",
+        "question": "Flooding is:",
+        "options": [
+          "Too many tears",
+          "A state where the body goes into defense mode and listening becomes almost impossible",
+          "An advanced listening technique",
+          "Too many questions"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.2.Q10",
+        "type": "qcm",
+        "question": "«p» tells you about a rough time at work and you answer: \"Just quit, problem solved.\" Which filter just spoke?",
+        "options": ["Comparison", "Minimization", "Judgment", "Solution"],
+        "bonneReponse": 3
+      }
+    ],
+    "messageValidation": "Level 2 complete. You now know how to listen to understand: decide, reflect back, ask, validate, respond. In level 3, we turn the camera around: learning to say things without accusing.",
+    "messageEchec": "Not yet, and that's normal: this level has a lot of very concrete tools. Your 5 memos sum it all up. Read them over calmly, and try again whenever you like."
+  },
+  "special": null
+}

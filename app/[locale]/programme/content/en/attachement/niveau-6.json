@@ -1,0 +1,755 @@
+{
+  "id": "ATT.6",
+  "dimension": "attachement_securite",
+  "niveau": 6,
+  "titre": "calming your storms",
+  "phase": "pratiquer",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "when the body takes the wheel",
+      "rappels": [
+        {
+          "id": "ATT.6.S1.R1",
+          "type": "qcm",
+          "question": "A couple's security is built mostly:",
+          "options": [
+            "In big, deep conversations",
+            "In responses that last a few seconds, woven into daily life: accessibility, responsiveness, engagement",
+            "During vacations",
+            "In writing"
+          ],
+          "bonneReponse": 1,
+          "feedback": "and today begins the chapter on the days when that fabric isn't enough: storms."
+        },
+        {
+          "id": "ATT.6.S1.R2",
+          "type": "qcm",
+          "question": "\"I can't right now, but at 8 I'm all yours\" is:",
+          "options": [
+            "A disguised rejection",
+            "A complete gesture of security: clear and dated, the doorbell works",
+            "An empty promise",
+            "A sign of disengagement"
+          ],
+          "bonneReponse": 1,
+          "feedback": "hold on to the principle of the clear meeting time: it's coming back in force in this level, when it comes to breaks."
+        },
+        {
+          "id": "ATT.6.S1.R3",
+          "type": "vrai_faux",
+          "affirmation": "When «p» is upset, the priority is to offer a solution as fast as possible.",
+          "bonneReponse": false,
+          "feedback": "show the impact first, the solution after, and only if it's asked for. This reflex is going to be vital this week: in a storm, the solution always arrives too early."
+        },
+        {
+          "id": "ATT.6.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Checking your prediction",
+          "rappelStockage": {
+            "exerciceId": "ATT.5.S5.PRED",
+            "etiquette": "Your prediction from level 5",
+            "repli": "Think back to the bet you made at the end of level 5 about your next big inner wave."
+          },
+          "question": "So, if there has been a real wave since: what worked best?",
+          "options": [
+            "Regulating myself on my own, as predicted or not",
+            "«p»'s presence, as predicted or not",
+            "Both, one after the other",
+            "Nothing really worked, or no wave this week"
+          ],
+          "feedbacksParOption": [
+            "you've got your main channel, and this level is going to equip it seriously starting in session 2. Session 3 will open the second channel for you: it complements yours, it doesn't replace it.",
+            "you've just discovered co-regulation through experience, before the theory. Session 3 will show you exactly what happened in your body at that moment, and it's fascinating.",
+            "that's the most solid setup there is: 2 channels are always better than 1. This level will sharpen each of the 2, then put them together in your protocol.",
+            "a valuable answer either way: if nothing worked, it's precisely because the storm goes beyond ordinary gestures, and that's what this level is all about; if there was no wave, the protocol you're about to write will wait for the next one on dry land."
+          ],
+          "stocke": true
+        }
+      ],
+      "fiche": {
+        "titre": "when the body takes the wheel",
+        "resume": "Promise kept: stormy days can be crossed too. Past a certain threshold, your alarm changes register: **your body switches to emergency mode**, and **the fine skills shut off** (listening, nuance, finding words). It's not a lack of willpower, **it's mechanics**. Hence the idea that changes everything: talking on in the middle of a storm doesn't help, **the conversation is already over, only words are left**. Good news: **a storm can be steered**.",
+        "contenu": "Promise kept: there will still be stormy days, the ones when the alarm rings too loudly for ordinary gestures, and you're going to learn to come back to calm, alone and together, and to discover what science has measured about the power of a held hand.\n\nFirst, understand what happens on those days. You've known your alarm since level 2. But beyond a certain threshold, it changes register: **your body switches to emergency mode**. Your heart races, your muscles tense, your breath gets shorter. And above all, **the fine skills shut off one by one**: really listening, nuance, finding your words, putting yourself in «p»'s shoes. This is neither a lack of willpower nor a lack of love: **it's mechanics**. A body in emergency mode is built to flee or fight, not to hold a subtle conversation about your bond.\n\nHence the counterintuitive idea that will change these evenings: **to keep talking in the middle of a storm is not a praiseworthy effort, it's the opposite of a useful one**. Past the threshold, every sentence is produced by a brain in emergency mode and received by another brain in emergency mode. Nobody hears anything anymore. **The conversation is already over: only the words keep going.**\n\nThe good news is simple: **a storm can be steered**. Recognize yours (today), get out of it alone (session 2), together (sessions 3 and 4), then write your protocol (session 5)."
+      },
+      "exercices": [
+        {
+          "id": "ATT.6.S1.E1",
+          "type": "qcm",
+          "question": "A storm, in the sense of this level, is:",
+          "options": [
+            "A big burst of anger you could hold back with more willpower",
+            "A physiological switch: past a threshold, the body goes into emergency mode and the fine skills shut off",
+            "A tantrum",
+            "Proof that the couple is in trouble"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the important word is physiological. You're not the one abandoning the conversation, it's your body closing it down to protect you. Understanding this changes everything: you don't fight a tide, you learn its schedule."
+        },
+        {
+          "id": "ATT.6.S1.E2",
+          "type": "vrai_faux",
+          "affirmation": "Pushing on with a discussion at all costs in the middle of a storm is proof of good will that eventually pays off.",
+          "bonneReponse": false,
+          "feedback": "past the threshold, every sentence goes from a brain in emergency mode to a brain in emergency mode: nobody processes nuance anymore. The couples who get through it aren't the ones who last the longest in the storm, they're the ones who know how to take shelter and come back."
+        },
+        {
+          "id": "ATT.6.S1.E3",
+          "type": "association",
+          "consigne": "Match each storm sign with the skill that just shut off.",
+          "gauche": [
+            "You cut «p» off before the end of every sentence",
+            "You can't find your words anymore, everything comes out wrong",
+            "All of «p»'s arguments seem absurd to you, without exception",
+            "You can't see at all why «p» reacts this way"
+          ],
+          "droite": [
+            "Nuance: a brain in emergency mode sorts everything into all black or all white",
+            "Listening: the body is on defense, no longer receiving",
+            "Wording: the fine areas of language go on standby",
+            "Empathy: putting yourself in the other's place is a luxury that emergency mode cuts first"
+          ],
+          "paires": [[0, 1], [1, 2], [2, 0], [3, 3]],
+          "feedback": "notice that all 4 shutdowns happen together, and on both sides at the same time. That's why a storm conversation goes in circles: there are just 2 emergency systems sending each other alarm signals."
+        },
+        {
+          "id": "ATT.6.S1.E4",
+          "type": "qcm",
+          "contexte": "The night before leaving on vacation, 10:30 p.m., suitcases lying around. A remark about what isn't ready, a curt reply, and within 3 minutes the tone has doubled. You feel your heart pounding, your words coming out faster and louder than planned, and a furious urge to have the last word.",
+          "question": "What's going on, and what is the rest of this conversation worth?",
+          "options": [
+            "Nothing special: departures are stressful, you have to clear the air tonight",
+            "A storm on both sides: the bodies have taken the wheel, and every extra minute produces sentences nobody processes and everybody will remember; the useful part isn't in this conversation, it comes after calm returns",
+            "You have to win: giving in now would set a precedent",
+            "«p» has to give in: it's their turn"
+          ],
+          "bonneReponse": 1,
+          "feedback": "notice the cruel trap of storms: they give you a huge urge to keep going precisely when going on produces nothing. The pounding heart and the speeding pace are your \"we're in it\" signals. The suitcases will get done just fine tomorrow morning by 2 brains back online."
+        },
+        {
+          "id": "ATT.6.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Honestly, today, what brings you back to calm fastest when a big wave goes through you?",
+          "options": [
+            "Moving: walking, going out, getting busy, burning off the tension",
+            "Silence and breath: being alone, breathing, letting it settle",
+            "Contact: a presence, arms, someone close to me",
+            "I don't really know: I just endure the wave until it passes"
+          ],
+          "feedbacksParOption": [
+            "movement is one of the most reliable ways to calm down: the body burns the emergency it produced. Session 2 will explain why it works so well, and how to make it even more effective.",
+            "breath is the only direct control over the emergency system, and in session 2 you'll discover its exact instructions: it's not the inhale that matters.",
+            "your main channel is co-regulation, and session 3 will show you it's neither a weakness nor a dependency: it's a fundamental human wiring, measured right down in the brain.",
+            "an honest and very common answer. Enduring the wave isn't inevitable: this level exists exactly for you, and you'll leave with 2 channels where there were none."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "ATT.6.F1",
+        "texte": "A storm is a physiological switch: the body goes into emergency mode and shuts off listening, nuance and empathy, on both sides at the same time. Continuing to talk at that moment is the opposite of a useful effort."
+      },
+      "action": {
+        "declencheur": "the next rise in tension with «p», even a mild one.",
+        "action": "look for your storm signals in your body, as an observer: your heart, your speech pace, heat, your jaw. Make a mental note of your earliest signal: it's the one that will give the starting signal for your protocol.",
+        "variante": "tonight, when things are calm, describe your storm to each other from the inside (\"for me it starts with...\"). Knowing each other's signals changes how you read the next storms: you'll see a body in emergency mode, no longer a personal attack."
+      },
+      "aDemain": "Tomorrow, the most useful discovery of the level: your body has a built-in brake pedal, and it isn't where you think."
+    },
+    {
+      "numero": 2,
+      "titre": "the brake pedal",
+      "rappels": [
+        {
+          "id": "ATT.6.S2.R1",
+          "type": "qcm",
+          "question": "In the middle of a storm, the skills that shut off first are:",
+          "options": [
+            "Walking and balance",
+            "Listening, nuance, wording and empathy",
+            "Remembering names",
+            "None: everything works normally"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.6.S2.R2",
+          "type": "vrai_faux",
+          "affirmation": "The furious urge to keep the conversation going is a good sign that you should keep it going.",
+          "bonneReponse": false,
+          "feedback": "it's often the opposite: the storm creates the urge to keep going at the exact moment when going on produces nothing. The urge is a signal, not a compass."
+        }
+      ],
+      "fiche": {
+        "titre": "the brake pedal",
+        "resume": "Your body has an accelerator, and it also has **a brake pedal**: your breath. **Lengthening your exhale**, breathing out longer than you breathe in, calms the system within minutes. Second tool: **movement**, which burns off the emergency charge instead of letting it loop. But beware of rumination: replaying the movie during your break makes it **a canceled break**. And calming down is never giving in.",
+        "contenu": "Your body has an accelerator, you felt it yesterday. It also has **a built-in brake pedal**, and it has an astonishing feature: it's controlled by your breath, and more precisely by **the exhale**. Inhaling slightly speeds up the system, exhaling slows it down. Hence the simplest and most solid technique there is: **lengthen your exhale**. Breathe out slowly, clearly longer than you breathe in, for a few minutes. This isn't magic or meditation: it's mechanics, **the only direct manual control you have over your emergency system**.\n\nSecond tool, one your body already knows: **movement**. Walking, climbing stairs, tidying energetically. Emergency mode has charged the body for action: moving burns off that charge instead of letting it loop.\n\nAnd now, the trap that ruins everything, and almost nobody sees it: **rumination**. You can take the most beautiful break in the world, but if you spend it replaying the movie and preparing your comeback, your body relives the fight on a loop: **your head restarts exactly what your breath is slowing down**. A break spent ruminating is a canceled break. The break that works **keeps your mind busy elsewhere**: counting your exhales, a podcast, a playlist, movement that takes some attention. If you went through the Communication and listening dimension, you know the break from level 6: you now know exactly why it takes time, and what needs to happen inside it.\n\nOne last thing, essential: **calming down is not giving in**. Coming back to calm doesn't prove anyone right. It just makes what comes next possible."
+      },
+      "exercices": [
+        {
+          "id": "ATT.6.S2.E1",
+          "type": "qcm",
+          "question": "The most direct manual control of your emergency system:",
+          "options": [
+            "A deep, fast inhale",
+            "A lengthened exhale: breathing out slowly, longer than you breathe in",
+            "Clenching your fists",
+            "Squeezing your eyes shut"
+          ],
+          "bonneReponse": 1,
+          "feedback": "remember the direction: the inhale slightly speeds things up, the exhale slows them down. Most people who \"take a deep breath\" do the opposite of what's needed: they inhale hard and release quickly. The brake pedal is the outgoing breath, long and easy."
+        },
+        {
+          "id": "ATT.6.S2.E2",
+          "type": "tri",
+          "consigne": "Sort each break: \"break that brakes\" or \"canceled break\".",
+          "categories": ["break that brakes", "canceled break"],
+          "items": [
+            { "texte": "Walking for 20 minutes while counting your exhales", "categorie": 0 },
+            {
+              "texte": "Sitting in the car and replaying the fight sentence by sentence",
+              "categorie": 1
+            },
+            {
+              "texte": "Cleaning the kitchen top to bottom with a podcast in your ears",
+              "categorie": 0
+            },
+            {
+              "texte": "Mentally drafting the perfect message that will put «p» in their place",
+              "categorie": 1
+            },
+            {
+              "texte": "Going up and down the stairs 3 times, slowly, on your breath",
+              "categorie": 0
+            },
+            {
+              "texte": "Scrolling through old messages to check who was right",
+              "categorie": 1
+            }
+          ],
+          "feedback": "the criterion comes down to one question: during this break, is my body getting calm or a rerun of the fight? A ruminating head sends your body exactly the same signals as the original scene. Keeping your mind busy isn't running away: it's the technical condition for braking."
+        },
+        {
+          "id": "ATT.6.S2.E3",
+          "type": "vrai_faux",
+          "affirmation": "Taking a break in the middle of a tense conversation means giving in and letting «p» be right.",
+          "bonneReponse": false,
+          "feedback": "the break settles nothing about the substance: the topic keeps its whole conversation, later and cool, where your arguments will finally have a brain across from them to receive them. Calming down first is actually the opposite of giving in: it's refusing to let the storm decide for you."
+        },
+        {
+          "id": "ATT.6.S2.E4",
+          "type": "qcm",
+          "contexte": "End of the day, a jab from «p» on the phone leaves you overheated. You go for a walk, good idea. But 20 minutes later, you come home even more wound up than when you left: the whole way, you replayed the scene and polished 3 killer comebacks.",
+          "question": "What happened?",
+          "options": [
+            "Walking doesn't work for you",
+            "The break was canceled by rumination: your body was walking, your head was replaying the fight on a loop, and your emergency system got fed again with every step",
+            "20 minutes is too long",
+            "You should have run instead of walking"
+          ],
+          "bonneReponse": 1,
+          "feedback": "it's the most common slip-up in the world, and it condemns neither walking nor you. The next winning version: same route, but with your mind busy (counting your exhales, an episode of a podcast, the details of the street). Your body brakes as soon as your head stops replaying."
+        },
+        {
+          "id": "ATT.6.S2.E5",
+          "type": "qcm_multi",
+          "question": "What makes a break effective (2 answers)?",
+          "options": [
+            "Breath or movement to brake the body",
+            "Mentally replaying the fight to prepare what comes next",
+            "Your mind busy elsewhere, to cut the rerun",
+            "Checking your phone every 2 minutes in case «p» wrote"
+          ],
+          "bonnesReponses": [0, 2],
+          "feedback": "the 2 go together: brake the body AND cut the rerun. Option d deserves a word: watching your phone during the break means your alarm is still monitoring the bond. Understandable, and counterproductive: the break is there precisely to let it come down."
+        }
+      ],
+      "memo": {
+        "id": "ATT.6.F2",
+        "texte": "The body's brake pedal is the long exhale; movement burns off the emergency charge. But a break spent ruminating is a canceled break: your head restarts what your breath slows down. And calming down is never giving in."
+      },
+      "action": {
+        "declencheur": "today, a moment with no particular tension (this matters: you learn the brake on dry land, not under the storm).",
+        "action": "do a 2-minute practice run: exhale slowly, clearly longer than you inhale, about ten times. Memorize the sensation: it's the one you'll go looking for at the next real flare-up. A brake tested when calm responds 10 times better in an emergency.",
+        "variante": "show each other your favorite way of coming back to calm (breath, a walk, music, a shower), in the tone of swapping recipes. Knowing the other's brake will prevent plenty of misunderstandings at the next storm: you'll recognize a break instead of an escape."
+      },
+      "aDemain": "Tomorrow, the promise of the level: what science has seen in the brain when the right person's hand lands on yours."
+    },
+    {
+      "numero": 3,
+      "titre": "the power of a held hand",
+      "rappels": [
+        {
+          "id": "ATT.6.S3.R1",
+          "type": "qcm",
+          "question": "The brake pedal of the emergency system is:",
+          "options": [
+            "The fast, deep inhale",
+            "The lengthened exhale",
+            "Coffee",
+            "Mandatory total silence"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.6.S3.R2",
+          "type": "vrai_faux",
+          "affirmation": "A break spent mentally preparing your comeback is still a useful break.",
+          "bonneReponse": false,
+          "feedback": "a head that replays the fight sends the body the same signals as the fight itself. Canceled break."
+        }
+      ],
+      "fiche": {
+        "titre": "the power of a held hand",
+        "resume": "A famous study measured it: facing a threat, **your partner's hand visibly calms the brain**, more than a stranger's, and the stronger the relationship, the stronger the effect. That's **co-regulation**: our nervous systems tune to one another. It comes through **3 doors**: touch, a calm voice, silent presence. And the key idea: you can soothe **without talking and without solving anything**. Body first, conversation second.",
+        "contenu": "Here is the promised study, one of the most beautiful ever done on couples. Researchers put people under brain imaging and told them they'd get mild electric shocks: enough to light up, on the screen, the brain areas that handle threat. Three conditions: facing it alone, holding the hand of a stranger, or holding the hand of their partner. The result became famous: **your partner's hand visibly calms the brain's response to threat**, more than a stranger's, and all the more strongly when the relationship is solid. This isn't a poetic image: **the presence of the person who matters changes what your brain does with danger**.\n\nThat's **co-regulation**, and it's the second channel of the level: our nervous systems aren't islands, **they tune to one another**. A baby can't calm down alone: they borrow an adult's calm, literally. As we grow up, we learn to do it alone, but we keep this second channel for life, and the couple is its main home.\n\nIn practice, co-regulation comes through **3 doors**: **touch** (a hand, a shoulder, back to back), **a calm voice** (tone soothes before words do), and **silent presence** (just being there, with no agenda). And here is the counterintuitive idea of the session: **you can soothe without talking and without solving anything**. Co-regulation doesn't settle the issue. It puts out the fire so the issue becomes approachable again. In order: **body first, conversation second**."
+      },
+      "exercices": [
+        {
+          "id": "ATT.6.S3.E1",
+          "type": "qcm",
+          "question": "In the held-hand study, the central result is:",
+          "options": [
+            "Holding a hand changes nothing about what the brain goes through",
+            "Your partner's hand visibly calms the brain's response to threat, all the more when the relationship is solid",
+            "Only words can soothe",
+            "A stranger's hand works better"
+          ],
+          "bonneReponse": 1,
+          "feedback": "keep this image for the bad nights: what you've been building since level 1 can be measured right down in a brain's response to danger. Security isn't a concept: it's a physical effect."
+        },
+        {
+          "id": "ATT.6.S3.E2",
+          "type": "qcm",
+          "question": "Co-regulation is:",
+          "options": [
+            "An emotional dependency to fix",
+            "The fact that our nervous systems tune to one another: borrowing calm from the other's presence",
+            "A negotiation technique",
+            "A synonym for making up"
+          ],
+          "bonneReponse": 1,
+          "feedback": "it's basic human wiring, present from the first day of life, not an adult weakness. The question is never \"do I have the right to need it\" but \"do I know how to use it\": answer in session 4."
+        },
+        {
+          "id": "ATT.6.S3.E3",
+          "type": "association",
+          "consigne": "Match each door of co-regulation with its example.",
+          "gauche": ["Touch", "A calm voice", "Silent presence"],
+          "droite": [
+            "Sitting next to each other, shoulder to shoulder, without a word or an agenda",
+            "A hand on the back, held there, quietly",
+            "\"I'm here, take your time,\" said slowly, an octave lower than the storm"
+          ],
+          "paires": [[0, 1], [1, 2], [2, 0]],
+          "feedback": "notice what the 3 doors have in common: none argues, none solves, none asks for anything. They send a single piece of information, and it's the right one: the bond is there, intact, while everything sways."
+        },
+        {
+          "id": "ATT.6.S3.E4",
+          "type": "qcm",
+          "contexte": "«p» comes home with a closed face: the project «p» had been working on for months was just canceled, overnight. The story comes out in bits and pieces, the voice cracks. You have no solution, and there probably isn't one.",
+          "question": "What can your presence do, in the sense of this session?",
+          "options": [
+            "Nothing: without a solution, you're no use",
+            "A lot: a hand on a shoulder, a \"come here,\" a presence that stays, and «p»'s system borrows calm from yours; the fire goes down, the subject will become approachable later",
+            "Immediately list the career rebound options",
+            "Put it in perspective: \"it's only a project\""
+          ],
+          "bonneReponse": 1,
+          "feedback": "options c and d speak to the problem; but tonight, it's «p»'s body that's overflowing, not their schedule. You've known the order since level 5: impact first, and tonight the impact doesn't even go through words. Your calm presence is literally a regulator: the held-hand study, for real, in your living room."
+        },
+        {
+          "id": "ATT.6.S3.E5",
+          "type": "vrai_faux",
+          "affirmation": "Co-regulating «p» necessarily means finding the right words.",
+          "bonneReponse": false,
+          "feedback": "tone matters before words, and touch before tone. The most co-regulating sentences in the world are often tiny (\"I'm here,\" \"come,\" \"we're not in a hurry\") or absent. If you don't know what to say, you already know what to do: stay, breathe calmly, touch if it's welcome."
+        }
+      ],
+      "memo": {
+        "id": "ATT.6.F3",
+        "texte": "The hand of the person who matters measurably calms the brain's response to threat: our nervous systems tune to each other. You can soothe without talking and without solving anything: body first, conversation second."
+      },
+      "action": {
+        "declencheur": "the next moment when «p» seems under pressure (a sigh, raised shoulders, a faster pace), even slightly.",
+        "action": "offer a tiny bit of co-regulation with no announcement or speech: a hand placed, a tone an octave lower, or just your quiet presence in the same room. Notice what it does, expecting nothing in return.",
+        "variante": "if the chance doesn't come up, note for yourself the 2 things «p» does that calm you fastest (a voice, a hand, a way of being there). You've just written half of a future request: it will be useful starting tomorrow.",
+        "varianteLabel": "Solo variation"
+      },
+      "aDemain": "Tomorrow, the complete how-to: how to ask for this comfort directly, offer it without reasoning, and what to do when «p» refuses contact in the middle of a storm."
+    },
+    {
+      "numero": 4,
+      "titre": "asking, offering, respecting",
+      "rappels": [
+        {
+          "id": "ATT.6.S4.R1",
+          "type": "qcm",
+          "question": "The 3 doors of co-regulation:",
+          "options": [
+            "The argument, the proof, the conclusion",
+            "Touch, a calm voice, silent presence",
+            "The gift, the surprise, the trip",
+            "The text, the call, the video chat"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.6.S4.R2",
+          "type": "vrai_faux",
+          "affirmation": "Co-regulation is for resolving the subject of the conflict.",
+          "bonneReponse": false,
+          "feedback": "it puts out the fire so the subject becomes approachable again. Body first, conversation second: the order never flips."
+        }
+      ],
+      "fiche": {
+        "titre": "asking, offering, respecting",
+        "resume": "The second channel comes with 3 steps. **Ask**: a specific comfort (\"2 minutes in your arms, no solutions\") always beats silent hoping. **Offer**: in a storm, you bring calm, not arguments, **your calm is the message**. **Respect**: some systems need space before touch, and **reachable space** (\"I'm here, let me know\") is already co-regulation. Co-regulating is never conceding, and the 2 channels always work together.",
+        "contenu": "The second channel is powerful. Here are its instructions, in 3 steps.\n\n**Ask.** A specific comfort beats silent hoping, every time. \"I need 2 minutes in your arms, no solutions\" is a complete request: **the gesture, the length, the instructions**. Hoping «p» will guess is setting a test, and you know from level 2 how tests end when the other doesn't know they're being tested. **Asking for comfort isn't weakness: it's giving «p» a golden chance to succeed**, at the moment when it matters most.\n\n**Offer.** To a person in a storm, you don't bring arguments, you bring calm: a presence, a steady tone, touch if it's welcome. Reasoning with someone who is overwhelmed is like arguing with a fire alarm: the content may be excellent, the recipient no longer exists. **Your calm is the message.**\n\n**Respect**, finally, and it's the most delicate of the 3: not every system calms down the same way. Systems that shut down often need **space before contact**: for them, a hug forced in the middle of a storm adds pressure instead of removing it. **Offering space while staying reachable** (\"I'm here, I'm not going anywhere, let me know\") is then co-regulation in its own right. **Refused contact isn't a rejection of you**: it's a system handling emergency the way it learned to.\n\nTwo safeguards to finish. **Co-regulating is never conceding**: you calm the body, and the subject keeps its conversation for later, when it's cool. And the second channel doesn't replace the first: if only one person carries all the calm in the couple, they burn out. **The 2 channels, in both of you, always.**"
+      },
+      "exercices": [
+        {
+          "id": "ATT.6.S4.E1",
+          "type": "qcm",
+          "question": "A complete request for comfort contains:",
+          "options": [
+            "A reproach to start",
+            "The gesture, the length, the instructions (\"2 minutes in your arms, no solutions\")",
+            "A test: if «p» loves me, «p» will guess",
+            "A gentle threat"
+          ],
+          "bonneReponse": 1,
+          "feedback": "precision takes nothing away from tenderness, it makes it possible. And notice the instructions (\"no solutions\"): they protect «p» from the most common mistake, fixing instead of soothing. You're offering a chance to succeed: it's a gift on both sides."
+        },
+        {
+          "id": "ATT.6.S4.E2",
+          "type": "tri",
+          "consigne": "«p» is going through a storm. Sort each reaction: \"co-regulation\" or \"counterproductive\".",
+          "categories": ["co-regulation", "counterproductive"],
+          "items": [
+            {
+              "texte": "Lowering your tone an octave and slowing your own pace",
+              "categorie": 0
+            },
+            {
+              "texte": "\"Calm down, there's no point getting yourself worked up like this\"",
+              "categorie": 1
+            },
+            {
+              "texte": "Sitting next to them, with no agenda, and letting the silence be comfortable",
+              "categorie": 0
+            },
+            { "texte": "\"Okay, let's list the solutions one by one\"", "categorie": 1 },
+            {
+              "texte": "\"I'm here, I'm not going anywhere, let me know whenever you want\"",
+              "categorie": 0
+            },
+            {
+              "texte": "Arguing point by point to show that the situation is less serious",
+              "categorie": 1
+            }
+          ],
+          "feedback": "note the 2nd, the trickiest: \"calm down\" is an order given to a system that no longer receives orders, and it's almost always heard as \"you're overreacting.\" Calm can't be commanded: it's passed on. That's exactly what the 1st, 3rd and 5th do."
+        },
+        {
+          "id": "ATT.6.S4.E3",
+          "type": "qcm",
+          "contexte": "Saturday morning, a conflict-filled work email has you overheated: pounding heart, urge to fire back right away. You feel the storm.",
+          "question": "The steered version, in the sense of this level?",
+          "options": [
+            "Reply to the email immediately, in the heat, so you don't ruminate",
+            "Isolate yourself all day without a word to «p»",
+            "Brake first (breath, movement), then ask for specific co-regulation: \"I got an email that's wrecking me, can you hold me for 2 minutes? No need for solutions\"",
+            "Have «p» read the email so they confirm the other person is wrong"
+          ],
+          "bonneReponse": 2,
+          "feedback": "notice the order: your brake first (channel 1), the request after (channel 2). And notice the request: gesture, length, instructions. The email will wait patiently for 2 hours, and the reply written by a brain back online will be 2 times better: that's the only real comeback that wins."
+        },
+        {
+          "id": "ATT.6.S4.E4",
+          "type": "qcm",
+          "contexte": "Big tension late in the evening. You step closer to hug «p», and «p» steps back, jaw clenched, then goes to be alone in the bedroom.",
+          "question": "The right reading and the right move, in the sense of this session?",
+          "options": [
+            "It's a rejection of you: note it and bring it up later",
+            "Insist: the hug will work in the end if you hold on",
+            "A system that shuts down needs space before contact: you offer space while staying reachable (\"I'm here, I'm not going anywhere, let me know\"), and that's already co-regulation",
+            "Leave too, each of you apart emotionally"
+          ],
+          "bonneReponse": 2,
+          "feedback": "«p» stepping back speaks about their system in emergency, not about your worth (you've known this sentence since level 3, here it is in its hardest version to live through). Reachable space is an art: neither pressure nor abandonment. And 9 times out of 10, it's through that open door that «p» ends up coming back."
+        },
+        {
+          "id": "ATT.6.S4.E5",
+          "type": "qcm_multi",
+          "question": "Why should co-regulation never become the couple's only channel (2 answers)?",
+          "options": [
+            "Because if one person carries all the calm, they burn out",
+            "Because co-regulation is reserved for the early days of a relationship",
+            "Because everyone also needs their own brake: the 2 channels strengthen each other, they don't replace each other",
+            "Because physical contact loses its effect over the years"
+          ],
+          "bonnesReponses": [0, 2],
+          "feedback": "the right image is the 2 pedals: one for each of you, plus a shared one. A couple where each can brake alone AND borrow calm from the other gets through just about anything. That's exactly what your protocol tomorrow will organize."
+        }
+      ],
+      "memo": {
+        "id": "ATT.6.F4",
+        "texte": "Ask specifically (the gesture, the length, the instructions), offer calm rather than arguments, and respect the systems that need space before contact: reachable space is co-regulation in its own right. And co-regulating is never conceding."
+      },
+      "action": {
+        "declencheur": "tonight, a quiet moment with «p», or for you alone.",
+        "action": "write your standard request for comfort, word for word, the one that really fits you: \"[the specific gesture] for [length], [instructions]\". A sentence prepared ahead of time comes out 10 times more easily in the middle of a wave.",
+        "variante": "swap your standard requests, and each of you says your own order: contact right away, or space first and then contact? This one piece of information will prevent half of the storm misunderstandings: you'll know what the other's stepping back means."
+      },
+      "aDemain": "Tomorrow, everything comes together: your storm protocol, written in black and white, the line that was missing from your map."
+    },
+    {
+      "numero": 5,
+      "titre": "your storm protocol",
+      "rappels": [
+        {
+          "id": "ATT.6.S5.R1",
+          "type": "qcm",
+          "question": "«p» steps back when you offer a hug in the middle of a storm. The right reading:",
+          "options": [
+            "A rejection of you, to be noted",
+            "A system that needs space before contact: reachable space (\"I'm here, let me know\") is already co-regulation",
+            "Proof that touch never works with «p»",
+            "A provocation"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.6.S5.R2",
+          "type": "vrai_faux",
+          "affirmation": "If co-regulation works well for us, I no longer need to know how to calm myself down alone.",
+          "bonneReponse": false,
+          "feedback": "the 2 channels strengthen each other, they don't replace each other. A single carrier of calm ends up burning out, and some storms are crossed solo."
+        }
+      ],
+      "fiche": {
+        "titre": "your storm protocol",
+        "resume": "Time to write it down, because **a protocol made when calm beats any improvising in the heat**. It has 5 lines: your signal, your solo brake, your pause request, and above all **the return time**, which turns running away into a round trip. Then the return itself and its first gesture. A storm crossed well builds more security than a cloudless week: **it rocks, and it holds**.",
+        "contenu": "It's all there: the signals (session 1), your brake (session 2), borrowed calm (session 3), the how-to for two (session 4). All that's left is to write it down, because **a protocol written when calm beats any improvising in the heat**: in the middle of a storm, you no longer think, you carry out what's ready.\n\nThe protocol fits in 5 lines. **My starting signal**: the first bodily sign that says \"we're in it.\" **My solo brake**: breath, movement, and something to keep your head busy (no reruns allowed). **Our pause request**: the short, accusation-free sentence that suspends the conversation. And the most important line of all: **the return time**. Because to the alarm of the person who stays, a pause with no time attached looks exactly like abandonment: **an announced return is what turns running away into a round trip**. \"I'm taking 30 minutes and I'll be back, promise\" protects both systems at once. Last line: **the return itself, and its first gesture** (a kind word, a touch, a cup of tea), before even reopening the subject, cool, later or tomorrow.\n\nOne more thing, and it may be the most beautiful of the level: **a storm crossed well builds more security than a cloudless week**. Every storm where the bond held (announced pause, honored return, calm found together) teaches both systems something no quiet day can teach them: **it rocks, and it holds**. Those crossings deserve their line in your notebook of responses received.\n\nThe next step on the path: there's a conversation format, short and guided, that does in one evening what months of ordinary discussions don't: bring the 2 underlying layers face to face, and make them answer each other. In level 7, you learn it step by step."
+      },
+      "exercices": [
+        {
+          "id": "ATT.6.S5.E1",
+          "type": "qcm",
+          "question": "Why write the protocol when calm rather than counting on the inspiration of the moment?",
+          "options": [
+            "Because it's prettier",
+            "Because in the middle of a storm the fine skills are shut off: you no longer think, you carry out what's ready",
+            "Because «p» demands it",
+            "No reason: improvising is just as good"
+          ],
+          "bonneReponse": 1,
+          "feedback": "it's the logical conclusion of the whole week: the moment when you need the plan is exactly the moment when you can no longer design it. You write the evacuation instructions before the fire, never during."
+        },
+        {
+          "id": "ATT.6.S5.E2",
+          "type": "qcm",
+          "question": "The most important line of the protocol is:",
+          "options": [
+            "The starting signal",
+            "The return time: to the alarm of the person who stays, a pause with no time attached looks like abandonment, and an announced return turns running away into a round trip",
+            "The choice of room to retreat to",
+            "The exact length of the exhale"
+          ],
+          "bonneReponse": 1,
+          "feedback": "it's the meeting point of the 2 systems: the one who leaves needs space, the one who stays needs to know the bond is coming back. The return time gives both in one sentence. And keeping it, even within 5 minutes, is worth all the declarations."
+        },
+        {
+          "id": "ATT.6.S5.E3",
+          "type": "remise_en_ordre",
+          "consigne": "Put a well-crossed storm in order.",
+          "items": [
+            "The return at the stated time, a gentle first gesture before any subject",
+            "The bodily signal: \"we're in it\"",
+            "The deeper conversation, when cool, later or tomorrow",
+            "The pause request with a return time",
+            "The solo brake: breath or movement, mind busy elsewhere"
+          ],
+          "ordreCorrect": [1, 3, 4, 0, 2],
+          "feedback": "notice where the deeper conversation sits: last, always. It's the exact opposite of the storm instinct, which wants to settle the subject right now. The subject can wait just fine; what can't wait is the 2 bodies."
+        },
+        {
+          "id": "ATT.6.S5.E4",
+          "type": "qcm",
+          "contexte": "A board game night goes off the rails: a disputed rule, 2 bad rolls piling up, and there you are with a pounding heart and a sharp comeback at the tip of your tongue. Your protocol has existed since this morning.",
+          "question": "The steered version?",
+          "options": [
+            "The comeback first, the protocol after",
+            "Signal recognized (\"we're in it\"), pause request with a time (\"I'm taking a 15-minute walk and I'll come back to finish the game\"), brake while walking, return with a light gesture, and the disputed rule gets settled with a rested mind, maybe even laughing",
+            "Flip the board with dignity",
+            "Keep playing in icy silence until the victory"
+          ],
+          "bonneReponse": 1,
+          "feedback": "yes, the protocol works for small storms too, and that's actually where you train it best: every low-stakes run makes it more available for the big nights. And notice the return to \"finish the game\": the bond first, the score after."
+        },
+        {
+          "id": "ATT.6.S5.E5",
+          "type": "qcm_multi",
+          "question": "Why does a storm crossed well build more security than a cloudless week (2 answers)?",
+          "options": [
+            "Because it teaches both systems that things can sway AND hold: a proof no calm day can provide",
+            "Because fights are good in themselves",
+            "Because an announced pause, an honored return and calm found together are top-grade responses received: exactly the material that earned security is made of",
+            "Because you have to provoke storms to make progress"
+          ],
+          "bonnesReponses": [0, 2],
+          "feedback": "b and d confuse the storm with crossing it: nobody goes looking for the storm, you learn to get through it. And when it has passed well, note it down somewhere: those lines, in your notebook, will weigh a lot when the time comes."
+        }
+      ],
+      "memo": {
+        "id": "ATT.6.F5",
+        "texte": "The protocol is written when calm: signal, brake, pause request, return time, first gesture of the return. The return time turns running away into a round trip. And a storm crossed well builds more security than a cloudless week."
+      },
+      "action": {
+        "declencheur": "tonight, 10 quiet minutes.",
+        "action": "write your storm protocol, 5 lines, and add it as line 7 of your cycle map (or keep it on its own if the map is still waiting): 1. My starting signal: [your signal, session 1]. 2. My solo brake: [breath / movement + something to keep your head busy]. 3. My pause request: \"[short sentence, no accusation]\". 4. My usual return time: [15 / 30 / 60 minutes, realistic]. 5. My first gesture on return: [a word, a touch, a cup of tea]. Then your prediction for level 7: \"at the next real tension, I predict our protocol will hold up to the step [the pause requested / the return on time / the conversation when cool / we'll see]\".",
+        "variante": "write your 2 protocols side by side and read them aloud once, on dry land. Your return times may differ, and so may your brakes: that's expected, and it's even the point. Two protocols that know each other are worth a permanent truce.",
+        "rappelStockage": {
+          "exerciceId": "ATT.6.S1.E5",
+          "etiquette": "What calms you fastest (session 1)"
+        },
+        "saisie": {
+          "id": "ATT.6.S5.PRED",
+          "etiquette": "Your prediction",
+          "placeholder": "At the next real tension, I predict our protocol will hold up to the step..."
+        }
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "ATT.6.Q1",
+        "type": "qcm",
+        "question": "A storm is:",
+        "options": [
+          "A lack of willpower",
+          "A physiological switch: the body goes into emergency mode and the fine skills (listening, nuance, empathy) shut off",
+          "A tantrum reserved for anxious people",
+          "Proof of incompatibility"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.6.Q2",
+        "type": "qcm",
+        "question": "Continuing to discuss in the middle of a storm:",
+        "options": [
+          "Always ends up paying off",
+          "Is the opposite of a useful effort: every sentence goes from a brain in emergency mode to a brain in emergency mode",
+          "Is a sign of commitment",
+          "Speeds up the return to calm"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.6.Q3",
+        "type": "qcm",
+        "question": "The brake pedal of the emergency system:",
+        "options": [
+          "The fast, deep inhale",
+          "The lengthened exhale: breathing out slowly, longer than you breathe in",
+          "Strong espresso",
+          "Closed eyes"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.6.Q4",
+        "type": "vrai_faux",
+        "affirmation": "A 20-minute break spent replaying the fight and preparing your comeback is still an effective break.",
+        "bonneReponse": false
+      },
+      {
+        "id": "ATT.6.Q5",
+        "type": "qcm",
+        "question": "In the held-hand study:",
+        "options": [
+          "Holding a hand changes nothing about the brain's response",
+          "Your partner's hand visibly calms the brain's response to threat, all the more when the relationship is solid",
+          "Only a stranger's hand works",
+          "The effect only exists in women"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.6.Q6",
+        "type": "qcm",
+        "question": "The 3 doors of co-regulation:",
+        "options": [
+          "The argument, the proof, the conclusion",
+          "Touch, a calm voice, silent presence",
+          "The text, the call, the email",
+          "The gift, the meal, the surprise"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.6.Q7",
+        "type": "qcm",
+        "question": "«p» refuses contact in the middle of a storm and goes to be alone. The right move:",
+        "options": [
+          "Insist until the hug goes through",
+          "Offer space while staying reachable (\"I'm here, let me know\"): for a system that shuts down, it's co-regulation in its own right",
+          "Take it as a personal rejection",
+          "Isolate yourself too, for good"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.6.Q8",
+        "type": "qcm",
+        "question": "The most important line of the storm protocol:",
+        "options": [
+          "The choice of room",
+          "The return time: it turns running away into a round trip, and protects the alarm of the person who stays",
+          "The brand of tea",
+          "The number of exhales"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.6.Q9",
+        "type": "qcm",
+        "question": "The window between the alarm and the wheel opens through:",
+        "options": [
+          "Pure willpower, on the first try",
+          "Repetition: feeling your first signal, naming it, choosing, even after the fact",
+          "The permanent disappearance of the alarm",
+          "Avoiding every tense situation"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.6.Q10",
+        "type": "qcm",
+        "question": "To stall a negative cycle:",
+        "options": [
+          "Both of you must necessarily change steps at the same time",
+          "A single dancer changing steps is enough: the cycle needs both movements to turn",
+          "You have to win the fight",
+          "You have to avoid any disagreement"
+        ],
+        "bonneReponse": 1
+      }
+    ],
+    "messageValidation": "Level 6 passed: you now know how to recognize your storm, brake it alone, borrow calm together, and your protocol is written in black and white. At level 7, a promise: there's a conversation format, short and guided, that does in one evening what months of ordinary discussions don't: bring the 2 underlying layers face to face, and make them answer each other. You'll learn it step by step. Your prediction is waiting for you there.",
+    "messageEchec": "Not yet, and no worries: this level mixes body and heart, and that mix settles in over several passes. Your 5 memo cards hold everything, from the first signal to the return time. Reread them calmly, then try again whenever you like: the questions will be waiting in a different order."
+  },
+  "sources": [
+    "La bascule physiologique en conflit (submersion, dégradation des capacités d'écoute et de traitement) : John Gottman (travaux d'observation des couples, notion de flooding)",
+    "La régulation par le souffle et le frein physiologique (rôle apaisant de l'expiration, système d'apaisement du corps) : Stephen Porges (théorie polyvagale, vulgarisée prudemment et sans terminologie technique)",
+    "L'étude de la main tenue (imagerie cérébrale, atténuation de la réponse à la menace par la main du ou de la partenaire, effet modulé par la qualité de la relation) : James Coan et al. (2006, \"Lending a hand\")",
+    "La corégulation dans le lien d'attachement (l'emprunt de calme, du bébé au couple adulte) : Sue Johnson (thérapie centrée sur les émotions), John Bowlby (fonction de havre de sécurité)",
+    "Le piège de la rumination pendant les pauses (l'entretien mental de l'activation) : John Gottman (les pensées qui maintiennent la détresse pendant le time-out)",
+    "La demande de réconfort et le réconfort efficace en couple : Sue Johnson (Serre-moi fort)"
+  ],
+  "special": null
+}

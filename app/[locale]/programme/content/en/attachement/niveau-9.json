@@ -1,0 +1,732 @@
+{
+  "id": "ATT.9",
+  "dimension": "attachement_securite",
+  "niveau": 9,
+  "titre": "attachment through hard times",
+  "phase": "co-creer",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "the enemy comes from outside",
+      "rappels": [
+        {
+          "id": "ATT.9.S1.R1",
+          "type": "qcm",
+          "question": "The signature of people with earned security:",
+          "options": [
+            "Forgetting the past",
+            "The coherent story: telling your history in full, calmly, with meaning",
+            "No alarm at all",
+            "Luck"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Keep that story handy: the hard times in this level are going to give it its best chapters."
+        },
+        {
+          "id": "ATT.9.S1.R2",
+          "type": "qcm",
+          "question": "Your old line that comes back after an exhausting week is:",
+          "options": [
+            "A relapse that cancels everything",
+            "A native accent coming back under fatigue: mechanics, not a verdict",
+            "Proof that it was true",
+            "A sign you have to start over"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Hold on to that reading: hard times are exactly when accents come back, for you as for «p». This level will show you what to do with that."
+        },
+        {
+          "id": "ATT.9.S1.R3",
+          "type": "vrai_faux",
+          "affirmation": "When «p» is really and seriously missing from your life, rereading your notebook replaces the simple signal.",
+          "bonneReponse": false,
+          "feedback": "A real absence keeps its request, and the inventory checks the filter: each tool has its moment. That reflex of choosing the right one will serve you all week."
+        },
+        {
+          "id": "ATT.9.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Checking your prediction",
+          "rappelStockage": {
+            "exerciceId": "ATT.8.S5.PRED",
+            "etiquette": "Your level 8 prediction",
+            "repli": "Think back to the bet you made at the end of level 8 about what happens to your bond under outside pressure."
+          },
+          "question": "So, if life has sent something your way since then: what did your bond do?",
+          "options": [
+            "More of a refuge: we got closer, as predicted or not",
+            "More of a collateral victim: the pressure fell back on us",
+            "Both: a refuge some days, damage on others",
+            "Nothing notable this week, or I couldn't read it"
+          ],
+          "feedbacksParOption": [
+            "You already have the most valuable reflex of the level, and this week will equip it for longer hard times, the ones that wear you down over time.",
+            "This is the most common setup, and here's the good news in advance: it's almost never the bond that's at fault, it's the resources. Today's session explains everything.",
+            "Very clear-eyed answer: most couples alternate, and the difference between the good days and the bad days has specific causes. This level brings them to light one by one.",
+            "Great: this level is prepared in calm weather, exactly like an evacuation drill. When the real pressure comes, you'll have the plan."
+          ],
+          "stocke": true
+        }
+      ],
+      "fiche": {
+        "titre": "the enemy comes from outside",
+        "resume": "Some couples come out of hard times closer than before, others don't. Research is clear: **most couples don't break over internal problems**, but over external pressures that get misread. Batteries drain, alarms go off, and the couple wrongly concludes \"we're doing badly.\" Hence the line of this level: **a hard time is an amplifier, not a judge**. It amplifies how you get through it, and that can be learned.",
+        "contenu": "Promise kept: now it's time to prepare the bond for the hardest things life sends: distance, crises, storms that come from outside. You'll discover why some couples come out of hard times closer than before, and how to become one of them.\n\nLet's start with the discovery that protects everything else. Research on couples under pressure has found something surprising: most couples don't break over their internal problems. They break over external pressures that get misread. The mechanism has 2 steps. First, exhaustion: patience, listening, availability, everything you've learned to give costs energy, and a period of crisis drains exactly that battery. Then, the attribution error, which you know in its individual version since level 3: here it is in its couple version. Arguments multiply, and the couple concludes \"we're doing badly,\" while the truth is elsewhere: \"we're under pressure, both our alarms are raw and both our batteries are empty.\" We blame the bond for what comes from the context, and that diagnostic mistake does more damage than the pressure itself.\n\nHence the line that frames this whole level: a hard time is an amplifier, not a judge. It doesn't reveal the hidden truth of your couple, it amplifies how you get through it. And how you get through it can be learned: that's this week's program.\n\nOne important distinction before we start: this level is about hard times that come from outside. If the suffering comes from inside the bond itself (fear of the other person, control, violence), it isn't a hard time to get through together: it's a situation that calls for outside help, and asking for it is an act of clarity, never a failure."
+      },
+      "exercices": [
+        {
+          "id": "ATT.9.S1.E1",
+          "type": "qcm",
+          "question": "According to research, what do most couples break over?",
+          "options": [
+            "Deep internal problems",
+            "External pressures that get misread: resources run out, arguments rise, and the couple wrongly concludes \"we're doing badly\"",
+            "Good seasons",
+            "Choosing a vacation"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Reread the mechanics: it's not the pressure that kills, it's the wrong diagnosis laid on top of the pressure. A couple who can say \"it's the context, not us\" has just defused half the danger. That one sentence changes a lot."
+        },
+        {
+          "id": "ATT.9.S1.E2",
+          "type": "qcm",
+          "question": "\"A hard time is an amplifier, not a judge\" means:",
+          "options": [
+            "A hard time reveals the hidden truth of the couple: if they suffer, they were bad to begin with",
+            "A hard time amplifies how you get through it: as a team, it bonds you; in silos, it wears you down; and how you get through it can be learned",
+            "A hard time changes nothing",
+            "You have to go looking for hard times to grow"
+          ],
+          "bonneReponse": 1,
+          "feedback": "The nuance frees you from the worst conclusion: a couple that suffers during a crisis isn't a defective couple, it's a couple getting through it without a plan. The plan is exactly what you'll leave with at the end of the week."
+        },
+        {
+          "id": "ATT.9.S1.E3",
+          "type": "association",
+          "consigne": "Match each sign of a high-pressure period with its real cause.",
+          "gauche": [
+            "Patience getting shorter on both sides",
+            "Micro-arguments multiplying over nothing",
+            "The feeling that «p» is less there for you these days",
+            "The impression that \"the couple is in trouble\""
+          ],
+          "droite": [
+            "Raw alarms: 2 stressed systems go off faster, against each other by ricochet",
+            "The attribution error: the context read as a problem with the bond",
+            "An empty regulation battery: patience is the first thing to be cut",
+            "Attention resources sucked up by the crisis, not a withdrawal from the bond"
+          ],
+          "paires": [[0, 2], [1, 0], [2, 3], [3, 1]],
+          "feedback": "Notice the pattern: all 4 signs point to the context, none to a flaw in the couple. That's the view this level installs: before judging the bond, check the load. 9 times out of 10, it's the load."
+        },
+        {
+          "id": "ATT.9.S1.E4",
+          "type": "qcm",
+          "contexte": "The month when everything lands at once: work overload for you, the car breaks down, an admin file drags on. Result: 3 clashes in one week with «p», over the dishwasher, over being late, over nothing. A little voice concludes: \"we keep arguing, something is wrong between us.\"",
+          "question": "What's the right reading, in the sense of this session?",
+          "options": [
+            "The little voice is right: 3 arguments is a deep signal",
+            "Classic attribution error: 2 empty batteries and 2 raw alarms bump into each other over sparks from the context; the right diagnosis is \"we're under pressure,\" and it changes everything that follows",
+            "You have to settle all 3 topics tonight, one by one",
+            "It's better to keep your distance until it passes"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Compare the 2 diagnoses: \"we're doing badly\" calls for soul-searching that wears you out even more; \"we're under pressure\" calls for kindness, batteries to recharge, and a common enemy. Same week, 2 opposite stories. The diagnosis is already a team move."
+        },
+        {
+          "id": "ATT.9.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Honestly, when outside pressure rises, your most frequent setup today:",
+          "options": [
+            "We get closer: stress puts us in team mode",
+            "We drift apart: each person copes in their own corner, the bond goes on standby",
+            "We rub each other the wrong way: alarms bump, sparks multiply",
+            "It depends on the hard time: sometimes team, sometimes silos"
+          ],
+          "feedbacksParOption": [
+            "You're starting with the right reflex, and this level will make it sturdy: spontaneous team mode holds up in short crises, and it's in long ones that it needs work.",
+            "Withdrawing into silos is the quietest and most common setup: nobody argues, and the bond wears down anyway. Session 3 is almost entirely devoted to it.",
+            "Sparks under pressure are the most visible symptom, and paradoxically the simplest to treat: session 2 gives you the sentence that defuses half of them starting this week.",
+            "Very sharp answer: the hidden variable is often the type of hard time (short versus long, yours versus theirs versus yours together). This week will give you what you need to read each case."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "ATT.9.F1",
+        "texte": "Most couples break over external pressures that get misread: empty batteries, raw alarms, and the context read as a problem with the bond. A hard time is an amplifier, not a judge: how you get through it decides."
+      },
+      "action": {
+        "declencheur": "the next friction over nothing, in a busy period (today or this week).",
+        "action": "before any other reaction, ask yourself the diagnosis question: \"battery or bond?\" If the week is heavy, say it out loud, for both of you: \"I think we're mostly under pressure right now.\" Watch what that one sentence changes afterward.",
+        "variante": "tonight, make a list of current pressures together (work, money, family, health, admin), each person writing their own, in 3 minutes. Seeing the load in black and white almost always clears the bond of blame, and it's the first team move of the level."
+      },
+      "aDemain": "Tomorrow, the most valuable sentence of the level: how to announce your stress before it speaks for you."
+    },
+    {
+      "numero": 2,
+      "titre": "stress, announced",
+      "rappels": [
+        {
+          "id": "ATT.9.S2.R1",
+          "type": "qcm",
+          "question": "In a busy period, a rise in micro-arguments first signals:",
+          "options": [
+            "A couple in trouble",
+            "Empty regulation batteries and raw alarms: the context, not the bond",
+            "A lack of love",
+            "A deep incompatibility"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.9.S2.R2",
+          "type": "vrai_faux",
+          "affirmation": "A hard time reveals the hidden truth of a couple: if they suffer during it, they were defective before.",
+          "bonneReponse": false,
+          "feedback": "A hard time amplifies how you get through it, it doesn't judge what's underneath. A couple that suffers in a crisis is a couple without a plan, not a defective couple."
+        }
+      ],
+      "fiche": {
+        "titre": "stress, announced",
+        "resume": "Unannounced stress **talks for you**: curt tone, short patience, eyes elsewhere. «p» can't see your project or deadline, only the translation, and their alarm takes it personally. Silent stress becomes a couple problem in 3 days. The antidote is one sentence: **\"I'm going through a high-pressure period, and it's not about you.\"** Announcing isn't complaining, it's handing over a map, and **saying it in advance beats apologizing afterward**.",
+        "contenu": "Here is the sneakiest mechanism of busy periods: unannounced stress talks for you. It talks through your sharper tone, your shorter patience, your rarer replies, your eyes elsewhere. And since «p» can't see your project, your deadline or your worry, «p» only receives the translation: distance, coldness, irritation. Their alarm then does what it knows how to do: it takes it personally. Silent stress becomes a couple problem in 3 days.\n\nThe antidote fits in one sentence, and it may be the most valuable one in the level: \"I'm going through a high-pressure period right now, and it's not about you.\" Announcing your stress isn't complaining: a complaint looks for someone to blame or someone to save you, an announcement hands over a map. It changes how a whole week is read: Wednesday's curt tone will be read as load, not as rejection. And here's the counterintuitive idea that goes with it: \"it's not about you,\" said in advance, is worth 10 apologies afterward. An apology repairs damage; an announcement prevents it.\n\nThe complete announcement has 3 levels, all optional except the first: the weather (\"heavy pressure until Friday\"), the translation (\"if I'm curt or somewhere else, that's why\"), and the need, specific, as you've known how to do since level 6 (\"what would help me: simple evenings, and the admin task pushed to next week\").\n\nAnd the other way around: when «p» announces their pressure, the reception is the same as in level 5: proof of impact first (\"thanks for telling me, I'll adjust\"), without taking it personally, without fixing it automatically. A stress that's announced and well received is a hard time that has just lost its power to divide."
+      },
+      "exercices": [
+        {
+          "id": "ATT.9.S2.E1",
+          "type": "qcm",
+          "question": "Unannounced stress:",
+          "options": [
+            "Stays invisible and has no effect on the couple",
+            "Talks for you (curt tone, short patience, distance) and «p» receives the translation as personal",
+            "Sorts itself out",
+            "Is more polite than announced stress"
+          ],
+          "bonneReponse": 1,
+          "feedback": "That's the exact path of silent stress: invisible load, visible translation, the other person's alarm personalizing it. Three days are enough for a work project to become \"a problem between us.\" The announcement cuts the path at the source."
+        },
+        {
+          "id": "ATT.9.S2.E2",
+          "type": "tri",
+          "consigne": "Sort each sentence: \"announcement that protects\" or \"complaint that divides.\"",
+          "categories": ["Announcement that protects", "Complaint that divides"],
+          "items": [
+            { "texte": "\"Heavy pressure until Friday: if I'm somewhere else, that's why, not you\"", "categorie": 0 },
+            { "texte": "\"I carry everything in this house anyway\"", "categorie": 1 },
+            { "texte": "\"What would help me this week: simple evenings, no big discussions\"", "categorie": 0 },
+            { "texte": "\"You don't even realize what I'm going through\"", "categorie": 1 },
+            { "texte": "\"I'm on edge because of work, tell me if it spills over onto you\"", "categorie": 0 },
+            { "texte": "Sighing loudly and hoping «p» asks", "categorie": 1 }
+          ],
+          "feedback": "Look at how they're built: announcements hand over a map (the source, the translation, the need), complaints look for someone to blame, and number 6 is a test, you've known since level 2 how those end. Same stress, 2 completely different weeks."
+        },
+        {
+          "id": "ATT.9.S2.E3",
+          "type": "vrai_faux",
+          "affirmation": "Saying 'it's not about you' in advance is less useful than apologizing afterward.",
+          "bonneReponse": false,
+          "feedback": "An apology repairs damage that's already done; an announcement prevents the damage. And there's a bonus: «p»'s alarm, forewarned, doesn't even go off, while the apology always arrives after the fire. In a heavy period, the announcement is your best investment."
+        },
+        {
+          "id": "ATT.9.S2.E4",
+          "type": "qcm",
+          "contexte": "You're heading into 2 weeks of heavy load: a project to hand in, long days. Wednesday evening, «p» tells you about their day and you hear yourself answering in one-word replies, eyes on your notes.",
+          "question": "What's the guided version of this situation, in the sense of this session?",
+          "options": [
+            "Keep going: «p» will figure it out eventually",
+            "The announcement, made at the start of the load (or repaired now, better late than never): \"I'm swamped until the 15th, if I'm somewhere else in the evening that's why, not you; what would help me: keeping 10 real minutes after dinner, and the rest in simple mode\"",
+            "Apologize every evening without explaining anything",
+            "Cancel all couple life until the 15th"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Notice everything this announcement contains: the source, the end date (your old reflex of the clear appointment), the translation, and a specific need that protects 10 full minutes, the survival gear we'll talk about tomorrow. Two sentences, and the 2 weeks change in nature: «p» becomes an ally of the load instead of its victim."
+        },
+        {
+          "id": "ATT.9.S2.E5",
+          "type": "qcm_multi",
+          "question": "When «p» announces their high-pressure period, the right reception (2 answers):",
+          "options": [
+            "Proof of impact first: \"thanks for telling me, I'll adjust\"",
+            "Take it a little personally anyway, just in case",
+            "Don't take it personally and don't fix it automatically: the map has been handed over, and that's already the essential part",
+            "Use the announcement to bring up your own grievances"
+          ],
+          "bonnesReponses": [0, 2],
+          "feedback": "b and d turn a gift into ammunition: an announcement is an act of trust, it exposes a vulnerability to protect the bond. Receiving it properly (thanks, adjustment, zero trial) gives «p» every reason to do it again, and a couple where stress is announced on both sides is almost impossible to divide."
+        }
+      ],
+      "memo": {
+        "id": "ATT.9.F2",
+        "texte": "Silent stress talks for you and «p» takes it personally. The announcement hands over a map: the forecast, the translation (\"it's not about you\"), the specific need. Said in advance, it's worth 10 apologies afterward."
+      },
+      "action": {
+        "declencheur": "your next period of load, even a modest one (or the one you're in).",
+        "action": "make the full announcement to «p», in 2 sentences: the forecast with its end date if you know it, the translation, and 1 specific need. If your stress has already talked for you this week, the retroactive announcement works too: \"these past few days, it was the pressure, not you.\"",
+        "variante": "agree on a 3-level load code (green, orange, red) that either of you can put down in one word, even by text. \"Orange week\" will become a full sentence between you: warn, adjust, don't personalize."
+      },
+      "aDemain": "Tomorrow, the heart of the level: the exact difference between couples that crises bond and couples that crises wear down."
+    },
+    {
+      "numero": 3,
+      "titre": "the team against the hard time",
+      "rappels": [
+        {
+          "id": "ATT.9.S3.R1",
+          "type": "qcm",
+          "question": "\"I'm under pressure right now, it's not about you\" is:",
+          "options": [
+            "A complaint",
+            "An announcement: it hands over a map and changes how the whole week is read",
+            "A late apology",
+            "An admission of weakness"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.9.S3.R2",
+          "type": "vrai_faux",
+          "affirmation": "When «p» announces their high-pressure period, the priority is to offer solutions to make it stop.",
+          "bonneReponse": false,
+          "feedback": "Proof of impact first (\"thanks, I'll adjust\"), without personalizing or fixing automatically. The map has been handed over: that's already the essential part."
+        }
+      ],
+      "fiche": {
+        "titre": "the team against the hard time",
+        "resume": "Facing a real crisis, there are only 2 setups. **Silos**: each person handles their part in their own corner, the bond wears down in silence, and it looks like strength. **Team**: the problem leaves the couple and sits across from you, us against it, with a short check-in and small moments of connection protected. Counterintuitive: **putting the couple on hold until after the crisis is the losing strategy**.",
+        "contenu": "Facing a real crisis (a financial blow, a loved one's health, a dark period at work), there are only 2 setups, and this whole level rests on the difference between them.\n\nSilos: each person handles their part in their own corner, out of courage, out of modesty, or to \"not add to it.\" Nobody argues, and the bond wears down in silence: after a few weeks, you share a home and a crisis, no longer a life. It's the most common setup, and the most deceptive, because it looks like strength.\n\nThe team: the problem has left the couple and been set down across from you, like you learned to do with your pursue-withdraw cycle in level 4. Us against it. Three moves keep it going. The check-in: short, regular, at a roughly fixed time (\"5 minutes tonight: where we stand, who does what tomorrow\"), which replaces the anxious updates all day long. The split said out loud: invisible loads feed resentment, named loads make teammates. And small moments of connection protected, and this is today's counterintuitive idea: in a crisis, the 10 full minutes aren't a luxury you'll allow yourselves \"when things get better,\" they're survival gear. Putting the couple on hold until after the crisis is precisely the losing strategy: it's now that both systems need proof.\n\nHere, then, is the promise of the level, kept: why some couples come out closer. Because a hard time got through as a team produces proof of a caliber no ordinary day can: \"we got through that, together, and it held.\" That kind of proof weighs for years. A hard time amplifies, you know that: as a team, it amplifies the bond. Those crossings deserve their line in your notebook.\n\nAnd if the hard time goes beyond what a couple can carry (a death, a serious illness), a professional is not an admission of failure: it's reinforcement the team brings in."
+      },
+      "exercices": [
+        {
+          "id": "ATT.9.S3.E1",
+          "type": "qcm",
+          "question": "The silos setup is:",
+          "options": [
+            "A permanent argument",
+            "Each person handles their part in their own corner, without conflict: the bond wears down in silence, and after a few weeks you share a crisis, no longer a life",
+            "The best way to protect the other person",
+            "A rare setup"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Remember its disguise: silos look like strength and tenderness (\"I don't want to add to it\"). That's what makes them so common. But «p»'s alarm doesn't read \"courage,\" it reads \"distance,\" and so does yours. Well-meant modesty builds loneliness for 2."
+        },
+        {
+          "id": "ATT.9.S3.E2",
+          "type": "association",
+          "consigne": "Match each team move with what it replaces.",
+          "gauche": [
+            "The check-in: 5 minutes, at a roughly fixed time",
+            "The split of loads said out loud",
+            "The 10 full minutes protected, even in the middle of a crisis",
+            "\"Us against it\": the problem set across from you, outside the couple"
+          ],
+          "droite": [
+            "The vague feeling that the other person \"isn't doing their part,\" which ferments into resentment",
+            "The search for someone to blame inside the couple",
+            "Anxious updates all day long, which keep the crisis lit up",
+            "The couple put on pause \"until things get better\""
+          ],
+          "paires": [[0, 2], [1, 0], [2, 3], [3, 1]],
+          "feedback": "Notice that all 4 moves cost, in total, less than 20 minutes a day. A team isn't about heroism or time: it's about structure. Twenty structured minutes beat entire days of vague goodwill."
+        },
+        {
+          "id": "ATT.9.S3.E3",
+          "type": "qcm",
+          "contexte": "The dark month: a big unexpected repair at home, and the same month, an important contract falls through on the financial side. Silos version: you go through quotes in silence, «p» redoes the budget alone, evenings turn functional, each person protecting the other by staying quiet.",
+          "question": "In the sense of this session, what's missing, and where do you start tonight?",
+          "options": [
+            "Nothing: each person does their part, that's what matters",
+            "The team is missing: tonight, take the problem out of the couple (\"ok, we have a dark month in front of us\"), do the 5-minute check-in (where we stand, who does what), name the split, and protect 10 real minutes that talk about neither quotes nor budgets",
+            "You have to talk about it all evening, every evening",
+            "You have to decide who is responsible for the situation"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Compare the 2 atmospheres after 3 weeks: in silos, 2 exhausted people who love each other from afar; as a team, 2 exhausted people who hold each other up. The fatigue is the same, the bond isn't. And note option c: a crisis on a loop wears you down as much as silence does, the check-in exists precisely to put limits on the topic."
+        },
+        {
+          "id": "ATT.9.S3.E4",
+          "type": "vrai_faux",
+          "affirmation": "In the middle of a crisis, taking 10 minutes of lightness together (laughing, walking, a show) is a waste of time you can make up for afterward.",
+          "bonneReponse": false,
+          "feedback": "It's survival gear, not a reward: those minutes recharge exactly the battery the crisis drains, and they remind both systems why the team exists. The couples who come out closer aren't the ones who suffered least: they're the ones who never put the bond on pause."
+        },
+        {
+          "id": "ATT.9.S3.E5",
+          "type": "qcm_multi",
+          "question": "Why does a hard time got through as a team bond you lastingly (2 answers)?",
+          "options": [
+            "Because it produces proof of a caliber no ordinary day produces: \"it swayed hard, and it held\"",
+            "Because suffering is good in itself",
+            "Because a hard time amplifies how you get through it: as a team, it amplifies the bond",
+            "Because after a crisis, you're no longer allowed to argue"
+          ],
+          "bonnesReponses": [0, 2],
+          "feedback": "b and d would miss the whole point: nobody goes looking for hard times, and life after a crisis is still normal life. What changes is the foundation: a couple that holds the proof \"we got through that\" faces every later storm with a head start. It's earned security on fast-forward."
+        }
+      ],
+      "memo": {
+        "id": "ATT.9.F3",
+        "texte": "Two setups: silos (each person copes, the bond wears down in silence) or the team (us against it, check-in, named loads, 10 minutes protected). Putting the couple on hold until after the crisis is the losing strategy: the team bonds during."
+      },
+      "action": {
+        "declencheur": "tonight, whether you're in a calm or a heavy period.",
+        "action": "if a load is underway, suggest the first 5-minute check-in (\"where we stand, who does what, and we don't talk about it afterward\"). If all is calm, do a dry run: ask «p» \"if something big hit us, how would you want us to organize?\" Teams are formed on dry land.",
+        "varianteLabel": "Solo variation",
+        "variante": "if the load is yours alone, apply the format to your own project: a check-in with yourself, the load written down in black and white, and 10 minutes of connection protected anyway. A single structured teammate already changes the setup."
+      },
+      "aDemain": "Tomorrow, the most discreet hard time in the program: distance, and why the awkward half hour of reunions is actually excellent news."
+    },
+    {
+      "numero": 4,
+      "titre": "distance and reunions",
+      "rappels": [
+        {
+          "id": "ATT.9.S4.R1",
+          "type": "qcm",
+          "question": "The setup that quietly wears a couple down during a crisis:",
+          "options": [
+            "The team",
+            "Silos: each person handles their part in their own corner, and the bond goes on standby",
+            "The check-in",
+            "The 10 protected minutes"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.9.S4.R2",
+          "type": "vrai_faux",
+          "affirmation": "Small moments of connection during a crisis are a luxury to put off until later.",
+          "bonneReponse": false,
+          "feedback": "It's survival gear: it recharges the exact battery the crisis drains. A couple put on pause during the hard time is the losing strategy."
+        }
+      ],
+      "fiche": {
+        "titre": "distance and reunions",
+        "resume": "The quietest hard time: being physically apart. Good news: your system doesn't need constant presence, it needs **continuity**, the certainty that the bond exists even from afar. Counterintuitive: **at a distance, regularity beats intensity**, because the alarm measures predictability, not depth. And the famous awkward half hour of reunions isn't an alarm signal: it's **retuning**, which a reunion buffer makes gentler.",
+        "contenu": "The most discreet hard time, now: physical separation. Business trips, long weeks, periods when you live under the same roof without crossing paths. Fundamental good news: your attachment system doesn't need constant presence. It needs continuity: the certainty that the bond exists even when the body is elsewhere. And continuity can be built.\n\nHere's how, and it's today's counterintuitive idea: at a distance, regularity beats intensity. One small reliable signal each day (the signature message in the morning, the short but complete call in the evening) builds more security than big irregular conversations. The alarm doesn't measure the depth of exchanges, it measures their predictability: what arrives at a roughly fixed time lets it sleep, what arrives at random keeps it on standby. Ten full minutes on the phone beat a distracted hour, you've known the rule since level 5: it's even truer at a distance.\n\nAnd then there's the moment almost everyone misses for lack of knowing it: the reunion. After a separation, the 2 systems don't resynchronize instantly. One often arrives craving contact, the other needs a transition time between their 2 worlds. The result: the famous awkward half hour of coming back, made of clumsiness, silences, sometimes a clash over nothing. The right reading changes everything: it isn't an alarm signal, it's retuning. Two instruments that played apart tune to each other before playing together again: it's mechanical, predictable, and it can be prepared for. The reunion buffer (a real 30-second hello, then an announced transition time, then the full moment) turns the awkward half hour into a soft landing."
+      },
+      "exercices": [
+        {
+          "id": "ATT.9.S4.E1",
+          "type": "qcm",
+          "question": "What your attachment system needs during a physical separation:",
+          "options": [
+            "Constant presence, or nothing",
+            "Continuity: reliable, predictable signals that say the bond exists, even from afar",
+            "Long daily conversations, required",
+            "Complete silence to test the bond"
+          ],
+          "bonneReponse": 1,
+          "feedback": "The nuance frees both sides: nobody needs to be available all the time, everybody needs predictable. It's the doorbell from level 5, long-distance version: the door is far away, but the bell rings at a fixed time."
+        },
+        {
+          "id": "ATT.9.S4.E2",
+          "type": "tri",
+          "consigne": "10 days apart. Sort each practice: \"continuity that reassures\" or \"irregularity that wears you down.\"",
+          "categories": ["Continuity that reassures", "Irregularity that wears you down"],
+          "items": [
+            { "texte": "The signature message at 8 a.m., every morning, even a short one", "categorie": 0 },
+            { "texte": "Three hour-long calls the first week, then nothing for 4 days", "categorie": 1 },
+            { "texte": "The 10-minute evening call, complete, at a roughly fixed time", "categorie": 0 },
+            { "texte": "Answering messages whenever you happen to be free, sometimes at 11 p.m., sometimes never", "categorie": 1 },
+            { "texte": "\"Busy day tomorrow, I'll call you at 9 p.m.\" (and the call comes at 9 p.m.)", "categorie": 0 },
+            { "texte": "A big deep improvised conversation, then silence to \"let things be\"", "categorie": 1 }
+          ],
+          "feedback": "Look at items 2 and 6: the intensity is real in them, and yet the other person's alarm stays on permanent standby, because it never knows when the next signal arrives. Number 5 is the champion: it warns, it dates, it holds. Predictable beats deep, at a distance more than anywhere."
+        },
+        {
+          "id": "ATT.9.S4.E3",
+          "type": "vrai_faux",
+          "affirmation": "The half hour of clumsiness or friction when you come back from a separation is a sign that distance has damaged the bond.",
+          "bonneReponse": false,
+          "feedback": "It's retuning: 2 systems that lived apart are resynchronizing, and that takes a moment, mechanically. Knowing it in advance almost entirely defuses it: \"we're retuning\" is a much better reading than \"something has changed.\""
+        },
+        {
+          "id": "ATT.9.S4.E4",
+          "type": "qcm_multi",
+          "contexte": "«p» is back from a 10-day work trip abroad. You've been waiting for this moment since this morning: need for contact, right now. «p» drops their bag, gives you a quick kiss, and asks \"I'm going to take 20 minutes for a shower and settle in, ok?\"",
+          "question": "Two moves hold up. Which ones?",
+          "options": [
+            "Offer the buffer: \"take your time, I'm here\" and let «p» make their transition, full reunion at 8:30 p.m.",
+            "Ask for a micro-contact first: \"30 seconds of a real hello in each other's arms, and then I'll leave you your whole shower\"",
+            "Take the need for a buffer as rejection and let «p» feel it all evening",
+            "Follow «p» around the house to tell them about the 10 days right away"
+          ],
+          "bonnesReponses": [0, 1],
+          "feedback": "The trade-off: if «p»'s system clearly needs space to switch worlds (you've known since level 6 that joinable space is a real answer), the pure buffer (a) is the right gift, especially if the time of the reunion is set. If your own system arrives in acute need, the micro-contact (b) is legitimate and costs «p» 30 seconds: it's a specific request, not an invasion. The classic of well-practiced couples is actually the combination of the 2, in this order: the brief real hello, then the announced buffer, then the full moment. What doesn't hold up: c (the silent test that ruins the evening) and d (the trampled buffer, which guarantees the friction you wanted to avoid)."
+        },
+        {
+          "id": "ATT.9.S4.E5",
+          "type": "qcm",
+          "contexte": "Before «p»'s next departure, you have 5 minutes to set your distance protocol.",
+          "question": "Which of these plans is the strongest, in the sense of this session?",
+          "options": [
+            "\"We'll call when we can, we'll see\"",
+            "\"A message in the morning, a call of 10 real minutes around 9 p.m., and if a day runs over, we warn each other with a new time; on return: a real hello, then your buffer, then the evening for us\"",
+            "\"Required call of at least an hour every evening, otherwise it's a bad sign\"",
+            "\"No contact: it'll make for a beautiful reunion\""
+          ],
+          "bonneReponse": 1,
+          "feedback": "Break down its strength: regularity (not volume), a postponement clause that keeps things predictable even on bad days (the clear appointment, always it), and the reunion already choreographed. Option c deserves a word: a heavy obligation turns the ritual into a chore, and a chore always ends up showing. Ten wanted minutes beat an hour owed."
+        }
+      ],
+      "memo": {
+        "id": "ATT.9.F4",
+        "texte": "At a distance, regularity beats intensity: short, reliable, predictable signals. And the awkward half hour of coming back is retuning, not an alarm signal: a brief real hello, an announced buffer, then the full moment."
+      },
+      "action": {
+        "declencheur": "the next separation of more than 24 hours (a trip, a weekend apart), or tonight as preparation.",
+        "action": "propose your distance protocol in 3 lines: the morning signal, the short call at a roughly fixed time with its postponement clause, and how reunions go (brief hello, buffer if needed, full moment). Write it down somewhere: it will come in handy at every departure.",
+        "varianteLabel": "Solo variation",
+        "variante": "if no separation is on the horizon, identify the buffer you need in ordinary homecomings (in the evening, after work): transition first or contact first? Telling «p» in one sentence will spare you dozens of awkward half hours."
+      },
+      "aDemain": "Tomorrow, the last piece of the level: repairing the misses of a crisis, knowing which ones to let go, and the team plan that brings it all together."
+    },
+    {
+      "numero": 5,
+      "titre": "repair, lighten, last",
+      "rappels": [
+        {
+          "id": "ATT.9.S5.R1",
+          "type": "qcm",
+          "question": "At a distance, what builds the most security:",
+          "options": [
+            "Big deep conversations, but irregular ones",
+            "Short, reliable, predictable signals: regularity beats intensity",
+            "Silence to test the longing",
+            "Required one-hour calls"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.9.S5.R2",
+          "type": "vrai_faux",
+          "affirmation": "On coming back from a separation, asking for a transition time before the moment together is a sign of lost love.",
+          "bonneReponse": false,
+          "feedback": "It's a system switching worlds, and the announced buffer is precisely what makes a real reunion possible. A brief real hello, a buffer, the full moment: the winning order."
+        }
+      ],
+      "fiche": {
+        "titre": "repair, lighten, last",
+        "resume": "Even good teams miss each other in a crisis. What matters is what those misses become: unrepaired, one sticks; repaired, it becomes precious proof, **\"even our misses, we know how to repair\"**. Repair takes 3 moves: **name the precise moment, acknowledge the impact without a defense, and finally answer** the unanswered question. Expert tuning: **not every friction deserves a repair**, fatigue sparks can fade on their own.",
+        "contenu": "The last truth of the level, and it frees you: even good teams miss each other in a crisis. A curt sentence at the worst moment, an absence on the wrong day, a need not seen. It's statistically unavoidable: empty batteries miss signals. What isn't unavoidable is what those misses become. Because a miss in the middle of distress weighs more than an ordinary miss: it's the moment when the one question was being asked the loudest, and the answer was missing. Unrepaired, it sticks around and poisons things from a distance. Repaired, it becomes proof of a precious kind: \"even our misses, we know how to repair.\"\n\nRepair after a crisis takes 3 moves you already know in pieces: name the precise moment (never the trial of the weeks), acknowledge the impact without a defense (\"that night, you needed me and I was somewhere else: that must have weighed\"), and the move that finally answers the question left unanswered. If you've followed the Conflict management dimension, you recognize the ground: it devotes whole levels to this art, and it applies here word for word. If not, these 3 moves are already plenty.\n\nBut here's the expert tuning, going against the grain: not every friction in a hard time deserves a repair. Most are sparks of fatigue, and treating them all turns the couple into a permanent debriefing cell: every evening becomes a check-in, every snag a conversation, and the team wears itself out auditing itself. The sorting is simple: what touched something underneath gets repaired; what was only fatigue is left to die a natural death, and a bit of lightness (laughing, something silly, a show) often repairs better than a conversation. The team needs maintenance, not surveillance.\n\nAll that's left is to file everything in your team plan, line 8 of the map, and to look ahead: the last level awaits you, and it flips the perspective one final time. After learning to receive security and then to build it, you'll learn to give it: becoming a secure base, the home port you set out from to explore and come back to. And you'll write the charter of your attachment: one page, yours, that brings together the whole path."
+      },
+      "exercices": [
+        {
+          "id": "ATT.9.S5.E1",
+          "type": "qcm",
+          "question": "A miss in the middle of a crisis (an absence on the wrong day, a curt sentence at the worst moment):",
+          "options": [
+            "Weighs like any ordinary miss",
+            "Weighs more, because the one question was being asked at its loudest: unrepaired it sticks around, repaired it becomes proof (\"even our misses, we know how to repair\")",
+            "Should be forgotten as soon as possible",
+            "Proves the couple isn't built for crises"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Remember the double fate: the same miss can become a long-term poison or one of the couple's sturdiest proofs. The difference isn't in the miss, it's in the 3 moves that follow. It's one of the most valuable asymmetries in the program."
+        },
+        {
+          "id": "ATT.9.S5.E2",
+          "type": "remise_en_ordre",
+          "consigne": "Put the repair after a crisis in order.",
+          "items": [
+            "The move that finally answers the unanswered question",
+            "Name the precise moment, never the trial of the weeks",
+            "Acknowledge the impact, without a defense"
+          ],
+          "ordreCorrect": [1, 2, 0],
+          "feedback": "You recognize the grammar of level 7: the moment, never the archives; the impact, never the defense. Repair is a conversation about what's underneath in express format, and its last step is the only truly new one: the move that gives, late but for real, the answer that was missing."
+        },
+        {
+          "id": "ATT.9.S5.E3",
+          "type": "qcm",
+          "contexte": "The crisis ended 10 days ago. Last night, «p» sighed a bit loudly while tidying the kitchen, and you catch yourself preparing a mini-debrief (\"we need to talk about that sigh, make sure everything is ok between us\"), the 4th of the week.",
+          "question": "In the sense of this level, the right move:",
+          "options": [
+            "Do the debrief: no friction should pass without a conversation",
+            "Don't do the debrief: a sigh of fatigue touched nothing underneath, treating it like a case file turns the team into a permanent audit cell; tonight calls for lightness (laughing, a show, nothing), and the conversation stays available if something real underneath shows up",
+            "Schedule a fixed daily debrief, to be safe",
+            "Note the sigh in an incident log"
+          ],
+          "bonneReponse": 1,
+          "feedback": "It's the trap of good students: a repair tool used on a loop becomes surveillance, and a couple under surveillance tenses up exactly like an alarm checked too often (level 8 taught you that mechanism). The sorting in one question: \"was something underneath touched?\" No: lightness repairs better. Yes: the full repair, and without waiting. Knowing not to open a file is an expert skill just like knowing how to open one."
+        },
+        {
+          "id": "ATT.9.S5.E4",
+          "type": "qcm",
+          "contexte": "During the dark financial month, there was that Tuesday: you were coming back from a hard appointment, you needed to be welcomed, and «p», buried under the accounts, barely looked at you, saying \"we'll deal with that later.\" Ten days have passed, it still weighs.",
+          "question": "What's the guided version, in the sense of this session?",
+          "options": [
+            "Let it go: it was the crisis, it doesn't count",
+            "The full trial of the dark month, with all the evidence",
+            "The targeted repair, when things are calm: name that precise Tuesday, and if you're the one receiving «p»'s repair, welcome the acknowledged impact without demanding a defense; if you're the one starting it, a short invitation (\"I'd like us to repair a moment from last month, 10 minutes, nothing serious\")",
+            "Wait for «p» to guess that it still weighs"
+          ],
+          "bonneReponse": 2,
+          "feedback": "Option a deserves attention: \"it was the crisis\" explains the miss, and doesn't erase its weight: something underneath was touched, it passes the sorting, it deserves its 10 minutes. And note the double role: knowing how to ask for a repair is as valuable as knowing how to offer one. A moment repaired when things are calm then weighs on the right side of the scale, for years."
+        },
+        {
+          "id": "ATT.9.S5.E5",
+          "type": "qcm_multi",
+          "question": "What does the couple's team plan contain (2 answers)?",
+          "options": [
+            "The stress announcement signal and the limited check-in",
+            "The list of each person's faults during past crises",
+            "The protected 10 minutes, the distance protocol and the reunion buffer",
+            "A ban on any friction during hard times"
+          ],
+          "bonnesReponses": [0, 2],
+          "feedback": "b and d describe a courtroom, not a team: the plan judges no one and forbids nothing, it structures. Five lines written in calm weather, and the next hard time will find across from it not 2 people of goodwill, but an equipped team. You know the difference now: it's what decides what you become."
+        }
+      ],
+      "memo": {
+        "id": "ATT.9.F5",
+        "texte": "Crisis misses that get repaired (the moment, the impact, the move) become proof; sparks of fatigue are left to die out, lightness repairs too. And the team plan is written in calm weather: announcement, limited check-in, protected minutes, distance, reunions."
+      },
+      "action": {
+        "declencheur": "tonight, 10 quiet minutes.",
+        "action": "in 3 short steps: write your team plan in 5 lines and add it as line 8 of your map (or keep it on its own): 1. My usual stress announcement: \"[your sentence]\". 2. Our check-in: [length, time]. 3. Our protected minutes: [the ritual that never gets skipped]. 4. Our distance protocol: [morning signal, short call, postponement clause]. 5. Our reunions: [brief hello, buffer, full moment]. If an unrepaired crisis miss is still out there somewhere, pick its moment for repair. Then your prediction for level 10: \"when it's time to write our charter, I predict the move from the program that will stay with us the most will be [the step aside / the dated not now / the conversation about what's underneath / the return time / another one]\".",
+        "rappelStockage": {
+          "exerciceId": "ATT.9.S1.E5",
+          "etiquette": "Your setup under pressure (session 1)"
+        },
+        "variante": "write the plan together, one line each in turn, and finish with the question of the level: \"the last hard time we got through, did we get through it in silos or as a team?\" The answer, whatever it is, is the perfect starting point for what comes next.",
+        "saisie": {
+          "id": "ATT.9.S5.PRED",
+          "etiquette": "Your prediction",
+          "placeholder": "When it's time to write our charter, I predict the move from the program that will stay with us the most will be..."
+        }
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "ATT.9.Q1",
+        "type": "qcm",
+        "question": "Most couples break over:",
+        "options": [
+          "Deep internal problems",
+          "External pressures that get misread: empty batteries, raw alarms, and the context read as a problem with the bond",
+          "Choosing movies",
+          "Good periods"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.9.Q2",
+        "type": "qcm",
+        "question": "\"A hard time is an amplifier, not a judge\" means:",
+        "options": [
+          "A hard time reveals who was defective",
+          "A hard time amplifies how you get through it: as a team it bonds, in silos it wears down, and getting through can be learned",
+          "A hard time has no effect",
+          "You have to provoke hard times"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.9.Q3",
+        "type": "qcm",
+        "question": "Unannounced stress:",
+        "options": [
+          "Has no effect",
+          "Talks for you (curt tone, distance) and «p» receives the translation as personal",
+          "Is proof of strength",
+          "Protects the couple"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.9.Q4",
+        "type": "qcm",
+        "question": "The complete stress announcement:",
+        "options": [
+          "A pointed sigh",
+          "The forecast, the translation (\"it's not about you\"), and a specific need",
+          "A list of grievances",
+          "A dignified silence"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.9.Q5",
+        "type": "qcm",
+        "question": "The silos setup during a crisis:",
+        "options": [
+          "Is noisy and full of arguments",
+          "Is silent: each person copes in their own corner, and the bond wears down without conflict",
+          "Is the couple's best protection",
+          "Doesn't exist"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.9.Q6",
+        "type": "vrai_faux",
+        "affirmation": "During a crisis, the 10 minutes of protected connection are a luxury to put off until later.",
+        "bonneReponse": false
+      },
+      {
+        "id": "ATT.9.Q7",
+        "type": "qcm",
+        "question": "At a distance, what builds the most security:",
+        "options": [
+          "Intensity: big conversations, when you can",
+          "Regularity: short, reliable, predictable signals, with an announced postponement clause",
+          "Silence",
+          "Required one-hour calls"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.9.Q8",
+        "type": "qcm",
+        "question": "A miss in the middle of a crisis, repaired when things are calm (the moment, the impact, the move):",
+        "options": [
+          "Needlessly reopens the past",
+          "Becomes proof of a precious kind: \"even our misses, we know how to repair\"",
+          "Has no effect",
+          "Should wait at least a year"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.9.Q9",
+        "type": "qcm",
+        "question": "When «p» is in the middle of a storm, refusing contact and withdrawing:",
+        "options": [
+          "Insist until you get a hug",
+          "Offer space while staying reachable (\"I'm here, let me know\"): for a system that shuts down, that's co-regulation in its own right",
+          "Take it as a final rejection",
+          "Withdraw too, on principle"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.9.Q10",
+        "type": "qcm",
+        "question": "The invitation that opens a conversation about what's underneath:",
+        "options": [
+          "\"We need to talk,\" dropped at 11 p.m.",
+          "Dated and declinable: limited length, a specific moment, seriousness defused, the choice of moment left to «p»",
+          "A firm summons",
+          "An ambush at dinner"
+        ],
+        "bonneReponse": 1
+      }
+    ],
+    "messageValidation": "Level 9 passed: your bond now knows what the outside world can send, and how to get through it: the right diagnosis, stress announced, the team against the hard time, distance tamed, misses repaired. The plan is written. One level remains, and it flips the perspective one final time: after learning to receive security and then to build it, you'll learn to give it: becoming a secure base, the home port you set out from to explore and come back to. And you'll write the charter of your attachment: one page, yours, that brings together the whole path. Your prediction is waiting for you there.",
+    "messageEchec": "Not yet, and that's no surprise: this level covers a lot of ground, from everyday stress to the big crossings. Your 5 memo cards hold it all, from the \"battery or bond\" diagnosis to the team plan. Reread them calmly, then try again whenever you like: the questions will be waiting for you in a different order."
+  },
+  "sources": [
+    "Le stress externe qui déborde dans le couple et l'épuisement des ressources de régulation (stress spillover) : Lisa Neff et Benjamin Karney (travaux sur le stress extérieur et la satisfaction conjugale)",
+    "Le coping dyadique (la gestion du stress à deux, la communication du stress, le soutien dyadique commun) : Guy Bodenmann (modèle du coping dyadique)",
+    "L'attribution au partenaire ou au lien de tensions causées par le contexte : littérature sur les attributions dans le couple (Fincham et Bradbury), en continuité de l'erreur d'attribution du niveau 3",
+    "La croissance après l'épreuve (certaines relations rapportent un approfondissement après une crise traversée ensemble, non automatique) : Richard Tedeschi et Lawrence Calhoun (croissance post-traumatique), formulée qualitativement et sans promesse",
+    "Les blessures d'attachement (les absences en moment de détresse aiguë, leur poids spécifique et leur réparation) : Sue Johnson (thérapie centrée sur les émotions, attachment injuries)",
+    "La séparation physique, la continuité du lien et la phase de réintégration au retour (le réaccordage) : travaux sur les couples à distance et sur la réintégration après séparation prolongée (notamment les recherches sur les couples militaires), formulés qualitativement",
+    "Le maintien du lien par des signaux réguliers et prévisibles : John Bowlby (la disponibilité du personnage d'attachement et la sécurité ressentie), Sue Johnson (l'accessibilité, en continuité du niveau 5)"
+  ],
+  "special": null
+}

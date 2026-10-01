@@ -1,0 +1,746 @@
+{
+  "id": "ATT.8",
+  "dimension": "attachement_securite",
+  "niveau": 8,
+  "titre": "earned security",
+  "phase": "co-creer",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "your starting point is not your destiny",
+      "rappels": [
+        {
+          "id": "ATT.8.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Checking your prediction",
+          "rappelStockage": {
+            "exerciceId": "ATT.7.S5.PRED",
+            "etiquette": "Your level 7 prediction",
+            "repli": "Think back to the bet you made at the end of level 7 about the hardest part of your first conversation."
+          },
+          "question": "So, that first conversation: where are you two with it?",
+          "options": [
+            "Done, and my bet was right: that's exactly where it got tense",
+            "Done, and the hardest part was somewhere I didn't expect",
+            "Not yet: it's planned, or life got in the way",
+            "I did the solo version: the written dive, or a response outside the usual format"
+          ],
+          "feedbacksParOption": [
+            "Knowing yourself this well is already a sign of the phase that's opening: you know where your system pushes, so you know where to train it. And notice what that conversation just produced: evidence. This level will teach you how to take it in.",
+            "That's the best kind of surprise: a wrong bet means the map you had of yourself just got updated. Remember where it really got tense: that's gold, and this level is all about maps that get updated.",
+            "No rush: a conversation with a date on it has already started, and you can do this level with or without it. What you build this week will make the dive easier when the day comes.",
+            "The solo version is a full piece of work, and you'll see it produced exactly what this level needs: recorded experiences. One dancer is enough, and you've known that for a while."
+          ],
+          "stocke": true
+        },
+        {
+          "id": "ATT.8.S1.R1",
+          "type": "qcm",
+          "question": "You can tell an underneath conversation went well when:",
+          "options": [
+            "It settled the topic you disagreed about",
+            "It repaired the bond: both undersides showed up and answered each other, and the topic kept its negotiation for later",
+            "It lasted at least 2 hours",
+            "It established who was right"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Keep that conversation in mind all week: each of its wins, even a partial one, is exactly what we'll call evidence here."
+        },
+        {
+          "id": "ATT.8.S1.R2",
+          "type": "qcm",
+          "question": "When «p» shows what's underneath, you reflect back:",
+          "options": [
+            "The facts, to check their version",
+            "The fear and the need you heard, never the facts",
+            "Your own arguments",
+            "Nothing at all"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.8.S1.R3",
+          "type": "qcm",
+          "question": "The most important line of the storm protocol:",
+          "options": [
+            "Choosing the room",
+            "The time you'll be back: it turns a flight into a round trip and protects the alarm of the person who stays",
+            "The brand of tea",
+            "Permanent silence"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.8.S1.R4",
+          "type": "qcm",
+          "question": "A couple's security is built mostly:",
+          "options": [
+            "In big, deep conversations",
+            "In responses that take a few seconds, woven into daily life: accessibility, responsiveness, engagement",
+            "On vacation",
+            "Once and for all, at the beginning"
+          ],
+          "bonneReponse": 1,
+          "feedback": "And remember the consequence, set out in level 5: every response you notice is a brick of earned security. This week, we build the wall."
+        },
+        {
+          "id": "ATT.8.S1.R5",
+          "type": "qcm",
+          "question": "Underneath all its signals, your attachment system keeps asking one question:",
+          "options": [
+            "\"Who's right?\"",
+            "\"Are you there for me?\"",
+            "\"When's the next vacation?\"",
+            "\"Why me?\""
+          ],
+          "bonneReponse": 1,
+          "feedback": "The whole Practice phase has been about getting that question answered with a yes, again and again. This level looks at what those stacked-up yeses change at a deeper level: the story."
+        }
+      ],
+      "fiche": {
+        "titre": "your starting point is not your destiny",
+        "resume": "Good news: your starting point is not your destiny. Researchers have followed adults who started far from it and built fully **secure** bonds. Their secret isn't forgetting or luck, it's **a coherent story**, one you can tell in full, calmly. Your Practice phase has already made the evidence you need. This week: understand your **old story**, reopen your notebook, write the update.",
+        "contenu": "Promise kept: the expert phase opens with the best promise in the program: earned security. Your starting point was never your destiny, and you're going to check that with your own evidence: the evidence your notebook has been collecting since level 5. It's time to rewrite the story.\n\nLook at the path first, because it's half of this level. Since level 5, you've been weaving the 3 everyday responses. Since level 6, you two know how to get through a storm and come back from it. Since level 7, you know how to put 2 undersides face to face. This workshop hasn't only improved your weeks: it has made, one by one, experiences of a very specific kind, the ones where the bond answered. Evidence.\n\nHere's why it's worth its weight in gold. By interviewing hundreds of adults about their life stories, researchers found a group that overturned what we thought we knew: people with a hard childhood, sometimes a very hard one, whose adult relationships had every mark of security. They were given a name: earned security. And the most valuable thing is what set them apart. It wasn't forgetting, or luck, or a secretly gentler past. It was how they told their story: in full, calmly, with meaning, painful parts included. A coherent story is the signature of earned security.\n\nIn other words: you don't earn your security by erasing the beginning of the story. You earn it by becoming able to tell it differently, with evidence to back you up. This week: understand your old story (session 2), reopen your notebook (session 3), write the update (session 4), and keep it up (session 5)."
+      },
+      "exercices": [
+        {
+          "id": "ATT.8.S1.E1",
+          "type": "association",
+          "consigne": "Each tool from the Practice phase makes a kind of evidence. Match them up.",
+          "gauche": [
+            "The underneath conversation (level 7)",
+            "The storm protocol (level 6)",
+            "The ARE weave (level 5)",
+            "The sidestep (level 4)"
+          ],
+          "droite": [
+            "Evidence that things can wobble and hold",
+            "Evidence that one dancer is enough to change the dance",
+            "Evidence that you can show up fully and be received",
+            "Evidence that the bond answers, in 10-second gestures, day after day"
+          ],
+          "paires": [[0, 2], [1, 0], [2, 3], [3, 1]],
+          "feedback": "Reread the right-hand column: it's already the first draft of a new story. None of these sentences existed for you at level 1, and all of them can now be checked against your own recent history. That's exactly what evidence is."
+        },
+        {
+          "id": "ATT.8.S1.E2",
+          "type": "qcm",
+          "question": "Earned security is:",
+          "options": [
+            "A motivating myth with no real basis",
+            "An observed fact: adults who started with a hard past build fully secure bonds",
+            "A privilege reserved for the lucky",
+            "The result of erasing the past"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Hold on to the word observed: this group wasn't imagined to make a nice story, it was discovered, then found again study after study. Security isn't a birth lottery. It's also, and this is proven, something you can build."
+        },
+        {
+          "id": "ATT.8.S1.E3",
+          "type": "qcm",
+          "question": "What sets people with earned security apart is that:",
+          "options": [
+            "They've forgotten their past",
+            "They tell their story in full, calmly, with meaning: a coherent story",
+            "They never have an alarm",
+            "They avoid painful subjects"
+          ],
+          "bonneReponse": 1,
+          "feedback": "It's the most counterintuitive discovery of the level: security isn't measured by how gentle the past was, but by how you can tell it today. And a way of telling can be worked on: that's the whole program for this week."
+        },
+        {
+          "id": "ATT.8.S1.E4",
+          "type": "vrai_faux",
+          "affirmation": "To earn your security, you first have to manage to forget or excuse what was missing.",
+          "bonneReponse": false,
+          "feedback": "No forgetting and no excusing: a coherent story includes what was missing, it doesn't deny it. The difference is elsewhere: it stops being the conclusion of the story and becomes its starting point. A huge nuance, and it's yours to write starting in session 4."
+        },
+        {
+          "id": "ATT.8.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Everyone carries an old sentence about themselves in love. Yours is closest to:",
+          "options": [
+            "\"I'm too much\" (too sensitive, too needy, too intense)",
+            "\"People always end up leaving me\" (or getting tired of me)",
+            "\"I don't know how to love\" (or: I'm better off alone, I end up ruining everything)",
+            "Something else, or I haven't heard it clearly yet"
+          ],
+          "feedbacksParOption": [
+            "A very common sentence in systems that turn the volume up, and you'll see where it comes from: a perfectly logical calculation made by a child. It's waiting for you in session 4, and your notebook probably already has something to say back.",
+            "This sentence has a way of disguising itself as caution. Session 2 will show how it filters your data, and session 4 how to update it without lying to yourself.",
+            "It's the hardest of the 3, and if it weighs heavily day to day, know 2 things: this level will lighten it with evidence, and a professional is a valuable ally for this kind of work, alongside this program with no downside. The 2 paths reinforce each other.",
+            "That's fine: the week will help you hear it. Often, it shows up at the exact moment a compliment slides off you without sticking: keep an ear open for that spot."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "ATT.8.F1",
+        "texte": "Earned security is an observed fact: your starting point is not your destiny. Its signature isn't forgetting or luck: it's a story you can tell in full, calmly. And your Practice phase has already made the evidence."
+      },
+      "action": {
+        "declencheur": "tonight, 5 quiet minutes.",
+        "action": "find your notebook of responses received (or wherever your notes live) and put it somewhere visible for the week. Don't reread it yet: session 3 has a method for that, and it's worth the short wait.",
+        "variante": "tell «p» about today's discovery (\"researchers found people who started far away and arrived at security, and their secret is how they tell their story\"). Ask what they think: it makes a nice dinner conversation, and it sets the stage for the week."
+      },
+      "aDemain": "Tomorrow, we meet the most discreet opponent in the program: the old sentence that sorts your data without you knowing."
+    },
+    {
+      "numero": 2,
+      "titre": "the story that filters",
+      "rappels": [
+        {
+          "id": "ATT.8.S2.R1",
+          "type": "qcm",
+          "question": "The signature of people with earned security:",
+          "options": [
+            "Forgetting the past",
+            "A coherent story: telling it in full, calmly, with meaning",
+            "No alarm at all",
+            "A secretly easy childhood"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.8.S2.R2",
+          "type": "vrai_faux",
+          "affirmation": "Attachment security is fixed once and for all in childhood.",
+          "bonneReponse": false,
+          "feedback": "That's exactly what earned security disproves, with evidence. Your position on the sliders moves: you're living it right now."
+        }
+      ],
+      "fiche": {
+        "titre": "the story that filters",
+        "resume": "Your old sentence is neither a lie nor a flaw: it's **a child's conclusion**, which protected you by making the world predictable. Today, it has another job: **the filter**. It highlights everything that confirms it and erases everything that contradicts it. The level's counterintuitive rule: **you don't fight a story**, you update it with data. And you have the data.",
+        "contenu": "Your old sentence (the one from last night) deserves to be understood at its source, because its birth explains everything, including how to get it to move.\n\nA child who gets uneven, cold, or overwhelmed responses can't conclude \"my parents are going through something.\" That kind of thinking takes a distance no child has. A child concludes with a child's data, and it always points to the same place: themselves. \"I must be too much.\" \"I must not be enough.\" It wasn't a logic error: it was the best theory available at age 6, and it protected, because it made the world predictable. Your old story isn't a lie or a flaw: it's a child's conclusion, an honorable one, that just forgot to resign.\n\nThe problem today is its second job: the filter. An established story sorts data to confirm itself, that's its nature. It highlights everything that goes its way (the curt message, the ruined evening) and throws out everything that contradicts it (the compliment becomes \"just being nice,\" the tender reply becomes \"a coincidence\"). You've known this mechanism since level 5: the alarm is wired for what's missing. The story is the floor above: it turns that wiring into a permanent conclusion about you.\n\nHence the level's strategic rule, counterintuitive as it is: you don't fight a story. Telling yourself \"that's false, stop thinking that\" strengthens it (you only debate what you take seriously). A story gives way to one thing only: an update by data. And you have the data. That's tomorrow.\n\nOne serious word to finish: if your sentence is rooted in heavy wounds, this level is still useful, and a professional is the right companion for that work. The 2 reinforce each other, with no downside."
+      },
+      "exercices": [
+        {
+          "id": "ATT.8.S2.E1",
+          "type": "qcm",
+          "question": "Your old story (\"I'm too much,\" \"people end up leaving me\") is, at its origin:",
+          "options": [
+            "Proof that something is wrong with you",
+            "A child's conclusion, drawn from a child's data: the best theory available at the time, and a protection",
+            "A lie invented in adulthood",
+            "A final truth about who you are"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Notice the respect this sentence deserves: it made your childhood world predictable, that was its job, and it did it. The goal this week isn't to hate it, it's to thank it for its service and show it some more recent data."
+        },
+        {
+          "id": "ATT.8.S2.E2",
+          "type": "tri",
+          "consigne": "The filter of the story \"I don't really matter\" is at work. Sort what it does with each piece of data: \"highlighted\" or \"thrown out.\"",
+          "categories": ["Highlighted", "Thrown out"],
+          "items": [
+            { "texte": "The message left unanswered for 4 hours", "categorie": 0 },
+            { "texte": "The \"call me when you're out, I want to know\" before your stressful appointment", "categorie": 1 },
+            { "texte": "«p»'s sigh while you were telling them about your day", "categorie": 0 },
+            { "texte": "The hand on your shoulder during the sad movie", "categorie": 1 },
+            { "texte": "The evening when «p» seemed somewhere else", "categorie": 0 },
+            { "texte": "The tea brought without being asked on a deadline night", "categorie": 1 }
+          ],
+          "feedback": "Look at the tally: 6 pieces of data, 3 in each direction, and yet the filter's conclusion will be \"the case is closed.\" That's what a filter is: it doesn't lie about the data it keeps, it lies by omission about the data it throws out. The notebook was invented exactly against that omission."
+        },
+        {
+          "id": "ATT.8.S2.E3",
+          "type": "vrai_faux",
+          "affirmation": "To get rid of an old story, the effective method is to firmly tell yourself it's false.",
+          "bonneReponse": false,
+          "feedback": "Fighting it head-on strengthens it: you only debate what you take seriously, and the story comes out of the debate more central than ever. The only thing that moves a story is an update with real data: less spectacular, infinitely more solid."
+        },
+        {
+          "id": "ATT.8.S2.E4",
+          "type": "qcm",
+          "contexte": "You planned a surprise weekend and it went beautifully. Sunday night, «p» tells you, sincerely: \"it was perfect, you know me by heart.\" And you catch yourself thinking: \"they're just saying that to be nice.\"",
+          "question": "What just happened, in the sense of this session?",
+          "options": [
+            "Your intuition is right: compliments are always just politeness",
+            "The filter just threw out a piece of data live: a sincere compliment, contradicting the old story, was reclassified as kindness so the story could survive intact",
+            "«p» must be exaggerating",
+            "Nothing important"
+          ],
+          "bonneReponse": 1,
+          "feedback": "You just witnessed the most discreet operation of the mind: reclassification. The data wasn't denied, it was devalued, and the story didn't even have to defend itself. The counter-move isn't forcing yourself to believe it: it's writing the data down as it is, in the notebook, and letting the data pile up. They always win in the end."
+        },
+        {
+          "id": "ATT.8.S2.E5",
+          "type": "qcm_multi",
+          "question": "Why does the story filter the data (2 answers)?",
+          "options": [
+            "Because that's the nature of an established story: it sorts to confirm itself, like any theory you don't update",
+            "Because you lack willpower",
+            "Because it rests on real wiring: the alarm spots what's missing better than what's answered, and the story turns that tendency into a permanent conclusion",
+            "Because positive data doesn't exist"
+          ],
+          "bonnesReponses": [0, 2],
+          "feedback": "b and d are exactly the 2 conclusions the filter loves to produce: blame on you, or reality emptied of its responses. Neither holds up in front of an open notebook, and that's precisely tomorrow's program."
+        }
+      ],
+      "memo": {
+        "id": "ATT.8.F2",
+        "texte": "The old story is a child's conclusion, honorable and protective, that became a filter: it highlights what confirms it and throws out what contradicts it. You don't fight it: you update it with data."
+      },
+      "action": {
+        "declencheur": "the next time a piece of positive data slides off you (a reclassified compliment, a played-down gesture), today or tomorrow.",
+        "action": "catch it before it falls: write it in the notebook, as is, without forcing yourself to believe it (\"«p» said the weekend was perfect,\" period). Believing it isn't required: recording it is enough, the rest is the data's job.",
+        "variante": "tell each other your old sentence, if you feel up to it, and the most frequent filter trick it plays on you. Knowing the other person's filter changes how you read their reactions: behind \"they don't believe my compliments\" there's a story that sorts, not a lack of love."
+      },
+      "aDemain": "Tomorrow, the promise from level 5 comes due: your notebook opens, and you'll find out what your own lines say about you."
+    },
+    {
+      "numero": 3,
+      "titre": "notebook time",
+      "rappels": [
+        {
+          "id": "ATT.8.S3.R1",
+          "type": "qcm",
+          "question": "Facing an old story, the only method that really moves it:",
+          "options": [
+            "Fighting it head-on (\"that's false, stop\")",
+            "Updating it with real data",
+            "Ignoring it and hoping it leaves",
+            "Repeating it louder"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.8.S3.R2",
+          "type": "vrai_faux",
+          "affirmation": "When I write a response I received in the notebook, I first have to manage to fully believe it.",
+          "bonneReponse": false,
+          "feedback": "Believing it isn't required, recording it is enough. Conviction is the job of the data piling up, not a prerequisite."
+        }
+      ],
+      "fiche": {
+        "titre": "notebook time",
+        "resume": "Your notebook finally opens. An experience you lived but never reread evaporates: **rereading turns scattered lines into a pattern, and a pattern into evidence**. Three questions: what keeps coming back, what does that prove about the bond, and **what does that prove about you**. Every line has 2 authors: «p» who responded, and you who knew how to ask or notice. Thin or empty notebook, no guilt: an inventory of your week is enough.",
+        "contenu": "Promise from level 5 kept: \"level 8 will need it, and you'll understand then why it was worth every line.\" That's now.\n\nFirst, understand why rereading is real work and not a luxury. An experience you lived but never reread evaporates: that's the normal fate of good responses in a system wired for what's missing, you know that. The notebook did half the job by recording them. Rereading does the other half, and it's what turns lead into gold: scattered lines become a pattern, and a pattern becomes evidence. Evidence is a notebook line that has found its sisters.\n\nThe method comes down to 3 questions, to ask your lines in order. One: what keeps coming back? Look for channels (gestures, words, presence, attention from a distance), moments (heavy-load evenings, the eve of an appointment), «p»'s signature gestures. Two: what does that prove about the bond? Put it in one factual sentence (\"when I falter, it answers,\" \"presence arrives even without a request\"). Three, the question everyone forgets: what does that prove about you? Because every line has 2 authors: «p» who responded, and you who knew how to ask, receive, or simply notice. Earned security is also a skill of yours, and your notebook is its report card.\n\nIf your notebook is thin or empty: it doesn't matter, and above all, no guilt. A thin notebook says nothing about your relationship: it says life got in the way. The evidence can be recovered: take inventory of just your past week (you learned the exercise in level 5: the coffee, the \"you got home okay?\", the saved seat), write 3 lines now, and the method applies just the same. The pattern is already in your week: it was just waiting to be picked up."
+      },
+      "exercices": [
+        {
+          "id": "ATT.8.S3.E1",
+          "type": "qcm",
+          "question": "Why is rereading the notebook real work in its own right?",
+          "options": [
+            "Because you have to check the spelling",
+            "Because an experience never reread evaporates: rereading turns scattered lines into a pattern, and a pattern into evidence",
+            "Because the notebook has to be copied out neatly",
+            "It's pointless if you have a good memory"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Remember the formula: evidence is a line that has found its sisters. On its own, a response received stays an anecdote the filter can reclassify. As a family, it becomes a fact about your bond, and facts are much harder to throw out."
+        },
+        {
+          "id": "ATT.8.S3.E2",
+          "type": "remise_en_ordre",
+          "consigne": "Put the rereading method in order.",
+          "items": [
+            "Put what it proves about the bond into one factual sentence",
+            "Look for what keeps coming back: channels, moments, signature gestures",
+            "Put what it proves about you into words: asking, receiving, noticing"
+          ],
+          "ordreCorrect": [1, 0, 2],
+          "feedback": "The order goes from the most visible to the most forgotten. The third question is the one that changes the phase: until now you were observing the bond, and here you are watching yourself know how to do it. That's earned security's view of itself."
+        },
+        {
+          "id": "ATT.8.S3.E3",
+          "type": "qcm",
+          "contexte": "You reread your lines: the tea brought on a deadline night, the hand during the sad movie, the \"call me when you're out,\" the shoulder in the kitchen, the trip cut short to get home earlier. And you realize: almost all of it comes through gestures, almost none through words. Your old story, though, has only ever counted words.",
+          "question": "What have you just discovered?",
+          "options": [
+            "That «p» doesn't love you enough to say it",
+            "A whole channel of responses your filter wasn't counting: «p» responds, abundantly, in a language your story refused to count",
+            "That gestures don't really count",
+            "Nothing useful"
+          ],
+          "bonneReponse": 1,
+          "feedback": "It's the classic discovery of a rereading, and it's huge: what was missing wasn't the responses, it was the bookkeeping. That doesn't rule out, if words feed you in particular, asking for them as a simple signal: both truths coexist just fine, and that's exactly the kind of nuance this phase is made of."
+        },
+        {
+          "id": "ATT.8.S3.E4",
+          "type": "vrai_faux",
+          "affirmation": "If my notebook is almost empty, it's a sign my relationship lacks responses or that I failed at the practice.",
+          "bonneReponse": false,
+          "feedback": "A thin notebook says one thing: life got in the way. Neither a verdict on the bond nor a fault in you: the evidence can be recovered with an inventory of the week, tonight, in 3 lines. The practice isn't behind, it just has a present."
+        },
+        {
+          "id": "ATT.8.S3.E5",
+          "type": "qcm_multi",
+          "question": "Why is the question \"what does that prove about me?\" decisive (2 answers)?",
+          "options": [
+            "Because every line has 2 authors: «p»'s response, and your ability to ask, receive, or notice",
+            "Because you do have to congratulate yourself on everything",
+            "Because earned security is a skill of your own, portable, and not only the weather of the couple",
+            "Because «p» deserves no credit"
+          ],
+          "bonnesReponses": [0, 2],
+          "feedback": "b mistakes evidence for flattery, d forgets the second author. The right nuance: your notebook documents a duo, and your half of the duo is a skill you keep in all circumstances. It's what the old story denied, and it's what session 4 will put in black and white."
+        }
+      ],
+      "memo": {
+        "id": "ATT.8.F3",
+        "texte": "Rereading turns lines into a pattern and a pattern into evidence: evidence is a line that has found its sisters. Three questions: what keeps coming back, what does that prove about the bond, what does that prove about you. Thin notebook: take inventory of the week, no guilt."
+      },
+      "action": {
+        "declencheur": "tonight, 15 quiet minutes, notebook in hand (or a 3-line inventory of the week if the notebook is waiting).",
+        "action": "do the full rereading with the 3 questions, and write your 2 closing sentences: one piece of evidence about the bond, one about you. Factual, dated, no flourishes: solid evidence is plain.",
+        "variante": "if «p» has also kept a notebook since level 5, treat yourselves to the exchange evening planned back then: each of you reads the other one line that struck you. A response received, told to the person who gave it, counts double: it's recorded on both sides."
+      },
+      "aDemain": "Tomorrow, the central move of the level: your old sentence meets your evidence, and you write the update."
+    },
+    {
+      "numero": 4,
+      "titre": "updating the story",
+      "rappels": [
+        {
+          "id": "ATT.8.S4.R1",
+          "type": "qcm",
+          "question": "Evidence, in the sense of this level, is:",
+          "options": [
+            "A big, spectacular gesture",
+            "A notebook line that has found its sisters: a pattern reread and put into words",
+            "A promise from «p»",
+            "A passing feeling"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.8.S4.R2",
+          "type": "vrai_faux",
+          "affirmation": "Rereading the notebook only tells me about «p», not about me.",
+          "bonneReponse": false,
+          "feedback": "Every line has 2 authors, and your half (asking, receiving, noticing) is a skill of yours. It's even what we write down today."
+        }
+      ],
+      "fiche": {
+        "titre": "updating the story",
+        "resume": "The central move of the level isn't swapping your sentence for its cheerful opposite: that's positive thinking, a graft that doesn't take. The update is written in **3 beats**: the before without hostility, the bridge that makes it understandable, the now backed by your evidence. Counterintuitive idea: **keeping \"I used to believe that\" makes the sentence stronger**, a story that includes its past fears nothing.",
+        "contenu": "Here's the central move of the level, starting with what it isn't: you don't replace \"I'm too much\" with \"I'm perfect just as I am.\" That's positive thinking, and positive thinking is a graft that doesn't take: at the first stress it collapses, because it denies the data instead of integrating it. Researchers have observed exactly the opposite in people with earned security: they don't tell a prettied-up childhood. They tell the true story, gaps included, with perspective. A coherent story doesn't erase anything: it encompasses.\n\nHence the format: the update in 3 beats. Beat 1, the before, named without hostility: \"for a long time, I believed that [your sentence].\" Beat 2, the bridge, which makes the before understandable: \"it was the conclusion of a child doing their best with what they had\" (or of a history, of a time: it's up to you to say it accurately). Beat 3, the now, backed by your evidence from session 3: \"today, my evidence says something different: [evidence about the bond], [evidence about me].\"\n\nAnd here's the counterintuitive idea that makes the format so solid: keeping \"I used to believe that\" in the sentence makes it stronger, not weaker. A sentence that includes its past has no Achilles heel: the day the old story comes back up, it's already in the sentence, in its place, in the past tense. A sentence that removes it gets knocked over by the first wave. Coherent stories can't be dislodged precisely because they left nothing outside.\n\nOne last expert adjustment: the update is written when you're calm and reread at chosen moments. It's neither a mantra to recite on a loop nor a shield to wave in the middle of a wave: tomorrow, we get that dosage right."
+      },
+      "exercices": [
+        {
+          "id": "ATT.8.S4.E1",
+          "type": "qcm",
+          "question": "Updating the story means:",
+          "options": [
+            "Replacing the old sentence with its cheerful opposite",
+            "Writing a story in 3 beats that includes the before, its origin, and the now backed by evidence",
+            "Forbidding the old sentence from coming back",
+            "Asking «p» to approve the new version"
+          ],
+          "bonneReponse": 1,
+          "feedback": "The key word is includes. Option a is positive thinking: brilliant in fair weather, knocked over by the first wave. Option b has no Achilles heel: the old story is already in it, in its place, in the past tense."
+        },
+        {
+          "id": "ATT.8.S4.E2",
+          "type": "remise_en_ordre",
+          "consigne": "Put the update in order.",
+          "items": [
+            "The now: \"today, my evidence says something different: [evidence about the bond], [evidence about me]\"",
+            "The before, without hostility: \"for a long time, I believed that [the sentence]\"",
+            "The bridge: \"it was the conclusion of a child doing their best with what they had\""
+          ],
+          "ordreCorrect": [1, 2, 0],
+          "feedback": "Notice what the bridge does: without it, the before stays a shameful oddity. With it, the before becomes understandable, so you can tell it calmly. That's exactly the coherence researchers spotted: not a gentler past, a past made understandable."
+        },
+        {
+          "id": "ATT.8.S4.E3",
+          "type": "vrai_faux",
+          "affirmation": "Removing every trace of the old sentence makes the new version more solid.",
+          "bonneReponse": false,
+          "feedback": "It's the opposite: a sentence that includes its past gives the old story's return nothing to grab, its seat is already there, in the past tense. A sentence that erases it gets knocked over at the first bout of tiredness. When it comes to stories, integration beats amputation, every time."
+        },
+        {
+          "id": "ATT.8.S4.E4",
+          "type": "qcm_multi",
+          "contexte": "This week, «p» forgot to ask how your follow-up medical appointment went, the one you were dreading. Your old sentence immediately whispers: \"see, you don't really matter.\"",
+          "question": "Two moves hold up. Which ones?",
+          "options": [
+            "The simple signal: naming what was missing to «p», with no trial (\"my checkup was yesterday, and I would have liked you to ask me about it\"), and giving them the chance to respond",
+            "The inventory first: checking what the week also contained before concluding, because a filter highlighting one isolated gap is something you check",
+            "Silently concluding the sentence was right all along",
+            "Cutting off the conversation until you get a spontaneous apology"
+          ],
+          "bonnesReponses": [0, 1],
+          "feedback": "The call: if the gap is important, recent, or already repeated, the signal (a) comes first: a real gap deserves its request, and the notebook was never meant to silence needs. If the gap is isolated in an otherwise responsive week, the inventory (b) comes first: you check the filter before following it, and the signal is still available afterward if the need remains. The 2 moves combine very well, in that order. What doesn't hold up: c (the filter wins by default) and d (the silent test, you know since level 2 how those end)."
+        },
+        {
+          "id": "ATT.8.S4.E5",
+          "type": "qcm_multi",
+          "question": "Why does positive thinking collapse where the update holds (2 answers)?",
+          "options": [
+            "Because it denies the data instead of integrating it: its optimism has no foundations",
+            "Because researchers have banned it",
+            "Because a story without its past has an Achilles heel: the first time the old sentence comes back, the whole structure is contradicted",
+            "Because it takes too long to recite"
+          ],
+          "bonnesReponses": [0, 2],
+          "feedback": "The difference comes down to one image: positive thinking repaints the facade, the update redoes the foundations while keeping the original stones. One fears the rain, the other is built with it."
+        }
+      ],
+      "memo": {
+        "id": "ATT.8.F4",
+        "texte": "The update in 3 beats: the before without hostility, the bridge that makes it understandable, the now backed by evidence. Keeping \"I used to believe that\" makes the sentence more solid: a coherent story includes its past, positive thinking collapses by denying it."
+      },
+      "action": {
+        "declencheur": "tonight, 15 quiet minutes, your 2 evidence sentences (session 3) in front of you.",
+        "action": "write your complete update, in 3 beats, opening with your sentence from session 1. By hand if you can: this text deserves handwriting. Then put it somewhere you can find it: it has appointments, and session 5 will tell you which ones.",
+        "rappelStockage": {
+          "exerciceId": "ATT.8.S1.E5",
+          "etiquette": "The sentence of your old story (session 1)"
+        },
+        "varianteLabel": "Solo variation",
+        "variante": "this action is already entirely solo, and that's on purpose: the update needs neither a witness nor approval. Sharing it with «p» is possible, later, if you feel like it: it's a gift, not a step."
+      },
+      "aDemain": "Tomorrow, the last piece: how this security is kept up, what it means when your accent comes back on bad days, and the trap that waits for the best students."
+    },
+    {
+      "numero": 5,
+      "titre": "a garden, not a diploma",
+      "rappels": [
+        {
+          "id": "ATT.8.S5.R1",
+          "type": "qcm",
+          "question": "The format of updating the story:",
+          "options": [
+            "An enthusiastic statement repeated morning and night",
+            "Three beats: the before without hostility, the bridge, the now backed by evidence",
+            "A letter of apology to yourself",
+            "A contract signed with «p»"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.8.S5.R2",
+          "type": "vrai_faux",
+          "affirmation": "Faced with a real, repeated gap from «p», updating the story replaces the simple signal.",
+          "bonneReponse": false,
+          "feedback": "The notebook and the update were never meant to silence needs: a real gap keeps its request. Yesterday's call still holds: signal for the gap that matters, inventory for the filter that highlights."
+        }
+      ],
+      "fiche": {
+        "titre": "a garden, not a diploma",
+        "resume": "Earned security isn't a diploma hung on the wall: **it's a garden**, alive, sensitive to the seasons. Under heavy fatigue, your old sentence will come back: it's **an accent from your origins, not a relapse**, because a brain under load goes back to its oldest paths. Upkeep comes down to 3 plain moves: one minute a week to note the responses received, a reread at chosen moments, a look at the road traveled. Expert rule: **rereading has appointments, not emergencies**.",
+        "contenu": "The last piece, and it will spare you the only real disappointment possible in this level. Earned security isn't a diploma you hang on the wall: it's a garden. Alive, robust, and sensitive to the seasons.\n\nHere's the season to know about in advance: under heavy fatigue, illness, or stress that spills over, your old sentence will come back. Loudly, sometimes. And here's the right way to read it, which changes everything: it's an accent from your origins, not a relapse. Like a regional accent that comes back out when you're exhausted, a brain under load goes back to its oldest paths: it's mechanics, not a verdict. The person who knows this thinks \"huh, my accent is showing, I must be running on empty\" and goes to sleep. The person who doesn't know thinks \"all of this was for nothing\" and throws out the garden along with the bad night.\n\nNow, upkeep, in 3 plain moves. The weekly minute of responses received: once a week, 1 to 3 lines in the notebook, which carries on as free practice. If you've done the Communication dimension, your weekly check-in from level 7 is the perfect place to put it; if not, any fixed 10-minute appointment will do. The reread at chosen moments: your update gets reread at the appointments that matter (after a hard time you got through, before a milestone, on the level's anniversary), not on a loop. And the look at the road: your 2 sliders from level 1 have moved, and you hold the written proof: you are yourself the demonstration that the starting point is not the destiny.\n\nA word on dosage, because this is where the best students trip: rereading has appointments, not emergencies. Exercise 3 is waiting for you on that.\n\nThe road ahead, finally: there's still the work of preparing your bond for the hardest things life sends: distance, crises, storms that come from outside. In level 9, you'll find out why some couples come out of hard times closer than before, and how to become one of them."
+      },
+      "exercices": [
+        {
+          "id": "ATT.8.S5.E1",
+          "type": "qcm",
+          "question": "Your old sentence comes back strong after an exhausting week. The right reading:",
+          "options": [
+            "A relapse: the work of the level was for nothing",
+            "An accent from your origins coming back under fatigue: a brain under load goes back to its oldest paths, it's mechanics, not a verdict",
+            "Proof that the sentence was true",
+            "A sign you have to start over from zero"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Engrave this image somewhere: the accent. It turns the worst moment of the journey (the sentence coming back) into a simple fatigue report. \"Huh, my accent is showing, I must be running on empty\" is the most profitable sentence in this whole level."
+        },
+        {
+          "id": "ATT.8.S5.E2",
+          "type": "tri",
+          "consigne": "Sort each practice: \"garden upkeep\" or \"excess that damages it.\"",
+          "categories": ["Garden upkeep", "Excess that damages it"],
+          "items": [
+            { "texte": "The weekly minute: 1 to 3 lines in the notebook, on a fixed day", "categorie": 0 },
+            { "texte": "Rereading your update 6 times a day to check you still believe it", "categorie": 1 },
+            { "texte": "Rereading your update after a hard time you got through, calmly", "categorie": 0 },
+            { "texte": "Opening the notebook at every surge of anxiety to calm down", "categorie": 1 },
+            { "texte": "Adding a line when a striking response arrives, even outside the appointment", "categorie": 0 },
+            { "texte": "Reciting the new sentence to «p» so they confirm it's true", "categorie": 1 }
+          ],
+          "feedback": "Look at what the 3 excesses have in common: they ask the tool to provide instant reassurance, over and over. And you've known this mechanism since level 2: looping reassurance feeds the alarm instead of calming it. Upkeep has appointments. Excess has emergencies."
+        },
+        {
+          "id": "ATT.8.S5.E3",
+          "type": "qcm",
+          "contexte": "Tuesday night, a big wave of anxiety about the relationship: the old sentence is pounding, and your hand is reaching for the notebook for the 4th time today, just to prove to yourself once more that everything is fine.",
+          "question": "In the sense of this level, the right move:",
+          "options": [
+            "Open the notebook a 4th time: the more you reread, the better",
+            "Don't open the notebook: used in the middle of a wave and on a loop, it becomes a fire extinguisher, and you know what extinguishers do to the alarm. Tonight belongs to the storm tools (breathing, movement, co-regulation), and the notebook will get back to its weekly appointment",
+            "Also reread the update, twice, for good measure",
+            "Ask «p» to read the notebook aloud to you"
+          ],
+          "bonneReponse": 1,
+          "feedback": "This is the most expert adjustment of the level: knowing when not to use an excellent tool. A notebook consulted in compulsive urgency changes nature: it stops being a memory and becomes a check, and every repeated check tells the alarm there really is something to check. A wave is handled as a storm (level 6). Evidence gets reread in peacetime. Each tool in its moment: that's what the expert phase is."
+        },
+        {
+          "id": "ATT.8.S5.E4",
+          "type": "qcm",
+          "contexte": "Maximum-load week, and on Thursday, an unusually curt message from «p» (\"ok.\"). Your old sentence shows up fully armed: \"here it comes, it's starting.\"",
+          "question": "With the whole level in hand, the expert reading of the scene:",
+          "options": [
+            "The sentence is right: a curt \"ok.\" is the beginning of the end",
+            "Two tired people crossing paths: yours brings out your accent, and «p»'s curt message is probably theirs. No verdict and no emergency: one alarm reading (yours), one gentle hypothesis for «p», and the topic saved for tomorrow if needed, with 2 rested brains",
+            "You have to demand an explanation within the hour",
+            "You have to reread the notebook right now, several times"
+          ],
+          "bonneReponse": 1,
+          "feedback": "Admire how many tools you just stacked without effort: the accent (today), the lens and the gentle hypothesis (level 3), the curt message as the probable surface of tiredness (level 4), and the cool-down postponement (level 6). That's exactly what earned security looks like in action: not an absence of alarm, a more accurate reading of everything."
+        },
+        {
+          "id": "ATT.8.S5.E5",
+          "type": "qcm_multi",
+          "question": "What does upkeep of the garden come down to (2 answers)?",
+          "options": [
+            "The weekly minute of responses received, placed in a fixed appointment",
+            "The daily check that the new sentence is still true",
+            "Rereading the update at chosen moments: after a hard time, before a milestone",
+            "A permanent ban on the old sentence"
+          ],
+          "bonnesReponses": [0, 2],
+          "feedback": "b turns upkeep into surveillance (and surveillance feeds the alarm), d is amputation (and you know a coherent story amputates nothing: the old sentence has its seat, in the past tense). The garden asks little: one appointment a week, a reread at the big moments. Its strength comes from there."
+        }
+      ],
+      "memo": {
+        "id": "ATT.8.F5",
+        "texte": "Earned security is a garden: the old sentence coming back under fatigue is an accent, not a relapse. Plain upkeep: the weekly minute, the reread at chosen moments. And in the middle of a wave, you don't open the notebook: each tool in its moment."
+      },
+      "action": {
+        "declencheur": "tonight, 10 quiet minutes.",
+        "action": "in 3 short steps: set your weekly minute (a fixed day, ideally inside your existing check-in). Choose the 2 appointments for rereading your update (for example: after the next hard time you get through, and 3 months from today exactly). Then your prediction for level 9: \"at the next real test from the outside (overload, surprise, a hard blow), I predict our bond will be more like [a refuge / a collateral victim / both depending on the day / I don't know yet].\"",
+        "variante": "suggest the weekly minute as a duo: each of you writes your line, read aloud or kept private, at the same appointment. Two gardens side by side water each other better, and you've just set up the most discreet and most profitable ritual in the program.",
+        "saisie": {
+          "id": "ATT.8.S5.PRED",
+          "etiquette": "Your prediction",
+          "placeholder": "At the next real test from the outside, I predict our bond will be more like..."
+        }
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "ATT.8.Q1",
+        "type": "qcm",
+        "question": "Earned security is:",
+        "options": [
+          "A motivating belief with no evidence",
+          "An observed fact: adults who started with a hard past build fully secure bonds",
+          "Reserved for happy childhoods",
+          "An erasing of the past"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.8.Q2",
+        "type": "qcm",
+        "question": "The signature of people with earned security:",
+        "options": [
+          "Forgetting",
+          "A coherent story: telling their history in full, calmly, with meaning",
+          "No alarm",
+          "Avoiding painful subjects"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.8.Q3",
+        "type": "qcm",
+        "question": "The old story (\"I'm too much,\" \"people end up leaving me\") is, at its origin:",
+        "options": [
+          "A truth about who you are",
+          "A child's conclusion, drawn from a child's data, which protected by making the world predictable",
+          "An adult's lie",
+          "A genetic trait"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.8.Q4",
+        "type": "qcm",
+        "question": "Today, that story acts mostly as:",
+        "options": [
+          "A neutral memory",
+          "A filter: it highlights what confirms it and throws out (or reclassifies) what contradicts it",
+          "A reliable guide",
+          "Nothing at all"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.8.Q5",
+        "type": "vrai_faux",
+        "affirmation": "A positive experience that was lived but never reread weighs as much as one that was reread.",
+        "bonneReponse": false
+      },
+      {
+        "id": "ATT.8.Q6",
+        "type": "qcm",
+        "question": "The update of the story is written:",
+        "options": [
+          "By replacing the old sentence with its cheerful opposite",
+          "In 3 beats: the before without hostility, the bridge that makes it understandable, the now backed by evidence",
+          "By removing every trace of the past",
+          "By asking «p» for approval"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.8.Q7",
+        "type": "qcm",
+        "question": "The old sentence coming back after an exhausting week means:",
+        "options": [
+          "That nothing worked",
+          "That your accent from your origins is coming back under fatigue: mechanics, not a verdict",
+          "That the sentence was true",
+          "That you have to start over"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.8.Q8",
+        "type": "qcm",
+        "question": "In the middle of a wave of anxiety, reaching for the notebook for the 4th time today:",
+        "options": [
+          "Is the best thing to do",
+          "Is the trap of excess: the notebook becomes a fire extinguisher, and the wave belongs to the storm tools. Evidence gets reread in peacetime",
+          "Proves motivation",
+          "Replaces sleep"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.8.Q9",
+        "type": "qcm",
+        "question": "Protest behaviors (sending message after message, poking to get a reaction, testing) are:",
+        "options": [
+          "Pure manipulation",
+          "The question \"are you there for me?\" shouted instead of asked: the request is legitimate, the channel makes it inaudible",
+          "A proof of love to encourage",
+          "Reserved for the early days of a relationship"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.8.Q10",
+        "type": "qcm",
+        "question": "Your attachment profile is read as:",
+        "options": [
+          "4 sealed, final boxes",
+          "A position on 2 sliders, and that position moves: you are now the proof",
+          "A medical diagnosis",
+          "A fixed personality trait"
+        ],
+        "bonneReponse": 1
+      }
+    ],
+    "messageValidation": "Level 8 validated, and not just any level: you now hold, written in your own hand, the proof that your starting point was not your destiny. Your story is up to date, your garden has its appointments. In level 9, a promise: there's still the work of preparing your bond for the hardest things life sends: distance, crises, storms that come from outside. You'll find out why some couples come out of hard times closer than before, and how to become one of them. Your prediction is waiting for you there.",
+    "messageEchec": "Not yet, and that's in the natural order of things: this level touches the deepest part of the program, and deep things settle slowly. Your 5 memos hold the essentials, from the coherent story to the accent that comes back. Reread them without rushing, your written update stays valid no matter what, and retry whenever you like: the questions will be waiting for you in a different order."
+  },
+  "sources": [
+    "La sécurité gagnée (earned security) : catégorie identifiée dans les entretiens d'attachement adulte : Mary Main et Ruth Goldwyn (Adult Attachment Interview, classification earned-secure)",
+    "Les adultes à sécurité gagnée fonctionnent en couple et en parentalité au niveau des sécures continus : Pearson, Cohn, Cowan et Cowan (1994) ; Roisman, Padrón, Sroufe et Egeland (2002)",
+    "La cohérence narrative comme marqueur central de la sécurité adulte (raconter son histoire en entier, calmement, avec du sens) : Mary Main (AAI), vulgarisation notamment par Daniel Siegel (la narration cohérente et l'intégration)",
+    "Le biais de confirmation et la requalification des données contraires au schéma de soi : littérature classique en psychologie cognitive et sociale (schémas et traitement de l'information), formulée qualitativement",
+    "Le poids du négatif sur le positif (le filtre s'appuie sur un câblage réel) : Baumeister et al., en continuité du niveau 5",
+    "La réassurance compulsive qui entretient l'anxiété (le piège de l'excès, le carnet-extincteur) : littérature sur la recherche de réassurance excessive, formulée qualitativement et en continuité du niveau 2",
+    "Les expériences correctrices dans le lien adulte et la révision des modèles internes : Sue Johnson (thérapie centrée sur les émotions), John Bowlby (les modèles internes opérants et leur mise à jour)"
+  ],
+  "special": null
+}

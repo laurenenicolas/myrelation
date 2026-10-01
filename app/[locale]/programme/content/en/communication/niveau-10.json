@@ -1,0 +1,747 @@
+{
+  "id": "COM.10",
+  "dimension": "communication",
+  "niveau": 10,
+  "titre": "the couple that talks",
+  "phase": "co-creer",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "the mother tongue",
+      "rappels": [
+        {
+          "id": "COM.10.S1.R1",
+          "type": "qcm",
+          "question": "Most of the time, a complaint is more like:",
+          "options": [
+            "A personality trait",
+            "The clumsy expression of an unmet need",
+            "Proof of incompatibility",
+            "A calculated attack"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.10.S1.R2",
+          "type": "qcm",
+          "question": "The study of the first 3 minutes of a conversation showed that:",
+          "options": [
+            "Short conversations are the best ones",
+            "How a conversation ends can be predicted largely by how it begins",
+            "You should always start by apologizing",
+            "The first 3 minutes carry no particular weight"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.10.S1.R3",
+          "type": "qcm",
+          "question": "On a perpetual issue, a successful conversation:",
+          "options": [
+            "Ends with a final decision",
+            "Ends with more understanding than before and the bond intact",
+            "Avoids the topic",
+            "Lasts less than 5 minutes"
+          ],
+          "bonneReponse": 1
+        }
+      ],
+      "fiche": {
+        "titre": "promise kept, the last stretch",
+        "resume": "This level teaches you almost nothing new: it helps you cross a threshold. Learning has **four stages**: we get it wrong without knowing it, we see our mistakes, we improve by thinking about it, then **it becomes natural**. You are at stage 3: the tools work, but take effort. This level takes you to stage 4, where **your couple language comes out on its own**. Your diploma is next.",
+        "contenu": "This level teaches you almost nothing new. It helps you cross a threshold: the one that leads to your own language, and to the last page still waiting to be written.\n\nThe model of the **four stages of competence** describes deep learning well. Stage 1, **unconscious incompetence**: you communicated poorly without knowing it, and it felt smooth. Stage 2, **conscious incompetence**: the first levels, when you started to see everything you were missing. Uncomfortable, but useful. Stage 3, **conscious competence**: this is where you are today. The tools work, but you have to think about them: preparing your first sentence, remembering the listening loop, choosing your repair. Stage 4, **unconscious competence**: the mother tongue. The soft start-up that comes out on its own, the bid for connection you answer without even thinking.\n\nThis level organizes the move from stage 3 to stage 4. And that move isn't learned from a lesson card: it is **practiced** (session 2), **written down** (session 3, the charter), **passed on** (session 4) and finally **forgotten** (session 5).\n\nTwo pieces of good news, a bit surprising. **Feeling clumsy with the tools now and then is a sign of stage 3, not a step backward**: before, you were fluent, but harmful too. And **real mastery will be invisible**: the day you stop noticing that you use the tools, you'll be done. Your diploma arrives at the end of this level. You've earned it line by line.",
+        "source": "Source : modèle des quatre stades de la compétence (Burch), synthèse du programme."
+      },
+      "exercices": [
+        {
+          "id": "COM.10.S1.E1",
+          "type": "remise_en_ordre",
+          "consigne": "Put the four stages of competence in order.",
+          "items": [
+            "conscious competence: it works, but you have to think about it",
+            "unconscious incompetence: you communicate poorly without knowing it",
+            "unconscious competence: the mother tongue, it comes out on its own",
+            "conscious incompetence: you see everything you're missing"
+          ],
+          "ordreCorrect": [1, 3, 0, 2],
+          "feedback": "look at stage 2: it's the most uncomfortable, and yet the first real progress. Seeing what you miss is the price of entry for everything that follows."
+        },
+        {
+          "id": "COM.10.S1.E2",
+          "type": "qcm",
+          "question": "Feeling clumsy now and then when you apply the tools means:",
+          "options": [
+            "That you're going backward",
+            "That you're at stage 3, conscious competence: before, you were fluent, but harmful too",
+            "That the tools don't suit you",
+            "That you need to start over at level 1"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the fluency you had before wasn't mastery, it was an automatic habit you hadn't chosen. Today's clumsiness is normal: you're actually learning."
+        },
+        {
+          "id": "COM.10.S1.E3",
+          "type": "qcm",
+          "contexte": "A close friend says to you both, surprised and admiring: \"It's crazy, we never hear you two snapping at each other anymore. What's your secret?\"",
+          "question": "The fairest reading:",
+          "options": [
+            "A coincidence of timing",
+            "Progress is often visible from the outside before it's felt from the inside: this compliment really measures the road you've covered",
+            "You two simply avoid the touchy subjects now",
+            "He's exaggerating, nothing has changed"
+          ],
+          "bonneReponse": 1,
+          "feedback": "option c deserves a pause: you've known since level 5 that avoided topics always end up overflowing. But your weekly check-in is running, your big classic has a name and a fixed appointment: you're not avoiding, you're handling things differently. That's exactly what your friend senses, without being able to name it."
+        },
+        {
+          "id": "COM.10.S1.E4",
+          "type": "tri",
+          "consigne": "Sort each scene: stage 3 (conscious competence) or stage 4 (mother tongue).",
+          "categories": ["stage 3 (conscious competence)", "stage 4 (mother tongue)"],
+          "items": [
+            {
+              "texte": "You prepare your first sentence in your head before bringing up a topic",
+              "categorie": 0
+            },
+            {
+              "texte": "\"Solutions or a listening ear?\" comes out of your mouth before you've even thought to say it",
+              "categorie": 1
+            },
+            {
+              "texte": "You reread the pause memo before a sensitive conversation",
+              "categorie": 0
+            },
+            {
+              "texte": "Your hand lands on «p»'s knee in the middle of a disagreement, without even thinking about it",
+              "categorie": 1
+            },
+            {
+              "texte": "You check, one by one in your head, the criteria for a good request",
+              "categorie": 0
+            },
+            {
+              "texte": "The private joke comes out on its own at the first sign of the big classic",
+              "categorie": 1
+            }
+          ],
+          "feedback": "don't see stage 3 as a failed version of stage 4: it's the only road that leads there. Every stage 4 reflex started out as a stage 3 checklist, for weeks."
+        },
+        {
+          "id": "COM.10.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Which of these tools has already become mother tongue for you, the one that comes out on its own?",
+          "options": [
+            "The listening loop and \"solutions or a listening ear?\"",
+            "The soft start-up",
+            "The pause and its repairs",
+            "The double read, the decoder"
+          ],
+          "feedbacksParOption": [
+            "listening first is a solid foundation that has settled in. Write it down: it will be the first line of your charter, under \"our reflexes\". See you in session 3.",
+            "gentle openings come naturally to you: level 5 did its job. Keep that: first line of your \"our reflexes\" section, session 3.",
+            "it's often the hardest one to make automatic, and it's exactly that one that came to you: well done. Note it for your charter, session 3.",
+            "hearing what hides under the words has become a reflex for you: the expert stage left its mark. First line of your \"our reflexes\" section, session 3."
+          ],
+          "autre": {
+            "label": "Another tool, or none yet",
+            "feedback": "every language settles in at its own pace, and some reflexes show up unannounced. Over the next few days, spot the first move that comes out on its own for you: it will be the first line of your charter, under \"our reflexes\". See you in session 3."
+          },
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "COM.10.F1",
+        "texte": "Four stages: you communicate poorly without knowing it, you see what you miss, it works when you think about it, it comes out on its own. The clumsiness of stage 3 is progress, not a step back. Real mastery is invisible: the tools fade into the background."
+      },
+      "action": {
+        "declencheur": "today, throughout the day, then 2 minutes tonight.",
+        "action": "spot a moment when a tool came out on its own, without you even deciding it: a question, a bid you answered, a well-placed silence. Write it down tonight: it's your first example of mother tongue.",
+        "variante": "ask each other: \"what's the thing that comes out on its own for you now?\" Listen closely to what «p» says about you: we often see the other person's language better than our own."
+      }
+    },
+    {
+      "numero": 2,
+      "titre": "keeping the language alive",
+      "rappels": [
+        {
+          "id": "COM.10.S2.R1",
+          "type": "qcm",
+          "question": "The right order of the four stages of competence:",
+          "options": [
+            "Conscious, unconscious, conscious, unconscious",
+            "Unconscious incompetence, conscious incompetence, conscious competence, unconscious competence",
+            "It depends on the person",
+            "Competence first, incompetence after"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.10.S2.R2",
+          "type": "qcm",
+          "question": "Feeling clumsy when you apply the tools:",
+          "options": [
+            "Signals a step backward",
+            "Signals stage 3: before, you were fluent and harmful at the same time",
+            "Signals that you should stop",
+            "Only happens to beginners"
+          ],
+          "bonneReponse": 1
+        }
+      ],
+      "fiche": {
+        "titre": "a living language has two enemies",
+        "resume": "A living language has two enemies: **silence** and **stress**. Silence: your map of «p» goes out of date if you stop updating it, hence the map-update question, now permanent. Stress: under pressure, **the brain falls back to its first language**, and that's the norm, not the exception. Hence **the relapse protocol**, three moves in 90 seconds: notice, name it without drama, reopen one memo.",
+        "contenu": "A living language has two enemies: silence, and stress.\n\nSilence first: you've known since level 7 that **your map of «p» goes out of date quietly**, and a language you no longer speak gets poorer in the same way. The antidote already exists: **the map-update question**. This level officially puts it back into service, with a permanent appointment this time.\n\nThen stress, and this is the part nobody tells you in advance: under pressure (a rough week, fatigue, the unexpected), **the brain falls back to its first language**. Like bilingual people who return to their first language in the heat of emotion. Follow-ups of couples show it clearly: **relapses under stress are the norm, not the exception**. The old reflex that resurfaces on a Thursday night in a rough week doesn't prove that nothing has changed: it proves you're human, and that the week was hard.\n\nHence **the relapse protocol**: three moves, 90 seconds. **Notice**: your detectors already exist (the signal in your body, the phrase that comes back, the main horseman reflex rising). **Name it without drama**, talking about it from the outside: \"look, the old reflexes are out this week\", in \"we\", with the smile from level 9. **Reopen just one memo**: not the whole program, one memo, one action.\n\nAnd the golden rule of upkeep, a bit surprising: **a relapse well handled with the protocol strengthens the language more than a perfect week**. It proves the language holds, even under stress. **Better three rituals kept than seven rituals dreamed.**",
+        "source": "Sources : Jacobson (suivi post-thérapie de couple), Gottman."
+      },
+      "exercices": [
+        {
+          "id": "COM.10.S2.E1",
+          "type": "qcm",
+          "question": "The two enemies of a living couple language:",
+          "options": [
+            "Time and money",
+            "Silence (the map goes out of date) and stress (the brain falls back to its first language)",
+            "Friends and family",
+            "Screens and work"
+          ],
+          "bonneReponse": 1,
+          "feedback": "two enemies, two antidotes you already have: the map question for silence, the relapse protocol for stress. Keeping a language alive requires nothing new."
+        },
+        {
+          "id": "COM.10.S2.E2",
+          "type": "vrai_faux",
+          "affirmation": "A relapse into old reflexes proves the program didn't work.",
+          "bonneReponse": false,
+          "feedback": "follow-ups of couples show the opposite: relapse under stress is the norm, for everyone. What sets lasting couples apart is the protocol for getting back, not the absence of a fall. A mother tongue has its tired days too."
+        },
+        {
+          "id": "COM.10.S2.E3",
+          "type": "qcm",
+          "contexte": "The rough week: a deadline at work, the car broken down, the washing machine giving up. Thursday night, you hear yourself throw out an \"of course, you didn't do anything\", straight out of the early days, a real criticism.",
+          "question": "The protocol:",
+          "options": [
+            "Conclude that nothing has changed in 10 levels",
+            "Notice (\"look, the old criticism\"), name it with a half smile (\"the old reflexes are making the most of the rough week\"), offer a take 2, and reopen just one memo tonight",
+            "Carry on: it's the week's fault, not yours",
+            "Wait for the week to pass and act as if nothing happened"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the protocol takes 90 seconds, no more. And notice the take 2 from level 4, still useful weeks later: the tools don't rust, they wait their turn."
+        },
+        {
+          "id": "COM.10.S2.E4",
+          "type": "association",
+          "consigne": "Your personal dashboard: match each detector to what it signals.",
+          "gauche": [
+            "Your body signal no. 1",
+            "Your code phrase that comes back",
+            "Your main horseman rising again",
+            "Three evenings in a row of pure logistics"
+          ],
+          "droite": [
+            "\"flooding is coming: a pause is in sight\"",
+            "\"a bigger message is hiding: translate yourself\"",
+            "\"the tank is low: appreciations, ratio\"",
+            "\"the base of the pyramid is crumbling: transitions and debrief\""
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "look at this dashboard: four signals you've learned to spot level after level, which now form a real control panel. The program didn't give you rules to follow, it taught you to read yourself."
+        },
+        {
+          "id": "COM.10.S2.E5",
+          "type": "qcm",
+          "question": "The vital minimum for busy weeks:",
+          "options": [
+            "Suspend everything until better days",
+            "Three rituals kept beat seven dreamed: the weekly check-in even in a 10-minute version, one well-handled transition a day, the weekly map question",
+            "Double every ritual to make up for it",
+            "There is no minimum, it's all or nothing"
+          ],
+          "bonneReponse": 1,
+          "feedback": "rough weeks are exactly when the vital minimum pays off most: it's the insurance for your shared language. And you've known since level 7 that a short version protects the long one."
+        }
+      ],
+      "memo": {
+        "id": "COM.10.F2",
+        "texte": "Two enemies: silence, so the map question stays permanent, and stress, so relapse is the norm. 90-second protocol: notice with your detectors, name it with a smile, reopen one memo. Three rituals kept beat seven dreamed."
+      },
+      "action": {
+        "declencheur": "tonight, a calm moment with «p».",
+        "action": "put the map-update question back into service, your level 7 reflex coming back today: an open question about the area of «p»'s life most likely to have changed recently. Then give it its permanent appointment: the same question, every week, at the check-in.",
+        "variante": "write down your vital minimum together: the three non-negotiable rituals for rough weeks. Keep this list, it will be a section of your charter, and session 3 is coming up soon."
+      }
+    },
+    {
+      "numero": 3,
+      "titre": "the charter of your shared language",
+      "rappels": [
+        {
+          "id": "COM.10.S3.R1",
+          "type": "qcm",
+          "question": "The relapse protocol, three moves:",
+          "options": [
+            "Deny, forget, start over",
+            "Notice (with your detectors), name it without drama (by talking about it from the outside), reopen just one memo",
+            "Apologize for a week",
+            "Restart the program at level 1"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.10.S3.R2",
+          "type": "vrai_faux",
+          "affirmation": "Relapses under stress are the documented norm, not a failure of the program.",
+          "bonneReponse": true
+        }
+      ],
+      "fiche": {
+        "titre": "the page that's left",
+        "resume": "Everything you built over nine levels still lives in your memories and scattered notes. **The charter of your shared language** gathers it all on one page. It's not a contract or a rulebook: it's **a dictionary, yours**. Six sections: our codes, our classics, our rituals, our repairs, our reflex questions, and **the blank page**. Writing doesn't freeze a language, **it protects it**.",
+        "contenu": "Everything you built over nine levels still lives in your memories and in scattered notes: the code word and its kit, the translated code phrase, the name of your big classic and its three lines of meaning (noted in level 9, remember: \"level 10 will need it\", and now is the time), the rituals, the reflex questions. **The charter of your shared language gathers it all on one page.**\n\nWhat it is, and what it isn't: it is **not a contract**, it obliges no one. It's not a rulebook, it punishes nothing. **It's a dictionary, yours.** Six sections. One, **our codes**: the pause code word, each person's code phrases with their translation, the private jokes. Two, **our classics**: their names, their ID cards, what they mean to each of you. Three, **our rituals**: the check-in slot, the debrief, the transitions, the meta check-in, the vital minimum. Four, **our repairs**: the go-to repairs for each horseman, the body signals. Five, **our reflex questions**: each person's three favorites. Six, **the blank page**: what the years, and the other dimensions of the program, will come to add.\n\nA slightly surprising idea: **writing doesn't freeze a language, it protects it**. Spoken, it depends on memory and the mood of the day; written, it survives the bad days and the rough weeks.\n\nOne last point, a serious one: the day the charter is used as a weapon (\"you're not respecting the charter!\"), **it has switched sides**. A dictionary condemns no one, it helps you understand each other. If that happens, set it down, and start again gently.",
+        "source": "Source : synthèse du programme, dans la tradition des rituels et accords explicites (Gottman)."
+      },
+      "exercices": [
+        {
+          "id": "COM.10.S3.E1",
+          "type": "qcm",
+          "question": "The charter of the shared language is:",
+          "options": [
+            "A contract with clauses",
+            "A dictionary: it obliges and punishes nothing, it helps you understand each other",
+            "House rules",
+            "A test to pass"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the distinction really matters: a contract gets brandished, a dictionary gets consulted. The day someone brandishes the charter, it stops being the charter."
+        },
+        {
+          "id": "COM.10.S3.E2",
+          "type": "association",
+          "consigne": "Put each item in its section.",
+          "gauche": [
+            "The pause code word",
+            "The Sunday File, its ID card and its three lines",
+            "Sunday 6 p.m., couch, coffee",
+            "The go-to bid for your main horseman",
+            "\"Closer or further apart than before?\"",
+            "The space reserved for the Attachment dimension"
+          ],
+          "droite": [
+            "our codes",
+            "our classics",
+            "our rituals",
+            "our repairs",
+            "our reflex questions",
+            "the blank page"
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3], [4, 4], [5, 5]],
+          "feedback": "six sections, and notice where each item comes from: level 6, level 9, level 7, levels 4 and 6, level 9, and the future. The charter invents nothing: it gathers what you've already built."
+        },
+        {
+          "id": "COM.10.S3.E3",
+          "type": "qcm_multi",
+          "contexte": "While writing the classics section, «p» suggests a wording of their version of the big classic that feels unfair to you.",
+          "question": "Two valid answers are hiding in the list. Which ones?",
+          "options": [
+            "The loop: reflect their version back until their \"exactly\", then write both versions side by side: the charter doesn't referee",
+            "The level 9 question: \"what does it mean to you, written like that?\", and listen to the story before writing anything down",
+            "Correct their version: you know the program better than «p»",
+            "Drop the section, too sensitive"
+          ],
+          "bonnesReponses": [0, 1],
+          "feedback": "option c is the graduate's trap, remember it well: your mastery doesn't give you the right to decide the dictionary alone. The charter belongs to both of you, even when one of the two versions stings a little. a and b are two paths to the same page: the one where both versions exist, both written down."
+        },
+        {
+          "id": "COM.10.S3.E4",
+          "type": "vrai_faux",
+          "affirmation": "The charter must be complete and perfect from the very first night.",
+          "bonneReponse": false,
+          "feedback": "it's born small: six sections, a few lines each, 30 minutes in all. Its most important section is the blank page: a finished charter would be a dead language. Yours is made to grow."
+        },
+        {
+          "id": "COM.10.S3.E5",
+          "type": "qcm",
+          "question": "\"You're not respecting the charter!\" means that:",
+          "options": [
+            "You need to add penalties to the charter",
+            "The charter has switched sides: from dictionary to courtroom. You set it down, and go back to a gentle start-up",
+            "The charter was a bad idea",
+            "You need to rewrite it entirely"
+          ],
+          "bonneReponse": 1,
+          "feedback": "any tool in the program can be turned into a weapon, you saw it with the fake meta in level 8. The test stays the same: does this sentence bring you closer, or does it score a point? The charter scores pages, never points."
+        }
+      ],
+      "memo": {
+        "id": "COM.10.F3",
+        "texte": "The charter: a dictionary in six sections (codes, classics, rituals, repairs, reflex questions, blank page). Writing protects the language, it doesn't freeze it. If it's used as a weapon, it has switched sides: set it down."
+      },
+      "action": {
+        "declencheur": "this week, 30 minutes, ideally at the time of your weekly check-in.",
+        "action": "write your charter. One place both of you can access (shared note, notebook page). Start by copying what already exists: the level 6 kit, the name of the big classic and its three lines from level 9, the Sunday slot, yesterday's vital minimum. Then each of you adds your three favorite reflex questions. Date the first page.",
+        "variante": "write your personal charter, the six sections, your own lines, and leave an empty column next to each section: «p»'s place, ready for the day curiosity wins. A one-voice charter is a real charter: yours.",
+        "varianteLabel": "Solo variation"
+      }
+    },
+    {
+      "numero": 4,
+      "titre": "passing it on without teaching",
+      "rappels": [
+        {
+          "id": "COM.10.S4.R1",
+          "type": "qcm",
+          "question": "The charter is a dictionary, which means:",
+          "options": [
+            "That it lists official definitions",
+            "That it helps you understand each other without obliging or punishing anyone",
+            "That it must be exhaustive",
+            "That you consult it in a dispute to settle it"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.10.S4.R2",
+          "type": "qcm",
+          "question": "The day someone throws out \"you're not respecting the charter!\":",
+          "options": [
+            "The charter is finally working",
+            "The charter has switched sides: you set it down and go back to a gentle start-up",
+            "You have to get it signed",
+            "You need an outside referee"
+          ],
+          "bonneReponse": 1
+        }
+      ],
+      "fiche": {
+        "titre": "a language is caught more than taught",
+        "resume": "You now speak a language «p» may not have learned. Three ways to pass it on. **Speak it**: in a couple, you can't not influence each other, so **when one person changes, the dance changes**. **Offer it**, one word at a time, as a gift, never a chore. **Explain it**, only if «p» asks. Absolute rule: this vocabulary is for understanding yourself, never for labeling «p».",
+        "contenu": "You now speak a language «p» may not have learned. How do you pass it on? Three ways, from the most powerful to the most fragile.\n\nOne: **speak it**. In a couple, **you can't not influence each other**. Every soft start-up changes «p»'s answer, every bid you receive changes the next bid: **when one person changes, the dance changes**. It's the kind of transmission that can't be refused, because it asks nothing of anyone.\n\nTwo: **offer it, one word at a time**. A tool shared as a gift, never as a chore: the map-betting game on a light evening, the private joke, the name of your big classic. At the right moment, once, expecting nothing back.\n\nThree: **explain it**. The most fragile, reserved for moments when «p» asks. And here's the graduate's deadly trap: **jargon as a weapon**. \"You're being totally defensive right now\", \"that's an attachment protest, that is\". You recognize the fake meta from level 8: contempt dressed up as psychology, made worse by a teacher's tone. Absolute rule of the whole dimension: **the program's vocabulary is for reading yourself, and for understanding «p», never for labeling «p» out loud**.\n\nAnd you'll recognize the sign that the language has been caught: the day «p» uses one of your words without thinking. On that day, no comment. **Smile, and answer in the same language.**",
+        "source": "Source : Watzlawick (l'influence dans les systèmes), synthèse."
+      },
+      "exercices": [
+        {
+          "id": "COM.10.S4.E1",
+          "type": "qcm",
+          "question": "The most powerful way to pass it on:",
+          "options": [
+            "Explain the program in detail",
+            "Speak it: it's caught by example, and it can't be refused, since it asks nothing of anyone. When one person changes, the dance changes",
+            "Give a subscription as a gift",
+            "Leave memos in plain sight"
+          ],
+          "bonneReponse": 1,
+          "feedback": "it's mechanical, and you can check it every day: your soft start-ups, the bids you receive, your repairs inevitably change «p»'s responses, without «p» having had to learn anything. Your last few weeks are already the proof."
+        },
+        {
+          "id": "COM.10.S4.E2",
+          "type": "qcm",
+          "question": "\"You're being totally defensive right now\" is:",
+          "options": [
+            "A good-level piece of meta-communication",
+            "Jargon as a weapon: the fake meta from level 8, with a teacher's tone on top. The vocabulary is for reading yourself, never for labeling the other person out loud",
+            "A good way to pass on the program",
+            "Acceptable if it's factual"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the test doesn't change: does this sentence bring you closer, or does it score a point with a fancy word? A diagnosis thrown out loud triggers exactly the defensiveness it claims to name, and it taints a word that was useful to you."
+        },
+        {
+          "id": "COM.10.S4.E3",
+          "type": "qcm",
+          "contexte": "«p» comes home furious at a coworker and tells the whole story at top speed.",
+          "question": "The chance to pass it on:",
+          "options": [
+            "\"You should send that coworker an I-message.\"",
+            "Speak your language: \"solutions or a listening ear?\", then the loop, the validation. «p» gets all the listening of the program without a word of theory.",
+            "Sum up the 4 horsemen as applied to the coworker's situation",
+            "Nothing: it's not a couple topic"
+          ],
+          "bonneReponse": 1,
+          "feedback": "b is the best advertisement there is for your language: «p» will walk away with the rare feeling of having been fully heard, without knowing why. a and c give a lesson nobody asked for. And d forgets that the evening debrief is precisely a ritual of the program: topics from outside the couple are its home turf."
+        },
+        {
+          "id": "COM.10.S4.E4",
+          "type": "qcm",
+          "contexte": "One evening, «p», who has never opened the app, drops with a half smile: \"Well. That's the Sunday File knocking at the door, isn't it?\"",
+          "question": "Your best answer:",
+          "options": [
+            "\"See, my program works!\"",
+            "Smile, and answer in the same language: \"The very one. Do we give it its 10 minutes now, or see you Sunday?\"",
+            "Explain where the externalizing technique comes from, it's fascinating",
+            "Make a mental note that «p» is making progress"
+          ],
+          "bonneReponse": 1,
+          "feedback": "this moment is one of the most beautiful in the whole program: the language has just been caught. a and c send it straight back to school, and d turns a moment of closeness into an evaluation. A shared language has no author: it has two speakers."
+        },
+        {
+          "id": "COM.10.S4.E5",
+          "type": "vrai_faux",
+          "affirmation": "If «p» never takes an interest in the program, all your progress is useless.",
+          "bonneReponse": false,
+          "feedback": "a couple changes as soon as one person changes: your start-ups, your listening, the repairs you received have already changed the dance, whether or not «p» knows the names of the steps. Way 1 asks no one's permission, and it's the most powerful."
+        }
+      ],
+      "memo": {
+        "id": "COM.10.F4",
+        "texte": "Three ways: speak it (unstoppable), offer it one word at a time (light), explain it (only on request). Jargon as a weapon is the graduate's trap. When «p» uses one of your words: smile, and answer in the same language."
+      },
+      "action": {
+        "declencheur": "this week, one natural opportunity with «p».",
+        "action": "one transmission through way 1 or 2, your choice: speak your language in a moment where «p» benefits directly (a debrief fully listened to, a bid received with your full attention), or offer a single word as a gift (the map-betting game, the private joke). Way 3 is strictly off limits, unless «p» explicitly asks.",
+        "variante": "if «p» is also following the program, swap your \"reflex questions\" sections of the charter, and each adopt one of the other's questions. A shared language gets richer by mixing."
+      }
+    },
+    {
+      "numero": 5,
+      "titre": "the summit, and the art of not thinking about it",
+      "rappels": [
+        {
+          "id": "COM.10.S5.R1",
+          "type": "qcm",
+          "question": "The most powerful way to pass it on:",
+          "options": [
+            "The detailed explanation",
+            "Speak it: it's caught by example, and it can't be refused",
+            "Shared memos",
+            "Repeating the vocabulary"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.10.S5.R2",
+          "type": "qcm",
+          "question": "\"That's an attachment protest, that is\" thrown at «p» in the middle of a discussion:",
+          "options": [
+            "Is a fine proof of mastery",
+            "Is jargon as a weapon: the vocabulary is for reading yourself, not labeling the other person",
+            "Helps «p» make progress",
+            "Is neutral"
+          ],
+          "bonneReponse": 1
+        }
+      ],
+      "fiche": {
+        "titre": "the victory lap",
+        "resume": "Look at the road you've covered: ten levels, when most couples don't learn three in a lifetime. One last trap awaits: **the lab couple**, debriefing and evaluating everything nonstop. **The point of a language is to live, not to talk about itself.** The real sign of mastery: **whole weeks without thinking about it, and evenings that just flow**. Your exam, then your diploma, are waiting.",
+        "contenu": "Look at the road. The map and the music. Listening that doesn't fix. The need under the complaint. The horsemen and their antidotes. The first three minutes. The pause and the bids. The appointments that matter. The messages never spoken. The unsolvable, tamed. And now: the language written down, kept alive, passed on. **Ten levels. Most couples don't learn three in a whole lifetime.**\n\nOne last trap awaits you, the most elegant of all: **the lab couple**. When you love your language enough, you can start talking about it nonstop: evaluating every exchange, debriefing every evening, doing meta on the meta. **The point of a language is to live, not to talk about itself.** The tools serve ordinary evenings, never the other way around.\n\nThe ultimate sign of mastery, you've known since session 1: **whole weeks without thinking about the tools, and evenings that just flow**. That's stage 4. It's a victory that goes unnoticed, and that's exactly why it's the greatest.\n\nAnd now, what comes next. **Communication is the language of your couple. The six other dimensions are what you have to say with it**: security (Attachment), desire (Intimacy), storms (Conflict management), proofs of love (Languages), support (Trust), direction (Shared project). A language exists to say something.\n\nYour language exam waits in session 6, and behind it, your diploma. You've earned it line by line.",
+        "source": "Source : synthèse des dix niveaux."
+      },
+      "exercices": [
+        {
+          "id": "COM.10.S5.E1",
+          "type": "association",
+          "consigne": "Match each phase to its conquest.",
+          "gauche": [
+            "Understand (levels 1 to 3)",
+            "Practice (levels 4 to 7)",
+            "Co-create (levels 8 to 10)"
+          ],
+          "droite": [
+            "seeing your map, truly listening, translating complaints into needs",
+            "disarming the horsemen, opening gently, repairing in flight, setting up the appointments",
+            "decoding the unspoken, dialoguing with the unsolvable, writing down and passing on your language"
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2]],
+          "feedback": "three phases, one logic: understand what's happening, change what's at play, create what remains. It's the plan of every dimension in the program: you now know exactly how you learn."
+        },
+        {
+          "id": "COM.10.S5.E2",
+          "type": "qcm",
+          "contexte": "For a few weeks now, every evening ends with its debrief, every exchange gets its mental grade, every Sunday its in-depth meta check-in. Yesterday, «p» sighed: \"Can we just... spend an evening, sometimes?\"",
+          "question": "Your expert diagnosis:",
+          "options": [
+            "«p» is rejecting the program, that's worrying",
+            "The lab couple: the language has turned into surveillance. The fix: a voluntary week off from the tools (stage 4 reflexes will keep going on their own, that's exactly the test), and the meta check-in goes back to monthly",
+            "A new ritual is missing to frame the debriefs",
+            "Stop everything for good, the program failed"
+          ],
+          "bonneReponse": 1,
+          "feedback": "it's the trap of excess, reserved for the best students: over-processing the relationship itself. «p»'s sigh isn't attacking the language, it's asking for what the language exists for: ordinary evenings that flow. And it's even good news: if your reflexes still come out on their own during the break from the tools, you've just proven stage 4 to yourself."
+        },
+        {
+          "id": "COM.10.S5.E3",
+          "type": "qcm",
+          "question": "The ultimate sign of mastery in this dimension:",
+          "options": [
+            "Reciting the ten levels from memory",
+            "Whole weeks without thinking about the tools, and evenings that just flow: the invisible victory of stage 4",
+            "Consciously using one tool per hour",
+            "Winning every disagreement"
+          ],
+          "bonneReponse": 1,
+          "feedback": "d deserves one last farewell smile: you've known since level 9 that on what matters, winning was never the goal. And b tells the strange truth of this training: its final success is that you forget it. The diploma, though, won't be forgotten."
+        },
+        {
+          "id": "COM.10.S5.E4",
+          "type": "vrai_faux",
+          "affirmation": "Finishing this dimension means the work on communication is finished.",
+          "bonneReponse": false,
+          "feedback": "a language needs upkeep (the map question, the relapse protocol, the vital minimum, the charter that keeps growing), and above all: it's waiting to have things to say. Six territories are waiting for you, and your language will make them all easier to explore."
+        },
+        {
+          "id": "COM.10.S5.E5",
+          "type": "tri",
+          "consigne": "Match each reflex question to the phase it comes from.",
+          "categories": ["Understand", "Practice", "Co-create"],
+          "items": [
+            { "texte": "\"What is the music saying?\"", "categorie": 0 },
+            { "texte": "\"Solutions or a listening ear?\"", "categorie": 0 },
+            { "texte": "\"What's my first note?\"", "categorie": 1 },
+            { "texte": "\"Wall or announced pause?\"", "categorie": 1 },
+            { "texte": "\"Shall we go up a floor?\"", "categorie": 2 },
+            { "texte": "\"Chat or message, and did I check?\"", "categorie": 2 }
+          ],
+          "feedback": "six questions, ten levels, one language. They fit on the last page of your charter, and soon, you won't even need to read them."
+        }
+      ],
+      "memo": {
+        "id": "COM.10.F5",
+        "texte": "Last trap: the lab couple (the point of the language is to live, not to talk about the language). Ultimate sign of mastery: weeks without thinking about it. Communication is the language; the six other dimensions are what you say with it."
+      },
+      "action": {
+        "declencheur": "tonight, 10 minutes, alone or together.",
+        "action": "the private ceremony. Read your charter aloud, from the first code to the blank page. Add the date at the bottom. Then go take your language exam: session 6 is waiting, and behind it, your diploma.",
+        "variante": "decide together on the first word of the blank page: the next dimension you'll open, and why that one. It's your first choice as a graduate couple."
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "COM.10.Q1",
+        "type": "qcm",
+        "question": "The right order of the four stages of competence:",
+        "options": [
+          "Conscious competence, unconscious competence, conscious incompetence, unconscious incompetence",
+          "Unconscious incompetence, conscious incompetence, conscious competence, unconscious competence",
+          "The order varies from person to person",
+          "There are only two stages"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.10.Q2",
+        "type": "qcm",
+        "question": "Feeling clumsy now and then when you apply the tools means:",
+        "options": [
+          "A step backward",
+          "Stage 3, conscious competence: before, you were fluent and harmful at the same time",
+          "That the tools are bad",
+          "That you need to give up"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.10.Q3",
+        "type": "qcm",
+        "question": "Under stress (a rough week, fatigue), the brain:",
+        "options": [
+          "Gets better at communicating",
+          "Falls back to its first language: relapse is the norm, and the protocol takes three moves (notice, name it, reopen a memo)",
+          "Forgets the program for good",
+          "Needs to be spared with total silence"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.10.Q4",
+        "type": "qcm",
+        "question": "Your code phrase coming out in a burst signals:",
+        "options": [
+          "Nothing in particular",
+          "That a bigger message is hiding: it's a detector on your dashboard, time to translate yourself",
+          "That «p» has to guess",
+          "That the conversation is over"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.10.Q5",
+        "type": "qcm",
+        "question": "The charter of the shared language is:",
+        "options": [
+          "A contract that binds you",
+          "A dictionary: six sections, including the blank page, that helps you understand each other without obliging or punishing anyone",
+          "Rules with penalties",
+          "A document to have validated by a third party"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.10.Q6",
+        "type": "qcm",
+        "question": "\"You're not respecting the charter!\":",
+        "options": [
+          "Proves the charter works",
+          "Signals that it has switched sides, from dictionary to courtroom: you set it down and go back to a gentle start-up",
+          "Is healthy meta-communication",
+          "Deserves an extra clause"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.10.Q7",
+        "type": "qcm",
+        "question": "The most powerful way to pass your language on to «p»:",
+        "options": [
+          "Explain it in detail",
+          "Speak it: it's caught by example, when one person changes, the dance changes",
+          "Impose it with rules",
+          "Jargon used out loud"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.10.Q8",
+        "type": "qcm",
+        "question": "The lab couple (debriefing everything, evaluating everything, permanent meta):",
+        "options": [
+          "Is the final goal of the program",
+          "Is the graduate's trap of excess: the point of the language is to live, not to talk about the language. Prescription: a break from the tools, the stage 4 reflexes keep going on their own",
+          "Is recommended in the first year",
+          "Doesn't exist"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.10.Q9",
+        "type": "qcm",
+        "question": "The two levels present in every message:",
+        "options": [
+          "The true and the false",
+          "The content (the information) and the music (what the tone, the timing and the body say about the bond)",
+          "The polite and the direct",
+          "The spoken and the written"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.10.Q10",
+        "type": "qcm",
+        "question": "The ratio in couples who last, according to research:",
+        "options": [
+          "1 positive interaction for 1 negative",
+          "5 positive interactions for 1 negative: the reserve that lets you absorb the shocks",
+          "2 to 1",
+          "10 to 1, or nothing"
+        ],
+        "bonneReponse": 1
+      }
+    ],
+    "messageValidation": "Dimension complete. A language exists to say something.",
+    "messageEchec": "Not yet, and no worries: this final exam sweeps the whole level. Your 5 memos contain every answer. Reread them calmly, your diploma isn't going anywhere: it's waiting for you."
+  },
+  "special": {
+    "type": "fin_dimension",
+    "sousTitre": "10 levels. 60 sessions. One shared language.",
+    "dimensionTitre": "Communication and listening",
+    "titreDiplome": "Expert in communication and listening",
+    "statsDiplome": "50 sessions · 10 quizzes passed · 1 shared language",
+    "pont": {
+      "texte": "A language exists to say something. Yours is ready: there are still territories left for it to explore.",
+      "derniereLigne": "Your charter has a blank page. Every dimension you finish will add its own."
+    }
+  }
+}

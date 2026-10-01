@@ -1,0 +1,741 @@
+{
+  "id": "ATT.5",
+  "dimension": "attachement_securite",
+  "niveau": 5,
+  "titre": "building security",
+  "phase": "pratiquer",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "the 3 answers to the one question",
+      "rappels": [
+        {
+          "id": "ATT.5.S1.R1",
+          "type": "qcm",
+          "question": "In a couple caught in a negative cycle, the real adversary is:",
+          "options": [
+            "The person who pursues",
+            "The person who withdraws",
+            "The cycle itself, that loop that feeds on both alarms",
+            "The calendar"
+          ],
+          "bonneReponse": 2,
+          "feedback": "and today starts the work that starves it for good: cutting off its supply in everyday life."
+        },
+        {
+          "id": "ATT.5.S1.R2",
+          "type": "qcm",
+          "question": "The exact fuel of the cycle is:",
+          "options": [
+            "Money issues",
+            "The fact that each person sees only the other's surface: a wall instead of a fear, an attack instead of a fear",
+            "Lack of time",
+            "The age difference"
+          ],
+          "bonneReponse": 1,
+          "feedback": "keep this mechanism in mind: the 3 moves in this level are exactly what makes surfaces unnecessary."
+        },
+        {
+          "id": "ATT.5.S1.R3",
+          "type": "vrai_faux",
+          "affirmation": "To stop a cycle, both people must change their steps at the same time.",
+          "bonneReponse": false,
+          "feedback": "it takes two for the cycle to turn, but only one to make it stall. This level rests on the same asymmetry: your half of the fabric is enough to change the climate."
+        },
+        {
+          "id": "ATT.5.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Checking your prediction",
+          "rappelStockage": {
+            "exerciceId": "ATT.4.S5.PRED",
+            "etiquette": "Your prediction from level 4",
+            "repli": "Think back to the bet you made at the end of level 4 about your next way out of the cycle."
+          },
+          "question": "So, the first time it really started up: how far did you get?",
+          "options": [
+            "As far as my bet, or even further: spotted it, named it, or even stepped aside",
+            "Less far than planned: the dance started faster than I did",
+            "The cycle didn't start this week, or I didn't notice anything"
+          ],
+          "feedbacksParOption": [
+            "you just lived what the program calls the turning point: the moment your couple becomes faster than its old mechanism. This level will make those wins less necessary: a cycle well fed with security starts less and less.",
+            "that's completely normal in the first weeks: the mechanism has years of training, and you have a few days. The aftermath already counts, you know that, and this level attacks the problem from the other end: making starts rarer.",
+            "a week without a start may already be a win from level 4, or just a calm week. Either way, great: this level works precisely on calm time, where security gets built."
+          ],
+          "stocke": true
+        }
+      ],
+      "fiche": {
+        "titre": "the 3 answers to the one question",
+        "resume": "Promise kept: stopping the cycle is a win, and keeping it from starting is a bigger one. Your system keeps asking **one question**, and it waits for **3 answers**: **accessibility** (can you be reached?), **responsiveness** (does this touch you?), **engagement** (do I matter?). We imagine security is built in big conversations. It's woven elsewhere: **in 10-second answers, dozens of times a day**.",
+        "contenu": "Promise kept: stopping the cycle is a win, and keeping it from starting is a bigger one. You're about to discover the 3 moves that build this security day to day: accessibility, responsiveness, engagement. Three words so simple they fit in a single question, are you there for me, and so powerful they've become the heart of a whole method.\n\nSince level 2, you know your system keeps asking one question. That question waits for exactly **3 answers**, and there's a nice wink in it: their initials spell the question itself. **A.R.E.: \"are you there for me?\"**.\n\n**Accessibility**: can you be reached when I need you? **Responsiveness**: does what I'm going through have an impact on you? **Engagement**: do I matter, am I a priority I can actually perceive?\n\nAnd here's the idea that changes your week: we imagine security is built in big conversations, declarations, talks to clear the air. It's woven elsewhere: **in 10-second answers, dozens of times a day**. An \"I'm listening\" at the right moment. A \"right now I'm underwater, at 8 I'm all yours.\" A phone turned face down when «p» starts a sentence. Every micro-answer says yes to the one question, and **an alarm that hears yes several times a day rings less loudly and less often**. The level 4 cycle starves before it even starts.\n\nThis week: one pillar per session, their traps, then the whole fabric.",
+        "source": "Source : Sue Johnson (Serre-moi fort, le modèle A.R.E.)."
+      },
+      "exercices": [
+        {
+          "id": "ATT.5.S1.E1",
+          "type": "qcm",
+          "question": "The 3 pillars of security, in this level:",
+          "options": [
+            "Love, trust, respect",
+            "Accessibility, responsiveness, engagement",
+            "Patience, silence, compromise",
+            "Humor, gifts, trips"
+          ],
+          "bonneReponse": 1,
+          "feedback": "and remember the wink: their initials spell A.R.E., the very question they come to soothe. 3 answers to one single question: the one your alarm and «p»'s alarm have been asking since day one."
+        },
+        {
+          "id": "ATT.5.S1.E2",
+          "type": "vrai_faux",
+          "affirmation": "A couple's security is built mainly in big, deep conversations.",
+          "bonneReponse": false,
+          "feedback": "it's woven in answers that last a few seconds, repeated every day. Big conversations matter, but they rest on that fabric: without it, they often turn into a cycle."
+        },
+        {
+          "id": "ATT.5.S1.E3",
+          "type": "association",
+          "consigne": "Match each 10-second move with the pillar it feeds.",
+          "gauche": [
+            "Answering \"right now I'm underwater, but at 8 I'm all yours\"",
+            "Putting your fork down and saying \"wait, tell me that again, it sounds important\"",
+            "Sending in the middle of the day \"I thought about your presentation, you're going to nail it\""
+          ],
+          "droite": [
+            "Responsiveness: «p»'s signal just had a visible impact",
+            "Engagement: «p» matters, even from a distance, and it shows",
+            "Accessibility: the door isn't open right now, but the doorbell works and the time is given"
+          ],
+          "paires": [[0, 2], [1, 0], [2, 1]],
+          "feedback": "3 moves, less than 30 seconds in total, and the 3 answers to the one question were just given in the same day. That's exactly what the fabric is: nothing spectacular, everything regular."
+        },
+        {
+          "id": "ATT.5.S1.E4",
+          "type": "qcm",
+          "contexte": "Mid-afternoon, «p» sends you a harmless message: \"big day, can't wait for tonight.\" You're in the middle of a task.",
+          "question": "In the sense of this level, what is your reply worth in the next few minutes?",
+          "options": [
+            "Nothing: it's an ordinary message, nothing at stake",
+            "A lot: it's a small signal toward the bond, and a short reply (\"hang in there, see you tonight, I'm making us a real dinner\") says yes to the one question in 10 seconds",
+            "You need to call right away and talk for 20 minutes",
+            "Better to wait until tonight to answer in person, at length"
+          ],
+          "bonneReponse": 1,
+          "feedback": "notice the trap in options c and d: they confuse answering with answering big. The alarm system doesn't ask for something grand, it asks for an acknowledgment of the bond. 10 seconds now are worth more than 20 minutes later, and you'll see why in session 3."
+        },
+        {
+          "id": "ATT.5.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Of the 3 pillars, which one costs you the most, honestly?",
+          "options": [
+            "Accessibility: being reachable when I'm caught up elsewhere, flat, or upset in my own corner",
+            "Responsiveness: showing that it touches me, letting «p»'s signals have a visible impact on me",
+            "Engagement: giving a perceptible priority, really being there when I'm there",
+            "I don't know yet: I need the week to find out"
+          ],
+          "feedbacksParOption": [
+            "accessibility is the pillar that falls first under stress, and most often in systems that shut down. Good news: session 2 will show you that being reachable doesn't mean being available, and that changes everything.",
+            "showing impact means opening your surface a crack, and you've known since level 4 how much it protects you. Session 3 will offer you a version of responsiveness that doesn't require opening everything: just acknowledging.",
+            "engagement is the pillar our lives attack the most: screens, workload, fatigue. Session 4 offers a liberating shift: aim for complete minutes rather than partial hours.",
+            "an honest answer, and the week is made for exactly that. Come back and adjust after session 4: the 3 traps will have paraded by, and yours will probably have recognized itself."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "ATT.5.F1",
+        "texte": "The one question waits for 3 answers: accessibility (can you be reached), responsiveness (do I have an impact on you), engagement (do I matter). They're given in 10-second moves, dozens of times a day: that fabric is what starves the cycle."
+      },
+      "action": {
+        "declencheur": "the next small signal from «p» toward the bond, today (a harmless message, a tossed-out sentence, a look that searches).",
+        "action": "offer a 10-second answer that says yes to the one question: an acknowledgment of the bond, in your own words. Then note silently: \"one more stitch in the fabric.\"",
+        "variante": "tonight, tell each other about the A.R.E. model and play a game of finding together, in today's day, one move from each of the 3 pillars, given or received. 5 minutes, and you'll know what your current fabric looks like."
+      },
+      "aDemain": "Tomorrow, the first pillar and its misunderstanding: why \"not now\" can be one of the most reassuring phrases in your vocabulary."
+    },
+    {
+      "numero": 2,
+      "titre": "a door with a doorbell",
+      "rappels": [
+        {
+          "id": "ATT.5.S2.R1",
+          "type": "qcm",
+          "question": "Attachment security is built mostly:",
+          "options": [
+            "In big, deep conversations",
+            "In answers that last a few seconds, repeated every day",
+            "During vacations",
+            "At the start of the relationship, then it's fixed"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.5.S2.R2",
+          "type": "vrai_faux",
+          "affirmation": "Answering a small signal from «p» with a short message is worth less than waiting for the evening for a real conversation.",
+          "bonneReponse": false,
+          "feedback": "the alarm asks for an acknowledgment, not something grand. Short and now beats long and later."
+        }
+      ],
+      "fiche": {
+        "titre": "a door with a doorbell",
+        "resume": "First pillar: **accessibility**. A misunderstanding to fix: **accessible doesn't mean available**. Nobody is available all the time, and promising it creates impossible debts. What «p»'s system needs to know is something else: **that the door has a working doorbell**. Hence today's idea: **\"not now\" can be a complete security move**, if it comes with an appointment.",
+        "contenu": "First pillar: **accessibility**. Can you be reached when I need you? And first, the misunderstanding to fix: **accessible doesn't mean available**. Nobody can be available all the time, and promising it creates debts that are impossible to pay. What «p»'s system needs to know is something else: **that the door has a working doorbell**. That someone can reach you, touch you, get to you, even when you're busy, even when you're flat.\n\nHence today's slightly surprising idea: **\"not now\" can be a complete security move**, on one condition: it comes with an appointment. \"I can't right now, but at 8 I'm all yours\" answers yes to the one question: yes, you can reach me, here's the time. Compare it with its toxic cousins: the screen \"hmm\" (the body is there, the doorbell is unplugged), the \"we'll see\" with no time (the door becomes a blurry wall), the silence (no door at all). **The difference isn't about availability, it's about how clear the answer is.**\n\nOne last point, which you already know from level 2: **accessibility is the first pillar to fall under stress**, especially in systems that shut down. Knowing that lets you compensate at little cost: the busier your period, the clearer your appointments need to be. **It's precisely when you're least available that your doorbell needs to be most visible.**",
+        "source": "Source : Sue Johnson (Serre-moi fort, l'accessibilité)."
+      },
+      "exercices": [
+        {
+          "id": "ATT.5.S2.E1",
+          "type": "qcm",
+          "question": "Accessibility, in the sense of this level, means:",
+          "options": [
+            "Being available at all times, no matter what",
+            "Being reachable: the door isn't always open, but the doorbell works",
+            "Replying to every message within a second",
+            "Never needing solitude"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the nuance frees everyone: «p» doesn't need your endless availability, «p» needs to know the bond can reach you. A doorbell that works beats a door held open reluctantly."
+        },
+        {
+          "id": "ATT.5.S2.E2",
+          "type": "tri",
+          "consigne": "Sort each reply: \"working doorbell\" or \"unplugged doorbell\".",
+          "categories": ["working doorbell", "unplugged doorbell"],
+          "items": [
+            {
+              "texte": "\"Right now I'm underwater, but at 8 I'm all yours\"",
+              "categorie": 0
+            },
+            { "texte": "\"Hmm\" without looking up from the screen", "categorie": 1 },
+            {
+              "texte": "\"Give me 10 minutes to finish this and I'll really be there\"",
+              "categorie": 0
+            },
+            { "texte": "\"We'll see,\" with no time and no follow-up", "categorie": 1 },
+            {
+              "texte": "\"Tonight I'm flat: tomorrow morning at the café, promise?\"",
+              "categorie": 0
+            },
+            { "texte": "Silence, hoping it'll pass", "categorie": 1 }
+          ],
+          "feedback": "look at number 5: it says no for tonight and is still a complete security move, because it's clear and dated. Clarity is the real criterion: a precise no feeds the bond more than a vague yes."
+        },
+        {
+          "id": "ATT.5.S2.E3",
+          "type": "vrai_faux",
+          "affirmation": "Saying 'not now' to «p» necessarily damages the security of the bond.",
+          "bonneReponse": false,
+          "feedback": "with an appointment, it's even the opposite: \"not now, but at such and such a time\" proves the request was heard and that the bond has a reserved place. What does the damage isn't the delay, it's the vagueness."
+        },
+        {
+          "id": "ATT.5.S2.E4",
+          "type": "qcm",
+          "contexte": "You come home carrying something heavy: a parent's health worry, and you need to talk about it. «p» is in the middle of an online game with friends, headset on. You say \"can I talk to you?\", and «p» answers \"yeah yeah, 2 seconds\" without leaving the screen, then the game goes on.",
+          "question": "In the sense of this session, what happened, and what would the doorbell version have looked like?",
+          "options": [
+            "Nothing serious: «p» answered, technically",
+            "The doorbell rang into the void: \"yeah yeah\" with no follow-up is a blur that leaves the alarm alone with its weight; the doorbell version would have taken one sentence: \"I'll finish this round, 10 minutes, and I'm all yours, does that work?\"",
+            "You shouldn't have interrupted the game",
+            "You should have demanded the game stop immediately"
+          ],
+          "bonneReponse": 1,
+          "feedback": "notice that the doorbell version doesn't even sacrifice the round: it gives a time and some clarity. And on your side, there's a doorbell version of the request too: \"I need 15 real minutes tonight, it's important.\" You've known it since level 2: it's a simple signal, and it helps «p»'s accessibility find its answer."
+        },
+        {
+          "id": "ATT.5.S2.E5",
+          "type": "qcm_multi",
+          "question": "Why do busy periods call for clearer appointments, not fewer (2 answers)?",
+          "options": [
+            "Because accessibility is the first pillar to fall under stress: compensating takes clarity",
+            "Because you should work less, always",
+            "Because the less real availability there is, the more visible each sign of reachability must be so that «p»'s alarm doesn't conclude the door is walled shut",
+            "Because appointments replace affection"
+          ],
+          "bonnesReponses": [0, 2],
+          "feedback": "that's the useful paradox of the session: the doorbell matters most exactly when the door can open the least. A \"Thursday night, no matter what\" in the middle of a crazy week builds more security than a whole week of half-presence."
+        }
+      ],
+      "memo": {
+        "id": "ATT.5.F2",
+        "texte": "Accessible doesn't mean available: what the bond needs to know is that your doorbell works. \"Not now, but at such and such a time\" is a complete security move: what does the damage is never the delay, it's the vagueness."
+      },
+      "action": {
+        "declencheur": "the next time a signal from «p» arrives at a bad moment (you're busy, flat, or somewhere else in your head).",
+        "action": "replace the \"hmm\" or the \"we'll see\" with a clear appointment, in one sentence: \"I can't really right now, but at [exact time] I'm all yours.\" And keep the time: it's what turns the sentence into proof.",
+        "variante": "give each other the right to a dated \"not now\": agree that this sentence, in your home, is a gesture of love and not a rejection, and that it calls for a \"thank you\" rather than disappointment. You just unplugged a misunderstanding as old as couples."
+      },
+      "aDemain": "Tomorrow, the second pillar, and the discovery that defuses the most arguments: what the alarm wants from a response is almost never a solution."
+    },
+    {
+      "numero": 3,
+      "titre": "responding to the emotion, not the problem",
+      "rappels": [
+        {
+          "id": "ATT.5.S3.R1",
+          "type": "qcm",
+          "question": "\"Tonight I'm flat: tomorrow morning at the café, promise?\" is:",
+          "options": [
+            "A disguised rejection",
+            "A complete security move: clear, dated, the doorbell works",
+            "An excuse",
+            "An obvious lack of love"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.5.S3.R2",
+          "type": "vrai_faux",
+          "affirmation": "The busier a period is, the less useful it is to give precise appointments.",
+          "bonneReponse": false,
+          "feedback": "it's the opposite: the doorbell matters most when the door can open the least. Clarity makes up for scarcity."
+        }
+      ],
+      "fiche": {
+        "titre": "responding to the emotion, not the problem",
+        "resume": "Second pillar: **responsiveness**. What the alarm wants from a response is **almost never a solution. It's proof of impact**: proof that what «p» is going through reaches you and matters to you. \"That sounds heavy, come here\" soothes where the best plan leaves them cold. The go-to tool: **\"do you want solutions, or just for me to listen?\"** An imperfect but present response beats a perfect but absent one.",
+        "contenu": "Second pillar: **responsiveness**. Does what I'm going through have an impact on you? And here's a discovery that defuses the most evenings: **what the alarm wants from a response is almost never a solution. It's proof of impact.** Proof that what «p» is going through reaches you, moves you, matters. \"That sounds heavy, come here\" calms an alarm that the best action plan in the world leaves cold, because the plan answers the problem, while the alarm is asking a question about the bond.\n\nIf you've followed the Communication and listening dimension, you already know this pillar's go-to tool: the level 2 question, **\"do you want solutions, or just for me to listen?\"** Here it is in its real role: a pure responsiveness tool, which makes sure your reply lands where the question was being asked.\n\nA second discovery, even more surprising: **the alarm system first measures whether you respond, and only then what you say**. An imperfect but present response (\"I don't know what to say, but I'm here\") **beats a perfect response that's late or absent**. Waiting for the right words is the classic trap of people who cut off contact under stress: while they search for the ideal answer, the alarm on the other side hears only silence.\n\nOne last word: noticing «p»'s small bids for connection in everyday life is an art in itself, and the Love languages dimension devotes a whole level to it. Here, we work on **the response**: what happens once the signal has been received.",
+        "source": "Sources : Sue Johnson (Serre-moi fort, la réactivité), en écho à la dimension Communication niveau 2 pour la question d'écoute."
+      },
+      "exercices": [
+        {
+          "id": "ATT.5.S3.E1",
+          "type": "qcm",
+          "question": "What «p»'s alarm wants first from a response:",
+          "options": [
+            "An effective solution to the problem",
+            "Proof of impact: seeing that what «p» is going through reaches you and matters to you",
+            "An objective analysis of the situation",
+            "A counterexample from your own day"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the action plan answers the problem, while the alarm asks a question about the bond. Both kinds of response have their moment, but the order is fixed: impact first, solution second, and only if it's asked for."
+        },
+        {
+          "id": "ATT.5.S3.E2",
+          "type": "tri",
+          "consigne": "«p» just told you about something upsetting. Sort each reply: \"proof of impact\" or \"off target\".",
+          "categories": ["proof of impact", "off target"],
+          "items": [
+            { "texte": "\"That sounds really heavy, come here\"", "categorie": 0 },
+            {
+              "texte": "\"You know what you should do? Send them an email tonight\"",
+              "categorie": 1
+            },
+            {
+              "texte": "\"Wait, what you just said hit me: tell me the end again\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"Eh, it's not that bad, it'll be forgotten in a week\"",
+              "categorie": 1
+            },
+            {
+              "texte": "\"I don't know what to say, but I'm here and I'm listening\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"Oh, my day was awful too, listen to this\"",
+              "categorie": 1
+            }
+          ],
+          "feedback": "notice that the 3 off-target replies aren't mean: the solution (2), the minimizing (4) and the sharing (6) all want to help. They just answer a question that wasn't asked. Number 5 is the most precious to remember: admitting you're stuck plus presence is complete responsiveness."
+        },
+        {
+          "id": "ATT.5.S3.E3",
+          "type": "qcm",
+          "contexte": "«p» comes home in the evening, still shaken by an unfair remark from the boss in front of the whole team. The story starts, tense.",
+          "question": "Which opening is the most responsive, in the sense of this level?",
+          "options": [
+            "\"You need to go see human resources first thing tomorrow\"",
+            "\"Hang on, let me shut this off\" (the phone turns over), \"go ahead, tell me: do you want my opinion, or just for me to listen?\"",
+            "\"Well, you've known my opinion about your boss for a long time\"",
+            "\"Bosses are all the same, forget it\""
+          ],
+          "bonneReponse": 1,
+          "feedback": "answer b chains 3 moves in 10 seconds: the impact (I'm shutting off what distracts me), the space (go ahead), and the routing question. If you've followed the Communication and listening dimension, you recognize the level 2 question: here it is serving attachment, in its best role. If not, adopt it tonight: it's one of the most rewarding phrases in the entire program."
+        },
+        {
+          "id": "ATT.5.S3.E4",
+          "type": "vrai_faux",
+          "affirmation": "It's better to say nothing than to respond imperfectly to an emotion of «p»'s.",
+          "bonneReponse": false,
+          "feedback": "the alarm first measures whether you respond, and only then what you say. Silence while you wait for perfect words is read as no response at all, in other words as a no. \"I don't know what to say, but I'm here\" beats silence every time."
+        },
+        {
+          "id": "ATT.5.S3.E5",
+          "type": "qcm_multi",
+          "question": "Why is responsiveness so hard for systems that shut down (2 answers)?",
+          "options": [
+            "Because showing impact means opening the surface a crack, the very surface that has protected them forever",
+            "Because they don't feel anything",
+            "Because looking for the perfect answer takes time, and meanwhile the alarm on the other side hears only silence",
+            "Because responsiveness is reserved for outgoing people"
+          ],
+          "bonnesReponses": [0, 2],
+          "feedback": "b has been false since level 2 (the body stays activated under the façade), and d confuses responsiveness with exuberance: eyes that lift, a murmured \"come here,\" a hand laid down are more than enough. Responsiveness is played in presence, not in volume."
+        }
+      ],
+      "memo": {
+        "id": "ATT.5.F3",
+        "texte": "The alarm wants proof of impact, almost never a solution: impact first, plan second, and only if it's asked for. And it first measures whether you respond, and only then what you say: imperfect and present beats perfect and absent."
+      },
+      "action": {
+        "declencheur": "the next time «p» tells you something heavy (an upset, tiredness, pride too).",
+        "action": "give the proof of impact before anything else, in one sentence in your own words (\"what you're telling me really affects me\", \"come here\", \"tell me, I'm here\"). The solution can wait until it's asked for.",
+        "variante": "if the chance with your partner doesn't come up, train the muscle on yourself: the next emotion that moves through you, acknowledge it with the same inner sentence (\"okay, this touches me, noted\") instead of brushing it aside. Being responsive to yourself prepares you surprisingly well for being responsive to «p».",
+        "varianteLabel": "Solo variation"
+      },
+      "aDemain": "Tomorrow, the third pillar, and a shift that will free up your time: why 10 complete minutes are worth more than 2 partial hours."
+    },
+    {
+      "numero": 4,
+      "titre": "attention is the currency of the bond",
+      "rappels": [
+        {
+          "id": "ATT.5.S4.R1",
+          "type": "qcm",
+          "question": "What the alarm measures first in a response:",
+          "options": [
+            "The quality of the solution offered",
+            "Whether you respond: presence first, content second",
+            "The vocabulary used",
+            "The length of the response"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.5.S4.R2",
+          "type": "vrai_faux",
+          "affirmation": "'I don't know what to say, but I'm here' is an insufficient response.",
+          "bonneReponse": false,
+          "feedback": "it's complete responsiveness: the impact is admitted, the presence is offered. The alarm doesn't ask for more."
+        }
+      ],
+      "fiche": {
+        "titre": "attention is the currency of the bond",
+        "resume": "Third pillar: **engagement**. The key word: **perceptible**. You can love a lot and make it invisible. Engagement is **love made observable**, and its currency isn't time or gifts: **it's attention**. Hence today's shift: **10 minutes of full presence are worth more than 2 hours of partial presence**. Keeping your own territories isn't a flaw: «p»'s question isn't whether you're always there, but whether you matter.",
+        "contenu": "Third pillar: **engagement**. Do I matter, am I a priority I can actually perceive? The decisive word is **perceptible**: you can love a lot and make it invisible. Engagement is **love made observable**, and its currency is neither time nor gifts: **it's attention**.\n\nHence today's slightly surprising shift: **10 minutes of full presence build more security than 2 hours of partial presence**. «p»'s alarm system clearly tells the difference between a body that's present and attention that's present: the phone placed face down on the table, the gaze that stays, the question that keeps things going. By contrast, partial presence (the screen \"uh-huh,\" half an ear) sends a harsh message: you come after what I'm looking at. Many couples think they lack time; they lack **complete minutes**, and that's good news, because anyone can find complete minutes.\n\nThe second face of engagement, often forgotten: **it also shows from a distance**. The message that proves you thought about «p»'s presentation, the promised call that arrives on time, the detail remembered from a conversation 10 days ago. Engagement at a distance says: **you exist in my mind even when you're not in the room**.\n\nOne last important point: **engagement doesn't mean fusion**. Keeping your own territories (your sport, your friends, your morning silence) isn't a failure of engagement, it's even what makes your presence chosen rather than endured. «p»'s question isn't \"are you there all the time?\", it's \"do I matter?\". **You can answer yes while out for a run.**",
+        "source": "Source : Sue Johnson (Serre-moi fort, l'engagement)."
+      },
+      "exercices": [
+        {
+          "id": "ATT.5.S4.E1",
+          "type": "qcm",
+          "question": "Engagement, in the sense of this level, means:",
+          "options": [
+            "Spending as many hours together as possible, no matter what",
+            "A perceptible priority: full attention, and proof that you exist in the other's mind even from a distance",
+            "Giving up your personal activities",
+            "Regular big declarations"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the key word is perceptible. Invisible love feeds no alarm: this level doesn't ask you to love more, it asks you to make what already exists observable."
+        },
+        {
+          "id": "ATT.5.S4.E2",
+          "type": "association",
+          "consigne": "Match each move with what it tells «p»'s system.",
+          "gauche": [
+            "The phone turned face down on the table when the conversation begins",
+            "\"I thought about your presentation this morning, you're going to nail it,\" sent from the office",
+            "The \"uh-huh\" while your eyes stay on the screen",
+            "Remembering the name of the coworker «p» mentioned 10 days ago"
+          ],
+          "droite": [
+            "\"You exist in my mind even when you're not here\"",
+            "\"You come after what I'm looking at\"",
+            "\"What you're telling me deserves all the space\"",
+            "\"What you confide in me stays with me\""
+          ],
+          "paires": [[0, 2], [1, 0], [2, 1], [3, 3]],
+          "feedback": "notice how much number 3 hurts, without anyone really deciding it: everyone does it, and the alarm on the other side records it every time. The good news: its antidote (number 1) costs exactly one move."
+        },
+        {
+          "id": "ATT.5.S4.E3",
+          "type": "qcm",
+          "contexte": "An evening for two planned since Tuesday. A hot project is dragging at work, and you keep your phone within reach \"just in case,\" with one eye on it every 10 minutes.",
+          "question": "In the sense of this session, what is this evening worth, and what would the engagement version be?",
+          "options": [
+            "It's worth 2 hours as a couple: time spent is what counts, period",
+            "It's worth less than 30 complete minutes: partial presence says \"you come after,\" and the engagement version takes one sentence at 8 (\"I'm off until 10, if the office is on fire they'll call\") plus a phone out of sight",
+            "You should have canceled the evening",
+            "«p» just has to understand, it's work"
+          ],
+          "bonneReponse": 1,
+          "feedback": "notice that the engagement version takes reality into account (the project exists, the limit is set at 10): it isn't heroism, it's clarity, exactly like the doorbell in session 2. Engagement doesn't require pretending the world doesn't exist: it requires that, during the window you've chosen, «p» comes first."
+        },
+        {
+          "id": "ATT.5.S4.E4",
+          "type": "vrai_faux",
+          "affirmation": "Going for a run 3 times a week while «p» stays in the living room is a sign of insufficient engagement.",
+          "bonneReponse": false,
+          "feedback": "engagement isn't fusion. Your territories make your presence chosen, and «p»'s question was never \"are you there all the time?\" but \"do I matter?\". A \"I'm thinking of you while I run, save me a spot on the couch\" answers it even in running shoes."
+        },
+        {
+          "id": "ATT.5.S4.E5",
+          "type": "qcm_multi",
+          "question": "What really feeds the engagement pillar (2 answers)?",
+          "options": [
+            "Windows of full attention, even short ones, where «p» clearly comes before everything else",
+            "As many hours as possible side by side, screens included",
+            "Proof of existence from a distance: the remembered detail, the message that lands at the right time, the promised call kept",
+            "Giving up every personal activity"
+          ],
+          "bonnesReponses": [0, 2],
+          "feedback": "b confuses volume with value (the alarm doesn't count hours, it weighs attention), and d breeds resentment, not security. The formula for the pillar fits in few words: complete minutes, and a place in your mind that shows."
+        }
+      ],
+      "memo": {
+        "id": "ATT.5.F4",
+        "texte": "Engagement is a perceptible priority, and its currency is attention: 10 complete minutes are worth more than 2 partial hours. It also shows from a distance, and keeping your territories isn't a flaw: you can answer \"you matter\" while out for a run."
+      },
+      "action": {
+        "declencheur": "tonight, at the first moment you share with «p» (a meal, the couch, a ride).",
+        "action": "offer a complete window, even just 10 minutes: phone out of sight, and a real question to open it. If a project or a constraint exists, state the limit out loud (\"I'm all yours until 9:30\"): clarity is part of the gift.",
+        "variante": "if the evening doesn't lend itself to it, place a move of engagement from a distance tomorrow: the remembered detail, the message at the right time. A place in your mind that shows is already the pillar at work.",
+        "varianteLabel": "Solo variation"
+      },
+      "aDemain": "Tomorrow, everything gets woven together: the 3 pillars in one single movement, your cycle map gaining its row of antidotes, and a discovery about what your alarm has always missed."
+    },
+    {
+      "numero": 5,
+      "titre": "the everyday fabric",
+      "rappels": [
+        {
+          "id": "ATT.5.S5.R1",
+          "type": "qcm",
+          "question": "The currency of engagement is:",
+          "options": [
+            "Time spent side by side, whatever you're doing",
+            "Attention: complete windows, and a place in your mind that shows",
+            "Gifts",
+            "Vacation plans"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.5.S5.R2",
+          "type": "vrai_faux",
+          "affirmation": "Setting a clear limit ('I'm all yours until 9:30') weakens the move of engagement.",
+          "bonneReponse": false,
+          "feedback": "clarity is part of the gift. A bounded, complete window beats a whole evening only half there."
+        }
+      ],
+      "fiche": {
+        "titre": "the fabric, and what your alarm has always missed",
+        "resume": "The 3 pillars aren't 3 separate skills: they're **one single movement**. **Reachable, touched, present.** Your cycle map gets its antidote for every match. Your alarm, wired for what's missing, remembers **the negative more easily than the positive**, and can stay starving in the middle of a feast. Hence the practice that opens today: **noticing the responses you receive counts as much as giving them**.",
+        "contenu": "Now we put it all together. The 3 pillars aren't 3 separate skills: they're **one single movement**, the complete answer to the one question. **Reachable (the doorbell), touched (the proof of impact), present (the attention).** Some days, you'll give all 3 in 30 seconds, and that's exactly how the fabric gets made: stitch by stitch, day after day. Your cycle map deserves an update, by the way: for every match on row 3, there's now **an A.R.E. antidote**, the response that defuses it before the spark. That will be row 6, and today's action is waiting for you there.\n\nBut here's the discovery that closes the level, and it's a bit unsettling. Your alarm, as you've known since level 2, is wired to spot what's missing: it prefers 100 false alarms to one missed threat. Research has shown the flip side of that wiring: **the negative weighs more than the positive in what we remember**. The direct consequence: your system records every missed response and **misses a good share of the responses received**. It can stay starving in the middle of a feast.\n\nHence the practice that opens the longest project in this dimension: **noticing the responses you receive counts as much as giving them**. Every A.R.E. response you consciously notice is **a brick of security earned**, in the exact sense of level 1: an experience where the bond responded, recorded instead of lost. The notebook of responses received, started tonight, will be your quiet project for the coming weeks: **level 8 will need it**, and you'll understand then why it was worth every line.\n\nThe road ahead: there will still be stormy days, the ones where the alarm rings too loudly for ordinary moves. In level 6, you learn to come back to calm, alone and together, and you'll discover what science has measured about the power of a held hand.",
+        "source": "Sources : Sue Johnson (Serre-moi fort), Baumeister et al. (le poids du négatif sur le positif)."
+      },
+      "exercices": [
+        {
+          "id": "ATT.5.S5.E1",
+          "type": "qcm",
+          "question": "The 3 pillars actually form:",
+          "options": [
+            "3 independent skills to work on separately for life",
+            "One single movement: the complete answer to the one question (reachable, touched, present)",
+            "A checklist to recite to «p»",
+            "A contract to have signed"
+          ],
+          "bonneReponse": 1,
+          "feedback": "and that's what makes them practical: you don't have 3 projects, you have one response reflex to install. The 3 pillars are its 3 faces, and your working pillar (session 1) is simply the one that takes the most practice for you."
+        },
+        {
+          "id": "ATT.5.S5.E2",
+          "type": "association",
+          "consigne": "Match each classic cycle match with its A.R.E. antidote.",
+          "gauche": [
+            "The message left unanswered all day",
+            "The vague \"we'll see\" that postpones with no date",
+            "The evening story received with half an ear, eyes on the screen",
+            "The feeling of coming after everything else for weeks"
+          ],
+          "droite": [
+            "A window of full attention, phone out of sight",
+            "A 10-second acknowledgment, even in the middle of the day",
+            "Proof of existence from a distance and a priority made perceptible",
+            "A clear appointment: \"not now, but at such and such a time, promise\""
+          ],
+          "paires": [[0, 1], [1, 3], [2, 0], [3, 2]],
+          "feedback": "you just wrote the draft of your row 6. Every match on your map has its antidote, and knowing it in advance changes everything: you don't improvise a security move in the middle of a spark, you prepare it in peacetime."
+        },
+        {
+          "id": "ATT.5.S5.E3",
+          "type": "qcm",
+          "contexte": "Inventory exercise: think back over yesterday, an ordinary day. Looking closely: a coffee made without being asked, a \"you're home?\" late in the afternoon, a spot saved on the couch.",
+          "question": "In the sense of this session, what does this inventory reveal?",
+          "options": [
+            "Nothing: those moves are too small to count",
+            "That A.R.E. responses probably moved through your day without being recorded: your alarm, wired for what's missing, let them pass, and noticing them afterward puts them back on the bond's credit side",
+            "That «p» should be doing more",
+            "That everything is perfectly fine, always"
+          ],
+          "bonneReponse": 1,
+          "feedback": "it's the quietest and most powerful exercise in the level: nothing changed in yesterday, and yet your system just recorded 3 responses it had missed. Earned security gets built exactly there: in what's noticed, not only in what's given."
+        },
+        {
+          "id": "ATT.5.S5.E4",
+          "type": "vrai_faux",
+          "affirmation": "If I don't feel more secure even though «p» is making moves, it must mean the moves are insufficient.",
+          "bonneReponse": false,
+          "feedback": "that's sometimes true, but there's another explanation, well documented: the negative weighs more than the positive in our perceptions, and a starving system can miss the feast. Before concluding something is lacking, do the inventory: the notebook of responses received is precisely the tool for this sorting."
+        },
+        {
+          "id": "ATT.5.S5.E5",
+          "type": "qcm_multi",
+          "question": "Why is noticing the responses you receive real work, and not just positive thinking (2 answers)?",
+          "options": [
+            "Because the alarm is wired for what's missing: without conscious effort, responses slip under the radar",
+            "Because you have to pretend everything is fine",
+            "Because every response noticed is a recorded experience of security, the exact brick that earned security has been made of since level 1",
+            "Because it avoids having difficult conversations"
+          ],
+          "bonnesReponses": [0, 2],
+          "feedback": "the difference from positive thinking comes down to one word: you invent nothing, you record what really happened. Real gaps keep the right to be named (simple signal, you know how): the notebook replaces no conversation, it repairs a rigged scale."
+        }
+      ],
+      "memo": {
+        "id": "ATT.5.F5",
+        "texte": "The 3 pillars are one single movement: reachable, touched, present. And your alarm, wired for what's missing, misses responses received: noticing them is work, and every response noticed is a brick of security earned."
+      },
+      "action": {
+        "declencheur": "tonight, when you close the app.",
+        "action": "in 3 short steps: add row 6 to your cycle map (\"our main antidote: [the A.R.E. antidote for your most frequent match]\", or note it on its own if the map is still waiting). Then open your notebook of responses received: write the first entry, an A.R.E. response received today or yesterday, even a tiny one (\"1 line, dated\"). Goal: 3 lines a week, no more, until further notice: level 8 will come looking for them. Finally, your prediction for level 6: \"at my next real inner storm, I predict that what will help me most will be [regulating on my own / «p»'s presence / both / I have no idea]\".",
+        "variante": "start the notebook together, each with your own, with one golden rule: you only write what you received, never what you gave. Comparing them is forbidden, sharing them one evening a month is a gift.",
+        "rappelStockage": {
+          "exerciceId": "ATT.5.S1.E5",
+          "etiquette": "Your working pillar (session 1)"
+        },
+        "saisie": {
+          "id": "ATT.5.S5.PRED",
+          "etiquette": "Your prediction",
+          "placeholder": "At my next real inner storm, I predict that what will help me most will be..."
+        }
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "ATT.5.Q1",
+        "type": "qcm",
+        "question": "The 3 A.R.E. pillars of attachment security:",
+        "options": [
+          "Love, respect, listening",
+          "Accessibility, responsiveness, engagement",
+          "Attention, restraint, effort",
+          "Action, reflection, emotion"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.5.Q2",
+        "type": "qcm",
+        "question": "A couple's security is built mainly:",
+        "options": [
+          "In big, deep conversations",
+          "In answers that last a few seconds, woven into everyday life",
+          "During crises only",
+          "At the very start of the relationship"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.5.Q3",
+        "type": "qcm",
+        "question": "\"I can't right now, but at 8 I'm all yours\" is:",
+        "options": [
+          "A polite rejection",
+          "A complete security move: the doorbell works and the time is given",
+          "An empty promise",
+          "A sign of disengagement"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.5.Q4",
+        "type": "qcm",
+        "question": "What «p»'s alarm wants first from a response:",
+        "options": [
+          "A solution to the problem",
+          "Proof of impact: seeing that what «p» is going through matters to you",
+          "A neutral analysis",
+          "Expert advice"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.5.Q5",
+        "type": "vrai_faux",
+        "affirmation": "An imperfect but present response is better than a perfect but absent one.",
+        "bonneReponse": true
+      },
+      {
+        "id": "ATT.5.Q6",
+        "type": "qcm",
+        "question": "The currency of engagement:",
+        "options": [
+          "Time, in volume",
+          "Attention: complete windows and a perceptible place in your mind",
+          "Money",
+          "Concessions"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.5.Q7",
+        "type": "qcm",
+        "question": "Keeping your own territories (sport, friends, morning silence):",
+        "options": [
+          "Is a failure of engagement",
+          "Isn't one: «p»'s question is \"do I matter?\", not \"are you there all the time?\"",
+          "Has to be negotiated every time",
+          "Proves an avoidant attachment"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.5.Q8",
+        "type": "qcm",
+        "question": "The notebook of responses received is for:",
+        "options": [
+          "Counting points for future arguments",
+          "Compensating for a real wiring: the alarm spots what's missing and misses responses, and every response noticed becomes a brick of security earned",
+          "Pretending everything is fine",
+          "Replacing difficult conversations"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.5.Q9",
+        "type": "qcm",
+        "question": "A doubt about the relationship that shows up right after a moment of great intimacy and dissolves 2 days later is probably:",
+        "options": [
+          "A deep doubt to deal with urgently",
+          "An extinguisher: the calendar (after getting closer, dissolved by distance) is the detector",
+          "Proof of incompatibility",
+          "Without any cause"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.5.Q10",
+        "type": "qcm",
+        "question": "Attachment security is:",
+        "options": [
+          "Not needing the other person",
+          "The confidence that a need can be shown and will get a response",
+          "A badge earned once and for all",
+          "Never feeling an alarm again"
+        ],
+        "bonneReponse": 1
+      }
+    ],
+    "messageValidation": "Level 5 passed: you now know how to give the 3 answers every alarm is waiting for, and how to notice the ones you receive. Your fabric is underway, your map has its antidotes, your notebook is open. In level 6, a promise: there will still be stormy days, the ones where the alarm rings too loudly for ordinary moves, and you'll learn to come back to calm, alone and together, and discover what science has measured about the power of a held hand. Your prediction is waiting for you there.",
+    "messageEchec": "Not yet, and nothing to worry about: this level weaves 3 threads at once, and weaving gets picked up stitch by stitch. Your 5 memo lesson cards hold the 3 pillars and their traps. Reread them calmly, then try again whenever you like: the questions will be waiting for you in a different order."
+  },
+  "special": null
+}

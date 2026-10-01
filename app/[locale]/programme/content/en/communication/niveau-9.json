@@ -1,0 +1,713 @@
+{
+  "id": "COM.9",
+  "dimension": "communication",
+  "niveau": 9,
+  "titre": "communicating under tension",
+  "phase": "co-creer",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "the disagreements that never get solved",
+      "rappels": [
+        {
+          "id": "COM.9.S1.R1",
+          "type": "qcm",
+          "question": "The double reading is:",
+          "options": [
+            "Rereading your messages before sending them",
+            "Hearing the content and the message underneath (the music plus the need), as a hypothesis to check",
+            "Interpreting every sentence from «p»",
+            "Reading between the lines of contracts"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.9.S1.R2",
+          "type": "qcm",
+          "question": "According to research, anger is most often:",
+          "options": [
+            "The deepest emotion",
+            "A secondary emotion: the bodyguard of a more tender one",
+            "A personality trait",
+            "A conscious decision"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.9.S1.R3",
+          "type": "qcm",
+          "question": "The moment when meta-communication does not work:",
+          "options": [
+            "In the morning",
+            "In the middle of flooding: the level 6 kit comes first",
+            "During meals",
+            "On the weekend"
+          ],
+          "bonneReponse": 1
+        }
+      ],
+      "fiche": {
+        "titre": "69%, the number that sets you free",
+        "resume": "Promise kept: **69% of couple conflicts are perpetual**. They don't come from a misunderstanding but from **lasting differences in personality and needs**. With someone else, you'd have different unsolvable disagreements, not fewer. What separates happy couples from unhappy ones is **how they talk about them**, not how many unsolvable topics they have. On those topics, **winning never meant concluding**.",
+        "contenu": "Promise kept: here's the study. Following couples over many years, researchers found that **69% of couple conflicts are perpetual**. They don't come from a misunderstanding to clear up, but from **lasting differences in personality and needs**: your relationship to order, time, solitude, money, family, set against theirs.\n\nThe consequence is surprising at first, then freeing: **choosing a partner means choosing a particular set of unsolvable disagreements**. With someone else, you wouldn't have fewer perpetual disagreements. You'd have different ones.\n\nSo the difference between happy and unhappy couples is not the number of unsolvable topics. It's **how they talk about them**. Solid couples **dialogue** with their perpetual problems: the topic comes back, they recognize it, and they talk about it with a slightly amused tenderness, like an old roommate whose quirks they know by heart. Couples in distress **get stuck**: every time the topic returns, the trench gets a little deeper.\n\nThis level teaches you the art of conversation in a sensitive zone: **dialoguing with the unsolvable without losing the bond**. And it starts by redefining victory: on these topics, **winning never meant concluding**.",
+        "source": "Source : Gottman (Les couples heureux ont leurs secrets, l'étude des problèmes perpétuels)."
+      },
+      "exercices": [
+        {
+          "id": "COM.9.S1.E1",
+          "type": "qcm",
+          "question": "According to research, the share of couple conflicts that are perpetual (unsolvable by nature):",
+          "options": ["About 10%", "About 30%", "69%", "100%"],
+          "bonneReponse": 2,
+          "feedback": "more than two thirds. That number changes everything: if most disagreements are unsolvable for everyone, then having unsolvable disagreements says nothing about the health of your couple. What says a lot is how you talk about them."
+        },
+        {
+          "id": "COM.9.S1.E2",
+          "type": "vrai_faux",
+          "affirmation": "A healthy couple ends up solving all their big disagreements.",
+          "bonneReponse": false,
+          "feedback": "it's the myth that creates the most needless despair. Choosing a partner means choosing a set of perpetual disagreements: with someone else, you'd have different ones, not fewer. Happy couples don't solve them, they dialogue with them."
+        },
+        {
+          "id": "COM.9.S1.E3",
+          "type": "tri",
+          "consigne": "Sort each topic: solvable problem or likely perpetual.",
+          "categories": ["solvable", "likely perpetual"],
+          "items": [
+            { "texte": "Who calls the plumber this week", "categorie": 0 },
+            {
+              "texte": "Your need to go out versus «p»'s need to stay in and cocoon",
+              "categorie": 1
+            },
+            { "texte": "Where to eat on Saturday", "categorie": 0 },
+            { "texte": "Spender versus saver", "categorie": 1 },
+            { "texte": "What time dinner is tonight", "categorie": 0 },
+            { "texte": "Your tolerance for mess versus theirs", "categorie": 1 }
+          ],
+          "feedback": "the test comes down to one question: is this a decision to make, or a difference between two people? Decisions get settled. Differences get talked through, sometimes for life, and that's perfectly fine."
+        },
+        {
+          "id": "COM.9.S1.E4",
+          "type": "qcm",
+          "contexte": "Saturday night, the fortieth edition of the big classic: you want to go out, «p» wants to cocoon.",
+          "question": "The expert reading:",
+          "options": [
+            "Tonight, we settle this once and for all",
+            "Recognize a perpetual problem: nothing to solve tonight, a difference to handle with tenderness (you negotiate this Saturday, smiling about the classic)",
+            "Give in without a word and add to the stockpile",
+            "Take it as proof that you're not meant for each other"
+          ],
+          "bonneReponse": 1,
+          "feedback": "\"once and for all\" is the favorite phrase of getting stuck: it promises an ending that doesn't exist and turns the evening into a courtroom. And the last option confuses difference with incompatibility: if differences doomed couples, with 69% of conflicts being perpetual, there would be no couples left at all."
+        },
+        {
+          "id": "COM.9.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Your big classic, the number one perpetual disagreement in your couple:",
+          "options": [
+            "Order and mess",
+            "Going out and staying in (social rhythm)",
+            "Spending and saving",
+            "Family time (how often, how much room each family gets)"
+          ],
+          "feedbacksParOption": [
+            "the classic of classics, present in a huge share of couples. Keep it in mind: it runs through the whole level, and session 5 gives it an important appointment.",
+            "a perpetual of temperament, with no right or wrong on either side. Write it down: it stays with you all week, until session 5.",
+            "behind money, there are almost always values and a history. Hold on to it: session 5 will teach you how to ask what it stands for.",
+            "a perpetual that touches loyalty and roots, so it's sensitive and perfectly normal. Keep it: see you in session 5."
+          ],
+          "autre": {
+            "label": "Another topic, or several tied",
+            "feedback": "the big classics don't all fit in four boxes: yours counts just as much. Pick the one that comes back most often and keep it in mind: it runs through the whole level, and session 5 gives it an important appointment."
+          },
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "COM.9.F1",
+        "texte": "69% of couple conflicts are perpetual: choosing a partner means choosing your unsolvable disagreements. You don't solve them, you learn to dialogue with them. On these topics, winning never meant concluding."
+      },
+      "action": {
+        "declencheur": "tonight, 3 quiet minutes, something to write with.",
+        "action": "write your big classic in one sentence, then its approximate birthday: how long has this topic existed between you? Realizing that it's months or years old, and that your couple is still here, already changes its status: it's not a bomb, it's a roommate.",
+        "variante": "compare your big classics and how old they are, and raise a glass to the oldest. A disagreement you can date together is already a disagreement you look at side by side."
+      }
+    },
+    {
+      "numero": 2,
+      "titre": "getting out of gridlock",
+      "rappels": [
+        {
+          "id": "COM.9.S2.R1",
+          "type": "qcm",
+          "question": "According to research, perpetual conflicts make up:",
+          "options": [
+            "A minority of a couple's conflicts",
+            "69% of conflicts, and they come from lasting differences, not misunderstandings",
+            "A sign of a couple in danger",
+            "A problem only for new couples"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.9.S2.R2",
+          "type": "vrai_faux",
+          "affirmation": "With another partner, I wouldn't have perpetual disagreements.",
+          "bonneReponse": false,
+          "feedback": "you'd have different ones. The set of disagreements changes with the person, but their presence doesn't."
+        }
+      ],
+      "fiche": {
+        "titre": "stop trying to convince, the first step that brings you closer",
+        "resume": "**Gridlock** is when a perpetual problem freezes: no movement at all, humor gone, everyone feels rejected. The fuel, counterintuitively: **persuasion**. As long as each of you tries to convince the other, every conversation becomes a courtroom. The first step: **stop arguing** and ask yourself \"what haven't I understood yet?\" Safeguard: **understanding is not giving in**.",
+        "contenu": "We call it **gridlock** when a perpetual problem freezes. The signs: conversations don't move an inch, positions harden with every round, humor has left the topic, each of you feels rejected, and you start talking about the disagreement as a flaw in the other person. A personal sign that never lies: **your level 8 code phrase comes out in bursts** on exactly these topics.\n\nAnd here is the fuel of gridlock, perfectly counterintuitive: **persuasion**. As long as each of you tries to convince the other, every conversation is one more courtroom, and losing the trial is on nobody's agenda, not yours and not «p»'s. **The best argument in the world only digs deeper.**\n\nSo the first step out of gridlock isn't a stronger argument. It's **to stop arguing**. Replace \"how do I get them to change their mind\" with **\"what haven't I understood yet?\"** One whole conversation whose only goal is to understand why this matters to «p», using your level 2 loop and your level 8 decoder, with no pleading afterward.\n\nA key safeguard, and you've known it for a long time: **understanding is not giving in, validating is not agreeing**. You can understand 100% and still disagree 100%. That's exactly where dialogue becomes possible again.",
+        "source": "Source : Gottman (l'enlisement)."
+      },
+      "exercices": [
+        {
+          "id": "COM.9.S2.E1",
+          "type": "qcm",
+          "question": "The signs of gridlock on a perpetual topic:",
+          "options": [
+            "You talk about it with humor and the topic moves forward gently",
+            "Zero movement, more and more extreme positions, humor gone, each person feels rejected",
+            "You avoid the topic every other week",
+            "You only talk about it at the weekly check-in"
+          ],
+          "bonneReponse": 1,
+          "feedback": "a perpetual problem in dialogue and a gridlocked one are about the same topic: what tells them apart is the temperature around it. You can recognize gridlock by the fact that the disagreement has become a trial of the other person's character."
+        },
+        {
+          "id": "COM.9.S2.E2",
+          "type": "qcm",
+          "question": "The main fuel of gridlock:",
+          "options": [
+            "Lack of time",
+            "Persuasion: as long as each of you tries to convince the other, every conversation is one more courtroom",
+            "An age difference",
+            "A lack of arguments"
+          ],
+          "bonneReponse": 1,
+          "feedback": "it's the counterintuitive idea of this level: the problem isn't that your arguments are bad, it's that there are arguments at all. On a perpetual problem, persuasion digs, understanding opens."
+        },
+        {
+          "id": "COM.9.S2.E3",
+          "type": "vrai_faux",
+          "affirmation": "Really trying to understand «p»'s position means starting to give in.",
+          "bonneReponse": false,
+          "feedback": "understanding and giving in are two independent moves, just like validating and agreeing in level 2. You can understand 100% and still disagree 100%: that combination is what unblocks things, because it takes away every reason for «p» to put on armor."
+        },
+        {
+          "id": "COM.9.S2.E4",
+          "type": "qcm",
+          "contexte": "«p» holds on to their solo Thursday evening. It pinches you every time, and your last conversation about it ended in dueling closing arguments.",
+          "question": "Tonight, the approach for getting out of gridlock:",
+          "options": [
+            "A new, better-structured argument, in 5 points",
+            "One whole conversation with a single goal: understanding. \"What does this evening give you that nothing else gives you?\" Loop, decoder, zero pleading tonight.",
+            "Cancel your own outings to restore the balance",
+            "Say nothing and sulk every Thursday"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the second option isn't a surrender, it's a first: the first conversation on this topic where «p» won't need armor, so the first where you'll hear something other than defense. Your point of view will get its turn, and it will be listened to better than it ever has. The first option restarts the trial with a better lawyer: same verdict."
+        },
+        {
+          "id": "COM.9.S2.E5",
+          "type": "association",
+          "consigne": "Translate each persuasion line into a question of understanding.",
+          "gauche": [
+            "\"You're exaggerating, one evening a week is a lot.\"",
+            "\"All couples spend their Thursdays together.\"",
+            "\"If you loved me, you'd want to be with me.\"",
+            "\"Okay, one last try to convince you.\""
+          ],
+          "droite": [
+            "\"What does that time give you, exactly?\"",
+            "\"What's the story behind that need, for you?\"",
+            "\"And how do you feel about our evenings together?\"",
+            "\"What haven't I understood yet?\""
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "same topic, different fuel. And look closely at the third persuasion line: \"if you loved me\" is the mind-reading myth from level 1, back in the costume of gentle blackmail. It hasn't aged a day, and it still doesn't work."
+        }
+      ],
+      "memo": {
+        "id": "COM.9.F2",
+        "texte": "Gridlock feeds on persuasion. First step to get closer: stop convincing, look for why it matters. Understanding 100% and disagreeing 100% is allowed, and that's what unblocks things."
+      },
+      "action": {
+        "declencheur": "the next time your big classic comes up, or any sensitive topic, today or this week.",
+        "action": "replace one single persuasion line with one single question of understanding (\"what matters most to you in this?\"), then listen to the answer with the loop, without pleading afterward. Just one. Notice what it does to the temperature.",
+        "variante": "offer each other the full exchange: 10 minutes where each of you, in turn, only works on understanding the other's position. Zero pleading, zero negotiating that evening. The negotiation will come another time, and it will be ten times easier."
+      }
+    },
+    {
+      "numero": 3,
+      "titre": "the sensitive conversation in three stages",
+      "rappels": [
+        {
+          "id": "COM.9.S3.R1",
+          "type": "qcm",
+          "question": "The fuel of gridlock:",
+          "options": ["Silence", "Persuasion", "Humor", "Pauses"],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.9.S3.R2",
+          "type": "vrai_faux",
+          "affirmation": "Fully understanding «p»'s position means you have to give in at least a little.",
+          "bonneReponse": false,
+          "feedback": "understanding and giving in are independent. That split is exactly what lets «p» lower their armor."
+        }
+      ],
+      "fiche": {
+        "titre": "before, during, after",
+        "resume": "A sensitive conversation plays out in three stages. **Before**: a single topic, a prepared first sentence. **During**: soft startup, I-message, need validated with no \"but\". **After**: **\"are we closer or further apart than before?\"** On a perpetual topic, **a successful conversation concludes nothing**, it leaves more understanding, not a victory.",
+        "contenu": "A conversation in a sensitive zone is won in three stages, and the third is the one everyone forgets.\n\n**Before**: the moment (your level 5 rules: no ambush, appointment requested), the intention announced, a single topic, and **your first sentence written down**. The level 6 kit within reach: code word, default time to come back. Preparing isn't dramatizing: it's giving the topic the conditions it deserves.\n\n**During**: soft startup, I-message, and your decoder on duty: behind «p»'s position, look for the need, and **validate it with no \"but\"**. And watch your own mouth: these are the topics where your code phrase loves to come out.\n\n**After**: two debrief questions, right away or the next day. **\"Are we closer or further apart than before this conversation?\"** and **\"what did I understand that I didn't understand before?\"**\n\nBecause here is the expert redefinition of victory: on a perpetual topic, **a successful conversation concludes nothing**. It ends with **more understanding than before, and a bond intact**. That's all, and it's huge. The conclusion may come in ten conversations, or maybe never: both are honorable outcomes. Aiming for a conclusion in one evening is calling the courtroom to order. And if it goes off the rails anyway: pause, return, pause again if needed. **The protocol doesn't take a vacation in the red zone, quite the opposite.**",
+        "source": "Source : Gottman, synthèse des niveaux 5, 6 et 8."
+      },
+      "exercices": [
+        {
+          "id": "COM.9.S3.E1",
+          "type": "qcm",
+          "question": "The three stages of a sensitive conversation:",
+          "options": [
+            "The attack, the defense, the counterattack",
+            "Before (moment, intention, one topic, first sentence, kit within reach), during (soft, I, decoder, validation), after (the debrief in two questions)",
+            "Morning, noon, evening",
+            "The opening, the debate, the verdict"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the after is the stage everyone skips, and it's the one that turns a conversation into progress: without a debrief, even a good conversation evaporates."
+        },
+        {
+          "id": "COM.9.S3.E2",
+          "type": "qcm",
+          "question": "On a perpetual topic, a successful conversation:",
+          "options": [
+            "Ends with a final decision",
+            "Ends with more understanding than before and a bond intact, conclusion or not",
+            "Ends with mutual apologies",
+            "Lasts at least an hour"
+          ],
+          "bonneReponse": 1,
+          "feedback": "it's the redefinition that changes everything, including your relationship to this program: on the unsolvable, the tool doesn't \"fix\" the topic, it protects the bond while you talk about it. Perpetual topics move forward in layers, never in verdicts."
+        },
+        {
+          "id": "COM.9.S3.E3",
+          "type": "qcm",
+          "contexte": "You want to open the sensitive topic of savings: you're not putting anything aside and it worries you, while for «p», enjoying the present is vital.",
+          "question": "The best preparation:",
+          "options": [
+            "Catch them the moment the bank statement arrives, evidence in hand",
+            "Appointment requested, intention announced (\"not a trial, a worry I want to share\"), a first sentence written down, the kit within reach",
+            "A table of numbers sent by email, at least it's factual",
+            "Wait for «p»'s next purchase to have a fresh example"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the first and last options are ambushes with exhibits: a courtroom guaranteed from the first second. The third hands the music over to a spreadsheet, and a spreadsheet has no music at all, which is the worst music of all. Money is rarely a topic about numbers: it's a topic about values, and values get talked about at an appointment."
+        },
+        {
+          "id": "COM.9.S3.E4",
+          "type": "qcm_multi",
+          "contexte": "In the middle of the savings conversation, «p» tenses up: \"Anyway, to you I'm irresponsible, is that it?\"",
+          "question": "Two valid answers are hiding in the list. Which ones?",
+          "options": [
+            "\"I understand that my way of bringing it up could have sounded like that. That's not what I think: I'm worried for us, not against you.\"",
+            "\"I get the feeling you're hearing a trial. What I'd like you to hear is my worry. Can we try again?\"",
+            "\"If that's how you take it, we're done here.\"",
+            "Pulling out the statements to prove your position is serious"
+          ],
+          "bonnesReponses": [0, 1],
+          "feedback": "two doors, one key: the bond first, the file after. The first option validates and restates whose side you're on (\"for us, not against you\"), the second decodes out loud and offers a fresh start. The third is a punitive escape, and the last answers the content when the question was about music: level 1 says hello."
+        },
+        {
+          "id": "COM.9.S3.E5",
+          "type": "vrai_faux",
+          "affirmation": "If the sensitive conversation ends without a decision, it failed.",
+          "bonneReponse": false,
+          "feedback": "answer the two debrief questions instead: closer or further apart? Did we understand something new? Two yeses, and this conversation is a complete success, decision or not. The unsolvable moves forward in layers."
+        }
+      ],
+      "memo": {
+        "id": "COM.9.F3",
+        "texte": "Before: moment, intention, one topic, first sentence, kit within reach. During: soft, I, decoder, validation. After: \"closer or further apart?\" and \"what did I understand?\" Success means understanding more and keeping the bond, not concluding."
+      },
+      "action": {
+        "declencheur": "the sensitive conversation of your week, the one you keep putting off or the one that's pressing.",
+        "action": "run it in three stages. Before: appointment, intention, first sentence written down, kit within reach. During: one topic only. After: the two debrief questions, right away or the next day. If the right vehicle is your weekly check-in, make it the only item on Sunday's agenda: that's exactly what it's for.",
+        "variante": "any week when a sensitive topic is open, bring back the evening anti-stress debrief (level 7). It's the airlock that keeps the topic from colonizing the whole relationship: it keeps you allies on everything else while the file takes its course.",
+        "varianteLabel": "Variation for two (reactivation)"
+      }
+    },
+    {
+      "numero": 4,
+      "titre": "tenderness in the red zone",
+      "rappels": [
+        {
+          "id": "COM.9.S4.R1",
+          "type": "qcm",
+          "question": "On a perpetual topic, a successful conversation is recognized by:",
+          "options": [
+            "The final decision reached",
+            "More understanding than before and a bond intact",
+            "The total absence of tension",
+            "Its brevity"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.9.S4.R2",
+          "type": "qcm",
+          "question": "The stage of the sensitive conversation that everyone forgets:",
+          "options": [
+            "The before",
+            "The during",
+            "The after: the two debrief questions",
+            "None, everyone does all three"
+          ],
+          "bonneReponse": 2
+        }
+      ],
+      "fiche": {
+        "titre": "the smile in the middle of the disagreement",
+        "resume": "What sets dialogue apart from gridlock is **the side moves**: a smile, a hand on a knee, a playful joke. **Laughing together about your disagreement is a good sign**, laughing at «p» is not. **Externalizing**: give your big classic a name so it's **the two of you against it**. **Naming doesn't minimize**, it just changes its place.",
+        "contenu": "In recordings of couples, what sets dialogue apart from gridlock doesn't show up in the arguments: it shows up in **the side moves**. Solid couples talk about their perpetual problems with touches of humor and affection: a half smile, a hand resting on a knee, the playful joke from level 6, a tender \"we agree that we disagree, as usual.\" **Laughing together about your disagreement isn't avoidance as long as the topic stays open to discussion: it's one of the most reliable signs of a healthy couple.** You've known the line since level 4: laughing with «p» about the topic repairs, laughing at «p» is a horseman.\n\nSecond tool, borrowed from narrative therapy: **externalizing**. Give your big classic a name. \"The city-versus-countryside match.\" \"The Sunday File.\" A named problem becomes **a character outside the couple**: it's no longer you against «p», it's **the two of you facing it**. Listen to the grammar change: \"you're doing it again\" accuses, \"well, here's our big classic again\" brings you together. The topic hasn't moved, but the geometry has.\n\nSafeguard: **naming is not minimizing**. The character is allowed to be serious and grave. **It's its place that changes, not its weight**: it steps out of «p»'s identity and yours, and sits down on the third chair, where you can finally look at it together.",
+        "source": "Sources : Gottman (humour et affection dans le dialogue avec les perpétuels), White (thérapie narrative, l'externalisation)."
+      },
+      "exercices": [
+        {
+          "id": "COM.9.S4.E1",
+          "type": "qcm",
+          "question": "According to research, what sets a perpetual problem in dialogue apart from a gridlocked one:",
+          "options": [
+            "The number of arguments exchanged",
+            "Touches of humor and affection present during the topic",
+            "How long the conversations last",
+            "The volume"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the content of the disagreement is often identical in both couples. It's the weather around it that differs: where affection still circulates, the topic stays a topic. Where it has deserted, the topic becomes a trial."
+        },
+        {
+          "id": "COM.9.S4.E2",
+          "type": "tri",
+          "consigne": "Red zone: sort each move, does it heal or hurt?",
+          "categories": ["heals", "hurts"],
+          "items": [
+            {
+              "texte": "Bringing back your playful joke about \"the big classic\" in the middle of a disagreement",
+              "categorie": 0
+            },
+            { "texte": "Imitating «p»'s voice in the middle of the topic", "categorie": 1 },
+            {
+              "texte": "\"We agree that we disagree, as usual?\" with a smile",
+              "categorie": 0
+            },
+            {
+              "texte": "\"Oh right, sorry, I forgot about your great principles.\"",
+              "categorie": 1
+            },
+            {
+              "texte": "Resting a hand on «p»'s knee in the middle of the disagreement",
+              "categorie": 0
+            },
+            {
+              "texte": "Laughing at the exact moment «p» says this topic really matters",
+              "categorie": 1
+            }
+          ],
+          "feedback": "notice the hand on the knee: affection in the middle of a disagreement isn't a surrender, it's an underlying message: \"I'm fighting the topic, not you.\" And laughing at the wrong moment invalidates, even without meanness: level 2 timing."
+        },
+        {
+          "id": "COM.9.S4.E3",
+          "type": "qcm",
+          "question": "Externalizing (narrative therapy) means:",
+          "options": [
+            "Talking about the problem with outsiders",
+            "Giving the problem a name to make it external to the couple: us-against-it instead of me-against-you",
+            "Writing the problem down and burning the paper",
+            "Pretending the problem doesn't exist"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the geometry changes everything: as long as the problem lives in «p» (\"you're a spender\") or in you (\"you're rigid\"), every conversation attacks someone. On the third chair, it becomes something the two of you can observe."
+        },
+        {
+          "id": "COM.9.S4.E4",
+          "type": "qcm",
+          "contexte": "Your perpetual problem about how often you go to Sunday lunches at «p»'s family comes up at the table, on a Tuesday night.",
+          "question": "The externalized, tender version:",
+          "options": [
+            "\"Your family again, of course.\"",
+            "\"Well, here's the Sunday File again. Hello, File.\" (smile) \"Do we give it 10 minutes now, or summon it to the weekly check-in?\"",
+            "\"Do what you want, like always.\"",
+            "Opening the big debate right away, all the way through the night"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the second option chains three expert moves in two sentences: the named character, tenderness kept, and an appointment offered instead of an improvised trial. The first does the exact opposite of externalizing: it lodges the problem in «p» and their family. The last forgets that a Tuesday night at the table is rarely the level 5 moment."
+        },
+        {
+          "id": "COM.9.S4.E5",
+          "type": "vrai_faux",
+          "affirmation": "Giving a funny nickname to a serious disagreement is minimizing it.",
+          "bonneReponse": false,
+          "feedback": "it's its place that changes, not its weight. The Sunday File can stay a serious and important topic: but once named, it stops being a flaw in «p» or a whim of yours, and becomes an object you look at from the same side of the table."
+        }
+      ],
+      "memo": {
+        "id": "COM.9.F4",
+        "texte": "Dialogue shows in the side moves: humor and affection in the middle of the disagreement. Externalize: give your big classic a name, and me-against-you becomes us-against-it. Naming doesn't minimize: it changes the place, not the weight."
+      },
+      "action": {
+        "declencheur": "today, a light moment with «p», or solo if the moment doesn't come.",
+        "action": "give your big classic from session 1 a name. One that makes you smile, if possible. The next time the topic comes up, welcome it by name out loud: \"well, here's [the name] again.\" Watch the geometry change.",
+        "variante": "write its ID card together in 4 lines, in your phone notes, right next to the level 6 kit: name, age (you dated it in session 1), distinguishing mark, and assigned appointment (the weekly check-in). A disagreement with an ID card never surprises anyone again."
+      }
+    },
+    {
+      "numero": 5,
+      "titre": "the three clarities",
+      "rappels": [
+        {
+          "id": "COM.9.S5.R1",
+          "type": "qcm",
+          "question": "The line for humor in the red zone:",
+          "options": [
+            "It's forbidden on serious topics",
+            "Laughing with «p» about the topic heals, laughing at «p» is a horseman",
+            "Only playful jokes are allowed",
+            "There's no line"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.9.S5.R2",
+          "type": "qcm",
+          "question": "Externalizing means:",
+          "options": [
+            "Avoiding the topic in public",
+            "Giving the problem a name to take it out of each person's identity: us-against-it",
+            "Talking about it with your family",
+            "Writing the problem a letter"
+          ],
+          "bonneReponse": 1
+        }
+      ],
+      "fiche": {
+        "titre": "open it, check it, let it rest",
+        "resume": "Three clarities. One: **active acceptance**, letting a topic that is understood and put away rest isn't avoidance, **it's peace**. Two: on an identity topic, ask **\"what does it stand for to you?\"**, it questions the person, not the file. Three: some disagreements are **questions about life plans**, not about communication.",
+        "contenu": "Three expert clarities to end this level.\n\nOne: **active acceptance**. Some perpetual problems are better respected than discussed. Reopening the topic every week \"until it's resolved\" isn't perseverance: it's **badgering the problem**. Letting a topic rest once it's been opened, understood, and put away by mutual agreement isn't avoidance, **it's peace**. The difference from the level 5 stockpile is clear: the stockpile hid topics that were never opened. Here, the topic has been opened, heard, named, and it keeps **a permanent right to be reopened**.\n\nTwo: when a perpetual problem touches identity (values, family, the dreamed-of life), the expert question is: **\"what does it stand for to you?\"** It doesn't question the file, **it questions the person**, and behind a motionless position there's almost always a story that moves. The full method for exploring this territory, the dream behind the conflict, awaits you in the Conflict management dimension, level 7: here you learn to open the door, there you'll learn to walk in.\n\nThree: **honesty**. Communication doesn't dissolve everything. Wanting children or not, defining fidelity differently, carrying two opposite life plans: some disagreements are **questions about life plans, not about communication**, and facing them head on, sometimes with a professional, is also **an act of love**. And if talking scares you, if you censor yourself out of fear of «p»'s reactions, that's no longer a question of method: it's a signal worth a professional's opinion.",
+        "source": "Sources : Gottman, synthèse du niveau."
+      },
+      "exercices": [
+        {
+          "id": "COM.9.S5.E1",
+          "type": "qcm",
+          "question": "Active acceptance means:",
+          "options": [
+            "Pretending the topic no longer exists",
+            "Letting a topic rest once it's been opened, understood, and put away by mutual agreement, with a permanent right to reopen it",
+            "Accepting everything «p» says",
+            "Banning the topic for good"
+          ],
+          "bonneReponse": 1,
+          "feedback": "three conditions make all the difference from avoidance: the topic was opened, it was understood on both sides, and putting it away is a choice made together. The level 5 stockpile met none of the three."
+        },
+        {
+          "id": "COM.9.S5.E2",
+          "type": "qcm",
+          "contexte": "Since the start of this level, you've been rescheduling \"the savings conversation\" every week to move it forward. By the fourth one, «p» sighs before even sitting down.",
+          "question": "Your expert diagnosis:",
+          "options": [
+            "«p» is running from the topic, you need to push harder",
+            "Over-processing: the topic is open and understood on both sides. Replaying it every week is badgering the problem. You put it away with a right to reopen, and you live.",
+            "You need a mediator right now",
+            "The topic is now taboo"
+          ],
+          "bonneReponse": 1,
+          "feedback": "here's the trap of overdoing this level: the expert knows how to open and how to close. An understood topic that's no longer moving doesn't need a fifth conversation, it needs air. «p»'s sigh wasn't running away: it was a progress report."
+        },
+        {
+          "id": "COM.9.S5.E3",
+          "type": "qcm",
+          "contexte": "The city-or-countryside topic comes back, and you can tell that for «p», it's bigger than an address.",
+          "question": "The expert question:",
+          "options": [
+            "\"Concretely, what's your financing plan?\"",
+            "\"What does the countryside stand for to you? Tell me where it comes from.\"",
+            "\"We'll see in 5 years.\"",
+            "\"Over my dead body.\""
+          ],
+          "bonneReponse": 1,
+          "feedback": "the first option questions the file, the second questions the person, and on an identity topic, the person is the topic. If that door opens wide, you'll know a whole territory lies behind it: the method of the dream behind the conflict awaits you in the Conflict management dimension, level 7. Here, you've just learned to open. There, you'll learn to walk in."
+        },
+        {
+          "id": "COM.9.S5.E4",
+          "type": "qcm",
+          "question": "Some disagreements (having children or not, opposite definitions of fidelity, two incompatible life plans):",
+          "options": [
+            "Always get solved with enough communication",
+            "Are questions about life plans that communication doesn't dissolve: facing them head on, sometimes with help, is also an act of love",
+            "Should be avoided to protect the couple",
+            "Are passing whims"
+          ],
+          "bonneReponse": 1,
+          "feedback": "it's the honesty this program owes you: its tools protect the bond and the clarity, they don't manufacture compatibility on the foundations. A clear-eyed conversation about a real life disagreement beats ten years of fog, and asking for help to have it is a strength."
+        },
+        {
+          "id": "COM.9.S5.E5",
+          "type": "association",
+          "consigne": "Match each session with its reflex question.",
+          "gauche": [
+            "perpetual problems",
+            "gridlock",
+            "the sensitive conversation",
+            "tenderness in the red zone",
+            "the three clarities"
+          ],
+          "droite": [
+            "\"decision to make, or difference to dialogue with?\"",
+            "\"am I persuading, or understanding?\"",
+            "\"closer or further apart than before?\"",
+            "\"where is our smile, and what is it called?\"",
+            "\"open it, check it, or let it rest?\""
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3], [4, 4]],
+          "feedback": "five reflex questions for the hardest zone of all couple communication. Only one level remains, the summit: it will teach you almost nothing new, and that's exactly what makes it special."
+        }
+      ],
+      "memo": {
+        "id": "COM.9.F5",
+        "texte": "Three clarities: letting an understood topic rest isn't running away, \"what does it stand for to you?\" opens identity topics, and some disagreements are questions about life plans that communication doesn't dissolve. Facing them head on is also an act of love."
+      },
+      "action": {
+        "declencheur": "this week, a calm moment, on your own first, something to write with.",
+        "action": "for your big classic, write three lines. What it stands for to you (values, history). What you think it stands for to «p» (a hypothesis, level 8 obliges). And the question to ask this week, at the right moment: \"what does it stand for to you?\" Then ask it, and check your hypothesis out loud.",
+        "variante": "if the answer opens up a story, savor the moment: you've just turned a courtroom into a guided tour. And write down what you discover somewhere: level 10 will need it."
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "COM.9.Q1",
+        "type": "qcm",
+        "question": "Research shows that the share of couple conflicts that are perpetual is:",
+        "options": ["15%", "40%", "69%", "95%"],
+        "bonneReponse": 2
+      },
+      {
+        "id": "COM.9.Q2",
+        "type": "qcm",
+        "question": "Choosing a partner means:",
+        "options": [
+          "Choosing someone you never disagree with",
+          "Choosing a particular set of perpetual disagreements: the goal isn't to solve them but to dialogue with them",
+          "Hoping the disagreements disappear over time",
+          "Finding the person who thinks the same way"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.9.Q3",
+        "type": "qcm",
+        "question": "The signs of gridlock:",
+        "options": [
+          "The topic moves forward slowly but surely",
+          "Zero movement, more extreme positions, humor gone, each person feels rejected",
+          "The topic comes back once a year",
+          "You laugh about it too often"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.9.Q4",
+        "type": "qcm",
+        "question": "The fuel of gridlock, and the first step out of it:",
+        "options": [
+          "Silence; speaking louder",
+          "Persuasion; stop convincing and look for why it matters",
+          "A lack of arguments; doing better research",
+          "Fatigue; sleeping more"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.9.Q5",
+        "type": "qcm",
+        "question": "On a perpetual topic, a successful conversation:",
+        "options": [
+          "Ends with a final decision",
+          "Ends with more understanding than before and a bond intact",
+          "Doesn't go past 10 minutes",
+          "Carefully avoids emotion"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.9.Q6",
+        "type": "qcm",
+        "question": "Humor in the middle of a perpetual disagreement:",
+        "options": [
+          "Is always avoidance",
+          "Is a sign of health when you laugh with «p» about the topic; laughing at «p» is still a horseman",
+          "Is reserved for small topics",
+          "Cancels out the seriousness of the topic"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.9.Q7",
+        "type": "qcm",
+        "question": "Externalizing (giving the problem a name):",
+        "options": [
+          "Minimizes the problem",
+          "Takes the problem out of each person's identity: us-against-it instead of me-against-you, without changing its weight",
+          "Is only for making people laugh",
+          "Replaces the conversation"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.9.Q8",
+        "type": "qcm",
+        "question": "Active acceptance means:",
+        "options": [
+          "Avoiding topics that cause friction",
+          "Letting a topic rest once it's been opened, understood, and put away by mutual agreement, with a right to reopen it: reopening it every week would be badgering the problem",
+          "Accepting «p»'s point of view in full",
+          "Waiting for the topic to disappear"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.9.Q9",
+        "type": "qcm",
+        "question": "The pause lasts at least 20 minutes because:",
+        "options": [
+          "It's the program's tradition",
+          "Stress hormones take at least that long to be metabolized by the body",
+          "It's the length of an episode",
+          "You have to earn the return"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.9.Q10",
+        "type": "qcm",
+        "question": "The first part of the weekly check-in, always:",
+        "options": [
+          "The sore point",
+          "Appreciations, 3 each, specific ones",
+          "The spending review",
+          "Drawing lots for the topic"
+        ],
+        "bonneReponse": 1
+      }
+    ],
+    "messageValidation": "Level 9 complete. You now know how to talk with the unsolvable without losing the bond: it's a skill that even many long-time couples never acquire. In level 10, the summit of the dimension: almost nothing new to learn, everything to transform. Nine levels become your own language, and you'll write the page that remains.",
+    "messageEchec": "Not yet, and that's normal: this level touches the most delicate topics there are. Your 5 memo cards sum up the whole method. Reread them calmly, and retry whenever you like."
+  },
+  "special": null
+}

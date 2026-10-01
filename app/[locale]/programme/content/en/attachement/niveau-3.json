@@ -1,0 +1,745 @@
+{
+  "id": "ATT.3",
+  "dimension": "attachement_securite",
+  "niveau": 3,
+  "titre": "reading your partner",
+  "phase": "comprendre",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "you never see their system, only its outputs",
+      "rappels": [
+        {
+          "id": "ATT.3.S1.R1",
+          "type": "qcm",
+          "question": "The 3 steps of the window between the alarm and the wheel:",
+          "options": [
+            "Wait, hope, act",
+            "Feel, name, choose",
+            "Analyze, blame, conclude",
+            "Run, come back, forget"
+          ],
+          "bonneReponse": 1,
+          "feedback": "this window matters even more this week: without it, you can't read «p» correctly. When the alarm has the wheel, you always read things wrong."
+        },
+        {
+          "id": "ATT.3.S1.R2",
+          "type": "qcm",
+          "question": "Underneath every protest behavior, the hidden question is:",
+          "options": [
+            "\"Who's right?\"",
+            "\"Are you there for me?\"",
+            "\"Why is everything so hard?\"",
+            "\"What do I get out of this?\""
+          ],
+          "bonneReponse": 1,
+          "feedback": "keep it in mind: today, you're learning to hear it when «p» is asking it without saying it."
+        },
+        {
+          "id": "ATT.3.S1.R3",
+          "type": "vrai_faux",
+          "affirmation": "A doubt that shows up right after a moment of great closeness and disappears 2 days later is probably a deep-seated doubt.",
+          "bonneReponse": false,
+          "feedback": "that timing, right after getting closer, is the signature of an extinguisher. And your detector works just as well when it's «p» who pulls away after a good moment."
+        },
+        {
+          "id": "ATT.3.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Checking your prediction",
+          "rappelStockage": {
+            "exerciceId": "ATT.2.S5.PRED",
+            "etiquette": "Your level 2 prediction",
+            "repli": "Think back to the bet you made at the end of level 2."
+          },
+          "question": "So, at the first real alert: how far did you get?",
+          "options": [
+            "As far as planned, or even further",
+            "Not as far as planned: the alarm took the wheel first",
+            "The chance didn't come up, or I didn't notice anything go by"
+          ],
+          "feedbacksParOption": [
+            "your window is already opening. Note what it took from you, so you can do it again. And this level gives you one more reason to open it: you can only read the other person well with your window open.",
+            "that's the most common case, and it's useful: now you know where your window closes. What you do afterward counts too, and repetition will do the rest. One more reason this week: when the alarm has the wheel, you always read the other person wrong.",
+            "that's fine: the week was calm, or your radar is still tuning. This level changes the subject, in fact: this week, it's «p»'s system that you're learning to look at."
+          ],
+          "stocke": true
+        }
+      ],
+      "fiche": {
+        "titre": "you never see their system, only its outputs",
+        "resume": "Promise kept: «p»'s alarm exists too, and you're going to learn to read what it protects, without ever slapping on a label. You live your own system from the inside. With «p», **you only see the outside**: gestures, words, silences. Where context is missing, your brain **invents a personality trait**: this is the **fundamental attribution error**. Reading «p» **is always forming a hypothesis**, never observing a fact.",
+        "contenu": "Promise kept: «p»'s alarm exists too, with different sensors and different buttons, and you're going to learn to read what its reactions protect, without ever slapping on a label.\n\nBefore opening the dictionary, one thing to know about how you see. Your own system, you live from the inside: you feel your throat tighten, you hear your own scenarios, you know the context behind each of your reactions. With «p»'s system, **you only ever see the outside**: gestures, words, silences. **Never the inner movie.**\n\nPsychology has a name for this difference: **the fundamental attribution error**. For our own actions, we see the context: \"I snapped because my day had drained me\". For other people's actions, we only see the action, so **we invent a personality for it**: \"«p» snapped because «p» doesn't care\". Same gesture, two explanations, and the second is almost always the less accurate and the more painful one.\n\nHence the rule for this whole level: **reading «p» is never observing a fact, it's always forming a hypothesis**. You'll get the dictionary (session 2), the method for checking (session 3), the off-limits uses (session 4), and the question that prepares the big discovery of level 4 (session 5).",
+        "source": "Sources : Ross (1977, l'erreur fondamentale d'attribution), Levine et Heller (Attached, lire le style de l'autre)."
+      },
+      "exercices": [
+        {
+          "id": "ATT.3.S1.E1",
+          "type": "qcm",
+          "question": "The fundamental attribution error is:",
+          "options": [
+            "Believing that everyone is like us",
+            "Explaining our own actions by context, and other people's by their character",
+            "Forgetting birthdays",
+            "Blaming our mistakes on others"
+          ],
+          "bonneReponse": 1,
+          "feedback": "everyone does it, it's not a personal flaw. Knowing about it doesn't erase it, but it builds a good reflex: every time you reach a conclusion about «p»'s character, ask yourself what context you can't see."
+        },
+        {
+          "id": "ATT.3.S1.E2",
+          "type": "vrai_faux",
+          "affirmation": "With enough attention, you can eventually observe directly what's going on inside «p»'s attachment system.",
+          "bonneReponse": false,
+          "feedback": "you only ever see the outputs: gestures, words, silences. The inside, you reconstruct. That's why reading the other person always stays a hypothesis, never a certainty, even after years of living together."
+        },
+        {
+          "id": "ATT.3.S1.E3",
+          "type": "association",
+          "consigne": "Match each situation to the explanation that comes to mind on its own when the attribution bias kicks in.",
+          "gauche": [
+            "You snap after an exhausting day",
+            "«p» snaps after a day you didn't live through",
+            "You cancel an outing because your week overflowed",
+            "«p» cancels an outing for a reason you don't know"
+          ],
+          "droite": [
+            "\"It's just tiredness, it happens\"",
+            "\"«p» doesn't make any effort\"",
+            "\"I had no choice, my week overflowed\"",
+            "\"«p» never puts our relationship first\""
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "look at the mechanism: same gesture, but for you it's a circumstance, for «p» it's a verdict. The fix comes down to one question: \"if it were me, what context would I give?\". It's not naïveté, it's reading both of you with the same accuracy."
+        },
+        {
+          "id": "ATT.3.S1.E4",
+          "type": "qcm",
+          "contexte": "Saturday noon, «p» comes home from grocery shopping and snaps at a simple question about the afternoon plans. Your first thought: \"what an attitude, honestly\".",
+          "question": "In the sense of this session, what just happened?",
+          "options": [
+            "You observed a fact: «p» has a bad temper",
+            "Your brain replaced a context you can't see (crowds, waiting in line, a problem at the store?) with a personality trait: that's the attribution error, live",
+            "Nothing: grocery shopping makes everyone grumpy",
+            "It proves that «p» doesn't respect you"
+          ],
+          "bonneReponse": 1,
+          "feedback": "you may never find out what happened at the store, and that's exactly the point: where context is missing, the brain invents a character. The rest of the level gives you something better to do with that moment than a silent verdict."
+        },
+        {
+          "id": "ATT.3.S1.E5",
+          "type": "auto_positionnement",
+          "question": "When «p» has a reaction that hurts you or throws you off, your first inner explanation is most often closest to:",
+          "options": [
+            "A personality trait: \"«p» is just like that, that's all\"",
+            "An intention against you: \"it's to get a reaction out of me, or to punish me\"",
+            "A context: \"there must be a reason I can't see\"",
+            "A system protecting itself: \"something just set off their alarm\""
+          ],
+          "feedbacksParOption": [
+            "the personality lens is the most common: it's the default attribution error. Good news: it's a lens, not a truth, and this level offers you 2 others to try.",
+            "the intention lens is the most painful of the 4: it turns every gesture of «p»'s into an attack. Look at it gently: this level will show you that most of the gestures that hurt aren't aimed at anyone.",
+            "the context lens already corrects the attribution bias well. This level will sharpen it: what kind of reason, and how to check without turning it into an interrogation.",
+            "you already speak the language of the program, and that's a very good starting point. Just one caution: this lens has to stay a hypothesis. Even a good theory becomes wrong when it mistakes itself for a certainty."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "ATT.3.F1",
+        "texte": "You'll never see «p»'s system, only its outputs: gestures, words, silences. Where context is missing, your brain invents a personality. Reading the other person is always forming a hypothesis."
+      },
+      "action": {
+        "declencheur": "the next time a verdict-thought about «p» crosses your mind (\"what an attitude\", \"zero effort\", \"it's on purpose\").",
+        "action": "ask yourself the fairness question: \"if I were the one who had just done that, what context would I give?\". You don't have to find the right answer: asking the question is enough to change lenses.",
+        "variante": "each tell the other about a time you were misjudged over something no one knew the context for. Two stories, no analysis: just feel, together, what it's like to be on the wrong side of the lens."
+      },
+      "aDemain": "Tomorrow, the dictionary: how to translate «p»'s silences, follow-ups and distances into what they really protect."
+    },
+    {
+      "numero": 2,
+      "titre": "the 2-volume dictionary",
+      "rappels": [
+        {
+          "id": "ATT.3.S2.R1",
+          "type": "qcm",
+          "question": "The fundamental attribution error makes us explain the other person's actions by:",
+          "options": [
+            "Chance",
+            "A personality trait, for lack of seeing the context",
+            "The weather",
+            "Our own tiredness"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.3.S2.R2",
+          "type": "vrai_faux",
+          "affirmation": "Reading «p» means observing facts.",
+          "bonneReponse": false,
+          "feedback": "it means forming hypotheses from what you can see. That nuance changes everything, and it carries the rest of the level."
+        }
+      ],
+      "fiche": {
+        "titre": "what hurts you about «p» is almost never aimed at you",
+        "resume": "The dictionary has 2 columns. **Volume up** («p»'s protest): follow-ups, late-night reproaches, jabs, keeping score. Translation: **\"are you there for me?\"**. **Volume down** («p»'s deactivation): short answers, withdrawal, needing air after your close moments. Translation: **\"what matters too much can hurt\"**. **These moves are for «p»'s system, not against you.** And **translating is not excusing**.",
+        "contenu": "Here's the dictionary, in 2 columns. It comes straight from what you learned about yourself in level 2.\n\n**Volume up** («p»'s protest): a barrage of follow-ups and questions, reproaches that land late at night, a discreet glance at your schedule or at your phone sitting there, jabs, scores kept out loud. Translation: **\"are you there for me?\"**. Under the volume, almost always the same emotion: **the fear that the bond will slip away**.\n\n**Volume down** («p»'s deactivation): answers that get shorter, a retreat into activities or screens, things played down (\"it's fine, it's nothing\"), a need for air that arrives right after your closest moments, plans that stay vague. Translation: **\"what matters too much can hurt\"**. Under the silence, **protection, not indifference**.\n\nAnd here's the sentence that will change how you read every argument to come, the one attachment research keeps repeating: **these moves are for their system, not against you**. «p»'s distance is about their alarm, not your worth. «p»'s insistence is about their fear, not your freedom.\n\nLast line of the dictionary, and it matters: **translating is not excusing**. Understanding where a gesture comes from doesn't make it acceptable when it hurts you. Session 4 will hold both ends.",
+        "source": "Source : Levine et Heller (Attached, reconnaître le style de l'autre)."
+      },
+      "exercices": [
+        {
+          "id": "ATT.3.S2.E1",
+          "type": "association",
+          "consigne": "Match each visible output from «p» to what it probably protects.",
+          "gauche": [
+            "«p» follows up 3 times in the evening to find out what time you'll be home",
+            "«p» says \"it's fine, it's nothing\" with a face that says the opposite",
+            "«p» suddenly fills their calendar after your best weekend of the month",
+            "«p» brings up at 11 p.m. a detail you thought was settled since Tuesday"
+          ],
+          "droite": [
+            "The need not to show that something landed",
+            "The fear that the bond will slip away if contact loosens",
+            "The fear of not mattering, left unanswered since Tuesday",
+            "Protection against a bond that is starting to matter a lot"
+          ],
+          "paires": [[0, 1], [1, 0], [2, 3], [3, 2]],
+          "feedback": "notice that all 4 translations are about «p», never about you. That's the constant of the dictionary: the outputs of an attachment system tell you its state, not the worth of the person facing it."
+        },
+        {
+          "id": "ATT.3.S2.E2",
+          "type": "tri",
+          "consigne": "Sort each output from «p»: \"volume up (protest)\" or \"volume down (deactivation)\".",
+          "categories": ["volume up (protest)", "volume down (deactivation)"],
+          "items": [
+            { "texte": "A barrage of questions about your evening yesterday", "categorie": 0 },
+            { "texte": "A \"we'll see\" followed by a change of subject", "categorie": 1 },
+            {
+              "texte": "The score kept out loud (\"that's the 2nd time I've organized everything\")",
+              "categorie": 0
+            },
+            {
+              "texte": "A need for air expressed right after a very close moment",
+              "categorie": 1
+            },
+            { "texte": "A jab about your phone during dinner", "categorie": 0 },
+            {
+              "texte": "Shorter and shorter answers as the topic gets more personal",
+              "categorie": 1
+            }
+          ],
+          "feedback": "two volumes, one alarm. And remember level 1: a single gesture can go in either column. It's repetition, across varied contexts, that draws the tendency, never a single episode."
+        },
+        {
+          "id": "ATT.3.S2.E3",
+          "type": "vrai_faux",
+          "affirmation": "When «p» pulls away, it's information about my worth.",
+          "bonneReponse": false,
+          "feedback": "it's information about the state of their system, most likely an alarm being handled by extinguishing. «p»'s distance is about their alarm, not your worth. Reread that sentence on the bad evenings."
+        },
+        {
+          "id": "ATT.3.S2.E4",
+          "type": "qcm",
+          "contexte": "A few days ago, a dinner where you talked seriously about the future, as you rarely do. Since then, «p» has strung together 3 very full evenings (garage, sports, friends) and answers your messages absentmindedly.",
+          "question": "Your most accurate reading, in the sense of this level?",
+          "options": [
+            "«p» regrets the conversation: the plan is dead",
+            "Extinguisher hypothesis: the conversation raised the intimacy a notch and «p»'s system is taking some air. The calendar points that way, and it remains a hypothesis to check gently",
+            "«p» simply has a busy schedule, there's never anything to read into",
+            "Time to demand another conversation about the future, tonight"
+          ],
+          "bonneReponse": 1,
+          "feedback": "look at the 3 layers of the right answer: the translation (an extinguisher, probably), the clue (the calendar, your level 2 detector applied to «p»), and the humility (a hypothesis to check). The last option would do exactly what «p»'s alarm fears: turning up the pressure just when their system is looking for air."
+        },
+        {
+          "id": "ATT.3.S2.E5",
+          "type": "qcm_multi",
+          "question": "What can you correctly conclude from «p»'s insistence when you're slow to reply (2 answers)?",
+          "options": [
+            "That «p»'s alarm is ringing, and that the silence is probably the trigger",
+            "That «p» wants to control your life",
+            "That the hidden question is probably \"are you there for me?\", even if the words say something else",
+            "That you must reply within a minute forever"
+          ],
+          "bonnesReponses": [0, 2],
+          "feedback": "the first and the third are translations. The other two are verdicts, or debts you don't have to pay. And a reminder of the boundary set in level 2: insistence that becomes surveillance (searching, demanding explanations) is no longer protest, it's control, and it's never yours to absorb."
+        }
+      ],
+      "memo": {
+        "id": "ATT.3.F2",
+        "texte": "Volume up: \"are you there for me?\". Volume down: \"what matters too much can hurt\". The moves of «p»'s system are for them, not against you: their distance is about their alarm, never your worth."
+      },
+      "action": {
+        "declencheur": "the next output from «p» that stings you or throws you off (follow-up, silence, jab, distance).",
+        "action": "translate it in your head with the dictionary: \"volume up or volume down? what is it probably protecting?\". Always end your translation with the word \"probably\": that's what keeps it honest.",
+        "variante": "show each other the 2-volume dictionary and ask yourselves, each for yourself: \"under stress, do I turn the volume up or cut it?\". Each person answers only for themselves: that's the golden rule."
+      },
+      "aDemain": "Tomorrow, the only good method for checking a translation: the soft hypothesis, the sentence that opens without accusing."
+    },
+    {
+      "numero": 3,
+      "titre": "the soft hypothesis",
+      "rappels": [
+        {
+          "id": "ATT.3.S3.R1",
+          "type": "qcm",
+          "question": "«p»'s distance is above all about:",
+          "options": [
+            "Your worth",
+            "The state of their system, probably an alarm being handled by extinguishing",
+            "The end of the relationship",
+            "Nothing at all"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.3.S3.R2",
+          "type": "vrai_faux",
+          "affirmation": "Translating one of «p»'s gestures with the dictionary is enough: no need to check.",
+          "bonneReponse": false,
+          "feedback": "a translation stays a hypothesis until «p» has confirmed it. The method for checking is right now."
+        }
+      ],
+      "fiche": {
+        "titre": "the soft hypothesis, or checking without accusing",
+        "resume": "You have a translation in mind. To find out if it's right, you offer **a soft hypothesis**: **an impression, then an open question**. \"I get the feeling something else is going on underneath, am I wrong?\". Three rules: **when things are calm**, with no technical vocabulary. **One hypothesis at a time**, about a specific moment. **Welcome every answer**, even \"no\". **The goal isn't to be right, it's to open a door.**",
+        "contenu": "You have a translation in mind. How do you know if it's right? Not by accusing, not by analyzing out loud, not by waiting for it to pass. By offering **a soft hypothesis**.\n\nThe form is precise, and every word counts: **an impression, then an open question**. \"I get the feeling something else is going on underneath, am I wrong?\". \"I get the feeling the conversation the other night stirred something in you, am I wrong?\". If you've done the Communication and listening dimension, you already practiced this sentence at level 8: here it is in the service of attachment. If not, you're holding one of the most useful tools in the program.\n\nThe 3 rules of use. One: **when things are calm**, never in the middle of tension, and never with the technical vocabulary (the word \"alarm\" is for you, not for «p»). Two: **one hypothesis at a time**, about a specific moment, not about \"always\" or \"never\". Three: **welcome the answer, every answer**. A \"yes\" opens a conversation. A \"no, everything's fine\" is an answer too: sometimes the hypothesis was wrong, sometimes «p» is simply saying \"not now\", and that's their right.\n\nThe surprising idea of this session: **a disproved hypothesis is worth as much as a confirmed one**, because your map gets sharper either way. **The goal was never to be right. The goal is to open a door**, and to show «p» that you're looking at it with care, not analyzing it.",
+        "source": "Sources : Levine et Heller (Attached, la communication efficace), Rogers (la question qui ouvre) pour l'arrière-plan."
+      },
+      "exercices": [
+        {
+          "id": "ATT.3.S3.E1",
+          "type": "qcm",
+          "question": "The exact form of a soft hypothesis:",
+          "options": [
+            "A certainty followed by a reproach",
+            "An impression followed by an open question (\"I get the feeling that..., am I wrong?\")",
+            "A diagnosis using the program's vocabulary",
+            "A long message written at night"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the impression says you might be wrong, the question hands the floor back to «p». That combination is what disarms: nobody gets defensive with someone who's asking to be corrected."
+        },
+        {
+          "id": "ATT.3.S3.E2",
+          "type": "remise_en_ordre",
+          "consigne": "Put the full path of a well-handled reading in order.",
+          "items": [
+            "Welcome the answer, whatever it is",
+            "Notice an output from «p» that intrigues or stings you",
+            "Choose a calm moment",
+            "Translate with the dictionary, ending with \"probably\"",
+            "Offer the soft hypothesis, just one, with no technical vocabulary"
+          ],
+          "ordreCorrect": [1, 3, 2, 4, 0],
+          "feedback": "look at where the calm moment sits: after the translation, before the words. It's the step most people skip, and it decides everything: the best hypothesis in the world, offered in the middle of tension, turns into an accusation."
+        },
+        {
+          "id": "ATT.3.S3.E3",
+          "type": "qcm",
+          "contexte": "For a few days now, «p» has been answering off the mark and seems elsewhere during your evening conversations. This Saturday, a quiet moment over coffee.",
+          "question": "Which wording is a soft hypothesis?",
+          "options": [
+            "\"You've been in full deactivation since Tuesday, I can tell\"",
+            "\"Why aren't you listening to me in the evenings anymore?\"",
+            "\"I get the feeling something's weighing on you these past few evenings, am I wrong?\"",
+            "\"If you don't talk to me, it means things are over between us\""
+          ],
+          "bonneReponse": 2,
+          "feedback": "the first slaps on a technical label, the second accuses in the form of a question, the last one threatens. The third makes all 3 right moves: a specific moment (\"these past few evenings\"), an impression you own, and the floor handed back to «p». If you've done the Communication and listening dimension, you recognize the level 8 soft hypothesis: same sentence, new use."
+        },
+        {
+          "id": "ATT.3.S3.E4",
+          "type": "vrai_faux",
+          "affirmation": "If «p» answers \"no no, everything's fine\" to my hypothesis, I failed.",
+          "bonneReponse": false,
+          "feedback": "three possible readings, all useful: the hypothesis was wrong (your map gets sharper), it's not the moment for «p» to talk about it (precious information, and the door stays open), or the answer will come later, because you asked without pushing. A hypothesis offered gently never completely misses."
+        },
+        {
+          "id": "ATT.3.S3.E5",
+          "type": "qcm_multi",
+          "question": "In which cases is it better NOT to offer a hypothesis tonight (2 answers)?",
+          "options": [
+            "In the middle of an argument, when both alarms are ringing",
+            "When the hypothesis is about a specific moment",
+            "When your own window is closed: you can tell you'd be asking the question to score a point",
+            "When you're both calm"
+          ],
+          "bonnesReponses": [0, 2],
+          "feedback": "the first, because no reading holds when both alarms are ringing: the tool for that moment is the pause, not the analysis. The third, because a hypothesis offered to win is no longer a hypothesis, it's an attack. Session 4 comes back to that boundary."
+        }
+      ],
+      "memo": {
+        "id": "ATT.3.F3",
+        "texte": "An impression, an open question, a calm moment: \"I get the feeling that..., am I wrong?\". A disproved hypothesis is worth a confirmed one: the goal isn't to be right, it's to open a door."
+      },
+      "action": {
+        "declencheur": "the next dictionary translation that stays on your mind for more than a day.",
+        "action": "choose a calm moment and offer your soft hypothesis, just one, in your own words: \"I get the feeling that [specific moment + impression], am I wrong?\". Then listen to the answer all the way through, even if it's a \"no\".",
+        "variante": "if the moment doesn't come up, or if talking is hard right now in the relationship, write the hypothesis down for yourself, with the date. Rereading it in a week will teach you almost as much: a hypothesis ages, and the way it ages is information.",
+        "varianteLabel": "Solo variation"
+      },
+      "aDemain": "Tomorrow, the flip side of knowing: the 3 uses from this level that damage instead of repair, and how to never slide into them."
+    },
+    {
+      "numero": 4,
+      "titre": "reading without hurting",
+      "rappels": [
+        {
+          "id": "ATT.3.S4.R1",
+          "type": "qcm",
+          "question": "The soft hypothesis is offered:",
+          "options": [
+            "In the middle of an argument, to clear things up right away",
+            "When things are calm, about a specific moment, with no technical vocabulary",
+            "In writing only",
+            "In front of witnesses"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.3.S4.R2",
+          "type": "vrai_faux",
+          "affirmation": "A disproved hypothesis is a lost hypothesis.",
+          "bonneReponse": false,
+          "feedback": "your map gets sharper either way, and the door stays open. That's all you ask of a hypothesis."
+        }
+      ],
+      "fiche": {
+        "titre": "the same knowledge can heal or hurt",
+        "resume": "This knowledge is powerful: it needs instructions. Three forbidden uses. **The label** (\"you're in full deactivation\"): even when accurate, it shuts the conversation down. **The weaponized reading** (\"that's your alarm talking\"): it reduces what «p» says to a symptom. **Permanent diagnosis**: decoding everything, all the time. And **you are not «p»'s therapist**. **Understanding a gesture never means you have to find it acceptable**.",
+        "contenu": "What you've been learning for 3 levels is powerful. And anything powerful needs instructions. Here are **the 3 forbidden uses**, from least to most serious.\n\n**The label.** \"You're in full deactivation right now.\" Even when accurate, especially when accurate, it turns your magnifying glass into a stamp (you've known the code since level 1) and it shuts down the conversation it claimed to open. **The program's vocabulary is your inner language, never a verdict said out loud.**\n\n**The weaponized reading.** In the middle of a disagreement: \"that's your alarm talking, not you.\" The sentence sounds smart. It does damage. It **reduces what «p» says to a symptom**: «p» no longer gets to be right, since everything that comes out of their mouth is \"the system\". **Using understanding to win is the worst possible use of this program, and the most tempting.**\n\n**Permanent diagnosis.** Decoding everything, all the time, turns the relationship into a lab. Sometimes a gloomy evening is just a gloomy evening. **The better you read, the less you decode, and the more you check.**\n\nAnd the most serious safeguard: **you are not «p»'s therapist**. If you notice real distress (sadness that lasts, anxiety that takes over, words that worry you), the right reading is no longer a soft hypothesis. It's to encourage, with love and without a diagnosis, **professional help**.\n\nOne last thing, which holds both ends: **understanding what a gesture protects never obliges you to find it acceptable**. You can see the fear under «p»'s jab and say the jab hurts. Both sentences hold together, and that's actually when they work best.",
+        "source": "Source : Levine et Heller (Attached), sur l'usage de la connaissance des styles dans le couple."
+      },
+      "exercices": [
+        {
+          "id": "ATT.3.S4.E1",
+          "type": "qcm",
+          "question": "The 3 forbidden uses of reading:",
+          "options": [
+            "The hypothesis, the question, the listening",
+            "The label, the weaponized reading, the permanent diagnosis",
+            "The silence, the patience, the gentleness",
+            "The dictionary, the translation, the checking"
+          ],
+          "bonneReponse": 1,
+          "feedback": "above all, remember what they have in common: all 3 use true knowledge to produce a false effect. Correct content never rescues a bad use."
+        },
+        {
+          "id": "ATT.3.S4.E2",
+          "type": "tri",
+          "consigne": "Sort each sentence: \"reading that opens\" or \"reading that hurts\".",
+          "categories": ["reading that opens", "reading that hurts"],
+          "items": [
+            {
+              "texte": "\"I get the feeling my comment earlier hit you harder than you let on, am I wrong?\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"That's your avoidant side coming out, as usual\"",
+              "categorie": 1
+            },
+            {
+              "texte": "\"You're protesting right now. It's in the app, you should read it\"",
+              "categorie": 1
+            },
+            {
+              "texte": "\"When you filled your calendar after our weekend, I told myself some stories: can you help me understand?\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"No point talking: everything you say is your alarm saying it\"",
+              "categorie": 1
+            },
+            {
+              "texte": "\"I think I just threw you a jab. The real question was: do I matter tonight?\"",
+              "categorie": 0
+            }
+          ],
+          "feedback": "look at the last one: reading applied to yourself, out loud, is the only case where the vocabulary can come out safely. Translating yourself disarms. Translating the other person out loud rarely does."
+        },
+        {
+          "id": "ATT.3.S4.E3",
+          "type": "qcm",
+          "contexte": "A tense disagreement about organizing a loved one's birthday. «p» raises their voice, brings up 2 old stories, and you have this level fresh in mind. The urge rises to say: \"it's your alarm system talking, not you\".",
+          "question": "Why is this precisely the worst option?",
+          "options": [
+            "Because the sentence is false",
+            "Because it reduces everything «p» says to a symptom: «p» can no longer be right about anything, and the real disagreement stays whole under the humiliation",
+            "Because you should say \"protest\", the exact term",
+            "Because you should never talk during a disagreement"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the sentence may be partly true, and that's what makes it toxic: there's no defending against it. In the middle of tension, the tool for the moment isn't reading, it's your own window (feel, name, choose), and if needed a pause. Reading can wait until it's useful."
+        },
+        {
+          "id": "ATT.3.S4.E4",
+          "type": "vrai_faux",
+          "affirmation": "If I understand what «p»'s gesture protects, I should accept it without saying anything.",
+          "bonneReponse": false,
+          "feedback": "understanding and setting a limit hold together. \"I think I see what your jab was protecting, and it hurt me anyway\" is a complete, honest sentence, and much stronger than either of its halves. Understanding is not giving in."
+        },
+        {
+          "id": "ATT.3.S4.E5",
+          "type": "qcm",
+          "question": "For several weeks, you've been noticing in «p» a sadness that won't go away, broken sleep, and sentences that really worry you. The right reading, in the sense of this level?",
+          "options": [
+            "Keep offering soft hypotheses until you find the right one",
+            "Apply the dictionary: it's surely deactivation",
+            "Step outside the frame of this program: lovingly encourage professional help, without making a diagnosis, and stay present",
+            "Wait for it to pass so as not to bother them"
+          ],
+          "bonneReponse": 2,
+          "feedback": "this program reads attachment systems, not distress. Recognizing that limit is a sign of clear-sightedness, not failure. \"I can see this is heavy right now, and I think it deserves more than my hypotheses: shall we look for someone together?\" may be the most beautiful reading of the whole level."
+        }
+      ],
+      "memo": {
+        "id": "ATT.3.F4",
+        "texte": "The program's vocabulary is your inner language, never a verdict said out loud: the label, the weaponized reading and permanent diagnosis use true knowledge to produce a false effect. And understanding a gesture never obliges you to find it acceptable."
+      },
+      "action": {
+        "declencheur": "the next time a label for «p» rises to your lips, in your head or out loud.",
+        "action": "your level 1 reflex is back, enriched with everything you know now. The 2-step description from level 1 («p»'s specific gesture, then its effect on you), plus this level's new layer if the moment allows: the soft hypothesis as a third step. \"You brought the file back up on Tuesday at 11 p.m., it wore me out, and I get the feeling there was a real question underneath, am I wrong?\"",
+        "variante": "bring back the \"magnifying glass, not stamp\" code from level 1 and add a second layer, valid both ways: whoever translates themselves out loud (\"I think that was my protest\") earns the right to be heard without comment for 1 minute."
+      },
+      "aDemain": "Tomorrow, the last piece of the Understand phase: «p»'s first move, and what your 2 moves build together without asking your opinion."
+    },
+    {
+      "numero": 5,
+      "titre": "«p»'s first move",
+      "rappels": [
+        {
+          "id": "ATT.3.S5.R1",
+          "type": "qcm",
+          "question": "\"That's your alarm talking, not you\", said in the middle of a disagreement, is:",
+          "options": [
+            "A soft hypothesis",
+            "A weaponized reading: it reduces what «p» says to a symptom",
+            "A compliment",
+            "The wording this program recommends"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.3.S5.R2",
+          "type": "vrai_faux",
+          "affirmation": "Understanding what one of «p»'s gestures protects rules out setting a limit about it.",
+          "bonneReponse": false,
+          "feedback": "the two hold together: \"I think I see what it was protecting, and it hurt me anyway\" is a complete sentence."
+        }
+      ],
+      "fiche": {
+        "titre": "your 2 first moves answer each other",
+        "resume": "One piece is missing: **when the connection feels uncertain, what is «p»'s first move?** The method: **observe over time**, in **varied contexts**, translate with the dictionary, and keep the word **\"probably\"**. It matters because **your 2 first moves answer each other**. Together they form **a machine for two** that nobody chose. Neither you nor «p» is the problem: the machine is.",
+        "contenu": "Take stock of what you now hold. Your first move (level 1). Your alarm, its sensors, its 2 buttons (level 2). And since this week: the ability to read «p»'s outputs as hypotheses, without a label. Only one piece is missing, and it's the question of this session: **when the connection feels uncertain, what is «p»'s first move?**\n\nYou already know the method, you just have to assemble it: **observe over time** (never a single gesture, level 1), in **varied contexts**, translate with the dictionary (session 2), and keep the word **\"probably\"** attached to the conclusion. Toward getting closer? Toward pulling away? The 2 fighting it out? This is a hypothesis about a tendency, **the most useful one in this whole dimension**.\n\nWhy so important? Here's the announcement, and research on couples has shown it well: **your 2 first moves aren't independent. They answer each other.** Your move triggers «p»'s, which retriggers yours, which amplifies theirs. In most couples, the 2 systems form **a perfectly tuned machine for two, that nobody chose or built on purpose**. **Neither you nor «p» is the problem: the machine is.**\n\nSo here's the promise: your first move and «p»'s fit together like 2 gears, together they form a cycle with a life of its own, and in level 4 you'll learn to watch it turn live, to give it a name, and to make it **your common enemy** instead of staying each other's.",
+        "source": "Sources : Sue Johnson (Serre-moi fort, les mouvements qui s'appellent), Levine et Heller (Attached)."
+      },
+      "exercices": [
+        {
+          "id": "ATT.3.S5.E1",
+          "type": "qcm",
+          "question": "To form a hypothesis about «p»'s first move, you need:",
+          "options": [
+            "One well-chosen gesture",
+            "Repeated observations, in varied contexts, concluded with \"probably\"",
+            "A personality test to give to «p»",
+            "To ask your friends"
+          ],
+          "bonneReponse": 1,
+          "feedback": "it's level 1 applied to «p»: the tendency is read over time, never from one episode. And the conclusion stays a hypothesis: «p» is the only person in the world who can confirm it."
+        },
+        {
+          "id": "ATT.3.S5.E2",
+          "type": "association",
+          "consigne": "Match each group of clues to the most reasonable first-move hypothesis.",
+          "gauche": [
+            "Follow-ups when you're slow to reply, a need to talk again the same evening after tension, questions when you seem elsewhere",
+            "Answers that get shorter under tension, a calendar that fills up after moments of closeness, a recurring \"it's fine, it's nothing\"",
+            "A barrage of messages one day, total silence the next, in situations that are actually similar"
+          ],
+          "droite": [
+            "Pulling-away hypothesis: the system probably cuts the volume",
+            "Tug-of-war hypothesis: the 2 strategies are probably fighting over the wheel",
+            "Getting-closer hypothesis: the system probably turns up the volume"
+          ],
+          "paires": [[0, 2], [1, 0], [2, 1]],
+          "feedback": "look at the word \"probably\" in all 3 answers: it isn't there for decoration. And look at the groups of clues: 3 clues, 3 contexts. Any one of these clues, on its own, would have let you conclude nothing."
+        },
+        {
+          "id": "ATT.3.S5.E3",
+          "type": "qcm",
+          "contexte": "You think back over the last few weeks: «p» shortened their answers during a heavy stretch at work, needed a day alone after your most successful getaway of the year, and said \"we'll talk about it later\" when you brought up a sensitive subject on a Sunday morning.",
+          "question": "Which conclusion is right, in the sense of this level?",
+          "options": [
+            "«p» doesn't love you anymore: 3 proofs are enough",
+            "«p»'s first move seems to be pulling away under stress, probably: a hypothesis about a tendency, to keep to yourself and let it live",
+            "«p» is officially avoidant: you can announce it to them",
+            "There's nothing to conclude, ever"
+          ],
+          "bonneReponse": 1,
+          "feedback": "3 clues, 3 contexts (work, intimacy, conflict), a tendency taking shape: that's a solid hypothesis. Solid, and silent: it doesn't have to be announced to «p». It serves to change your reading, starting now, and it will serve you in level 4."
+        },
+        {
+          "id": "ATT.3.S5.E4",
+          "type": "vrai_faux",
+          "affirmation": "If «p»'s first move is the opposite of mine, it's a sign that we're incompatible.",
+          "bonneReponse": false,
+          "feedback": "it's actually the most common setup among couples who seek help, and therapists have built their method around it: 2 opposite moves aren't an incompatibility, they're the 2 gears of a machine that doesn't know itself. Level 4 is built around exactly that idea."
+        },
+        {
+          "id": "ATT.3.S5.E5",
+          "type": "remise_en_ordre",
+          "consigne": "Put in order the path covered by the Understand phase, from level 1 to today.",
+          "items": [
+            "Form a hypothesis about the tendency of «p»'s first move",
+            "Discover your own first move, without judging yourself",
+            "Learn to read «p»'s outputs as hypotheses, never as verdicts",
+            "Understand your alarm: sensors, protest, extinguisher, window",
+            "Put the 2 moves together to see the machine: that's level 4"
+          ],
+          "ordreCorrect": [1, 3, 2, 0, 4],
+          "feedback": "look at the path: yourself, then yourself in depth, then the other person, then the other person as a tendency, then the link between the 2. None of it was put in this order by chance: you only read the other person well once your own system is already tamed. You're exactly at the 4th step, and the last one is waiting for you."
+        }
+      ],
+      "memo": {
+        "id": "ATT.3.F5",
+        "texte": "«p»'s first move is read over time, in varied contexts, and concluded with \"probably\". Your 2 moves answer each other: neither you nor «p» is the problem, the machine for two is."
+      },
+      "action": {
+        "declencheur": "tonight, when you close the app.",
+        "action": "write your hypothesis in one sentence, with the word \"probably\" in it: \"when the connection feels uncertain, «p»'s first move is probably [getting closer / pulling away / the 2 fighting it out]\". Then your prediction for level 4: \"at the next real tension between us, I predict I'll see [my move] and [«p»'s] trigger each other\". Level 4 will open on that: it's the most important appointment of the dimension.",
+        "variante": "do NOT share your hypotheses about each other tonight (you know why since session 4). Share your self-readings instead: each of you says your own first move, the one from level 1. If the 2 already look like gears, smile: you're a week ahead of level 4.",
+        "rappelStockage": {
+          "exerciceId": "ATT.1.S1.E5",
+          "etiquette": "Your first move (level 1)"
+        },
+        "saisie": {
+          "id": "ATT.3.S5.PRED",
+          "etiquette": "Your hypothesis and your prediction",
+          "placeholder": "When the connection feels uncertain, «p»'s first move is probably... And at the next real tension, I predict that..."
+        }
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "ATT.3.Q1",
+        "type": "qcm",
+        "question": "The fundamental attribution error:",
+        "options": [
+          "Only exists in people acting in bad faith",
+          "Makes us explain our own actions by context, and other people's by their character",
+          "Only concerns couples",
+          "Disappears with age"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.3.Q2",
+        "type": "qcm",
+        "question": "Reading «p»'s system means:",
+        "options": [
+          "Observing objective facts",
+          "Forming hypotheses from what you can see: you never see the inside",
+          "Guessing based on their zodiac sign",
+          "Impossible, so pointless"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.3.Q3",
+        "type": "qcm",
+        "question": "«p»'s distance is above all about:",
+        "options": [
+          "Your worth",
+          "The state of their system, probably an alarm being handled by extinguishing",
+          "Your insufficient efforts",
+          "The weather"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.3.Q4",
+        "type": "vrai_faux",
+        "affirmation": "If «p» pulls away right after a moment of great intimacy, it's necessarily proof that love has faded.",
+        "bonneReponse": false
+      },
+      {
+        "id": "ATT.3.Q5",
+        "type": "qcm",
+        "question": "The correct form of a soft hypothesis:",
+        "options": [
+          "\"You're in full deactivation, it's obvious\"",
+          "\"I get the feeling something's weighing on you these past few evenings, am I wrong?\"",
+          "\"Why don't you make any effort?\"",
+          "\"We need to talk. Now.\""
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.3.Q6",
+        "type": "qcm",
+        "question": "A hypothesis disproved by «p»:",
+        "options": [
+          "Is a failed reading",
+          "Sharpens your map as much as a confirmed one: the goal was never to be right",
+          "Proves that «p» is lying",
+          "Must be asked again right away in a different form"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.3.Q7",
+        "type": "qcm",
+        "question": "\"No point talking: everything you say is your alarm saying it.\" This sentence is:",
+        "options": [
+          "A well-formed soft hypothesis",
+          "A weaponized reading: it reduces what «p» says to a symptom",
+          "The best use of the program",
+          "Proof of active listening"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.3.Q8",
+        "type": "qcm",
+        "question": "Understanding what «p»'s gesture protects:",
+        "options": [
+          "Obliges you to find it acceptable",
+          "Forbids you from talking about it",
+          "Can go together with a limit: \"I think I see what it was protecting, and it hurt me anyway\"",
+          "Is reserved for therapists"
+        ],
+        "bonneReponse": 2
+      },
+      {
+        "id": "ATT.3.Q9",
+        "type": "qcm",
+        "question": "A single gesture from «p» (for example, a message left unanswered):",
+        "options": [
+          "Is enough to identify their attachment style",
+          "Opens hypotheses, never conclusions: the tendency is read over time and in varied contexts",
+          "Is always deactivation",
+          "Is always protest"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.3.Q10",
+        "type": "qcm",
+        "question": "A non-event (the message that doesn't come, the question never asked):",
+        "options": [
+          "Can't set off an alarm, since nothing happened",
+          "Is one of the most powerful triggers: the attachment alarm rings for absences too",
+          "Only exists in anxious people",
+          "Must always be held against «p»"
+        ],
+        "bonneReponse": 1
+      }
+    ],
+    "messageValidation": "Level 3 passed, and with it the whole Understand phase: you know how to read your own system from the inside and «p»'s from the outside, in hypotheses, without a label. In level 4, the discovery that changes everything: your first move and «p»'s fit together like 2 gears, together they form a cycle with a life of its own, and you'll learn to watch it turn live, to give it a name, and to make it your common enemy instead of staying each other's. Your hypothesis and your prediction from session 5 are exactly the pieces it's waiting for.",
+    "messageEchec": "Not yet, and that's normal: reading the other person without a label is the finest skill of this phase, the one that takes the most nuance. Your 5 memo cards hold the whole method. Reread them calmly, then try again whenever you like: the questions will be waiting in a different order."
+  },
+  "special": null
+}

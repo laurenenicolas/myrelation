@@ -1,0 +1,739 @@
+{
+  "id": "ATT.2",
+  "dimension": "attachement_securite",
+  "niveau": 2,
+  "titre": "your alarm system",
+  "phase": "comprendre",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "the engine under the hood",
+      "rappels": [
+        {
+          "id": "ATT.2.S1.R1",
+          "type": "qcm",
+          "question": "In level 1, you learned that your attachment style is first of all:",
+          "options": [
+            "A personality trait that shows up in every situation",
+            "The state of a safety system, which shows up mostly when a bond that matters feels uncertain",
+            "A preference you choose",
+            "A prediction about the future of the couple"
+          ],
+          "bonneReponse": 1,
+          "feedback": "and that's exactly the system we're looking at closely today."
+        },
+        {
+          "id": "ATT.2.S1.R2",
+          "type": "qcm",
+          "question": "The map of adult attachment has 2 dimensions:",
+          "options": [
+            "The past and the present",
+            "Anxiety about abandonment and avoidance of intimacy",
+            "Love and friendship",
+            "Body and mind"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.2.S1.R3",
+          "type": "vrai_faux",
+          "affirmation": "A single gesture, such as a message left unanswered, is enough to identify someone's attachment style.",
+          "bonneReponse": false,
+          "feedback": "one isolated gesture opens up hypotheses, never conclusions. Hold on to that reflex: you'll use it a lot in level 3."
+        },
+        {
+          "id": "ATT.2.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Checking your prediction",
+          "rappelStockage": {
+            "exerciceId": "ATT.1.S5.PRED",
+            "etiquette": "Your prediction from level 1",
+            "repli": "Think back to the prediction you wrote at the end of level 1."
+          },
+          "question": "So, since then: what did your system actually do?",
+          "options": [
+            "Exactly what I predicted",
+            "Something other than what I predicted",
+            "The chance didn't come up, or I didn't notice anything"
+          ],
+          "feedbacksParOption": [
+            "you're starting to know your own mechanics, and that's exactly the skill this level will sharpen: seeing it work live, not just from memory.",
+            "valuable information. A system is often less predictable than we think, and the gap between your prediction and reality is what will teach you the most this week. This level will show you where that gap comes from.",
+            "perfectly fine too: this level teaches you to spot what used to slip past you. By the end of the week, those moments won't go unnoticed."
+          ],
+          "stocke": true
+        }
+      ],
+      "fiche": {
+        "titre": "the engine under the hood",
+        "resume": "Promise kept: your first move reveals its engine. Your attachment system is **a monitoring device** and checks only one thing: **is the person who matters available if I need them?** As soon as the answer becomes uncertain, the alarm goes off. **You don't decide when it fires**: it's faster than your thinking. You can't choose whether it sounds, but you can hear it sooner. **Feel, name, choose.**",
+        "contenu": "Promise kept: your first move reveals its engine, an alarm system with its triggers and its buttons, and you're going to learn to see it light up live, before it takes the wheel.\n\nLet's start with the engine. Research describes the attachment system as **a monitoring device that runs all the time**, in the background, and checks only one thing: **is the person who matters available if I need them?** As long as the answer is yes, complete silence (you know this from level 1: on calm days, it sleeps). As soon as the answer becomes uncertain, the alarm goes off.\n\nThe key point: **you don't decide when it fires**. It's faster than your thinking, like a fire alarm, set to ring at the slightest doubt because **a false alarm costs less than a real threat missed**. Your system would much rather ring for nothing, very often, than miss a single real threat to the bond. It's very well designed, and it's also the source of most of your spirals.\n\nThe consequence that changes everything: **you will never choose whether the alarm rings**. You can only learn to hear it sooner, before it makes you send the third message or fill your evening with silence. **Feel, name, choose: that's this week's program.**",
+        "source": "Sources : Bowlby (le système de surveillance), Levine et Heller (Attached, l'activation du système)."
+      },
+      "exercices": [
+        {
+          "id": "ATT.2.S1.E1",
+          "type": "qcm",
+          "question": "The one question your system watches for all the time:",
+          "options": [
+            "\"Am I right?\"",
+            "\"Is the person who matters available if I need them?\"",
+            "\"Am I good enough?\"",
+            "\"Is everything under control?\""
+          ],
+          "bonneReponse": 1,
+          "feedback": "one question, thousands of checks a day, almost all of them silent. Everything you'll see this week (triggers, protest, the extinguisher) comes from that single question."
+        },
+        {
+          "id": "ATT.2.S1.E2",
+          "type": "vrai_faux",
+          "affirmation": "With enough practice, you can stop your attachment alarm from going off.",
+          "bonneReponse": false,
+          "feedback": "you don't choose whether it fires, it's faster than thought. What you can work on is what comes next: the window between the alarm and the action. And good news, that window gets bigger with every level of this dimension."
+        },
+        {
+          "id": "ATT.2.S1.E3",
+          "type": "association",
+          "consigne": "Match each feature of the alarm with the reason it exists.",
+          "gauche": [
+            "It rings at the slightest doubt",
+            "It's faster than thought",
+            "It calms down when availability is confirmed"
+          ],
+          "droite": [
+            "A survival system can't afford to wait for reflection",
+            "A false alarm costs less than a real threat missed",
+            "Its one question has been answered"
+          ],
+          "paires": [[0, 1], [1, 0], [2, 2]],
+          "feedback": "above all, remember the first pair: your alarm is built to be wrong often. That's not a flaw, it's its job. Knowing this changes how you'll welcome the next false alarm."
+        },
+        {
+          "id": "ATT.2.S1.E4",
+          "type": "qcm",
+          "contexte": "«p» is at a team party. You hadn't planned anything special, but at 11:30 p.m., still no sign, and you catch yourself checking your phone every 5 minutes, even though you know perfectly well that this kind of party runs late.",
+          "question": "What's going on?",
+          "options": [
+            "You're sick with jealousy",
+            "Your alarm went off on an uncertainty (no sign) and it's investigating, even against your reason's advice",
+            "Nothing: checking your phone every 5 minutes is neutral behavior",
+            "It proves that «p» is hiding something from you"
+          ],
+          "bonneReponse": 1,
+          "feedback": "notice the detail that matters: you know the party runs late, and the alarm rings anyway. Proof that it doesn't consult your reason before it fires: it's faster. Your reason can take back control right after, and that's exactly the window this level teaches you to open."
+        },
+        {
+          "id": "ATT.2.S1.E5",
+          "type": "auto_positionnement",
+          "question": "When your alarm rings, where do you hear it first?",
+          "options": [
+            "In my body: knotted stomach, tight throat, heat, racing heart",
+            "In my thoughts: scenarios, rereading, movies playing on a loop",
+            "In my actions: phone in hand, sudden busyness, tidying up, working out",
+            "Nowhere in the moment: I only notice it afterward, once the reaction has passed"
+          ],
+          "feedbacksParOption": [
+            "the body is the fastest and most reliable sensor: you're starting with a head start. Your mission this week: notice it earlier and earlier.",
+            "racing thoughts mean an alarm that's already well underway. This week, you'll learn to trace it back: often, the body rang a few seconds before the first scenario.",
+            "your hands know before you do. That's very common, and very useful: the gesture becomes your detector (phone in hand = alarm in progress). We'll use it in today's action.",
+            "this is the most common starting point for systems that cut the signal, and it blocks nothing: looking back is an excellent training ground, and it's exactly how you learn to spot the alarm earlier. Session 5 will help you with that."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "ATT.2.F1",
+        "texte": "Your attachment alarm rings faster than your thinking, and it prefers lots of false alarms to a single real threat missed. You don't choose when it rings: you choose what happens next."
+      },
+      "action": {
+        "declencheur": "the next time you notice one of the signs from your answer today (the body, thoughts, or actions).",
+        "action": "measure the time: ask yourself \"how long had my alarm been ringing before I noticed it?\". Just the question, with no fixing and no judging. You've just made your first measurement of the window.",
+        "variante": "tell «p» about the fire alarm image (it prefers false alarms, that's its job) and ask each other: is yours more of a loud one, or more of a quiet one?"
+      },
+      "aDemain": "Tomorrow, you'll draw the map of your triggers, and you'll find that the most powerful ones are things that don't happen."
+    },
+    {
+      "numero": 2,
+      "titre": "the map of your triggers",
+      "rappels": [
+        {
+          "id": "ATT.2.S2.R1",
+          "type": "qcm",
+          "question": "Why does your alarm prefer false alarms?",
+          "options": [
+            "Because it's badly set",
+            "Because a false alarm costs the system less than a real threat missed",
+            "Because it loves drama",
+            "Because it doesn't prefer anything at all"
+          ],
+          "bonneReponse": 1,
+          "feedback": "that's how a survival system normally works. Accepting it already means resenting it less."
+        },
+        {
+          "id": "ATT.2.S2.R2",
+          "type": "vrai_faux",
+          "affirmation": "The goal of this level is to stop the alarm from ringing.",
+          "bonneReponse": false,
+          "feedback": "the goal is to open the window between the alarm and the action. The alarm itself will ring all your life, and that's a good thing: it's what protects your bonds."
+        }
+      ],
+      "fiche": {
+        "titre": "your favorite triggers are things that don't happen",
+        "resume": "Every alarm has its sensors, and yours are tuned by your history and your current relationship. **A trigger spotted in advance loses half its power to surprise.** But **your most powerful triggers are non-events**: the message that doesn't come, the question that isn't asked. And **internal triggers** (tiredness, stress, hunger) don't set anything off on their own, but they **lower the threshold** of your alarm.",
+        "contenu": "Every alarm has its sensors, and yours are custom-tuned, by your history (level 1) and by your current relationship. Research recommends mapping them, because **a trigger spotted in advance loses half its power to surprise**.\n\nThere are the visible triggers: a sharper tone, a delay, a change of plans, physical distance, the mention of someone unfamiliar. But here's what the map almost always reveals: **your most powerful triggers are non-events**. The message that doesn't come. The question that isn't asked (\"so, how was your interview?\"). The usual gesture that gets skipped. The attachment alarm has a particular quirk: it **rings for absences**, and that makes sense: its question is about availability, and nothing says \"unavailable\" like emptiness.\n\nOne last setting, almost always ignored: **internal triggers**. Tiredness, stress, hunger, a rough patch don't set anything off on their own, but they **lower the threshold of your alarm**. The same silence from «p» that does nothing to you on a rested Saturday can hurt a lot on a Tuesday night in a busy week. That's not inconsistency: it's **a threshold that moves**. Knowing this will keep you from hunting for a culprit where there's only tiredness.",
+        "source": "Source : Levine et Heller (Attached, la connaissance de ses déclencheurs)."
+      },
+      "exercices": [
+        {
+          "id": "ATT.2.S2.E1",
+          "type": "tri",
+          "consigne": "Sort each item: \"external trigger\" or \"internal trigger\".",
+          "categories": ["external trigger", "internal trigger"],
+          "items": [
+            { "texte": "A sharper tone than usual", "categorie": 0 },
+            { "texte": "A week of sleeping 5 hours a night", "categorie": 1 },
+            { "texte": "A plan changed at the last minute", "categorie": 0 },
+            { "texte": "A period of doubt at work", "categorie": 1 },
+            {
+              "texte": "The mention of someone you don't know",
+              "categorie": 0
+            },
+            { "texte": "Skipping lunch and stringing meetings together", "categorie": 1 }
+          ],
+          "feedback": "internal triggers don't set anything off on their own: they lower the threshold. The big alerts are almost always a duo: an external one, even a tiny one, landing on an internal one that's already settled in."
+        },
+        {
+          "id": "ATT.2.S2.E2",
+          "type": "qcm",
+          "question": "A non-event is:",
+          "options": [
+            "An event of no importance",
+            "Something expected that doesn't happen (a message, a question, a usual gesture) and sets off the alarm through the emptiness it leaves",
+            "An event canceled by mutual agreement",
+            "An invention of therapists"
+          ],
+          "bonneReponse": 1,
+          "feedback": "and it's the hardest trigger to spot, precisely because there's nothing to point to. Nobody did anything: something was just missing. Naming it is the only way to get through it cleanly."
+        },
+        {
+          "id": "ATT.2.S2.E3",
+          "type": "vrai_faux",
+          "affirmation": "If I react differently to the same behavior from «p» depending on the day, it means I'm an unstable person.",
+          "bonneReponse": false,
+          "feedback": "your threshold moves with your inner state, it's mechanical. And this sentence, said to «p» at the right moment (\"my threshold is low tonight, I'm running on empty\"), defuses more evenings than you'd imagine: it replaces an accusation with information."
+        },
+        {
+          "id": "ATT.2.S2.E4",
+          "type": "qcm",
+          "contexte": "On the morning of an important interview for you, «p» heads off to work, simply saying \"see you tonight\", without a word about your interview. All morning, a small disappointment stays with you.",
+          "question": "What did your alarm go off on?",
+          "options": [
+            "Nothing: you're making it up",
+            "A non-event: the expected word of encouragement didn't come, and the emptiness was read as a signal about the bond",
+            "A flagrant betrayal",
+            "The interview itself"
+          ],
+          "bonneReponse": 1,
+          "feedback": "notice this: «p» did nothing. That's exactly what makes non-events so easy to brood over and so hard to say out loud: there's nothing to blame, just a lack to feel. Yet there is a simple way to say it: \"I missed hearing a word from you this morning\". Information, not a trial."
+        },
+        {
+          "id": "ATT.2.S2.E5",
+          "type": "remise_en_ordre",
+          "consigne": "Put the chain of an alert in order, from the outside world to you.",
+          "items": [
+            "The window opens: you get to choose what comes next",
+            "An event or an emptiness occurs",
+            "The alarm rings: your first signal appears",
+            "Your system translates it into a question about the bond (\"do I matter?\")",
+            "An urge to act rises: check, follow up, shut down"
+          ],
+          "ordreCorrect": [1, 3, 2, 4, 0],
+          "feedback": "the decisive step is the second one, the translation. It's never the raw event that rings, it's what it seems to say about the bond. Two people, the same event, two translations, two completely different alarms: that's why «p» doesn't react like you, and the other way around."
+        }
+      ],
+      "memo": {
+        "id": "ATT.2.F2",
+        "texte": "Your most powerful triggers are often non-events: the attachment alarm rings for absences. And your threshold moves with your inner state: the same situation rings twice as loud on a tired day."
+      },
+      "action": {
+        "declencheur": "tonight, in a calm moment.",
+        "action": "write your express map in 5 lines: your 3 most reliable external triggers, your most sensitive non-event, and your main internal trigger (tiredness, stress, hunger...). Keep it: it will come back in level 4, for broader work.",
+        "variante": "each of you shares just 1 trigger from your map, the least accusatory one, phrased as simple information (\"my alarm rings fast when a plan changes at the last minute\"), never as a reproach."
+      },
+      "aDemain": "Tomorrow, the most spectacular piece of the engine: why your system, in order to bring «p» closer, sometimes picks gestures that do exactly the opposite."
+    },
+    {
+      "numero": 3,
+      "titre": "protest, a question of love badly asked",
+      "rappels": [
+        {
+          "id": "ATT.2.S3.R1",
+          "type": "qcm",
+          "question": "A non-event is:",
+          "options": [
+            "A missed event",
+            "Something expected that doesn't happen, and that the alarm reads as a signal about the bond",
+            "An evening canceled by mutual agreement",
+            "A day without an argument"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.2.S3.R2",
+          "type": "vrai_faux",
+          "affirmation": "Tiredness or stress can set off an alert all on their own, with no outside event at all.",
+          "bonneReponse": false,
+          "feedback": "they lower the threshold, they don't ring on their own. It's the internal + external duo (even a tiny one) that makes the big alerts."
+        }
+      ],
+      "fiche": {
+        "titre": "protest, a question of love badly asked",
+        "resume": "When the alarm rings and nothing calms it, the system turns up the volume: that's **protest**. Under every protest gesture, the same question: **are you there for me?** And beneath it, **the fear of losing the bond**. The paradox: **protest wants to bring you closer, and it pushes away**. For an alarm on alert, a negative response beats no response. Protest seeks the bond, **never to control the other person**.",
+        "contenu": "What does the system do when the alarm rings and nothing calms it? It turns up the volume. Research calls this **protest**: the second gear of the attachment system. In adults, its forms are well known: following up in a barrage, watching (the phone, the last-seen time), punishing with distance or silence, keeping score (\"it's always me who...\"), provoking a reaction (making yourself less available on purpose, mentioning someone else), threatening to leave without meaning it.\n\nUnder each of these gestures, always the same question: **are you there for me?** If you've done the Communication and listening dimension, you learned in level 8 to hear this question under the words; here's the engine that produces it. And under the question, the basic emotion, almost always the same: **the fear of losing the bond**. Anger, blame, coldness are just the forms it takes.\n\nHere is the paradox at the heart of this level: **protest wants to bring you closer, and it pushes away**. The system keeps at it for a precise reason: an argument, a reproach, even a hurtful coldness proves that the bond still responds. For an alarm on alert, **a negative response is better than no response at all**. It's a logic that hurts, but it is a logic.\n\nOne clear boundary to finish: protest aims to restore a bond, **never to monitor or control the other person**. Going through a phone, demanding accounts, isolating: that's no longer attachment, that's control, and the Trust and support dimension devotes an entire level to it.",
+        "source": "Sources : Bowlby (la protestation), Levine et Heller (Attached, les comportements de protestation)."
+      },
+      "exercices": [
+        {
+          "id": "ATT.2.S3.E1",
+          "type": "qcm",
+          "question": "The question hidden under every protest behavior:",
+          "options": [
+            "\"Who's right?\"",
+            "\"Are you there for me?\"",
+            "\"Why are you doing this to me?\"",
+            "\"What did I do?\""
+          ],
+          "bonneReponse": 1,
+          "feedback": "5 words, always the same, in very different forms. From today on, you have the key to reading them, and it's useful for you first."
+        },
+        {
+          "id": "ATT.2.S3.E2",
+          "type": "tri",
+          "consigne": "Sort each reaction: \"protest\" or \"simple signal\".",
+          "categories": ["protest", "simple signal"],
+          "items": [
+            { "texte": "Sending a fourth message that just says \"?\"", "categorie": 0 },
+            {
+              "texte": "Saying \"your evening with no news worried me, can you let me know next time?\"",
+              "categorie": 1
+            },
+            {
+              "texte": "Answering in one-word replies all evening to make a point",
+              "categorie": 0
+            },
+            {
+              "texte": "Checking «p»'s last-seen time several times",
+              "categorie": 0
+            },
+            {
+              "texte": "Asking \"I'd need 10 minutes of real conversation tonight, is that possible?\"",
+              "categorie": 1
+            },
+            {
+              "texte": "Dropping into the conversation, on purpose, the name of someone who finds you attractive",
+              "categorie": 0
+            }
+          ],
+          "feedback": "the simple signal gives the 2 pieces of information that matter: what's happening in you, and what you're asking for. Protest hides both and waits for «p» to guess. And nobody passes a test they don't know they're taking."
+        },
+        {
+          "id": "ATT.2.S3.E3",
+          "type": "association",
+          "consigne": "Match each form of protest with the fear it hides.",
+          "gauche": [
+            "The reproach that lands at 11 p.m. (\"anyway, I come after everything else\")",
+            "Applied coldness (\"no no, everything's fine\")",
+            "Keeping score (\"that's the 3rd time I've been the one to call\")"
+          ],
+          "droite": [
+            "The fear of showing that it hurt",
+            "The fear that the bond is now held by just one end",
+            "The fear of not mattering"
+          ],
+          "paires": [[0, 2], [1, 0], [2, 1]],
+          "feedback": "translate the form into a fear, and protest becomes readable. In yourself first: that's the work of this level. In «p», that will be the work of level 3, with tweezers and no labels."
+        },
+        {
+          "id": "ATT.2.S3.E4",
+          "type": "qcm",
+          "contexte": "«p» comes home from the gym 1 hour late, without a message. When «p» walks in, you barely say hello and attack the dishes in pointed silence.",
+          "question": "What did your system just do?",
+          "options": [
+            "A well-earned break",
+            "A protest through distance: punishing silence with silence, secretly hoping «p» will come looking for contact",
+            "A clear communication of your needs",
+            "Nothing: the dishes had to be done"
+          ],
+          "bonneReponse": 1,
+          "feedback": "reread the end of option b: \"secretly hoping «p» will come looking for contact\". That's the central point: protest is a test the other person doesn't know they're taking. The simple signal says it all in one sentence: \"1 hour with no message, my alarm went off: a text next time?\". Same information, nothing to guess."
+        },
+        {
+          "id": "ATT.2.S3.E5",
+          "type": "qcm_multi",
+          "question": "Why does the system sometimes prefer an argument to silence (2 answers)?",
+          "options": [
+            "Because a response, even a negative one, proves the bond still responds",
+            "Because arguments are pleasant",
+            "Because for an alarm on alert, no response is worse than conflict",
+            "Because anger solves underlying problems"
+          ],
+          "bonnesReponses": [0, 2],
+          "feedback": "a and c say the same thing from 2 angles, and that's the paradox to remember: protest gets a proof of the bond, but it damages the bond along the way. There's a less costly way to get the same proof: the simple signal. You just saw it in the previous exercise, in a single sentence."
+        }
+      ],
+      "memo": {
+        "id": "ATT.2.F3",
+        "texte": "Protest always asks the same question while hiding it: are you there for me? It wants to bring you closer and it pushes away, because a negative response reassures the alarm more than no response at all."
+      },
+      "action": {
+        "declencheur": "the next time you catch yourself in the middle of protest (a barrage of messages, a pointed silence, a jab), or right after.",
+        "action": "translate it under your breath into its original question: \"I'm asking: are you there for me?\". Nothing else. The translation alone already changes what comes next, and often the tone.",
+        "variante": "away from any tension, tell each other your signature protest (the form it takes in you), as a simple description, with a bit of humor if possible. Named when you're calm, it becomes recognizable when you're not."
+      },
+      "aDemain": "Tomorrow, the other button of the engine: the one that shuts everything down by force, and why «p»'s flaws show up right when you get closer."
+    },
+    {
+      "numero": 4,
+      "titre": "the extinguisher",
+      "rappels": [
+        {
+          "id": "ATT.2.S4.R1",
+          "type": "qcm",
+          "question": "Under a protest behavior, the hidden question is:",
+          "options": [
+            "\"Are you there for me?\"",
+            "\"Who's in charge here?\"",
+            "\"Why me?\"",
+            "\"Do you love me more than your job?\""
+          ],
+          "bonneReponse": 0
+        },
+        {
+          "id": "ATT.2.S4.R2",
+          "type": "vrai_faux",
+          "affirmation": "Going through «p»'s phone is a normal form of attachment protest.",
+          "bonneReponse": false,
+          "feedback": "protest aims to restore a bond, never to monitor. Going through a phone, demanding accounts, isolating are control: the line is clear, and the Trust and support dimension devotes an entire level to it."
+        }
+      ],
+      "fiche": {
+        "titre": "the flaws that show up right at the wrong moment",
+        "resume": "The alarm has a second button, just as automatic: **forced shutdown**. First thing: **deactivation is not calm**. It's a muffled alarm, and the body stays activated. Second thing: look at **the calendar**. «p»'s flaws and the urge for space often arrive **right when intimacy rises**. The safeguard: a deep doubt persists when things are calm, an extinguisher doubt appears in the heat of the moment and fades with distance.",
+        "contenu": "The alarm has a second button, just as automatic: **forced shutdown**. Research describes deactivation strategies, the methods of systems that cut the signal: devaluing the bond (\"maybe we're not so compatible\"), thinking back to an ex or an imaginary ideal person, listing «p»'s flaws, diving into work or screens, keeping one foot out the door (\"I'd rather not project too much\").\n\nThe first thing to know, and it's surprising: **deactivation is not calm**. It's an alarm being muffled. Studies on emotion suppression show that hiding what you feel keeps your body activated, or even increases it. **The person who looks detached is often the most activated person in the room**, exactly like the \"indifferent\" babies from level 1.\n\nThe second thing, more unsettling: watch **the calendar**. «p»'s flaws that suddenly pop up, the ex who comes back to mind, the sudden urge for space show up with surprising regularity **right when intimacy rises**: after a really good weekend, a deep conversation, a project that commits you. That precise moment is the mark of the extinguisher: the system puts out **what is starting to matter too much**, because what matters can hurt.\n\nThe essential safeguard: not every doubt is an extinguisher. **A deep doubt persists when things are calm**, far from moments of intimacy; **an extinguisher doubt appears in the heat of the moment**, right after getting closer, and disappears when distance returns. The calendar is your best detector, and it's not there to condemn anyone: not «p», not you.",
+        "source": "Sources : Levine et Heller (Attached, les stratégies de désactivation), Gross et Levenson (la suppression émotionnelle et l'activation physiologique)."
+      },
+      "exercices": [
+        {
+          "id": "ATT.2.S4.E1",
+          "type": "qcm",
+          "question": "Deactivation is:",
+          "options": [
+            "The natural absence of an alarm in some people",
+            "A way of handling the alarm by forced shutdown: cutting off, pulling away, devaluing so as not to feel",
+            "Proof of definitive lost love",
+            "A meditation technique"
+          ],
+          "bonneReponse": 1,
+          "feedback": "it's the engine's second automatic button, the exact mirror of protest. Both handle the same alarm: one turns up the volume, the other cuts it by force. Neither puts out the underlying question."
+        },
+        {
+          "id": "ATT.2.S4.E2",
+          "type": "association",
+          "consigne": "Match each deactivation strategy with what it tries to put out.",
+          "gauche": [
+            "Listing «p»'s flaws",
+            "Thinking back to an ex or an imaginary ideal person",
+            "Diving into work right after an intimate conversation",
+            "Keeping one foot out the door, never projecting too much"
+          ],
+          "droite": [
+            "The echo of what was just shared",
+            "The momentum that's growing too fast",
+            "The possible pain of a real loss",
+            "The risk of truly betting on the present"
+          ],
+          "paires": [[0, 1], [1, 3], [2, 0], [3, 2]],
+          "feedback": "each tool puts out something specific, and always for the same reason: what matters can hurt. Deactivation is a protection, not an absence of love. This sentence will come back in level 3, when it's about reading «p» without getting it wrong."
+        },
+        {
+          "id": "ATT.2.S4.E3",
+          "type": "vrai_faux",
+          "affirmation": "A person in the middle of deactivation feels less stress than a person in the middle of protest.",
+          "bonneReponse": false,
+          "feedback": "suppression keeps the body activated, or even increases it. The difference is in what shows, not in the intensity. It's the adult version of the \"indifferent\" babies from level 1: the facade lies, the body doesn't."
+        },
+        {
+          "id": "ATT.2.S4.E4",
+          "type": "qcm",
+          "contexte": "You've just had your best weekend together in months. On Monday morning, on the train, you catch yourself running through a list of «p»'s flaws in your head, with unusual sharpness.",
+          "question": "How do you read it?",
+          "options": [
+            "The weekend opened your eyes: these flaws are a discovery",
+            "The calendar gives away an extinguisher: intimacy just went up a notch, and the system is putting out what's starting to matter too much",
+            "You need to talk to «p» right away, list in hand",
+            "It's a sign you need to break up"
+          ],
+          "bonneReponse": 1,
+          "feedback": "ask yourself just one question: did these \"flaws\" exist on Friday? Yes, and they didn't bother you. The weekend changed the picture, not «p». Note it without judging yourself: you just watched the extinguisher work live, and that's exactly the skill this level promised."
+        },
+        {
+          "id": "ATT.2.S4.E5",
+          "type": "qcm_multi",
+          "question": "How do you tell a deep doubt from an extinguisher doubt (2 answers)?",
+          "options": [
+            "A deep doubt persists when things are calm, far from moments of intimacy",
+            "An extinguisher doubt appears right after getting closer and disappears when distance returns",
+            "A real doubt is always final",
+            "Every doubt means you should break up"
+          ],
+          "bonnesReponses": [0, 1],
+          "feedback": "a and b together make up the calendar detector. And if the detector says \"deep doubt\", that's not a condemnation either: it's information that deserves a space of its own (a calm conversation, professional support if needed). The detector sheds light, it doesn't judge."
+        }
+      ],
+      "memo": {
+        "id": "ATT.2.F4",
+        "texte": "Deactivation is not calm: it's an alarm shut off by force, and the body stays activated. Doubts that appear right after getting closer are often extinguishers: check the calendar before you believe them."
+      },
+      "action": {
+        "declencheur": "the next time a doubt, an urge for distance, or a list of flaws shows up about «p».",
+        "action": "the calendar reflex: ask yourself \"what happened between us in the last 48 hours?\". If the answer is \"we got closer\", you're probably holding an extinguisher: note it, and wait 2 days before giving it any credit.",
+        "variante": "share the calendar idea with «p», and agree on a rule: each of you applies it only to yourself. \"I think my extinguisher is running\" is a confidence; \"that's your extinguisher\" is a stamp, and you know from level 1 what to do with those (magnifying glass, not stamp)."
+      },
+      "aDemain": "Tomorrow, everything comes together: feel, name, choose, the window that keeps the alarm from taking the wheel."
+    },
+    {
+      "numero": 5,
+      "titre": "the window between the alarm and the wheel",
+      "rappels": [
+        {
+          "id": "ATT.2.S5.R1",
+          "type": "qcm",
+          "question": "The calendar detector is used to:",
+          "options": [
+            "Plan vacations",
+            "Spot extinguisher doubts, which appear right after getting closer and fade with distance",
+            "Count arguments",
+            "Prove that «p» is wrong"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "ATT.2.S5.R2",
+          "type": "vrai_faux",
+          "affirmation": "Behind a perfectly detached facade, the body can be as activated as during a crying fit.",
+          "bonneReponse": true,
+          "feedback": "suppression keeps the activation going. The facade can lie, the body can't."
+        }
+      ],
+      "fiche": {
+        "titre": "the window between the alarm and the wheel",
+        "resume": "You know the engine: the alarm, its sensors, its 2 buttons. The method has 3 steps. **Feel**: your first signal is your personal detector. **Name**: put words on it, because **naming an emotion reduces its intensity**. **Choose**: the simple signal, a chosen wait, or nothing at all. The window will open rarely at first, then more and more. Each opening teaches your system that **an alarm can ring without driving**.",
+        "contenu": "You now know the engine: the alarm (session 1), its sensors (session 2), its 2 automatic buttons (sessions 3 and 4). What's left is the skill that keeps this level's promise: **seeing it light up live, before it takes the wheel**.\n\nThe method has 3 steps. **Feel**: your first signal, identified in session 1 (the body, thoughts, or actions), is your personal detector. The better you know it, the more seconds you gain. **Name**: put words on it, under your breath or in your head (\"my alarm is ringing\", \"protest incoming\", \"extinguisher running\"). This isn't a small detail: studies have shown that **naming an emotion reduces its measurable intensity.** Putting a word on it already slows it down. **Choose**, finally: once the alarm is named, 3 roads open up: the simple signal (the information plus the request), the chosen wait (\"I'll let 20 minutes go by and check back in\"), or nothing at all if the alert was false.\n\nStay honest about the goal: **the window will open rarely at first, then more and more often**. Each opening counts double: for the situation, and for your system, which records that **an alarm can ring without driving**. That's exactly safety being built, experience by experience.\n\nAnd here's the next stretch of the journey: your alarm doesn't exist on its own, «p»'s rings too. In level 3, you turn the magnifying glass around: «p»'s alarm exists too, with other sensors and other buttons, and you'll learn to read what its reactions protect, without ever sticking on a label.",
+        "source": "Sources : Lieberman et al. (2007, l'affect labeling), Levine et Heller (Attached)."
+      },
+      "exercices": [
+        {
+          "id": "ATT.2.S5.E1",
+          "type": "qcm",
+          "question": "The 3 steps of the window:",
+          "options": [
+            "Analyze, accuse, conclude",
+            "Feel, name, choose",
+            "Wait, hope, explode",
+            "Flee, return, start over"
+          ],
+          "bonneReponse": 1,
+          "feedback": "in that order, and the order matters: you can't name what you haven't felt, or choose what you haven't named. Your first signal (session 1) is the way in to everything else."
+        },
+        {
+          "id": "ATT.2.S5.E2",
+          "type": "remise_en_ordre",
+          "consigne": "Put a well-handled alert in order.",
+          "items": [
+            "The recording: 3 seconds to notice \"I just did it\"",
+            "The signal: tight throat in front of the silent phone",
+            "The quick sort: real uncertainty, or low threshold tonight?",
+            "The name: \"my alarm is ringing\"",
+            "The chosen road: simple signal, wait, or nothing"
+          ],
+          "ordreCorrect": [1, 3, 2, 4, 0],
+          "feedback": "the most forgotten step is the last one. Taking 3 seconds to notice \"I just did it\" is what turns a stroke of luck into a skill: your system needs to be shown its own wins in order to repeat them."
+        },
+        {
+          "id": "ATT.2.S5.E3",
+          "type": "qcm",
+          "contexte": "You're side by side on the couch. «p» reads a message, smiles, puts the phone down without a word. You feel heat rising in your chest and a sharp question forming.",
+          "question": "Window open: what does the handled version look like?",
+          "options": [
+            "Ask the sharp question right away, while it's hot",
+            "Feel (the heat), name (\"alarm, probably a false alert\"), then choose: nothing at all, or a light signal (\"that message made you smile?\") in a tone of curiosity, not investigation",
+            "Pick up your own phone and smile too, to even things out",
+            "Leave the room with dignity"
+          ],
+          "bonneReponse": 1,
+          "feedback": "notice that the simple signal can be tiny, and even light. The window doesn't always lead to a big conversation: most of the time, it leads to 3 words said in the right tone, or to nothing at all. That's what an alarm that rings without driving looks like."
+        },
+        {
+          "id": "ATT.2.S5.E4",
+          "type": "vrai_faux",
+          "affirmation": "If my protest goes off before I've seen anything coming, the work of this level has failed.",
+          "bonneReponse": false,
+          "feedback": "the window is often missed, especially at the start, and looking back counts just as much: naming afterward (\"that was my protest, the real question was: are you there for me?\") repairs the situation and trains your system for next time. Missing and then naming is worth far more than never missing because you aren't looking."
+        },
+        {
+          "id": "ATT.2.S5.E5",
+          "type": "qcm_multi",
+          "question": "What really makes the window bigger over time (2 answers)?",
+          "options": [
+            "Knowing your first signal by heart",
+            "Waiting for the day the alarm never rings again",
+            "Every alert you name, even afterward",
+            "Demanding that «p» never set anything off again"
+          ],
+          "bonnesReponses": [0, 2],
+          "feedback": "the raw material is repetition, not perfection. And watch out for option d, the classic trap: handing your window over to the other person means asking the world never to ring again. What «p» can really offer (and you to «p») is safety, not silence: level 5 of this dimension is entirely devoted to it."
+        }
+      ],
+      "memo": {
+        "id": "ATT.2.F5",
+        "texte": "Feel, name, choose: the window between the alarm and the wheel opens through repetition, not perfection. Every alert you name, even afterward, teaches your system that an alarm can ring without driving."
+      },
+      "action": {
+        "declencheur": "tonight, as you close the app.",
+        "action": "take your first signal (session 1, the app shows it back to you) and write your prediction for this level: \"at the next alert, I bet I'll notice [my signal] and that I'll get as far as the step [naming / choosing / only afterward]\". Aim for an honest prediction rather than an ambitious one: it's there to help you know yourself, not to grade you. Level 3 will open by checking it: it's an appointment.",
+        "variante": "share your predictions, each your own, and give each other the right to say \"alarm\" out loud this week, each for yourself only. It's a word of information, never a word of accusation.",
+        "rappelStockage": {
+          "exerciceId": "ATT.2.S1.E5",
+          "etiquette": "Your first signal (session 1)"
+        },
+        "saisie": {
+          "id": "ATT.2.S5.PRED",
+          "etiquette": "Your prediction",
+          "placeholder": "At the next alert, I bet I'll notice... and that I'll get as far as the step..."
+        }
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "ATT.2.Q1",
+        "type": "qcm",
+        "question": "The one question your attachment system watches for all the time:",
+        "options": [
+          "\"Am I right?\"",
+          "\"Is the person who matters available if I need them?\"",
+          "\"Am I performing well?\"",
+          "\"Is everything perfect?\""
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.2.Q2",
+        "type": "qcm",
+        "question": "Your alarm prefers false alarms because:",
+        "options": [
+          "It's defective",
+          "A false alarm costs the system less than a real threat missed",
+          "It likes being right",
+          "It doesn't prefer anything"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.2.Q3",
+        "type": "qcm",
+        "question": "A non-event is:",
+        "options": [
+          "A boring event",
+          "Something expected that doesn't happen, and sets off the alarm through the emptiness it leaves",
+          "An appointment canceled by mutual agreement",
+          "A day without conflict"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.2.Q4",
+        "type": "vrai_faux",
+        "affirmation": "The threshold of my alarm is fixed: the same event produces the same reaction, whatever my inner state.",
+        "bonneReponse": false
+      },
+      {
+        "id": "ATT.2.Q5",
+        "type": "qcm",
+        "question": "The question hidden under every protest behavior:",
+        "options": [
+          "\"Who started it?\"",
+          "\"Are you there for me?\"",
+          "\"Why won't you change?\"",
+          "\"What am I worth?\""
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.2.Q6",
+        "type": "qcm",
+        "question": "The paradox of protest:",
+        "options": [
+          "It's always effective",
+          "It wants to bring you closer and it pushes away, because a negative response reassures the alarm more than no response at all",
+          "It only exists in anxious people",
+          "It disappears with age"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.2.Q7",
+        "type": "qcm",
+        "question": "Deactivation is:",
+        "options": [
+          "A genuine, lasting calm",
+          "A forced shutdown of the alarm: the facade detaches, the body stays activated",
+          "The absence of an attachment system",
+          "Proof of superior maturity"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.2.Q8",
+        "type": "qcm",
+        "question": "A doubt about your relationship appears the day after a moment of great closeness, then fades on its own 2 days later. The most likely reading:",
+        "options": [
+          "It was a deep doubt to deal with urgently",
+          "It was a sign you need to break up",
+          "It was probably an extinguisher: the calendar (right after getting closer, gone with distance) is the detector",
+          "Doubts never have a cause"
+        ],
+        "bonneReponse": 2
+      },
+      {
+        "id": "ATT.2.Q9",
+        "type": "qcm",
+        "question": "In the strange situation experiment, the baby who shows nothing when the parent leaves:",
+        "options": [
+          "Is the calmest in the group",
+          "Is using a strategy (cutting the signal): the stress, measured in the body, is very real",
+          "Has no attachment system",
+          "Proves that attachment depends on temperament"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "ATT.2.Q10",
+        "type": "qcm",
+        "question": "\"Being secure\", in terms of the 2-dimension map, is:",
+        "options": [
+          "A badge earned once and for all",
+          "A region where you are right now: the coordinates move with relationships and periods of life",
+          "Never needing anyone again",
+          "A trait you're born with"
+        ],
+        "bonneReponse": 1
+      }
+    ],
+    "messageValidation": "Level 2 complete: you now know how to hear your alarm, read its sensors, and recognize its 2 buttons, protest and the extinguisher. In level 3, you turn the magnifying glass around: «p»'s alarm exists too, with other sensors and other buttons, and you'll learn to read what its reactions protect, without ever sticking on a label. Your prediction from session 5 is waiting for you there.",
+    "messageEchec": "Not yet, and that's normal: this level describes a precise mechanism, and it takes a few passes to sink in. Your 5 memo cards sum up everything essential. Reread them calmly, then try again whenever you like: the questions will be waiting for you in a different order."
+  },
+  "special": null
+}

@@ -1,0 +1,677 @@
+{
+  "id": "COM.4",
+  "dimension": "communication",
+  "niveau": 4,
+  "titre": "the four horsemen and their antidotes",
+  "phase": "pratiquer",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "the first horseman, criticism",
+      "rappels": [
+        {
+          "id": "COM.4.S1.R1",
+          "type": "qcm",
+          "question": "\"When..., I feel..., because I need...\": what is this the structure of?",
+          "options": ["An excuse", "An I-message", "A demand", "A compliment"],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.4.S1.R2",
+          "type": "vrai_faux",
+          "affirmation": "\"You're selfish\" is an observation a camera could have filmed.",
+          "bonneReponse": false,
+          "feedback": "a camera films actions, not judgments. That is exactly the difference with today's horseman."
+        },
+        {
+          "id": "COM.4.S1.R3",
+          "type": "qcm",
+          "question": "What shows that a request was really a demand:",
+          "options": [
+            "The words used",
+            "What happens after a no",
+            "How long it is",
+            "The moment chosen"
+          ],
+          "bonneReponse": 1
+        }
+      ],
+      "fiche": {
+        "titre": "criticism is not a complaint, and the difference matters",
+        "resume": "The first horseman is **criticism**. Don't confuse it with a complaint: **a complaint targets a specific behavior**, **criticism attacks the person**, and no one can change who they are on command. Surprising finding: **happy couples complain a lot**, but they very rarely criticize. And you already have the antidote to criticism: **the I-message from level 3**. Promise kept.",
+        "contenu": "Researchers filmed couples for decades. They spotted 4 behaviors. Once they settle in, they almost always signal a breakup ahead. They are called the four horsemen. The first one is **criticism**, and you must not confuse it with a complaint.\n\n**A complaint targets a specific behavior**: \"the groceries aren't done and guests arrive in 3 hours, I need us to get on it.\" **Criticism attacks the person**: \"you're hopeless at organizing.\" A complaint says \"what you did is a problem.\" Criticism says \"who you are is a problem.\" And since no one can change who they are on command, criticism produces only one thing: defensiveness.\n\nSurprising finding: **happy couples complain a lot**, sometimes more than others. They just very rarely criticize. Complaining cleanly is even **an act of trust**: I tell you what's wrong because I believe we can fix it.\n\nAnd the official antidote to criticism is already in your toolbox: **the I-message from level 3**. Camera observation, true feeling, need. Promise kept.",
+        "source": "Source : Gottman, Les couples heureux ont leurs secrets."
+      },
+      "exercices": [
+        {
+          "id": "COM.4.S1.E1",
+          "type": "qcm",
+          "question": "The difference between criticism and a complaint:",
+          "options": [
+            "Criticism is said louder",
+            "Criticism attacks the person, a complaint targets a specific behavior",
+            "A complaint is always polite",
+            "There isn't one, they're the same"
+          ],
+          "bonneReponse": 1,
+          "feedback": "\"you did X\" can be discussed, repaired, changed. \"You are X\" leaves only one option: defend yourself. It all comes down to the verb \"to be.\""
+        },
+        {
+          "id": "COM.4.S1.E2",
+          "type": "tri",
+          "consigne": "Sort each sentence: criticism or complaint.",
+          "categories": ["criticism", "complaint"],
+          "items": [
+            { "texte": "\"You're such a space cadet, this is impossible.\"", "categorie": 0 },
+            {
+              "texte": "\"The trash hasn't gone out in 3 days, I need us to stick to the schedule.\"",
+              "categorie": 1
+            },
+            { "texte": "\"You only think about yourself.\"", "categorie": 0 },
+            {
+              "texte": "\"You returned the car with no gas, I broke down this morning, I need us to refill before it drops below a quarter tank.\"",
+              "categorie": 1
+            },
+            { "texte": "\"You don't care about anything anyway.\"", "categorie": 0 },
+            {
+              "texte": "\"The plants dried out while I was away, I'd like us to share the watering.\"",
+              "categorie": 1
+            }
+          ],
+          "feedback": "look at what the complaints are made of: a specific fact, sometimes a feeling, a need. And what the criticisms are made of: the verb \"to be,\" \"always,\" \"anyway.\" Two very different ways to say the same frustration."
+        },
+        {
+          "id": "COM.4.S1.E3",
+          "type": "vrai_faux",
+          "affirmation": "Happy couples complain less than other couples.",
+          "bonneReponse": false,
+          "feedback": "that's today's surprising idea, and the research is clear: they complain just as much, sometimes more. They criticize less. Keeping complaints to yourself doesn't protect a couple, it deprives it of important information."
+        },
+        {
+          "id": "COM.4.S1.E4",
+          "type": "qcm",
+          "contexte": "«p» bought a $300 gadget without telling you, even though the month's budget is tight.",
+          "question": "The complaint version:",
+          "options": [
+            "\"You're incapable of controlling yourself with money.\"",
+            "\"$300 without talking about it stresses me out, I need us to give each other a heads-up for purchases over $100.\"",
+            "\"It's always the same with you anyway.\"",
+            "Say nothing and grit your teeth."
+          ],
+          "bonneReponse": 1,
+          "feedback": "the second answer has a specific fact, a feeling, a need and even a concrete request: all of level 3 in one sentence. The first and the third attack the person and generalize. The last one sets the stage for the fourth horseman, which you'll meet in session 4."
+        },
+        {
+          "id": "COM.4.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Your most frequent horseman, honestly:",
+          "options": [
+            "Criticism: when you're at your limit, you aim at the person",
+            "Defensiveness: you defend your case point by point",
+            "Contempt: sarcasm, sighs, eye-rolling",
+            "Stonewalling: you shut down and wait for it to pass"
+          ],
+          "feedbacksParOption": [
+            "it's the most common horseman. Good news: you already know its antidote, the I-message. Keep this choice in mind, session 5 will make it your personal mission.",
+            "it's your justification reflex from level 1, argument edition. Its antidote arrives tomorrow, and it's simpler than you think. Remember your choice: in session 5, it becomes your mission.",
+            "thank you for your honesty, it's the hardest horseman to admit to. Session 3 is devoted to it, and its antidote is unlike any other. Keep this choice for session 5.",
+            "shutting down has probably protected you often. Session 4 will show what it costs and what to replace it with. Remember your choice: in session 5, it becomes your mission."
+          ],
+          "autre": {
+            "label": "A mix, or none clearly",
+            "feedback": "horsemen often take turns depending on the situation. Watch yourself during this level: the one that shows up most often will be your main horseman, and session 5 will help you confirm it."
+          },
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "COM.4.F1",
+        "texte": "Criticism attacks the person (\"you are...\"), a complaint targets a specific behavior. Happy couples complain a lot and criticize little. Antidote: your I-message."
+      },
+      "action": {
+        "declencheur": "tonight, 5 quiet minutes, alone with a piece of paper or your notes.",
+        "action": "take the complaint that keeps coming up, the one you spotted in level 3, and write its two versions side by side: the criticism version (the one that comes out on its own, with its \"you are\" or its \"always\") and the complaint version (specific fact, feeling, need). Keep the second one handy.",
+        "variante": "if the chance comes up naturally, say the complaint version to «p», just once, and notice whether the response changes compared to the previous times."
+      }
+    },
+    {
+      "numero": 2,
+      "titre": "the second horseman, defensiveness",
+      "rappels": [
+        {
+          "id": "COM.4.S2.R1",
+          "type": "qcm",
+          "question": "Criticism is recognized by:",
+          "options": [
+            "Its volume",
+            "Its attack on the person (\"you are...\") rather than on a behavior",
+            "Its length",
+            "Its casual words"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.4.S2.R2",
+          "type": "vrai_faux",
+          "affirmation": "In couples who are doing well, people rarely complain.",
+          "bonneReponse": false,
+          "feedback": "they complain cleanly and often. It's criticism that is rare there, not complaints."
+        }
+      ],
+      "fiche": {
+        "titre": "defending yourself is an attack in disguise",
+        "resume": "The second horseman almost always shows up in response to the first. **Defensiveness** has two forms: the counterattack (\"what about you?\") and the innocent victim (\"I always get blamed for everything\"). It looks like a shield, but its hidden message is \"you're the problem,\" and the fight restarts. The antidote: **name your share of responsibility, even 2%**, before any explanation. Your side of the story then becomes **finally audible**.",
+        "contenu": "The second horseman almost always shows up in response to the first. **Defensiveness** takes two forms: the counterattack (\"and what about you, you think you're doing better?\") and the innocent victim (\"I didn't do anything, anyway I always get blamed for everything around here\").\n\nHere is what makes it surprising: **defense looks like a shield, but it is actually an attack**. Its hidden message is always the same: \"I'm not the problem, you are.\" The result: the other person charges back to prove otherwise, and the fight starts up again, worse than before. You may recognize your justification reflex from level 1, argument edition.\n\nThe antidote is a simple move: **take your share of responsibility, even a small one**. Not taking all the blame, not crushing yourself: find the 2% that is true and **name it first**. \"It's true, I said I'd take care of it and I let it slide.\" The effect is almost immediate: when a share is acknowledged, the attack has no reason to continue. And here's the paradox: your side of the story, the one you were so desperate to defend, **finally becomes audible**, because it comes after the acknowledgment instead of in place of it.",
+        "source": "Source : Gottman, Les couples heureux ont leurs secrets."
+      },
+      "exercices": [
+        {
+          "id": "COM.4.S2.E1",
+          "type": "qcm",
+          "question": "Defensiveness is:",
+          "options": [
+            "Answering calmly",
+            "Counterattacking or playing the innocent victim",
+            "Asking for a pause",
+            "Asking an open question"
+          ],
+          "bonneReponse": 1,
+          "feedback": "two forms, one horseman. The counterattack sends the attack back, the innocent victim sends it back with a sigh. In both cases, no one has been heard."
+        },
+        {
+          "id": "COM.4.S2.E2",
+          "type": "qcm",
+          "question": "Why does defending yourself almost always make things worse?",
+          "options": [
+            "Because it's rude",
+            "Because its hidden message is \"you're the problem,\" which restarts the attack",
+            "Because it takes too long",
+            "Because the method forbids it"
+          ],
+          "bonneReponse": 1,
+          "feedback": "that's today's surprising idea: defending is attacking. As long as each person sends the problem back to the other, the fight never stops."
+        },
+        {
+          "id": "COM.4.S2.E3",
+          "type": "qcm",
+          "contexte": "Rushed morning. «p» says, irritated: \"We're late again, you weren't ready on time.\"",
+          "question": "Your best first response:",
+          "options": [
+            "\"And yesterday, you spent 40 minutes in the bathroom.\"",
+            "\"That's true, I wasted time on my phone this morning. And I'd like us to get our things ready the night before, it would save us this.\"",
+            "\"We're not that late, you're exaggerating.\"",
+            "\"I didn't do anything special, it's always my fault anyway.\""
+          ],
+          "bonneReponse": 1,
+          "feedback": "the second answer names your share first, and only then proposes something. The order is everything: a proposal after the acknowledgment is a solution, the same proposal in place of the acknowledgment is a dodge. The first answer is a counterattack, the last plays the innocent victim, and the third is a minimization you've known since level 1."
+        },
+        {
+          "id": "COM.4.S2.E4",
+          "type": "tri",
+          "consigne": "Sort each sentence: defensiveness or share of responsibility.",
+          "categories": ["defensiveness", "share of responsibility"],
+          "items": [
+            { "texte": "\"And you, you think you're doing better?\"", "categorie": 0 },
+            { "texte": "\"That's true, I forgot to let you know.\"", "categorie": 1 },
+            { "texte": "\"I always get blamed for everything around here.\"", "categorie": 0 },
+            { "texte": "\"You're right on that point: I said yes without checking my calendar.\"", "categorie": 1 },
+            { "texte": "\"It's not on me, your brother changed the time.\"", "categorie": 0 },
+            { "texte": "\"My part in this is that I let it slide.\"", "categorie": 1 }
+          ],
+          "feedback": "the responsibility sentences have one thing in common: they start by looking at yourself. Even when the other person carries the biggest share of the blame, your small share named first changes the tone of everything that follows."
+        },
+        {
+          "id": "COM.4.S2.E5",
+          "type": "vrai_faux",
+          "affirmation": "Taking your share of responsibility means giving up your side of the story.",
+          "bonneReponse": false,
+          "feedback": "it's the opposite. Your share named first, your side becomes audible afterward. Without the share, your side is just one more defense, and no one listens to a defense."
+        }
+      ],
+      "memo": {
+        "id": "COM.4.F2",
+        "texte": "Defending yourself is an attack in disguise: the hidden message is \"you're the problem.\" Antidote: name your share, even 2%, before any explanation."
+      },
+      "action": {
+        "declencheur": "the next reproach you receive today, from «p» or anyone else.",
+        "action": "before any explanation, say out loud one true share, even a tiny one: \"it's true that I...\". Your explanation can wait 10 seconds, and it will be received much better.",
+        "variante": "on a topic that keeps coming up between you, say your share without being asked. One sentence, no \"but.\" Then watch what «p» does with this unexpected space."
+      }
+    },
+    {
+      "numero": 3,
+      "titre": "the third horseman, contempt",
+      "rappels": [
+        {
+          "id": "COM.4.S3.R1",
+          "type": "qcm",
+          "question": "The hidden message of every defensive response:",
+          "options": [
+            "\"I need time\"",
+            "\"I'm not the problem, you are\"",
+            "\"I agree\"",
+            "\"Let's talk about it later\""
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.4.S3.R2",
+          "type": "vrai_faux",
+          "affirmation": "Naming 2% of responsibility means taking 100% of the blame.",
+          "bonneReponse": false,
+          "feedback": "2% named disarms the attack, it doesn't sign a confession. The rest of your side comes right after, and it is finally heard."
+        }
+      ],
+      "fiche": {
+        "titre": "contempt, the most dangerous horseman, and its unexpected antidote",
+        "resume": "The third horseman has several faces: sarcasm, condescension, mockery, **eye-rolling with a sigh**. All of them say \"I'm looking down on you.\" **Contempt is the number 1 predictor of breakup**. It is born between fights, in the trial you hold against your partner in your head. Its antidote: **a culture of appreciation, about 5 positives for every 1 negative**. If it's constant and one-sided, **talk to a professional**.",
+        "contenu": "The third horseman has several faces: sarcasm (\"great, what a genius\"), cynicism, mocking imitations, condescension (\"forget it, you wouldn't understand\"), and its best-known gesture, **eye-rolling with a sigh**. All of them say the same thing: \"I'm looking down on you.\"\n\nAccording to research, **contempt is the number 1 predictor of breakup**, far ahead of the other horsemen, and it is almost absent from couples who last. It's the only one of which we can say: where it settles in, the bond wears down fast.\n\nWhat's surprising is where it is born. Contempt isn't born during fights: **it is born between them**, in what you tell yourself in your head, the day you start spotting «p»'s flaws and silently putting them on permanent trial. The eye-roll is only the visible part.\n\nIts antidote is therefore **a habit, not a comeback**: a culture of appreciation. Researchers observed that stable couples keep about **5 positive interactions for every 1 negative one**, even during their disagreements. Noticing, thanking, saying precisely what the other person does well: you don't hold in contempt someone you train yourself to look at with attention. And a necessary honesty: if contempt is constant, one-sided and puts you down day after day, it is no longer a horseman, **it is a serious signal that deserves a professional's opinion**.",
+        "source": "Source : Gottman, Les couples heureux ont leurs secrets."
+      },
+      "exercices": [
+        {
+          "id": "COM.4.S3.E1",
+          "type": "qcm",
+          "question": "According to research, the number 1 predictor of breakup is:",
+          "options": ["Criticism", "Contempt", "Lack of time", "Disagreements about money"],
+          "bonneReponse": 1,
+          "feedback": "a couple can survive a lot of fights. It very rarely survives being looked down on. That's why this horseman gets a session all to itself."
+        },
+        {
+          "id": "COM.4.S3.E2",
+          "type": "association",
+          "consigne": "Match each face of contempt with its example.",
+          "gauche": ["sarcasm", "condescension", "mockery", "the best-known gesture"],
+          "droite": [
+            "\"Right, great, what a genius.\"",
+            "\"Forget it, you wouldn't understand.\"",
+            "Imitating «p»'s voice while repeating their sentence",
+            "Eye-rolling with a long sigh"
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "four faces, one message: \"I'm looking down on you.\" No disagreement needs this message to get settled, and no couple holds up under it for long."
+        },
+        {
+          "id": "COM.4.S3.E3",
+          "type": "qcm",
+          "question": "Where is contempt born, according to this session?",
+          "options": [
+            "During big fights",
+            "Between fights, in what you tell yourself in your head while spotting the other person's flaws",
+            "In childhood only",
+            "On social media"
+          ],
+          "bonneReponse": 1,
+          "feedback": "that's today's surprising idea. Saturday's eye-roll is prepared from Monday to Friday, in the silent trial. That's why the antidote is taken on calm days, not in the middle of a fight."
+        },
+        {
+          "id": "COM.4.S3.E4",
+          "type": "qcm",
+          "contexte": "You're discussing summer vacation. «p» suggests the mountains. In your head, you think \"another pointless idea\" and you feel the \"pff\" and the eye-roll rising.",
+          "question": "What do you do with this exact moment?",
+          "options": [
+            "Let it out, at least it's honest",
+            "Recognize the signal (in your head, the trial has started) and deliberately look for what is valid in the idea before answering",
+            "Change the subject to avoid conflict",
+            "Accept the mountains with a sigh"
+          ],
+          "bonneReponse": 1,
+          "feedback": "contempt plays out right there, before the words. The antidote starts in your head: looking for what is valid isn't hypocrisy, it's training. A real disagreement about the destination can be discussed very well afterward, without the \"pff.\""
+        },
+        {
+          "id": "COM.4.S3.E5",
+          "type": "vrai_faux",
+          "affirmation": "To feed the 5 to 1 ratio, a general compliment (\"you're awesome\") is worth as much as a specific appreciation.",
+          "bonneReponse": false,
+          "feedback": "the specific appreciation (\"thank you for handling the bank appointment, it took a weight off me\") feeds the bond much more, because it proves you really looked. The vague compliment feels nice, the specific appreciation nourishes."
+        }
+      ],
+      "memo": {
+        "id": "COM.4.F3",
+        "texte": "Contempt (sarcasm, condescension, eye-rolling) is the number 1 predictor of breakup. It is born between fights and healed between fights: aim for 5 positives for every 1 negative, specific and said out loud."
+      },
+      "action": {
+        "declencheur": "today, every time you notice something «p» does well, even something tiny.",
+        "action": "say it out loud, specifically, within the minute (\"thanks for remembering to thaw the bread,\" \"I saw you called the plumber back, thank you\"). Goal for today: 3 times. It's a muscle, and it's trained on calm days.",
+        "variante": "tell «p» a quality you often think but have never said out loud. Watch their face while you say it."
+      }
+    },
+    {
+      "numero": 4,
+      "titre": "the fourth horseman, stonewalling",
+      "rappels": [
+        {
+          "id": "COM.4.S4.R1",
+          "type": "qcm",
+          "question": "According to research, the number 1 predictor of breakup:",
+          "options": ["Stonewalling", "Criticism", "Contempt", "Jealousy"],
+          "bonneReponse": 2
+        },
+        {
+          "id": "COM.4.S4.R2",
+          "type": "qcm",
+          "question": "The antidote to contempt is built:",
+          "options": [
+            "During fights, by holding back",
+            "Between fights, through a culture of appreciation (about 5 positives for every 1 negative)",
+            "By avoiding all disagreements",
+            "By apologizing more often"
+          ],
+          "bonneReponse": 1
+        }
+      ],
+      "fiche": {
+        "titre": "the one who goes quiet is often the one whose heart beats fastest",
+        "resume": "The fourth horseman: **stonewalling**, walling yourself off. One-word answers, eyes elsewhere, silence. From the outside, it looks like indifference. In reality, the person who walls off is almost always **flooded**: **the one who goes quiet is often the one whose body is shouting loudest**. But for «p», a wall is still a wall. The antidote: **the announced pause**, naming your state and setting a time to return.",
+        "contenu": "The fourth horseman is called **stonewalling**: walling yourself off. One-word answers, eyes elsewhere, leaving the room, or that heavy silence that says \"I'm no longer here.\" From the outside, it looks like indifference, sometimes even like contempt. And that is exactly the misunderstanding that does so much damage.\n\nBecause here is what lab measurements show: the person who walls off is almost always **flooded**, with a heart that speeds up noticeably, even if nothing shows from the outside. The paradox is total: **the one who goes quiet is often the one whose body is shouting loudest**. The wall isn't a judgment, it's protection. You know this state from level 1: it's your withdrawal reflex, pushed to the max.\n\nThe problem is that for «p», a wall is still a wall, and the feeling of being abandoned on the other side is very real. So the antidote isn't to force yourself to stay (a flooded brain can't listen anymore), but to replace the wall with **an announced pause**: name your state and set a time to return. \"I'm overwhelmed, I need a break, let's pick this up at 8:30.\" One sentence that changes everything: **you step away, but you don't disappear**.\n\nThe full protocol for this pause (what to do during it, how to come back, repair attempts) is the heart of level 6, as promised since level 1. Today, you learn the emergency version.",
+        "source": "Sources : Gottman et Levenson (mesures physiologiques pendant les interactions de couple)."
+      },
+      "exercices": [
+        {
+          "id": "COM.4.S4.E1",
+          "type": "qcm",
+          "question": "From the outside, stonewalling looks like indifference. What do measurements of the body show?",
+          "options": [
+            "Deep boredom",
+            "Flooding, with a racing heart rate",
+            "Perfect calm",
+            "Nothing in particular"
+          ],
+          "bonneReponse": 1,
+          "feedback": "behind the wall, the body is on alert. This one piece of information changes how you read half the silences in a couple, in both directions."
+        },
+        {
+          "id": "COM.4.S4.E2",
+          "type": "vrai_faux",
+          "affirmation": "In a fight, the one who goes quiet is often the one whose heart beats fastest.",
+          "bonneReponse": true,
+          "feedback": "that's today's paradox, measured in a lab. «p»'s silence, like yours, deserves to be reread with this information in mind."
+        },
+        {
+          "id": "COM.4.S4.E3",
+          "type": "qcm",
+          "contexte": "In the car on the way to a party at friends' place, the tone rises over the route, then spills over onto everything else. You notice you're staring at the road, answering in one word, with a furious urge to turn up the music.",
+          "question": "The best option:",
+          "options": [
+            "Stay quiet until you arrive, it'll avoid something worse",
+            "\"I'm overwhelmed, I don't want us to fight in the car. Pause, we'll talk about it tonight at home, promise.\"",
+            "Turn up the music",
+            "\"Look at the state you put me in.\""
+          ],
+          "bonneReponse": 1,
+          "feedback": "the announced pause with a set return time, emergency version. In a car, no one can leave the room: the pause said out loud is the only clean exit. The first option is a 40-minute wall, the third a wall with music, the last one is one more defensiveness."
+        },
+        {
+          "id": "COM.4.S4.E4",
+          "type": "tri",
+          "consigne": "Sort each behavior: wall or announced pause.",
+          "categories": ["wall", "announced pause"],
+          "items": [
+            { "texte": "Silence, staring out the window, not another word all evening", "categorie": 0 },
+            { "texte": "\"I'm overwhelmed, can we pick this up at 9?\"", "categorie": 1 },
+            { "texte": "Leaving the room without a word", "categorie": 0 },
+            {
+              "texte": "\"I need 20 minutes to come back down, then I'll really listen.\"",
+              "categorie": 1
+            }
+          ],
+          "feedback": "the difference comes down to two ingredients: the state named and the return time. Without them, the same exit from the room becomes abandonment."
+        },
+        {
+          "id": "COM.4.S4.E5",
+          "type": "qcm",
+          "question": "The ingredient that turns running away into a pause:",
+          "options": [
+            "Apologizing first",
+            "The announced return (the time or exact moment when you pick it back up)",
+            "Leaving quietly",
+            "Sending a message later"
+          ],
+          "bonneReponse": 1,
+          "feedback": "it's what makes the difference between stepping away and disappearing. «p» can handle you leaving for 30 minutes. What's unbearable is not knowing whether you're coming back."
+        }
+      ],
+      "memo": {
+        "id": "COM.4.F4",
+        "texte": "Stonewalling is a body overheating, not indifference. Antidote: the announced pause, state named plus return time. The full protocol awaits you in level 6."
+      },
+      "action": {
+        "declencheur": "today, the moment you feel the urge to wall yourself off, or the moment you see «p» shutting down.",
+        "action": "if it's you, the minimal sentence: \"I'm overwhelmed, pause, let's pick this up at [time].\" If it's «p», offer the pause without blame: \"should we take a break and pick this up at [time]?\" Either way, keep the time.",
+        "variante": "when things are calm, in a light moment, choose together a code word for pauses that works for both of you. The simplest, even the funniest, is often the most effective."
+      }
+    },
+    {
+      "numero": 5,
+      "titre": "the horsemen radar",
+      "rappels": [
+        {
+          "id": "COM.4.S5.R1",
+          "type": "vrai_faux",
+          "affirmation": "Stonewalling is a sign of indifference.",
+          "bonneReponse": false,
+          "feedback": "it's almost always flooding. The body of the person who walls off is overheating, not resting."
+        },
+        {
+          "id": "COM.4.S5.R2",
+          "type": "qcm",
+          "question": "What distinguishes a pause from running away:",
+          "options": ["The length", "The announced return", "The tone used", "The room you go to"],
+          "bonneReponse": 1
+        }
+      ],
+      "fiche": {
+        "titre": "solid couples are not the ones who never get it wrong",
+        "resume": "Criticism → **the complaint as an I-message**. Defensiveness → **your share named first, even 2%**. Contempt → **a culture of appreciation, 5 to 1**. Stonewalling → **the announced pause with a set return time**. **The four horsemen visit everyone**, even happy couples. What makes the difference is **repair speed**. Your goal: a radar, spotting the horseman **in yourself first**, and applying the antidote right away.",
+        "contenu": "Let's recap. Criticism, antidote: **the complaint as an I-message**. Defensiveness, antidote: **your share named first, even 2%**. Contempt, antidote: **a culture of appreciation, 5 to 1**, kept up on calm days. Stonewalling, antidote: **the announced pause with a set return time**.\n\nAnd here is the finding that puts everything in perspective: according to researchers' observations, **the four horsemen visit everyone**, including happy couples. No one escapes them. What sets solid couples apart isn't the absence of horsemen, it's **repair speed**: the time between the horseman's visit and the moment someone says \"wait, I went into criticism, let me start over.\" In couples who last, this delay is counted in seconds or minutes. In the others, in days.\n\nSo your goal isn't perfection, it's **a radar**: recognizing the horseman while it's talking, **in yourself first**, and applying the antidote within the minute. That is exactly the mission of your last action of the week.\n\nAnd one last thing, for the road: researchers have shown that you can predict the outcome of a 15-minute conversation by observing only its **first 3 minutes**. Learning to start a sensitive conversation is all of level 5.",
+        "source": "Sources : Gottman, Carrère et Gottman (l'étude des 3 premières minutes)."
+      },
+      "exercices": [
+        {
+          "id": "COM.4.S5.E1",
+          "type": "association",
+          "consigne": "Match each horseman with its antidote.",
+          "gauche": ["criticism", "defensiveness", "contempt", "stonewalling"],
+          "droite": [
+            "the complaint as an I-message",
+            "naming your share, even 2%",
+            "a culture of appreciation, 5 to 1",
+            "the announced pause with a set return time"
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "4 horsemen, 4 antidotes, and all 4 antidotes are easy to remember. The hard part isn't knowing them, it's applying them in the heat of the moment. Which is exactly the next exercise."
+        },
+        {
+          "id": "COM.4.S5.E2",
+          "type": "qcm",
+          "contexte": "Saturday morning, friends are coming for dinner tonight. Read the scene and spot the 4 horsemen in order.\n«p»: \"You still haven't prepared anything, you're truly hopeless at organizing.\"\nYou: \"And you, maybe? Last time, I'm the one who did everything.\"\n«p», rolling their eyes: \"Forget it, same as always.\"\nYou leave the kitchen without a word.",
+          "question": "In what order did the 4 horsemen show up?",
+          "options": [
+            "Contempt, criticism, stonewalling, defensiveness",
+            "Criticism, defensiveness, contempt, stonewalling",
+            "Defensiveness, criticism, stonewalling, contempt",
+            "Criticism, contempt, defensiveness, stonewalling"
+          ],
+          "bonneReponse": 1,
+          "feedback": "30 seconds, 4 horsemen. Now replay the scene with the antidotes: \"the groceries aren't done and it stresses me out, shall we get on it together?\" (complaint), \"it's true, I put it off this morning\" (share of responsibility), and no one needs the last two anymore. Most of the time, horsemen 3 and 4 are just the aftermath of horsemen 1 and 2 handled badly."
+        },
+        {
+          "id": "COM.4.S5.E3",
+          "type": "qcm",
+          "question": "In the happy couples observed by researchers, the 4 horsemen:",
+          "options": [
+            "Never show up",
+            "Show up too, but the repair comes in seconds or minutes",
+            "Show up only in the first year",
+            "Are replaced by polite silences"
+          ],
+          "bonneReponse": 1,
+          "feedback": "it's the idea that sets you free: you don't need to become flawless, you need to become quick. Perfection is out of reach, quick repair can be trained."
+        },
+        {
+          "id": "COM.4.S5.E4",
+          "type": "tri",
+          "consigne": "Sort each reaction: quick repair or escalation.",
+          "categories": ["quick repair", "escalation"],
+          "items": [
+            { "texte": "\"Okay, stop. I went into criticism, let me rephrase.\"", "categorie": 0 },
+            { "texte": "\"Anyway, I'm right, that's all.\"", "categorie": 1 },
+            {
+              "texte": "\"Sorry for the tone. The substance is still true for me, but not said like that.\"",
+              "categorie": 0
+            },
+            { "texte": "Three days of silence waiting for an apology.", "categorie": 1 }
+          ],
+          "feedback": "notice that repairing doesn't mean giving in: \"the substance is still true for me\" has its place in a repair. You repair the way it was said, you keep the right to disagree."
+        },
+        {
+          "id": "COM.4.S5.E5",
+          "type": "association",
+          "consigne": "Match each horseman with its reflex question.",
+          "gauche": ["criticism", "defensiveness", "contempt", "stonewalling", "the radar"],
+          "droite": [
+            "\"am I aiming at the person or the behavior?\"",
+            "\"where is my share, even 2%?\"",
+            "\"my 5 to 1 ratio, where is it this week?\"",
+            "\"wall or announced pause?\"",
+            "\"which one just spoke, in me first?\""
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3], [4, 4]],
+          "feedback": "5 more reflex questions. With the ones from levels 1 to 3, you now have a complete dashboard: seeing yourself, listening, speaking, and now defusing."
+        }
+      ],
+      "memo": {
+        "id": "COM.4.F5",
+        "texte": "The horsemen visit everyone. Solid couples don't avoid them: they repair fast. Your radar: spot them in yourself first, antidote within the minute."
+      },
+      "action": {
+        "declencheur": "over the next 24 hours, your main horseman, the one you spotted in session 1.",
+        "action": "every time it shows up, apply its antidote within the minute, and count your catches like a game. Three catches in 24 hours is a very good score for a beginner radar.",
+        "variante": "show the table of the 4 horsemen to «p» and suggest that each of you guesses, with humor, your own horseman. Absolute rule: each person talks only about themselves. Naming the other person's horseman usually wakes up two at once."
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "COM.4.Q1",
+        "type": "qcm",
+        "question": "The difference between criticism and a complaint:",
+        "options": [
+          "The volume",
+          "Criticism attacks the person, a complaint targets a specific behavior",
+          "A complaint is longer",
+          "None, they're synonyms"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.4.Q2",
+        "type": "qcm",
+        "question": "The antidote to criticism:",
+        "options": [
+          "Silence",
+          "The complaint phrased as an I-message (camera, feeling, need)",
+          "Humor",
+          "An immediate compromise"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.4.Q3",
+        "type": "qcm",
+        "question": "The hidden message of defensiveness, which restarts the escalation:",
+        "options": [
+          "\"I need help\"",
+          "\"I'm not the problem, you are\"",
+          "\"I'm tired of all this\"",
+          "\"Let's talk calmly\""
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.4.Q4",
+        "type": "qcm",
+        "question": "The antidote to defensiveness:",
+        "options": [
+          "Counter-arguing point by point",
+          "Naming your share of responsibility, even a small one, before any explanation",
+          "Leaving the room",
+          "Changing the subject"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.4.Q5",
+        "type": "qcm",
+        "question": "According to research, the number 1 predictor of breakup:",
+        "options": ["Criticism", "Stonewalling", "Contempt", "Differences in personality"],
+        "bonneReponse": 2
+      },
+      {
+        "id": "COM.4.Q6",
+        "type": "qcm",
+        "question": "The antidote to contempt:",
+        "options": [
+          "Apologizing after every sarcastic remark",
+          "A culture of appreciation kept up between fights, about 5 positives for every 1 negative",
+          "Avoiding sensitive topics",
+          "Kindly irony"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.4.Q7",
+        "type": "qcm",
+        "question": "Stonewalling is almost always a sign of:",
+        "options": [
+          "Indifference",
+          "The body being flooded, and its antidote is the announced pause with a set return time",
+          "Deliberate contempt",
+          "Passing tiredness of no importance"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.4.Q8",
+        "type": "qcm",
+        "question": "In solid couples, the 4 horsemen:",
+        "options": [
+          "Never show up",
+          "Show up too, but are repaired in seconds or minutes",
+          "Are replaced by unspoken things",
+          "Exist only at the start of the relationship"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.4.Q9",
+        "type": "qcm",
+        "question": "When flooded, we fall back on 4 protective reflexes. Which ones?",
+        "options": [
+          "Attack, justification, withdrawal, over-adapting",
+          "Criticism, listening, pause, humor",
+          "Flight, denial, forgetting, sleep",
+          "Anger, sadness, fear, joy"
+        ],
+        "bonneReponse": 0
+      },
+      {
+        "id": "COM.4.Q10",
+        "type": "qcm",
+        "question": "The order of the 4 steps of the complete message:",
+        "options": [
+          "Request, need, feeling, observation",
+          "Observation, feeling, need, request",
+          "Feeling, request, observation, need",
+          "Need, observation, request, feeling"
+        ],
+        "bonneReponse": 1
+      }
+    ],
+    "messageValidation": "Level 4 passed. You now know how to recognize the 4 horsemen, in yourself first, and how to use their antidotes. In level 5, a surprising finding: the outcome of a 15-minute conversation can be read in its first 3. Learning to start well is the next chapter.",
+    "messageEchec": "Not yet, and that's normal: 4 horsemen and 4 antidotes make 8 new ideas at once. Your 5 memo cards hold it all on one hand. Reread them calmly, and try again whenever you like."
+  },
+  "special": null
+}

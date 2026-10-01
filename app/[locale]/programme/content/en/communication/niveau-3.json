@@ -1,0 +1,692 @@
+{
+  "id": "COM.3",
+  "dimension": "communication",
+  "niveau": 3,
+  "titre": "saying it without accusing",
+  "phase": "comprendre",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "a complaint is a need in hiding",
+      "rappels": [
+        {
+          "id": "COM.3.S1.R1",
+          "type": "qcm",
+          "question": "In the listening loop, which step comes right before giving your opinion?",
+          "options": [
+            "Reflecting back",
+            "Validating the emotion",
+            "Asking a closed question",
+            "Changing the subject"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.3.S1.R2",
+          "type": "vrai_faux",
+          "affirmation": "Validating «p»'s emotion means agreeing with them about the facts.",
+          "bonneReponse": false
+        },
+        {
+          "id": "COM.3.S1.R3",
+          "type": "qcm",
+          "question": "\"If I understand right, you feel like you're carrying this alone, is that it?\" is:",
+          "options": ["A judgment", "A reflection with a check", "Advice", "A demand"],
+          "bonneReponse": 1
+        }
+      ],
+      "fiche": {
+        "titre": "behind every complaint, a need that's afraid to show itself",
+        "resume": "A complaint is almost always **a clumsy way of expressing an unmet need**. \"You make no effort\" hides \"I need to feel like we're a team.\" Why? Because **stating a need exposes you more than throwing a complaint**. But «p» responds to your tone, and the tone of a complaint is an attack: your need goes unanswered. This level teaches you to **translate complaints into a language «p» can hear**.",
+        "contenu": "The psychologist who created nonviolent communication boiled years of mediation down to one idea: **a complaint is almost always a clumsy way of expressing an unmet need**. \"You make no effort\" is the harsh version of \"I need to feel like we're a team.\"\n\nWhy do we pick the harsh version? Because, surprising as it sounds, **stating a need is more vulnerable than throwing a complaint**. A complaint attacks, and it puts you in the position of strength. A need shows you, and it exposes you. So we attack, and we think that's what being strong looks like.\n\nYou've known the problem since level 1: «p» doesn't respond to your need, **«p» responds to your tone**. And the tone of a complaint is an attack. The result is guaranteed: defense, counterattack or withdrawal, and your need goes unanswered, stronger than before. The armor protects you, but it blocks exactly what it was meant to get you.\n\nThis level teaches you to take off the armor of complaints. Not to keep them quiet, but to **translate them into a language «p» can hear**. First step today: spot the need under your own complaints.",
+        "source": "Source : Rosenberg, Les mots sont des fenêtres (ou bien ce sont des murs)."
+      },
+      "exercices": [
+        {
+          "id": "COM.3.S1.E1",
+          "type": "qcm",
+          "question": "According to research, a complaint is most often:",
+          "options": [
+            "A character flaw",
+            "A clumsy way of expressing an unmet need",
+            "Proof that the couple is in trouble",
+            "A lack of manners"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the complaint isn't the problem, it's a badly worded message. The question to ask is never \"how do I make it stop\" but \"what need is it carrying.\""
+        },
+        {
+          "id": "COM.3.S1.E2",
+          "type": "association",
+          "consigne": "Match each complaint to the need that's probably hiding underneath.",
+          "gauche": [
+            "\"You're on your phone again.\"",
+            "\"You never put anything away.\"",
+            "\"You don't tell me anything anymore.\"",
+            "\"We never go out anymore.\""
+          ],
+          "droite": [
+            "connection and attention",
+            "cooperation and fairness",
+            "closeness and sharing",
+            "novelty and time together"
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "notice the difference: complaints are about «p», needs are about you. Guess which ones have a chance of being heard."
+        },
+        {
+          "id": "COM.3.S1.E3",
+          "type": "vrai_faux",
+          "affirmation": "Stating a need takes more courage than throwing a complaint.",
+          "bonneReponse": true,
+          "feedback": "that's exactly why we choose the complaint so often. Armor protects you, but nobody hugs a suit of armor."
+        },
+        {
+          "id": "COM.3.S1.E4",
+          "type": "qcm",
+          "contexte": "You spent an hour cooking. «p» shows up 40 minutes late, without a single text. The complaint is ready on your tongue: \"Honestly, you don't respect anything.\"",
+          "question": "What need is most likely hiding underneath?",
+          "options": [
+            "The need to be right",
+            "The need to be told ahead of time and to feel that your time matters",
+            "The need for silence",
+            "None, it's just irritation"
+          ],
+          "bonneReponse": 1,
+          "feedback": "\"you don't respect anything\" is about «p»'s character, and that's a trial you lose before it starts. \"Does my time matter to you?\" is about you, and it's a real question. The irritation is real too: it's the signal of the need, not its opposite."
+        },
+        {
+          "id": "COM.3.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Honestly, the complaint you bring up most often right now sounds most like:",
+          "options": [
+            "\"You don't do enough around the house\"",
+            "\"You don't spend enough time with me\"",
+            "\"You're on your phone too much\"",
+            "\"You don't tell me things\""
+          ],
+          "feedbacksParOption": [
+            "underneath, there's probably a need for fairness and teamwork. Keep this complaint in mind: you'll use it all week, and session 5 ends with it.",
+            "underneath, probably a need for connection and priority. Keep it in mind: session 5 ends with it.",
+            "underneath, probably a need for attention and real presence. Write it down: that's what we'll work on in session 5.",
+            "underneath, probably a need for transparency and trust. Remember it: session 5 is saved for it."
+          ],
+          "autre": {
+            "label": "A different complaint, not on this list",
+            "feedback": "whatever its shape: keep it firmly in mind, you'll use it all week, and session 5 ends with it."
+          },
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "COM.3.F1",
+        "texte": "Behind every complaint, a need that's afraid to show itself. A complaint attacks, a need shows. You rarely get what you want while wearing armor."
+      },
+      "action": {
+        "declencheur": "today, the next time a complaint comes to you, about «p» or anyone else.",
+        "action": "whether you say it or not, translate it in your head right afterward: \"what did I need, just then?\" One sentence, no more. You're building the translation reflex.",
+        "variante": "share today's discovery with «p», using your own example (your recurring complaint and the need you found underneath), without asking for anything in return. Showing yourself first is the move that disarms the most."
+      }
+    },
+    {
+      "numero": 2,
+      "titre": "observing without judging",
+      "rappels": [
+        {
+          "id": "COM.3.S2.R1",
+          "type": "qcm",
+          "question": "According to research, a complaint is most often:",
+          "options": [
+            "A clumsy way of expressing an unmet need",
+            "An uncomfortable truth",
+            "A personality trait",
+            "A sign that you should break up"
+          ],
+          "bonneReponse": 0
+        },
+        {
+          "id": "COM.3.S2.R2",
+          "type": "vrai_faux",
+          "affirmation": "Throwing a complaint exposes you more than stating a need.",
+          "bonneReponse": false,
+          "feedback": "it's the other way around, and that's why the complaint is so tempting: it protects you. The need is the one that shows."
+        }
+      ],
+      "fiche": {
+        "titre": "what a camera would have filmed",
+        "resume": "First step: separate **the observation** (what a camera would have filmed: \"you canceled our last two weekends\") from **the evaluation** (your conclusion: \"you don't care about us\"). An evaluation sets off «p»'s protective reflexes. **An observation can be heard**: nobody argues with a camera. Be especially wary of **\"always\" and \"never\"**: a single counterexample is enough to knock them down, and your real topic disappears. **Accuracy is stronger than exaggeration**.",
+        "contenu": "First step of the method: **separate the observation from the evaluation**. The observation is **what a camera would have recorded**: \"you canceled our last two weekends.\" The evaluation is the conclusion your brain draws from it: \"you don't care about us.\" Observing without evaluating is one of the hardest exercises there is: the brain evaluates everything, all the time, automatically.\n\nWhy make the effort? Because an evaluation sets off «p»'s protective reflexes (you've known them since level 1), whereas **an observation can be heard**. You can't dispute a camera, you can only discuss it.\n\nAnd then there's the big trap: **\"always\" and \"never\"**. \"You never listen to me\" has one simple flaw: a single counterexample is enough to knock it down. So «p» looks for one, finds it (\"what about last Tuesday?\"), and the conversation turns into a debate about the exception, while your real topic, your need, disappears. Generalizing doesn't exaggerate your problem: **it makes it vanish**.",
+        "source": "Source : Rosenberg, Les mots sont des fenêtres (ou bien ce sont des murs)."
+      },
+      "exercices": [
+        {
+          "id": "COM.3.S2.E1",
+          "type": "tri",
+          "consigne": "Sort each sentence: observation or evaluation.",
+          "categories": ["observation", "evaluation"],
+          "items": [
+            { "texte": "\"You looked at your phone 3 times while I was talking.\"", "categorie": 0 },
+            { "texte": "\"You never listen to me.\"", "categorie": 1 },
+            { "texte": "\"We haven't gone out together in 6 weeks.\"", "categorie": 0 },
+            { "texte": "\"You make no effort for us.\"", "categorie": 1 },
+            { "texte": "\"You said you'd call and you didn't call.\"", "categorie": 0 },
+            { "texte": "\"You're selfish.\"", "categorie": 1 }
+          ],
+          "feedback": "the test never fails: could a camera have recorded it? A camera films 3 glances at a phone. It doesn't film \"selfish.\""
+        },
+        {
+          "id": "COM.3.S2.E2",
+          "type": "qcm",
+          "question": "The most reliable test for recognizing an observation:",
+          "options": [
+            "It's said calmly",
+            "A camera could have recorded it",
+            "It starts with \"I\"",
+            "It's short"
+          ],
+          "bonneReponse": 1,
+          "feedback": "calm and \"I\" help, but you can say \"you're selfish\" very calmly while starting with \"I think that.\" The camera, though, is never wrong."
+        },
+        {
+          "id": "COM.3.S2.E3",
+          "type": "qcm",
+          "question": "Why do \"always\" and \"never\" sabotage the conversation?",
+          "options": [
+            "They're grammatically wrong",
+            "They invite «p» to look for the counterexample, and the debate is about the exception instead of the need",
+            "They're too aggressive to say out loud",
+            "They make sentences longer"
+          ],
+          "bonneReponse": 1,
+          "feedback": "this is today's surprising idea: by inflating your problem to \"always,\" you don't strengthen it, you hand «p» an easy way to dismiss it. Accuracy is stronger than exaggeration."
+        },
+        {
+          "id": "COM.3.S2.E4",
+          "type": "qcm",
+          "contexte": "You want to talk about the fact that «p» keeps canceling your plans.",
+          "question": "The version most likely to be heard:",
+          "options": [
+            "\"You always cancel everything, this can't go on.\"",
+            "\"You canceled our last two weekends.\"",
+            "\"You're acting like someone who doesn't care.\"",
+            "\"Forget it, I'm not planning anything anymore.\""
+          ],
+          "bonneReponse": 1,
+          "feedback": "the second one is a camera: precise, indisputable, and it leaves all the room for what comes next (your feeling, your need). The first gets knocked down by a counterexample, the third is a verdict, the fourth is a withdrawal that hopes to be guessed, and you've known since level 1 what guessing is worth."
+        },
+        {
+          "id": "COM.3.S2.E5",
+          "type": "association",
+          "consigne": "Translate each evaluation into a camera observation.",
+          "gauche": [
+            "\"You leave everything to me.\"",
+            "\"You spend your life on your phone.\"",
+            "\"You're no longer interested in my day.\""
+          ],
+          "droite": [
+            "\"This week, I'm the one who did the shopping, the meals, and the laundry.\"",
+            "\"Yesterday at dinner, your phone was on the table and you looked at it several times.\"",
+            "\"Tonight, you didn't ask me how my interview went.\""
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2]],
+          "feedback": "notice the effect: the camera version stings less and yet says more. That's the strength of accuracy: uncomfortable to hear, but impossible to brush aside."
+        }
+      ],
+      "memo": {
+        "id": "COM.3.F2",
+        "texte": "An observation is what a camera would have filmed. \"Always\" and \"never\" attract counterexamples: they make the real topic disappear."
+      },
+      "action": {
+        "declencheur": "today, the moment you say or think a sentence with \"always,\" \"never,\" or \"nothing.\"",
+        "action": "rephrase it as a camera version, with facts, numbers, or specific moments, at least in your head. \"You never help me\" becomes \"this week, I handled dinner on my own 4 nights out of 5.\" Notice what it already changes in you.",
+        "variante": "suggest the camera game to «p»: for 24 hours, you each catch the other's \"always\" and \"never\" with humor. First to 3 wins."
+      }
+    },
+    {
+      "numero": 3,
+      "titre": "saying I without setting a trap",
+      "rappels": [
+        {
+          "id": "COM.3.S3.R1",
+          "type": "qcm",
+          "question": "The surest test of an observation:",
+          "options": [
+            "It's polite",
+            "A camera could have recorded it",
+            "It contains a number",
+            "It's said without emotion"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.3.S3.R2",
+          "type": "vrai_faux",
+          "affirmation": "Saying \"you never listen to me\" strengthens my message because it shows how big the problem is.",
+          "bonneReponse": false,
+          "feedback": "generalizing hands «p» an easy counterexample, and the real topic disappears. Accuracy is stronger than exaggeration."
+        }
+      ],
+      "fiche": {
+        "titre": "the I-message, and its fake versions",
+        "resume": "The I-message: **\"when [observation], I feel [feeling], because I need [need]\"**. Watch out for the **fake I-message**: \"I think you're selfish\" starts with I, but it's still a \"you\" in disguise. Watch out for **feelings in costume**: \"ignored,\" \"betrayed,\" \"disrespected\" describe what «p» supposedly did to you, not how you feel. **A real feeling accuses no one**. «p»'s actions **trigger** your emotions, your need is **the cause**.",
+        "contenu": "The I-message means speaking from yourself instead of about the other person. Here's the structure: **when [observation], I feel [feeling], because I need [need]**. Simple on the surface. But two fake versions are going around everywhere.\n\nThe first: **the fake I-message**. \"I think you're selfish\" starts with I and is still a \"you\" in disguise. The test: if after \"I feel\" or \"I think\" comes a **\"that you\"**, it's a judgment in costume.\n\nThe second is more subtle, and almost nobody knows about it: some words that look like feelings are actually accusations. \"I feel ignored,\" \"betrayed,\" \"disrespected\" don't describe your inner state: they describe what «p» supposedly did to you. They're **verdicts disguised as emotions**, and «p» senses it right away: defense guaranteed. Real feelings (sad, worried, hurt, lonely, angry) **accuse no one**.\n\nOne last point, the most freeing: «p»'s actions **trigger** your emotions, but it's your need that is **the cause**. Nobody \"makes\" you sad. That doesn't mean it's all your fault: it means you can ask for a change in behavior without making «p» responsible for everything you feel. That's a much stronger position.",
+        "source": "Source : Rosenberg, Les mots sont des fenêtres (ou bien ce sont des murs)."
+      },
+      "exercices": [
+        {
+          "id": "COM.3.S3.E1",
+          "type": "qcm",
+          "question": "Spot the fake I-message:",
+          "options": [
+            "\"I feel lonely in the evenings when we don't talk.\"",
+            "\"I think you're immature.\"",
+            "\"I'm worried when you don't reply all day.\"",
+            "\"I need more moments together.\""
+          ],
+          "bonneReponse": 1,
+          "feedback": "the \"I think that you\" is a trap: it starts with I, and it delivers a judgment. The \"that you\" test doesn't let anything slide."
+        },
+        {
+          "id": "COM.3.S3.E2",
+          "type": "association",
+          "consigne": "Put each piece of the sentence in its box.",
+          "gauche": [
+            "\"when you get home after 9 p.m. without a text\"",
+            "\"I feel worried\"",
+            "\"because I need to know everything's okay\"",
+            "\"can you text me when you leave?\""
+          ],
+          "droite": ["observation", "feeling", "need", "request"],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3]],
+          "feedback": "and there's the complete sentence, the 4 steps in order. The last box, the request, has its own rules: that's tomorrow's session."
+        },
+        {
+          "id": "COM.3.S3.E3",
+          "type": "tri",
+          "consigne": "Sort each word: real feeling or disguised judgment.",
+          "categories": ["real feeling", "disguised judgment"],
+          "items": [
+            { "texte": "sad", "categorie": 0 },
+            { "texte": "ignored", "categorie": 1 },
+            { "texte": "tired", "categorie": 0 },
+            { "texte": "betrayed", "categorie": 1 },
+            { "texte": "worried", "categorie": 0 },
+            { "texte": "not respected", "categorie": 1 }
+          ],
+          "feedback": "the trick almost nobody knows: words that describe what the other person supposedly did to you (\"ignored,\" \"betrayed\") are accusations in a feeling costume, and they set off defense just like a complaint. A real feeling accuses no one, so no one needs to defend against it."
+        },
+        {
+          "id": "COM.3.S3.E4",
+          "type": "qcm",
+          "contexte": "«p» forgot your evening plans with friends.",
+          "question": "Pick the real I-message:",
+          "options": [
+            "\"I feel betrayed, as usual.\"",
+            "\"When you forgot the evening, I felt hurt, because I need to feel that our plans matter.\"",
+            "\"I feel like I live with someone who doesn't care about anything.\"",
+            "\"It's fine, I'm used to it.\""
+          ],
+          "bonneReponse": 1,
+          "feedback": "the first uses a disguised judgment plus an \"as usual\" (a generalization), the third is a verdict in 15 words, the fourth hopes to be guessed. The second puts together an observation, a real feeling, and a need: uncomfortable to say, impossible to fight."
+        },
+        {
+          "id": "COM.3.S3.E5",
+          "type": "qcm",
+          "question": "According to the method, «p»'s actions are:",
+          "options": [
+            "The direct cause of your emotions",
+            "The trigger of your emotions, whose cause is your need",
+            "Unrelated to your emotions",
+            "Always intentional"
+          ],
+          "bonneReponse": 1,
+          "feedback": "this is the distinction that puts you back in charge. \"You make me miserable\" makes «p» the master of your inner world. \"I feel lonely because I need connection\" gives you the reins back, and makes change possible."
+        }
+      ],
+      "memo": {
+        "id": "COM.3.F3",
+        "texte": "\"When..., I feel..., because I need...\". Beware of feelings in costume (ignored, betrayed, not respected): they're judgments. A real feeling accuses no one."
+      },
+      "action": {
+        "declencheur": "the first annoyance of the day, whether it comes from «p» or somewhere else.",
+        "action": "put it into a complete I-message, out loud if the moment allows, otherwise in writing for yourself: \"when..., I feel..., because I need...\". Check that no \"that you\" and no feeling in costume slipped in.",
+        "variante": "tell «p» about the discovery of fake feelings, and look together, with humor, for the one each of you uses the most."
+      }
+    },
+    {
+      "numero": 4,
+      "titre": "asking without demanding",
+      "rappels": [
+        {
+          "id": "COM.3.S4.R1",
+          "type": "qcm",
+          "question": "\"I feel ignored\" is:",
+          "options": [
+            "A real feeling",
+            "A judgment disguised as a feeling",
+            "An observation",
+            "A request"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.3.S4.R2",
+          "type": "vrai_faux",
+          "affirmation": "«p»'s actions trigger my emotions, but my need is the cause.",
+          "bonneReponse": true
+        }
+      ],
+      "fiche": {
+        "titre": "the request that survives a no",
+        "resume": "A good request meets 3 criteria: **concrete**, **positive** (say what to do, not what to stop) and **doable**. And the invisible criterion that separates a request from a demand: **how you react to a no**. If a no brings sulking, punishment, or blame, it was a demand in disguise. And nobody gives a real yes to a demand: they give in. Hence the paradox: **a request that accepts a no gets more yeses**.",
+        "contenu": "Fourth step: the request. A good request meets 3 criteria. **Concrete**: a specific action, not an attitude (\"make an effort\" isn't an action, \"take over dinners this week\" is). **Positive**: say what to do, not what to stop. Here's a detail few people know: the brain doesn't form a picture of a negation. \"Stop being distant\" gives no action to take, \"come sit with me for 10 minutes\" does. And **doable**: now or soon, not \"be someone else.\"\n\nThen there's the criterion that separates a request from a demand, and you can't see it in the sentence: you see it in **how you react to a no**. If a no brings sulking, punishment, or blame, then it was a demand in disguise, and «p» probably sensed it before even answering. And nobody gives a real yes to a demand: they give in, which isn't the same thing, and it gets paid for later.\n\nHence the most useful paradox of this whole level: **a request that sincerely accepts a no gets more yeses**. Because a yes that was allowed to be a no is a free yes, and free yeses are the only ones that hold.",
+        "source": "Source : Rosenberg, Les mots sont des fenêtres (ou bien ce sont des murs)."
+      },
+      "exercices": [
+        {
+          "id": "COM.3.S4.E1",
+          "type": "tri",
+          "consigne": "Sort each request: concrete or vague.",
+          "categories": ["concrete", "vague"],
+          "items": [
+            { "texte": "\"Invest more in our relationship.\"", "categorie": 1 },
+            { "texte": "\"Can we have dinner without phones on Tuesday?\"", "categorie": 0 },
+            { "texte": "\"Make an effort.\"", "categorie": 1 },
+            { "texte": "\"Can you take over dinners this week?\"", "categorie": 0 },
+            { "texte": "\"Change your attitude.\"", "categorie": 1 },
+            { "texte": "\"Can you text me if you're getting home after 8 p.m.?\"", "categorie": 0 }
+          ],
+          "feedback": "the test: does «p» know exactly what to do tomorrow morning? \"Make an effort\" contains no instructions. Vague requests produce vague failures, then precise complaints."
+        },
+        {
+          "id": "COM.3.S4.E2",
+          "type": "qcm",
+          "question": "Why say what you want instead of what you no longer want?",
+          "options": [
+            "It's more polite",
+            "The brain doesn't form a picture of a negation: \"stop...\" gives no action to take",
+            "Negative sentences are longer",
+            "It surely avoids arguments"
+          ],
+          "bonneReponse": 1,
+          "feedback": "try not to think of a pink elephant. See? \"Stop being on your phone\" points at the phone, \"come watch an episode with me\" points at the couch. Give «p» a picture to make happen, not a picture to erase."
+        },
+        {
+          "id": "COM.3.S4.E3",
+          "type": "qcm",
+          "contexte": "You suggest an evening together on Friday to «p». «p» answers: \"I can't do Friday, big week.\"",
+          "question": "The reaction that's a request (and not a demand):",
+          "options": [
+            "\"Okay, I figured as much anyway.\" then silence for the whole evening",
+            "\"Okay. What about Saturday, or Sunday morning over brunch?\"",
+            "\"You never make any effort for us.\"",
+            "You never bring it up again"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the no was about Friday, not about you. A living request accepts the no and looks for another path to the same need. The first and third turn your request into a demand after the fact, and «p» will remember it next time."
+        },
+        {
+          "id": "COM.3.S4.E4",
+          "type": "vrai_faux",
+          "affirmation": "If «p» says no to my request, it means my need doesn't matter to «p».",
+          "bonneReponse": false,
+          "feedback": "a no turns down a specific action, not your need. It's even useful information: that path doesn't work, so let's find another one. Need and strategy are two different things, and this distinction saves couples."
+        },
+        {
+          "id": "COM.3.S4.E5",
+          "type": "qcm",
+          "question": "The test that reveals a demand disguised as a request:",
+          "options": [
+            "The tone used",
+            "The length of the sentence",
+            "What happens after a no: sulking, punishment, or blame",
+            "The time of day it's said"
+          ],
+          "bonneReponse": 2,
+          "feedback": "the sentence can be perfect, it's what follows the no that tells the truth. And remember the paradox: requests that accept a no collect more yeses, because people can answer them freely."
+        }
+      ],
+      "memo": {
+        "id": "COM.3.F4",
+        "texte": "A request is concrete, positive, and doable. And above all: it survives a no. What happens after the no reveals whether it was a request or a demand."
+      },
+      "action": {
+        "declencheur": "today, a moment when you really want something from «p», even something small.",
+        "action": "make a concrete, positive request (\"can you... ?\"). If the answer is yes, enjoy it. If it's no, take it without comment and suggest another path to the same need.",
+        "variante": "ask «p» the reverse question: \"is there one concrete thing I could do this week that would really do you good?\" Listen to the answer with the loop from level 2, and decide freely."
+      }
+    },
+    {
+      "numero": 5,
+      "titre": "saying something hard, the full assembly",
+      "rappels": [
+        {
+          "id": "COM.3.S5.R1",
+          "type": "qcm",
+          "question": "The 3 criteria of a good request:",
+          "options": [
+            "Polite, short, smiling",
+            "Concrete, positive, doable",
+            "Firm, repeated, well argued",
+            "Written, dated, signed"
+          ],
+          "bonneReponse": 1
+        },
+        {
+          "id": "COM.3.S5.R2",
+          "type": "vrai_faux",
+          "affirmation": "A request that sincerely accepts a no gets, paradoxically, more yeses.",
+          "bonneReponse": true
+        }
+      ],
+      "fiche": {
+        "titre": "the assembly, and the spirit more than the formula",
+        "resume": "You have the 4 steps: **camera observation, real feeling, need, request**. Two additions. One: **announce your intention** before you begin, or «p» hears the start of an attack. Two: **choose the moment**, calm, no audience. And a warning: the method isn't for bending «p». **It's a door to being seen, not a remote control**: «p»'s answer stays free.",
+        "contenu": "You have the 4 steps: camera observation, real feeling, need, request. Today, we put them together on a real topic, with 2 additions the formula alone doesn't give you.\n\nFirst addition: **announce your intention before you begin**. \"I want to talk to you about something, not to accuse you, so we can find a solution together.\" Why? You've known since level 1: your intention is invisible (the illusion of transparency). Without an announcement, «p» hears the start of an attack and gets ready to defend. **The announcement disarms before the first word**.\n\nSecond addition: **the moment**. No audience, no clock, not on the way out the door. A hard topic deserves 10 quiet minutes, otherwise it'll take 3 times as long in argument form.\n\nAnd an honest warning: the method isn't a technique for getting what you want smoothly. If you recite the formula to bend «p», your tone will give you away (level 1, again). The spirit matters more than the word for word: **it's a way of showing yourself, not a remote control**. «p»'s answer stays free, and that's exactly what gives the yes its value.\n\nNext level: the four horsemen, the 4 behaviors that slowly wear couples down, and their antidotes. You're starting with a head start: the I-message you just learned is the official antidote to the first horseman.",
+        "source": "Sources : Rosenberg, avec l'illusion de transparence (Gilovich et Savitsky) en appui."
+      },
+      "exercices": [
+        {
+          "id": "COM.3.S5.E1",
+          "type": "remise_en_ordre",
+          "consigne": "Put the 4 steps in order.",
+          "items": ["feeling", "request", "observation", "need"],
+          "ordreCorrect": [2, 0, 3, 1],
+          "feedback": "the logic of the order: first what can't be disputed (the camera), then you (feeling, need), then what comes next (the request). If you flip it, you start with the debatable, and everything becomes debatable."
+        },
+        {
+          "id": "COM.3.S5.E2",
+          "type": "qcm",
+          "contexte": "You've been carrying the household organization for weeks and it's overflowing.",
+          "question": "Choose the best sequence.",
+          "options": [
+            "\"I'm fed up, you do nothing around here, it's always me.\"",
+            "\"I want to talk to you about how we run the house, not to put you on trial, but so we can find something that works. This week, I handled the shopping, the meals, and the laundry. I feel exhausted and a little lonely in this, because I need us to be a team. Can you take the dinners this week?\"",
+            "\"We need to talk.\" then you wait for «p» to guess what about",
+            "You tidy up noisily and sigh, several evenings in a row"
+          ],
+          "bonneReponse": 1,
+          "feedback": "count the pieces: an announcement of intention, a camera observation, two real feelings, a need, a concrete and positive request. And count what's missing: zero \"always,\" zero judgments, zero guessing. It's long to write, takes 20 seconds to say, and replaces 3 arguments."
+        },
+        {
+          "id": "COM.3.S5.E3",
+          "type": "qcm",
+          "question": "Why announce your intention before a hard topic?",
+          "options": [
+            "Out of politeness",
+            "Because your intention is invisible: without an announcement, «p» hears the start of an attack",
+            "To save time",
+            "Because it's tradition"
+          ],
+          "bonneReponse": 1,
+          "feedback": "it's the illusion of transparency, handled in advance. You know you're coming in peace, «p» doesn't. Two seconds of announcement save ten minutes of defense."
+        },
+        {
+          "id": "COM.3.S5.E4",
+          "type": "vrai_faux",
+          "affirmation": "Used well, the method guarantees that «p» will say yes.",
+          "bonneReponse": false,
+          "feedback": "it raises your chances of being heard, it doesn't control the answer. It's a door, not a remote control. And a yes that wasn't obligatory is worth ten yeses pulled out of someone."
+        },
+        {
+          "id": "COM.3.S5.E5",
+          "type": "association",
+          "consigne": "Match each step of the level to its reflex question.",
+          "gauche": [
+            "the complaint",
+            "the observation",
+            "the feeling",
+            "the request",
+            "the assembly"
+          ],
+          "droite": [
+            "\"what do I need, just now?\"",
+            "\"what would the camera have filmed?\"",
+            "\"real feeling or costume?\"",
+            "\"concrete, positive, and can I survive a no?\"",
+            "\"did I announce my intention?\""
+          ],
+          "paires": [[0, 0], [1, 1], [2, 2], [3, 3], [4, 4]],
+          "feedback": "5 more reflex questions in your toolbox. With the ones from levels 1 and 2, you now know how to see yourself, listen, and speak. The Understand phase is complete."
+        }
+      ],
+      "memo": {
+        "id": "COM.3.F5",
+        "texte": "Announce your intention, then: camera, real feeling, need, request. The method isn't a remote control for getting a yes, it's a door to being seen."
+      },
+      "action": {
+        "declencheur": "the topic that's been dragging on for weeks, the one behind your recurring complaint from session 1.",
+        "action": "today or tomorrow, in a calm moment with no audience, run the full assembly on it, just once: intention, camera, feeling, need, request. Then welcome the answer, whatever it is.",
+        "variante": "a little later, simply ask «p»: \"what was it like to receive that put this way?\" and listen with the loop from level 2."
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "COM.3.Q1",
+        "type": "qcm",
+        "question": "According to research, a complaint is most often:",
+        "options": [
+          "A character trait",
+          "A clumsy way of expressing an unmet need",
+          "Proof of incompatibility",
+          "A lack of love"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.3.Q2",
+        "type": "qcm",
+        "question": "Which of these sentences is an observation?",
+        "options": [
+          "\"You don't care about us.\"",
+          "\"You canceled our last two weekends.\"",
+          "\"You're selfish.\"",
+          "\"You make no effort.\""
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.3.Q3",
+        "type": "qcm",
+        "question": "Why do \"always\" and \"never\" weaken your message?",
+        "options": [
+          "They're rude",
+          "They invite the counterexample, and the debate is about the exception instead of the need",
+          "They take too long to say",
+          "They're banned by the method"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.3.Q4",
+        "type": "qcm",
+        "question": "Spot the fake I-message:",
+        "options": [
+          "\"I feel lonely in the evenings.\"",
+          "\"I think you're immature.\"",
+          "\"I need more time together.\"",
+          "\"I'm worried when you don't reply.\""
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.3.Q5",
+        "type": "qcm",
+        "question": "\"I feel ignored\" is:",
+        "options": [
+          "A real feeling",
+          "A judgment disguised as a feeling",
+          "A camera observation",
+          "A request"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.3.Q6",
+        "type": "qcm",
+        "question": "The 3 criteria of a good request:",
+        "options": [
+          "Firm, repeated, urgent",
+          "Concrete, positive, doable",
+          "Long, detailed, written",
+          "Gentle, vague, open"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.3.Q7",
+        "type": "qcm",
+        "question": "What reveals that a \"request\" was actually a demand:",
+        "options": [
+          "Its vocabulary",
+          "What happens after a no: sulking, punishment, or blame",
+          "The moment chosen",
+          "Its length"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.3.Q8",
+        "type": "qcm",
+        "question": "The order of the 4 steps:",
+        "options": [
+          "Request, need, feeling, observation",
+          "Observation, feeling, need, request",
+          "Feeling, observation, request, need",
+          "Need, request, observation, feeling"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "COM.3.Q9",
+        "type": "qcm",
+        "question": "The illusion of transparency is:",
+        "options": [
+          "Believing that what you feel is more visible than it is",
+          "Saying everything without a filter",
+          "Guessing «p»'s thoughts",
+          "Being honest all the time"
+        ],
+        "bonneReponse": 0
+      },
+      {
+        "id": "COM.3.Q10",
+        "type": "qcm",
+        "question": "Validating «p»'s emotion means:",
+        "options": [
+          "Agreeing with them about the facts",
+          "Recognizing that their emotion makes sense from their point of view",
+          "Apologizing",
+          "Closing the conversation"
+        ],
+        "bonneReponse": 1
+      }
+    ],
+    "messageValidation": "Level 3 passed, and with it the whole Understand phase: you know how to see yourself, listen, and say it without accusing. In level 4, we meet the four horsemen, the 4 behaviors that slowly wear couples down. Good news: you already know the antidote to the first one.",
+    "messageEchec": "Not yet, and that's normal: this level introduces a complete method in 4 steps. Your 5 memo cards sum it all up. Reread them at your own pace, and try again whenever you like."
+  },
+  "special": null
+}
