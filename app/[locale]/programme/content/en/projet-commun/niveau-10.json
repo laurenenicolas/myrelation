@@ -1,0 +1,919 @@
+{
+  "id": "PJC.10",
+  "dimension": "projet_commun",
+  "niveau": 10,
+  "titre": "the compass",
+  "phase": "co-creer",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "the harvest",
+      "rappelsTitre": "Since level 9",
+      "rappels": [
+        {
+          "id": "PJC.10.S1.R1",
+          "type": "qcm",
+          "question": "The 3 conditions for sorting, in level 9?",
+          "options": [
+            "money, time, what loved ones think",
+            "dreams heard, strategies explored, time given: as long as one condition is missing, the conversation isn't finished",
+            "the argument, the exhaustion, the distance"
+          ],
+          "bonneReponse": 1,
+          "feedback": "and the method is still the way.",
+          "contexte": "These 3 questions gently bring level 9 back. If you're just discovering the program, they're enough."
+        },
+        {
+          "id": "PJC.10.S1.R2",
+          "type": "qcm",
+          "question": "Winning, redefined?",
+          "options": [
+            "getting what you wanted",
+            "clarity, dignity, and a choice that is truly your own, whatever the outcome",
+            "going as fast as possible"
+          ],
+          "bonneReponse": 1,
+          "feedback": "winning isn't getting, it's truly choosing.",
+          "contexte": "Since level 9."
+        },
+        {
+          "id": "PJC.10.S1.R3",
+          "type": "qcm",
+          "question": "The supported space?",
+          "options": [
+            "an admission that the couple has failed",
+            "a piece of equipment, never an admission of failure: the third-party space where the heaviest conversations become possible",
+            "a place where someone else decides for you"
+          ],
+          "bonneReponse": 1,
+          "feedback": "couples who get support are better equipped.",
+          "contexte": "Since level 9."
+        },
+        {
+          "id": "PJC.10.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Checking your prediction",
+          "rappelStockage": {
+            "exerciceId": "PJC.9.S5.PRED",
+            "etiquette": "Your gentle gesture from level 9 (no one will ask which one)",
+            "repli": "If you're starting here: there's no bet to check, and the week simply begins. This level closes a long path, but its tools can be picked up along the way."
+          },
+          "question": "The bet in level 9 was the gentlest in the program: 1 gesture of your choice, tiny, or not yet. Where are you now, with no expectation of any kind? (And one reactivation promised since day one: the word you set down at the entrance of level 1, your very first photo. Look at it with 10 levels of distance: it isn't a report card, it's a gift. The path between that word and today is exactly what the compass is going to write.)",
+          "options": [
+            "A gesture happened, whatever it was",
+            "Something moved, differently or partly",
+            "Not yet"
+          ],
+          "feedbacksParOption": [
+            "it counts, and it's yours. No one will ask which one.",
+            "that counts just as much. Gentle gestures move at their own pace.",
+            "welcomed, fully. \"Not yet\" was a complete answer, it still is, and nothing expires."
+          ],
+          "stocke": true
+        }
+      ],
+      "fiche": {
+        "titre": "harvesting: keeping what's alive",
+        "resume": "Before writing the compass, **the harvest**: a tour of the 9 levels to choose the living tools. The rule: keeping every tool means keeping none. The criterion is the **absence test**, known since level 2: a tool is alive if you would feel its absence. The rest goes in the **archive**, available forever. The harvest is a picking, not an exam: gratitude for what helped, no guilt for what didn't take.",
+        "contenu": "Promise kept: at the end of level 9, a promise was waiting for you, \"Level 10 is waiting for you for the couple's compass: your 4 floors written in black and white, and the whole program closing beautifully.\" Here we are: the last level, and it's a celebration. If you're starting your journey here: welcome, sincerely. This level closes a long path, but its tools can be picked up along the way: the recaps give you the essentials, and the whole program is waiting for you if you ever feel like taking it from the start.\n\nWhy choose few? Because life has an attention budget, and tools compete for it: 5 tools practiced last for years, 50 tools honored last 3 weeks. The harvest is an act of realism, not of renunciation: it bets on what will still be there in 5 years.\n\nHow to harvest: take the memos from the 9 levels (they were made for this), and ask the absence question about each one. 3 families emerge: the installed tools (no more effort: they've become you), the precious and fragile ones (they live if you protect them: candidates for the compass), and the tools for specific moments (they sleep, ready if life calls them: the archive is their home). The compass will welcome mostly the 2nd family: what matters and needs to be written down to last."
+      },
+      "exercices": [
+        {
+          "id": "PJC.10.S1.E1",
+          "type": "qcm",
+          "question": "The harvest of the dimension is:",
+          "options": [
+            "reviewing every level to remember everything",
+            "choosing the living tools (the ones whose absence you would feel) and archiving the rest without guilt: a handful practiced is worth more than 50 shelved",
+            "making an exhaustive list of everything you learned",
+            "keeping only the tools from the last level"
+          ],
+          "bonneReponse": 1,
+          "feedback": "life has an attention budget: the harvest bets on what will still be there in 5 years."
+        },
+        {
+          "id": "PJC.10.S1.E2",
+          "type": "qcm",
+          "question": "Facing the harvest, the urge to keep everything: the 4 verbs, the interviews, the dated trial, the appointments, the whole method, it's all precious, it will all go in the compass. The fairest reading:",
+          "options": [
+            "great idea: the more complete the compass, the better",
+            "the keep-everything trap: an encyclopedia compass will never be reread. Choosing few is choosing truly: the absence test points to the living ones, and the archive keeps the rest warm",
+            "on the contrary, keep nothing: memory will be enough",
+            "keep everything, but smaller"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the compass isn't an attic: it's an instrument. An instrument fits in your hand."
+        },
+        {
+          "id": "PJC.10.S1.E3",
+          "type": "association",
+          "consigne": "Match each harvested tool with its family.",
+          "gauche": [
+            "The ritual that happens every week without anyone thinking about it.",
+            "The seasonal check-in, precious but quickly forgotten when life speeds up.",
+            "The decision with a horizon, with no use right now.",
+            "The dream question, asked naturally as soon as a topic grows."
+          ],
+          "droite": [
+            "Tool for specific moments: it sleeps in the archive, ready if life calls it.",
+            "Installed tool: it has become you, no need to write it down.",
+            "Precious and fragile tool: an ideal candidate for the compass.",
+            "Also an installed tool: the reflex has taken hold, the compass can simply greet it."
+          ],
+          "paires": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "feedback": "the compass welcomes mostly the precious and fragile ones: what needs to be written down to last."
+        },
+        {
+          "id": "PJC.10.S1.E4",
+          "type": "tri",
+          "consigne": "Sort each harvesting attitude: the picking, or the exam?",
+          "categories": [
+            "The picking",
+            "The exam"
+          ],
+          "items": [
+            {
+              "texte": "\"This tool didn't take with us: next size up, no drama.\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"We didn't apply level 5 well enough, we have to redo it.\"",
+              "categorie": 1
+            },
+            {
+              "texte": "\"This one, we would feel its absence: it goes in the compass.\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"Proof that we're hopeless: half the tools are asleep.\"",
+              "categorie": 1
+            },
+            {
+              "texte": "\"Gratitude for what helped, archive for what sleeps.\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"Let's write down our failings so we don't forget them.\"",
+              "categorie": 1
+            }
+          ],
+          "feedback": "the harvest looks at what's alive, never at what's missing: the program has never graded anyone, and that doesn't start today."
+        },
+        {
+          "id": "PJC.10.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Photo 1 of this last level. Facing the harvest:",
+          "options": [
+            "I can already see our living ones: the sorting will be quick and joyful.",
+            "I need to reread the memos: the picking takes preparation, and I like that.",
+            "Many tools are asleep, and I choose to read that as an archive, not a fault.",
+            "Emotion is taking over: it's the last level, and it shows."
+          ],
+          "feedbacksParOption": [
+            "speed is a good sign: the living ones are recognized at first glance.",
+            "the memos were written for this exact day: enjoy the reread.",
+            "that's the fair reading: a tool that sleeps isn't a reproach, it's a reserve.",
+            "keep it close: session 5 has made a place for it."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "PJC.10.F1",
+        "texte": "the harvest: choose the living tools with the absence test, archive the rest without guilt. 3 families: the installed ones (they've become you), the precious and fragile ones (to write in the compass so they last), the ones for specific moments (kept in reserve). Keeping every tool means keeping none."
+      },
+      "action": {
+        "declencheur": "tonight, at the first calm moment, with the memos from the 9 levels in hand.",
+        "action": "do your harvest: reread the memos, apply the absence test, and note your living tools (a handful, not an encyclopedia).",
+        "variante": "if the moment feels right, compare your harvest with «p»'s: the lists often differ, and that makes a lovely conversation.",
+        "varianteBis": "your solo harvest prepares everything: the personal compass exists, and it starts right here.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the writing begins: the first 2 floors of the compass, the chosen rituals and the roles of the season, and an old friend from level 2 to greet."
+    },
+    {
+      "numero": 2,
+      "titre": "the compass, floors 1 and 2",
+      "rappels": [
+        {
+          "id": "PJC.10.S2.R1",
+          "type": "qcm",
+          "question": "The absence test, in level 2?",
+          "options": [
+            "counting how long it's been going on",
+            "a ritual is recognized by what its absence would make you feel: it's the criterion of the harvest, and of floor 1",
+            "asking what loved ones think"
+          ],
+          "bonneReponse": 1,
+          "feedback": "absence is the revealer.",
+          "contexte": "Level 2."
+        },
+        {
+          "id": "PJC.10.S2.R2",
+          "type": "qcm",
+          "question": "The pivotal idea of level 8?",
+          "options": [
+            "fairness means 50-50 on everything",
+            "fairness isn't measured in minutes, it's measured in load carried and freedom felt, and it gets renegotiated: so roles are written by season, never forever",
+            "fairness comes on its own"
+          ],
+          "bonneReponse": 1,
+          "feedback": "roles are written by season.",
+          "contexte": "Level 8."
+        }
+      ],
+      "fiche": {
+        "titre": "the compass: rituals and roles",
+        "resume": "The compass has 4 floors, written in a few lines, in the present tense, as observed: the couple of this season, never a decreed ideal. **Floor 1**, the chosen rituals (2 to 4), named with their rhythm: the **witness ritual** from level 2 goes in first if it's alive, or gets a farewell. **Floor 2**, the roles of the season, dated, with a re-choosing check-in: it's rewritten every season, and that's its health.",
+        "contenu": "Why write down rituals when they live perfectly well without paper? Because writing changes their status: a written ritual becomes officially precious, and the day life speeds up (a move, a birth, a new job), the compass reminds you what has to survive the storm. Rituals rarely die by decision: they die by distraction. The compass is the anti-distraction.\n\nA word on writing disagreements, because they happen: one voice wants to record everything, the other thinks 3 lines are enough. Both instincts are good: one protects memory, the other protects lightness. The rule that reconciles them: the compass fits on 1 page. Everything that matters goes in, nothing that weighs: if it goes over, the encyclopedia has come back through the window."
+      },
+      "exercices": [
+        {
+          "id": "PJC.10.S2.E1",
+          "type": "qcm",
+          "question": "The program brings back the witness ritual from level 2. For this couple: it lasted 6 levels, then life gently put it out, and another ritual took its place without anyone deciding. The fairest reading:",
+          "options": [
+            "a failure: the witness was supposed to last to the end",
+            "great information: rituals live and die, and the one that faded showed the way to its successor. You thank the witness, you pass on the living one: that's the one that goes in the compass",
+            "the witness has to be brought back to life on principle",
+            "proof that rituals are useless"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the compass doesn't embalm: it passes on. The living one goes in, and yesterday's witness is thanked."
+        },
+        {
+          "id": "PJC.10.S2.E2",
+          "type": "association",
+          "consigne": "Match each floor wording with its status.",
+          "gauche": [
+            "\"Saturday morning coffee, no phones.\"",
+            "\"Spend more quality time together.\"",
+            "\"This season, one of us carries the meals block and the other the admin, re-choosing when the good weather comes.\"",
+            "\"The perfect split, to keep forever.\""
+          ],
+          "droite": [
+            "A right floor 2: observed, dated, with its re-choosing check-in.",
+            "A ritual written the right way: named, rhythmic, protectable.",
+            "A verdict of eternity: the compass doesn't decree, it observes a season.",
+            "A vague wish: nothing to protect, nothing to observe: to be rewritten."
+          ],
+          "paires": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          "feedback": "the test of a good floor: you can see what it describes, and you know when you'll reread it."
+        },
+        {
+          "id": "PJC.10.S2.E3",
+          "type": "qcm",
+          "question": "The writing rule for the whole compass:",
+          "options": [
+            "as complete as possible, so nothing is lost",
+            "a few lines per floor, in the present tense, as observed: the observed couple of this season, never a decreed ideal couple, and all of it on 1 page",
+            "in the future tense: the compass describes where you want to go",
+            "in general terms, so it lasts"
+          ],
+          "bonneReponse": 1,
+          "feedback": "a faithful, light photo: everything that matters, nothing that weighs."
+        },
+        {
+          "id": "PJC.10.S2.E4",
+          "type": "vrai_faux",
+          "affirmation": "The roles floor is written once and for all, so you never have to come back to it.",
+          "bonneReponse": false,
+          "feedback": "false. Floor 2 is dated to a season and carries its re-choosing check-in: fairness gets renegotiated, it is never settled once and for all, even in the compass."
+        },
+        {
+          "id": "PJC.10.S2.E5",
+          "type": "tri",
+          "consigne": "Sort each candidate: does it go in floor 1, or stay outside (no judgment)?",
+          "categories": [
+            "Goes in floor 1",
+            "Stays outside"
+          ],
+          "items": [
+            {
+              "texte": "The ritual whose absence you would feel from week 1.",
+              "categorie": 0
+            },
+            {
+              "texte": "The ritual you supposedly should have, according to social media.",
+              "categorie": 1
+            },
+            {
+              "texte": "The seasonal roles check-in, protected like a safety-net ritual.",
+              "categorie": 0
+            },
+            {
+              "texte": "The 12 rituals from the exhaustive list, just to be safe.",
+              "categorie": 1
+            },
+            {
+              "texte": "The witness ritual passed on, alive and named.",
+              "categorie": 0
+            },
+            {
+              "texte": "Another couple's ritual, admired from afar.",
+              "categorie": 1
+            }
+          ],
+          "feedback": "floor 1 is short, and entirely yours: no ritual for show, no encyclopedia, no borrowed \"us\"."
+        }
+      ],
+      "memo": {
+        "id": "PJC.10.F2",
+        "texte": "the compass is written as observed, in the present tense, on 1 page: the observed couple of this season, never decreed. Floor 1: the chosen rituals, named with their rhythm, the witness ritual from level 2 greeted and passed on. Floor 2: the roles of the season, dated, with their re-choosing check-in."
+      },
+      "action": {
+        "declencheur": "tomorrow, at the first calm moment, with something to write with.",
+        "action": "write floors 1 and 2: your 2 to 4 chosen rituals (the witness ritual passed on at the top if it's alive), and the snapshot of this season's roles with its re-choosing date.",
+        "variante": "writing together is best here: 10 minutes, 1 page, and each of you holds the pen for 1 floor.",
+        "varianteBis": "your solo version counts in full: the personal compass describes your season as you observe it, and one day it can be compared.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, floors 3 and 4: the goals on the horizon, the symbols and the story in a few lines, and the big map from level 4 coming back for the comparison we promised."
+    },
+    {
+      "numero": 3,
+      "titre": "the compass, floors 3 and 4",
+      "rappels": [
+        {
+          "id": "PJC.10.S3.R1",
+          "type": "qcm",
+          "question": "The position and the dream, in level 3?",
+          "options": [
+            "the position is the dream",
+            "under every position lives a dream asking to be heard: the goals of floor 3 are dreams turned into directions, not positions won",
+            "the dream is a whim"
+          ],
+          "bonneReponse": 1,
+          "feedback": "dreams turned into directions.",
+          "contexte": "Level 3."
+        },
+        {
+          "id": "PJC.10.S3.R2",
+          "type": "qcm",
+          "question": "The horizon that breathes, in level 7?",
+          "options": [
+            "a deadline to force a decision",
+            "a date to see clearly, revisable together without a trial: goals on the horizon are written exactly this way",
+            "an endless postponement"
+          ],
+          "bonneReponse": 1,
+          "feedback": "dated directions that breathe.",
+          "contexte": "Level 7."
+        }
+      ],
+      "fiche": {
+        "titre": "the compass: goals, symbols, story",
+        "resume": "**Floor 3**, the goals on the horizon: 1 to 3 dated directions that breathe, never promises, spoken aloud together before they're written. **Floor 4**, the symbols that say \"us,\" and your **story** in 3 to 5 lines, the one you'd tell someone who loves you. The compass finally gets compared with the map from level 4: what was fallow and is now alive, what stayed faithful. It's the most beautiful report card in the program.",
+        "contenu": "Why is the story in a few lines a floor in its own right? Because a couple is also a narrative: the same facts can be told as a series of accidents or as a path, and the chosen version works deep down. Writing together sometimes means discovering 2 versions of the first chapter, both true: keeping both is a luxury for a couple, and a lesson in hypothesis applied to yourselves.\n\nOn the comparison with the map from level 4, an expert tip: look first at what hasn't moved. The reflex goes to the changes, but the faithful parts are the deepest information: what stayed stable across 6 levels is probably the foundation of the \"us,\" and it deserves its line on floor 4."
+      },
+      "exercices": [
+        {
+          "id": "PJC.10.S3.E1",
+          "type": "vrai_faux",
+          "affirmation": "A goal on floor 3 has to be a firm promise, to commit the couple.",
+          "bonneReponse": false,
+          "feedback": "false. Goals on the horizon are dated directions that breathe: the goal, its horizon, its nature (being explored or underway), revisable together. The compass guides, it doesn't chain."
+        },
+        {
+          "id": "PJC.10.S3.E2",
+          "type": "qcm",
+          "question": "While writing the story in a few lines, a disagreement: for one voice, everything starts with the first trip; for the other, the night of the breakdown, long before. Each holds to their version. The right move:",
+          "options": [
+            "decide: a story has only one beginning",
+            "keep both versions, both true: \"our story has 2 first chapters\" is a magnificent compass sentence, and a lesson in hypothesis applied to yourselves",
+            "don't write the story, too risky",
+            "pick the oldest version, for logic's sake"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the couple's story belongs to both voices: 2 true beginnings are worth more than 1 refereed beginning."
+        },
+        {
+          "id": "PJC.10.S3.E3",
+          "type": "association",
+          "consigne": "Match each discovery from the map-compass comparison with its reading.",
+          "gauche": [
+            "The fallow ground of roles from level 4 has become floor 2, alive.",
+            "The central ritual back then has disappeared, another one beats in its place.",
+            "The symbol noted 6 levels ago is still there, intact.",
+            "A goal from back then has left the map with no regret and no return."
+          ],
+          "droite": [
+            "A faithful part: the foundation of the \"us,\" the deepest information, worth a line of honor.",
+            "A path: what the program equipped you with shows, in black and white.",
+            "A season that ended: goals are allowed to die in peace, the compass doesn't embalm.",
+            "A passing on: the form changes, the meaning continues, the form serves the meaning."
+          ],
+          "paires": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          "feedback": "the comparison has no grade: it has a path, visible, and it's the most beautiful report card in the program."
+        },
+        {
+          "id": "PJC.10.S3.E4",
+          "type": "remise_en_ordre",
+          "consigne": "Put the writing of floors 3 and 4 in order.",
+          "items": [
+            "List the symbols that say \"us,\" without forcing any of them.",
+            "Set the 1 to 3 goals: the goal, its horizon, its nature.",
+            "Write the story in 3 to 5 lines, in 2 voices if the versions differ.",
+            "Check that each goal has been said together: the compass opens no topic for anyone."
+          ],
+          "ordreCorrect": [
+            1,
+            3,
+            0,
+            2
+          ],
+          "feedback": "checking that the goal has been said together is the safeguard: a goal that was never spoken isn't written, it's talked about first."
+        },
+        {
+          "id": "PJC.10.S3.E5",
+          "type": "auto_positionnement",
+          "question": "Photo 2 of this last level. Your compass, halfway through writing:",
+          "options": [
+            "It's taking shape, and it looks like us: it's startling how accurate it is.",
+            "Some floors come on their own, others resist: I'm going piece by piece.",
+            "The comparison with the map moved me: the path shows.",
+            "I'm writing the solo version, whole and precious, at my own pace."
+          ],
+          "feedbacksParOption": [
+            "resemblance is the only measure of a compass's success: yours is succeeding.",
+            "the floors that resist are often the richest: save them for the end, with time.",
+            "that emotion is the program handing in its accounts: the path belongs to you.",
+            "the personal compass is a real instrument: it guides a life, and it knows how to wait for a comparison."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "PJC.10.F3",
+        "texte": "floor 3: 1 to 3 goals on the horizon, dated directions that breathe, said together before they're written. Floor 4: the symbols that say \"us,\" and the story in 3 to 5 lines, in 2 voices if needed. The map from level 4, compared: the faithful parts are the deepest information."
+      },
+      "action": {
+        "declencheur": "tomorrow, at the first calm moment, with the started compass in hand.",
+        "action": "write floors 3 and 4: your goals on the horizon (1 to 3, no more), your symbols, and the story in a few lines. The compass is complete tonight.",
+        "variante": "the story is wonderful to write in 2 voices: each of you picks a favorite chapter, and both beginnings if needed.",
+        "varianteBis": "your story in a few lines, the way you tell it, is complete as it is: solo stories are compasses too.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the second-to-last session: the Shared project page of the charter, its revision clause, and the trap that lies in wait for any compass too proud of itself."
+    },
+    {
+      "numero": 4,
+      "titre": "the charter page, and its clause",
+      "rappels": [
+        {
+          "id": "PJC.10.S4.R1",
+          "type": "qcm",
+          "question": "Law 1 from level 4?",
+          "options": [
+            "the verdict, once you're sure",
+            "the hypothesis, never the verdict: the charter describes what's observed, it decrees nothing",
+            "proof first"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the whole charter is written under this law.",
+          "contexte": "Level 4."
+        },
+        {
+          "id": "PJC.10.S4.R2",
+          "type": "qcm",
+          "question": "The dated trial from level 5?",
+          "options": [
+            "a final option",
+            "an option, a duration, a review date: the charter's revision clause is its most lasting form, a dated trial that never ends",
+            "an imposed decision"
+          ],
+          "bonneReponse": 1,
+          "feedback": "a dated trial that never ends.",
+          "contexte": "Level 5."
+        }
+      ],
+      "fiche": {
+        "titre": "the revision clause",
+        "resume": "The Shared project page has 3 blocks: the condensed compass, the method commitments, and the **revision clause**, the most important line: it says when and how the page gets reread. The trap: the **rulebook compass**, waved around in the middle of an argument. The compass describes, it doesn't legislate: if it's used to win, you put it away and revise it when things are calm. A document imposed by one voice belongs to another category: 3919, 17.",
+        "contenu": "Why does rereading feel scary, and why is that wrong? You fear opening the page and finding out you've changed: that is exactly why it exists. A page that still rings true is a quiet celebration; a page that has aged is a conversation offered at the right time, before the gap between paper and life turns into unease. Either way, rereading wins: it's the only appointment in the program where no outcome is a problem.\n\nAnd when to reread? 2 fully valid answers, your last question of the co-create phase: on a fixed date (once a year, the compass's anniversary) or at changes of life season (a move, an arrival, a departure: life rings, the page opens). Many couples combine both: a base date, life as the doorbell. The choice is yours, and it gets written into the clause."
+      },
+      "exercices": [
+        {
+          "id": "PJC.10.S4.E1",
+          "type": "tri",
+          "consigne": "Sort each line: does it belong on the charter page, or not?",
+          "categories": [
+            "Belongs on the page",
+            "Doesn't belong"
+          ],
+          "items": [
+            {
+              "texte": "The compass in brief: 4 floors, 1 line each.",
+              "categorie": 0
+            },
+            {
+              "texte": "The house rules: 15 articles and their penalties.",
+              "categorie": 1
+            },
+            {
+              "texte": "The harvested method commitments: the mechanism sentence, the seasonal check-in.",
+              "categorie": 0
+            },
+            {
+              "texte": "The list of past wrongs, for the record.",
+              "categorie": 1
+            },
+            {
+              "texte": "The revision clause: when and how the page gets reread.",
+              "categorie": 0
+            },
+            {
+              "texte": "The couple's numerical targets, with indicators.",
+              "categorie": 1
+            }
+          ],
+          "feedback": "the charter describes, it doesn't legislate; the closed ledger holds to the very end (no record kept); a couple isn't a dashboard. Short, true, revisable: that's all, and it's immense."
+        },
+        {
+          "id": "PJC.10.S4.E2",
+          "type": "qcm",
+          "question": "In the middle of an argument about a weekend, one voice pulls out: \"it's written in the compass, you can't say no!\" The fairest reading:",
+          "options": [
+            "unbeatable: what's written is written",
+            "the rulebook compass trap: it describes, it doesn't legislate. Waved around like a law, it gets put away, and revised when things are calm: a guidance instrument turned into a weapon goes to the workshop",
+            "proof that the compass was a bad idea",
+            "you need to add an article about weekends"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the last trap is the most tempting: turning the couple's most beautiful document into a domestic penal code. You put the tool away: you don't sharpen the weapon, you don't burn the instrument."
+        },
+        {
+          "id": "PJC.10.S4.E3",
+          "type": "qcm_multi",
+          "question": "What does the Shared project page of the charter contain? Several answers possible.",
+          "options": [
+            "The compass in brief, 1 line per floor.",
+            "The penalties for breaking it.",
+            "The method commitments you choose to keep.",
+            "The revision clause: when and how the page gets reread.",
+            "A detailed count of each person's efforts.",
+            "Nothing that wasn't chosen by both voices."
+          ],
+          "bonnesReponses": [
+            0,
+            2,
+            3,
+            5
+          ],
+          "feedback": "no penalties and no tallies: a charter is a choice made together, short, true and revisable."
+        },
+        {
+          "id": "PJC.10.S4.E4",
+          "type": "auto_positionnement",
+          "question": "When should you reread the page? There are several good answers. (2 answers are fully valid here.)",
+          "options": [
+            "Never: a charter is respected, it isn't reopened.",
+            "On a fixed date: once a year, the compass's anniversary, an appointment that protects itself.",
+            "Only in a serious crisis.",
+            "At changes of life season: a move, an arrival, a departure: life rings, the page opens."
+          ],
+          "feedbackCommun": "the 2 valid answers (on a fixed date, at changes of life season) are combined by many couples: a base date, life as the doorbell. The answer gets written in your clause. To avoid: never rereading (the page freezes into a dead letter) or only opening it in a crisis (the document only comes out in the storm).",
+          "stocke": true
+        },
+        {
+          "id": "PJC.10.S4.E5",
+          "type": "vrai_faux",
+          "affirmation": "The revision clause weakens the charter: what can change doesn't truly commit you.",
+          "bonneReponse": false,
+          "feedback": "false. It's the opposite: a charter that can't change is already dead, and a revisable page stays true, so it stays alive, so it stays committing. The clause is the most important line on the page."
+        }
+      ],
+      "memo": {
+        "id": "PJC.10.F4",
+        "texte": "the Shared project page: the compass in brief, the harvested method commitments, and the revision clause, the most important line. A reread: 15 minutes, 3 questions (still true? changed? to adjust?). And the last trap: the compass describes, it doesn't legislate: waved around in an argument, it gets put away and revised when things are calm."
+      },
+      "action": {
+        "declencheur": "tomorrow, at the first calm moment, with the compass in front of you.",
+        "action": "write the Shared project page: the 3 blocks, and above all the revision clause, with your answer (base date, life as the doorbell, or both).",
+        "variante": "the clause is written together by nature: 5 minutes of conversation, 1 line of conclusion.",
+        "varianteBis": "your solo page counts in full, clause included: personal documents deserve to stay true too.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the last session of the program: the prediction entrusted to the future, the retrospective of the 7 dimensions, the 7th seal, and the most beautiful of exits."
+    },
+    {
+      "numero": 5,
+      "titre": "the program wrapped up",
+      "rappels": [
+        {
+          "id": "PJC.10.S5.R1",
+          "type": "qcm",
+          "question": "The revision clause?",
+          "options": [
+            "a formality at the bottom of the page",
+            "the most important line on the page: when and how it gets reread, to stay true, so alive",
+            "an escape hatch to respect nothing"
+          ],
+          "bonneReponse": 1,
+          "feedback": "a charter that can't change is already dead.",
+          "contexte": "Yesterday."
+        },
+        {
+          "id": "PJC.10.S5.R2",
+          "type": "qcm",
+          "question": "Floor 1 of the compass?",
+          "options": [
+            "all rituals, without exception",
+            "the chosen rituals, named with their rhythm, the witness ritual from level 2 greeted and passed on: from exercise, it has become heritage",
+            "other couples' rituals"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the witness becomes heritage.",
+          "contexte": "Back to session 2."
+        }
+      ],
+      "fiche": {
+        "titre": "the program wrapped up: life mode",
+        "resume": "3 gestures remain. The **prediction for the couple in 1 year**: a letter to the future couple, neither a commitment nor a goal. The **retrospective of the 7 dimensions**, in 1 sentence each. And the move into **life mode**: the 7th seal joins the collection, the final screen opens, and **the program goes quiet, and life carries on, equipped**. There is no level 11, and that's the best news in the program: what comes next is your life.",
+        "contenu": "A couple standing on the doorstep sometimes puts off the final screen: 3 weeks that the last gesture has been waiting, as if finishing meant leaving. It's the opposite: finishing is a gesture, and life mode isn't a door slamming, it's a house that stays. The program doesn't disappear: it goes quiet, which is very different: it will be there for rereads, for chosen reminders, for rewalks on a winter evening. Closing beautifully means giving the path a full stop that makes it tellable: \"we did it, all of it.\"\n\nAnd the last word, from expert to expert, since that's now your title: the program doesn't hope to have given you rules. It hopes to have left you a way of looking at yourselves: the hypothesis rather than the verdict, the function under the position, the mechanism rather than the trial, measured speech rather than silence, and the quiet certainty that everything that matters can be chosen again. If that way is there, everything else will always grow back."
+      },
+      "exercices": [
+        {
+          "id": "PJC.10.S5.E1",
+          "type": "association",
+          "consigne": "Match each closing gesture with its nature.",
+          "gauche": [
+            "The prediction for the couple in 1 year.",
+            "The 7th seal joining the collection.",
+            "The move into life mode.",
+            "The final screen opened, together."
+          ],
+          "droite": [
+            "The reward: 7 dimensions, 1 complete collection, yours.",
+            "A letter to the future couple: neither a commitment nor a goal, a gentle appointment in 1 year.",
+            "The full stop that makes the path tellable: \"we did it, all of it.\"",
+            "The house that stays: the program goes quiet, life carries on, equipped."
+          ],
+          "paires": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          "feedback": "the 4 gestures go in the same direction: nothing is lost, everything is passed on."
+        },
+        {
+          "id": "PJC.10.S5.E2",
+          "type": "qcm",
+          "question": "The final screen has been waiting for 3 weeks: \"we'll do it this weekend,\" then the next one. As if finishing meant leaving. The fairest reading:",
+          "options": [
+            "no importance: the screen can wait",
+            "finishing is a gesture, and it deserves its moment: life mode isn't a door slamming, it's a house that stays. Choose an evening, open the screen together, and give the path its full stop",
+            "proof that programs should never be finished",
+            "better to do it fast, alone, to get it over with"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the program doesn't disappear: it goes quiet. A full stop set down beautifully makes the path tellable."
+        },
+        {
+          "id": "PJC.10.S5.E3",
+          "type": "vrai_faux",
+          "affirmation": "The 1-year prediction commits the couple: you'll have to have made it come true.",
+          "bonneReponse": false,
+          "feedback": "false. A letter to the future couple, neither a commitment nor a goal: in 1 year, you'll reread it with tenderness, and the gap between the letter and life will be a conversation, never an account to settle."
+        },
+        {
+          "id": "PJC.10.S5.E4",
+          "type": "qcm",
+          "question": "\"The program goes quiet, and life carries on, equipped\" means:",
+          "options": [
+            "everything is erased: you're on your own now",
+            "nothing is locked away: charter rereads on your dates, long-term reminders if you choose them, free rewalks forever: and above all, a way of looking at yourselves that doesn't get uninstalled",
+            "the program will keep writing to you every week",
+            "you'll have to start over every year"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the program's silence is its success: the tools have moved from the app into life."
+        },
+        {
+          "id": "PJC.10.S5.E5",
+          "type": "auto_positionnement",
+          "question": "The last photo of the program. On the doorstep, you feel:",
+          "options": [
+            "Grateful: for the path, for the other voice, for what held.",
+            "In motion: the compass is written, and I already want to live it.",
+            "Emotional: finishing stirs things up, and I let it stir.",
+            "Confident: whatever life brings, we now have what we need to welcome it."
+          ],
+          "feedbacksParOption": [
+            "gratitude is the most beautiful of exits: it says the path mattered, and that it goes on.",
+            "that's exactly life mode: the compass isn't a souvenir, it's an instrument, and it goes with you.",
+            "let it stir, really: 70 levels deserve a salute with the heart, not only with the head.",
+            "this confidence is the whole work of the program, and it belongs to the 2 of you: no one can take it back."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "PJC.10.F5",
+        "texte": "the 3 closing gestures: the prediction for the couple in 1 year (a letter to the future couple), the retrospective of the 7 dimensions, the move into life mode: the program goes quiet, and life carries on, equipped. There is no level 11: what comes next is your life."
+      },
+      "action": {
+        "declencheur": "in the coming days, at a moment that feels like you.",
+        "action": "write the prediction for the couple in 1 year, entrust it to the program, then open the final screen together: the 7th seal, the retrospective, the diploma, the beautiful exit.",
+        "variante": "this is the gesture for two, above all: a chosen evening, the letter written side by side, the screen opened together.",
+        "varianteBis": "your solo letter counts in full, and so does your final screen: this path is yours, and it is complete. See you in 1 year.",
+        "varianteBisLabel": "Solo variation"
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "PJC.10.Q1",
+        "type": "qcm",
+        "question": "The harvest of the dimension:",
+        "options": [
+          "remembering everything from every level",
+          "choosing the living tools with the absence test, archiving the rest without guilt: keeping every tool means keeping none",
+          "redoing the levels that went badly",
+          "keeping only the most recent ones"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "PJC.10.Q2",
+        "type": "qcm",
+        "question": "The couple's compass is:",
+        "options": [
+          "the list of the couple's rules",
+          "the 4 floors written in a few lines: the chosen rituals, the roles of the season, the goals on the horizon, the symbols and the story: the observed couple of this season, on 1 page",
+          "the year's schedule",
+          "a skills assessment for the couple"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "PJC.10.Q3",
+        "type": "vrai_faux",
+        "affirmation": "The compass describes the ideal couple to reach.",
+        "bonneReponse": false
+      },
+      {
+        "id": "PJC.10.Q4",
+        "type": "qcm",
+        "question": "The witness ritual from level 2, in the compass:",
+        "options": [
+          "it has to go in, whatever it has become",
+          "it's greeted, and the living one is passed on: if it's alive, it goes in first; if it has faded, it's thanked, and its successor takes its place",
+          "it's replaced by a more modern ritual",
+          "it no longer matters"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "PJC.10.Q5",
+        "type": "qcm",
+        "question": "The revision clause:",
+        "options": [
+          "a formality at the bottom of the page",
+          "the most important line: when and how the page gets reread, to stay true: a charter that can't change is already dead",
+          "an escape hatch to respect nothing",
+          "a reread only in case of crisis"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "PJC.10.Q6",
+        "type": "qcm",
+        "question": "\"It's written in the compass!\" in the middle of an argument:",
+        "options": [
+          "the intended use: what's written is law",
+          "the rulebook compass trap: it describes, it doesn't legislate: waved around like a weapon, it gets put away and revised when things are calm",
+          "a good way to close the debate",
+          "proof that more articles were needed"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "PJC.10.Q7",
+        "type": "vrai_faux",
+        "affirmation": "Finishing the program means losing your tools.",
+        "bonneReponse": false
+      },
+      {
+        "id": "PJC.10.Q8",
+        "type": "qcm",
+        "question": "The prediction for the couple in 1 year:",
+        "options": [
+          "a goal to reach, checked in 1 year",
+          "a letter to the future couple: written together or solo, entrusted to the program, shown again in 1 year to the day: neither a commitment nor an account to settle, a gentle appointment",
+          "a final compatibility test",
+          "an administrative formality"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "PJC.10.Q9",
+        "type": "qcm",
+        "question": "Winning, redefined, in a gentle wording:",
+        "options": [
+          "getting what you wanted",
+          "clarity, dignity, and a choice that is truly your own, whatever the outcome: winning isn't getting, it's truly choosing",
+          "avoiding difficult topics",
+          "being right in the end"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "PJC.10.Q10",
+        "type": "qcm",
+        "question": "The 4 floors of the \"us,\" set down in the very first level:",
+        "options": [
+          "the past, the present, the future, the dream",
+          "the rituals, the roles, the goals, the symbols: the map of us from level 1, now become your written compass",
+          "love, money, time, space",
+          "home, work, family, friends"
+        ],
+        "bonneReponse": 1
+      }
+    ],
+    "messageValidation": "7 out of 10 or better: dimension validated, and the program is complete. 7 dimensions, 70 levels, and a compass written by your own hands: the chosen rituals, the roles of the season, the goals on the horizon, your story in a few lines, and a charter page that will know how to stay true. The 7th seal is waiting for you, with the retrospective, the diploma for the complete program and the beautiful exit: open the final screen at a moment that feels like you, write the letter to the future couple, then live: the program goes quiet, and life carries on, equipped. Thank you for being here, for working, doubting, laughing and starting again. This path is yours, forever. See you in 1 year, for the letter.",
+    "messageEchec": "6 out of 10 or less: no worries, today less than ever: this quiz isn't a barrier, it's one last lap. Reread 2 lesson cards: session 2 (the compass and the witness ritual) and session 4 (the charter page and its clause), they carry the essentials. Come back when you feel ready: the final screen will wait as long as it takes, with not an ounce of pressure. The beauty of the gesture deserves its moment."
+  },
+  "sources": [
+    "John Gottman : le systeme de sens partage, sommet de sa maison de la relation : les rituels, les roles, les buts et les symboles comme les 4 piliers du sens qu'un couple construit : c'est la source du modele des 4 etages qui structure la dimension depuis le niveau 1 et la boussole qui la referme.",
+    "Barbara Fiese : la recherche sur les rituels familiaux : leur role dans la stabilite, l'identite et la transmission : ce qui fonde l'etage des rituels choisis et le geste de transmission du rituel temoin.",
+    "William Doherty : le travail sur l'intentionnalite : les couples et familles qui durent sont ceux qui choisissent et re-choisissent leurs formes contre l'entropie du quotidien : c'est le fondement de la clause de revision et du mode vie qui clot le programme."
+  ],
+  "special": {
+    "type": "fin_dimension",
+    "sousTitre": "10 levels, 60 sessions, and a compass written by your own hands: the 7th and last page of the charter. The whole program is wrapped up.",
+    "dimensionTitre": "Shared project",
+    "titreDiplome": "Expert in the shared project",
+    "statsDiplome": "50 sessions · 10 quizzes passed · 1 couple's compass",
+    "pont": {
+      "texte": "This is the 7th and last dimension: the whole program is wrapped up. 7 dimensions, 70 levels, and a way of looking at yourselves that doesn't get uninstalled. The program goes quiet now, and life carries on, equipped: charter rereads on your dates, free rewalks forever, and the letter to the future couple that will come back in 1 year, to the day.",
+      "derniereLigne": "Your Shared project page joins your couple's charter: all 7 pages are written, and the compass is in your hands. There is no level 11: what comes next is your life."
+    }
+  }
+}

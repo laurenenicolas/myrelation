@@ -1,0 +1,907 @@
+{
+ "id": "GDC.10",
+ "dimension": "gestion_conflits",
+ "niveau": 10,
+ "titre": "your couple's charter",
+ "phase": "pratiquer",
+ "sessions": [
+  {
+   "numero": 1,
+   "titre": "the recap, and the idea of the charter",
+   "rappels": [
+    {
+     "id": "GDC.10.S1.R1",
+     "type": "qcm",
+     "question": "A high-intensity argument:",
+     "options": [
+      "is won with better arguments",
+      "gets suspended: pause first and a non-negotiable return ticket, the smart work postponed to the aftermath protocol",
+      "is handled like an ordinary scene",
+      "is avoided by giving in quickly"
+     ],
+     "bonneReponse": 1,
+     "feedback": "suspending is a skill, not an escape: this week's charter will give it a written place.",
+     "contexte": "Level 9."
+    },
+    {
+     "id": "GDC.10.S1.R2",
+     "type": "qcm",
+     "question": "After a mutual blowup:",
+     "options": [
+      "whoever was worse apologizes first",
+      "repair in parallel, each person gives a full apology for their own words, and 2 or 3 red lines are set when calm",
+      "you forget the whole thing",
+      "you compare who was more at fault before repairing"
+     ],
+     "bonneReponse": 1,
+     "feedback": "who was worse is the only losing question, and red lines are load-bearing walls: they go into the charter.",
+     "contexte": "Level 9 again."
+    },
+    {
+     "id": "GDC.10.S1.R3",
+     "type": "qcm",
+     "question": "The agreed signal in the high-intensity plan:",
+     "options": [
+      "is negotiated at the moment it comes out",
+      "suspends with no negotiation, whoever says it gets it, and the debrief judges afterward",
+      "belongs to only one of you",
+      "replaces the return ticket"
+     ],
+     "bonneReponse": 1,
+     "feedback": "absolute, or it protects nothing: the charter will put it in black and white, with its rule.",
+     "contexte": "Still level 9."
+    },
+    {
+     "id": "GDC.10.S1.P1",
+     "type": "auto_positionnement",
+     "kicker": "Checking your prediction",
+     "rappelStockage": {
+      "exerciceId": "GDC.9.S5.PRED",
+      "etiquette": "Your bet from level 9",
+      "repli": "Think back to the bet you made at the end of level 9: setting up your high-intensity plan, agreed signal included."
+     },
+     "question": "In level 9, you made a bet about the high-intensity plan. Verdict?",
+     "options": [
+      "Set up together, agreed signal sealed",
+      "Written on your side, not proposed yet",
+      "Still a draft"
+     ],
+     "feedbacksParOption": [
+      "the plan becomes an almost ready-made section of the charter.",
+      "the charter is the perfect chance to propose it, as part of a whole rather than on its own.",
+      "this level finishes it with you, section by section."
+     ],
+     "stocke": true
+    }
+   ],
+   "fiche": {
+    "titre": "the recap, and the idea of the charter",
+    "resume": "You have 7 scattered pieces: the map of the 4, the scene, the aftermath protocol, perpetual problem contracts, the sore-spots map, the high-intensity plan, red lines. Now they have to hold together. That's the **charter**: 1 page with your way of arguing, decided when calm. It doesn't **freeze** the relationship, it **frees** it: nothing written needs renegotiating mid-argument. The energy saved goes back to the bond.",
+    "contenu": "Why now, and not at level 1? Because a charter written before the tools would be a wish list, \"we'll talk calmly,\" impossible to check and dead within a week. Yours will be made of tested mechanisms: every section matches something you've already practiced, missed, and practiced again. You don't sign intentions, you record skills.\n\n2 framings before you write. The charter is a document of **peace**, not a penal code: it says how you get through disagreements, never who has the right to what in life, and nothing in it is ever used as evidence against anyone. The keeper rule from the map of sore spots extends to the whole page. And it comes in 2 versions: the version for two, signed on both sides, is the goal; the solo version, your own written personal protocol, is already worth a lot, changes your side of your arguments, and waits for the other signature without forcing it.\n\nOne last word: the benchmark argument has been with you since level 1. It will make its final appearance in session 5, as a wrap-up; until then, it serves one last time as a touchstone, since every section of the charter can be tested against it."
+   },
+   "exercices": [
+    {
+     "id": "GDC.10.S1.E1",
+     "type": "qcm",
+     "question": "A couple's charter:",
+     "options": [
+      "freezes the relationship into rules",
+      "frees: what's written no longer has to be renegotiated in the heat of the moment, and the energy saved goes back to the bond",
+      "serves as evidence against someone in a dispute",
+      "replaces conversations"
+     ],
+     "bonneReponse": 1,
+     "feedback": "the pause is no longer pleaded for, the signal is no longer debated: less improvised procedure, more couple."
+    },
+    {
+     "id": "GDC.10.S1.E2",
+     "type": "qcm",
+     "question": "With the pieces of the dimension in hand, the whole path looks like:",
+     "options": [
+      "3 days of coldness, then you forget about it",
+      "targeted complaint, mini-scene if needed, decision, and if words went too far, the aftermath protocol: the whole path already exists, the charter just writes it down in black and white",
+      "a debate about who has always paid for what",
+      "a new rule: no more shared subscriptions"
+     ],
+     "bonneReponse": 1,
+     "feedback": "nothing new to invent: the charter doesn't add tools, it assembles the ones that have proved themselves.",
+     "contexte": "The shared streaming subscription was canceled without any discussion, a classic little snag."
+    },
+    {
+     "id": "GDC.10.S1.E3",
+     "type": "association",
+     "consigne": "Match each piece you've learned to its role in the whole.",
+     "gauche": [
+      "the map of the 4",
+      "the aftermath protocol",
+      "the perpetual problem contract",
+      "the high-intensity plan"
+     ],
+     "droite": [
+      "handling what can't be solved: nickname, core, shell",
+      "getting through the days that overflow: signals, agreed signal, conditions",
+      "replacing your reflexes with their antidotes, 1 at a time",
+      "settling and understanding the incident: lifelines, repair, debrief"
+     ],
+     "paires": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "feedback": "4 of the 7 pieces of the future charter: each one tested before it's written."
+    },
+    {
+     "id": "GDC.10.S1.E4",
+     "type": "vrai_faux",
+     "affirmation": "It would have been better to write the charter at level 1, to start on solid ground.",
+     "bonneReponse": false,
+     "feedback": "false: before the tools, a charter is just a list of wishes you can't check. Yours records skills you've practiced, missed, and practiced again, not intentions."
+    },
+    {
+     "id": "GDC.10.S1.E5",
+     "type": "auto_positionnement",
+     "question": "Thread of the level, starting data. Of the 7 pieces, how many are already written down somewhere at your place: most of them (maps, contracts, and plan on paper), a few with the rest in your head, or almost everything in your head and now is the time? (Also note separately what the idea of a charter for two inspires in you: thrilled, you've been thinking about it for several levels; willing, with caution depending on how; or hesitant, you'd start solo.)",
+     "options": [
+      "Most of them: maps, contracts, and plan exist on paper",
+      "A few, the rest is in my head",
+      "Almost everything is in my head, and now is the time"
+     ],
+     "feedbackCommun": "there's no right answer: your 2 choices are saved, and session 3 will adapt to your mode, for two or solo.",
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "GDC.10.F1",
+    "texte": "7 pieces learned: map of the 4, scene, aftermath protocol, perpetual problem contracts, map of sore spots, high-intensity plan, red lines. The charter puts them together on 1 page: what's written isn't renegotiated in the heat of the moment, and the energy goes back to the bond. A document of peace, never evidence against anyone; the version for two is the goal, and the solo version is already worth it."
+   },
+   "action": {
+    "declencheur": "tonight, 10 minutes, with all your sheets from the dimension gathered.",
+    "action": "take a physical inventory of the 7 pieces: what's written, where, and what's missing. It's the table of contents of your future charter.",
+    "variante": "show the inventory to «p» the way you'd show a project, not a file: \"look at everything we've built, I'd love for us to put it on 1 page.\"",
+    "varianteBis": "for each piece, note 1 memory where it came in handy. A charter is easier to sign when you remember why.",
+    "varianteBisLabel": "Solo variation"
+   },
+   "aDemain": "tomorrow, the last reflex, held in reserve since level 1: appeasing at any cost."
+  },
+  {
+   "numero": 2,
+   "titre": "the last reflex, appeasing at any cost",
+   "rappels": [
+    {
+     "id": "GDC.10.S2.R1",
+     "type": "qcm",
+     "question": "The charter frees you because:",
+     "options": [
+      "it punishes slip-ups",
+      "what's written is no longer renegotiated in the heat of the moment: the pause, the signal, and the red lines stop being debates at the peak of an argument",
+      "it avoids all conflict",
+      "it proves right whoever cites it"
+     ],
+     "bonneReponse": 1,
+     "feedback": "less improvised procedure, more couple: that's the dividend.",
+     "contexte": "Yesterday."
+    },
+    {
+     "id": "GDC.10.S2.R2",
+     "type": "vrai_faux",
+     "affirmation": "A charter written at level 1 would have been more useful, since it's preventive.",
+     "bonneReponse": false,
+     "feedback": "false. Without the tools, it's a wish list. The charter records tested skills: lived experience, not intentions."
+    }
+   ],
+   "fiche": {
+    "titre": "the last reflex, appeasing at any cost",
+    "resume": "The 5th reflex, kept in reserve: **appeasing at any cost**, giving in to make it stop. It looks like a virtue, but it isn't **peace**, it's **debt**: the topic you gave up comes back loaded, and the couple believes in an agreement that doesn't exist. The antidote is the first clause of your charter: the **right to disagree**. Here, saying no is allowed, and \"I disagree, and I'm staying\" is a complete sentence.",
+    "contenu": "How do you tell real appeasing from the reflex? With the next-day test: a real agreement still holds the next day without effort, and you can say it again when calm in the same words; a façade agreement itches from the moment you wake up, replays in your head, and comes out as a jab 3 days later. And with the body test, which you've known since the scan in level 1: a sincere yes relaxes you, a façade yes tightens your throat as you say it.\n\nWhy does this reflex affect so many people? Often because it was a good strategy somewhere else, earlier: in a home where conflict was scary, giving in really did protect you. Level 8 gave you the reading, sometimes it's an echo, and the same gentleness applies: you don't blame yourself for a reflex that was once a shelter, you thank it and replace it, using the 1 replacement rule, \"when I feel the façade yes coming up, I say: I need to think about it, let's talk tomorrow.\"\n\nOne last clarification, to avoid a misreading: the right to disagree is not a duty to argue about everything. Giving in exists, and sometimes it's a real gift, on the shell, never on a core, chosen and said out loud as such: \"I'll let you have this one, and I'm doing it gladly.\" The difference comes down to 1 word: a gift is given, a façade is endured."
+   },
+   "exercices": [
+    {
+     "id": "GDC.10.S2.E1",
+     "type": "qcm",
+     "question": "The level says:",
+     "options": [
+      "say it, it will avoid an argument",
+      "\"I don't agree about this painting, and I need to think about it: can we talk tomorrow?\" Open disagreement beats a fake agreement.",
+      "attack: at least it'll be clear",
+      "give in, then quietly take it down next month"
+     ],
+     "bonneReponse": 1,
+     "feedback": "the façade yes would be paid for in jabs or secret removal, which is just the sneaky version barely disguised. A no said when calm costs less than a fake yes repaid with interest.",
+     "contexte": "You deeply dislike the inherited painting that «p» wants in the living room. Tired from the evening, you feel the \"fine, whatever you want\" coming that means none of it."
+    },
+    {
+     "id": "GDC.10.S2.E2",
+     "type": "tri",
+     "consigne": "Sort these 6 agreements: real agreement or real gift, or façade running on credit?",
+     "categories": [
+      "Real agreement or real gift",
+      "Façade running on credit"
+     ],
+     "items": [
+      {
+       "texte": "\"okay for the gray couch, you've convinced me, really\"",
+       "categorie": 0
+      },
+      {
+       "texte": "\"yes yes, whatever you want,\" throat tight",
+       "categorie": 1
+      },
+      {
+       "texte": "\"I'll let you pick the restaurant, gladly, this one's yours\"",
+       "categorie": 0
+      },
+      {
+       "texte": "a topic dropped because the conflict cost too much, still alive the next day",
+       "categorie": 1
+      },
+      {
+       "texte": "\"I don't agree, and I'm staying: let's talk tomorrow\"",
+       "categorie": 0
+      },
+      {
+       "texte": "an agreement you couldn't say again when calm in the same words",
+       "categorie": 1
+      }
+     ],
+     "feedback": "the next-day test and the body test: a real agreement holds without effort, a gift is given, a façade is endured."
+    },
+    {
+     "id": "GDC.10.S2.E3",
+     "type": "association",
+     "consigne": "Match each fate of a façade agreement to its mechanism.",
+     "gauche": [
+      "the topic comes back loaded 3 weeks later",
+      "resentment settles in silently",
+      "the decision made is a bad one and nobody corrects it",
+      "«p» believes in an agreement that doesn't exist"
+     ],
+     "droite": [
+      "the bond navigates on a false map: trust wears down without a sound",
+      "the avoidance debt: put away, not settled, it returns with interest",
+      "the intimate price: giving in without saying so is paid for from the inside",
+      "the collective cost: the fake yes deprives the couple of the best solution"
+     ],
+     "paires": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       0
+      ]
+     ],
+     "feedback": "4 bills for 1 fake yes: that's why the right to disagree opens the charter."
+    },
+    {
+     "id": "GDC.10.S2.E4",
+     "type": "qcm",
+     "question": "The right to disagree means:",
+     "options": [
+      "the duty to argue about everything",
+      "that saying no is allowed, that open disagreement beats a fake agreement, and that giving in is still possible, as a chosen gift said out loud, never as an endured façade",
+      "that giving in is forbidden",
+      "that each person decides in their own corner"
+     ],
+     "bonneReponse": 1,
+     "feedback": "the difference comes down to 1 word: a gift is given, a façade is endured. And the gift is made on the shell, never on a core."
+    },
+    {
+     "id": "GDC.10.S2.E5",
+     "type": "vrai_faux",
+     "affirmation": "The reflex of appeasing at any cost deserves to be fought with severity toward yourself.",
+     "bonneReponse": false,
+     "feedback": "false. Like any reflex, it was often a shelter before it was a trap: you thank it and replace it, using the 1 replacement rule, with the delay sentence, \"I need to think about it, let's talk tomorrow.\""
+    }
+   ],
+   "memo": {
+    "id": "GDC.10.F2",
+    "texte": "appeasing at any cost: giving in to make it stop, the façade agreement running on credit, the topic comes back loaded, resentment settles in, the bond believes in an agreement that isn't there. Tests: the next day and the body. Antidote and clause no. 1 of the charter: the right to disagree, saying no is allowed, and giving in is still possible as a chosen gift, never as a façade."
+   },
+   "action": {
+    "declencheur": "tonight, when calm.",
+    "action": "think back to your last façade \"yes,\" even a tiny one, and write the right-to-disagree version: the no said out loud, or the delay sentence. That's your clause no. 1, ready for the charter.",
+    "variante": "offer each other the right to disagree as a first shared clause, with its 2 tests. Many couples discover they were both waiting for it.",
+    "varianteBis": "spot 1 moment this week when the façade yes rises, and replace it live with the delay sentence. 1 replacement is enough to start.",
+    "varianteBisLabel": "Solo variation"
+   },
+   "aDemain": "tomorrow, the page itself: the 7 sections of the charter."
+  },
+  {
+   "numero": 3,
+   "titre": "writing the charter, the 7 sections",
+   "rappels": [
+    {
+     "id": "GDC.10.S3.R1",
+     "type": "qcm",
+     "question": "Appeasing at any cost is:",
+     "options": [
+      "a virtue in a couple",
+      "debt: the avoided conflict borrows, the topic comes back loaded and the bond believes in an agreement that doesn't exist",
+      "the best way to end an argument",
+      "a gift"
+     ],
+     "bonneReponse": 1,
+     "feedback": "a gift is given, a façade is endured: the 2 tests, the next day and the body, tell them apart every time.",
+     "contexte": "Yesterday."
+    },
+    {
+     "id": "GDC.10.S3.R2",
+     "type": "qcm",
+     "question": "Clause no. 1 of the charter:",
+     "options": [
+      "whoever is right gets the last word",
+      "the right to disagree: saying no is allowed, open disagreement beats a fake agreement",
+      "giving in is forbidden",
+      "everything must be settled the same evening"
+     ],
+     "bonneReponse": 1,
+     "feedback": "and giving in is still possible, as a chosen gift said out loud, on the shell, never on a core."
+    }
+   ],
+   "fiche": {
+    "titre": "writing the charter, the 7 sections",
+    "resume": "Here are the 7 sections of your charter: the **preamble**, the right to disagree, the **red lines**, the pause and the signal, the aftermath protocol, perpetual problems, and the **leniency clause**. The best charter is **short** and incomplete: 1 page you reread beats 10 pages you frame. It **references** the maps and contracts without copying them, and it's written in pencil, dated, open to revision.",
+    "contenu": "Why reference instead of copy? Because a 10-page charter turns into a rulebook, and a rulebook turns into a trial: nobody rereads a code, everybody rereads 1 page. The detailed maps, the map of the 4, the map of sore spots, the contracts, keep their own sheet; the charter is the living table of contents that holds them together, and it's the table of contents you keep in an easy-to-reach drawer, not on the wall.\n\nHow do you write it for two without it turning into a diplomatic summit? In 1 announced meeting, topic and time, as always, with 1 simple rule: each section is filled in with what already exists, you assemble, you don't invent. If 1 section gets stuck, leave it blank, dated \"to be written,\" and the charter lives just fine with blanks: an empty, honest section beats a section filled with façade, and you now know exactly why.\n\nAnd the solo version? Same page, same sections, in your name: \"my way of getting through our arguments.\" It commits only you, already changes half of every argument, your half, and stays ready to become shared when the time comes. Many charters for two began as a solo charter glimpsed on the corner of a table."
+   },
+   "exercices": [
+    {
+     "id": "GDC.10.S3.E1",
+     "type": "remise_en_ordre",
+     "consigne": "Put the 7 sections in the order of the page.",
+     "items": [
+      "the leniency clause",
+      "the dated preamble, \"our way of arguing\"",
+      "the pause and the signal, return ticket and absolute rule",
+      "the right to disagree",
+      "the red lines, 2 or 3, valid for both of you",
+      "the perpetual problems, nicknames and pointers to the contracts",
+      "the aftermath: lifelines, parallel repair, debrief"
+     ],
+     "ordreCorrect": [
+      1,
+      3,
+      4,
+      2,
+      6,
+      5,
+      0
+     ],
+     "feedback": "from principle to practice, with leniency on the last line, the one you'll reread most often."
+    },
+    {
+     "id": "GDC.10.S3.E2",
+     "type": "association",
+     "consigne": "Match each way of wording a section to its diagnosis.",
+     "gauche": [
+      "\"red lines: we don't bring up families, we don't leave without a return ticket\"",
+      "\"article 12, paragraph 3: on reproaches and how they're worded during meals\"",
+      "\"perpetual problems: the Saturday classic, see contract; the thermostat opera, see contract\"",
+      "\"pause: everyone calms down however they can\""
+     ],
+     "droite": [
+      "the charter that references: 2 nicknames, 2 pointers, 0 copying",
+      "the load-bearing wall: short, concrete, valid for both of you",
+      "the penal code: the charter turned rulebook, nobody will reread it",
+      "the vagueness that protects nothing: with no sentence or ticket, the pause becomes a debate at the peak of the argument again"
+     ],
+     "paires": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "feedback": "short, concrete, referenced: 1 page you reread beats 10 pages you frame."
+    },
+    {
+     "id": "GDC.10.S3.E3",
+     "type": "qcm",
+     "question": "The right writing move:",
+     "options": [
+      "force a compromise tonight, the charter has to be complete",
+      "leave the section blank, dated \"to be written,\" and keep going: an empty, honest section beats a façade section",
+      "give up on the whole charter",
+      "write your version without telling anyone"
+     ],
+     "bonneReponse": 1,
+     "feedback": "the charter lives just fine with blanks: forcing an agreement tonight would start the page with a façade agreement, exactly what its clause no. 1 forbids.",
+     "contexte": "Charter meeting set, and on sorting the old clothes, you just can't agree on a line: each of you is digging in."
+    },
+    {
+     "id": "GDC.10.S3.E4",
+     "type": "qcm",
+     "question": "The charter is written in pencil, dated and open to revision, because:",
+     "options": [
+      "pens are expensive",
+      "a living couple document is revised like the shell of a perpetual problem: frozen, it becomes a rulebook, then a trial",
+      "you have to be able to erase everything in case of a fight",
+      "it isn't important"
+     ],
+     "bonneReponse": 1,
+     "feedback": "engraved, it ends up on the wall and forgotten; in pencil, it lives in the easy-to-reach drawer, reread, corrected, yours."
+    },
+    {
+     "id": "GDC.10.S3.E5",
+     "type": "auto_positionnement",
+     "question": "Thread of the level, mid-course data. The easiest section for you to write tonight: the red lines (they already exist), the pause and the signal (everything's ready), the perpetual problems (the nicknames are found), or the preamble (you already have the sentence)? (Also note separately where your charter draft stands: started with some sections down, the outline done and you write tomorrow, or not yet, session 4 will decide for you.)",
+     "options": [
+      "The red lines, they already exist",
+      "The pause and the signal, everything's ready",
+      "The perpetual problems, the nicknames are found",
+      "The preamble, I already have the sentence"
+     ],
+     "feedbackCommun": "there's no right answer: your 2 choices are saved, and the session 5 verdict will measure the distance traveled.",
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "GDC.10.F3",
+    "texte": "the 7 sections: dated preamble, right to disagree, red lines, pause and signal, aftermath protocol, perpetual problems and their nicknames, leniency clause. Short and incomplete: 1 page you reread, that references without copying, in pencil, with honest blanks rather than façade sections. The solo version is fully valid, ready to become shared."
+   },
+   "action": {
+    "declencheur": "tonight, or at the charter meeting if you set it up for two.",
+    "action": "write the draft, the 7 sections, by assembling what exists. Blanks allowed, dated. Goal: 1 page, no more.",
+    "variante": "write the preamble together first: 2 lines that are yours. It's the section that makes you want to write the others.",
+    "varianteBis": "write your charter in your name, in full. Leave it lying on the corner of a table if you want it to ask the question by itself.",
+    "varianteBisLabel": "Solo variation"
+   },
+   "aDemain": "tomorrow, keeping it alive: the ritual, the use, and the clause that forgives."
+  },
+  {
+   "numero": 4,
+   "titre": "keeping the charter alive",
+   "rappels": [
+    {
+     "id": "GDC.10.S4.R1",
+     "type": "qcm",
+     "question": "The best charter is:",
+     "options": [
+      "complete and detailed, 10 bound pages",
+      "short and incomplete: 1 page in pencil, that references the maps without copying them, honest blanks allowed",
+      "engraved and framed",
+      "secret"
+     ],
+     "bonneReponse": 1,
+     "feedback": "1 page you reread beats 10 pages you frame: the charter is the living table of contents, not the code.",
+     "contexte": "Yesterday."
+    },
+    {
+     "id": "GDC.10.S4.R2",
+     "type": "vrai_faux",
+     "affirmation": "If a section gets stuck at the charter meeting, you have to force a compromise to finish the page.",
+     "bonneReponse": false,
+     "feedback": "false. A blank dated \"to be written\" beats a façade section: starting the charter with a fake agreement would break its clause no. 1."
+    }
+   ],
+   "fiche": {
+    "titre": "keeping the charter alive",
+    "resume": "A written charter is only paper: 3 habits bring it to life. The **ritual**, once a season, to reread and complete it. The **invocation**: the charter is **invoked** gently, \"we said signal,\" and never brandished like a weapon. The **leniency clause**: a charter that's never broken is a charter nobody uses, so when one of us slips, we repair, note it, and don't tear up the page.",
+    "contenu": "Why a seasonal ritual rather than rereading when needed? Because \"when needed\" means in the heat of the moment, the worst time to touch the text: you don't revise a charter while it's in use, just as you don't redraw the map in the middle of a storm. The seasonal meeting, set in calm, separates use from upkeep, and it has a bonus: it's often the only moment of the year when a couple tells each other, with proof in hand, what's getting better.\n\nToday's bridge gives the charter its real family: the Shared project dimension shows that a couple is built through what it decides and writes together, and the essential fits in 1 sentence, your charter is your first project written together, and the rest of that dimension will build others. It isn't a rulebook watching over you, it's a piece of work that looks like you.\n\nOne last use, the subtlest: the charter as a witness to progress. At the seasonal meeting, compare the page with your latest real arguments: the sections that worked all on their own, without anyone thinking about them, have become reflexes, and that was the goal since level 1, replacing old reflexes with new ones. The day the charter seems almost useless, it has won."
+   },
+   "exercices": [
+    {
+     "id": "GDC.10.S4.E1",
+     "type": "vrai_faux",
+     "affirmation": "A charter broken twice in a month is a failed charter, to rewrite from scratch.",
+     "bonneReponse": false,
+     "feedback": "false: a charter that's never broken is a charter nobody uses, the slip-ups are its training ground. You repair, you note it, you don't tear up the page."
+    },
+    {
+     "id": "GDC.10.S4.E2",
+     "type": "qcm",
+     "question": "Charter in hand, your best line:",
+     "options": [
+      "\"article 3! You signed, I have the page\"",
+      "\"didn't we say no always-or-never?\", gently, and you extend the lifeline of returning to the topic",
+      "you symbolically tear up the charter",
+      "you note the point for the seasonal meeting, without saying anything, with resentment"
+     ],
+     "bonneReponse": 1,
+     "feedback": "invoke, don't brandish: the gentle reminder protects both of you and reopens the topic. The \"article 3\" approach turns the page into a weapon, and a charter-weapon dies within the week.",
+     "contexte": "The coffee machine, again: in the heat of the moment, «p» brings out an \"anyway you never descale anything,\" a generalization brushing a red line."
+    },
+    {
+     "id": "GDC.10.S4.E3",
+     "type": "qcm",
+     "question": "In the life of the couple, the charter is:",
+     "options": [
+      "a rulebook for mutual surveillance",
+      "your first project written together: a couple is built through what it decides and records together, and that dimension will build others",
+      "an administrative document",
+      "a list of dated grievances"
+     ],
+     "bonneReponse": 1,
+     "feedback": "not a rulebook that watches over you: a piece of work that looks like its 2 authors, and that calls for sequels.",
+     "contexte": "Bridge to the Shared project dimension."
+    },
+    {
+     "id": "GDC.10.S4.E4",
+     "type": "association",
+     "consigne": "Match each use of the charter to its effect.",
+     "gauche": [
+      "the seasonal meeting, 20 minutes of calm, reread, cross out, date",
+      "revising the pause section in the middle of an argument, \"anyway your pause doesn't work\"",
+      "\"we said signal,\" said gently",
+      "the sections compared with the latest real arguments"
+     ],
+     "droite": [
+      "the invocation: the reminder that protects both of you",
+      "the witness to progress: the sections that became reflexes can be counted",
+      "upkeep at the right time: use and revision kept apart",
+      "the map redrawn in the middle of a storm: the worst time to touch the text"
+     ],
+     "paires": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "feedback": "you don't do upkeep while you're using it, you invoke without brandishing, and you measure against real life."
+    },
+    {
+     "id": "GDC.10.S4.E5",
+     "type": "remise_en_ordre",
+     "consigne": "Put the seasonal charter meeting in order.",
+     "items": [
+      "fill in 1 blank, or honestly re-date it",
+      "reread the page aloud, taking turns",
+      "compare with the latest real arguments: what worked all by itself",
+      "date the revision, and put the page back in its easy-to-reach drawer"
+     ],
+     "ordreCorrect": [
+      1,
+      2,
+      0,
+      3
+     ],
+     "feedback": "reread, measure, complete, date: 20 minutes a season, and the page stays yours."
+    }
+   ],
+   "memo": {
+    "id": "GDC.10.F4",
+    "texte": "3 habits: the seasonal meeting, reread, cross out, date, never a revision in the heat of the moment; gentle invocation, we said, never brandishing, a charter-weapon dies within the week; the leniency clause, slip-ups are the training ground, you repair, you note it, you don't tear it up. The day the charter seems almost useless, it has won."
+   },
+   "action": {
+    "declencheur": "tonight, yesterday's draft in hand.",
+    "action": "write your leniency clause in your own words, and set the date of the first seasonal meeting, in the calendar, for real.",
+    "variante": "choose the charter's drawer together, easy to reach, not solemn. The place says the status: an everyday tool, not a relic.",
+    "varianteBis": "mentally replay your last argument with the charter in hand: which section would have helped, and with which gentle invocation.",
+    "varianteBisLabel": "Solo variation"
+   },
+   "aDemain": "tomorrow, the graduation: the recap, and the final appearance of your benchmark argument."
+  },
+  {
+   "numero": 5,
+   "titre": "graduation day",
+   "rappels": [
+    {
+     "id": "GDC.10.S5.R1",
+     "type": "qcm",
+     "question": "The leniency clause says:",
+     "options": [
+      "every slip-up cancels the charter",
+      "when one of us slips, we repair, note it, and don't tear up the page: slip-ups are the training ground",
+      "slip-ups are counted for the seasonal meeting",
+      "leniency applies to only one of you"
+     ],
+     "bonneReponse": 1,
+     "feedback": "a charter that's never broken is a charter nobody uses: it wears at the edges, like everything that gets used.",
+     "contexte": "Yesterday."
+    },
+    {
+     "id": "GDC.10.S5.R2",
+     "type": "qcm",
+     "question": "Tired evening, «p» suggests painting the bedroom dark green, you hate the idea, and you feel the \"fine, whatever you want\" rising that means nothing. The right move:",
+     "options": [
+      "let it come out, it avoids a discussion",
+      "\"I don't agree about this green, and I need to think about it: let's talk tomorrow,\" the right to disagree, clause no. 1",
+      "give in, then sabotage the project on the sly",
+      "attack their taste while you're at it"
+     ],
+     "bonneReponse": 1,
+     "feedback": "the fake yes is always repaid with interest: open disagreement costs 1 sentence and protects the decision as well as the bond.",
+     "contexte": "Back to the last reflex (session 2)."
+    }
+   ],
+   "fiche": {
+    "titre": "graduation day",
+    "resume": "10 levels later, you can defuse, lead, repair, debrief, tame a perpetual problem and pause a storm: it all fits on 1 page. Your **benchmark argument** has 3 possible fates: **settled**, **tamed** as a perpetual problem with a nickname, or a work in progress with tools, minus the old damage. The goal was never to **win** arguments or erase them: it's that they stop being a danger and become **information** about needs, dreams, wounds, limits.",
+    "contenu": "What has really changed, underneath the tools? The reading. «p»'s jab is no longer an attack to hit back at, it's a signal to decode, horseman, echo, or lifeline. Your own irritation is no longer a flaw to hide, it's data to route, targeted complaint, defusing, or pause. Disagreement is no longer a verdict on the couple, it's the ordinary work of the bond. That reading doesn't get unlearned: it's your real diploma, the page is only the receipt.\n\nAnd now? The dimension ends, the work doesn't, and 2 neighbors pick it up directly. Trust and support starts where your red lines stop: how limits that are held become security, how you support each other in storms that come from outside. Shared project starts where your charter begins: how a couple that knows how to get through its disagreements uses that to decide big things, together. Both are waiting for you, in whatever order you like.\n\nOne last word, from one craftsperson to another: this whole journey never asked for perfection, only a pencil. Maps get crossed out, the charter wears down, reflexes come back on tired evenings, and that's exactly how it works. What matters is done: at your place, arguing now has an instruction manual, and it's yours.\n\nThe Conflict management dimension is complete: what comes next awaits you in the dimensions that extend it, Trust and support, where limits that are held become security, and Shared project, where tamed disagreements become decisions for two."
+   },
+   "exercices": [
+    {
+     "id": "GDC.10.S5.E1",
+     "type": "association",
+     "consigne": "Match each fate of the benchmark argument to its end-of-journey reading.",
+     "gauche": [
+      "settled: a decision ended up holding",
+      "tamed: nickname, contract, dated shell",
+      "a work in progress with tools: it resists, but without the old damage",
+      "vanished on its own, with no identifiable work"
+     ],
+     "droite": [
+      "a perpetual problem turned disarmed companion: mission accomplished, differently",
+      "the quiet victory: sometimes the ground shifts and the topic fades, you acknowledge it without taking credit",
+      "it was a conflict: the box for solving it did its job",
+      "the real everyday: same scenes, less damage, and the work goes on with tools"
+     ],
+     "paires": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "feedback": "4 fates, 0 failures: the criterion was never disappearance, it's the cost of getting through."
+    },
+    {
+     "id": "GDC.10.S5.E2",
+     "type": "qcm",
+     "question": "The final goal of the dimension:",
+     "options": [
+      "winning arguments",
+      "never arguing again",
+      "that arguing stops being a danger and becomes information: needs, dreams, wounds, limits",
+      "being right faster"
+     ],
+     "bonneReponse": 2,
+     "feedback": "a couple with tools isn't a couple without waves: it's a couple the waves inform."
+    },
+    {
+     "id": "GDC.10.S5.E3",
+     "type": "qcm_multi",
+     "question": "In the recap, which of these belong to the new reading you learned? Several answers expected.",
+     "options": [
+      "the jab received as a signal to decode, horseman, echo, or lifeline",
+      "the jab received as an attack to hit back at",
+      "your irritation routed: targeted complaint, defusing, or pause",
+      "your irritation hidden as a flaw",
+      "disagreement read as the ordinary work of the bond",
+      "disagreement read as a verdict on the couple"
+     ],
+     "bonnesReponses": [
+      0,
+      2,
+      4
+     ],
+     "feedback": "the reading is the real diploma: it doesn't get unlearned, the page is only the receipt."
+    },
+    {
+     "id": "GDC.10.S5.E4",
+     "type": "qcm",
+     "question": "After this dimension, the 2 neighbors that directly extend the work:",
+     "options": [
+      "none, everything is finished",
+      "Trust and support, where limits that are held become security, and Shared project, where tamed disagreements become decisions for two",
+      "only revisions of this one",
+      "any of them, it makes no difference"
+     ],
+     "bonneReponse": 1,
+     "feedback": "the dimension ends, the work doesn't: both are waiting for you, in whatever order you like."
+    },
+    {
+     "id": "GDC.10.S5.E5",
+     "type": "auto_positionnement",
+     "kicker": "Verdict on the thread",
+     "rappelStockage": {
+      "exerciceId": "GDC.10.S1.E5",
+      "etiquette": "Your starting point (day 1)",
+      "repli": "Think back to day 1 of this level: how many of your 7 pieces were already written down, and what the idea of a charter inspired in you."
+     },
+     "question": "Thread of the level, verdict, and last recap of the dimension. Your charter tonight: written, reread together and dated, written in a solo version ready to be proposed, or in progress with sections set and dated blanks? (Also note the gain that has most changed your arguments in your eyes: the pause and everything that suspends, the scene and the aftermath, the tamed perpetual problem and its nickname, known wounds and the map of sore spots, or the overall reading, arguing turned into information.)",
+     "options": [
+      "Written and reread together, dated",
+      "Written in a solo version, ready to be proposed",
+      "In progress, sections set, dated blanks"
+     ],
+     "feedbackCommun": "all 3 states are equal, and the most striking gain has only right answers: your choices are saved for the dimension recap and the opening of the next one.",
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "GDC.10.F5",
+    "texte": "final appearance of the benchmark argument: settled, tamed, or a work in progress with tools, 3 honorable fates, the criterion is the cost of getting through. The diploma: the reading, jab into signal, irritation routed, disagreement into ordinary work. The goal reached: arguing, from a danger, has become information. What's next: Trust and support, Shared project."
+   },
+   "action": {
+    "declencheur": "tonight, for the last action of the dimension.",
+    "action": "finish your charter version 1, for two or solo, date it, put it in its drawer, and write at the bottom of the page the fate of your benchmark argument, 1 line, like signing a guestbook. Make your last bet, checked when you open the next dimension you start: the charter will be written and reread together; or in a solo version ready to propose; or in progress, sections dated. All 3 outcomes are equal, none is a failure.",
+    "variante": "reread the charter once aloud, taking turns, and toast what you've just written, even with water: works are worth celebrating.",
+    "varianteBis": "write yourself 3 lines of recap, from level 1 to tonight: what you won't do anymore, what you do now, what you still want to learn.",
+    "varianteBisLabel": "Solo variation",
+    "saisie": {
+     "id": "GDC.10.S5.PRED",
+     "etiquette": "Your last bet (checked at the next dimension)",
+     "placeholder": "The charter will be written and reread together / in a solo version ready to propose / in progress, sections dated"
+    }
+   }
+  }
+ ],
+ "quiz": {
+  "seuil": 7,
+  "questions": [
+   {
+    "id": "GDC.10.Q1",
+    "type": "qcm",
+    "question": "A couple's charter:",
+    "options": [
+     "freezes the relationship",
+     "frees: what's written is no longer renegotiated in the heat of the moment, and the energy saved goes back to the bond",
+     "serves as proof in a dispute",
+     "replaces dialogue"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.10.Q2",
+    "type": "vrai_faux",
+    "affirmation": "Appeasing at any cost is a form of wisdom: at least the peace is immediate.",
+    "bonneReponse": false
+   },
+   {
+    "id": "GDC.10.Q3",
+    "type": "qcm",
+    "question": "A façade agreement can be recognized:",
+    "options": [
+     "by its politeness",
+     "by the 2 tests: it itches the next day and tightens your throat as you say it, while a real agreement can be said again when calm in the same words",
+     "by its length",
+     "it's impossible to recognize"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.10.Q4",
+    "type": "qcm",
+    "question": "The 7 sections of the charter:",
+    "options": [
+     "preamble, blame, evidence, sanctions, appeals, appendices, signatures",
+     "dated preamble, right to disagree, red lines, pause and signal, aftermath protocol, perpetual problems, leniency clause",
+     "one for each past argument",
+     "free and different every month"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.10.Q5",
+    "type": "vrai_faux",
+    "affirmation": "A good charter copies the maps and contracts in full, to have everything in one place.",
+    "bonneReponse": false
+   },
+   {
+    "id": "GDC.10.Q6",
+    "type": "qcm",
+    "question": "In the heat of the moment, the charter:",
+    "options": [
+     "is brandished: \"you signed\"",
+     "is invoked gently: \"we said signal,\" the reminder that protects both of you",
+     "is revised on the spot",
+     "is symbolically torn up"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.10.Q7",
+    "type": "qcm",
+    "question": "The leniency clause provides:",
+    "options": [
+     "that the charter is canceled at the first slip-up",
+     "that slip-ups are the training ground: you repair, you note it, you don't tear up the page",
+     "a quota of slip-ups per person",
+     "that only one of you is entitled to it"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.10.Q8",
+    "type": "qcm",
+    "question": "The final goal of the Conflict management dimension:",
+    "options": [
+     "winning arguments as a team against the world",
+     "never arguing again",
+     "that arguing stops being a danger and becomes information about needs, dreams, wounds, and limits",
+     "getting the last word more kindly"
+    ],
+    "bonneReponse": 2
+   },
+   {
+    "id": "GDC.10.Q9",
+    "type": "qcm",
+    "question": "The line between conflict and violence can be recognized:",
+    "options": [
+     "by the volume of the arguments",
+     "by fear, control, repeated asymmetry, blows and threats, a single time is enough; the 2 resources from level 9 stay within easy memory",
+     "by the number of arguments per month",
+     "by regretted words"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "GDC.10.Q10",
+    "type": "qcm",
+    "question": "The 3 slopes from level 1, the ones a tense conversation slides down:",
+    "options": [
+     "yelling, crying, slamming doors",
+     "flaring up, debating, avoiding",
+     "attacking, defending, keeping score",
+     "yesterday, today, tomorrow"
+    ],
+    "bonneReponse": 1
+   }
+  ],
+  "messageValidation": "level 10 passed, and with it the whole Conflict management dimension. Your charter exists, the last reflex has its antidote, your benchmark argument has its fate written at the bottom of the page, and above all the reading is there: arguing, at your place, has become information. You've graduated, in pencil, as it should be. The Conflict management dimension is complete: what comes next awaits you in the dimensions that extend it, Trust and support, where limits that are held become security, and Shared project, where tamed disagreements become decisions for two.",
+  "messageEchec": "not yet, and that's useful information rather than a problem: this level assembles 10 levels of tools, and an assembly takes several passes to settle. Reread the lesson cards from sessions 2, 3, and 4, let it rest for a day, then retake the quiz. You'll be ready to pass soon, and your charter will be waiting in the same place, in its drawer."
+ },
+ "sources": [
+  "Gottman, J., Silver, N. et Schwartz Gottman, J. : les rituels d'accord et de reunion de couple ; les couts differes de l'evitement du conflit ; la fonction du conflit comme information.",
+  "Markman, H., Stanley, S. et Blumberg, S. : les contrats de communication des programmes de prevention (PREP).",
+  "Approches d'affirmation de soi en relation : la distinction entre accord authentique et complaisance (le droit au desaccord).",
+  "Gollwitzer, P. : les intentions d'implementation, arriere-plan du format des actions du jour."
+ ],
+ "special": {
+  "type": "fin_dimension",
+  "sousTitre": "10 levels, 60 sessions, and a way of arguing that fits on 1 page.",
+  "dimensionTitre": "Conflict management",
+  "titreDiplome": "Expert in conflict management",
+  "statsDiplome": "50 sessions · 10 quizzes passed · 1 couple's charter",
+  "pont": {
+   "texte": "2 dimensions directly extend this work: Trust and support, where limits that are held become security, and Shared project, where tamed disagreements become decisions for two. The other dimensions of the program are waiting for you whenever you like, and they'll find ground already prepared at your place.",
+   "derniereLigne": "Your charter for arguments joins your couple's charter: each completed dimension adds its page."
+  }
+ }
+}

@@ -71,6 +71,76 @@ import projetCommunNiveau7 from '../content/projet-commun/niveau-7.json';
 import projetCommunNiveau8 from '../content/projet-commun/niveau-8.json';
 import projetCommunNiveau9 from '../content/projet-commun/niveau-9.json';
 import projetCommunNiveau10 from '../content/projet-commun/niveau-10.json';
+import communicationEn1 from '../content/en/communication/niveau-1.json';
+import communicationEn2 from '../content/en/communication/niveau-2.json';
+import communicationEn3 from '../content/en/communication/niveau-3.json';
+import communicationEn4 from '../content/en/communication/niveau-4.json';
+import communicationEn5 from '../content/en/communication/niveau-5.json';
+import communicationEn6 from '../content/en/communication/niveau-6.json';
+import communicationEn7 from '../content/en/communication/niveau-7.json';
+import communicationEn8 from '../content/en/communication/niveau-8.json';
+import communicationEn9 from '../content/en/communication/niveau-9.json';
+import communicationEn10 from '../content/en/communication/niveau-10.json';
+import attachementEn1 from '../content/en/attachement/niveau-1.json';
+import attachementEn2 from '../content/en/attachement/niveau-2.json';
+import attachementEn3 from '../content/en/attachement/niveau-3.json';
+import attachementEn4 from '../content/en/attachement/niveau-4.json';
+import attachementEn5 from '../content/en/attachement/niveau-5.json';
+import attachementEn6 from '../content/en/attachement/niveau-6.json';
+import attachementEn7 from '../content/en/attachement/niveau-7.json';
+import attachementEn8 from '../content/en/attachement/niveau-8.json';
+import attachementEn9 from '../content/en/attachement/niveau-9.json';
+import attachementEn10 from '../content/en/attachement/niveau-10.json';
+import langagesEn1 from '../content/en/langages/niveau-1.json';
+import langagesEn2 from '../content/en/langages/niveau-2.json';
+import langagesEn3 from '../content/en/langages/niveau-3.json';
+import langagesEn4 from '../content/en/langages/niveau-4.json';
+import langagesEn5 from '../content/en/langages/niveau-5.json';
+import langagesEn6 from '../content/en/langages/niveau-6.json';
+import langagesEn7 from '../content/en/langages/niveau-7.json';
+import langagesEn8 from '../content/en/langages/niveau-8.json';
+import langagesEn9 from '../content/en/langages/niveau-9.json';
+import langagesEn10 from '../content/en/langages/niveau-10.json';
+import intimiteEn1 from '../content/en/intimite/niveau-1.json';
+import intimiteEn2 from '../content/en/intimite/niveau-2.json';
+import intimiteEn3 from '../content/en/intimite/niveau-3.json';
+import intimiteEn4 from '../content/en/intimite/niveau-4.json';
+import intimiteEn5 from '../content/en/intimite/niveau-5.json';
+import intimiteEn6 from '../content/en/intimite/niveau-6.json';
+import intimiteEn7 from '../content/en/intimite/niveau-7.json';
+import intimiteEn8 from '../content/en/intimite/niveau-8.json';
+import intimiteEn9 from '../content/en/intimite/niveau-9.json';
+import intimiteEn10 from '../content/en/intimite/niveau-10.json';
+import conflitsEn1 from '../content/en/conflits/niveau-1.json';
+import conflitsEn2 from '../content/en/conflits/niveau-2.json';
+import conflitsEn3 from '../content/en/conflits/niveau-3.json';
+import conflitsEn4 from '../content/en/conflits/niveau-4.json';
+import conflitsEn5 from '../content/en/conflits/niveau-5.json';
+import conflitsEn6 from '../content/en/conflits/niveau-6.json';
+import conflitsEn7 from '../content/en/conflits/niveau-7.json';
+import conflitsEn8 from '../content/en/conflits/niveau-8.json';
+import conflitsEn9 from '../content/en/conflits/niveau-9.json';
+import conflitsEn10 from '../content/en/conflits/niveau-10.json';
+import confianceEn1 from '../content/en/confiance/niveau-1.json';
+import confianceEn2 from '../content/en/confiance/niveau-2.json';
+import confianceEn3 from '../content/en/confiance/niveau-3.json';
+import confianceEn4 from '../content/en/confiance/niveau-4.json';
+import confianceEn5 from '../content/en/confiance/niveau-5.json';
+import confianceEn6 from '../content/en/confiance/niveau-6.json';
+import confianceEn7 from '../content/en/confiance/niveau-7.json';
+import confianceEn8 from '../content/en/confiance/niveau-8.json';
+import confianceEn9 from '../content/en/confiance/niveau-9.json';
+import confianceEn10 from '../content/en/confiance/niveau-10.json';
+import projetCommunEn1 from '../content/en/projet-commun/niveau-1.json';
+import projetCommunEn2 from '../content/en/projet-commun/niveau-2.json';
+import projetCommunEn3 from '../content/en/projet-commun/niveau-3.json';
+import projetCommunEn4 from '../content/en/projet-commun/niveau-4.json';
+import projetCommunEn5 from '../content/en/projet-commun/niveau-5.json';
+import projetCommunEn6 from '../content/en/projet-commun/niveau-6.json';
+import projetCommunEn7 from '../content/en/projet-commun/niveau-7.json';
+import projetCommunEn8 from '../content/en/projet-commun/niveau-8.json';
+import projetCommunEn9 from '../content/en/projet-commun/niveau-9.json';
+import projetCommunEn10 from '../content/en/projet-commun/niveau-10.json';
 
 /**
  * Registre des niveaux disponibles au format v2 (contenu JSON) : la seule
@@ -174,7 +244,92 @@ const V2_LEVELS: Partial<Record<DimensionKey, Record<number, LevelV2>>> = {
  * absent ici est servi en français : la progression est commune aux deux
  * langues (mêmes identifiants), seul le texte change.
  */
-const V2_LEVELS_EN: Partial<Record<DimensionKey, Record<number, LevelV2>>> = {};
+const V2_LEVELS_EN: Partial<Record<DimensionKey, Record<number, LevelV2>>> = {
+  communication: {
+    1: communicationEn1 as unknown as LevelV2,
+    2: communicationEn2 as unknown as LevelV2,
+    3: communicationEn3 as unknown as LevelV2,
+    4: communicationEn4 as unknown as LevelV2,
+    5: communicationEn5 as unknown as LevelV2,
+    6: communicationEn6 as unknown as LevelV2,
+    7: communicationEn7 as unknown as LevelV2,
+    8: communicationEn8 as unknown as LevelV2,
+    9: communicationEn9 as unknown as LevelV2,
+    10: communicationEn10 as unknown as LevelV2,
+  },
+  attachement_securite: {
+    1: attachementEn1 as unknown as LevelV2,
+    2: attachementEn2 as unknown as LevelV2,
+    3: attachementEn3 as unknown as LevelV2,
+    4: attachementEn4 as unknown as LevelV2,
+    5: attachementEn5 as unknown as LevelV2,
+    6: attachementEn6 as unknown as LevelV2,
+    7: attachementEn7 as unknown as LevelV2,
+    8: attachementEn8 as unknown as LevelV2,
+    9: attachementEn9 as unknown as LevelV2,
+    10: attachementEn10 as unknown as LevelV2,
+  },
+  langages_amour: {
+    1: langagesEn1 as unknown as LevelV2,
+    2: langagesEn2 as unknown as LevelV2,
+    3: langagesEn3 as unknown as LevelV2,
+    4: langagesEn4 as unknown as LevelV2,
+    5: langagesEn5 as unknown as LevelV2,
+    6: langagesEn6 as unknown as LevelV2,
+    7: langagesEn7 as unknown as LevelV2,
+    8: langagesEn8 as unknown as LevelV2,
+    9: langagesEn9 as unknown as LevelV2,
+    10: langagesEn10 as unknown as LevelV2,
+  },
+  intimite_desir: {
+    1: intimiteEn1 as unknown as LevelV2,
+    2: intimiteEn2 as unknown as LevelV2,
+    3: intimiteEn3 as unknown as LevelV2,
+    4: intimiteEn4 as unknown as LevelV2,
+    5: intimiteEn5 as unknown as LevelV2,
+    6: intimiteEn6 as unknown as LevelV2,
+    7: intimiteEn7 as unknown as LevelV2,
+    8: intimiteEn8 as unknown as LevelV2,
+    9: intimiteEn9 as unknown as LevelV2,
+    10: intimiteEn10 as unknown as LevelV2,
+  },
+  gestion_conflits: {
+    1: conflitsEn1 as unknown as LevelV2,
+    2: conflitsEn2 as unknown as LevelV2,
+    3: conflitsEn3 as unknown as LevelV2,
+    4: conflitsEn4 as unknown as LevelV2,
+    5: conflitsEn5 as unknown as LevelV2,
+    6: conflitsEn6 as unknown as LevelV2,
+    7: conflitsEn7 as unknown as LevelV2,
+    8: conflitsEn8 as unknown as LevelV2,
+    9: conflitsEn9 as unknown as LevelV2,
+    10: conflitsEn10 as unknown as LevelV2,
+  },
+  confiance: {
+    1: confianceEn1 as unknown as LevelV2,
+    2: confianceEn2 as unknown as LevelV2,
+    3: confianceEn3 as unknown as LevelV2,
+    4: confianceEn4 as unknown as LevelV2,
+    5: confianceEn5 as unknown as LevelV2,
+    6: confianceEn6 as unknown as LevelV2,
+    7: confianceEn7 as unknown as LevelV2,
+    8: confianceEn8 as unknown as LevelV2,
+    9: confianceEn9 as unknown as LevelV2,
+    10: confianceEn10 as unknown as LevelV2,
+  },
+  projet_commun: {
+    1: projetCommunEn1 as unknown as LevelV2,
+    2: projetCommunEn2 as unknown as LevelV2,
+    3: projetCommunEn3 as unknown as LevelV2,
+    4: projetCommunEn4 as unknown as LevelV2,
+    5: projetCommunEn5 as unknown as LevelV2,
+    6: projetCommunEn6 as unknown as LevelV2,
+    7: projetCommunEn7 as unknown as LevelV2,
+    8: projetCommunEn8 as unknown as LevelV2,
+    9: projetCommunEn9 as unknown as LevelV2,
+    10: projetCommunEn10 as unknown as LevelV2,
+  },
+};
 
 export function getLevelV2(dim: DimensionKey, niveau: number, locale: Locale = 'fr'): LevelV2 | null {
   if (locale === 'en') {

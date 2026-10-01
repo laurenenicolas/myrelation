@@ -1,0 +1,1004 @@
+{
+  "id": "PJC.4",
+  "dimension": "projet_commun",
+  "niveau": 4,
+  "titre": "the inventory of us",
+  "phase": "pratiquer",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "reviewing the 3 maps",
+      "rappelsTitre": "Since level 3",
+      "rappels": [
+        {
+          "id": "PJC.4.S1.R1",
+          "type": "qcm",
+          "question": "What's the difference between a position and a dream?",
+          "options": [
+            "none, they're the same thing",
+            "the position says what I want, the dream says what it protects or promises",
+            "the position is serious, the dream is a whim"
+          ],
+          "bonneReponse": 1,
+          "feedback": "disagreements wear out on positions and untangle underneath.",
+          "contexte": "These 3 questions wake up level 3. If you're just discovering the program, they make a very good introduction."
+        },
+        {
+          "id": "PJC.4.S1.R2",
+          "type": "qcm",
+          "question": "The 3 questions of the dream interview?",
+          "options": [
+            "how much, when, how",
+            "the movie (tell me what it would look like), the function (what would it protect or allow), the story (where does it come from)",
+            "who decides, who pays, who follows"
+          ],
+          "bonneReponse": 1,
+          "feedback": "and 3 moves stay at the door: pricing, comparing, deciding.",
+          "contexte": "Since level 3."
+        },
+        {
+          "id": "PJC.4.S1.R3",
+          "type": "qcm",
+          "question": "When your partner's dream stirs up a fear in you, how many pieces of information are there?",
+          "options": [
+            "1: the dream, to approve or not",
+            "2: the dream and the fear, both worthy, both to be said",
+            "none: better to stay quiet"
+          ],
+          "bonneReponse": 1,
+          "feedback": "and a dream that's been heard is not a project that's been launched.",
+          "contexte": "Since level 3."
+        },
+        {
+          "id": "PJC.4.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Checking your prediction",
+          "rappelStockage": {
+            "exerciceId": "PJC.3.S5.PRED",
+            "etiquette": "Your dream interview from level 3 (what it opened up)",
+            "repli": "If you're arriving from elsewhere or starting here: no bet to check, and no starting snapshot at this level. This is a week of review of levels 1 to 3: you can do them beforehand, or come back to them afterward. Level 5 will be a full entry point."
+          },
+          "question": "Last week, you made a bet: run 1 dream interview within 7 days (on yourself, or just 1 question slipped into a wish your partner shared), and write down 1 sentence about what that interview opened up. Where are you?",
+          "options": [
+            "Done, the sentence is written down",
+            "Done, but noticed or written down afterward",
+            "No chance yet, or not yet"
+          ],
+          "feedbacksParOption": [
+            "wonderful. You practiced the central move of the understand phase: opening up without judging. Keep your sentence handy, it will come in useful this week.",
+            "that counts fully. An interview done from memory trains exactly the same way of looking.",
+            "that's allowed, and there's no deadline. Wishes never stay away for long: the next one that comes up will be the right one."
+          ],
+          "stocke": true
+        }
+      ],
+      "fiche": {
+        "titre": "3 maps, 3 questions",
+        "resume": "The **inventory of us** is your 3 maps side by side: the map of us, the map of rituals, the map of dreams. The review follows **3 questions**, always the same: **what has changed**, **what is confirmed**, **what answers what**. A map that no longer fits wasn't wrong: it's a snapshot of a season, so you update it. And rereading is worth as much as learning.",
+        "contenu": "Promise kept: at the end of level 3, a promise was waiting for you, \"Level 4 is waiting for you for the inventory of us: gathering your maps, consolidating your view, and opening the practice phase.\" Here we are, and everything you've put down over the last 3 weeks is about to be useful. And if you're starting your journey here: welcome, this level works very well as a discovery, since it reviews everything from the beginning. Just know that it consolidates levels 1 to 3: you can do them first, or keep going and come back to them afterward. Level 5 will be a full entry point.\n\nThe inventory of us is your 3 maps side by side: the **map of us** (the living floor, the fallow ground, the terrain), the **map of rituals** (the living ones, the witness, the one on hold, if any), the **map of dreams** (your dream, your hypothesis about your partner's, the contact point). The review follows 3 questions, always the same.\n\n**What has changed?** A map is a snapshot of a season: if it no longer fits, it wasn't wrong, it did its job. Updating it takes 2 minutes and is really worth it.\n\n**What is confirmed?** What holds from one map to the next (the living floor still alive, the witness still at its post) is your foundation: that's what the practice phase will lean on.\n\n**What answers what?** That's the question of the week, and session 3 is devoted to it: the maps talk to each other, and that dialogue says more than each one taken alone.\n\nHence today's surprising idea: **rereading is worth as much as learning**. Memory isn't built by rereading passively, it's built by going back to retrieve things. That's exactly what this week sets up.\n\nWhy a whole week of consolidation, when no heavy new idea is coming? Because the research on learning is clear: what you actively go back to retrieve sticks, and what you've only skimmed fades. The extra recaps this week (3 per session instead of 2) aren't filler: they are the program.\n\nA word about the outdated map, because it worries people for no reason. Your level 1 map is 3 weeks old: the living floor may have changed, the fallow ground may have moved, the general mood may have turned. That's how a living couple works, and that's exactly why no map in the program is a report card. Updating isn't correcting a mistake: it's taking the next snapshot.\n\nAnd what if a map is missing? No debt: the review works with what exists, and the empty box is information like any other. This week consolidates your view, not your paperwork."
+      },
+      "exercices": [
+        {
+          "id": "PJC.4.S1.E1",
+          "type": "association",
+          "consigne": "Match each map to what it taught you to see, and spot the odd one out.",
+          "gauche": [
+            "The map of us.",
+            "The map of rituals.",
+            "The map of dreams."
+          ],
+          "droite": [
+            "The functions under the wishes, and the point where a choice touches them.",
+            "The 4 floors of meaning, the living floor, and the fallow ground read without a trial.",
+            "The ranking of your couple against others.",
+            "The repetitions that say the us, their form and meaning, the witness."
+          ],
+          "paires": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "feedback": "the odd one out is the ranking: no map in the program compares or scores, and that one will never exist."
+        },
+        {
+          "id": "PJC.4.S1.E2",
+          "type": "qcm",
+          "question": "You pull out your level 1 map, and it no longer fits: the floor you'd noted as alive has run out of steam, and the fallow ground seems to have moved. Your first thought: my map was wrong. The fairest reading:",
+          "options": [
+            "the map was wrong, the method doesn't work for you two",
+            "the map was a snapshot of a season, and the season has turned: it wasn't wrong, it did its job. 2 minutes of updating, and it's back in business",
+            "you need to redo the 3 levels from the start",
+            "better to stop making maps, they go out of date"
+          ],
+          "bonneReponse": 1,
+          "feedback": "a map that no longer fits is a map that has done its job: it gave you something to compare with. What does it justice is the next snapshot, not regret."
+        },
+        {
+          "id": "PJC.4.S1.E3",
+          "type": "tri",
+          "consigne": "Sort each question: does it belong in the review of the maps, or not?",
+          "categories": [
+            "Belongs in the review",
+            "Doesn't belong"
+          ],
+          "items": [
+            {
+              "texte": "What has changed since the snapshot?",
+              "categorie": 0
+            },
+            {
+              "texte": "Who hasn't done their share for 3 weeks?",
+              "categorie": 1
+            },
+            {
+              "texte": "What is confirmed from one map to the next?",
+              "categorie": 0
+            },
+            {
+              "texte": "Which map proves I was right?",
+              "categorie": 1
+            },
+            {
+              "texte": "What answers what between the maps?",
+              "categorie": 0
+            },
+            {
+              "texte": "How far behind are we compared to other couples?",
+              "categorie": 1
+            }
+          ],
+          "feedback": "the register is closed (no map produces blame or proof) and no map compares. The 3 good questions are enough, and they'll come back every season."
+        },
+        {
+          "id": "PJC.4.S1.E4",
+          "type": "vrai_faux",
+          "affirmation": "A map that no longer matches your current season was a bad map.",
+          "bonneReponse": false,
+          "feedback": "false. It was a snapshot of a season, and seasons turn: going out of date is part of its definition, not one of its flaws. You update it, you don't disown it."
+        },
+        {
+          "id": "PJC.4.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Snapshot 1 of this level. Looking at your 3 maps (or the ones that exist), you feel more like:",
+          "options": [
+            "Clear: I reread them and they speak to me.",
+            "Impressed by the distance traveled: I didn't see any of this 1 month ago.",
+            "A little lost: some pieces have faded, so the review comes at a good time.",
+            "Short on material: some maps never really took shape, and I'm continuing anyway."
+          ],
+          "feedbacksParOption": [
+            "the review will turn that \"clear\" into solid. This is the week of foundations.",
+            "that feeling is called progress. It's accurate, and session 5 will give you a way to measure it.",
+            "forgetting part of it is how memory normally works, not a failure. This week exists precisely for that.",
+            "continuing with empty boxes is a real strategy: the empty box is information, never a debt."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "PJC.4.F1",
+        "texte": "the inventory of us: 3 maps reviewed with 3 questions: what has changed, what is confirmed, what answers what. An outdated map has done its job: you update it, you don't disown it."
+      },
+      "action": {
+        "declencheur": "tonight, at the first calm moment, with 5 minutes to yourself.",
+        "action": "reread your maps (or your notes, or your memories of the 3 levels) and answer the first question: what has changed? Write down 1 sentence.",
+        "variante": "nothing to share today: the review is a move for you.",
+        "varianteBis": "your sentence opens this week's inventory. The other 2 questions are coming.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, we name the 5 laws that run through the whole dimension. You already apply them without having listed them: seeing them together changes their strength."
+    },
+    {
+      "numero": 2,
+      "titre": "the 5 laws of the dimension",
+      "rappels": [
+        {
+          "id": "PJC.4.S2.R1",
+          "type": "qcm",
+          "question": "The 4 floors of shared meaning?",
+          "options": [
+            "rituals, roles, goals, symbols",
+            "words, gestures, gifts, time",
+            "past, present, future, projects"
+          ],
+          "bonneReponse": 0,
+          "feedback": "none dominates, and any of them can go quiet for a week.",
+          "contexte": "Level 1."
+        },
+        {
+          "id": "PJC.4.S2.R2",
+          "type": "qcm",
+          "question": "The missing test?",
+          "options": [
+            "counting how long it's been going on",
+            "if this repetition vanished for 3 weeks, would the loss touch the us (ritual) or only the logistics (habit)",
+            "asking the opinion of those close to you"
+          ],
+          "bonneReponse": 1,
+          "feedback": "a loss on the us side points to a ritual, on the logistics side to a habit.",
+          "contexte": "Level 2."
+        },
+        {
+          "id": "PJC.4.S2.R3",
+          "type": "qcm",
+          "question": "The function of a wish?",
+          "options": [
+            "the plan to make it happen",
+            "what the wish protects or promises: security, freedom, belonging, passing something on",
+            "its estimated cost"
+          ],
+          "bonneReponse": 1,
+          "feedback": "that's the dream under the position.",
+          "contexte": "Level 3."
+        }
+      ],
+      "fiche": {
+        "titre": "the 5 laws, 1 hand",
+        "resume": "Over 3 levels, **5 laws** kept coming back in different forms. Here they are together, one per finger. **Hypothesis, never verdict.** **Difference costs nothing, a silent voice costs a lot.** **Form serves meaning.** **Lean on what's alive before the repair work.** **Listening is not promising.** And their shared foundation: the **freedom of both voices**.",
+        "contenu": "Over 3 levels, 5 laws kept coming back in different forms. Here they are together, one per finger of the hand.\n\n1. **Hypothesis, never verdict.** Any reading of your partner or of the couple stays open to revision: the fallow ground, the dream you sense, the ritual that creaks. A verdict freezes things, a hypothesis leaves the door open.\n\n2. **Difference costs nothing, a silent voice costs a lot.** Wanting something else, dreaming less intensely, being less attached to rituals: all of it is worthy. What does damage is the voice that gives up saying itself.\n\n3. **Form serves meaning, never the other way around.** A ritual can change form, a dream can change project: as long as the function lives, nothing is lost.\n\n4. **Lean on what's alive before the repair work.** You don't restart an us through its fallow ground: the momentum comes from what works, and it's what pays for the rest.\n\n5. **Listening is not promising.** Welcoming commits you to nothing, and that's what lets it hear everything: dreams, fears, lopsided wishes.\n\nAnd the boundary that holds it all up: these 5 laws assume the **freedom of both voices**. Where there is pressure, fear, retaliation, or control, these are no longer couple laws that apply. In France, call 3919 (free, anonymous) or 17 in immediate danger. Elsewhere, contact your local domestic violence helpline.\n\nWhy name them now, and not in level 1? Because a law stated before it has been lived stays a slogan. You've practiced each of the 5 on concrete ground: the fallow ground for the hypothesis, the silent fusion for the silent voice, the coffee that became a walk for form and meaning, the golden rule for leaning on what's alive, the interview for listening. Naming them today means putting away tools your hand already knows: they hold differently.\n\nNotice how they hold each other up: the hypothesis (law 1) makes room for the voice that speaks (law 2), the spoken voice lets you tell form from meaning (law 3), the meaning you've spotted points to what's alive (law 4), and listening without promises (law 5) protects the whole set. Remove 1 law and the other 4 limp.\n\nOne last use, the most everyday one: the conversation diagnosis. When an exchange stalls, 1 of the 5 is almost always missing: a verdict has slipped in, a voice has gone silent, form has taken over, the repair work has come before what's alive, or listening has been loaded with promises. Finding which one is often enough to get going again."
+      },
+      "exercices": [
+        {
+          "id": "PJC.4.S2.E1",
+          "type": "tri",
+          "consigne": "Sort each sentence: is one of the 5 laws at work in it, or is one of the 5 laws being broken?",
+          "categories": [
+            "A law is at work",
+            "A law is broken"
+          ],
+          "items": [
+            {
+              "texte": "\"I think this floor has gone on hold, but I could be wrong.\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"Anyway, we have nothing left to say to each other, it's proven.\"",
+              "categorie": 1
+            },
+            {
+              "texte": "\"I'd rather tell you this ritual weighs on me than just put up with it.\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"I said yes to the project to keep the peace, again.\"",
+              "categorie": 1
+            },
+            {
+              "texte": "\"We keep the date, we just change the form this month.\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"Since we have the time, let's finally tackle everything that's wrong, all at once.\"",
+              "categorie": 1
+            }
+          ],
+          "feedback": "laws at work: the hypothesis, the spoken voice, form serving meaning. Laws broken: the verdict, the silent voice, the repair work before what's alive. That last one often surprises people: the available energy goes to what's alive first, and the repair work will come with its own tools."
+        },
+        {
+          "id": "PJC.4.S2.E2",
+          "type": "qcm",
+          "question": "Why does the law \"listening is not promising\" protect everything else?",
+          "options": [
+            "because it avoids difficult conversations",
+            "because it lets you hear everything: with no debt attached, dreams, fears, and differences can come out",
+            "because it excuses you from keeping your word",
+            "because it makes exchanges shorter"
+          ],
+          "bonneReponse": 1,
+          "feedback": "it excuses you from nothing: it separates the time for welcoming from the time for committing, and that separation is what reopens the conversation."
+        },
+        {
+          "id": "PJC.4.S2.E3",
+          "type": "qcm",
+          "question": "A conversation about your next vacation stalls: the tone rises slowly, each of you repeats your preference, nothing moves forward. Reflex from the 5 laws: which one is probably missing?",
+          "options": [
+            "none: some conversations stall, that's all",
+            "probably the law of dreams under positions: each of you defends a form (sea, mountains, budget) without the functions having been said. 1 interview question can unlock it: \"what would that kind of vacation give you?\"",
+            "the law of the most convincing: arguing better",
+            "the law of the coin toss: deciding quickly"
+          ],
+          "bonneReponse": 1,
+          "feedback": "when 2 positions keep repeating, it's almost always because the functions haven't spoken. The diagnosis from the 5 laws turns the stall into information: something is missing, and you can name it."
+        },
+        {
+          "id": "PJC.4.S2.E4",
+          "type": "association",
+          "consigne": "Match each situation to the law that repairs it.",
+          "gauche": [
+            "You've shelved your wish to take a training course so as not to disturb anyone, for the 3rd time.",
+            "The verdict \"I always ruin everything\" has been spinning in your head since Sunday.",
+            "You want to restart the us by starting with the touchiest subject.",
+            "The Thursday ritual dinner weighs on you, but nobody dares touch the tradition."
+          ],
+          "droite": [
+            "Form serves meaning: the date can change form without betraying anything.",
+            "Difference costs nothing, a silent voice costs a lot: say the wish, even without fulfilling it.",
+            "Lean on what's alive: start with what works, the repair work will come with its tools.",
+            "Hypothesis, never verdict: replace the sentence with a reading that can be revised."
+          ],
+          "paires": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          "feedback": "each law was born on a specific ground in the first 3 levels: recognizing them here proves they travel."
+        },
+        {
+          "id": "PJC.4.S2.E5",
+          "type": "vrai_faux",
+          "affirmation": "The 5 laws of the dimension also apply when one of the 2 people lives under pressure, fear, or control.",
+          "bonneReponse": false,
+          "feedback": "false. The 5 laws assume the freedom of both voices: it's their shared foundation. Where that freedom is missing, this is no longer a couple dynamic to work on with couple laws. In France, call 3919 (free, anonymous) or 17 in immediate danger. Elsewhere, contact your local domestic violence helpline."
+        }
+      ],
+      "memo": {
+        "id": "PJC.4.F2",
+        "texte": "5 laws, 1 hand: hypothesis never verdict, a silent voice costs more than a difference, form serves meaning, lean on what's alive, listening is not promising. And the foundation under them all: the freedom of both voices."
+      },
+      "action": {
+        "declencheur": "the next conversation that stalls, in the couple or elsewhere.",
+        "action": "instead of pushing harder, run through the 5 laws in your head: which one is missing? Write down your diagnosis in 1 word.",
+        "variante": "if it's the law of dreams that's missing, offer the gentle question: \"what would that give you?\"",
+        "varianteBis": "your diagnosis is enough. The move can come later, with its tools: this week consolidates, it doesn't repair.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the heart of the inventory: cross-reading the maps. You'll see what no map says on its own, and it's often the discovery of the week."
+    },
+    {
+      "numero": 3,
+      "titre": "cross-reading the maps",
+      "rappels": [
+        {
+          "id": "PJC.4.S3.R1",
+          "type": "qcm",
+          "question": "The golden rule from level 1, once the map is drawn?",
+          "options": [
+            "attack the fallow ground head-on",
+            "lean on what's alive first: the momentum comes from what works",
+            "fix everything at once"
+          ],
+          "bonneReponse": 1,
+          "feedback": "you don't restart an us through its fallow ground.",
+          "contexte": "Level 1."
+        },
+        {
+          "id": "PJC.4.S3.R2",
+          "type": "qcm",
+          "question": "The 3 functions of rituals?",
+          "options": [
+            "occupy, distract, organize",
+            "a reliable point of contact, a marker of transition, a safety net for busy seasons",
+            "prove, show, reassure"
+          ],
+          "bonneReponse": 1,
+          "feedback": "3 functions that nothing else fills as well.",
+          "contexte": "Level 2."
+        },
+        {
+          "id": "PJC.4.S3.R3",
+          "type": "qcm",
+          "question": "The contact point, on the map of dreams?",
+          "options": [
+            "the plan for making the dream happen",
+            "the place where a current choice in your life touches a dream",
+            "the ranking of the dreams"
+          ],
+          "bonneReponse": 1,
+          "feedback": "it's what makes the map useful day to day.",
+          "contexte": "Level 3."
+        }
+      ],
+      "fiche": {
+        "titre": "the value sleeps where the maps meet",
+        "resume": "**The value isn't in the maps, it sleeps where they meet.** Laid side by side, they answer each other, and that dialogue says things no map can say alone. 3 cross-readings are worth the trip: **the witness on the map of us**, **the contact point on the fallow ground**, **functions that look alike**. Method of the day: lay 2 maps side by side, look for 1 echo. Not 10: 1.",
+        "contenu": "Here is the central idea of the week: **the value isn't in the maps, it sleeps where they meet**. Each map lights up one floor. Laid side by side, they answer each other, and that dialogue says things no map can say alone. 3 cross-readings are worth the trip.\n\n**The witness on the map of us.** Your witness ritual lives on the rituals floor of the level 1 map. If it's doing well, it tells you why that floor holds. If it creaks, it gives concrete ground to what the map was saying in general.\n\n**The contact point on the fallow ground.** Very often, the place where a choice touches a dream (map 3) lands on the fallow ground or right next to it (map 1). That's no accident: the floors left fallow are often the ones where dreams are waiting without being said.\n\n**Functions that look alike.** The functions of dreams (security, freedom, belonging) and the functions of rituals (contact, transition, safety net) speak the same language: what the us protects. When a dream and a ritual serve the same function, you're holding a solid thread.\n\nMethod of the day: lay 2 maps side by side, look for 1 echo. Not 10: 1.\n\nWhy do cross-readings reveal so much? Because each map was drawn with its own question, and the blind spots of one question are covered by another. The map of us asked where the living part is, the map of rituals what you repeat, the map of dreams what you want. Cross-reading means looking at the same life with 3 questions at once: depth appears.\n\nAn example to feel how it works. A level 1 map notes: fallow ground on the goals floor, terrain on Sunday evenings. The map of dreams notes: contact point on the choice of housing, sensed function on the side of roots. Cross-reading: the conversations about the future that fizzle out on Sundays may not lack topics, they may lack a safe place for a function that hasn't been said. Neither map said it: their meeting suggests it, as a hypothesis, as always.\n\nAnd 1 word of caution: cross-reading produces hypotheses, never verdicts. An elegant match remains a lead to check in real life, not a truth you've uncovered. The maps serve you, you don't serve them."
+      },
+      "exercices": [
+        {
+          "id": "PJC.4.S3.E1",
+          "type": "qcm",
+          "question": "Cross-reading your maps, you notice: the contact point of the dreams (the choice of housing) lands exactly on the level 1 fallow ground (the goals floor, the conversations about the future that fizzle out). Your fairest reaction:",
+          "options": [
+            "it's proof that housing is THE problem of the couple",
+            "it's a precious hypothesis: the fallow ground of the goals may be hiding a dream that hasn't been said. To check in real life, in its own time, without a verdict",
+            "you need to settle the housing question this week",
+            "coincidence: the maps don't talk to each other"
+          ],
+          "bonneReponse": 1,
+          "feedback": "a cross-reading suggests, it never proves and never rushes anything. And it's not a coincidence: fallow ground often hides silent functions, that's its hidden definition."
+        },
+        {
+          "id": "PJC.4.S3.E2",
+          "type": "association",
+          "consigne": "Match each cross-reading to what it suggests, always as a hypothesis.",
+          "gauche": [
+            "Your witness ritual is doing well, and it lives on your living floor.",
+            "The witness creaks, and the map of us had already noted that floor as tired.",
+            "The contact point of the dreams lands on the fallow ground.",
+            "A dream and a ritual serve the same function (freedom, for example)."
+          ],
+          "droite": [
+            "A solid thread: what the us protects already shows up on 2 floors, lean on it.",
+            "The concrete ground for a general signal: the map spoke, the witness says where.",
+            "A coherence that explains the strength: the floor holds because its rituals are alive.",
+            "A dream may be waiting without being said, where the us is fallow."
+          ],
+          "paires": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          "feedback": "the floors, the rituals, and the dreams are the 3 faces of a single life."
+        },
+        {
+          "id": "PJC.4.S3.E3",
+          "type": "qcm_multi",
+          "question": "What does a good cross-reading of maps produce? Several answers possible.",
+          "options": [
+            "Hypotheses finer than any single map.",
+            "Proof of what's wrong in the couple.",
+            "Concrete ground for the practice phase.",
+            "A verdict on who is responsible.",
+            "Solid threads: functions served on several floors.",
+            "Leads to check in real life, never truths you've uncovered."
+          ],
+          "bonnesReponses": [
+            0,
+            2,
+            4,
+            5
+          ],
+          "feedback": "proof and verdicts come out of no tool in the program: the register is closed, here as everywhere."
+        },
+        {
+          "id": "PJC.4.S3.E4",
+          "type": "tri",
+          "consigne": "Sort each conclusion from a cross-reading: hypothesis to check, or verdict to refuse?",
+          "categories": [
+            "Hypothesis to check",
+            "Verdict to refuse"
+          ],
+          "items": [
+            {
+              "texte": "\"The fallow ground of the goals may be hiding a silent dream.\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"This cross-reading proves it all comes from you.\"",
+              "categorie": 1
+            },
+            {
+              "texte": "\"The witness and the living floor hold each other up: it's probably a solid thread.\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"The maps show this couple is no longer moving forward.\"",
+              "categorie": 1
+            },
+            {
+              "texte": "\"Sunday evening may be missing a quiet space, not topics.\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"It's mathematical: the problem is identified.\"",
+              "categorie": 1
+            }
+          ],
+          "feedback": "the words reveal the status: \"may\" and \"probably\" for the hypothesis; \"proves,\" \"show,\" \"mathematical\" for the verdict."
+        },
+        {
+          "id": "PJC.4.S3.E5",
+          "type": "auto_positionnement",
+          "question": "Snapshot 2 of this level. After your first cross-reading of the maps, you'd say:",
+          "options": [
+            "A clear echo showed up, and it sheds light for me.",
+            "Several echoes: I choose to follow just 1 for now.",
+            "No obvious echo yet, and I'm continuing to observe.",
+            "My maps are too partial to cross-read, and that's information in itself."
+          ],
+          "feedbacksParOption": [
+            "keep that echo carefully: it's probably your first ground for the practice phase.",
+            "choosing 1 echo is exactly the right discipline. The others aren't lost, they're waiting.",
+            "some cross-readings take a season. Observing works for you, without forcing.",
+            "then the week is consolidating in the right place: completing 1 map, calmly, is a lovely program."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "PJC.4.F3",
+        "texte": "the value sleeps where the maps meet: the witness on the map of us, the contact point on the fallow ground, functions that look alike. Method: 2 maps, 1 echo. And every cross-reading produces hypotheses, never verdicts."
+      },
+      "action": {
+        "declencheur": "tomorrow, at the first calm moment, with your maps or your memories of the 3 levels.",
+        "action": "lay 2 maps side by side and look for 1 echo, just one. Write it down in 1 sentence, in the conditional.",
+        "variante": "if the echo is a gentle one (a solid thread, a coherence), you can share it: \"I noticed that our Saturday date and your wish for calm say the same thing.\"",
+        "varianteBis": "your sentence joins the inventory. On Friday, it will help you choose your first move.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the case every method avoids: the cross-reading that resists. You'll see why naming an irreducible is a move of health, not a surrender."
+    },
+    {
+      "numero": 4,
+      "titre": "the cross-readings that resist",
+      "rappels": [
+        {
+          "id": "PJC.4.S4.R1",
+          "type": "qcm",
+          "question": "The fallow-ground reading from level 1, in 3 steps?",
+          "options": [
+            "the culprit, the proof, the sentence",
+            "the concrete observation, the hypothesis in the conditional, the ground where it shows",
+            "past, present, future"
+          ],
+          "bonneReponse": 1,
+          "feedback": "no trial, no culprit.",
+          "contexte": "Level 1."
+        },
+        {
+          "id": "PJC.4.S4.R2",
+          "type": "qcm",
+          "question": "The 2 deaths of a ritual?",
+          "options": [
+            "forgetting and chance",
+            "abandonment (it gets skipped, then disappears) and mummification (the form goes on, the meaning is gone)",
+            "routine and surprise"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the question that saves it: what are we protecting, the form or the meaning?",
+          "contexte": "Level 2."
+        },
+        {
+          "id": "PJC.4.S4.R3",
+          "type": "qcm",
+          "question": "Facing the dream that worries you?",
+          "options": [
+            "1 piece of information: the dream, to approve",
+            "2 pieces of information, not 1: your partner's dream and your fear, both worthy, both to be said",
+            "none: you stay quiet"
+          ],
+          "bonneReponse": 1,
+          "feedback": "a dream that's been heard is not a project that's been launched.",
+          "contexte": "Level 3."
+        }
+      ],
+      "fiche": {
+        "titre": "the irreducible, a move of health",
+        "resume": "Sometimes the cross-reading of the maps gets stuck: 2 elements pull in opposite directions, and no rereading reconciles them. That's an **irreducible**: a gap between **2 worthy functions**, not between 1 mistake and 1 truth. Good news: **naming an irreducible is a move of health**. The move comes down to 3 words: **name, honor, file away**. The practice phase will teach you to live with it, not to dissolve it.",
+        "contenu": "Sometimes the cross-reading of the maps gets stuck: 2 elements pull in opposite directions, and no rereading reconciles them. Your dream speaks of movement, your liveliest ritual speaks of roots. One function asks for the unexpected, another asks for stability. You turn the maps every which way: it won't budge.\n\nHere is this week's new category: the **irreducible**. A gap that doesn't resolve, because it sets 2 worthy functions against each other, not 1 mistake against 1 truth. And here is the good news, a surprising one: **naming an irreducible is a move of health**. What wears couples out isn't having irreducibles (everyone has them), it's treating them as problems to solve, and failing again and again.\n\nIf you followed Conflict management, you saw in level 6 that some disagreements don't get resolved, and that victory gets redefined there: understanding each other better while staying connected, instead of winning. The cross-readings that resist are exactly from that family. If you didn't follow it, that sentence is enough.\n\nThe move of the session comes down to 3 words: **name, honor, file away**. Name the gap in 1 neutral sentence. Honor the 2 functions: neither is wrong. File the irreducible away on the inventory, visible and at peace: the practice phase will teach you to live with it, not to dissolve it.\n\nWhy does pushing to resolve it do more damage than the irreducible itself? Because every failed attempt gets interpreted: you think you can read bad faith in it, a loss of love, an incompatibility. The gap itself hasn't moved: it's its trial that has grown. The same gap, named irreducible and honored on both sides, stops producing interpretations: it becomes a fact of the landscape, like terrain you plot your route around.\n\nHow do you tell a true irreducible from a misunderstanding that hasn't finished talking? The function test: if the 2 functions have been said (the interview has done its work) and the gap still holds, it's probably an irreducible. If the positions clash without the functions having spoken, it's a job for week 3, not an irreducible: many \"irreconcilable\" gaps disappear along with their misunderstanding.\n\nAnd what do you do with an irreducible that's been filed away? Nothing, this week: that's the whole point. Once named, it no longer works against you in secret. The levels ahead will show how to adapt: forms that serve the 2 functions in turn, seasons, territories. Adapting comes after peace, never before."
+      },
+      "exercices": [
+        {
+          "id": "PJC.4.S4.E1",
+          "type": "qcm",
+          "question": "An irreducible is:",
+          "options": [
+            "a badly analyzed problem you have to dig into further",
+            "a gap between 2 worthy functions that doesn't resolve, and that you learn to name and then adapt to",
+            "proof of a fundamental incompatibility",
+            "a subject to avoid for good"
+          ],
+          "bonneReponse": 1,
+          "feedback": "not a failure of analysis, not a verdict, not a taboo: a category in its own right, which every couple has."
+        },
+        {
+          "id": "PJC.4.S4.E2",
+          "type": "vrai_faux",
+          "affirmation": "A healthy couple eventually resolves all of its gaps.",
+          "bonneReponse": false,
+          "feedback": "false. Every couple has irreducibles: gaps between worthy functions that don't go away. What sets apart the couples who do well is that they name them and live with them, instead of failing again and again to resolve them."
+        },
+        {
+          "id": "PJC.4.S4.E3",
+          "type": "qcm",
+          "question": "For 3 weeks, the same cross-reading keeps coming back on your maps: your need for movement and the need for roots you sense in your partner. The 2 functions have been said, with the interview, without a trial. The gap still holds, and the urge is growing to resolve it once and for all this weekend. The best choice:",
+          "options": [
+            "organize the big decisive conversation: it has to give way",
+            "name it irreducible: 2 worthy functions, nobody at fault. File it away on the inventory, at peace and visible, and let the levels ahead show how to adapt. Peace first, adapting after",
+            "conclude that one of you will have to give up their function",
+            "never bring up the subject again"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the big conversation restarts the loop of failures that get interpreted. Making someone give up creates a lasting silent voice. Avoiding turns terrain into a taboo. The function test is passed: it's an irreducible, and naming it is the move that calms it."
+        },
+        {
+          "id": "PJC.4.S4.E4",
+          "type": "remise_en_ordre",
+          "consigne": "Put the 4 steps in order when facing a cross-reading that resists.",
+          "items": [
+            "Honor the 2 functions: neither is wrong, neither will give up its dignity.",
+            "File the irreducible away on the inventory, visible and at peace: adapting will come, with its tools.",
+            "Check the function test: have they really been said, or only the positions?",
+            "Name the gap in 1 neutral sentence, without a trial."
+          ],
+          "ordreCorrect": [
+            2,
+            3,
+            0,
+            1
+          ],
+          "feedback": "checking first (many \"irreconcilable\" gaps are unfinished misunderstandings), the name next, honor on both sides, and filing away in peace."
+        },
+        {
+          "id": "PJC.4.S4.E5",
+          "type": "association",
+          "consigne": "Match each sentence to what it does with the gap.",
+          "gauche": [
+            "\"Clearly, we're not made to build things together.\"",
+            "\"Your need for roots and my need for movement are both here, and neither is wrong.\"",
+            "\"I'll get you to change your mind eventually.\"",
+            "\"This gap exists, it's named, and we don't have to settle it tonight.\""
+          ],
+          "droite": [
+            "Files the irreducible away in peace: visible, dated, no urgency.",
+            "Turns a gap into a verdict of incompatibility: the trial grows, the gap hasn't moved.",
+            "Honors the 2 functions: the foundation of any future adapting.",
+            "Sets up a loop of failures: pushing to resolve what isn't a problem."
+          ],
+          "paires": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          "feedback": "the gap is the same in all 4 sentences: only the way you handle it changes everything."
+        }
+      ],
+      "memo": {
+        "id": "PJC.4.F4",
+        "texte": "the irreducible: a gap between 2 worthy functions that doesn't resolve. The move: check (have the functions been said?), name, honor, file away. Peace first, adapting after: living with it is not giving up."
+      },
+      "action": {
+        "declencheur": "the next time a familiar gap comes back to visit you (in the couple, or elsewhere in your life).",
+        "action": "run it through the function test: have they been said, on both sides? Write down your answer: unfinished misunderstanding (the interview is waiting), or irreducible candidate (to name in peace).",
+        "variante": "if it's an irreducible candidate and the mood is gentle, offer the sentence that honors: \"your reasons and mine are both here, and neither is wrong.\"",
+        "varianteBis": "your diagnosis joins the inventory. Tomorrow, the bridge: everything comes together.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the bridge: the review of the 3 maps, what the practice phase changes, what never changes, and your first move. What comes next begins."
+    },
+    {
+      "numero": 5,
+      "titre": "the bridge",
+      "rappels": [
+        {
+          "id": "PJC.4.S5.R1",
+          "type": "qcm",
+          "question": "What do you do with a cross-reading that resists the function test?",
+          "options": [
+            "you push until it gives way",
+            "you name it irreducible, honor the 2 functions, and file it away in peace on the inventory",
+            "you pick someone responsible"
+          ],
+          "bonneReponse": 1,
+          "feedback": "adapting will come, with its tools.",
+          "contexte": "Yesterday."
+        },
+        {
+          "id": "PJC.4.S5.R2",
+          "type": "qcm",
+          "question": "The 5 laws of the dimension?",
+          "options": [
+            "decide fast, cut through, move on, prove, win",
+            "hypothesis never verdict, a silent voice costs more than a difference, form serves meaning, lean on what's alive, listening is not promising",
+            "speak, listen, repeat, validate, conclude"
+          ],
+          "bonneReponse": 1,
+          "feedback": "shared foundation: the freedom of both voices.",
+          "contexte": "Back to session 2."
+        },
+        {
+          "id": "PJC.4.S5.R3",
+          "type": "qcm",
+          "question": "The cross-reading method from session 3?",
+          "options": [
+            "cross-read all 3 maps at once to see everything",
+            "2 maps side by side, 1 echo, noted in the conditional",
+            "look for who is right between the maps"
+          ],
+          "bonneReponse": 1,
+          "feedback": "cross-reading produces hypotheses, never verdicts.",
+          "contexte": "Session 3."
+        }
+      ],
+      "fiche": {
+        "titre": "the bridge: closing one phase, opening the next",
+        "resume": "The **bridge** closes the understand phase and opens the practice phase. **What you take with you**: 3 linked maps, 5 laws, 1 cross-reading method, the irreducible. **What changes**: until now you looked, from level 5 on you do. **What never changes**: the 5 laws, the complete solo version, the closed register, the freedom of both voices. And the first move: **tiny and on what's alive**.",
+        "contenu": "Here is the bridge card: the one that closes one phase and opens the next.\n\n**What you take with you.** 3 linked maps (the us, the rituals, the dreams), 5 laws tested in the field, 1 cross-reading method, 1 category of peace (the irreducible), and 1 witness that goes on living its life. That's the inventory of us: less a file than a way of looking.\n\n**What changes with the practice phase.** Until now, you looked. From level 5 on, you do: moves, experiments, tools to put into practice, on the ground your maps have prepared. The first project will be deciding as 2, then will come money, the big milestones, and the load.\n\n**What never changes.** The 5 laws travel with you. Invitations for two stay optional, the solo version stays complete, the register stays closed, and the boundary stays the same: the freedom of both voices. In France, call 3919 (free, anonymous) or 17 in immediate danger. Elsewhere, contact your local domestic violence helpline.\n\nAnd the first move, to cross over: **tiny and on what's alive**. You don't open a phase with a big night. You open it with 1 chosen move that feeds what already works: the golden rule isn't done being useful.\n\nWhy should the first move be tiny? For 3 reasons that hold together. Success first: a small move that works teaches \"I know how to do this,\" a big move that fails teaches \"this doesn't work,\" and the phase that's opening deserves the first lesson. Accuracy next: big nights call for big expectations, and big expectations crush the moves they claim to serve. Momentum last: practice works like rituals. Light repetition beats a one-off feat, and this week's move is the first of a series, not a demonstration.\n\nA word on measuring the road. 4 weeks ago, the words of this dimension didn't exist for you: the floors, the fallow ground, the witness, form and meaning, the function, the irreducible. Today, they help you read your own life. That's the real gain of the phase: the maps will be updated, the words stay.\n\nAnd what if the review feels thin to you? You still cross the bridge, exactly as you are. The practice phase doesn't require a complete file: it asks for 1 move, and you're capable of that today. The rest will consolidate as you walk: that's the very definition of practice.\n\nWhat comes next, now. Level 5 is waiting for you to decide as 2: turning what you can see into concrete choices, without either voice going silent."
+      },
+      "exercices": [
+        {
+          "id": "PJC.4.S5.E1",
+          "type": "qcm_multi",
+          "question": "What does the inventory of us contain at the moment of crossing the bridge? Several answers possible.",
+          "options": [
+            "The 3 linked maps, updated or noted as still to complete.",
+            "The 5 laws of the dimension.",
+            "The list of wrongs piled up over 4 weeks.",
+            "The cross-reading echoes, in the conditional.",
+            "The irreducibles, named and filed away in peace.",
+            "A final score for the understand phase."
+          ],
+          "bonnesReponses": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "feedback": "the closed register rules out the list of wrongs, and no score exists anywhere in the program: the inventory is a way of looking, not a report card."
+        },
+        {
+          "id": "PJC.4.S5.E2",
+          "type": "qcm",
+          "question": "The bridge is getting to you: the urge grows to open the practice phase in style, with a big review evening for 2, cards on the table, to lay it all out and decide everything. The best choice:",
+          "options": [
+            "organize the big evening: might as well mark the occasion",
+            "pick 1 tiny move on what's alive for this week, and keep the big conversations for their own levels, with their tools. You don't open a phase with a big night",
+            "wait until the whole inventory is perfect before doing anything",
+            "ask «p» to pick the move for you"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the big evening calls for big expectations, prior perfection postpones everything, and delegating the choice puts out what the move was meant to light: your momentum."
+        },
+        {
+          "id": "PJC.4.S5.E3",
+          "type": "tri",
+          "consigne": "Sort each candidate: a good first move for the bridge, or a move to keep for later, with its tools?",
+          "categories": [
+            "Good first move",
+            "Keep for later"
+          ],
+          "items": [
+            {
+              "texte": "Say 1 true sentence about what the Saturday ritual does for you.",
+              "categorie": 0
+            },
+            {
+              "texte": "Launch the full renegotiation of who does which chores.",
+              "categorie": 1
+            },
+            {
+              "texte": "Savor the witness with full attention, and say so in 1 sentence.",
+              "categorie": 0
+            },
+            {
+              "texte": "Finally open the big conversation about money.",
+              "categorie": 1
+            },
+            {
+              "texte": "Offer the movie question on a wish that comes up.",
+              "categorie": 0
+            },
+            {
+              "texte": "Settle tonight the irreducible filed away yesterday.",
+              "categorie": 1
+            }
+          ],
+          "feedback": "first moves are tiny, on what's alive, with nothing riding on the result. The load, money, and irreducibles have their own levels: every big project has its time and its method."
+        },
+        {
+          "id": "PJC.4.S5.E4",
+          "type": "remise_en_ordre",
+          "consigne": "Put in order the 5 moves that cross the bridge.",
+          "items": [
+            "Name what stays open: the irreducibles filed away, the boxes to complete, without debt.",
+            "Review the inventory: the 3 maps, the echoes, what is confirmed.",
+            "Make the bet of the week: live it, then write down 1 sentence.",
+            "Choose 1 tiny move on what's alive.",
+            "Check the 5 laws: they travel with you into the practice phase."
+          ],
+          "ordreCorrect": [
+            1,
+            0,
+            4,
+            3,
+            2
+          ],
+          "feedback": "the view first (the inventory), honesty next (what stays open), the baggage (the laws), the choice (the move), and the bet to finish in motion."
+        },
+        {
+          "id": "PJC.4.S5.E5",
+          "type": "auto_positionnement",
+          "question": "Snapshot 3 of this level, the last of the understand phase. As you cross over, you feel:",
+          "options": [
+            "Grounded: my maps hold together, my move is chosen.",
+            "On my way: some boxes stay open, and I'm going anyway.",
+            "Curious: practice draws me more than theory, finally.",
+            "Careful: I'm moving forward, and I keep the right to slow down."
+          ],
+          "feedbacksParOption": [
+            "grounded is the right word: it's exactly what the understand phase was meant to build. Off you go.",
+            "the open boxes cross the bridge with you, without debt. That's the very definition of a path.",
+            "good news: what comes next is made for you. And you'll find that practice keeps sending you back to the maps: the two feed each other.",
+            "being careful is a pace, not a brake. The program has no clock, and the right to slow down is never lost."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "PJC.4.F5",
+        "texte": "the bridge: 3 linked maps, 5 laws, the cross-reading method, irreducibles at peace. The practice phase opens with 1 tiny move on what's alive: you don't open a phase with a big night."
+      },
+      "action": {
+        "declencheur": "within the next 7 days, the first time your living floor shows itself (the ritual that happens, the symbol that resurfaces, the momentum that passes through).",
+        "action": "make 1 chosen move to feed it: live it with full attention and say it in 1 sentence (out loud or to yourself), or offer 1 gentle question if a wish comes up. Then write down 1 sentence about the effect.",
+        "variante": "the sentence said to «p» can be very simple: \"that moment, I really care about it.\"",
+        "varianteBis": "the move lived and the sentence written down are fully enough. The next level will come to check this bet, and the practice phase will be officially open.",
+        "varianteBisLabel": "Solo variation",
+        "saisie": {
+          "id": "PJC.4.S5.PRED",
+          "etiquette": "Your first practice move (tiny, on what's alive)",
+          "placeholder": "1 move chosen to feed your living floor, lived this week, and in 1 sentence the effect it had."
+        }
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "PJC.4.Q1",
+        "type": "qcm",
+        "question": "The 3 questions of the review of the maps:",
+        "options": [
+          "who, when, how much",
+          "what has changed, what is confirmed, what answers what",
+          "why, how, because of whom",
+          "true, false, to check"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "PJC.4.Q2",
+        "type": "qcm",
+        "question": "The 5 laws of the dimension:",
+        "options": [
+          "decide fast, cut through, move on, prove, win",
+          "hypothesis never verdict, a silent voice costs more than a difference, form serves meaning, lean on what's alive, listening is not promising",
+          "speak, listen, repeat, validate, conclude",
+          "dream big, aim high, hold on, finish strong, start over"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "PJC.4.Q3",
+        "type": "vrai_faux",
+        "affirmation": "The value of the inventory sleeps mainly in each map taken separately.",
+        "bonneReponse": false
+      },
+      {
+        "id": "PJC.4.Q4",
+        "type": "qcm",
+        "question": "A cross-reading of the maps produces:",
+        "options": [
+          "proof of where the problems come from",
+          "finer hypotheses, to check in real life, never verdicts",
+          "the name of the person responsible",
+          "a mandatory action plan"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "PJC.4.Q5",
+        "type": "qcm",
+        "question": "An irreducible is:",
+        "options": [
+          "a problem to dig into until it gives way",
+          "a gap between 2 worthy functions that doesn't resolve: you name it, honor it, file it away in peace, and adapt to it later with the right tools",
+          "proof of incompatibility",
+          "a forbidden subject"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "PJC.4.Q6",
+        "type": "vrai_faux",
+        "affirmation": "Before naming a gap irreducible, you need to check that the 2 functions have really been said.",
+        "bonneReponse": true
+      },
+      {
+        "id": "PJC.4.Q7",
+        "type": "qcm",
+        "question": "The first move of the practice phase works best when it is:",
+        "options": [
+          "spectacular, to mark the crossing",
+          "tiny and on what's alive: a small move that works teaches \"I know how to do this,\" and light repetition beats a one-off feat",
+          "decisive: finally settling a big subject",
+          "postponed until the inventory is perfect"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "PJC.4.Q8",
+        "type": "qcm",
+        "question": "As you move into the practice phase, what stays the same?",
+        "options": [
+          "everything changes: new rules, new framework",
+          "the 5 laws, optional invitations for two, the complete solo version, the closed register, and the boundary of the freedom of both voices",
+          "only the pace changes: everything becomes mandatory, but faster",
+          "nothing changes: practice is just one more review"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "PJC.4.Q9",
+        "type": "qcm",
+        "question": "During the dream interview, 3 moves stay at the door. Which ones?",
+        "options": [
+          "listening, following up, staying quiet",
+          "pricing, comparing, deciding",
+          "smiling, nodding, taking notes",
+          "telling, protecting, passing on"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "PJC.4.Q10",
+        "type": "qcm",
+        "question": "The closed register, a rule set from level 1, means:",
+        "options": [
+          "that money subjects are off limits",
+          "that nothing the maps and inventories reveal becomes evidence against anyone: no blame comes out of them, not against you, not against your partner, not against the couple",
+          "that the maps have to stay secret",
+          "that the exercises can never be redone"
+        ],
+        "bonneReponse": 1
+      }
+    ],
+    "messageValidation": "7 out of 10 or better: the understand phase is consolidated, and the bridge is crossed. You hold the inventory of us: 3 linked maps, 5 tested laws, the cross-reading method, irreducibles named in peace, and a first move chosen, tiny on purpose. The vocabulary of the dimension has become yours: the gain that remains when the maps get updated. Level 5 is waiting for you to decide as 2: turning what you can see into concrete choices, without either voice going silent. See you soon, on the other side of the bridge.",
+    "messageEchec": "6 out of 10 or less: no worries, and some good news: a consolidation level is easier to retake than any other, since everything in it is review. Reread 2 lesson cards: the one from session 2 (the 5 laws) and the one from session 4 (the irreducibles). Between them, they carry most of the quiz. The bridge never closes, and your inventory is waiting for you, unchanged. When you feel ready, the quiz is here, and so is what comes next."
+  },
+  "sources": [
+    "John Gottman : la distinction entre problemes resolubles et problemes perpetuels, qui fonde la session 4 : la majorite des desaccords durables ne se resolvent pas, et les couples qui vont bien apprennent a dialoguer avec eux plutot qu'a les vaincre.",
+    "Caryl Rusbult : le modele de l'investissement, qui eclaire la relecture de la session 1 : voir ce qui a ete construit ensemble nourrit l'engagement, et l'inventaire est aussi un acte de lien.",
+    "Henry Roediger : la recherche sur l'effet de test et la recuperation en memoire, qui justifie la structure entiere de ce niveau : c'est en allant rechercher activement ce qu'on sait qu'on le consolide, et les rappels multiplies de la semaine appliquent ce principe."
+  ],
+  "special": null
+}

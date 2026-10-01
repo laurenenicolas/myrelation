@@ -1,0 +1,931 @@
+{
+ "id": "PJC.6",
+ "dimension": "projet_commun",
+ "niveau": 6,
+ "titre": "money for two",
+ "phase": "pratiquer",
+ "sessions": [
+  {
+   "numero": 1,
+   "titre": "what money means",
+   "rappelsTitre": "Since level 5",
+   "rappels": [
+    {
+     "id": "PJC.6.S1.R1",
+     "type": "qcm",
+     "question": "The 5 steps of the decision method?",
+     "options": [
+      "propose, argue, vote, settle, file away",
+      "set out the open choice, say the functions by reflecting back, sort cores and margins, pick a trial option, date the review",
+      "list the options, pick the cheapest, sign, forget, start over"
+     ],
+     "bonneReponse": 1,
+     "feedback": "each step prepares the next one.",
+     "contexte": "These 3 questions bring back the essentials of level 5. If you're discovering the program, they're enough for what follows."
+    },
+    {
+     "id": "PJC.6.S1.R2",
+     "type": "qcm",
+     "question": "The wear test?",
+     "options": [
+      "counting the dollars spent",
+      "flexibility takes turns, the pattern doesn't: if the same voice almost always gives in, it's a bill that keeps growing",
+      "asking who's right"
+     ],
+     "bonneReponse": 1,
+     "feedback": "that's no longer flexibility.",
+     "contexte": "Since level 5."
+    },
+    {
+     "id": "PJC.6.S1.R3",
+     "type": "qcm",
+     "question": "The formula for a dated trial?",
+     "options": [
+      "an option imposed, no turning back",
+      "an option + a length of time + a review date, kept even in good weather",
+      "an option, and we'll see how it goes"
+     ],
+     "bonneReponse": 1,
+     "feedback": "silence is not agreement.",
+     "contexte": "Since level 5."
+    },
+    {
+     "id": "PJC.6.S1.P1",
+     "type": "auto_positionnement",
+     "kicker": "Checking your prediction",
+     "rappelStockage": {
+      "exerciceId": "PJC.5.S5.PRED",
+      "etiquette": "Your small decision, using the level 5 method",
+      "repli": "If you're starting the program here: there's no bet to check, just a starting snapshot. Write 1 sentence about a money topic that's present in your life right now, even a small or fuzzy one (an expense that keeps coming back, a way of organizing things, a slight unease), or write \"none in mind\", which is just as valid an answer. That sentence will be used from session 3 on."
+     },
+     "question": "Last week, you made a bet: apply the method in a reduced form to 1 small, real decision, and write 1 sentence on what it changed, or didn't. The solo version (your part prepared in 3 lines) counted in full. Where are you? (If you're starting the program here: there's no bet to check, just a starting snapshot. Write 1 sentence about a money topic that's present right now, even a small one, or write \"none in mind\". It will be used from session 3 on.)",
+     "options": [
+      "Done, the sentence is written down",
+      "Done, but written down afterward or only in part",
+      "No chance yet, or not yet"
+     ],
+     "feedbacksParOption": [
+      "wonderful. The method has moved from paper to real life: that's exactly the warm-up you needed before this week.",
+      "that counts fully. A function said out loud or a core set down, even without the rest, already builds the habit.",
+      "that's allowed, and there's no deadline. Small decisions come around every day: the next one is yours."
+     ],
+     "stocke": true
+    }
+   ],
+   "fiche": {
+    "titre": "the number is the messenger, not the message",
+    "resume": "Couples almost always fight about what money means, never really about an amount: **the number is the messenger, not the message**. Money carries 4 things, in a different mix for each person: **security, freedom, belonging, legacy**. A fight over $30 can set one person's security against the other's freedom, and **neither of you is wrong**.",
+    "contenu": "Promise kept: at the end of level 5, a promise was waiting for you: \"Level 6 is waiting for you with money for two: the most loaded ground, where the method uncovers functions under the numbers.\" Here we are, and all your tools will come in handy: the 5 steps, the core, the dated trial. And if you're starting your path here, without having done the earlier levels: welcome, this level is a complete entry point. The recaps in this level give you the essentials from before, and everything else is learned this week.\n\nWhy does this ground heat up faster than the others? 2 reasons add up. Money is measurable: it gives the illusion that you're arguing about something objective, when every number is weighed down by a story. And it's recurring: groceries, bills, outings put it back on the table every week, so an unspoken disagreement about functions replays itself under ever-changing amounts. You think you're living through 10 different fights, but it's the same one that never got its conversation.\n\nDefusing it comes down to one question you know by heart: \"What does this protect or make possible for you?\" Asked about a money topic, it turns an argument about an amount into a conversation about functions, and nobody is wrong for having their function. That's the whole program of the week: put the meaning on the table, before the numbers."
+   },
+   "exercices": [
+    {
+     "id": "PJC.6.S1.E1",
+     "type": "qcm",
+     "question": "An unexpected $30 expense, and the tone rises far higher than the sum. The most accurate reading:",
+     "options": [
+      "it's out of proportion: you should put it in perspective and move on",
+      "the fight is probably not about $30: it sets 2 functions against each other (a security that needs to plan ahead, a freedom that needs room to breathe, for example). The amount is the messenger, not the message",
+      "it's proof that one of you manages badly",
+      "it's better to stop talking about small expenses"
+     ],
+     "bonneReponse": 1,
+     "feedback": "putting it in perspective silences without understanding, the verdict freezes things, and avoiding it lets the same conversation replay under other amounts."
+    },
+    {
+     "id": "PJC.6.S1.E2",
+     "type": "tri",
+     "consigne": "Sort each sentence: is it about an amount, or about a function?",
+     "categories": [
+      "About a function",
+      "About an amount"
+     ],
+     "items": [
+      {
+       "texte": "\"That's 3 times this month.\"",
+       "categorie": 1
+      },
+      {
+       "texte": "\"I need to know we have enough to see what's coming.\"",
+       "categorie": 0
+      },
+      {
+       "texte": "\"What matters to me is being able to say yes without calculating.\"",
+       "categorie": 0
+      },
+      {
+       "texte": "\"It was $30, not $300.\"",
+       "categorie": 1
+      },
+      {
+       "texte": "\"Giving, for me, is a way of loving.\"",
+       "categorie": 0
+      },
+      {
+       "texte": "\"We said one cap per month.\"",
+       "categorie": 1
+      }
+     ],
+     "feedback": "amounts aren't forbidden: they come later, once the functions have been said. The order is what makes the conversation."
+    },
+    {
+     "id": "PJC.6.S1.E3",
+     "type": "qcm",
+     "question": "Why is money the most loaded ground in life as a couple?",
+     "options": [
+      "because amounts are hard to calculate",
+      "because it carries functions (security, freedom, belonging, legacy) and every number is weighed down by a story: you think you're arguing about something objective, you're arguing about meaning",
+      "because one of you is always less reasonable",
+      "because you talk about it too often"
+     ],
+     "bonneReponse": 1,
+     "feedback": "and its recurrence makes everything worse: an unspoken disagreement about functions replays every week under different amounts."
+    },
+    {
+     "id": "PJC.6.S1.E4",
+     "type": "association",
+     "consigne": "Match each money sentence to the function it carries.",
+     "gauche": [
+      "\"I sleep badly when the account drops too low.\"",
+      "\"I need a part to stay mine, with no accounts to give.\"",
+      "\"Where I come from, having people over always meant an open table.\"",
+      "\"I want to be able to help the kids later.\""
+     ],
+     "droite": [
+      "Legacy: preparing, helping, leaving something behind.",
+      "Security: the cushion, seeing what's coming.",
+      "Freedom: a part with no justification.",
+      "Belonging: giving, receiving, being part of something."
+     ],
+     "paires": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       0
+      ]
+     ],
+     "feedback": "the 4 functions often live in the same person: the mix varies, and the mix comes from a story."
+    },
+    {
+     "id": "PJC.6.S1.E5",
+     "type": "auto_positionnement",
+     "question": "Snapshot 1 of this level. When money comes up in conversation between you, you feel mostly:",
+     "options": [
+      "At ease: we talk about it like anything else.",
+      "On guard: the topic heats up fast.",
+      "Avoidant: we almost never talk about it.",
+      "Out of step: one of us is a lot more comfortable than the other on this ground."
+     ],
+     "feedbacksParOption": [
+      "a nice foundation. This week will give words to that ease, and a tool to make it last through loaded seasons.",
+      "the guard often goes up because the functions never had their conversation: this week prepares exactly that, at your pace.",
+      "avoidance protects you from the fight, not from the disagreement: it waits. This week offers a way to open the topic without a confrontation.",
+      "being out of step is common and understandable: money stories differ, and session 2 is almost entirely devoted to that."
+     ],
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "PJC.6.F1",
+    "texte": "money carries functions: security, freedom, belonging, legacy. A couple almost never fights about amounts: they fight about what money means. The number is the messenger, not the message."
+   },
+   "action": {
+    "declencheur": "tonight, at the first calm moment.",
+    "action": "think back to your last money friction, even a tiny one, and look for the 2 possible functions underneath, as a hypothesis. Write them down in 1 sentence, just for yourself.",
+    "variante": "nothing to open with «p» today: tomorrow's conversation will have better tools.",
+    "varianteBis": "your sentence is the first entry of the week. The ledger stays closed, here more than anywhere: no grievance will come out of it.",
+    "varianteBisLabel": "Solo variation"
+   },
+   "aDemain": "tomorrow, the stories under the reflexes: why one person checks every receipt while the other never looks, and why neither is a flaw. With the most important safeguard of the dimension."
+  },
+  {
+   "numero": 2,
+   "titre": "money stories",
+   "rappels": [
+    {
+     "id": "PJC.6.S2.R1",
+     "type": "qcm",
+     "question": "The 4 functions that money carries?",
+     "options": [
+      "earning, spending, saving, investing",
+      "security, freedom, belonging, legacy",
+      "the account, the card, the budget, the savings"
+     ],
+     "bonneReponse": 1,
+     "feedback": "their mix varies from person to person, and the mix comes from a story.",
+     "contexte": "Yesterday."
+    },
+    {
+     "id": "PJC.6.S2.R2",
+     "type": "qcm",
+     "question": "The messenger and the message?",
+     "options": [
+      "the amount is the message, everything is in the number",
+      "the amount is the messenger; the message is what money means for each voice",
+      "there's no messenger and no message, just accounts"
+     ],
+     "bonneReponse": 1,
+     "feedback": "the message is what you put on the table.",
+     "contexte": "Yesterday."
+    }
+   ],
+   "fiche": {
+    "titre": "strategies, not flaws",
+    "resume": "Everyone carries a **money story**, which shaped reflexes: checking every receipt, spending fast, never looking at the accounts, or holding on even when all is well. These are **learned strategies, not flaws**: a label (\"cheap,\" \"spendthrift\") closes things, a hypothesis reopens them. One boundary matters more than any other: **organizing money together is a choice, controlling it is not**.",
+    "contenu": "Why insist so much on strategies? Because a label and a hypothesis don't open the same doors. \"Cheap\" closes: the person defends themselves, the reflex hardens, and the real topic (what the reflex protects) never gets said. \"Checking reassures you, I think: where does that come from?\" opens the story, and a story that's been told changes how both of you see things, including how the person sees their own reflex. Listening is not promising, here too, and understanding is not giving in.\n\nA word on the boundary, because it takes precision: it doesn't run between models (a shared budget you chose together isn't control, and neither are separate accounts you chose together). It runs between chosen and imposed, symmetrical and one-sided, revisable and locked. The 3 tests come down to 3 questions: did both voices choose it? Does it apply to both the same way? Can it be talked about again? 3 yeses: it's an organization. A no that lasts: it's a signal to take seriously.\n\nConcretely, that signal can take several forms: having to ask permission for your own spending, having accounts that are monitored or access that's cut off, having to justify every expense, seeing money limit your outings or your relationships, being kept from working, or having your income taken. That is never management, in either direction. The 3919 (anonymous, free, 24 hours a day) and the 17 exist for this, and talking to someone you trust is already a step. In France, call 3919 (free, anonymous) or 17 in immediate danger. Elsewhere, contact your local domestic violence helpline."
+   },
+   "exercices": [
+    {
+     "id": "PJC.6.S2.E1",
+     "type": "association",
+     "consigne": "Match each reflex to the story hypothesis that could carry it, always in the conditional.",
+     "gauche": [
+      "Checking every receipt, every line.",
+      "Spending fast whatever comes in.",
+      "Never looking at the accounts.",
+      "Holding on without spending, even when all is well."
+     ],
+     "droite": [
+      "A story where money went with anxiety: not looking would protect.",
+      "A story where the unexpected cost a lot: checking would reassure.",
+      "A story where scarcity left a mark: the cushion first, always.",
+      "A story where holding on never protected anything: enjoy it while it's there."
+     ],
+     "paires": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     "feedback": "these are hypotheses to check in real life, never diagnoses: the only person who knows the story is the one who lived it."
+    },
+    {
+     "id": "PJC.6.S2.E2",
+     "type": "qcm",
+     "question": "\"Cheap\" and \"spendthrift,\" in the sense of this level, are:",
+     "options": [
+      "objective descriptions of how each person manages",
+      "verdicts: they freeze a learned strategy into a character trait. A hypothesis reopens what the label closes",
+      "words to save for extreme cases",
+      "compliments, depending on the context"
+     ],
+     "bonneReponse": 1,
+     "feedback": "under every money reflex, a strategy that protected something once: that's what we listen to, not the label."
+    },
+    {
+     "id": "PJC.6.S2.E3",
+     "type": "qcm",
+     "question": "The reflex on the other side really irritates you: every receipt checked, or no look at the accounts at all, take your pick. A label starts spinning in your head. The best move:",
+     "options": [
+      "say the label: at least it'll be clear",
+      "ask the story question, at the right time and gently: \"What was money like where you grew up?\" A story that's been told changes how the reflex looks, and listening doesn't commit you to anything",
+      "make up for it in silence by doing the opposite",
+      "avoid all money topics with this person"
+     ],
+     "bonneReponse": 1,
+     "feedback": "the label hardens the reflex, silent compensation builds up wear, avoidance lets the disagreement wait. The story opens things: the level 3 interview, money edition."
+    },
+    {
+     "id": "PJC.6.S2.E4",
+     "type": "vrai_faux",
+     "affirmation": "Organizing money together necessarily means one voice controls the other a little.",
+     "bonneReponse": false,
+     "feedback": "false. An organization is chosen by both, applies to both, and gets revised; control is imposed by one voice. Permission required for your own spending, monitored accounts or cut-off access, expenses to justify, money that limits outings or relationships, work prevented, income taken: that's never management, in either direction. The 3919 and the 17 exist for this."
+    },
+    {
+     "id": "PJC.6.S2.E5",
+     "type": "tri",
+     "consigne": "Sort each situation: chosen organization, or sign of economic control?",
+     "categories": [
+      "Chosen organization",
+      "Sign of economic control"
+     ],
+     "items": [
+      {
+       "texte": "\"We decided together on a shared budget, and we review it in January.\"",
+       "categorie": 0
+      },
+      {
+       "texte": "Having to show your receipts and justify every personal expense.",
+       "categorie": 1
+      },
+      {
+       "texte": "Each of you keeps your own account: it was both your choice.",
+       "categorie": 0
+      },
+      {
+       "texte": "Not having access to the household accounts, despite repeated requests.",
+       "categorie": 1
+      },
+      {
+       "texte": "\"We agreed: above a set amount, we talk first, both ways.\"",
+       "categorie": 0
+      },
+      {
+       "texte": "Money doled out a drop at a time to prevent outings.",
+       "categorie": 1
+      }
+     ],
+     "feedback": "the difference never comes down to the model: it comes down to the 3 tests: chosen by both, applied to both, open to discussion."
+    }
+   ],
+   "memo": {
+    "id": "PJC.6.F2",
+    "texte": "safeguard memo. Organizing money is chosen by both, applies to both, and gets revised. Permission required, monitored or cut-off accounts, expenses to justify, outings or relationships limited by money, work prevented, income taken: that's economic control, in either direction, never management. In France, the 3919 (anonymous, free, 24 hours a day) and the 17. Elsewhere, contact your local domestic violence helpline."
+   },
+   "action": {
+    "declencheur": "the next time a money reflex (yours or the other person's) shows up.",
+    "action": "mentally replace the label with a hypothesis: \"What might this reflex be protecting?\" Write your answer in 1 sentence, in the conditional.",
+    "variante": "if the moment is gentle, the story question can be offered to «p»: \"What was money like where you grew up?\"",
+    "varianteBis": "ask yourself the question about you: your own reflex, its story. Understanding yourself is half of the conversation to come.",
+    "varianteBisLabel": "Solo variation"
+   },
+   "aDemain": "tomorrow, the method takes the stage: the money conversation in the order that works. Hint: the numbers come last, and that changes everything."
+  },
+  {
+   "numero": 3,
+   "titre": "the money conversation, using the method",
+   "rappels": [
+    {
+     "id": "PJC.6.S3.R1",
+     "type": "qcm",
+     "question": "The question that defuses a fight over an amount?",
+     "options": [
+      "how much does it cost, exactly?",
+      "\"What does this protect or make possible for you?\": it goes down from the number to the function, and nobody is wrong for having their function",
+      "who spent the most this month?"
+     ],
+     "bonneReponse": 1,
+     "feedback": "from the number to the function.",
+     "contexte": "Yesterday."
+    },
+    {
+     "id": "PJC.6.S3.R2",
+     "type": "qcm",
+     "question": "The boundary from session 2?",
+     "options": [
+      "organizing money is always a bit of control",
+      "an organization is chosen by both, applies to both, and gets revised; what's imposed on one voice is a sign of control",
+      "whoever earns the most decides"
+     ],
+     "bonneReponse": 1,
+     "feedback": "the 3919 and the 17 exist for this.",
+     "contexte": "Yesterday."
+    }
+   ],
+   "fiche": {
+    "titre": "numbers last",
+    "resume": "The level 5 method works for money almost as is, with 1 extra rule: **numbers come last**. You start with an open, small choice, then with the **functions**. **Cores are said in functions**, never in amounts; numbers only come in at the **trial option**, before the dated review.",
+    "contenu": "Here's the order that works, with an example for each step. The open choice and its size: \"we're talking about how we organize groceries,\" not \"we're talking about all the money.\" Functions first, reflecting back the other person's before giving yours: \"What does this need to protect or make possible for you?\" Cores in functions, short, and margins wide: \"I need enough to see what's coming\" rather than an exact amount, which stays an option to discuss later. The trial option, numbers included: this is where, and only where, amounts come in, in service of the functions. The dated review, finally, kept even in good weather.\n\nWhy is a money core phrased as a function rather than an amount? Because an amount defended as a core turns the conversation into a siege: it can only fall or hold. A function set down as a core opens several paths with numbers: \"enough to see what's coming\" can be met in many ways, and the trial option will look for which one, together. The function says what matters; the number stays a means, open to revision.\n\nAnd getting stuck, because it happens on this ground more than anywhere: functions said, cores set down, and no option seems to fit you both. You know the check: an open decision, or an irreducible in disguise? Money stories produce perfectly valid irreducibles. If there is one: peaceful filing away, equipped accommodation, as in level 4. And often, the dated trial is enough to get out of the face-off: you didn't settle who's right, you tried it for 2 months, and the experience answered better than the debate."
+   },
+   "exercices": [
+    {
+     "id": "PJC.6.S3.E1",
+     "type": "qcm",
+     "question": "In a money conversation using the method, the numbers come:",
+     "options": [
+      "first: it's the topic, so you might as well be concrete",
+      "last: first the open choice, the functions, the cores; amounts come in at the options step, in service of the functions",
+      "never: you don't talk about amounts in a couple",
+      "when the tone rises"
+     ],
+     "bonneReponse": 1,
+     "feedback": "starting with the numbers is haggling over surfaces before you know what you were looking for: the order makes the conversation."
+    },
+    {
+     "id": "PJC.6.S3.E2",
+     "type": "qcm",
+     "question": "The conversation about subscriptions starts with the list of amounts, and bogs down: each of you defends your lines, line after line. The best move:",
+     "options": [
+      "sort the lines by price and cut starting from the top",
+      "go up a level: \"What do these subscriptions protect or make possible for you?\" Once the functions are said, some lines feed something, others nothing anymore: the sorting almost does itself",
+      "each of you keeps your lines and pays your own, end of discussion",
+      "cut everything to start from 0"
+     ],
+     "bonneReponse": 1,
+     "feedback": "sorting by price sometimes cuts what nourishes you most, a clean split can be an option but not a flight reflex, and the big overhaul decides under pressure. Functions first."
+    },
+    {
+     "id": "PJC.6.S3.E3",
+     "type": "association",
+     "consigne": "Match each step of the method to its money version.",
+     "gauche": [
+      "Set out the open choice, and its size.",
+      "Functions first.",
+      "Cores in functions.",
+      "The dated trial option."
+     ],
+     "droite": [
+      "\"I need enough to see what's coming\": short, no amount, the number will come after.",
+      "\"We're talking about how we organize groceries, not all the money at once.\"",
+      "\"We try it this way for 2 months, numbers set, and check in again.\"",
+      "\"What does this need to protect or make possible for you?\", reflected back before answering."
+     ],
+     "paires": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     "feedback": "the method hasn't changed: it just learned where to put the numbers."
+    },
+    {
+     "id": "PJC.6.S3.E4",
+     "type": "qcm_multi",
+     "question": "What characterizes a well-set money core? Several answers possible.",
+     "options": [
+      "It's phrased as a function, not an amount.",
+      "It's short: the fingers of 1 hand are enough, often just 1.",
+      "It fixes a precise, final number.",
+      "It leaves wide margins around it.",
+      "It's said without fully justifying itself: the function is enough.",
+      "It's imposed on the other voice."
+     ],
+     "bonnesReponses": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "feedback": "a final number turns the conversation into a siege, and nothing gets imposed: you declare a core for yourself, you ask for the other person's."
+    },
+    {
+     "id": "PJC.6.S3.E5",
+     "type": "auto_positionnement",
+     "question": "Snapshot 2 of this level. On the money topic from your starting snapshot (or another one in progress), your part is:",
+     "options": [
+      "Ready: my function and my core are clear, in words, without amounts.",
+      "In progress: I'm searching with the test, element by element.",
+      "Tangled: functions and amounts are still mixed up, and I can see it now.",
+      "Not started, and that's where I am, no debt."
+     ],
+     "feedbacksParOption": [
+      "your prepared part is half the work, and a clear half changes the conversation before it even begins.",
+      "the test is working: \"If I let this go, do I lose myself, or does it just annoy me?\" applies to money as to everything else.",
+      "seeing the mix is already untangling it. Tip: write your function with no numbers at all, the number will come back to its place on its own.",
+      "the topic is loaded, and your pace is the right one. Session 5 will offer a frame that makes the first step easier."
+     ],
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "PJC.6.F3",
+    "texte": "the money conversation: open, small choice, functions reflected back, cores in functions (never in amounts), trial option numbers included, dated review. Numbers come last: the order makes the conversation."
+   },
+   "action": {
+    "declencheur": "tomorrow, at the first calm moment, with the topic from your starting snapshot or an everyday money topic.",
+    "action": "write your part in 3 lines: your function, your core in function terms (or \"none, this time\"), your margin. No numbers in the first 2 lines.",
+    "variante": "if a small money topic opens up with «p», try the order of the method: the functions question before any amount.",
+    "varianteBis": "your 3 lines stay ready. The ledger stays closed: this prepared part is never used as evidence.",
+    "varianteBisLabel": "Solo variation"
+   },
+   "aDemain": "tomorrow, the question everyone asks: joint or separate accounts? The program's answer: neither, and both. You'll see why it's the only honest answer."
+  },
+  {
+   "numero": 4,
+   "titre": "organizing without a model",
+   "rappels": [
+    {
+     "id": "PJC.6.S4.R1",
+     "type": "qcm",
+     "question": "The rule for numbers in the money conversation?",
+     "options": [
+      "numbers first, right away",
+      "they come last, at the options step, in service of the functions; a money core is phrased as a function, never as an amount",
+      "you never mention a number"
+     ],
+     "bonneReponse": 1,
+     "feedback": "the order makes the conversation.",
+     "contexte": "Yesterday."
+    },
+    {
+     "id": "PJC.6.S4.R2",
+     "type": "qcm",
+     "question": "What do you do if no option fits both money cores?",
+     "options": [
+      "you force whoever earns less to give in",
+      "you first check whether an irreducible has disguised itself as a decision: money stories produce perfectly valid ones",
+      "you give up on the conversation"
+     ],
+     "bonneReponse": 1,
+     "feedback": "peaceful filing away, equipped accommodation.",
+     "contexte": "Yesterday."
+    }
+   ],
+   "fiche": {
+    "titre": "no right model, 3 properties",
+    "resume": "Joint or separate accounts? The only honest answer: **there is no right model**, all joint, all separate, or mixed are equally valid. What matters are **3 properties**: **chosen transparency**, **both voices on what's shared**, and **possible revision**. And the income gap between you is dignified: what you contribute is not what you're worth.",
+    "contenu": "Why does the program refuse to recommend a model, when so many sources promote one? Because the model that works is the one that feeds both voices' functions, and functions vary: a story that needs a part of its own breathes in the mixed or separate model, one that needs to see everything coming breathes in the joint one. Some couples split equally, others in proportion, others some other way: no formula is the right one. The right one is the one both voices chose, understand, and can revise: the process makes the quality, never the formula.\n\nIf you've done Trust and support, you'll recognize the idea: the transparency dials set in level 7 (what's shared, what stays your own, as a graduated choice and never as something owed) have their money version here, exactly in the first of the 3 properties. If you haven't done it, this sentence is enough.\n\nThe asymmetry deserves a practical word: the question is never \"who earns more\" but \"do both voices weigh the same on what's shared.\" When the voice that earns less censors itself (no longer daring to suggest things, apologizing for spending), wear sets in without saying its name: naming it early, as a fact and not as a fault, defuses it. Restaurants, gifts, invitations: all of it is chosen too, by 2 voices, as a dated trial."
+   },
+   "exercices": [
+    {
+     "id": "PJC.6.S4.E1",
+     "type": "vrai_faux",
+     "affirmation": "There is one right way to organize accounts, which solid couples end up adopting.",
+     "bonneReponse": false,
+     "feedback": "false. All joint, all separate, mixed: no model is the right one in itself, each protects some couples and would damage others. The quality comes down to the 3 properties: chosen transparency, both voices on what's shared, possible revision."
+    },
+    {
+     "id": "PJC.6.S4.E2",
+     "type": "qcm",
+     "question": "The income gap between you has widened, and at restaurants, the voice that earns less no longer dares to suggest anything: the unease sets in without words. The best move:",
+     "options": [
+      "say nothing: time will sort it out",
+      "name the asymmetry without blame, as a dignified fact: \"Our incomes are different, and I'd like us to choose together how we do things, so it weighs the same on both our voices.\"",
+      "let the voice that earns more decide, it's only logical",
+      "stop going to restaurants"
+     ],
+     "bonneReponse": 1,
+     "feedback": "silence lets wear set in, the bigger-income logic turns a gap in numbers into a gap in voice, avoidance shrinks your life. Contribution is not worth."
+    },
+    {
+     "id": "PJC.6.S4.E3",
+     "type": "remise_en_ordre",
+     "consigne": "Put the 4 steps of a revisited organization for two in order.",
+     "items": [
+      "Choose the form as a dated trial: the one that fits both people's functions.",
+      "Name what belongs to the shared part: transparency is chosen.",
+      "Set the review date, and keep it.",
+      "Say both people's functions about that shared part."
+     ],
+     "ordreCorrect": [
+      1,
+      3,
+      0,
+      2
+     ],
+     "feedback": "first the scope, then the meaning, then the form, then the appointment: the method, applied to the organization itself."
+    },
+    {
+     "id": "PJC.6.S4.E4",
+     "type": "association",
+     "consigne": "Match each property to what it guarantees, and spot the odd one out.",
+     "gauche": [
+      "Chosen transparency.",
+      "Both voices on what's shared.",
+      "Possible revision.",
+      "Uniformity."
+     ],
+     "droite": [
+      "What commits both of you is decided by both, no matter who earns what.",
+      "The organization is a dated trial, never a verdict: it moves when life moves.",
+      "Everyone knows what belongs to the shared part, and nobody imposes it.",
+      "Doing what other couples do: no property requires it, it's the odd one out."
+     ],
+     "paires": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "feedback": "the 3 properties don't care about the model: they judge the process."
+    },
+    {
+     "id": "PJC.6.S4.E5",
+     "type": "qcm",
+     "question": "Contribution to what's shared and a person's worth:",
+     "options": [
+      "go together: whoever brings in more weighs more",
+      "are 2 separate things: the income gap is a dignified fact, to organize with both voices, never a hierarchy. No amount measures a place in the couple",
+      "balance out through household chores, automatically",
+      "should never be discussed"
+     ],
+     "bonneReponse": 1,
+     "feedback": "balancing through chores is one possible organization among others, never an automatic one: it's chosen together, like everything else. And the topic can be discussed: that's even this week's program."
+    }
+   ],
+   "memo": {
+    "id": "PJC.6.F4",
+    "texte": "no account model is the right one: all joint, all separate, mixed are equally valid. 3 properties make the quality: chosen transparency, both voices on what's shared, possible revision. Contribution is not worth."
+   },
+   "action": {
+    "declencheur": "tomorrow, at the first calm moment, alone with your notes.",
+    "action": "run your current organization (even an implicit one) through the 3 tests: chosen by both? both voices on what's shared? revisable? Write your 3 answers, as hypotheses.",
+    "variante": "if a test answers \"I'm not sure we really chose it,\" that's a good sentence to offer as is to «p»: it opens things up without blaming.",
+    "varianteBis": "your 3 answers join your prepared part. Nothing to fix today: you observe, ledger closed.",
+    "varianteBisLabel": "Solo variation"
+   },
+   "aDemain": "tomorrow, the tool that changes everything on this ground: the money date. Short, at a set date, and above all: when nothing is happening. The week ends on a high note."
+  },
+  {
+   "numero": 5,
+   "titre": "the money date",
+   "rappels": [
+    {
+     "id": "PJC.6.S5.R1",
+     "type": "qcm",
+     "question": "The 3 properties of a quality organization?",
+     "options": [
+      "a modern model, an app, automatic transfers",
+      "chosen transparency, both voices on what's shared, possible revision",
+      "perfectly equal contributions"
+     ],
+     "bonneReponse": 1,
+     "feedback": "the model (all joint, all separate, mixed) is free: the process makes the quality.",
+     "contexte": "Yesterday."
+    },
+    {
+     "id": "PJC.6.S5.R2",
+     "type": "qcm",
+     "question": "What does a hypothesis about a money reflex replace?",
+     "options": [
+      "the question of the exact amount",
+      "the verdict (\"cheap,\" \"spendthrift\"): under every reflex, a strategy that protected something, heard with \"What was money like where you grew up?\"",
+      "nothing, you have to settle it"
+     ],
+     "bonneReponse": 1,
+     "feedback": "a hypothesis reopens what a label closes.",
+     "contexte": "Back to session 2."
+    }
+   ],
+   "fiche": {
+    "titre": "the money date, when things are calm",
+    "resume": "The tool that changes everything: the **money date**. Short, regular, at a set date, and above all **when things are calm, never in a crisis**. Its structure comes down to 4 parts: **the snapshot, the decisions of the moment, what's waiting, the next date**. Level 7 is waiting for you with the big turning points: those choices that commit you for years, and that your already well-worn method makes passable.",
+    "contenu": "Why does a set date defuse so much? Because part of a topic's charge comes from its unpredictability: when money can surface at any moment, every receipt is a threat of a conversation. With a date, the week breathes: \"we'll talk about it Saturday\" is no longer a dodge, it's a real, dated answer. And a date kept in good weather builds the habit for hard seasons: you don't discover the money conversation on the day it hurts.\n\nWhat it replaces: money conversations by surprise, set off by a bill, a receipt, a balance, at the worst moment, in the thick of it, when the functions have no chance of being said. A topic that has its date stops camping out in all the other moments. If you've done level 2 of this dimension, you'll recognize the shape: a ritual, with a function as a safety net, and the lack test will apply to this date too one day. Your own witness ritual, for its part, goes on living its own life: this one is added, it doesn't replace anything.\n\nA realistic start, to finish: don't decree a monthly ritual for life tonight. Suggest 1 single trial date, short, dated, with the 4 parts, and at the end, decide together whether it becomes regular: the dated trial applied to the tool itself. The solo version is complete and valuable: preparing your part (your snapshot, your function, your core in function terms), and setting yourself a short regular check-in: a part that's clear already changes everything that follows."
+   },
+   "exercices": [
+    {
+     "id": "PJC.6.S5.E1",
+     "type": "tri",
+     "consigne": "Sort each moment: good time for a money conversation, or bad?",
+     "categories": [
+      "Good time",
+      "Bad time"
+     ],
+     "items": [
+      {
+       "texte": "The date set for Saturday morning, when things are calm.",
+       "categorie": 0
+      },
+      {
+       "texte": "When a bill arrives, in the heat of the moment.",
+       "categorie": 1
+      },
+      {
+       "texte": "The short check-in that's been on the calendar for 2 weeks.",
+       "categorie": 0
+      },
+      {
+       "texte": "In the middle of a fight about something else entirely.",
+       "categorie": 1
+      },
+      {
+       "texte": "At the agreed date, each with their part prepared.",
+       "categorie": 0
+      },
+      {
+       "texte": "At the moment of paying, in public.",
+       "categorie": 1
+      }
+     ],
+     "feedback": "what the good ones have in common: the date existed before the emotion. That's the whole difference between talking about money and throwing it at each other."
+    },
+    {
+     "id": "PJC.6.S5.E2",
+     "type": "remise_en_ordre",
+     "consigne": "Put the 4 parts of a money date in order.",
+     "items": [
+      "The decisions of the moment, using the method: functions, cores, option, date.",
+      "The next date, set before getting up.",
+      "The snapshot: where you stand, with no trial and no surprises.",
+      "What's waiting: topics filed away, said and dated, for next time."
+     ],
+     "ordreCorrect": [
+      2,
+      0,
+      3,
+      1
+     ],
+     "feedback": "the snapshot opens (nobody discovers anything along the way), the decisions in the middle, the filing made explicit, the date that closes it: the date ends by making a promise."
+    },
+    {
+     "id": "PJC.6.S5.E3",
+     "type": "qcm",
+     "question": "An unexpected bill lands on a Tuesday night in a busy week, and the urge rises to lay everything out right now, once and for all. The best move:",
+     "options": [
+      "lay everything out now: the energy is there",
+      "deal with the urgent thing alone (the bill), and set a near date for the rest: \"Shall we look at all this on Saturday, when things are calm?\" The date protects the conversation that surprise would damage",
+      "pay without saying anything and stew",
+      "decide that bills will always be the other person's job"
+     ],
+     "bonneReponse": 1,
+     "feedback": "the big overhaul in the heat of the moment makes the charge talk more than the functions, silence feeds the bill, a decreed delegation is a false decision. The urgent gets handled, the meaning gets a date."
+    },
+    {
+     "id": "PJC.6.S5.E4",
+     "type": "qcm",
+     "question": "Why does a money date at a set time defuse the ground?",
+     "options": [
+      "because it limits each person's speaking time",
+      "because a topic that has its date stops camping out in all the other moments: the charge drops when the date exists, and the habit builds in good weather",
+      "because it avoids having to decide",
+      "because it makes disagreements impossible"
+     ],
+     "bonneReponse": 1,
+     "feedback": "it doesn't remove decisions or disagreements: it gives them a frame where functions can be said, and it gives the week its lightness back."
+    },
+    {
+     "id": "PJC.6.S5.E5",
+     "type": "auto_positionnement",
+     "question": "Snapshot 3 of this level, the last one. After this week, facing money for two, you feel:",
+     "options": [
+      "Supported: I can see the functions under the numbers, and I have a tool.",
+      "On my way: the method is settling in, topic by topic, at my pace.",
+      "In need of gentleness: the ground is still sensitive, and I'm moving carefully.",
+      "Clear about us: I understand our reflexes and our stories better, and that's already a lot."
+     ],
+     "feedbacksParOption": [
+      "support plus a tool is the full combination: the trial date is just waiting for its day.",
+      "topic by topic is exactly the right scale: this ground is won in small steps, like decisions.",
+      "caution honors how loaded the ground is. The trial date can be tiny: 10 minutes, 1 topic, and that will already be a first.",
+      "understanding the stories is the foundation for everything else: the conversations to come will start from higher up."
+     ],
+     "stocke": true
+    }
+   ],
+   "memo": {
+    "id": "PJC.6.F5",
+    "texte": "the money date: short, regular, when things are calm, never in a crisis. 4 parts: the snapshot, decisions using the method, what's waiting, the next date. The best time to talk about money: when nothing is going on."
+   },
+   "action": {
+    "declencheur": "within the next 7 days, at a calm moment of your choice.",
+    "action": "suggest 1 first trial money date: short, dated, with the 4 parts, on 1 single topic to start. Then write 1 sentence: what the frame changed, or didn't.",
+    "variante": "the suggestion can be very light: \"Want to do a quick check-in Saturday, 20 minutes, just about groceries?\"",
+    "varianteBis": "prepare your part (your snapshot, your function, your core in function terms) and set yourself a short, dated check-in of your own. A part that's clear counts in full, and the next level will come back to check this bet.",
+    "varianteBisLabel": "Solo variation",
+    "saisie": {
+     "id": "PJC.6.S5.PRED",
+     "etiquette": "Your first trial money date (what the frame changed)",
+     "placeholder": "1 trial money date suggested this week (short, dated, 4 parts, 1 topic), and in 1 sentence what the frame changed, or didn't."
+    }
+   }
+  }
+ ],
+ "quiz": {
+  "seuil": 7,
+  "questions": [
+   {
+    "id": "PJC.6.Q1",
+    "type": "qcm",
+    "question": "Money fights are most often about:",
+    "options": [
+     "badly calculated amounts",
+     "the functions under the numbers: security, freedom, belonging, legacy. The amount is the messenger, not the message",
+     "the person who earns the least",
+     "banking misunderstandings"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "PJC.6.Q2",
+    "type": "qcm",
+    "question": "\"Cheap\" and \"spendthrift\" are, in the sense of this level:",
+    "options": [
+     "useful observations for dividing up roles",
+     "verdicts that freeze learned strategies: under every money reflex, a story that protected something, and a hypothesis reopens what the label closes",
+     "innate character traits",
+     "words that don't matter"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "PJC.6.Q3",
+    "type": "vrai_faux",
+    "affirmation": "Having to ask permission for your own spending is a couple organization like any other.",
+    "bonneReponse": false
+   },
+   {
+    "id": "PJC.6.Q4",
+    "type": "qcm",
+    "question": "In a money conversation using the method, the right order:",
+    "options": [
+     "the numbers, then the explanations, then the apologies",
+     "the open, small choice, the functions reflected back, the cores in functions, the trial option numbers included, the dated review",
+     "the reproaches, then the numbers",
+     "any order, as long as you're calm"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "PJC.6.Q5",
+    "type": "qcm",
+    "question": "A well-set money core is phrased:",
+    "options": [
+     "as a precise, final amount",
+     "as a function: \"enough to see what's coming,\" \"a part with no accounts to give.\" The amount is already an option: it's discussed at the options step",
+     "as a percentage of income",
+     "as a comparison with other couples"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "PJC.6.Q6",
+    "type": "qcm",
+    "question": "The 3 properties of a quality money organization:",
+    "options": [
+     "a modern model, a tracking app, automatic transfers",
+     "chosen transparency, both voices on what's shared, possible revision: the model (all joint, all separate, mixed) stays free",
+     "perfectly equal contributions",
+     "discretion: the less you talk about it, the better"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "PJC.6.Q7",
+    "type": "vrai_faux",
+    "affirmation": "An income gap naturally creates a gap in voice on shared decisions.",
+    "bonneReponse": false
+   },
+   {
+    "id": "PJC.6.Q8",
+    "type": "qcm",
+    "question": "The money date:",
+    "options": [
+     "a long yearly overhaul of every topic",
+     "short, regular, when things are calm, never in a crisis: the snapshot, decisions using the method, what's waiting, the next date",
+     "a conversation to have as soon as a bill surprises you",
+     "a tool reserved for couples in difficulty"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "PJC.6.Q9",
+    "type": "qcm",
+    "question": "The full formula of the dated trial:",
+    "options": [
+     "an option, and we'll see how it goes",
+     "an option + a length of time + a review date, kept even in good weather",
+     "an option approved by the person most affected",
+     "a final option, so you never have to come back to it"
+    ],
+    "bonneReponse": 1
+   },
+   {
+    "id": "PJC.6.Q10",
+    "type": "qcm",
+    "question": "The function of a want, set out in level 3, means:",
+    "options": [
+     "its cost in time and money",
+     "what the want protects or promises: security, freedom, belonging, legacy. The dream under the position, and this week, the function under the number",
+     "its practical usefulness day to day",
+     "the likelihood that it comes true"
+    ],
+    "bonneReponse": 1
+   }
+  ],
+  "messageValidation": "7 out of 10 or better: the most loaded ground has become workable. You know how to hear the functions under the numbers, read reflexes as stories, lead the conversation in the order that works, judge an organization by its 3 properties rather than its model, and you hold the tool that changes everything: the date when things are calm, never in a crisis. You also know the boundary, and that may be the most important thing of the week. Level 7 is waiting for you with the big turning points: those choices that commit you for years, and that your already well-worn method makes passable. See you very soon.",
+  "messageEchec": "6 out of 10 or less: no worries, and on this ground, no surprise: it's the most loaded in the program, and it's digested in pieces. Reread 2 lesson cards: session 2 (the stories and the boundary) and session 3 (the conversation in order), which together carry most of the quiz. And if you can, simply prepare your part on 1 topic (function, core in function terms, margin) before retrying: this ground is tamed better by doing than by memory. When you feel ready, the quiz is waiting for you."
+ },
+ "sources": [
+  "John Gottman : la recherche sur les conflits d'argent comme conflits de sens, qui fonde l'idee pivot du niveau : sous les disputes de montants, des significations en desaccord (la securite, la liberte, le statut), et c'est en faisant parler ces significations que les couples avancent.",
+  "Daniel Kahneman : la recherche sur le poids psychologique des pertes, qui eclaire la charge du terrain : une depense pese plus lourd qu'un gain equivalent dans l'experience vecue, et ce poids varie selon les histoires de chacun.",
+  "William Doherty : les travaux sur les rituels intentionnels, qui fondent la session 5 : un rendez-vous court, regulier et choisi transforme un sujet charge en terrain praticable."
+ ],
+ "special": null
+}

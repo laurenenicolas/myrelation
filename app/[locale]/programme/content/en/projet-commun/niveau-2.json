@@ -1,0 +1,887 @@
+{
+  "id": "PJC.2",
+  "dimension": "projet_commun",
+  "niveau": 2,
+  "titre": "the rituals that hold the 'us' together",
+  "phase": "comprendre",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "habit or ritual?",
+      "rappelsTitre": "Since level 1",
+      "rappels": [
+        {
+          "id": "PJC.2.S1.R1",
+          "type": "qcm",
+          "question": "A shared project is first of all:",
+          "options": [
+            "a goal to reach, with a date",
+            "shared meaning in everyday life, with or without a goal in sight",
+            "an identical dream for both of you"
+          ],
+          "bonneReponse": 1,
+          "feedback": "projects are optional, meaning is not.",
+          "contexte": "If you're coming from level 1, these 3 questions wake up what you learned. If not, welcome: each question gives you the essentials in 1 sentence, and everything else is learned here."
+        },
+        {
+          "id": "PJC.2.S1.R2",
+          "type": "qcm",
+          "question": "Shared meaning is read on 4 floors. Which ones?",
+          "options": [
+            "rituals, roles, goals, symbols",
+            "words, gestures, gifts, time",
+            "the past, the present, the future, projects"
+          ],
+          "bonneReponse": 0,
+          "feedback": "none of them dominates, and this level opens the first one on the list.",
+          "contexte": "Since level 1."
+        },
+        {
+          "id": "PJC.2.S1.R3",
+          "type": "qcm",
+          "question": "Where do you start once the map of us is drawn?",
+          "options": [
+            "with the fallow patch, to fix the problem",
+            "with the most alive floor, never head-on with the fallow patch",
+            "with a score for each of the 4 floors"
+          ],
+          "bonneReponse": 1,
+          "feedback": "support first, the work site in its own time.",
+          "contexte": "Since level 1."
+        },
+        {
+          "id": "PJC.2.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Checking your prediction",
+          "rappelStockage": {
+            "exerciceId": "PJC.1.S5.PRED",
+            "etiquette": "Your season map from level 1 (the living moment + the fallow patch)",
+            "repli": "If you're starting the program here: no bet to check, just a starting snapshot. Write 1 sentence about the regular moment that feels most like the two of you right now (a coffee, a commute, a text, whatever you like), or note \"none comes to mind\", which is just as valid an answer. This sentence will be used as soon as session 3, when the inventory opens."
+          },
+          "question": "Last week, you made a bet: within 7 days, mindfully savor 1 moment from your living floor, and note in 1 sentence where the fallow patch showed. Where are you at? (If you're starting the program here: no bet to check, just a starting snapshot. Write 1 sentence about the regular moment that feels most like the two of you, or note \"none comes to mind\". It will be used as soon as session 3.)",
+          "options": [
+            "Done, both sentences are there",
+            "Done, but noticed after the fact",
+            "No chance yet, or not yet"
+          ],
+          "feedbacksParOption": [
+            "wonderful. You have your season map, and it will be used as soon as Wednesday for the inventory. Reread your 2 sentences before you continue.",
+            "that counts fully. A living moment recognized after the fact trains exactly the same way of looking. Write your sentences down now if you like.",
+            "that's allowed, and there's no deadline. The nice thing about living floors is that they come back. This level works very well without the sentences."
+          ],
+          "stocke": true
+        }
+      ],
+      "fiche": {
+        "titre": "a ritual is a habit that says something",
+        "resume": "**A ritual is a habit that says something**. A habit keeps the house running: useful, silent, replaceable. A ritual holds the 'us' together: if you took it away, something would be missing from the bond. 3 ingredients: **repetition**, **intention**, **meaning**. And **size doesn't matter**: a 3-word text at noon can carry more meaning than the big annual dinner. What counts is measured by what's missing.",
+        "contenu": "Promise kept: at the end of level 1, a promise was waiting for you, \"Level 2 is waiting for you for the inventory of your rituals: spotting the ones that hold your 'us' together, protecting their meaning without freezing their form.\" Here we are, and your map of us will be put to use starting today: the rituals floor has just gained its magnifying glass. And if you're starting your journey here, without having followed level 1: welcome. This level's recaps give you the 3 useful ideas from before, and everything else is learned here.\n\nHere is the central idea of the week: **a ritual is a habit that says something**. A habit is a repetition that keeps the house running: useful, silent, replaceable. A ritual is a repetition that holds the 'us' together: if you took it away, something would be missing from the bond, not from the organization.\n\n3 ingredients make a ritual. **Repetition**: it comes back, at its own pace. **Intention**: it's yours, chosen, or kept because you care about it. **Meaning**: it says something about the two of you. Remove the 3rd ingredient and what's left is a habit. And that's fine too: a couple needs silent habits, you don't turn everything into a ritual.\n\nAnd **size doesn't matter**: a 3-word text at noon can carry more meaning than the big annual dinner. What counts is measured by what's missing, never by how spectacular it is.\n\nResearch on families makes exactly this distinction: routines serve the organization (they keep things running), rituals carry meaning (they hold things together). Both are useful, both coexist. Mixing them up makes you miss the point in both directions: you wear yourselves out turning logistics into rituals, or you let a ritual die thinking you're simplifying the schedule.\n\nMany rituals are invisible to our own eyes. We often discover that a moment was a ritual the day it goes missing: the detour you no longer take, the evening sentence that disappeared. Hence the **absence test**, your tool for the week: if this repetition skipped 3 weeks, would something be missing from the 'us', or only from the organization? Answer 'us': probable ritual. Answer organization: habit, precious in another way.\n\nOne last safeguard: a habit has no obligation to become a ritual. This week's sorting describes, it doesn't impose anything. Your level 1 map described your season without grading it: same spirit here, on the rituals floor."
+      },
+      "exercices": [
+        {
+          "id": "PJC.2.S1.E1",
+          "type": "vrai_faux",
+          "affirmation": "A daily repetition is necessarily a ritual.",
+          "bonneReponse": false,
+          "feedback": "false. Repetition is necessary, but it isn't enough: without intention or meaning, it's a habit. Useful, but silent."
+        },
+        {
+          "id": "PJC.2.S1.E2",
+          "type": "qcm",
+          "question": "Every Saturday morning, you do the grocery shopping together, purely for logistics. And on the way back, you always take the little detour past the flower market, for no practical reason at all. What is what?",
+          "options": [
+            "everything is a ritual: you're together",
+            "everything is a habit: it repeats every week",
+            "the shopping is a habit (the organization), the detour is a probable ritual: no use at all, and yet you cherish it. It says something about you",
+            "nothing is a ritual until it's declared out loud"
+          ],
+          "bonneReponse": 2,
+          "feedback": "the detour passes the absence test: drop it for 3 weeks, and something will be missing from the 'us', not from the organization. A ritual doesn't need to be declared to exist."
+        },
+        {
+          "id": "PJC.2.S1.E3",
+          "type": "qcm",
+          "question": "The 3 ingredients of a ritual are:",
+          "options": [
+            "repetition, budget, duration",
+            "repetition, intention, meaning",
+            "spontaneity, surprise, romance",
+            "regularity, place, souvenir photos"
+          ],
+          "bonneReponse": 1,
+          "feedback": "repetition (it comes back), intention (it's yours), meaning (it says something about the 'us'). Romance is optional, meaning is not."
+        },
+        {
+          "id": "PJC.2.S1.E4",
+          "type": "tri",
+          "consigne": "Sort each item: habit (precious and silent), or probable ritual (it says something about the 'us')?",
+          "categories": [
+            "Habit",
+            "Probable ritual"
+          ],
+          "items": [
+            {
+              "texte": "Filling up the gas tank on Sunday, taking turns.",
+              "categorie": 0
+            },
+            {
+              "texte": "The code phrase you always say before hanging up.",
+              "categorie": 1
+            },
+            {
+              "texte": "Brushing your teeth side by side every night.",
+              "categorie": 0
+            },
+            {
+              "texte": "The Friday night toast, even with a glass of water.",
+              "categorie": 1
+            },
+            {
+              "texte": "Emptying the dishwasher, taking turns.",
+              "categorie": 0
+            },
+            {
+              "texte": "The wake-up nickname, every morning.",
+              "categorie": 1
+            }
+          ],
+          "feedback": "the line is yours to draw. Brushing teeth side by side can become a ritual the day it carries a wink meant only for you. The absence test settles it better than logic."
+        },
+        {
+          "id": "PJC.2.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Snapshot 1 of this level. Thinking about your regular moments, you'd say:",
+          "options": [
+            "I can see several that say something about us.",
+            "I can see some, but I don't know yet which ones really matter.",
+            "I mostly see well-oiled logistics.",
+            "I can't see them yet, I'm observing."
+          ],
+          "feedbacksParOption": [
+            "lovely living floor. Wednesday's inventory will name what you already sense, and choosing the witness ritual will be a pleasure.",
+            "that's exactly the right question. The absence test will sort it out for you, session after session.",
+            "well-oiled logistics is a real strength, and it often hides 1 or 2 quiet rituals. We'll go looking for them.",
+            "observing is the work of the week. You don't need any head start to live it well."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "PJC.2.F1",
+        "texte": "a ritual is a habit that says something. 3 ingredients: repetition, intention, meaning. Size doesn't matter: meaning is measured by what's missing, not by how spectacular it is."
+      },
+      "action": {
+        "declencheur": "tonight, before going to sleep.",
+        "action": "pick 1 repetition from your daily life and run it through the absence test: if it disappeared for 3 weeks, would something be missing from the 'us', or just from the organization? Write your answer in 1 word: ritual, habit, or keep watching.",
+        "variante": "ask «p» as a game: \"what do you think, if we stopped doing this for 3 weeks, would we miss it?\"",
+        "varianteBis": "keep your word for Wednesday's inventory. It's its first entry.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, we look at what these small repetitions really do to the bond, and why they matter most precisely when you don't have the time."
+    },
+    {
+      "numero": 2,
+      "titre": "what rituals do to the bond",
+      "rappels": [
+        {
+          "id": "PJC.2.S2.R1",
+          "type": "qcm",
+          "question": "What separates a ritual from a habit?",
+          "options": [
+            "frequency",
+            "meaning: repetition, intention, significance",
+            "age"
+          ],
+          "bonneReponse": 1,
+          "feedback": "repetition keeps the house running, a ritual holds the 'us' together.",
+          "contexte": "Yesterday."
+        },
+        {
+          "id": "PJC.2.S2.R2",
+          "type": "qcm",
+          "question": "How do you decide when you're torn between a habit and a ritual?",
+          "options": [
+            "by instinct, in the moment",
+            "the absence test: if it skipped 3 weeks, would the gap hit the 'us' or the organization?",
+            "by asking friends"
+          ],
+          "bonneReponse": 1,
+          "feedback": "gap on the 'us' side: ritual. Gap on the organization side: habit.",
+          "contexte": "Yesterday."
+        }
+      ],
+      "fiche": {
+        "titre": "rituals, the infrastructure of the bond",
+        "resume": "Rituals fill 3 functions that nothing else fills as well. **Reliable point of contact**: you know you'll meet up, even on rough days. **Transition marker**: they make the airlock between the outside world and the 'us'. **Safety net for heavy seasons**: when everything moves, the ritual is what stays standing. Rituals aren't a small extra, they're the **infrastructure** of the bond.",
+        "contenu": "Why do these small repetitions matter so much? Because they fill 3 functions that nothing else fills as well.\n\n1. **Reliable point of contact**: the ritual promises you'll meet up, without having to renegotiate it every day. The text at noon, the Saturday coffee: you know the moment will happen, even on rough days. That predictability is reassuring, and big moments don't give it.\n\n2. **Transition marker**: saying goodbye in the morning, finding each other in the evening, going from work to the 'us', closing the weekend. Rituals make the airlocks. Without them, worlds collide: the office day barges into the kitchen without knocking.\n\n3. **Safety net for heavy seasons**: when everything moves (a move, overload, exhaustion), the ritual is what stays standing. 5 minutes of a ritual kept are worth more than a big moment you're waiting for that never comes.\n\nHence the surprising idea of the day: rituals aren't a small extra, they're the **infrastructure** of the bond. If you've followed Intimacy and desire, you know connection dates, those chosen and protected times just for the two of you. Everyday rituals are their ordinary version: smaller, more frequent, same material. If you haven't, this sentence is enough here.\n\nThe classic objection deserves a real answer: doesn't routine kill the magic? What wears things out is empty repetition, the kind that has lost its meaning. Full repetition does the opposite: it frees up attention. When the frame is known, there's no need to negotiate it, and all the attention goes to the other person. That's the paradox of rituals: their predictability doesn't shrink the relationship, it makes room for it.\n\nA word on evening reunions, the most profitable ritual of the day. The first few minutes set the tone for the whole evening. A 5-minute airlock (phones down, 1 real question) changes the color of the hours that follow, for almost nothing.\n\nAnd the heavy season, precisely. The almost universal reflex is to cut rituals first: no time. It's the worst possible calculation: they cost the least and give back the most. Cutting a ritual to save 10 minutes means depriving yourselves of what holds everything else up. There's a better way, and you'll see it on Thursday: you shrink the form, you keep the date."
+      },
+      "exercices": [
+        {
+          "id": "PJC.2.S2.E1",
+          "type": "qcm",
+          "question": "The main function of an evening reunion ritual:",
+          "options": [
+            "checking that the day's organization is done",
+            "creating a reliable airlock between the outside world and the 'us'",
+            "filling the time before dinner",
+            "avoiding touchy subjects"
+          ],
+          "bonneReponse": 1,
+          "feedback": "it's a transition marker: it keeps the office day from barging into the kitchen without knocking."
+        },
+        {
+          "id": "PJC.2.S2.E2",
+          "type": "association",
+          "consigne": "Match each moment to the function it fills.",
+          "gauche": [
+            "The code kiss when one of you leaves for work.",
+            "The text at noon, even in 3 words.",
+            "The evening tea, kept up through the whole month of the move.",
+            "The 5 minutes on the couch before talking logistics."
+          ],
+          "droite": [
+            "Reliable point of contact in the middle of the day.",
+            "Safety net for a heavy season.",
+            "Transition marker for parting.",
+            "Reunion airlock toward the 'us'."
+          ],
+          "paires": [
+            [0, 2],
+            [1, 0],
+            [2, 1],
+            [3, 3]
+          ],
+          "feedback": "a single ritual can combine functions: what matters is seeing what each one does for you."
+        },
+        {
+          "id": "PJC.2.S2.E3",
+          "type": "qcm",
+          "question": "Overloaded season. «p» suggests canceling your Sunday walk until things settle. The fairest reading:",
+          "options": [
+            "logical: when you don't have time, you cut",
+            "this is exactly when it gives back the most: suggest the 20-minute version rather than canceling",
+            "agree, and feel quietly guilty every Sunday",
+            "demand the full walk at all costs, even when exhausted"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the net is for during the storm, not after. Shrinking the form to keep the date protects the meaning. Holding the full form on principle wears you out. Thursday will dig into exactly this difference."
+        },
+        {
+          "id": "PJC.2.S2.E4",
+          "type": "vrai_faux",
+          "affirmation": "Repetition always ends up wearing out the bond.",
+          "bonneReponse": false,
+          "feedback": "false. Empty repetition wears things out. Repetition that carries meaning reassures, and frees attention for the other person instead of spending it negotiating the frame."
+        },
+        {
+          "id": "PJC.2.S2.E5",
+          "type": "tri",
+          "consigne": "Sort each moment: transition marker, or reliable point of contact?",
+          "categories": [
+            "Transition marker",
+            "Reliable point of contact"
+          ],
+          "items": [
+            {
+              "texte": "The goodbye kiss, every morning.",
+              "categorie": 0
+            },
+            {
+              "texte": "The text at noon.",
+              "categorie": 1
+            },
+            {
+              "texte": "The 5 minutes on the couch when you get home.",
+              "categorie": 0
+            },
+            {
+              "texte": "The Thursday night voice message when one of you is traveling.",
+              "categorie": 1
+            },
+            {
+              "texte": "The Sunday night tidy-up for two, which closes the weekend.",
+              "categorie": 0
+            },
+            {
+              "texte": "The \"thinking of you\" sent at 3 pm before an important appointment.",
+              "categorie": 1
+            }
+          ],
+          "feedback": "the line is flexible, some moments do both: the exercise is for seeing the functions, not for filing everything perfectly."
+        }
+      ],
+      "memo": {
+        "id": "PJC.2.F2",
+        "texte": "3 functions: reliable point of contact, transition marker, safety net for heavy seasons. Rituals are the infrastructure of the bond, and they give back the most when time is short."
+      },
+      "action": {
+        "declencheur": "tomorrow, when you find each other at the end of the day.",
+        "action": "offer a 5-minute airlock before any logistics: phone down, 1 real question, nothing to plan.",
+        "variante": "just say it: \"5 minutes for us first, logistics after?\"",
+        "varianteBis": "notice what the first minutes of your reunions usually contain, and write it down in 1 sentence. It's information for the inventory.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the inventory opens: you'll discover how many rituals you already have without knowing it, and you'll choose your witness ritual."
+    },
+    {
+      "numero": 3,
+      "titre": "the inventory and the witness ritual",
+      "rappels": [
+        {
+          "id": "PJC.2.S3.R1",
+          "type": "qcm",
+          "question": "Name the 3 functions of rituals in the bond:",
+          "options": [
+            "reliable point of contact, transition marker, safety net for heavy seasons",
+            "filling time, distracting, organizing",
+            "proving, showing, reassuring loved ones"
+          ],
+          "bonneReponse": 0,
+          "feedback": "3 functions that nothing else fills as well.",
+          "contexte": "Yesterday."
+        },
+        {
+          "id": "PJC.2.S3.R2",
+          "type": "qcm",
+          "question": "In the middle of an overloaded season, what do you do with rituals?",
+          "options": [
+            "cut them first, to save time",
+            "keep them while shrinking their form",
+            "replace them with a big moment later"
+          ],
+          "bonneReponse": 1,
+          "feedback": "cutting them is the worst calculation: they cost the least and give back the most.",
+          "contexte": "Yesterday."
+        }
+      ],
+      "fiche": {
+        "titre": "the inventory reveals, it doesn't invent",
+        "resume": "The inventory **reveals, it doesn't invent**: you already have rituals, often without knowing it. You look for them small, regular, already there, in their 4 **niches**: reunions and partings, meals and breaks, thresholds of time, long-distance channels. Then you choose your **witness ritual**: it already exists, it comes back every week, it's yours. You observe it, you don't change it.",
+        "contenu": "Today's inventory follows 1 principle: it **reveals, it doesn't invent**. You already have rituals, often invisible to your own eyes. You look for them small, regular, already there, in their 4 favorite **niches**. **Reunions and partings**: mornings, evenings, departures, returns. **Meals and breaks**: the coffee, the Sunday lunch, the aperitif. **Thresholds of time**: ends of the week, evenings before a trip, first days of the month. **Long-distance channels**: texts, voice messages, calls, for days spent apart or for long-distance couples.\n\nThen comes the choice of the **witness ritual**: 1 ritual, and only 1, that you'll follow through observation for the whole dimension. 3 criteria: it **already exists** (nothing to create), it comes back **at least once a week**, it's **yours** (the outsider test from level 1 works here too: someone else wouldn't understand much about it).\n\nAnd the rule of the phase: the witness is observed, not changed. You live it exactly as usual, you watch it live, that's all.\n\nWhy a witness? Because a stable observation point makes what changes visible: the ritual will stay the same, your eye will sharpen level after level, and the difference between the two will show you how far you've come. It's a measuring instrument, not a work site.\n\nWhy not change it? First, because observation alone already changes things, gently: a ritual looked at with attention often comes back to life without anyone touching anything. Second, because changing too early means fixing before understanding: the golden rule of level 1 applies to rituals as it does to everything else.\n\nAnd what if the inventory seems empty? 3 moves. Look smaller: the particular \"good night,\" the coffee gesture, the code phrase all count in their own right. Check the 4 niches one by one: the long-distance niche is the most forgotten. And if it's still empty: the finding is information for the map, never a fault. The fallow patch of rituals has its path through the dimension, and your starting snapshot from Monday, if you wrote one, is already the beginning of a trail. Nothing is rushed, nothing is forced."
+      },
+      "exercices": [
+        {
+          "id": "PJC.2.S3.E1",
+          "type": "tri",
+          "consigne": "Sort each candidate: good witness ritual candidate, or candidate to set aside?",
+          "categories": [
+            "Good witness candidate",
+            "Candidate to set aside"
+          ],
+          "items": [
+            {
+              "texte": "The Saturday morning coffee, every week for years.",
+              "categorie": 0
+            },
+            {
+              "texte": "The big anniversary weekend, once a year.",
+              "categorie": 1
+            },
+            {
+              "texte": "The code good night, every evening.",
+              "categorie": 0
+            },
+            {
+              "texte": "The ritual you dream of but that doesn't exist yet.",
+              "categorie": 1
+            },
+            {
+              "texte": "The Wednesday voice message, when one of you gets home late.",
+              "categorie": 0
+            },
+            {
+              "texte": "The summer vacation.",
+              "categorie": 1
+            }
+          ],
+          "feedback": "the 3 criteria settle it: existing, at least once a week, yours. The yearly anniversary and summer are too rare to be observed over the dimension, and the dreamed-of ritual doesn't exist yet (this week, we create nothing)."
+        },
+        {
+          "id": "PJC.2.S3.E2",
+          "type": "qcm",
+          "question": "You open the inventory, and nothing comes. The page stays blank, it's discouraging. The best choice:",
+          "options": [
+            "conclude that your couple has no rituals, and that it's a bad sign",
+            "look smaller (the morning sentence, the evening gesture), go through the 4 niches one by one, and if it's still empty, note the finding as information for the map, without putting yourselves on trial",
+            "create 3 rituals right away to fill the gap",
+            "close the inventory: this level isn't for you"
+          ],
+          "bonneReponse": 1,
+          "feedback": "creating in a panic forces the phase (we observe, we don't create yet), and what you plant in a panic rarely takes. Concluding that it's empty turns a finding into a verdict: level 1 showed better."
+        },
+        {
+          "id": "PJC.2.S3.E3",
+          "type": "association",
+          "consigne": "Match each ritual to its niche.",
+          "gauche": [
+            "The code kiss in the morning, before each of you heads off on your own.",
+            "Sunday lunch at your place, phones in the drawer.",
+            "The tidy-up for two that closes the weekend, on Sunday evening.",
+            "The good night voice message, on the nights when one of you is away."
+          ],
+          "droite": [
+            "Meals and breaks.",
+            "Long-distance channels.",
+            "Reunions and partings.",
+            "Thresholds of time."
+          ],
+          "paires": [
+            [0, 2],
+            [1, 0],
+            [2, 3],
+            [3, 1]
+          ],
+          "feedback": "the 4 niches cover most of your days: that's why the inventory almost always finds something there."
+        },
+        {
+          "id": "PJC.2.S3.E4",
+          "type": "qcm_multi",
+          "question": "Among these 6 moments, which ones meet the 3 criteria of the witness ritual? Several answers possible.",
+          "options": [
+            "The Saturday morning coffee, every week, entirely yours.",
+            "The restaurant for big occasions.",
+            "The text at noon, every day, with your own special phrase.",
+            "The vacation ritual, twice a year.",
+            "The Tuesday night series, under the same blanket, every week.",
+            "The idea of starting to run together, someday."
+          ],
+          "bonnesReponses": [0, 2, 4],
+          "feedback": "the restaurant for big occasions and the vacation ritual are too rare for observation, and the idea of running doesn't exist yet. Existing, at least once a week, yours: the 3 criteria, always."
+        },
+        {
+          "id": "PJC.2.S3.E5",
+          "type": "auto_positionnement",
+          "question": "Snapshot 2 of this level. Your witness ritual, right now:",
+          "options": [
+            "Chosen: it came naturally.",
+            "Chosen, after hesitating between 2 finalists.",
+            "Not yet: I have candidates, I'm giving myself the week.",
+            "The inventory is thin: my witness will be the first small regular moment I spot in the coming days."
+          ],
+          "feedbacksParOption": [
+            "when it's obvious, that's a good sign. Just check the 3 criteria, then open its notebook tomorrow.",
+            "choosing between 2 living rituals is a nice problem to have. The finalist you set aside stays on your map, it loses nothing.",
+            "the week is plenty. Watch your candidates live, the right one will pick itself.",
+            "that's allowed, and even valuable: watching for a candidate to appear is already inventory. Your starting snapshot from Monday can also serve as a trail."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "PJC.2.F3",
+        "texte": "the inventory reveals, it doesn't invent: look small, regular, already there, in the 4 niches. The witness: only 1, existing, at least once a week, yours. You observe it, you don't touch it."
+      },
+      "action": {
+        "declencheur": "tomorrow, when your witness ritual (or your best candidate) takes place.",
+        "action": "live it exactly as usual, and right afterward write 1 sentence: what did it say about us, this time?",
+        "variante": "share your sentence with «p» if you feel like it, without announcing that a study is underway.",
+        "varianteBis": "your sentence opens the witness notebook. We'll come back to it later in the dimension.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the question that saves tired rituals: when the form goes on but the heart is no longer in it, what exactly are you protecting?"
+    },
+    {
+      "numero": 4,
+      "titre": "meaning before form",
+      "rappels": [
+        {
+          "id": "PJC.2.S4.R1",
+          "type": "qcm",
+          "question": "The 3 criteria of the witness ritual?",
+          "options": [
+            "it's old, rare, and solemn",
+            "it already exists, it comes back at least once a week, it's yours",
+            "you both like it equally, it's dated, it's declared"
+          ],
+          "bonneReponse": 1,
+          "feedback": "and you observe it without changing it.",
+          "contexte": "Yesterday."
+        },
+        {
+          "id": "PJC.2.S4.R2",
+          "type": "qcm",
+          "question": "What does the inventory do when the page seems blank?",
+          "options": [
+            "it concludes that the couple has no rituals",
+            "it looks smaller, goes through the 4 niches one by one, and notes any emptiness as information for the map",
+            "it creates 3 rituals to fill the gap"
+          ],
+          "bonneReponse": 1,
+          "feedback": "an empty page is information for the map, never a fault.",
+          "contexte": "Yesterday."
+        }
+      ],
+      "fiche": {
+        "titre": "the 2 deaths of a ritual",
+        "resume": "A ritual dies in 2 ways, and neither is a fault. **Abandonment**: it gets skipped, again, then disappears without anyone deciding it. **Mummification**: the form goes on, the meaning has left, and it weighs on you. The diagnosis comes down to 1 question: **what are we protecting, the form or the meaning?** Meaning survives a change of form very well. And one limit: a ritual can be renegotiated freely, never under pressure.",
+        "contenu": "A ritual dies in 2 ways, and neither is a fault. **Abandonment**: it gets skipped, again, then disappears without anyone deciding it. That's the history and the seasons of level 1, applied to rituals. **Mummification**: the form goes on, the meaning has left. You do it because you do it, and it weighs on you.\n\nThe diagnosis comes down to 1 question: **what are we protecting, the form or the meaning?** Meaning survives a change of form very well: the Saturday coffee turned Saturday walk is still the same date. Form without meaning, on the other hand, makes a chore disguised as tradition.\n\n2 moves protect the meaning. Saying it: \"not tonight, and I still care about it\" keeps the date alive even when it gets skipped, whereas reluctant silence lets it die twice. And reading without putting anyone on trial: a ritual that creaks accuses no one, exactly like the fallow patch of level 1.\n\nOne limit, finally. A couple's ritual can be renegotiated freely, in both directions, at any time. If a mandatory moment is used to monitor you, to control your comings and goings or to demand accounts under pressure or out of fear, it's not a ritual: it's something else. In France, call 3919 (free, anonymous) or 17 in immediate danger. Elsewhere, contact your local domestic violence helpline.\n\nMummification hits the best rituals first, and that makes sense: the oldest ones worked so well that you no longer dare touch them, out of a kind of gentle superstition. The opposite is what protects: a ritual that has value deserves a check from time to time that its form still fits, the way you adjust a piece of clothing you love.\n\nThe sentence that saves is short: \"what is this moment doing for us, right now?\" Asked lightly, in passing, never in a crisis meeting. It gently tells apart fatigue of the form (you change the form) from wear of the meaning (you say so to each other, and look at it together).\n\nThe case of the asymmetrical ritual deserves a word: one of you cares more than the other. The desire asymmetry from level 1 applies here word for word: neither voice is wrong, wanting less isn't loving less, and saying so is always better than enduring in silence or giving up in silence.\n\nAnd what this level doesn't ask for: fixing. This week teaches you to make the diagnosis. The renegotiation tools come later in the dimension, with the method. Diagnosing without fixing is frustrating for 1 day and useful for 10 years: that's the price of the right move."
+      },
+      "exercices": [
+        {
+          "id": "PJC.2.S4.E1",
+          "type": "qcm",
+          "question": "Your Friday aperitif, once adored, has become a burden: you're tired, it happens on autopilot, and it weighs on you. The fairest reading:",
+          "options": [
+            "the couple is running out of steam, that's the real message",
+            "you have to keep it up at all costs: it's your tradition",
+            "the form may have drifted away from the meaning: the Friday date can change form (shorter, gentler, another time) without losing anything of what it says",
+            "dropping it without talking about it, it'll clear the air"
+          ],
+          "bonneReponse": 2,
+          "feedback": "seeing the couple running out of steam turns a tired ritual into a verdict. Keeping it up at all costs is mummifying it. Dropping it in silence is abandoning it: both deaths at once. The only useful diagnosis: form or meaning?"
+        },
+        {
+          "id": "PJC.2.S4.E2",
+          "type": "remise_en_ordre",
+          "consigne": "Put the 4 steps of diagnosing a creaking ritual in order.",
+          "items": [
+            "Ask the question of meaning: what is this moment doing for us, right now?",
+            "Keep the conclusion for a conversation between the two of you, without putting anyone on trial.",
+            "Name the observation: it weighs on you, it gets skipped, or it's running on empty.",
+            "Tell what is tiring you: the form, or the meaning that has left."
+          ],
+          "ordreCorrect": [2, 0, 3, 1],
+          "feedback": "the observation first (facts), the question of meaning next, then the distinction between form and meaning, and the conclusion waits for both voices. The level 1 method applies, rituals version."
+        },
+        {
+          "id": "PJC.2.S4.E3",
+          "type": "qcm",
+          "question": "The mummification of a ritual is:",
+          "options": [
+            "its gradual disappearance, skip after skip",
+            "its form continuing when its meaning has left",
+            "its change of form over the seasons",
+            "its old age"
+          ],
+          "bonneReponse": 1,
+          "feedback": "disappearance is abandonment, the other death. A change of form is often a sign of health, and age has never killed a ritual that keeps its meaning."
+        },
+        {
+          "id": "PJC.2.S4.E4",
+          "type": "association",
+          "consigne": "Match each move to its effect on the ritual.",
+          "gauche": [
+            "\"Not tonight, and I still care about it.\"",
+            "Doing it anyway, reluctantly, saying nothing.",
+            "\"What if our coffee became a walk, for now?\"",
+            "\"We do it because we've always done it.\""
+          ],
+          "droite": [
+            "Feeds mummification: the form goes round, the meaning evaporates.",
+            "Keeps the meaning alive by freeing the form, for one evening.",
+            "Goes forward blind: the form is in charge, no one checks the meaning.",
+            "Changes the form to serve the meaning: the date stays the same."
+          ],
+          "paires": [
+            [0, 1],
+            [1, 0],
+            [2, 3],
+            [3, 2]
+          ],
+          "feedback": "the common thread: every time the meaning is said, it lives. Every time it's left unsaid, the form takes over."
+        },
+        {
+          "id": "PJC.2.S4.E5",
+          "type": "vrai_faux",
+          "affirmation": "Changing the form of a ritual is betraying it.",
+          "bonneReponse": false,
+          "feedback": "false. It's often saving it. You protect the meaning, the form is at its service: the coffee that becomes a walk is still the same date."
+        }
+      ],
+      "memo": {
+        "id": "PJC.2.F4",
+        "texte": "2 deaths lie in wait for a ritual: abandonment and mummification. The question that saves: what are we protecting, the form or the meaning? Skipping it while saying so beats holding on in silence, and the form can change without the meaning moving."
+      },
+      "action": {
+        "declencheur": "at the next ritual that takes place, the witness or another.",
+        "action": "right afterward, ask yourself quietly: today, did this moment rather nourish, rather weigh, or rather run on empty? Write the answer in 1 word, with no conclusion.",
+        "variante": "if the conversation is light, ask «p» for their version of the same moment, out of curiosity, never as a check.",
+        "varianteBis": "your word joins the witness notebook. 1 more observation, no verdict.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, everything comes together: the rituals map, the golden rule of the dimension in its rituals version, and the bet of the week."
+    },
+    {
+      "numero": 5,
+      "titre": "the rituals map",
+      "rappels": [
+        {
+          "id": "PJC.2.S5.R1",
+          "type": "qcm",
+          "question": "The 2 deaths of a ritual, and the question that saves?",
+          "options": [
+            "forgetting and chance; the question: is it serious?",
+            "abandonment and mummification; the question: what are we protecting, the form or the meaning?",
+            "routine and surprise; the question: is it original enough?"
+          ],
+          "bonneReponse": 1,
+          "feedback": "2 deaths, 1 good question.",
+          "contexte": "Yesterday."
+        },
+        {
+          "id": "PJC.2.S5.R2",
+          "type": "qcm",
+          "question": "In an overloaded season, why keep rituals in a shrunken version?",
+          "options": [
+            "on principle, to let nothing go",
+            "because it's the net: they cost the least, give back the most, and 5 minutes kept are worth more than a big moment that never comes",
+            "to show them to other people"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the net is for during the storm, not after.",
+          "contexte": "Back to session 2."
+        }
+      ],
+      "fiche": {
+        "titre": "the rituals map, a season snapshot",
+        "resume": "The **rituals map** fits on 4 lines, like the map of us: your **2 or 3 living rituals** with their function, your **witness ritual**, **1 dormant ritual** if any (noted without judgment, no obligation to revive it) and the **date**. The golden rule, rituals version: **protect the meaning, not the form**. And the map can be drawn entirely solo if needed.",
+        "contenu": "The **rituals map** fits on 4 lines, like the map of us. Your **2 or 3 living rituals**, named with their function (contact, transition, net). Your **witness ritual**, the one you follow. **1 dormant ritual** if any, abandoned or mummified, noted without judgment and with no obligation to revive it: its time will come if you choose it. And the **date**: a season snapshot, never a report card.\n\nThe golden rule of the dimension, rituals version: **protect the meaning, not the form**. It's what will guide the renegotiations, revivals, and creations later on. This week, it only guides your eye.\n\nAnd the map can be drawn entirely **solo** if needed: observing doesn't need anyone's permission, and a witness ritual can be observed very well even when «p» isn't observing anything at all.\n\nWhat the rituals map is not, in 3 refusals. Not a program for animating the couple: quantity doesn't matter, 2 full rituals are worth more than 10 rituals kept by habit. Not a to-do list: the dormant ritual isn't a debt, it's information. Not a way to monitor the other person: the witness notebook describes moments, never people.\n\nWhy so few elements? Because attention is a couple's scarce resource. 1 witness well observed teaches more than 10 rituals skimmed over, and 3 lines you reread are worth more than 30 you forget.\n\nThe link with the level 1 map, to finish. The rituals floor has just gained its magnifying glass. If your fallow patch from level 1 was here, you now have the vocabulary to look at it without forcing it: abandonment or mummification, form or meaning, and reviving it will have its tools later. If your living floor was here, you now know why it carries so much: contact, transition, net. In both cases, the bet of the week is the same: observe, don't create. Rituals keep living while you look elsewhere. That's exactly their job.\n\nWhat comes next. Level 3 is waiting for you to listen to the dreams beneath your choices: what your wishes really say, before any decision."
+      },
+      "exercices": [
+        {
+          "id": "PJC.2.S5.E1",
+          "type": "qcm_multi",
+          "question": "What goes on the rituals map? Several answers possible.",
+          "options": [
+            "2 or 3 living rituals, with their function.",
+            "The witness ritual.",
+            "The list of rituals to create urgently.",
+            "1 dormant ritual if any, with no obligation to revive it.",
+            "A quality score for the couple's rituals.",
+            "The date of the snapshot."
+          ],
+          "bonnesReponses": [0, 1, 3, 5],
+          "feedback": "no urgent list: this phase observes. No score: a map describes, it doesn't grade, not in level 1 and not here."
+        },
+        {
+          "id": "PJC.2.S5.E2",
+          "type": "tri",
+          "consigne": "Sort each decision: meaning in charge, or form in charge?",
+          "categories": [
+            "Meaning in charge",
+            "Form in charge"
+          ],
+          "items": [
+            {
+              "texte": "Shortening the walk to 20 minutes the week of the move.",
+              "categorie": 0
+            },
+            {
+              "texte": "Holding the Thursday dinner that everyone endures, because it's Thursday.",
+              "categorie": 1
+            },
+            {
+              "texte": "Moving the Saturday coffee to Sunday this month, to keep it alive.",
+              "categorie": 0
+            },
+            {
+              "texte": "Refusing to change the ritual restaurant that has lost its charm, on principle.",
+              "categorie": 1
+            },
+            {
+              "texte": "Saying \"not tonight, and I still care about it.\"",
+              "categorie": 0
+            },
+            {
+              "texte": "Stretching the evening ritual even when exhausted, for perfect regularity.",
+              "categorie": 1
+            }
+          ],
+          "feedback": "the criterion is always the same: the form serves the meaning, never the other way around."
+        },
+        {
+          "id": "PJC.2.S5.E3",
+          "type": "qcm",
+          "question": "Your map is drawn, and an urge rises: launching 3 more rituals starting Monday, to enrich the 'us'. The best choice:",
+          "options": [
+            "launch all 3: more rituals, more bond",
+            "observe for a season first: the current phase watches, creations will come with their tools, and a forced ritual rarely takes",
+            "turn it into an action plan to get «p» to approve tonight",
+            "give up on creating any, for good"
+          ],
+          "bonneReponse": 1,
+          "feedback": "quantity doesn't make meaning. The action plan turns a surge of energy into paperwork, giving up for good is the opposite excess. Creating will have its time, with its tools."
+        },
+        {
+          "id": "PJC.2.S5.E4",
+          "type": "association",
+          "consigne": "Match each map situation to its fair reading.",
+          "gauche": [
+            "The rituals floor was your fallow patch in level 1.",
+            "Your witness got skipped this week.",
+            "You only find 2 living rituals.",
+            "Your dormant ritual gives you a pang."
+          ],
+          "droite": [
+            "That's plenty: 2 full ones are worth more than 10 kept by habit.",
+            "The pang says the meaning still matters. Good news in disguise: its time may come.",
+            "You now have the magnifying glass: observe without forcing, reviving will have its tools.",
+            "It's 1 piece of observation data, not a failure: note it in the notebook, that's all."
+          ],
+          "paires": [
+            [0, 2],
+            [1, 3],
+            [2, 0],
+            [3, 1]
+          ],
+          "feedback": "the map turns each situation into information. None is a verdict, and none asks you to act this week."
+        },
+        {
+          "id": "PJC.2.S5.E5",
+          "type": "auto_positionnement",
+          "question": "Snapshot 3 of this level, the last one. After this week, your view of your rituals:",
+          "options": [
+            "Richer than expected: the inventory revealed things.",
+            "Confirmed: I knew they mattered, I now know better why.",
+            "Clear-eyed: there's something living and something frozen, and I can now tell them apart.",
+            "Under construction: not much material yet, and a witness to find or to follow."
+          ],
+          "feedbacksParOption": [
+            "that's the very principle of the inventory: to reveal. Your rituals floor was richer than its reputation.",
+            "the vocabulary changes everything: contact, transition, net. Naming is already protecting.",
+            "telling living from frozen is the most useful gain of the level. It will serve you on every floor to come.",
+            "being under construction is an honest place to be, and the witness will come. Observation goes on, without forcing, and the dimension will give you the tools."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "PJC.2.F5",
+        "texte": "the rituals map: 2 or 3 living ones with their function, the witness, 1 dormant with no debt, the date. Golden rule: protect the meaning, not the form. 2 full rituals are worth more than 10 rituals kept by habit."
+      },
+      "action": {
+        "declencheur": "within the next 7 days, each time your witness ritual takes place, at least once.",
+        "action": "live it without changing anything, and right afterward write 1 sentence in the notebook: what it said about us this time, and whether it rather nourished, weighed, or ran on empty.",
+        "variante": "if the conversation lends itself, swap your 2 versions of the same moment, out of curiosity.",
+        "varianteBis": "your sentence is enough. The next level will come back to check this bet, notebook in hand.",
+        "varianteBisLabel": "Solo variation",
+        "saisie": {
+          "id": "PJC.2.S5.PRED",
+          "etiquette": "Your witness ritual notebook (1 sentence this week)",
+          "placeholder": "Your witness ritual lived without changing anything, in 1 sentence: what it said about us, and whether it nourished, weighed, or ran on empty."
+        }
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "PJC.2.Q1",
+        "type": "qcm",
+        "question": "What distinguishes a ritual from a habit:",
+        "options": [
+          "its frequency: a ritual comes back more often",
+          "the meaning it carries: repetition, intention, significance",
+          "its duration: a ritual takes more time",
+          "its official side: a ritual is declared"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "PJC.2.Q2",
+        "type": "qcm",
+        "question": "The absence test means asking yourself:",
+        "options": [
+          "whether the ritual pleases both people equally",
+          "whether its disappearance for 3 weeks would be missed by the 'us', or only by the organization",
+          "whether it has existed for more than 1 year",
+          "whether it would be presentable in front of friends"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "PJC.2.Q3",
+        "type": "vrai_faux",
+        "affirmation": "The bigger and rarer a ritual is, the more it matters for the bond.",
+        "bonneReponse": false
+      },
+      {
+        "id": "PJC.2.Q4",
+        "type": "qcm",
+        "question": "The 3 functions of rituals in the bond:",
+        "options": [
+          "filling time, distracting, organizing",
+          "reliable point of contact, transition marker, safety net for heavy seasons",
+          "proving, showing, reassuring loved ones",
+          "planning, saving, passing on"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "PJC.2.Q5",
+        "type": "qcm",
+        "question": "In the middle of an overloaded season, the best reflex with a ritual:",
+        "options": [
+          "cut it: you'll pick it back up when things are better",
+          "shrink its form and keep the date: that's when it gives back the most",
+          "hold it in its full version, at all costs",
+          "replace it with a big moment planned for later"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "PJC.2.Q6",
+        "type": "vrai_faux",
+        "affirmation": "When a ritual's form goes on but its meaning has left, the most protective thing is to hold on without saying anything.",
+        "bonneReponse": false
+      },
+      {
+        "id": "PJC.2.Q7",
+        "type": "qcm",
+        "question": "The witness ritual is:",
+        "options": [
+          "the favorite ritual, which you improve every week",
+          "1 ritual that exists, at least once a week, yours, observed without change for the whole dimension",
+          "a model ritual suggested by the program",
+          "the oldest ritual of the couple, necessarily"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "PJC.2.Q8",
+        "type": "qcm",
+        "question": "The rituals map contains:",
+        "options": [
+          "every possible ritual, so nothing is forgotten",
+          "a ranking of rituals from most to least successful",
+          "2 or 3 living ones with their function, the witness, 1 dormant one with no obligation, and the date",
+          "other couples' rituals, for comparison"
+        ],
+        "bonneReponse": 2
+      },
+      {
+        "id": "PJC.2.Q9",
+        "type": "qcm",
+        "question": "In the map of us, shared meaning is read on 4 floors. Which ones?",
+        "options": [
+          "rituals, roles, goals, symbols",
+          "projects, memories, values, friends",
+          "the past, the present, the future, other people",
+          "words, time, money, gestures"
+        ],
+        "bonneReponse": 0
+      },
+      {
+        "id": "PJC.2.Q10",
+        "type": "qcm",
+        "question": "Faced with a fallow floor, the fair reading comes in 3 steps:",
+        "options": [
+          "find who's responsible, demand change, check",
+          "the concrete observation, the revisable hypothesis, the ground where it shows, with no trial and no culprit",
+          "compare with other couples, set a goal, plan",
+          "ignore, wait, hope"
+        ],
+        "bonneReponse": 1
+      }
+    ],
+    "messageValidation": "7 out of 10 or better: the rituals floor now has its magnifying glass. You can tell a habit from a ritual, you know the 3 functions that make rituals the infrastructure of the bond, your inventory is open, your witness is chosen or on its way, and you hold the question that saves: protect the meaning, not the form. The witness notebook is started, and it will go with you to the end of the dimension. Level 3 is waiting for you to listen to the dreams beneath your choices: what your wishes really say, before any decision. See you very soon.",
+    "messageEchec": "6 out of 10 or less: no worries. This level introduces precise vocabulary, and precision sometimes takes 2 passes. Reread 2 lesson cards: the one from session 1 (habit or ritual, the 3 ingredients, the absence test) and the one from session 4 (the 2 deaths, form and meaning). Between them, they carry most of the quiz. Your witness, meanwhile, keeps on living, and that's just fine. When you feel ready, the quiz is waiting, and so is the notebook."
+  },
+  "sources": [
+    "Barbara Fiese : la recherche sur les routines et rituels familiaux, dont la distinction fondatrice du niveau (la routine sert l'intendance, le rituel porte du symbolique) est directement issue.",
+    "William Doherty : les rituels intentionnels, qui fondent l'idee que le sens d'un rituel s'entretient deliberement et que sa forme se choisit.",
+    "John Gottman : les rituels de connexion au sein du systeme de sens partage, dont les retrouvailles et separations quotidiennes eclairees en session 2."
+  ],
+  "special": null
+}

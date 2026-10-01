@@ -1,0 +1,846 @@
+{
+  "id": "PJC.5",
+  "dimension": "projet_commun",
+  "niveau": 5,
+  "titre": "deciding together",
+  "phase": "pratiquer",
+  "sessions": [
+    {
+      "numero": 1,
+      "titre": "the real decision for two",
+      "rappelsTitre": "Since level 4",
+      "rappels": [
+        {
+          "id": "PJC.5.S1.R1",
+          "type": "qcm",
+          "question": "The 5 laws of the dimension, set down in level 4?",
+          "options": [
+            "decide fast, cut through, move on, prove, win",
+            "hypothesis never verdict, the silenced voice costs more than the difference, form serves meaning, leaning on what is alive, listening is not promising",
+            "talk, listen, repeat, validate, conclude"
+          ],
+          "bonneReponse": 1,
+          "feedback": "their foundation: the freedom of both voices.",
+          "contexte": "These 3 questions bring back the essentials of level 4. If you are discovering the program, they are enough for what follows."
+        },
+        {
+          "id": "PJC.5.S1.R2",
+          "type": "qcm",
+          "question": "What is an irreducible difference, and what do you do with it?",
+          "options": [
+            "a problem to dig at until it gives way",
+            "a gap between 2 worthy functions that does not resolve: you name it, you honor it, you set it aside in peace. It is not a subject for decision",
+            "proof of incompatibility, to be settled fast"
+          ],
+          "bonneReponse": 1,
+          "feedback": "first check that the functions have really been said out loud.",
+          "contexte": "Since level 4."
+        },
+        {
+          "id": "PJC.5.S1.R3",
+          "type": "qcm",
+          "question": "The first-step rule, at the bridge?",
+          "options": [
+            "spectacular, to mark the moment",
+            "tiny and on what is alive: one small step done well teaches I can do this, and light repetition beats the one-off feat",
+            "postponed until everything is perfect"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the same rule applies to decisions this week.",
+          "contexte": "Since level 4."
+        },
+        {
+          "id": "PJC.5.S1.P1",
+          "type": "auto_positionnement",
+          "kicker": "Checking your prediction",
+          "rappelStockage": {
+            "exerciceId": "PJC.4.S5.PRED",
+            "etiquette": "Your first practice step from level 4 (on the living floor)",
+            "repli": "If you are starting the program here: there is no bet to check, just a starting snapshot. Write 1 sentence about a decision that is under way or waiting in your life together, even a small or fuzzy one (an outing, a purchase, an organization question), or note \"none in mind\", which is just as valid an answer. This sentence will be used from session 3."
+          },
+          "question": "Last week, you made the program's first practice bet: 1 tiny step to feed your living floor, then 1 sentence noted about the effect. Where are you? (If you are starting the program here: there is no bet to check, just a starting snapshot. Write 1 sentence about a decision that is under way or waiting, even a small one, or note \"none in mind\". It will be used from session 3.)",
+          "options": [
+            "Done, the sentence is noted",
+            "Done, but noted afterward or from memory",
+            "No chance yet, or not yet"
+          ],
+          "feedbacksParOption": [
+            "wonderful. You have just opened the practice phase through its best door: the living floor, fed on purpose.",
+            "that counts fully. The step happened, and the step is what builds strength.",
+            "allowed, and with no deadline. The living floor always comes around again: your step is waiting for you patiently."
+          ],
+          "stocke": true
+        }
+      ],
+      "fiche": {
+        "titre": "4 fake decisions, 1 real one",
+        "resume": "Deciding together is not always what we think. 4 fake decisions cost a lot: **the done deal**, **the wear-down** (the same voice gives in, again), **the mushy consensus** and **delegating out of fatigue**. The real decision is **2 voices heard, 1 choice carried by both**. Carrying is not inventing, and a voice that gives in silently has not really decided, even when the result is good.",
+        "contenu": "Promise kept: at the end of level 4, a promise was waiting for you, \"Level 5 is waiting for you to decide together: to turn what you can now see into concrete choices, without either voice going quiet.\" Here we are: the bridge is behind you, and the practice phase begins with the most everyday gesture there is. And if you are starting your journey here, without having done the earlier levels: welcome, this level is a complete entry point. The recaps in this level give the essentials from before, and everything else is learned this week.\n\nTake a closer look at the wear-down: it is the most common and the most invisible of the 4, because it looks like kindness, like a love of peace. The test that unmasks it: flexibility takes turns, wear-down does not rotate. If, out of the last 10 choices, the same voice gave in 8 times, that is a groove. And the groove has 2 victims: the voice that gives in (it slowly dims) and the voice that wins (it decides alone without having asked to, and will find out at the worst moment).\n\nThe mushy consensus deserves its minute: not choosing is a choice, and no one carries it. The trip never booked, the conversation put off: life decides, and since life does not explain itself, each of you can suspect the other of having won by inertia.\n\nOne last word on \"carried by both\": the formula does not ask that the option excite both of you. It asks that both of you can say \"we chose\" without lying to yourselves. This week's method makes that possible, even when your preferences differ."
+      },
+      "exercices": [
+        {
+          "id": "PJC.5.S1.E1",
+          "type": "vrai_faux",
+          "affirmation": "If the result of a decision turns out well for the couple, the decision was a good one.",
+          "bonneReponse": false,
+          "feedback": "false. A decision where one voice gave in silently leaves a bill, even when the option chosen was the right one. The how matters as much as the what: it is law 2 applied to choices."
+        },
+        {
+          "id": "PJC.5.S1.E2",
+          "type": "association",
+          "consigne": "Match each scene to its fake decision.",
+          "gauche": [
+            "\"Whatever you want,\" said by the same voice, on almost every choice for months.",
+            "\"I booked for August, I knew you'd be fine with it.\"",
+            "\"We'll talk about it later,\" for the 6th time, and the deadline approaches on its own.",
+            "\"You decide, I don't know anything about it,\" for vacations as for everything else."
+          ],
+          "droite": [
+            "The done deal: the decision happened before the 2nd voice.",
+            "The mushy consensus: no one chooses, life will choose.",
+            "The wear-down: the same voice gives in, and it looks like flexibility.",
+            "Delegating out of fatigue: one voice slips away by declaring itself incompetent."
+          ],
+          "paires": [[0, 2], [1, 0], [2, 1], [3, 3]],
+          "feedback": "none of them is a drama on its own: it is repetition that builds up the bills."
+        },
+        {
+          "id": "PJC.5.S1.E3",
+          "type": "qcm",
+          "question": "For 3 years, vacations have been decided the same way: you suggest something, it gets discussed for 5 minutes, and you end up saying \"fine, okay\" so as not to spoil the evening. This year, you feel like doing it differently. The most accurate reading:",
+          "options": [
+            "it is flexibility: someone has to give in",
+            "it is an established wear-down: the same voice gives in, and the bill keeps growing. This week's method exists for exactly that, and it starts before the options",
+            "you have to win the next negotiation to rebalance things",
+            "it is better to drop shared vacations"
+          ],
+          "bonneReponse": 1,
+          "feedback": "mistaking flexibility for a groove buries the subject, winning just swaps one silenced voice for another, running away abandons the ground. Wear-down is not repaired by winning: it is repaired by deciding differently."
+        },
+        {
+          "id": "PJC.5.S1.E4",
+          "type": "qcm",
+          "question": "A decision for two, in the sense of this level, is:",
+          "options": [
+            "a choice that satisfies both of you in perfect equality",
+            "2 voices heard, 1 choice carried by both, even if the option comes from only one",
+            "a compromise where each of you loses a little",
+            "a choice approved by the person most concerned"
+          ],
+          "bonneReponse": 1,
+          "feedback": "perfect equality is rare and lose-lose is not an ideal: both voices speak, both carry. Carrying is not inventing."
+        },
+        {
+          "id": "PJC.5.S1.E5",
+          "type": "auto_positionnement",
+          "question": "Snapshot 1 of this level. In your decisions right now, you mostly recognize:",
+          "options": [
+            "2 voices that speak, choices carried by both.",
+            "One voice that gives in more often than the other, mine or theirs.",
+            "A lot of \"we'll see\": life decides for us.",
+            "It depends so much on the topic that I don't know how to answer."
+          ],
+          "feedbacksParOption": [
+            "a good base. The method will put words on what you already do, and make it portable.",
+            "spotting the groove is already half the work. This week gives the other half: a way of deciding where giving in is no longer the only exit.",
+            "the mushy consensus is very treatable: often all it takes is a frame, and yours arrives tomorrow.",
+            "\"it depends\" is an honest answer, and the method works topic by topic. Pick 1 small one for the week, and the rest will follow."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "PJC.5.F1",
+        "texte": "4 fake decisions: the done deal, the wear-down, the mushy consensus, delegating out of fatigue. The real one: 2 voices heard, 1 choice carried by both. The how matters as much as the what."
+      },
+      "action": {
+        "declencheur": "tonight, at the first calm moment.",
+        "action": "think back over the last 5 choices in your daily life (outings, purchases, organization) and ask yourself: who gave in, and does it rotate? Write your answer in 1 sentence, for yourself.",
+        "variante": "nothing to say to «p» today: this check is a snapshot, not a case file.",
+        "varianteBis": "your sentence is the first entry of the week. No scorekeeping, as always: this check produces no grievance.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the first step of the method: why decisions get stuck on the options and get unstuck beneath them. You already know the magic word: functions."
+    },
+    {
+      "numero": 2,
+      "titre": "functions first",
+      "rappels": [
+        {
+          "id": "PJC.5.S2.R1",
+          "type": "qcm",
+          "question": "The 4 fake decisions?",
+          "options": [
+            "the done deal, the wear-down, the mushy consensus, delegating out of fatigue",
+            "yes, no, maybe, silence",
+            "the sea, the mountains, the city, the countryside"
+          ],
+          "bonneReponse": 0,
+          "feedback": "the wear-down test: flexibility takes turns, a groove does not rotate.",
+          "contexte": "Yesterday."
+        },
+        {
+          "id": "PJC.5.S2.R2",
+          "type": "qcm",
+          "question": "The definition of the real decision for two?",
+          "options": [
+            "a choice that excites both of you equally",
+            "2 voices heard, 1 choice carried by both, even if the option comes from only one",
+            "the choice of the person most concerned"
+          ],
+          "bonneReponse": 1,
+          "feedback": "carrying is not inventing.",
+          "contexte": "Yesterday."
+        }
+      ],
+      "fiche": {
+        "titre": "starting with functions",
+        "resume": "Before comparing options, each voice says its **function**: what the decision must protect or allow for them. The trap is **bargaining** over positions. The goal is **building**: 2 functions said out loud open options that no position contained. The key move: **restate the other person's function** before giving yours. Understanding is not giving in.",
+        "contenu": "Why does bargaining fail so often, when it looks so reasonable? Because it negotiates surfaces. Splitting the difference (one week at the sea, one week in the mountains) can leave 2 half-hungers: if the functions were a complete break and discovery, neither half feeds anyone. By contrast, 2 functions laid side by side often sketch a 3rd option that neither of you had brought: the unfamiliar, quiet place may well exist, you just had to know you were looking for it.\n\nA word on \"understanding is not giving in\", because fear is what blocks restating. Restating validates nothing and promises nothing: it checks. And a voice that knows it has been understood no longer needs to repeat itself: space opens up for yours. The echo from level 3 is exact: listening is not promising, understanding is not giving in.\n\nAnd the solo version of this step: prepare your function in writing (1 sentence: what this choice must protect or allow for me), and practice restating in ordinary conversations. The gesture builds up everywhere, and it arrives well worn-in when the decision shows up.\n\nOne boundary, finally. Deciding together assumes both voices can truly decide. If in a couple only one voice always settles things, if saying no has a cost (fear, retaliation, control of money, of outings, of choices), this is no longer a question of method: it is another register. In France, call 3919 (free, anonymous) or 17 in immediate danger. Elsewhere, contact your local domestic violence helpline."
+      },
+      "exercices": [
+        {
+          "id": "PJC.5.S2.E1",
+          "type": "qcm",
+          "question": "What does a decision for two start with?",
+          "options": [
+            "the list of possible options",
+            "the functions: what the decision must protect or allow for each voice. The options wait their turn",
+            "the budget",
+            "a random draw to pick who chooses"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the options come in 4th position: everything said before makes them better."
+        },
+        {
+          "id": "PJC.5.S2.E2",
+          "type": "qcm",
+          "question": "Choosing the destination turns into ping-pong: sea, mountains, sea, mountains, each of you sending back your arguments, and the conversation looks like the last one. The best move:",
+          "options": [
+            "find better arguments for the next round",
+            "pause the options and ask about functions: \"what should this vacation do for you?\" The ping-pong of positions stops where functions begin",
+            "split the difference: one week each, automatically",
+            "drop it: it will be next year"
+          ],
+          "bonneReponse": 1,
+          "feedback": "better arguing feeds the match, splitting the difference carves up surfaces without feeding the functions, dropping it sets up the mushy consensus. Decisions get stuck on the options and get unstuck beneath them."
+        },
+        {
+          "id": "PJC.5.S2.E3",
+          "type": "tri",
+          "consigne": "Sort each sentence: does it open the functions step, or stay in position bargaining?",
+          "categories": [
+            "Opens the functions step",
+            "Stays in bargaining"
+          ],
+          "items": [
+            {
+              "texte": "\"What should this protect for you?\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"I'll give you the mountains this year if I get the sea next year.\"",
+              "categorie": 1
+            },
+            {
+              "texte": "\"If I understand correctly, you need complete quiet: is that it?\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"Let's split the difference: one week each.\"",
+              "categorie": 1
+            },
+            {
+              "texte": "\"What I'm looking for is the unexpected.\"",
+              "categorie": 0
+            },
+            {
+              "texte": "\"Your solution costs more than mine.\"",
+              "categorie": 1
+            }
+          ],
+          "feedback": "bargaining is not forbidden: it is sometimes useful at the end of the road, on the margins. Starting with it means negotiating surfaces before knowing what you were looking for."
+        },
+        {
+          "id": "PJC.5.S2.E4",
+          "type": "association",
+          "consigne": "Match each listening gesture to its effect on the decision.",
+          "gauche": [
+            "Restating the other person's function before giving yours.",
+            "Preparing your answer while the other person talks.",
+            "Asking \"what should this allow for you?\"",
+            "Going straight to your own option."
+          ],
+          "droite": [
+            "Opens the function without judging the option: the level 3 question, at work.",
+            "Checks understanding and proves listening: the other voice no longer has to repeat.",
+            "Turns the exchange into alternating pleas: 2 polite monologues.",
+            "Builds a listening facade: restating will be impossible."
+          ],
+          "paires": [[0, 1], [1, 3], [2, 0], [3, 2]],
+          "feedback": "preparing your answer is the most discreet gesture: you think you are listening, you are preparing. Restating makes it impossible to hide: that is its 2nd virtue."
+        },
+        {
+          "id": "PJC.5.S2.E5",
+          "type": "vrai_faux",
+          "affirmation": "Restating the other person's function means starting to agree with them.",
+          "bonneReponse": false,
+          "feedback": "false. Restating checks that you understood, nothing more: you can restate perfectly and want something completely different. Understanding is not giving in, just as listening is not promising."
+        }
+      ],
+      "memo": {
+        "id": "PJC.5.F2",
+        "texte": "functions first, options after. Restate the other person's function before giving yours: understanding is not giving in. Bargaining carves up positions, building makes room for functions."
+      },
+      "action": {
+        "declencheur": "the next ordinary conversation, even without a decision (the story of a day, a weekend plan).",
+        "action": "restate once before answering: \"if I understand correctly, ...\" and check. It is practice off the field for the central gesture.",
+        "variante": "if a small choice comes up with «p», dare to ask about functions before any option: \"what should this do for you?\"",
+        "varianteBis": "note in 1 sentence the function of your position on the decision from your starting snapshot, or on a choice under way. Your part is ready.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the most freeing step of the method: the core and the margin. You will see why saying what is not negotiable makes you more flexible, never more rigid."
+    },
+    {
+      "numero": 3,
+      "titre": "the core and the margin",
+      "rappels": [
+        {
+          "id": "PJC.5.S3.R1",
+          "type": "qcm",
+          "question": "The first move of the method?",
+          "options": [
+            "list all the options",
+            "functions first, options after: each voice says what the decision must protect or allow, and restates the other's",
+            "decide fast to get it over with"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the options wait their turn.",
+          "contexte": "Yesterday."
+        },
+        {
+          "id": "PJC.5.S3.R2",
+          "type": "qcm",
+          "question": "Why does restating cost nothing?",
+          "options": [
+            "because it saves time",
+            "because understanding is not giving in: it checks, it does not validate, and it frees the other voice from having to repeat",
+            "because it avoids taking a position"
+          ],
+          "bonneReponse": 1,
+          "feedback": "you can restate perfectly and want something completely different.",
+          "contexte": "Yesterday."
+        }
+      ],
+      "fiche": {
+        "titre": "your core, your margin",
+        "resume": "2nd step of the method: each voice separates its **core** from its **margin**. The core is what, if you let it go, makes you lose yourself, not what annoys you or what you prefer. The test: **\"if I let this go, do I lose myself, or does it just annoy me?\"** Saying your core makes you more flexible, not more rigid: it is the vagueness that tightens everything.",
+        "contenu": "Take a closer look at the 2 drifts, because they are 2 faces of the same vagueness. The all-core drift rarely comes from high standards: it comes from the fear of letting go without knowing what matters. The test deflates it: out of 6 items, often only 1 answers \"I lose myself\", and the other 5 can breathe. The all-margin drift rarely comes from generosity: it comes from the habit of not asking yourself. The test turns it around: \"what would make me lose myself?\" deserves a real answer, even when it is \"nothing, this time\": a true nothing is better than an erasure.\n\n3 clarifications. The core is said without fully justifying it: the function is enough (\"I need these 3 days with no schedule: it's my break\"). The other person's core is asked about, not guessed: \"is there a firm point for you in this?\" is a question from the method, not an intrusion. And 2 cores that stay mutually exclusive despite functions being said: you recognize the shape, a candidate for an irreducible difference, set aside in peace as in level 4, never forcing an option."
+      },
+      "exercices": [
+        {
+          "id": "PJC.5.S3.E1",
+          "type": "association",
+          "consigne": "Match each statement to its status.",
+          "gauche": [
+            "\"I need at least 3 days with no schedule at all: the rest doesn't matter to me.\"",
+            "\"Everything matters to me: the date, the place, the budget, the lodging.\"",
+            "\"Whatever you want, really, anything works, like always.\"",
+            "\"My one firm point: not missing my mother's birthday.\""
+          ],
+          "droite": [
+            "All-margin: a voice erases itself in advance, wear-down in the making.",
+            "A dated, precise core: everything else becomes buildable.",
+            "A clear core plus a wide margin: the statement that frees.",
+            "All-core: the fear of letting go disguised as total demands."
+          ],
+          "paires": [[0, 2], [1, 3], [2, 0], [3, 1]],
+          "feedback": "the shape of the 2 good ones: a short firm point, said without drama, with room around it."
+        },
+        {
+          "id": "PJC.5.S3.E2",
+          "type": "tri",
+          "consigne": "For a given person (a made-up example), on the decision of a weekend at friends' place, sort each item: plausible core, or plausible margin?",
+          "categories": [
+            "Plausible core",
+            "Plausible margin"
+          ],
+          "items": [
+            {
+              "texte": "\"Being home before Sunday night: my week gets prepared then.\"",
+              "categorie": 0
+            },
+            {
+              "texte": "The departure time on Saturday.",
+              "categorie": 1
+            },
+            {
+              "texte": "\"Really seeing these friends, not just passing through between 2 activities.\"",
+              "categorie": 0
+            },
+            {
+              "texte": "The choice of restaurant.",
+              "categorie": 1
+            },
+            {
+              "texte": "\"Not driving at night.\"",
+              "categorie": 0
+            },
+            {
+              "texte": "The route.",
+              "categorie": 1
+            }
+          ],
+          "feedback": "these are this made-up person's cores. A core is declared, it is not imported."
+        },
+        {
+          "id": "PJC.5.S3.E3",
+          "type": "qcm",
+          "question": "You are preparing your part of a decision and, as you look for your core, everything seems important: the place, the date, the pace, the budget. The best move:",
+          "options": [
+            "declare everything core: at least it is clear",
+            "run each item through the test: \"if I let this go, do I lose myself, or does it just annoy me?\" The core can be counted on the fingers of 1 hand: the rest is a margin that is allowed to have preferences",
+            "give up on telling them apart: it will show in the discussion",
+            "ask «p» to say what is vital for you"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the all-core drift suffocates the shared space, vagueness turns every detail into a possible front, and delegating reverses the roles: no one knows your core for you."
+        },
+        {
+          "id": "PJC.5.S3.E4",
+          "type": "qcm_multi",
+          "question": "What does the distinction between core and margin make possible? Several answers possible.",
+          "options": [
+            "Creating the space where the decision gets built: the margins on both sides.",
+            "Winning the negotiation by locking down your positions.",
+            "Protecting what truly matters without tightening everything else.",
+            "Proving that the other person's request is exaggerated.",
+            "Making flexibility possible without erasing yourself.",
+            "Giving a language to say a firm point without drama."
+          ],
+          "bonnesReponses": [0, 2, 4, 5],
+          "feedback": "the distinction is not a weapon: it is a mutual declaration that replaces vagueness with space."
+        },
+        {
+          "id": "PJC.5.S3.E5",
+          "type": "auto_positionnement",
+          "question": "Snapshot 2 of this level. On the decision you have in mind (your starting snapshot, or another one), your core is:",
+          "options": [
+            "Clear: I know what is not negotiable, and it is short.",
+            "In progress: I am looking for it with the test, item by item.",
+            "Everything seems core to me for now, and I know it.",
+            "Everything seems margin to me, and I wonder whether my voice is erasing itself."
+          ],
+          "feedbacksParOption": [
+            "the ideal statement is within reach: a short firm point, room around it. Your part is almost ready.",
+            "the test is working for you. Take the items 1 by 1, without rushing: the sorting is the gesture, not the result.",
+            "knowing it is already a head start. The all-core drift almost always deflates under the test: start with the least heated item.",
+            "your question is the right one, and it deserves gentleness: a true \"nothing, this time\" exists, and so does an erasure out of habit. The test tells them apart, and your voice counts in both cases."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "PJC.5.F3",
+        "texte": "the core: short, and if you let it go, you lose yourself. The margin: wide, it prefers but can move. The test: do I lose myself, or does it just annoy me? Saying your core makes you more flexible: the decision gets built in the margins."
+      },
+      "action": {
+        "declencheur": "tomorrow, at the first calm moment, with the decision from your starting snapshot or a choice under way.",
+        "action": "run its elements through the test and write your part in 2 lines: your core (or \"none, this time\") and your margin.",
+        "variante": "if the conversation opens up with «p», ask the question from the method: \"is there a firm point for you in this?\"",
+        "varianteBis": "your 2 lines complete yesterday's function. Your part of the decision is ready: it is half the work, and it already changes the conversation.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, the step that takes the drama out of everything: the dated trial. You will see why a revisable decision is sturdier than a final one."
+    },
+    {
+      "numero": 4,
+      "titre": "the dated trial",
+      "rappels": [
+        {
+          "id": "PJC.5.S4.R1",
+          "type": "qcm",
+          "question": "The core test?",
+          "options": [
+            "does it cost a lot?",
+            "\"if I let this go, do I lose myself, or does it just annoy me?\" The core can be counted on the fingers of 1 hand",
+            "does the other person agree?"
+          ],
+          "bonneReponse": 1,
+          "feedback": "the rest is a margin that is allowed to have preferences.",
+          "contexte": "Yesterday."
+        },
+        {
+          "id": "PJC.5.S4.R2",
+          "type": "qcm",
+          "question": "The 2 drifts of the core/margin sorting?",
+          "options": [
+            "too little and too late",
+            "all-core (the fear of letting go disguised as demands) and all-margin (erasing yourself in advance)",
+            "yes and no"
+          ],
+          "bonneReponse": 1,
+          "feedback": "both are faces of the same vagueness, and the test deflates them.",
+          "contexte": "Yesterday."
+        }
+      ],
+      "fiche": {
+        "titre": "the dated trial: option + duration + review",
+        "resume": "3rd step of the method: choosing an option as a **dated trial**, a formula in 3 pieces: **an option + a duration + a review date**. The stakes drop, so voices dare to say yes to a trial they would never have granted a final verdict. 4 traps to know: no date, skipped review, rigged trial, endless trial.",
+        "contenu": "The review appointment deserves some precision, because it is what holds everything together: it is neither a trial of the option nor of the person who suggested it. You reread the experience with the only question that matters: what did this do for the 2 functions? Both fed: you renew, and you say so. One is hungry: you adjust the option, not the person. 10 minutes are enough, especially when everything is going well: a review held in fair weather guarantees it will happen in rough weather.\n\nAnd the case you may be expecting: everything was done in order, functions said, cores set, and no option houses both cores. First check, always: is this an open decision, or an irreducible difference disguised as a decision? If the 2 functions are worthy and the gap holds, what applies is the setting aside in peace from level 4, not forcing an option. But if you truly have to decide by a real date (the lease ends, registration closes), 3 forms serve couples: the acknowledged alternation (each in turn, said and dated), the shared territory (each has their own zone of the choice), or the third option that the functions sometimes draw. None is magic: all are worth more than a silenced voice."
+      },
+      "exercices": [
+        {
+          "id": "PJC.5.S4.E1",
+          "type": "qcm",
+          "question": "Last year: \"let's try spending the holidays at my family's, we'll see.\" Since then, it has become the rule, without a single conversation. The most accurate reading:",
+          "options": [
+            "the trial succeeded, since no one complained",
+            "a trial with no review date has turned into a disguised done deal: the problem is not the option, it is the missing appointment. The dated trial repairs exactly that",
+            "you should have refused the trial from the start",
+            "it is too late to talk about it"
+          ],
+          "bonneReponse": 1,
+          "feedback": "silence is not agreement: often a voice is waiting for the appointment that never comes. And it is never too late to set a date."
+        },
+        {
+          "id": "PJC.5.S4.E2",
+          "type": "vrai_faux",
+          "affirmation": "A final decision is sturdier than a revisable one.",
+          "bonneReponse": false,
+          "feedback": "false. The dated trial gets voices talking that a verdict silences: you commit more fully to what you can review, and experience replaces speculation at the appointment."
+        },
+        {
+          "id": "PJC.5.S4.E3",
+          "type": "remise_en_ordre",
+          "consigne": "Put the 5 steps of the complete decision in order.",
+          "items": [
+            "Say the 2 functions, restating the other person's before giving yours.",
+            "Choose a trial option that houses both cores.",
+            "State the choice in 1 neutral sentence, and check that it is open.",
+            "Date the review, and hold it, even in fair weather.",
+            "Set the cores (short) and let the margins live (wide)."
+          ],
+          "ordreCorrect": [2, 0, 4, 1, 3],
+          "feedback": "the frame, the listening, the sorting, the option, the date: each step prepares the next, and skipping one is paid for at the next."
+        },
+        {
+          "id": "PJC.5.S4.E4",
+          "type": "qcm",
+          "question": "Functions said, cores set: no option seems to house both cores. The first check:",
+          "options": [
+            "look for which of you is exaggerating their core",
+            "ask whether this is an open decision, or an irreducible difference disguised as a decision. If the 2 functions are worthy and the gap holds, what applies is setting it aside in peace, not forcing an option",
+            "decide as fast as possible to get it over with",
+            "give up on the method: it does not work here"
+          ],
+          "bonneReponse": 1,
+          "feedback": "a method that meets an irreducible difference has not failed: it reveals it, and level 4 prepared the handoff."
+        },
+        {
+          "id": "PJC.5.S4.E5",
+          "type": "association",
+          "consigne": "Match each trial trap to its antidote.",
+          "gauche": [
+            "The trial with no date.",
+            "The skipped review: \"it's fine, right?\"",
+            "The rigged trial, sabotaged to prove you were right.",
+            "The endless trial, renewed without a word."
+          ],
+          "droite": [
+            "Playing the option honestly: a trial only teaches if you really live it.",
+            "The review put on the calendar the very day of the choice.",
+            "Every renewal is said out loud: \"shall we pick it back up for 3 months?\" is a whole sentence.",
+            "The appointment kept even when everything is fine: 10 minutes are enough."
+          ],
+          "paires": [[0, 1], [1, 3], [2, 0], [3, 2]],
+          "feedback": "1 shared principle: the trial is a contract of words, and words have appointments."
+        }
+      ],
+      "memo": {
+        "id": "PJC.5.F4",
+        "texte": "the dated trial: option + duration + review held. The stakes drop, voices speak, experience replaces speculation. 4 traps: no date, skipped review, rigged, endless. Complete deadlock: check whether an irreducible difference is disguised."
+      },
+      "action": {
+        "declencheur": "the next small decision that keeps coming back (organizing an evening, a split of tasks, a time slot).",
+        "action": "propose it as a dated trial, with the 3 pieces said out loud: the option, the duration, the review date.",
+        "variante": "the sentence can be very simple: \"let's try it this way for 2 weeks, and talk about it again a week from Sunday?\"",
+        "varianteBis": "choose a dated trial for yourself (a time slot, a habit) and put its review on the calendar. The gesture builds up in solo too.",
+        "varianteBisLabel": "Solo variation"
+      },
+      "aDemain": "tomorrow, everything comes together: the complete method, the week's bet, and the rule that protects your learning: start small. What comes next in the dimension is announced too."
+    },
+    {
+      "numero": 5,
+      "titre": "the complete decision",
+      "rappels": [
+        {
+          "id": "PJC.5.S5.R1",
+          "type": "qcm",
+          "question": "The formula for the dated trial?",
+          "options": [
+            "an option, and we'll see",
+            "an option + a duration + a review appointment, held even in fair weather",
+            "an option imposed, no turning back"
+          ],
+          "bonneReponse": 1,
+          "feedback": "silence is not agreement: it is often a voice waiting for the appointment.",
+          "contexte": "Yesterday."
+        },
+        {
+          "id": "PJC.5.S5.R2",
+          "type": "qcm",
+          "question": "Why functions before options?",
+          "options": [
+            "to save time",
+            "because bargaining carves up surfaces, and 2 functions said out loud open options that no position contained",
+            "to avoid choosing"
+          ],
+          "bonneReponse": 1,
+          "feedback": "decisions get unstuck beneath the options.",
+          "contexte": "Back to session 2."
+        }
+      ],
+      "fiche": {
+        "titre": "the method in 5 steps",
+        "resume": "The method comes down to 5 steps: **state the open choice**, say the functions, sort **core** and margin, choose a **trial option**, date the review. A rule for learning well: **start small**, on real small decisions, never on the big subject that keeps dragging. Level 6 awaits you for money as a couple: the most charged ground, where the method reveals functions beneath the numbers.",
+        "contenu": "What the well-worn method does to big decisions, so you know where all this leads: it does not make them easy, it makes them passable. On the day of the big subject, the 5 steps are reflexes: the frame sets itself, the functions come, the core is found without drama, and the dated trial exists in a big version (reversible stages within a choice that is not entirely reversible). The couples who get through big turning points well are not the ones with fewer disagreements: they are the ones whose method is already warm.\n\nWhy start with small decisions? Because they are the real training ground: they come back often (practice never runs out), their stakes are low (you dare the 5 steps without watching yourselves too much) and their feedback comes quickly (the review happens almost right away, and it teaches). 3 small decisions run through the method are worth more than 1 big theory never tried.\n\nThe solo version, one last time: preparing your part (function in 1 sentence, core in 1 line, margin in 1 line) is half the work. A half done well changes the conversation before it begins: you arrive with a clear request instead of a position to defend, and clarity is contagious. And if the conversation for two does not happen this week, your part does not expire: it waits.\n\nOne last word on law 2: you now know how to practice it. A voice that says its function, sets its short core and accepts the dated trial will not go quiet, and did not need to shout to get there. That is exactly what deciding together means."
+      },
+      "exercices": [
+        {
+          "id": "PJC.5.S5.E1",
+          "type": "tri",
+          "consigne": "Sort each decision: a good training ground this week, or one to save for later, once you are equipped?",
+          "categories": [
+            "Good training ground",
+            "Save for later"
+          ],
+          "items": [
+            {
+              "texte": "The movie or the weekend outing.",
+              "categorie": 0
+            },
+            {
+              "texte": "The full split of household expenses.",
+              "categorie": 1
+            },
+            {
+              "texte": "The menu for the dinner with friends.",
+              "categorie": 0
+            },
+            {
+              "texte": "A move to another region.",
+              "categorie": 1
+            },
+            {
+              "texte": "The gift for the in-laws.",
+              "categorie": 0
+            },
+            {
+              "texte": "Redoing every time slot of the week.",
+              "categorie": 1
+            }
+          ],
+          "feedback": "money has its own level (the next one), big turning points and workload have theirs. The dimension has set aside an hour for each weight."
+        },
+        {
+          "id": "PJC.5.S5.E2",
+          "type": "qcm",
+          "question": "The method excites you, and the urge grows to apply it tonight to the big subject that has been dragging for 1 year. The best move:",
+          "options": [
+            "go for it: the enthusiasm is there, take advantage of it",
+            "start with 3 small decisions this week: the method is learned light, and the big subject deserves a method that is already worn in. The weight of the subject teaches nothing: it tests",
+            "wait until you have mastered the theory perfectly before any attempt",
+            "apply the method in secret, without saying so"
+          ],
+          "bonneReponse": 1,
+          "feedback": "enthusiasm is an excellent fuel for 3 small trials, not for burning through the hardest ground in 1 evening. Theoretical perfection does not exist, and a method of conversation is not practiced in secret."
+        },
+        {
+          "id": "PJC.5.S5.E3",
+          "type": "remise_en_ordre",
+          "consigne": "Put the 5 gestures of the week's bet in order.",
+          "items": [
+            "Say the cores, and let the margins live.",
+            "Choose 1 real small decision: outing, menu, organization.",
+            "Choose the trial option, with its date if the choice repeats.",
+            "Lay out the functions: yours, and the other person's if the exchange allows.",
+            "Note 1 sentence: what the method changed, or did not."
+          ],
+          "ordreCorrect": [1, 3, 0, 2, 4],
+          "feedback": "the ground first (small on purpose), the 5 steps in reduced form, the sentence to learn. The solo version stops after your prepared part, and counts in full."
+        },
+        {
+          "id": "PJC.5.S5.E4",
+          "type": "qcm_multi",
+          "question": "At the end of this level, what makes a choice a decision for two? Several answers possible.",
+          "options": [
+            "The 2 functions said before the options.",
+            "A result that proves one of the 2 voices right.",
+            "The cores respected, the margins at work.",
+            "How fast the choice is made.",
+            "The dated review, when the stakes call for it.",
+            "No voice silenced, neither during nor after."
+          ],
+          "bonnesReponses": [0, 2, 4, 5],
+          "feedback": "the result and the speed are bonuses, never criteria: the how makes the decision."
+        },
+        {
+          "id": "PJC.5.S5.E5",
+          "type": "auto_positionnement",
+          "question": "Snapshot 3 of this level, the last one. After this week, facing decisions, you feel:",
+          "options": [
+            "Supported: the method is there, and I use it.",
+            "Running in: I apply it to small choices, and it is coming.",
+            "Clear-eyed: I see our fake decisions, and that is already a change.",
+            "Careful: I move at my own pace, and that pace is allowed."
+          ],
+          "feedbacksParOption": [
+            "a warm method is an asset: level 6 puts it to work on the most charged ground.",
+            "running in is the program: 3 small decisions are worth 1 big theory, and you are doing them.",
+            "seeing the fake decisions is already a way out of them: you no longer give in the same way when you know you are giving in.",
+            "caution is a pace the method allows: the dated trial is made for careful voices, and moving small is the rule anyway."
+          ],
+          "stocke": true
+        }
+      ],
+      "memo": {
+        "id": "PJC.5.F5",
+        "texte": "the 5 steps: open choice, restated functions, cores and margins, trial option, dated review. The method is learned on small decisions: frequent, light, quick feedback. A voice that says its function and its core will not go quiet."
+      },
+      "action": {
+        "declencheur": "within the next 7 days, at the first real small decision that comes up (outing, menu, organization).",
+        "action": "apply the method in reduced form: the function, the core if you have one, the trial option, the date if the choice repeats. Then note 1 sentence: what it changed, or did not.",
+        "variante": "the opening question may be enough to get the rest going: \"what should this do for you?\"",
+        "varianteBis": "prepare your complete part (function, core, margin, in 3 lines) on a decision under way. Half the work counts in full, and the next level will come to check this bet.",
+        "varianteBisLabel": "Solo variation",
+        "saisie": {
+          "id": "PJC.5.S5.PRED",
+          "etiquette": "Your small decision run through the method (what it changed)",
+          "placeholder": "1 real small decision run through the method this week (function, core, trial option, date), and in 1 sentence what it changed, or did not."
+        }
+      }
+    }
+  ],
+  "quiz": {
+    "seuil": 7,
+    "questions": [
+      {
+        "id": "PJC.5.Q1",
+        "type": "qcm",
+        "question": "A decision for two is:",
+        "options": [
+          "a choice that excites both of you equally",
+          "2 voices heard, 1 choice carried by both, even if the option comes from only one",
+          "a compromise where each of you loses a little",
+          "the choice of the person most concerned"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "PJC.5.Q2",
+        "type": "qcm",
+        "question": "The most discreet of the 4 fake decisions:",
+        "options": [
+          "the done deal",
+          "the wear-down: the same voice gives in, and it looks like flexibility. The test: flexibility takes turns, a groove does not rotate",
+          "the mushy consensus",
+          "delegating out of fatigue"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "PJC.5.Q3",
+        "type": "vrai_faux",
+        "affirmation": "Restating the other person's function before answering means starting to give in.",
+        "bonneReponse": false
+      },
+      {
+        "id": "PJC.5.Q4",
+        "type": "qcm",
+        "question": "The first of the 5 steps of the method:",
+        "options": [
+          "list all the options",
+          "state the choice in 1 neutral sentence and check that it is open: neither already settled, nor an irreducible difference set aside",
+          "set the review date",
+          "ask who decides"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "PJC.5.Q5",
+        "type": "qcm",
+        "question": "The core, in a decision:",
+        "options": [
+          "everything that matters a little to you",
+          "what, if you let it go, makes you lose yourself: short, said without drama, distinct from the margin that prefers but can move",
+          "the position you will defend to the end",
+          "what the other person should guess"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "PJC.5.Q6",
+        "type": "vrai_faux",
+        "affirmation": "A trial with no review date is still a trial.",
+        "bonneReponse": false
+      },
+      {
+        "id": "PJC.5.Q7",
+        "type": "qcm",
+        "question": "Functions said, cores set, and no option houses both cores. The first check:",
+        "options": [
+          "which of you has to give in",
+          "open decision, or disguised irreducible difference? If the gap holds after the functions, what applies is the setting aside in peace from level 4",
+          "which option costs the least",
+          "how to settle it before tonight"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "PJC.5.Q8",
+        "type": "qcm",
+        "question": "Why learn the method on small decisions?",
+        "options": [
+          "because the big ones are impossible",
+          "because it is learned light: small ones are frequent, low-stakes and quick to give feedback. The weight of the subject teaches nothing: it tests",
+          "because small decisions are the only ones that matter",
+          "to avoid real conversations"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "PJC.5.Q9",
+        "type": "qcm",
+        "question": "Before declaring a gap irreducible, the functions test asks you to:",
+        "options": [
+          "count the months since the first disagreement",
+          "check that both functions have really been said: many irreconcilable differences are unfinished misunderstandings, and they die with their misunderstanding",
+          "ask a third party's opinion",
+          "compare the importance of the 2 functions"
+        ],
+        "bonneReponse": 1
+      },
+      {
+        "id": "PJC.5.Q10",
+        "type": "qcm",
+        "question": "The missing-it test, introduced in level 2, tells apart:",
+        "options": [
+          "good rituals from bad ones",
+          "a ritual from a habit: if this repetition stopped for 3 weeks, the loss would hit the us (ritual) or only the organization (habit)",
+          "organized couples from the others",
+          "old rituals from recent ones"
+        ],
+        "bonneReponse": 1
+      }
+    ],
+    "messageValidation": "7 out of 10 or better: you now know how to decide together, and above all how it is learned: small, dated, with no voice silenced. The 4 fake decisions have no more camouflage, functions come before options, your core is said short, and the dated trial has replaced verdicts. Law 2 has gone from principle to practice. Level 6 awaits you for money as a couple: the most charged ground, where the method reveals functions beneath the numbers. See you very soon.",
+    "messageEchec": "6 out of 10 or less: no worries. This level puts together a whole method, and methods settle in through practice more than through recitation. Reread 2 lesson cards: session 2 (functions first, restating) and session 4 (the dated trial and its traps), which together carry most of the quiz. And if you can, live 1 small decision through the method before trying again. When you feel ready, the quiz is waiting for you."
+  },
+  "sources": [
+    "John Gottman : la recherche sur l'art du compromis dans le couple, dont ce niveau adapte le coeur : distinguer, pour chaque desaccord, la zone qui ne peut pas bouger sans se perdre de la zone de flexibilite, et construire les accords dans la seconde.",
+    "Caryl Rusbult : les travaux sur l'accommodation, qui eclairent les sessions 1 et 2 : la maniere dont chaque voix repond au desaccord pese durablement sur le lien, et l'usure silencieuse est une reponse passive qui se paie.",
+    "Daniel Kahneman : la recherche sur la decision, qui fonde la session 4 : les choix percus comme reversibles reduisent le poids de l'enjeu et l'aversion a la perte, ce qui libere la parole et l'engagement : l'essai date en est l'application directe."
+  ],
+  "special": null
+}
