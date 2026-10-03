@@ -302,7 +302,25 @@ export function TestSeoContent({ locale = 'fr' }: { locale?: Locale }) {
         <SeoP>
           <SeoRich text={s.compareIntro} />
         </SeoP>
-        <div className="overflow-x-auto rounded-2xl border border-black/5 bg-white">
+        {/* Petit écran : une carte par ligne, la colonne MyLoveLab en dernier et en évidence. */}
+        <ul className="sm:hidden space-y-3">
+          {s.compareRows.map((row) => (
+            <li key={row.label} className="rounded-2xl border border-black/5 bg-white p-4">
+              <p className="font-semibold text-[15px] text-[#2A2A2A]">{row.label}</p>
+              <dl className="mt-2 space-y-1.5 text-[14px] leading-snug">
+                {row.cells.map((c, i) => (
+                  <div key={i} className="flex gap-2">
+                    <dt className={`shrink-0 w-[9.5rem] ${i === 2 ? 'text-[#E63E5C] font-semibold' : 'text-[#9A9088]'}`}>
+                      {s.compareHead[i + 1]}
+                    </dt>
+                    <dd className={i === 2 ? 'text-[#2A2A2A] font-medium' : 'text-[#5A5A5A]'}>{c}</dd>
+                  </div>
+                ))}
+              </dl>
+            </li>
+          ))}
+        </ul>
+        <div className="hidden sm:block overflow-x-auto rounded-2xl border border-black/5 bg-white">
           <table className="w-full text-[14px] leading-snug">
             <thead>
               <tr className="bg-[#FFEEF1] text-left">
