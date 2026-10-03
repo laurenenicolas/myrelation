@@ -35,7 +35,13 @@ type TestStr = {
   faq: FaqItem[];
   kicker: string;
   h1: string;
+  answer: string;
   intro1: string;
+  h2Compare: string;
+  compareIntro: string;
+  compareHead: string[];
+  compareRows: { label: string; cells: string[] }[];
+  compareNote: string;
   intro2: string;
   ctaStart: string;
   ctaProgramme: string;
@@ -107,6 +113,21 @@ const STR: Record<Locale, TestStr> = {
     ],
     kicker: 'À propos du test',
     h1: 'Le test de couple en ligne, à faire à deux, qui mesure vraiment votre relation',
+    answer:
+      "Un test de couple en ligne sérieux mesure l'état d'une relation sur plusieurs dimensions, à partir de ce que vous vivez vraiment, pas de vos prénoms ni de vos signes. Le test MyLoveLab : une cinquantaine de questions adaptatives, 15 minutes, 7 dimensions notées sur 100, ton style d'attachement et ton portrait relationnel, à deux ou seul·e, résultat immédiat.",
+    h2Compare: 'Test de couple en ligne : quiz, calculateur ou test fondé sur la recherche ?',
+    compareIntro:
+      "Sous le même nom, « test de couple en ligne », on trouve trois choses très différentes. Voici comment les reconnaître, pour savoir **à quoi tu réponds vraiment**.",
+    compareHead: ['', 'Quiz de magazine', 'Calculateur de compatibilité', 'Test MyLoveLab'],
+    compareRows: [
+      { label: 'Ce qu’il mesure', cells: ['Un « type de couple » amusant', 'Rien : prénoms, dates, signes', 'Ton regard sur la relation, sur 7 dimensions'] },
+      { label: 'Questions', cells: ['5 à 10, identiques pour tous', '2 champs à remplir', 'Une cinquantaine, adaptatives'] },
+      { label: 'Base', cells: ['Aucune', 'Aucune', 'Gottman, attachement (ECR-R), Johnson, Bodenmann'] },
+      { label: 'Résultat', cells: ['Une étiquette', 'Un pourcentage', 'Scores, niveaux, style d’attachement, portrait, programme'] },
+      { label: 'À deux', cells: ['Rarement', 'Non', 'Oui, chacun de son côté, puis comparaison'] },
+      { label: 'Durée', cells: ['2 minutes', '10 secondes', '15 minutes'] },
+    ],
+    compareNote: 'Un quiz de magazine n’est pas un mensonge, c’est un jeu. Le problème commence quand on prend son résultat pour une mesure.',
     intro1:
       "Le test MyLoveLab est un test de compatibilité couple **construit à partir de la recherche** en psychologie de la relation, **pas un calcul de pourcentage** à partir de vos prénoms ou de vos signes astrologiques. En une cinquantaine de questions adaptatives, 15 minutes environ, il mesure votre relation sur **7 dimensions**, identifie **ton style d'attachement** et te donne ton portrait relationnel parmi 24. Il se passe en ligne, **à deux ou seul·e**, à distance si vous ne vivez pas au même endroit, **sans inscription** et de façon anonyme.",
     intro2:
@@ -190,6 +211,21 @@ const STR: Record<Locale, TestStr> = {
     ],
     kicker: 'About the test',
     h1: 'The online couple test, to take together, that really measures your relationship',
+    answer:
+      'A serious online couple test measures the state of a relationship across several dimensions, based on what you actually live, not your first names or zodiac signs. The MyLoveLab test: about fifty adaptive questions, 15 minutes, 7 dimensions scored out of 100, your attachment style and your relationship profile, together or solo, with an immediate result.',
+    h2Compare: 'Online couple test: magazine quiz, compatibility calculator, or research-based test?',
+    compareIntro:
+      'Under the same name, “online couple test,” you find three very different things. Here is how to tell them apart, so you know **what you are really answering**.',
+    compareHead: ['', 'Magazine quiz', 'Compatibility calculator', 'MyLoveLab test'],
+    compareRows: [
+      { label: 'What it measures', cells: ['A fun “couple type”', 'Nothing: names, dates, signs', 'Your view of the relationship, across 7 dimensions'] },
+      { label: 'Questions', cells: ['5 to 10, the same for everyone', '2 fields to fill in', 'About fifty, adaptive'] },
+      { label: 'Basis', cells: ['None', 'None', 'Gottman, attachment (ECR-R), Johnson, Bodenmann'] },
+      { label: 'Result', cells: ['A label', 'A percentage', 'Scores, levels, attachment style, profile, program'] },
+      { label: 'As a couple', cells: ['Rarely', 'No', 'Yes, each on your own, then compare'] },
+      { label: 'Time', cells: ['2 minutes', '10 seconds', '15 minutes'] },
+    ],
+    compareNote: 'A magazine quiz is not a lie, it is a game. The problem starts when you take its result for a measurement.',
     intro1:
       'The MyLoveLab test is a couple compatibility test **built on research** in relationship psychology, **not a percentage calculated** from your first names or zodiac signs. In about fifty adaptive questions, roughly 15 minutes, it measures your relationship across **7 dimensions**, identifies **your attachment style** and gives you your relationship profile out of 24. You take it online, **together or solo**, long distance if you don’t live in the same place, **with no sign-up** and anonymously.',
     intro2:
@@ -242,6 +278,9 @@ export function TestSeoContent({ locale = 'fr' }: { locale?: Locale }) {
           {s.kicker}
         </span>
         <SeoH1>{s.h1}</SeoH1>
+        <p className="text-[17px] leading-relaxed text-[#2A2A2A] bg-white rounded-2xl p-5 border border-black/5">
+          {s.answer}
+        </p>
         <SeoP>
           <SeoRich text={s.intro1} />
         </SeoP>
@@ -256,6 +295,41 @@ export function TestSeoContent({ locale = 'fr' }: { locale?: Locale }) {
         <SeoP>
           <SeoRich text={s.how} />
         </SeoP>
+      </div>
+
+      <div className="space-y-5">
+        <SeoH2>{s.h2Compare}</SeoH2>
+        <SeoP>
+          <SeoRich text={s.compareIntro} />
+        </SeoP>
+        <div className="overflow-x-auto rounded-2xl border border-black/5 bg-white">
+          <table className="w-full text-[14px] leading-snug">
+            <thead>
+              <tr className="bg-[#FFEEF1] text-left">
+                {s.compareHead.map((h, i) => (
+                  <th key={i} scope="col" className={`px-4 py-3 font-semibold ${i === 3 ? 'text-[#E63E5C]' : 'text-[#2A2A2A]'}`}>
+                    {h}
+                  </th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {s.compareRows.map((row) => (
+                <tr key={row.label} className="border-t border-black/5 align-top">
+                  <th scope="row" className="px-4 py-3 font-semibold text-[#2A2A2A] whitespace-nowrap">
+                    {row.label}
+                  </th>
+                  {row.cells.map((c, i) => (
+                    <td key={i} className={`px-4 py-3 ${i === 2 ? 'text-[#2A2A2A] font-medium' : 'text-[#5A5A5A]'}`}>
+                      {c}
+                    </td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="text-[14px] text-[#9A9088]">{s.compareNote}</p>
       </div>
 
       <div className="space-y-5">

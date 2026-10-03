@@ -16,6 +16,7 @@ import { applicationCoupleComparatif } from './application-couple-comparatif';
 import { monCoupleVaMal } from './mon-couple-va-mal-que-faire';
 import { monCoupleVaDurer } from './est-ce-que-mon-couple-va-durer';
 import { sauverOuPartir } from './sauver-son-couple-ou-partir';
+import { testDeCoupleADeux } from './test-de-couple-a-faire-a-deux';
 
 export type { BlogPost, Block } from './types';
 
@@ -36,6 +37,7 @@ export const blogPosts: BlogPost[] = [
   monCoupleVaMal,
   monCoupleVaDurer,
   sauverOuPartir,
+  testDeCoupleADeux,
 ];
 
 /**

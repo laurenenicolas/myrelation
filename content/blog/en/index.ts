@@ -14,6 +14,7 @@ import { applicationCoupleComparatif } from './application-couple-comparatif';
 import { monCoupleVaMal } from './mon-couple-va-mal-que-faire';
 import { monCoupleVaDurer } from './est-ce-que-mon-couple-va-durer';
 import { sauverOuPartir } from './sauver-son-couple-ou-partir';
+import { testDeCoupleADeux } from './test-de-couple-a-faire-a-deux';
 
 /**
  * Articles de blog en anglais. Même `slug` que l'article français.
@@ -35,4 +36,5 @@ export const blogPostsEn: BlogPost[] = [
   monCoupleVaMal,
   monCoupleVaDurer,
   sauverOuPartir,
+  testDeCoupleADeux,
 ];

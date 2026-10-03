@@ -38,6 +38,11 @@ const nextConfig = {
   images: {
     formats: ['image/avif', 'image/webp'],
   },
+  experimental: {
+    // CSS critique injecté dans le HTML : supprime la requête CSS bloquante
+    // (LCP mobile mesuré à 2,9 s le 25 sept. 2026, dont 380 ms de CSS).
+    inlineCss: true,
+  },
 };
 
 module.exports = nextConfig;

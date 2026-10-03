@@ -8,11 +8,11 @@ export { Inline };
 const STR = {
   fr: {
     exercise: 'Exercice à faire ce soir',
-    cta: 'Passer le test',
+    cta: 'Passer le test de couple en ligne',
   },
   en: {
     exercise: 'Exercise to try tonight',
-    cta: 'Take the test',
+    cta: 'Take the online couple test',
   },
 };
 

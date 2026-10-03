@@ -147,7 +147,7 @@ const STR = {
       ' pour comprendre ta relation et agir, pas un verdict.',
     ],
     h2refs: 'Références',
-    ctaTest: 'Passer le test',
+    ctaTest: 'Passer le test de couple en ligne',
     ctaProg: 'Découvrir le programme',
   },
   en: {
@@ -269,7 +269,7 @@ const STR = {
       ' for understanding your relationship and acting on it, not a verdict.',
     ],
     h2refs: 'References',
-    ctaTest: 'Take the test',
+    ctaTest: 'Take the online couple test',
     ctaProg: 'Discover the program',
   },
 };

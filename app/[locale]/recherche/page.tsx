@@ -49,7 +49,7 @@ const STR = {
     minutes: ' min de lecture',
     hBiblio: 'Bibliographie complète',
     biblioText: 'Toutes les références citées sur les pages auteur, classées par ordre alphabétique. Les traductions françaises sont indiquées quand elles existent.',
-    ctaTest: 'Tester mon couple',
+    ctaTest: 'Tester mon couple en ligne',
     ctaMethod: 'Lire la méthode',
   },
   en: {
@@ -67,7 +67,7 @@ const STR = {
     minutes: ' min read',
     hBiblio: 'Full bibliography',
     biblioText: 'Every reference cited on the author pages, in alphabetical order. French translations are noted where they exist.',
-    ctaTest: 'Test my relationship',
+    ctaTest: 'Test my relationship online',
     ctaMethod: 'Read the method',
   },
 };
