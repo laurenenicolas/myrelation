@@ -1,5 +1,6 @@
 'use client';
 import { useEffect, useRef, useState } from 'react';
+import Link from 'next/link';
 import { WindowChrome } from '../components/WindowChrome';
 import { QuizGateScreen } from '../components/QuizGateScreen';
 import { useProgrammeStore } from '../lib/store';
@@ -57,6 +58,9 @@ const STR = {
     rowPartner: 'Prénom de ton ou ta partenaire',
     partnerPlaceholder: 'son prénom',
     editNote: "Le contenu se réaccorde immédiatement, même pendant une session en cours. Ta photo est réduite et enregistrée dans ce navigateur, elle n'est envoyée nulle part.",
+    datesTitle: 'Nos dates importantes',
+    datesSub: 'Anniversaire du couple, anniversaires, fêtes et dates perso, avec des rappels. Tout peut être envoyé dans ton agenda (iPhone, Google Agenda).',
+    datesBtn: 'Ouvrir le calendrier',
     dataTitle: 'Tes données',
     dataSub: "Tes réponses, tes résultats et ta progression sont enregistrés uniquement dans ce navigateur. Rien n'est envoyé à MyLoveLab. Sur un appareil partagé, pense à les effacer.",
     deleteBtn: 'Supprimer toutes mes données de cet appareil',
@@ -108,6 +112,9 @@ const STR = {
     rowPartner: 'Your partner’s first name',
     partnerPlaceholder: 'their first name',
     editNote: 'The content adjusts right away, even in the middle of a session. Your photo is resized and saved in this browser. It isn’t sent anywhere.',
+    datesTitle: 'Our important dates',
+    datesSub: 'Your anniversary, birthdays, holidays and personal dates, with reminders. Everything can be sent to your calendar app (iPhone, Google Calendar).',
+    datesBtn: 'Open the calendar',
     dataTitle: 'Your data',
     dataSub: 'Your answers, your results and your progress are saved only in this browser. Nothing is sent to MyLoveLab. On a shared device, remember to delete them.',
     deleteBtn: 'Delete all my data from this device',
@@ -507,6 +514,33 @@ export default function ProfilPage() {
             <p style={{ marginTop: 10, fontSize: 12, color: 'var(--ink-soft)', lineHeight: 1.5 }}>
               {s.editNote}
             </p>
+          </div>
+
+          {/* Calendrier du couple */}
+          <div className={styles.card}>
+            <h3>{s.datesTitle}</h3>
+            <div className={styles.hSub} style={{ marginBottom: 14 }}>{s.datesSub}</div>
+            <Link
+              href={localePath(locale, '/programme/calendrier')}
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: 8,
+                fontSize: 13.5,
+                fontWeight: 600,
+                padding: '10px 16px',
+                borderRadius: 999,
+                background: 'var(--rose)',
+                color: '#fff',
+                textDecoration: 'none',
+                boxShadow: '0 10px 22px -12px rgba(230,62,92,0.6)',
+              }}
+            >
+              {s.datesBtn}
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path d="M5 12h14m0 0-5-5m5 5-5 5" />
+              </svg>
+            </Link>
           </div>
 
           {/* Tes données : tout est sur cet appareil, et tu peux tout effacer */}

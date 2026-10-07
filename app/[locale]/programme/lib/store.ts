@@ -2,6 +2,7 @@
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
 import type { UserProfile, DimensionKey } from './types';
+import { DEFAULT_HOLIDAYS_ON, newDateId, type ImportantDate } from './dates';
 
 type SessionProgress = {
   sessionId: string;
@@ -148,6 +149,20 @@ interface ProgrammeState {
   /** Actions du jour cochées "faite" (clé = id session, ex COM.1.S3) */
   actionsDone: string[];
   toggleActionDone: (id: string) => void;
+
+  /* ----- Calendrier du couple ----- */
+
+  /** Dates importantes saisies ou pré-remplies depuis le test */
+  dates: ImportantDate[];
+  addDate: (d: Omit<ImportantDate, 'id'>) => string;
+  updateDate: (id: string, patch: Partial<Omit<ImportantDate, 'id'>>) => void;
+  removeDate: (id: string) => void;
+  /** Clés des fêtes affichées (voir lib/dates.ts HOLIDAYS) */
+  holidaysOn: string[];
+  toggleHoliday: (key: string) => void;
+  /** Pré-remplissage depuis le test déjà fait (une seule fois) */
+  datesSeeded: boolean;
+  seedDates: (items: Omit<ImportantDate, 'id'>[]) => void;
 
   reset: () => void;
 }
@@ -301,6 +316,30 @@ export const useProgrammeStore = create<ProgrammeState>()(
             : [...s.actionsDone, id],
         })),
 
+      /* ----- Calendrier du couple ----- */
+
+      dates: [],
+      addDate: (d) => {
+        const id = newDateId();
+        set((s) => ({ dates: [...s.dates, { ...d, id }] }));
+        return id;
+      },
+      updateDate: (id, patch) =>
+        set((s) => ({ dates: s.dates.map((d) => (d.id === id ? { ...d, ...patch, id } : d)) })),
+      removeDate: (id) => set((s) => ({ dates: s.dates.filter((d) => d.id !== id) })),
+      holidaysOn: DEFAULT_HOLIDAYS_ON,
+      toggleHoliday: (key) =>
+        set((s) => ({
+          holidaysOn: s.holidaysOn.includes(key) ? s.holidaysOn.filter((k) => k !== key) : [...s.holidaysOn, key],
+        })),
+      datesSeeded: false,
+      seedDates: (items) =>
+        set((s) => {
+          const existing = new Set(s.dates.map((d) => d.source).filter(Boolean));
+          const fresh = items.filter((it) => !it.source || !existing.has(it.source)).map((it) => ({ ...it, id: newDateId() }));
+          return { dates: [...s.dates, ...fresh], datesSeeded: true };
+        }),
+
       reset: () =>
         set({
           profile: initialProfile,
@@ -315,6 +354,9 @@ export const useProgrammeStore = create<ProgrammeState>()(
           meteoHistory: [],
           quizAttempts: {},
           actionsDone: [],
+          dates: [],
+          holidaysOn: DEFAULT_HOLIDAYS_ON,
+          datesSeeded: false,
         }),
     }),
     { name: 'myrelation_programme_state_v1' },

@@ -1,0 +1,629 @@
+'use client';
+import { useEffect, useMemo, useState } from 'react';
+import { WindowChrome } from '../components/WindowChrome';
+import { QuizGateScreen } from '../components/QuizGateScreen';
+import { useProgrammeStore } from '../lib/store';
+import { useQuizStore } from '../../test/lib/store';
+import { pick } from '../../../../lib/i18n';
+import { useLocale } from '../../../../components/i18n/LocaleProvider';
+import styles from '../programme.module.css';
+import {
+  HOLIDAYS,
+  DEFAULT_REMINDERS,
+  occurrencesBetween,
+  upcoming,
+  suggestionsFromQuiz,
+  buildIcs,
+  buildSingleIcs,
+  googleCalendarUrl,
+  downloadTextFile,
+  countdownLabel,
+  nthLabel,
+  formatLongDate,
+  formatMonthYear,
+  holidayDateInYear,
+  toIso,
+  parseIso,
+  startOfDay,
+  addDays,
+  daysBetween,
+  kindEmoji,
+  type ImportantDate,
+  type Occurrence,
+  type DateKind,
+} from '../lib/dates';
+
+const STR = {
+  fr: {
+    title: 'Notre calendrier',
+    sub: 'Les dates qui comptent pour vous deux : anniversaires, fêtes, moments à ne pas rater. Tout reste sur cet appareil, et tu peux tout envoyer dans ton agenda.',
+    upcomingTitle: 'À venir',
+    upcomingSub: 'Les 12 prochains mois.',
+    upcomingEmpty: 'Rien pour l’instant. Ajoute une date ou active quelques fêtes.',
+    showMore: 'Voir toute l’année',
+    showLess: 'Voir moins',
+    addDate: 'Ajouter une date',
+    editDate: 'Modifier la date',
+    newDate: 'Nouvelle date',
+    fTitle: 'Titre',
+    fTitlePlaceholder: 'ex. Notre premier week-end',
+    fDate: 'Date',
+    fKind: 'Type',
+    kinds: { couple: 'Notre couple', birthday: 'Anniversaire', custom: 'Date perso' } as Record<Exclude<DateKind, 'holiday'>, string>,
+    kindHoliday: 'Fête',
+    fYearly: 'Se répète chaque année',
+    fReminders: 'Rappels',
+    rem7: 'Une semaine avant',
+    rem1: 'La veille',
+    rem0: 'Le jour même',
+    fEmoji: 'Emoji',
+    fNote: 'Note (facultatif)',
+    fNotePlaceholder: 'Une idée de cadeau, un resto, un souvenir…',
+    save: 'Enregistrer',
+    cancel: 'Annuler',
+    delete: 'Supprimer',
+    confirmDelete: 'Supprimer cette date ?',
+    needTitle: 'Donne un titre à cette date.',
+    needDate: 'Choisis une date valide.',
+    holidaysTitle: 'Les fêtes à afficher',
+    holidaysSub: 'Coche celles qui comptent pour vous. Les dates mobiles (Pâques, fête des mères) sont calculées chaque année.',
+    exportTitle: 'Dans ton agenda',
+    exportSub: 'Ajoute tout le calendrier à ton téléphone : iPhone, Google Agenda, Outlook. Les rappels (une semaine avant, la veille, le jour même à 9 h) sont inclus.',
+    exportBtn: 'Télécharger le calendrier (.ics)',
+    exportHelp: 'Sur iPhone, ouvre le fichier et touche « Ajouter tout ». Dans Google Agenda sur ordinateur : Paramètres, Importer et exporter, Importer. Les lignes ci-dessus ont aussi un bouton Google pour ajouter une date à la fois.',
+    google: 'Ajouter à Google Agenda',
+    ics: 'Télécharger (.ics)',
+    edit: 'Modifier',
+    today: 'Aujourd’hui',
+    weekdays: ['L', 'M', 'M', 'J', 'V', 'S', 'D'],
+    prevMonth: 'Mois précédent',
+    nextMonth: 'Mois suivant',
+    selectedEmpty: 'Rien de prévu ce jour-là.',
+    addOnDay: 'Ajouter une date ce jour-là',
+    legendCouple: 'Notre couple',
+    legendBirthday: 'Anniversaires',
+    legendHoliday: 'Fêtes',
+    legendCustom: 'Dates perso',
+    seeded: 'Les dates de ton test (début du couple, anniversaires) ont été ajoutées automatiquement. Tu peux les modifier.',
+    reseed: 'Reprendre les dates du test',
+    privacy: 'Ces dates restent dans ton navigateur. Rien n’est envoyé à MyLoveLab.',
+    nextOn: (d: string) => `prochaine fois : ${d}`,
+  },
+  en: {
+    title: 'Our calendar',
+    sub: 'The dates that matter to the two of you: anniversaries, holidays, moments not to miss. Everything stays on this device, and you can send it all to your calendar app.',
+    upcomingTitle: 'Coming up',
+    upcomingSub: 'The next 12 months.',
+    upcomingEmpty: 'Nothing yet. Add a date or turn on a few holidays.',
+    showMore: 'Show the whole year',
+    showLess: 'Show less',
+    addDate: 'Add a date',
+    editDate: 'Edit the date',
+    newDate: 'New date',
+    fTitle: 'Title',
+    fTitlePlaceholder: 'e.g. Our first weekend away',
+    fDate: 'Date',
+    fKind: 'Type',
+    kinds: { couple: 'Our relationship', birthday: 'Birthday', custom: 'Personal date' } as Record<Exclude<DateKind, 'holiday'>, string>,
+    kindHoliday: 'Holiday',
+    fYearly: 'Repeats every year',
+    fReminders: 'Reminders',
+    rem7: 'One week before',
+    rem1: 'The day before',
+    rem0: 'On the day',
+    fEmoji: 'Emoji',
+    fNote: 'Note (optional)',
+    fNotePlaceholder: 'A gift idea, a restaurant, a memory…',
+    save: 'Save',
+    cancel: 'Cancel',
+    delete: 'Delete',
+    confirmDelete: 'Delete this date?',
+    needTitle: 'Give this date a title.',
+    needDate: 'Pick a valid date.',
+    holidaysTitle: 'Holidays to show',
+    holidaysSub: 'Tick the ones that matter to you. Moving dates (Easter, Mother’s Day) are computed every year.',
+    exportTitle: 'In your calendar app',
+    exportSub: 'Add the whole calendar to your phone: iPhone, Google Calendar, Outlook. Reminders (one week before, the day before, on the day at 9 am) are included.',
+    exportBtn: 'Download the calendar (.ics)',
+    exportHelp: 'On iPhone, open the file and tap “Add all”. In Google Calendar on a computer: Settings, Import & export, Import. Each line above also has a Google button to add one date at a time.',
+    google: 'Add to Google Calendar',
+    ics: 'Download (.ics)',
+    edit: 'Edit',
+    today: 'Today',
+    weekdays: ['M', 'T', 'W', 'T', 'F', 'S', 'S'],
+    prevMonth: 'Previous month',
+    nextMonth: 'Next month',
+    selectedEmpty: 'Nothing planned that day.',
+    addOnDay: 'Add a date on this day',
+    legendCouple: 'Our relationship',
+    legendBirthday: 'Birthdays',
+    legendHoliday: 'Holidays',
+    legendCustom: 'Personal dates',
+    seeded: 'The dates from your test (start of the relationship, birthdays) were added automatically. You can edit them.',
+    reseed: 'Bring back the dates from the test',
+    privacy: 'These dates stay in your browser. Nothing is sent to MyLoveLab.',
+    nextOn: (d: string) => `next: ${d}`,
+  },
+};
+
+const KIND_COLORS: Record<DateKind, { dot: string; bg: string; deep: string }> = {
+  couple: { dot: '#E63E5C', bg: '#FCEDEF', deep: '#B12541' },
+  birthday: { dot: '#D9B45C', bg: '#FBF3DC', deep: '#8A6F2E' },
+  holiday: { dot: '#9B7EC8', bg: '#F1ECF8', deep: '#6E5AA8' },
+  custom: { dot: '#5A8B97', bg: '#F1F7F9', deep: '#3F6B75' },
+};
+
+type FormState = {
+  title: string;
+  date: string;
+  kind: Exclude<DateKind, 'holiday'>;
+  yearly: boolean;
+  reminders: number[];
+  emoji: string;
+  note: string;
+};
+
+const EMPTY_FORM: FormState = { title: '', date: '', kind: 'custom', yearly: true, reminders: DEFAULT_REMINDERS, emoji: '', note: '' };
+
+export default function CalendrierPage() {
+  const locale = useLocale();
+  const s = pick(STR, locale);
+  const [hydrated, setHydrated] = useState(false);
+  useEffect(() => setHydrated(true), []);
+
+  const hasCompletedQuiz = useProgrammeStore((st) => st.hasCompletedQuiz);
+  const profile = useProgrammeStore((st) => st.profile);
+  const dates = useProgrammeStore((st) => st.dates);
+  const holidaysOn = useProgrammeStore((st) => st.holidaysOn);
+  const datesSeeded = useProgrammeStore((st) => st.datesSeeded);
+  const addDate = useProgrammeStore((st) => st.addDate);
+  const updateDate = useProgrammeStore((st) => st.updateDate);
+  const removeDate = useProgrammeStore((st) => st.removeDate);
+  const toggleHoliday = useProgrammeStore((st) => st.toggleHoliday);
+  const seedDates = useProgrammeStore((st) => st.seedDates);
+  const answers = useQuizStore((st) => st.answers);
+
+  const quizDates = useMemo(
+    () => ({
+      Q0: typeof answers.Q0?.value === 'string' ? answers.Q0.value : undefined,
+      Q1: typeof answers.Q1?.value === 'string' ? answers.Q1.value : undefined,
+      Q1B: typeof answers.Q1B?.value === 'string' ? answers.Q1B.value : undefined,
+    }),
+    [answers],
+  );
+  const hasQuizDates = Boolean(quizDates.Q0 || quizDates.Q1 || quizDates.Q1B);
+
+  // Pré-remplissage unique à partir du test (début du couple, anniversaires).
+  const [justSeeded, setJustSeeded] = useState(false);
+  useEffect(() => {
+    if (!hydrated || datesSeeded || !hasCompletedQuiz) return;
+    const sugg = suggestionsFromQuiz(quizDates, { firstName: profile.firstName, partnerName: profile.partnerName }, locale);
+    seedDates(sugg);
+    if (sugg.length > 0) setJustSeeded(true);
+  }, [hydrated, datesSeeded, hasCompletedQuiz, quizDates, profile.firstName, profile.partnerName, locale, seedDates]);
+
+  const today = useMemo(() => startOfDay(new Date()), []);
+  const [cursor, setCursor] = useState<Date>(() => new Date(today.getFullYear(), today.getMonth(), 1));
+  const [selected, setSelected] = useState<string | null>(null);
+  const [showAll, setShowAll] = useState(false);
+  const [editing, setEditing] = useState<ImportantDate | 'new' | null>(null);
+  const [form, setForm] = useState<FormState>(EMPTY_FORM);
+  const [formError, setFormError] = useState<string | null>(null);
+
+  // Occurrences du mois affiché (avec une marge pour les jours des mois voisins visibles).
+  const monthStart = cursor;
+  const monthEnd = new Date(cursor.getFullYear(), cursor.getMonth() + 1, 0);
+  const monthOccurrences = useMemo(
+    () => occurrencesBetween(dates, holidaysOn, locale, addDays(monthStart, -7), addDays(monthEnd, 14)),
+    [dates, holidaysOn, locale, monthStart, monthEnd],
+  );
+  const byDay = useMemo(() => {
+    const m = new Map<string, Occurrence[]>();
+    for (const o of monthOccurrences) {
+      const list = m.get(o.iso) ?? [];
+      list.push(o);
+      m.set(o.iso, list);
+    }
+    return m;
+  }, [monthOccurrences]);
+
+  const upcomingList = useMemo(() => upcoming(dates, holidaysOn, locale, today, 365), [dates, holidaysOn, locale, today]);
+  const visibleUpcoming = showAll ? upcomingList : upcomingList.slice(0, 8);
+
+  if (!hydrated) return <div style={{ minHeight: '100vh', background: '#FFF8F0' }} />;
+  if (!hasCompletedQuiz) return <QuizGateScreen />;
+
+  // Grille : lundi en premier, 6 semaines.
+  const firstOffset = (monthStart.getDay() + 6) % 7;
+  const cells: Date[] = [];
+  for (let i = 0; i < 42; i++) cells.push(addDays(monthStart, i - firstOffset));
+  const selectedList = selected ? (byDay.get(selected) ?? []) : [];
+
+  function openNew(dateIso?: string) {
+    setEditing('new');
+    setForm({ ...EMPTY_FORM, date: dateIso ?? toIso(today) });
+    setFormError(null);
+  }
+  function openEdit(item: ImportantDate) {
+    setEditing(item);
+    setForm({
+      title: item.title,
+      date: item.date,
+      kind: item.kind,
+      yearly: item.yearly,
+      reminders: item.reminders,
+      emoji: item.emoji ?? '',
+      note: item.note ?? '',
+    });
+    setFormError(null);
+  }
+  function closeForm() {
+    setEditing(null);
+    setFormError(null);
+  }
+  function toggleReminder(n: number) {
+    setForm((f) => ({ ...f, reminders: f.reminders.includes(n) ? f.reminders.filter((x) => x !== n) : [...f.reminders, n] }));
+  }
+  function saveForm() {
+    const title = form.title.trim();
+    if (!title) return setFormError(s.needTitle);
+    if (!parseIso(form.date)) return setFormError(s.needDate);
+    const payload: Omit<ImportantDate, 'id'> = {
+      title,
+      date: form.date,
+      kind: form.kind,
+      yearly: form.yearly,
+      reminders: [...form.reminders].sort((a, b) => b - a),
+      emoji: form.emoji.trim() || undefined,
+      note: form.note.trim() || undefined,
+    };
+    if (editing && editing !== 'new') updateDate(editing.id, { ...payload, source: editing.source });
+    else addDate(payload);
+    closeForm();
+  }
+  function deleteItem(item: ImportantDate) {
+    if (!window.confirm(s.confirmDelete)) return;
+    removeDate(item.id);
+    if (editing && editing !== 'new' && editing.id === item.id) closeForm();
+  }
+  function downloadAll() {
+    downloadTextFile(locale === 'en' ? 'mylovelab-our-dates.ics' : 'mylovelab-nos-dates.ics', buildIcs(dates, holidaysOn, locale, today));
+  }
+  function downloadOne(o: Occurrence) {
+    const base = (o.title || 'date').toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+    downloadTextFile(`mylovelab-${base || 'date'}.ics`, buildSingleIcs(o, locale));
+  }
+
+  const legend: { kind: DateKind; label: string }[] = [
+    { kind: 'couple', label: s.legendCouple },
+    { kind: 'birthday', label: s.legendBirthday },
+    { kind: 'holiday', label: s.legendHoliday },
+    { kind: 'custom', label: s.legendCustom },
+  ];
+
+  function renderRow(o: Occurrence) {
+    const days = daysBetween(today, o.date);
+    const c = KIND_COLORS[o.kind];
+    const nth = nthLabel(o, locale);
+    const gUrl = googleCalendarUrl(o, locale);
+    return (
+      <li key={`${o.iso}-${o.item?.id ?? o.holiday?.key}`} className={styles.calRow}>
+        <span className={styles.calEmoji} style={{ background: c.bg }} aria-hidden="true">
+          {o.emoji}
+        </span>
+        <div className={styles.calRowBody}>
+          <div className={styles.calRowTitle}>{o.title}</div>
+          <div className={styles.calRowMeta}>
+            {formatLongDate(o.date, locale)}
+            {nth ? ` · ${nth}` : ''}
+          </div>
+        </div>
+        <span className={styles.calCountdown} style={{ background: c.bg, color: c.deep }}>
+          {countdownLabel(days, locale)}
+        </span>
+        <div className={styles.calActions}>
+          <a className={styles.calIconBtn} href={gUrl} target="_blank" rel="noopener noreferrer" title={s.google} aria-label={s.google}>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <rect x="3" y="5" width="18" height="16" rx="2" />
+              <path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5" />
+            </svg>
+          </a>
+          <button type="button" className={styles.calIconBtn} onClick={() => downloadOne(o)} title={s.ics} aria-label={s.ics}>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <path d="M12 4v11M7 11l5 5 5-5M5 20h14" />
+            </svg>
+          </button>
+          {o.item ? (
+            <button type="button" className={styles.calIconBtn} onClick={() => openEdit(o.item!)} title={s.edit} aria-label={s.edit}>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path d="M4 20h4l10-10-4-4L4 16v4zM13 7l4 4" />
+              </svg>
+            </button>
+          ) : null}
+        </div>
+      </li>
+    );
+  }
+
+  return (
+    <WindowChrome>
+      <div className={styles.view}>
+        <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'flex-end', justifyContent: 'space-between', gap: 14, marginBottom: 6 }}>
+          <div style={{ maxWidth: 640 }}>
+            <h1
+              style={{
+                fontFamily: 'var(--font-display), Manrope, ui-sans-serif, system-ui, sans-serif',
+                fontSize: 38,
+                margin: '0 0 4px',
+                fontWeight: 700,
+                letterSpacing: '-0.035em',
+              }}
+            >
+              {s.title}
+            </h1>
+            <p className={styles.pageSub} style={{ marginBottom: 0 }}>{s.sub}</p>
+          </div>
+          <button type="button" className={styles.calBtn} onClick={() => openNew()}>
+            + {s.addDate}
+          </button>
+        </div>
+        {justSeeded ? (
+          <p style={{ fontSize: 12.5, color: 'var(--ink-soft)', margin: '10px 0 0' }}>{s.seeded}</p>
+        ) : null}
+
+        <div className={styles.calLayout} style={{ marginTop: 22 }}>
+          {/* Colonne principale : grille + à venir */}
+          <div className={styles.col}>
+            <div className={styles.card}>
+              <div className={styles.calHeader}>
+                <button type="button" className={styles.calNavBtn} onClick={() => setCursor(new Date(cursor.getFullYear(), cursor.getMonth() - 1, 1))} aria-label={s.prevMonth}>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6" /></svg>
+                </button>
+                <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+                  <span className={styles.calMonth}>{formatMonthYear(cursor, locale)}</span>
+                  <button
+                    type="button"
+                    className={`${styles.calBtn} ${styles.calBtnGhost}`}
+                    style={{ padding: '5px 10px', fontSize: 11.5 }}
+                    onClick={() => {
+                      setCursor(new Date(today.getFullYear(), today.getMonth(), 1));
+                      setSelected(toIso(today));
+                    }}
+                  >
+                    {s.today}
+                  </button>
+                </div>
+                <button type="button" className={styles.calNavBtn} onClick={() => setCursor(new Date(cursor.getFullYear(), cursor.getMonth() + 1, 1))} aria-label={s.nextMonth}>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6" /></svg>
+                </button>
+              </div>
+              <div className={styles.calWeekdays} aria-hidden="true">
+                {s.weekdays.map((w, i) => (
+                  <span key={i}>{w}</span>
+                ))}
+              </div>
+              <div className={styles.calCells} role="grid">
+                {cells.map((d) => {
+                  const iso = toIso(d);
+                  const inMonth = d.getMonth() === cursor.getMonth();
+                  const isToday = daysBetween(today, d) === 0;
+                  const occ = byDay.get(iso) ?? [];
+                  const cls = [
+                    styles.calCell,
+                    inMonth ? '' : styles.calCellMuted,
+                    isToday ? styles.calCellToday : '',
+                    selected === iso ? styles.calCellSelected : '',
+                  ]
+                    .filter(Boolean)
+                    .join(' ');
+                  return (
+                    <button
+                      key={iso}
+                      type="button"
+                      role="gridcell"
+                      className={cls}
+                      onClick={() => setSelected(selected === iso ? null : iso)}
+                      aria-label={`${formatLongDate(d, locale)}${occ.length ? ` · ${occ.map((o) => o.title).join(', ')}` : ''}`}
+                      aria-pressed={selected === iso}
+                    >
+                      <span className={styles.calDay}>{d.getDate()}</span>
+                      {occ.length > 0 ? (
+                        <span className={styles.calDots} aria-hidden="true">
+                          {occ.slice(0, 3).map((o, i) => (
+                            <span key={i} className={styles.calDot} style={{ background: KIND_COLORS[o.kind].dot }} />
+                          ))}
+                        </span>
+                      ) : null}
+                    </button>
+                  );
+                })}
+              </div>
+              <div className={styles.calLegend} aria-hidden="true">
+                {legend.map((l) => (
+                  <span key={l.kind}>
+                    <span className={styles.calDot} style={{ background: KIND_COLORS[l.kind].dot }} />
+                    {l.label}
+                  </span>
+                ))}
+              </div>
+
+              {selected ? (
+                <div style={{ marginTop: 16, paddingTop: 14, borderTop: '1px solid var(--line)' }}>
+                  <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 10, flexWrap: 'wrap', marginBottom: 10 }}>
+                    <strong style={{ fontSize: 14 }}>{formatLongDate(parseIso(selected) ?? today, locale)}</strong>
+                    <button type="button" className={`${styles.calBtn} ${styles.calBtnGhost}`} style={{ padding: '6px 12px', fontSize: 12 }} onClick={() => openNew(selected)}>
+                      + {s.addOnDay}
+                    </button>
+                  </div>
+                  {selectedList.length === 0 ? (
+                    <p style={{ fontSize: 13, color: 'var(--ink-soft)', margin: 0 }}>{s.selectedEmpty}</p>
+                  ) : (
+                    <ul className={styles.calList}>{selectedList.map(renderRow)}</ul>
+                  )}
+                </div>
+              ) : null}
+            </div>
+
+            <div className={styles.card}>
+              <h3>{s.upcomingTitle}</h3>
+              <div className={styles.hSub}>{s.upcomingSub}</div>
+              {upcomingList.length === 0 ? (
+                <p style={{ fontSize: 13, color: 'var(--ink-soft)', margin: 0 }}>{s.upcomingEmpty}</p>
+              ) : (
+                <>
+                  <ul className={styles.calList}>{visibleUpcoming.map(renderRow)}</ul>
+                  {upcomingList.length > 8 ? (
+                    <button type="button" className={styles.link} style={{ marginTop: 12 }} onClick={() => setShowAll((v) => !v)}>
+                      {showAll ? s.showLess : s.showMore}
+                    </button>
+                  ) : null}
+                </>
+              )}
+            </div>
+          </div>
+
+          {/* Colonne secondaire : formulaire, fêtes, export */}
+          <div className={styles.col}>
+            {editing ? (
+              <div className={styles.card} style={{ borderColor: 'var(--rose)' }}>
+                <h3>{editing === 'new' ? s.newDate : s.editDate}</h3>
+                <div className={styles.calForm}>
+                  <label className={styles.calLabel}>
+                    {s.fTitle}
+                    <input className={styles.calInput} value={form.title} onChange={(e) => setForm({ ...form, title: e.target.value })} placeholder={s.fTitlePlaceholder} maxLength={80} />
+                  </label>
+                  <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10 }}>
+                    <label className={styles.calLabel}>
+                      {s.fDate}
+                      <input className={styles.calInput} type="date" value={form.date} onChange={(e) => setForm({ ...form, date: e.target.value })} />
+                    </label>
+                    <label className={styles.calLabel}>
+                      {s.fKind}
+                      <select className={styles.calInput} value={form.kind} onChange={(e) => setForm({ ...form, kind: e.target.value as FormState['kind'] })}>
+                        {(Object.keys(s.kinds) as Array<Exclude<DateKind, 'holiday'>>).map((k) => (
+                          <option key={k} value={k}>
+                            {s.kinds[k]}
+                          </option>
+                        ))}
+                      </select>
+                    </label>
+                  </div>
+                  <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10 }}>
+                    <label className={styles.calLabel}>
+                      {s.fEmoji}
+                      <input className={styles.calInput} value={form.emoji} onChange={(e) => setForm({ ...form, emoji: e.target.value })} placeholder={kindEmoji(form.kind)} maxLength={4} />
+                    </label>
+                    <label className={`${styles.calCheck}`} style={{ alignSelf: 'end', paddingBottom: 9 }}>
+                      <input type="checkbox" checked={form.yearly} onChange={(e) => setForm({ ...form, yearly: e.target.checked })} />
+                      {s.fYearly}
+                    </label>
+                  </div>
+                  <div className={styles.calLabel}>
+                    {s.fReminders}
+                    <div style={{ display: 'flex', flexWrap: 'wrap', gap: '6px 14px', marginTop: 2 }}>
+                      {[
+                        { n: 7, label: s.rem7 },
+                        { n: 1, label: s.rem1 },
+                        { n: 0, label: s.rem0 },
+                      ].map((r) => (
+                        <label key={r.n} className={styles.calCheck}>
+                          <input type="checkbox" checked={form.reminders.includes(r.n)} onChange={() => toggleReminder(r.n)} />
+                          {r.label}
+                        </label>
+                      ))}
+                    </div>
+                  </div>
+                  <label className={styles.calLabel}>
+                    {s.fNote}
+                    <textarea className={styles.calInput} rows={2} value={form.note} onChange={(e) => setForm({ ...form, note: e.target.value })} placeholder={s.fNotePlaceholder} maxLength={240} />
+                  </label>
+                  {formError ? (
+                    <p role="alert" style={{ margin: 0, fontSize: 12.5, color: 'var(--rose-700, #B12541)' }}>
+                      {formError}
+                    </p>
+                  ) : null}
+                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, marginTop: 4 }}>
+                    <button type="button" className={styles.calBtn} onClick={saveForm}>
+                      {s.save}
+                    </button>
+                    <button type="button" className={`${styles.calBtn} ${styles.calBtnGhost}`} onClick={closeForm}>
+                      {s.cancel}
+                    </button>
+                    {editing !== 'new' ? (
+                      <button type="button" className={`${styles.calBtn} ${styles.calBtnGhost}`} style={{ marginLeft: 'auto', color: 'var(--rose)' }} onClick={() => deleteItem(editing)}>
+                        {s.delete}
+                      </button>
+                    ) : null}
+                  </div>
+                </div>
+              </div>
+            ) : null}
+
+            <div className={styles.card}>
+              <h3>{s.exportTitle}</h3>
+              <div className={styles.hSub}>{s.exportSub}</div>
+              <button type="button" className={styles.calBtn} onClick={downloadAll} style={{ display: 'inline-flex', alignItems: 'center', gap: 8 }}>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M12 4v11M7 11l5 5 5-5M5 20h14" />
+                </svg>
+                {s.exportBtn}
+              </button>
+              <p style={{ fontSize: 12, color: 'var(--ink-soft)', lineHeight: 1.5, margin: '12px 0 0' }}>{s.exportHelp}</p>
+            </div>
+
+            <div className={styles.card}>
+              <h3>{s.holidaysTitle}</h3>
+              <div className={styles.hSub}>{s.holidaysSub}</div>
+              <div>
+                {HOLIDAYS.map((h) => {
+                  const on = holidaysOn.includes(h.key);
+                  let next = holidayDateInYear(h, today.getFullYear());
+                  if (next < today) next = holidayDateInYear(h, today.getFullYear() + 1);
+                  return (
+                    <div key={h.key} className={styles.calToggleRow}>
+                      <span style={{ display: 'flex', alignItems: 'center', gap: 10, minWidth: 0 }}>
+                        <span aria-hidden="true" style={{ fontSize: 16 }}>{h.emoji}</span>
+                        <span style={{ minWidth: 0 }}>
+                          <span style={{ display: 'block', fontWeight: 500 }}>{h.name[locale] ?? h.name.fr}</span>
+                          <span style={{ display: 'block', fontSize: 11.5, color: 'var(--ink-soft)' }}>{s.nextOn(formatLongDate(next, locale))}</span>
+                        </span>
+                      </span>
+                      <button
+                        type="button"
+                        role="switch"
+                        aria-checked={on}
+                        aria-label={h.name[locale] ?? h.name.fr}
+                        className={`${styles.calSwitch} ${on ? styles.calSwitchOn : ''}`}
+                        onClick={() => toggleHoliday(h.key)}
+                      />
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+
+            <p style={{ fontSize: 12, color: 'var(--ink-soft)', lineHeight: 1.5, margin: 0 }}>
+              {s.privacy}
+              {hasQuizDates ? (
+                <>
+                  {' '}
+                  <button
+                    type="button"
+                    className={styles.link}
+                    style={{ display: 'inline', padding: 0 }}
+                    onClick={() => {
+                      seedDates(suggestionsFromQuiz(quizDates, { firstName: profile.firstName, partnerName: profile.partnerName }, locale));
+                      setJustSeeded(true);
+                    }}
+                  >
+                    {s.reseed}
+                  </button>
+                </>
+              ) : null}
+            </p>
+          </div>
+        </div>
+      </div>
+    </WindowChrome>
+  );
+}

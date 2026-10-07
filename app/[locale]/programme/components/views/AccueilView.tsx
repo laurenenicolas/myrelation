@@ -8,6 +8,7 @@ import { getDimensionsMeta } from '../../data/dimensions';
 import { getProgram, nextSessionFor } from '../../lib/program';
 import type { DimensionKey } from '../../lib/types';
 import { genderize, capitalizeFirst } from '../../lib/accord';
+import { upcoming, startOfDay, daysBetween, countdownLabel, formatLongDate } from '../../lib/dates';
 import { localePath, pick } from '../../../../../lib/i18n';
 import { useLocale } from '../../../../../components/i18n/LocaleProvider';
 import styles from '../../programme.module.css';
@@ -57,6 +58,13 @@ const STR = {
     modPodcastsDesc: 'À écouter en voiture',
     modCoupleTitle: 'Mode couple',
     modCoupleDesc: 'Vos deux profils en miroir',
+    modCalTitle: 'Notre calendrier',
+    modCalDesc: 'Anniversaires, fêtes, rappels',
+    open: 'Ouvrir',
+    upcomingTitle: 'À venir',
+    upcomingSub: 'Les dates qui comptent, dans les 60 prochains jours.',
+    upcomingEmpty: 'Rien de prévu bientôt. Ajoute vos dates dans le calendrier.',
+    seeCalendar: 'Voir le calendrier',
     today: (d: Date) => `${FR_DAYS[d.getDay()]} ${d.getDate()} ${FR_MONTHS[d.getMonth()]}`,
     durNone: 'pas encore renseigné',
     durMonths: (_n: number) => 'mois',
@@ -117,6 +125,13 @@ const STR = {
     modPodcastsDesc: 'To listen to in the car',
     modCoupleTitle: 'Couple mode',
     modCoupleDesc: 'Your two profiles, side by side',
+    modCalTitle: 'Our calendar',
+    modCalDesc: 'Anniversaries, holidays, reminders',
+    open: 'Open',
+    upcomingTitle: 'Coming up',
+    upcomingSub: 'The dates that matter, in the next 60 days.',
+    upcomingEmpty: 'Nothing coming up. Add your dates in the calendar.',
+    seeCalendar: 'See the calendar',
     today: (d: Date) => `${EN_DAYS[d.getDay()]}, ${EN_MONTHS[d.getMonth()]} ${d.getDate()}`,
     durNone: 'not filled in yet',
     durMonths: (n: number) => (n === 1 ? 'month' : 'months'),
@@ -186,13 +201,24 @@ function getLevelPill(
  * ligne (lien réel) ; les autres s'affichent en "locked" avec un cadenas.
  */
 type ModuleItem = {
-  key: 'jeux' | 'masterclass' | 'podcasts' | 'mode-couple';
+  key: 'calendrier' | 'jeux' | 'masterclass' | 'podcasts' | 'mode-couple';
   icon: React.ReactNode;
   /** Page réelle si le module est disponible */
   href?: string;
 };
 
 const UPCOMING_MODULES: ModuleItem[] = [
+  {
+    key: 'calendrier',
+    href: '/programme/calendrier',
+    icon: (
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <rect x="3" y="5" width="18" height="16" rx="2.5" />
+        <path d="M3 10h18M8 3v4M16 3v4" />
+        <path d="M12 13.5c.8-1.4 3-1.2 3 .6 0 1.3-1.8 2.4-3 3.4-1.2-1-3-2.1-3-3.4 0-1.8 2.2-2 3-.6z" fill="currentColor" stroke="none" />
+      </svg>
+    ),
+  },
   {
     key: 'jeux',
     icon: (
@@ -279,6 +305,7 @@ export function AccueilView() {
   const program = getProgram(locale);
   const meteo = getMeteo(locale);
   const moduleTexts = {
+    calendrier: { title: s.modCalTitle, desc: s.modCalDesc },
     jeux: { title: s.modJeuxTitle, desc: s.modJeuxDesc },
     masterclass: { title: s.modMasterTitle, desc: s.modMasterDesc },
     podcasts: { title: s.modPodcastsTitle, desc: s.modPodcastsDesc },
@@ -293,6 +320,11 @@ export function AccueilView() {
   const router = useRouter();
   const profile = useProgrammeStore((s) => s.profile);
   const quizResults = useProgrammeStore((s) => s.quizResults);
+  // Calendrier du couple : les 3 prochaines dates dans les 60 jours.
+  const storedDates = useProgrammeStore((s) => s.dates);
+  const holidaysOn = useProgrammeStore((s) => s.holidaysOn);
+  const todayDate = startOfDay(new Date());
+  const upcomingDates = upcoming(storedDates, holidaysOn, locale, todayDate, 60).slice(0, 3);
   const meteoHistory = useProgrammeStore((s) => s.meteoHistory);
   const addMeteo = useProgrammeStore((s) => s.addMeteo);
   // Météo du jour uniquement : hier ne compte plus, et la saisie faite
@@ -587,6 +619,43 @@ export function AccueilView() {
             </button>
           </div>
 
+          {/* Dates à venir (calendrier du couple) */}
+          <div className={styles.card}>
+            <h3>{s.upcomingTitle}</h3>
+            <div className={styles.hSub}>{s.upcomingSub}</div>
+            {upcomingDates.length === 0 ? (
+              <p style={{ fontSize: 12.5, color: 'var(--ink-soft)', margin: 0, lineHeight: 1.5 }}>{s.upcomingEmpty}</p>
+            ) : (
+              <ul className={styles.calList}>
+                {upcomingDates.map((o) => {
+                  const days = daysBetween(todayDate, o.date);
+                  return (
+                    <li key={`${o.iso}-${o.title}`} className={styles.calRow} style={{ padding: '9px 11px' }}>
+                      <span className={styles.calEmoji} style={{ background: '#FCEDEF', width: 32, height: 32, fontSize: 16 }} aria-hidden="true">
+                        {o.emoji}
+                      </span>
+                      <div className={styles.calRowBody}>
+                        <div className={styles.calRowTitle} style={{ fontSize: 13.5 }}>{o.title}</div>
+                        <div className={styles.calRowMeta}>{formatLongDate(o.date, locale)}</div>
+                      </div>
+                      <span className={styles.calCountdown} style={{ background: '#FCEDEF', color: '#B12541' }}>
+                        {countdownLabel(days, locale)}
+                      </span>
+                    </li>
+                  );
+                })}
+              </ul>
+            )}
+            <button
+              type="button"
+              className={styles.link}
+              onClick={() => router.push(p('/programme/calendrier'))}
+              style={{ marginTop: 10 }}
+            >
+              {s.seeCalendar}
+            </button>
+          </div>
+
           {/* Les autres modules : disponibles (lien) ou verrouillés (cadenas) */}
           <div className={styles.card}>
             <h3>{s.otherModules}</h3>
@@ -660,7 +729,7 @@ export function AccueilView() {
                           boxShadow: '0 6px 14px -6px rgba(230,62,92,0.5)',
                         }}
                       >
-                        {s.listen}
+                        {m.key === 'podcasts' ? s.listen : s.open}
                         <svg
                           width="11"
                           height="11"

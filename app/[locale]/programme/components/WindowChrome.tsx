@@ -4,6 +4,7 @@ import { usePathname } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import { useProgrammeStore } from '../lib/store';
 import { useQuizStore } from '../../test/lib/store';
+import { upcoming, startOfDay } from '../lib/dates';
 import styles from '../programme.module.css';
 import { useLocale } from '../../../../components/i18n/LocaleProvider';
 import { localePath, pick, stripLocale } from '../../../../lib/i18n';
@@ -14,6 +15,8 @@ const STR = {
     home: 'Accueil',
     program: 'Programme',
     learnings: 'Mes apprentissages',
+    calendar: 'Calendrier',
+    calendarSoon: 'Une date importante arrive dans la semaine',
     results: 'Mes résultats',
     profile: 'Mon profil',
   },
@@ -22,6 +25,8 @@ const STR = {
     home: 'Home',
     program: 'Program',
     learnings: 'My learnings',
+    calendar: 'Calendar',
+    calendarSoon: 'An important date is coming up this week',
     results: 'My results',
     profile: 'My profile',
   },
@@ -47,6 +52,11 @@ export function WindowChrome({ children }: { children: React.ReactNode }) {
   useEffect(() => setHydrated(true), []);
   const quizPhase = useQuizStore((st) => st.phase);
   const hasResults = hydrated && quizPhase === 'results';
+
+  // Pastille sur « Calendrier » quand une date importante tombe dans les 7 jours.
+  const dates = useProgrammeStore((st) => st.dates);
+  const holidaysOn = useProgrammeStore((st) => st.holidaysOn);
+  const hasSoon = hydrated && upcoming(dates, holidaysOn, locale, startOfDay(new Date()), 7).length > 0;
 
   function active(p: string): string {
     if (p === '/programme' && pathname === '/programme') return styles.on;
@@ -98,6 +108,14 @@ export function WindowChrome({ children }: { children: React.ReactNode }) {
               className={active('/programme/apprentissages')}
             >
               {s.learnings}
+            </Link>
+            <Link
+              href={localePath(locale, '/programme/calendrier')}
+              className={active('/programme/calendrier')}
+              title={hasSoon ? s.calendarSoon : undefined}
+            >
+              {s.calendar}
+              {hasSoon ? <span className={styles.navDot} aria-label={s.calendarSoon} /> : null}
             </Link>
             {hasResults && (
               <Link href={localePath(locale, '/test')} className={styles.testLink}>
