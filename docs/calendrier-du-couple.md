@@ -9,6 +9,8 @@ Page `/programme/calendrier` (et `/en/programme/calendrier`), ajoutée le 7 octo
 - **Grille mensuelle** (lundi en premier), points colorés par type, jour sélectionnable avec le détail et « Ajouter une date ce jour-là ».
 - **À venir** sur 12 mois avec compte à rebours (« dans 12 jours ») et nième anniversaire (« 3 ans ensemble », « 27 ans »).
 - **Rappels** : une semaine avant, la veille, le jour même. Ils sont **portés par l'agenda de la personne** (fichier .ics avec VALARM à 9 h), car le site n'a pas de serveur ni de notifications push. Dans le site : pastille rose sur l'onglet « Calendrier » quand une date tombe dans les 7 jours, et carte « À venir » sur l'accueil.
+- **Ajout d'une date** : bouton « + Ajouter une date » (en haut, dans « À venir », sur un jour sélectionné, et depuis le profil via `?ajouter=1`) qui ouvre une fenêtre (feuille en bas sur mobile) : titre, date, type, répétition, rappels, emoji, note. Échap ou le fond pour fermer.
+- **Import** : bouton « Importer un fichier (.ics) » dans la colonne de droite. `parseIcs` lit les VEVENT (SUMMARY, DTSTART, RRULE, DESCRIPTION, UID), `prepareImport` ignore nos propres fêtes ré-importées, les doublons (titre + jour-mois), les dates uniques déjà passées et les répétitions non annuelles ; « anniversaire/birthday » dans le titre donne le type anniversaire ; maximum 200 dates par import.
 - **Export** : bouton « Télécharger le calendrier (.ics) » (tout : dates annuelles avec RRULE, fêtes fixes annuelles, fêtes mobiles écrites pour 5 ans) ; par ligne, un bouton Google Agenda (lien `calendar.google.com/calendar/render`) et un .ics unitaire. iPhone : ouvrir le fichier → « Ajouter tout ». Google Agenda : Paramètres → Importer et exporter.
 
 ## Données

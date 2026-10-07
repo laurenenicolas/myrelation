@@ -1,5 +1,5 @@
 'use client';
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { WindowChrome } from '../components/WindowChrome';
 import { QuizGateScreen } from '../components/QuizGateScreen';
 import { useProgrammeStore } from '../lib/store';
@@ -28,6 +28,8 @@ import {
   addDays,
   daysBetween,
   kindEmoji,
+  parseIcs,
+  prepareImport,
   type ImportantDate,
   type Occurrence,
   type DateKind,
@@ -50,7 +52,6 @@ const STR = {
     fDate: 'Date',
     fKind: 'Type',
     kinds: { couple: 'Notre couple', birthday: 'Anniversaire', custom: 'Date perso' } as Record<Exclude<DateKind, 'holiday'>, string>,
-    kindHoliday: 'Fête',
     fYearly: 'Se répète chaque année',
     fReminders: 'Rappels',
     rem7: 'Une semaine avant',
@@ -61,16 +62,29 @@ const STR = {
     fNotePlaceholder: 'Une idée de cadeau, un resto, un souvenir…',
     save: 'Enregistrer',
     cancel: 'Annuler',
+    close: 'Fermer',
     delete: 'Supprimer',
     confirmDelete: 'Supprimer cette date ?',
     needTitle: 'Donne un titre à cette date.',
     needDate: 'Choisis une date valide.',
     holidaysTitle: 'Les fêtes à afficher',
     holidaysSub: 'Coche celles qui comptent pour vous. Les dates mobiles (Pâques, fête des mères) sont calculées chaque année.',
-    exportTitle: 'Dans ton agenda',
-    exportSub: 'Ajoute tout le calendrier à ton téléphone : iPhone, Google Agenda, Outlook. Les rappels (une semaine avant, la veille, le jour même à 9 h) sont inclus.',
+    exportTitle: 'Ton agenda',
+    exportSub: 'Envoie tout le calendrier vers ton téléphone (iPhone, Google Agenda, Outlook), rappels compris : une semaine avant, la veille et le jour même à 9 h.',
     exportBtn: 'Télécharger le calendrier (.ics)',
-    exportHelp: 'Sur iPhone, ouvre le fichier et touche « Ajouter tout ». Dans Google Agenda sur ordinateur : Paramètres, Importer et exporter, Importer. Les lignes ci-dessus ont aussi un bouton Google pour ajouter une date à la fois.',
+    exportHelp: 'Sur iPhone, ouvre le fichier et touche « Ajouter tout ». Dans Google Agenda sur ordinateur : Paramètres, Importer et exporter, Importer. Chaque ligne a aussi un bouton Google pour ajouter une date à la fois.',
+    importTitle: 'Importer un calendrier',
+    importSub: 'Tu as déjà vos dates dans un agenda ? Importe-les ici depuis un fichier .ics.',
+    importBtn: 'Importer un fichier (.ics)',
+    importHelp: 'Google Agenda : Paramètres, Importer et exporter, Exporter (tu obtiens un fichier .zip à ouvrir, il contient un .ics par agenda). Calendrier sur Mac : Fichier, Exporter. Les rendez-vous passés et les répétitions hebdomadaires sont ignorés.',
+    importResult: (added: number, dup: number, old: number) => {
+      const parts = [added === 0 ? 'Aucune nouvelle date' : added === 1 ? '1 date importée' : `${added} dates importées`];
+      if (dup) parts.push(`${dup} déjà présente${dup > 1 ? 's' : ''}`);
+      if (old) parts.push(`${old} passée${old > 1 ? 's' : ''} ignorée${old > 1 ? 's' : ''}`);
+      return parts.join(' · ') + '.';
+    },
+    importEmpty: 'Aucun événement lisible dans ce fichier.',
+    importError: 'Impossible de lire ce fichier. Il faut un fichier .ics (format iCalendar).',
     google: 'Ajouter à Google Agenda',
     ics: 'Télécharger (.ics)',
     edit: 'Modifier',
@@ -105,7 +119,6 @@ const STR = {
     fDate: 'Date',
     fKind: 'Type',
     kinds: { couple: 'Our relationship', birthday: 'Birthday', custom: 'Personal date' } as Record<Exclude<DateKind, 'holiday'>, string>,
-    kindHoliday: 'Holiday',
     fYearly: 'Repeats every year',
     fReminders: 'Reminders',
     rem7: 'One week before',
@@ -116,16 +129,29 @@ const STR = {
     fNotePlaceholder: 'A gift idea, a restaurant, a memory…',
     save: 'Save',
     cancel: 'Cancel',
+    close: 'Close',
     delete: 'Delete',
     confirmDelete: 'Delete this date?',
     needTitle: 'Give this date a title.',
     needDate: 'Pick a valid date.',
     holidaysTitle: 'Holidays to show',
     holidaysSub: 'Tick the ones that matter to you. Moving dates (Easter, Mother’s Day) are computed every year.',
-    exportTitle: 'In your calendar app',
-    exportSub: 'Add the whole calendar to your phone: iPhone, Google Calendar, Outlook. Reminders (one week before, the day before, on the day at 9 am) are included.',
+    exportTitle: 'Your calendar app',
+    exportSub: 'Send the whole calendar to your phone (iPhone, Google Calendar, Outlook), reminders included: one week before, the day before and on the day at 9 am.',
     exportBtn: 'Download the calendar (.ics)',
-    exportHelp: 'On iPhone, open the file and tap “Add all”. In Google Calendar on a computer: Settings, Import & export, Import. Each line above also has a Google button to add one date at a time.',
+    exportHelp: 'On iPhone, open the file and tap “Add all”. In Google Calendar on a computer: Settings, Import & export, Import. Each line also has a Google button to add one date at a time.',
+    importTitle: 'Import a calendar',
+    importSub: 'Already have your dates in a calendar app? Import them here from an .ics file.',
+    importBtn: 'Import a file (.ics)',
+    importHelp: 'Google Calendar: Settings, Import & export, Export (you get a .zip to open, with one .ics per calendar). Calendar on Mac: File, Export. Past appointments and weekly repeats are ignored.',
+    importResult: (added: number, dup: number, old: number) => {
+      const parts = [added === 0 ? 'No new date' : added === 1 ? '1 date imported' : `${added} dates imported`];
+      if (dup) parts.push(`${dup} already there`);
+      if (old) parts.push(`${old} past ${old > 1 ? 'dates' : 'date'} skipped`);
+      return parts.join(' · ') + '.';
+    },
+    importEmpty: 'No readable event in this file.',
+    importError: 'We couldn’t read this file. It needs to be an .ics file (iCalendar format).',
     google: 'Add to Google Calendar',
     ics: 'Download (.ics)',
     edit: 'Edit',
@@ -177,6 +203,7 @@ export default function CalendrierPage() {
   const holidaysOn = useProgrammeStore((st) => st.holidaysOn);
   const datesSeeded = useProgrammeStore((st) => st.datesSeeded);
   const addDate = useProgrammeStore((st) => st.addDate);
+  const addDates = useProgrammeStore((st) => st.addDates);
   const updateDate = useProgrammeStore((st) => st.updateDate);
   const removeDate = useProgrammeStore((st) => st.removeDate);
   const toggleHoliday = useProgrammeStore((st) => st.toggleHoliday);
@@ -209,6 +236,40 @@ export default function CalendrierPage() {
   const [editing, setEditing] = useState<ImportantDate | 'new' | null>(null);
   const [form, setForm] = useState<FormState>(EMPTY_FORM);
   const [formError, setFormError] = useState<string | null>(null);
+  const [importMsg, setImportMsg] = useState<string | null>(null);
+  const titleRef = useRef<HTMLInputElement>(null);
+  const fileRef = useRef<HTMLInputElement>(null);
+
+  // Lien direct « ?ajouter=1 » (depuis le profil) : la fenêtre d'ajout s'ouvre tout de suite.
+  useEffect(() => {
+    if (!hydrated || !hasCompletedQuiz) return;
+    try {
+      if (new URLSearchParams(window.location.search).get('ajouter') === '1') {
+        setEditing('new');
+        setForm({ ...EMPTY_FORM, date: toIso(today) });
+        window.history.replaceState(null, '', window.location.pathname);
+      }
+    } catch {
+      /* ignore */
+    }
+  }, [hydrated, hasCompletedQuiz, today]);
+
+  // Fenêtre : focus sur le titre, Échap pour fermer, page figée derrière.
+  useEffect(() => {
+    if (!editing) return;
+    const t = setTimeout(() => titleRef.current?.focus(), 50);
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setEditing(null);
+    };
+    window.addEventListener('keydown', onKey);
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    return () => {
+      clearTimeout(t);
+      window.removeEventListener('keydown', onKey);
+      document.body.style.overflow = prevOverflow;
+    };
+  }, [editing]);
 
   // Occurrences du mois affiché (avec une marge pour les jours des mois voisins visibles).
   const monthStart = cursor;
@@ -293,6 +354,28 @@ export default function CalendrierPage() {
     const base = (o.title || 'date').toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
     downloadTextFile(`mylovelab-${base || 'date'}.ics`, buildSingleIcs(o, locale));
   }
+  async function onImportFile(e: React.ChangeEvent<HTMLInputElement>) {
+    const file = e.target.files?.[0];
+    e.target.value = '';
+    if (!file) return;
+    try {
+      const text = await file.text();
+      if (!/BEGIN:VCALENDAR/i.test(text)) {
+        setImportMsg(s.importError);
+        return;
+      }
+      const events = parseIcs(text);
+      if (events.length === 0) {
+        setImportMsg(s.importEmpty);
+        return;
+      }
+      const res = prepareImport(events, dates, today);
+      if (res.added.length > 0) addDates(res.added);
+      setImportMsg(s.importResult(res.added.length, res.skippedDuplicates, res.skippedOld));
+    } catch {
+      setImportMsg(s.importError);
+    }
+  }
 
   const legend: { kind: DateKind; label: string }[] = [
     { kind: 'couple', label: s.legendCouple },
@@ -345,6 +428,12 @@ export default function CalendrierPage() {
     );
   }
 
+  const addButton = (extraStyle?: React.CSSProperties) => (
+    <button type="button" className={styles.calBtn} onClick={() => openNew()} style={extraStyle}>
+      + {s.addDate}
+    </button>
+  );
+
   return (
     <WindowChrome>
       <div className={styles.view}>
@@ -363,9 +452,7 @@ export default function CalendrierPage() {
             </h1>
             <p className={styles.pageSub} style={{ marginBottom: 0 }}>{s.sub}</p>
           </div>
-          <button type="button" className={styles.calBtn} onClick={() => openNew()}>
-            + {s.addDate}
-          </button>
+          {addButton()}
         </div>
         {justSeeded ? (
           <p style={{ fontSize: 12.5, color: 'var(--ink-soft)', margin: '10px 0 0' }}>{s.seeded}</p>
@@ -465,8 +552,13 @@ export default function CalendrierPage() {
             </div>
 
             <div className={styles.card}>
-              <h3>{s.upcomingTitle}</h3>
-              <div className={styles.hSub}>{s.upcomingSub}</div>
+              <div style={{ display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between', gap: 10 }}>
+                <div>
+                  <h3>{s.upcomingTitle}</h3>
+                  <div className={styles.hSub}>{s.upcomingSub}</div>
+                </div>
+                {addButton({ padding: '7px 13px', fontSize: 12.5, flexShrink: 0 })}
+              </div>
               {upcomingList.length === 0 ? (
                 <p style={{ fontSize: 13, color: 'var(--ink-soft)', margin: 0 }}>{s.upcomingEmpty}</p>
               ) : (
@@ -482,83 +574,8 @@ export default function CalendrierPage() {
             </div>
           </div>
 
-          {/* Colonne secondaire : formulaire, fêtes, export */}
+          {/* Colonne secondaire : agenda (export / import), fêtes */}
           <div className={styles.col}>
-            {editing ? (
-              <div className={styles.card} style={{ borderColor: 'var(--rose)' }}>
-                <h3>{editing === 'new' ? s.newDate : s.editDate}</h3>
-                <div className={styles.calForm}>
-                  <label className={styles.calLabel}>
-                    {s.fTitle}
-                    <input className={styles.calInput} value={form.title} onChange={(e) => setForm({ ...form, title: e.target.value })} placeholder={s.fTitlePlaceholder} maxLength={80} />
-                  </label>
-                  <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10 }}>
-                    <label className={styles.calLabel}>
-                      {s.fDate}
-                      <input className={styles.calInput} type="date" value={form.date} onChange={(e) => setForm({ ...form, date: e.target.value })} />
-                    </label>
-                    <label className={styles.calLabel}>
-                      {s.fKind}
-                      <select className={styles.calInput} value={form.kind} onChange={(e) => setForm({ ...form, kind: e.target.value as FormState['kind'] })}>
-                        {(Object.keys(s.kinds) as Array<Exclude<DateKind, 'holiday'>>).map((k) => (
-                          <option key={k} value={k}>
-                            {s.kinds[k]}
-                          </option>
-                        ))}
-                      </select>
-                    </label>
-                  </div>
-                  <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10 }}>
-                    <label className={styles.calLabel}>
-                      {s.fEmoji}
-                      <input className={styles.calInput} value={form.emoji} onChange={(e) => setForm({ ...form, emoji: e.target.value })} placeholder={kindEmoji(form.kind)} maxLength={4} />
-                    </label>
-                    <label className={`${styles.calCheck}`} style={{ alignSelf: 'end', paddingBottom: 9 }}>
-                      <input type="checkbox" checked={form.yearly} onChange={(e) => setForm({ ...form, yearly: e.target.checked })} />
-                      {s.fYearly}
-                    </label>
-                  </div>
-                  <div className={styles.calLabel}>
-                    {s.fReminders}
-                    <div style={{ display: 'flex', flexWrap: 'wrap', gap: '6px 14px', marginTop: 2 }}>
-                      {[
-                        { n: 7, label: s.rem7 },
-                        { n: 1, label: s.rem1 },
-                        { n: 0, label: s.rem0 },
-                      ].map((r) => (
-                        <label key={r.n} className={styles.calCheck}>
-                          <input type="checkbox" checked={form.reminders.includes(r.n)} onChange={() => toggleReminder(r.n)} />
-                          {r.label}
-                        </label>
-                      ))}
-                    </div>
-                  </div>
-                  <label className={styles.calLabel}>
-                    {s.fNote}
-                    <textarea className={styles.calInput} rows={2} value={form.note} onChange={(e) => setForm({ ...form, note: e.target.value })} placeholder={s.fNotePlaceholder} maxLength={240} />
-                  </label>
-                  {formError ? (
-                    <p role="alert" style={{ margin: 0, fontSize: 12.5, color: 'var(--rose-700, #B12541)' }}>
-                      {formError}
-                    </p>
-                  ) : null}
-                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, marginTop: 4 }}>
-                    <button type="button" className={styles.calBtn} onClick={saveForm}>
-                      {s.save}
-                    </button>
-                    <button type="button" className={`${styles.calBtn} ${styles.calBtnGhost}`} onClick={closeForm}>
-                      {s.cancel}
-                    </button>
-                    {editing !== 'new' ? (
-                      <button type="button" className={`${styles.calBtn} ${styles.calBtnGhost}`} style={{ marginLeft: 'auto', color: 'var(--rose)' }} onClick={() => deleteItem(editing)}>
-                        {s.delete}
-                      </button>
-                    ) : null}
-                  </div>
-                </div>
-              </div>
-            ) : null}
-
             <div className={styles.card}>
               <h3>{s.exportTitle}</h3>
               <div className={styles.hSub}>{s.exportSub}</div>
@@ -569,6 +586,24 @@ export default function CalendrierPage() {
                 {s.exportBtn}
               </button>
               <p style={{ fontSize: 12, color: 'var(--ink-soft)', lineHeight: 1.5, margin: '12px 0 0' }}>{s.exportHelp}</p>
+            </div>
+
+            <div className={styles.card}>
+              <h3>{s.importTitle}</h3>
+              <div className={styles.hSub}>{s.importSub}</div>
+              <input ref={fileRef} type="file" accept=".ics,text/calendar" onChange={onImportFile} style={{ display: 'none' }} aria-hidden="true" tabIndex={-1} />
+              <button type="button" className={`${styles.calBtn} ${styles.calBtnGhost}`} onClick={() => fileRef.current?.click()} style={{ display: 'inline-flex', alignItems: 'center', gap: 8 }}>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M12 16V5M7 10l5-5 5 5M5 20h14" />
+                </svg>
+                {s.importBtn}
+              </button>
+              {importMsg ? (
+                <p role="status" style={{ fontSize: 13, color: 'var(--ink)', fontWeight: 500, margin: '12px 0 0' }}>
+                  {importMsg}
+                </p>
+              ) : null}
+              <p style={{ fontSize: 12, color: 'var(--ink-soft)', lineHeight: 1.5, margin: '12px 0 0' }}>{s.importHelp}</p>
             </div>
 
             <div className={styles.card}>
@@ -623,6 +658,101 @@ export default function CalendrierPage() {
             </p>
           </div>
         </div>
+
+        {/* Fenêtre d'ajout / modification */}
+        {editing ? (
+          <div className={styles.calBackdrop} onClick={closeForm}>
+            <div
+              className={styles.calModal}
+              role="dialog"
+              aria-modal="true"
+              aria-labelledby="cal-modal-title"
+              onClick={(e) => e.stopPropagation()}
+            >
+              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 10, marginBottom: 12 }}>
+                <h3 id="cal-modal-title" style={{ margin: 0 }}>{editing === 'new' ? s.newDate : s.editDate}</h3>
+                <button type="button" className={styles.calIconBtn} onClick={closeForm} aria-label={s.close} title={s.close}>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+                </button>
+              </div>
+              <form
+                className={styles.calForm}
+                onSubmit={(e) => {
+                  e.preventDefault();
+                  saveForm();
+                }}
+              >
+                <label className={styles.calLabel}>
+                  {s.fTitle}
+                  <input ref={titleRef} className={styles.calInput} value={form.title} onChange={(e) => setForm({ ...form, title: e.target.value })} placeholder={s.fTitlePlaceholder} maxLength={80} />
+                </label>
+                <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10 }}>
+                  <label className={styles.calLabel}>
+                    {s.fDate}
+                    <input className={styles.calInput} type="date" value={form.date} onChange={(e) => setForm({ ...form, date: e.target.value })} />
+                  </label>
+                  <label className={styles.calLabel}>
+                    {s.fKind}
+                    <select className={styles.calInput} value={form.kind} onChange={(e) => setForm({ ...form, kind: e.target.value as FormState['kind'] })}>
+                      {(Object.keys(s.kinds) as Array<Exclude<DateKind, 'holiday'>>).map((k) => (
+                        <option key={k} value={k}>
+                          {s.kinds[k]}
+                        </option>
+                      ))}
+                    </select>
+                  </label>
+                </div>
+                <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10 }}>
+                  <label className={styles.calLabel}>
+                    {s.fEmoji}
+                    <input className={styles.calInput} value={form.emoji} onChange={(e) => setForm({ ...form, emoji: e.target.value })} placeholder={kindEmoji(form.kind)} maxLength={4} />
+                  </label>
+                  <label className={styles.calCheck} style={{ alignSelf: 'end', paddingBottom: 9 }}>
+                    <input type="checkbox" checked={form.yearly} onChange={(e) => setForm({ ...form, yearly: e.target.checked })} />
+                    {s.fYearly}
+                  </label>
+                </div>
+                <div className={styles.calLabel}>
+                  {s.fReminders}
+                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: '6px 14px', marginTop: 2 }}>
+                    {[
+                      { n: 7, label: s.rem7 },
+                      { n: 1, label: s.rem1 },
+                      { n: 0, label: s.rem0 },
+                    ].map((r) => (
+                      <label key={r.n} className={styles.calCheck}>
+                        <input type="checkbox" checked={form.reminders.includes(r.n)} onChange={() => toggleReminder(r.n)} />
+                        {r.label}
+                      </label>
+                    ))}
+                  </div>
+                </div>
+                <label className={styles.calLabel}>
+                  {s.fNote}
+                  <textarea className={styles.calInput} rows={2} value={form.note} onChange={(e) => setForm({ ...form, note: e.target.value })} placeholder={s.fNotePlaceholder} maxLength={240} />
+                </label>
+                {formError ? (
+                  <p role="alert" style={{ margin: 0, fontSize: 12.5, color: 'var(--rose-700, #B12541)' }}>
+                    {formError}
+                  </p>
+                ) : null}
+                <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, marginTop: 4 }}>
+                  <button type="submit" className={styles.calBtn}>
+                    {s.save}
+                  </button>
+                  <button type="button" className={`${styles.calBtn} ${styles.calBtnGhost}`} onClick={closeForm}>
+                    {s.cancel}
+                  </button>
+                  {editing !== 'new' ? (
+                    <button type="button" className={`${styles.calBtn} ${styles.calBtnGhost}`} style={{ marginLeft: 'auto', color: 'var(--rose)' }} onClick={() => deleteItem(editing)}>
+                      {s.delete}
+                    </button>
+                  ) : null}
+                </div>
+              </form>
+            </div>
+          </div>
+        ) : null}
       </div>
     </WindowChrome>
   );

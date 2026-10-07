@@ -163,6 +163,8 @@ interface ProgrammeState {
   /** Pré-remplissage depuis le test déjà fait (une seule fois) */
   datesSeeded: boolean;
   seedDates: (items: Omit<ImportantDate, 'id'>[]) => void;
+  /** Ajout en lot (import d'un fichier .ics) */
+  addDates: (items: Omit<ImportantDate, 'id'>[]) => void;
 
   reset: () => void;
 }
@@ -339,6 +341,8 @@ export const useProgrammeStore = create<ProgrammeState>()(
           const fresh = items.filter((it) => !it.source || !existing.has(it.source)).map((it) => ({ ...it, id: newDateId() }));
           return { dates: [...s.dates, ...fresh], datesSeeded: true };
         }),
+      addDates: (items) =>
+        set((s) => ({ dates: [...s.dates, ...items.map((it) => ({ ...it, id: newDateId() }))] })),
 
       reset: () =>
         set({

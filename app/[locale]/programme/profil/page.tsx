@@ -61,6 +61,7 @@ const STR = {
     datesTitle: 'Nos dates importantes',
     datesSub: 'Anniversaire du couple, anniversaires, fêtes et dates perso, avec des rappels. Tout peut être envoyé dans ton agenda (iPhone, Google Agenda).',
     datesBtn: 'Ouvrir le calendrier',
+    datesAdd: 'Ajouter une date',
     dataTitle: 'Tes données',
     dataSub: "Tes réponses, tes résultats et ta progression sont enregistrés uniquement dans ce navigateur. Rien n'est envoyé à MyLoveLab. Sur un appareil partagé, pense à les effacer.",
     deleteBtn: 'Supprimer toutes mes données de cet appareil',
@@ -115,6 +116,7 @@ const STR = {
     datesTitle: 'Our important dates',
     datesSub: 'Your anniversary, birthdays, holidays and personal dates, with reminders. Everything can be sent to your calendar app (iPhone, Google Calendar).',
     datesBtn: 'Open the calendar',
+    datesAdd: 'Add a date',
     dataTitle: 'Your data',
     dataSub: 'Your answers, your results and your progress are saved only in this browser. Nothing is sent to MyLoveLab. On a shared device, remember to delete them.',
     deleteBtn: 'Delete all my data from this device',
@@ -540,6 +542,25 @@ export default function ProfilPage() {
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                 <path d="M5 12h14m0 0-5-5m5 5-5 5" />
               </svg>
+            </Link>
+            <Link
+              href={localePath(locale, '/programme/calendrier?ajouter=1')}
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: 6,
+                marginLeft: 10,
+                fontSize: 13.5,
+                fontWeight: 500,
+                padding: '10px 14px',
+                borderRadius: 999,
+                border: '1px solid var(--line)',
+                background: '#fff',
+                color: 'var(--ink)',
+                textDecoration: 'none',
+              }}
+            >
+              + {s.datesAdd}
             </Link>
           </div>
 

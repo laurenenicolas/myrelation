@@ -1528,6 +1528,40 @@ input[type=range].progRange::-moz-range-thumb {
 }
 .calSwitchOn { background: var(--rose); }
 .calSwitchOn::after { transform: translateX(16px); }
+/* Fenêtre d'ajout / modification : centrée sur ordinateur, feuille en bas sur mobile */
+.calBackdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  background: rgba(42, 36, 34, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  animation: calFade 0.15s ease-out;
+}
+@keyframes calFade { from { opacity: 0; } to { opacity: 1; } }
+.calModal {
+  background: #fff;
+  border-radius: 20px;
+  width: min(520px, 100%);
+  max-height: 90vh;
+  overflow: auto;
+  padding: 20px 22px 22px;
+  box-shadow: 0 30px 60px -30px rgba(0, 0, 0, 0.5);
+  animation: calRise 0.18s ease-out;
+}
+.calModal h3 {
+  font-family: var(--font-display), 'Manrope', ui-sans-serif, system-ui, sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  letter-spacing: -0.035em;
+}
+@keyframes calRise { from { transform: translateY(12px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+@media (max-width: 540px) {
+  .calBackdrop { align-items: flex-end; padding: 0; }
+  .calModal { border-radius: 20px 20px 0 0; max-height: 92vh; width: 100%; padding-bottom: calc(22px + env(safe-area-inset-bottom)); }
+}
 @media (max-width: 540px) {
   /* Sur mobile, la ligne passe sur deux niveaux : titre + date à gauche du
      compte à rebours, puis les actions alignées à droite en dessous. */

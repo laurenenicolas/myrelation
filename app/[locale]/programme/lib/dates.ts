@@ -569,6 +569,118 @@ export function downloadTextFile(filename: string, content: string, mime = 'text
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 
+/* ------------------------------------------------------------------ */
+/* Import d'un fichier .ics (Google Agenda, Calendrier iPhone, Outlook)  */
+/* ------------------------------------------------------------------ */
+
+export type ImportedEvent = {
+  title: string;
+  /** yyyy-mm-dd */
+  date: string;
+  yearly: boolean;
+  note?: string;
+  uid?: string;
+};
+
+function icsUnescape(s: string): string {
+  return s.replace(/\\n/gi, '\n').replace(/\\,/g, ',').replace(/\\;/g, ';').replace(/\\\\/g, '\\');
+}
+
+/**
+ * Lit un fichier iCalendar et renvoie ses événements datés. On garde les
+ * dates (jour) sans l'heure ; une règle RRULE FREQ=YEARLY devient « se
+ * répète chaque année ». Les autres répétitions (hebdo, mensuelle) et les
+ * événements sans titre ou sans date sont ignorés.
+ */
+export function parseIcs(text: string): ImportedEvent[] {
+  // Dépliage des lignes (RFC 5545 : une ligne qui commence par un espace ou une tabulation continue la précédente).
+  const unfolded = text.replace(/\r\n/g, '\n').replace(/\n[ \t]/g, '');
+  const lines = unfolded.split('\n');
+  const out: ImportedEvent[] = [];
+  let cur: Partial<ImportedEvent> & { rrule?: string } | null = null;
+  for (const raw of lines) {
+    const line = raw.trim();
+    if (line === 'BEGIN:VEVENT') {
+      cur = {};
+      continue;
+    }
+    if (line === 'END:VEVENT') {
+      if (cur && cur.title && cur.date) {
+        const r = cur.rrule ?? '';
+        const yearly = /FREQ=YEARLY/i.test(r);
+        const otherRepeat = /FREQ=(DAILY|WEEKLY|MONTHLY)/i.test(r);
+        if (!otherRepeat) out.push({ title: cur.title, date: cur.date, yearly, note: cur.note, uid: cur.uid });
+      }
+      cur = null;
+      continue;
+    }
+    if (!cur) continue;
+    const idx = line.indexOf(':');
+    if (idx < 0) continue;
+    const head = line.slice(0, idx);
+    const value = line.slice(idx + 1);
+    const name = head.split(';')[0].toUpperCase();
+    if (name === 'SUMMARY') cur.title = icsUnescape(value).trim().slice(0, 80);
+    else if (name === 'DESCRIPTION') {
+      const note = icsUnescape(value).trim();
+      // On ne reprend pas nos propres mentions d'export.
+      if (note && !/MyLoveLab/i.test(note)) cur.note = note.slice(0, 240);
+    } else if (name === 'DTSTART') {
+      const m = /^(\d{4})(\d{2})(\d{2})/.exec(value.trim());
+      if (m) cur.date = `${m[1]}-${m[2]}-${m[3]}`;
+    } else if (name === 'RRULE') cur.rrule = value;
+    else if (name === 'UID') cur.uid = value.trim();
+  }
+  return out;
+}
+
+export type ImportResult = {
+  added: Omit<ImportantDate, 'id'>[];
+  skippedDuplicates: number;
+  skippedOld: number;
+  skippedHolidays: number;
+};
+
+/**
+ * Transforme les événements lus en dates du calendrier : ignore nos fêtes
+ * ré-importées, les doublons (même titre et même jour-mois) et les dates
+ * uniques déjà passées ; propose « anniversaire » quand le titre le dit.
+ */
+export function prepareImport(events: ImportedEvent[], existing: ImportantDate[], today: Date, max = 200): ImportResult {
+  const res: ImportResult = { added: [], skippedDuplicates: 0, skippedOld: 0, skippedHolidays: 0 };
+  const key = (title: string, date: string) => `${title.trim().toLowerCase()}|${date.slice(5)}`;
+  const seen = new Set(existing.map((d) => key(d.title, d.date)));
+  for (const e of events) {
+    if (res.added.length >= max) break;
+    if (e.uid && e.uid.startsWith('mylovelab-holiday-')) {
+      res.skippedHolidays += 1;
+      continue;
+    }
+    const d = parseIso(e.date);
+    if (!d) continue;
+    if (!e.yearly && d < startOfDay(today)) {
+      res.skippedOld += 1;
+      continue;
+    }
+    const k = key(e.title, e.date);
+    if (seen.has(k)) {
+      res.skippedDuplicates += 1;
+      continue;
+    }
+    seen.add(k);
+    const isBirthday = /anniv|birthday|bday/i.test(e.title);
+    res.added.push({
+      title: e.title,
+      date: e.date,
+      kind: isBirthday ? 'birthday' : 'custom',
+      yearly: e.yearly,
+      reminders: DEFAULT_REMINDERS,
+      note: e.note,
+    });
+  }
+  return res;
+}
+
 /** Identifiant stable pour une nouvelle date. */
 export function newDateId(): string {
   if (typeof crypto !== 'undefined' && 'randomUUID' in crypto) return crypto.randomUUID();
