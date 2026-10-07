@@ -668,11 +668,12 @@ export function prepareImport(events: ImportedEvent[], existing: ImportantDate[]
       continue;
     }
     seen.add(k);
-    const isBirthday = /anniv|birthday|bday/i.test(e.title);
+    const isCouple = /mariage|wedding|pacs|fian|rencontre|ensemble|couple|amour|love/i.test(e.title);
+    const isBirthday = !isCouple && /anniv|birthday|bday/i.test(e.title);
     res.added.push({
       title: e.title,
       date: e.date,
-      kind: isBirthday ? 'birthday' : 'custom',
+      kind: isCouple ? 'couple' : isBirthday ? 'birthday' : 'custom',
       yearly: e.yearly,
       reminders: DEFAULT_REMINDERS,
       note: e.note,
