@@ -94,6 +94,7 @@ const STR = {
     nextMonth: 'Mois suivant',
     selectedEmpty: 'Rien de prévu ce jour-là.',
     addOnDay: 'Ajouter une date ce jour-là',
+    gridHint: 'Un clic sur un jour pour le voir, un deuxième clic sur le même jour (ou un clic droit, un appui long sur téléphone) pour y ajouter une date.',
     legendCouple: 'Notre couple',
     legendBirthday: 'Anniversaires',
     legendHoliday: 'Fêtes',
@@ -161,6 +162,7 @@ const STR = {
     nextMonth: 'Next month',
     selectedEmpty: 'Nothing planned that day.',
     addOnDay: 'Add a date on this day',
+    gridHint: 'Tap a day to see it, tap the same day again (or right-click, or long-press on a phone) to add a date there.',
     legendCouple: 'Our relationship',
     legendBirthday: 'Birthdays',
     legendHoliday: 'Holidays',
@@ -509,9 +511,15 @@ export default function CalendrierPage() {
                       type="button"
                       role="gridcell"
                       className={cls}
-                      onClick={() => setSelected(selected === iso ? null : iso)}
+                      onClick={() => (selected === iso ? openNew(iso) : setSelected(iso))}
+                      onContextMenu={(e) => {
+                        e.preventDefault();
+                        setSelected(iso);
+                        openNew(iso);
+                      }}
                       aria-label={`${formatLongDate(d, locale)}${occ.length ? ` · ${occ.map((o) => o.title).join(', ')}` : ''}`}
                       aria-pressed={selected === iso}
+                      title={selected === iso ? s.addOnDay : undefined}
                     >
                       <span className={styles.calDay}>{d.getDate()}</span>
                       {occ.length > 0 ? (
@@ -533,6 +541,7 @@ export default function CalendrierPage() {
                   </span>
                 ))}
               </div>
+              <p style={{ fontSize: 12, color: 'var(--ink-soft)', margin: '10px 0 0', lineHeight: 1.5 }}>{s.gridHint}</p>
 
               {selected ? (
                 <div style={{ marginTop: 16, paddingTop: 14, borderTop: '1px solid var(--line)' }}>
@@ -574,38 +583,8 @@ export default function CalendrierPage() {
             </div>
           </div>
 
-          {/* Colonne secondaire : agenda (export / import), fêtes */}
+          {/* Colonne secondaire : fêtes, puis agenda (export / import) */}
           <div className={styles.col}>
-            <div className={styles.card}>
-              <h3>{s.exportTitle}</h3>
-              <div className={styles.hSub}>{s.exportSub}</div>
-              <button type="button" className={styles.calBtn} onClick={downloadAll} style={{ display: 'inline-flex', alignItems: 'center', gap: 8 }}>
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                  <path d="M12 4v11M7 11l5 5 5-5M5 20h14" />
-                </svg>
-                {s.exportBtn}
-              </button>
-              <p style={{ fontSize: 12, color: 'var(--ink-soft)', lineHeight: 1.5, margin: '12px 0 0' }}>{s.exportHelp}</p>
-            </div>
-
-            <div className={styles.card}>
-              <h3>{s.importTitle}</h3>
-              <div className={styles.hSub}>{s.importSub}</div>
-              <input ref={fileRef} type="file" accept=".ics,text/calendar" onChange={onImportFile} style={{ display: 'none' }} aria-hidden="true" tabIndex={-1} />
-              <button type="button" className={`${styles.calBtn} ${styles.calBtnGhost}`} onClick={() => fileRef.current?.click()} style={{ display: 'inline-flex', alignItems: 'center', gap: 8 }}>
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                  <path d="M12 16V5M7 10l5-5 5 5M5 20h14" />
-                </svg>
-                {s.importBtn}
-              </button>
-              {importMsg ? (
-                <p role="status" style={{ fontSize: 13, color: 'var(--ink)', fontWeight: 500, margin: '12px 0 0' }}>
-                  {importMsg}
-                </p>
-              ) : null}
-              <p style={{ fontSize: 12, color: 'var(--ink-soft)', lineHeight: 1.5, margin: '12px 0 0' }}>{s.importHelp}</p>
-            </div>
-
             <div className={styles.card}>
               <h3>{s.holidaysTitle}</h3>
               <div className={styles.hSub}>{s.holidaysSub}</div>
@@ -635,6 +614,36 @@ export default function CalendrierPage() {
                   );
                 })}
               </div>
+            </div>
+
+            <div className={styles.card}>
+              <h3>{s.exportTitle}</h3>
+              <div className={styles.hSub}>{s.exportSub}</div>
+              <button type="button" className={styles.calBtn} onClick={downloadAll} style={{ display: 'inline-flex', alignItems: 'center', gap: 8 }}>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M12 4v11M7 11l5 5 5-5M5 20h14" />
+                </svg>
+                {s.exportBtn}
+              </button>
+              <p style={{ fontSize: 12, color: 'var(--ink-soft)', lineHeight: 1.5, margin: '12px 0 0' }}>{s.exportHelp}</p>
+            </div>
+
+            <div className={styles.card}>
+              <h3>{s.importTitle}</h3>
+              <div className={styles.hSub}>{s.importSub}</div>
+              <input ref={fileRef} type="file" accept=".ics,text/calendar" onChange={onImportFile} style={{ display: 'none' }} aria-hidden="true" tabIndex={-1} />
+              <button type="button" className={`${styles.calBtn} ${styles.calBtnGhost}`} onClick={() => fileRef.current?.click()} style={{ display: 'inline-flex', alignItems: 'center', gap: 8 }}>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M12 16V5M7 10l5-5 5 5M5 20h14" />
+                </svg>
+                {s.importBtn}
+              </button>
+              {importMsg ? (
+                <p role="status" style={{ fontSize: 13, color: 'var(--ink)', fontWeight: 500, margin: '12px 0 0' }}>
+                  {importMsg}
+                </p>
+              ) : null}
+              <p style={{ fontSize: 12, color: 'var(--ink-soft)', lineHeight: 1.5, margin: '12px 0 0' }}>{s.importHelp}</p>
             </div>
 
             <p style={{ fontSize: 12, color: 'var(--ink-soft)', lineHeight: 1.5, margin: 0 }}>
