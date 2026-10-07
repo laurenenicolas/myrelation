@@ -1316,12 +1316,13 @@ input[type=range].progRange::-moz-range-thumb {
 }
 .calLayout {
   display: grid;
-  grid-template-columns: 1.45fr 1fr;
+  grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
   gap: 20px;
   align-items: start;
 }
+.calLayout > * { min-width: 0; }
 @media (max-width: 900px) {
-  .calLayout { grid-template-columns: 1fr; }
+  .calLayout { grid-template-columns: minmax(0, 1fr); }
 }
 .calHeader {
   display: flex;
@@ -1528,10 +1529,25 @@ input[type=range].progRange::-moz-range-thumb {
 .calSwitchOn { background: var(--rose); }
 .calSwitchOn::after { transform: translateX(16px); }
 @media (max-width: 540px) {
-  .calActions { gap: 4px; }
-  .calRow { padding: 10px 11px; gap: 9px; }
-  .calEmoji { width: 32px; height: 32px; font-size: 16px; }
-  .calCountdown { font-size: 10.5px; padding: 3px 8px; }
+  /* Sur mobile, la ligne passe sur deux niveaux : titre + date à gauche du
+     compte à rebours, puis les actions alignées à droite en dessous. */
+  .calRow {
+    display: grid;
+    grid-template-columns: 32px minmax(0, 1fr) auto;
+    grid-template-areas:
+      'emoji body countdown'
+      'emoji actions actions';
+    padding: 10px 11px;
+    gap: 6px 9px;
+    align-items: center;
+  }
+  .calEmoji { grid-area: emoji; width: 32px; height: 32px; font-size: 16px; }
+  .calRowBody { grid-area: body; }
+  .calRowTitle { white-space: normal; }
+  .calCountdown { grid-area: countdown; font-size: 10.5px; padding: 3px 8px; }
+  .calActions { grid-area: actions; justify-content: flex-end; gap: 4px; }
+  .calHeader { flex-wrap: wrap; }
+  .calMonth { font-size: 18px; }
 }
 
 /* CTA bêta : boutons côte à côte sur desktop, empilés sur mobile */
