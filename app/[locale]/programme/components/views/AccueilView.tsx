@@ -66,11 +66,11 @@ const STR = {
     upcomingSub: 'Les dates qui comptent, dans les 60 prochains jours.',
     upcomingEmpty: 'Rien de prévu bientôt. Ajoute vos dates dans le calendrier.',
     seeCalendar: 'Voir le calendrier',
-    notesTitle: 'Pense-bête',
-    notesSub: 'Idées cadeaux, sorties, envies, à retrouver au bon moment.',
-    notesEmpty: 'Rien de noté pour l’instant. Une idée de cadeau, un resto à tester ? Note-la ici.',
-    notesCount: (n: number) => (n === 1 ? '1 idée en attente' : `${n} idées en attente`),
-    seeNotes: 'Ouvrir le pense-bête',
+    notesTitle: 'Notre carnet',
+    notesSub: 'Idées cadeaux, sorties, envies, pense-bêtes liés à une date.',
+    notesEmpty: 'Rien de noté pour l’instant. Une idée de cadeau, un resto à tester ? Note-le dans le carnet.',
+    notesCount: (n: number) => (n === 1 ? '1 note en cours' : `${n} notes en cours`),
+    seeNotes: 'Ouvrir le carnet',
     today: (d: Date) => `${FR_DAYS[d.getDay()]} ${d.getDate()} ${FR_MONTHS[d.getMonth()]}`,
     durNone: 'pas encore renseigné',
     durMonths: (_n: number) => 'mois',
@@ -138,11 +138,11 @@ const STR = {
     upcomingSub: 'The dates that matter, in the next 60 days.',
     upcomingEmpty: 'Nothing coming up. Add your dates in the calendar.',
     seeCalendar: 'See the calendar',
-    notesTitle: 'Notes',
-    notesSub: 'Gift ideas, outings, wishes, to find at the right time.',
-    notesEmpty: 'Nothing noted yet. A gift idea, a restaurant to try? Note it here.',
-    notesCount: (n: number) => (n === 1 ? '1 idea waiting' : `${n} ideas waiting`),
-    seeNotes: 'Open the notes',
+    notesTitle: 'Our notebook',
+    notesSub: 'Gift ideas, outings, wishes, reminders tied to a date.',
+    notesEmpty: 'Nothing noted yet. A gift idea, a restaurant to try? Write it in the notebook.',
+    notesCount: (n: number) => (n === 1 ? '1 note in progress' : `${n} notes in progress`),
+    seeNotes: 'Open the notebook',
     today: (d: Date) => `${EN_DAYS[d.getDay()]}, ${EN_MONTHS[d.getMonth()]} ${d.getDate()}`,
     durNone: 'not filled in yet',
     durMonths: (n: number) => (n === 1 ? 'month' : 'months'),
@@ -700,7 +700,7 @@ export function AccueilView() {
             <button
               type="button"
               className={styles.link}
-              onClick={() => router.push(p('/programme/pense-bete'))}
+              onClick={() => router.push(p('/programme/carnet'))}
               style={{ marginTop: 10 }}
             >
               {s.seeNotes}

@@ -99,8 +99,8 @@ const STR = {
     selectedEmpty: 'Rien de prévu ce jour-là.',
     addOnDay: 'Ajouter une date ce jour-là',
     gridHint: 'Un clic sur un jour pour le voir, un deuxième clic sur le même jour (ou un clic droit, un appui long sur téléphone) pour y ajouter une date.',
-    addIdea: 'Ajouter une idée pour cette date',
-    ideas: 'Idées',
+    addIdea: 'Ajouter une note pour cette date',
+    ideas: 'Notes',
     legendCouple: 'Notre couple',
     legendBirthday: 'Anniversaires',
     legendHoliday: 'Fêtes',
@@ -169,8 +169,8 @@ const STR = {
     selectedEmpty: 'Nothing planned that day.',
     addOnDay: 'Add a date on this day',
     gridHint: 'Tap a day to see it, tap the same day again (or right-click, or long-press on a phone) to add a date there.',
-    addIdea: 'Add an idea for this date',
-    ideas: 'Ideas',
+    addIdea: 'Add a note for this date',
+    ideas: 'Notes',
     legendCouple: 'Our relationship',
     legendBirthday: 'Birthdays',
     legendHoliday: 'Holidays',
@@ -430,7 +430,7 @@ export default function CalendrierPage() {
             </ul>
           ) : null}
           {withNotes ? (
-            <Link href={localePath(locale, `/programme/pense-bete?pour=${encodeURIComponent(ref)}`)} className={styles.link} style={{ display: 'inline-block', marginTop: 6, fontSize: 12.5 }}>
+            <Link href={localePath(locale, `/programme/carnet?pour=${encodeURIComponent(ref)}`)} className={styles.link} style={{ display: 'inline-block', marginTop: 6, fontSize: 12.5 }}>
               💡 {s.addIdea}
             </Link>
           ) : null}

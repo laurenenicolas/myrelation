@@ -17,7 +17,7 @@ const STR = {
     learnings: 'Mes apprentissages',
     calendar: 'Calendrier',
     calendarSoon: 'Une date importante arrive dans la semaine',
-    notes: 'Pense-bête',
+    notes: 'Carnet',
     results: 'Mes résultats',
     profile: 'Mon profil',
   },
@@ -28,7 +28,7 @@ const STR = {
     learnings: 'My learnings',
     calendar: 'Calendar',
     calendarSoon: 'An important date is coming up this week',
-    notes: 'Notes',
+    notes: 'Notebook',
     results: 'My results',
     profile: 'My profile',
   },
@@ -119,7 +119,7 @@ export function WindowChrome({ children }: { children: React.ReactNode }) {
               {s.calendar}
               {hasSoon ? <span className={styles.navDot} aria-label={s.calendarSoon} /> : null}
             </Link>
-            <Link href={localePath(locale, '/programme/pense-bete')} className={active('/programme/pense-bete')}>
+            <Link href={localePath(locale, '/programme/carnet')} className={active('/programme/carnet')}>
               {s.notes}
             </Link>
             {hasResults && (

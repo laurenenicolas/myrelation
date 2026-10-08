@@ -44,7 +44,7 @@ export const NOTE_CATEGORIES: CategoryMeta[] = [
   { key: 'activite', emoji: '🎒', label: { fr: 'Activité à deux', en: 'Activity together' }, bg: '#E7F2EC', deep: '#3F7560', dot: '#7FBF9C' },
   { key: 'voyage', emoji: '✈️', label: { fr: 'Voyage, envie', en: 'Trip, wish' }, bg: '#F1F7F9', deep: '#3F6B75', dot: '#5A8B97' },
   { key: 'parole', emoji: '💬', label: { fr: 'À lui dire', en: 'To tell them' }, bg: '#F1ECF8', deep: '#6E5AA8', dot: '#9B7EC8' },
-  { key: 'autre', emoji: '📝', label: { fr: 'Autre', en: 'Other' }, bg: '#F3ECE4', deep: '#6B5E52', dot: '#B6AE9F' },
+  { key: 'autre', emoji: '📝', label: { fr: 'Note', en: 'Note' }, bg: '#F3ECE4', deep: '#6B5E52', dot: '#B6AE9F' },
 ];
 
 export function categoryMeta(key: NoteCategory): CategoryMeta {
