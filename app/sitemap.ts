@@ -3,6 +3,7 @@ import { profiles } from './[locale]/test/lib/quiz-data';
 import { dimensionPages } from '../content/dimensions';
 import { blogPosts } from '../content/blog';
 import { authorPages } from '../content/recherche';
+import { LIVE_GAMES } from '../lib/jeux/registry';
 import { EN_PUBLIC } from '../lib/i18n';
 
 const base = 'https://www.mylovelab.fr';
@@ -37,6 +38,7 @@ const UPDATED: Record<string, string> = {
   '/dimensions': '2026-09-25',
   '/blog': '2026-09-15',
   '/recherche': '2026-09-27',
+  '/jeux': '2026-10-08',
   portraits: '2026-09-24',
 };
 const d = (path: string) => new Date(UPDATED[path]);
@@ -89,10 +91,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...authorPages.flatMap((a) => page(`/recherche/${a.slug}`, new Date(a.updated), 'monthly', 0.7)),
   ];
 
+  // Les jeux de couple : le hub + une page par jeu jouable.
+  const jeux: MetadataRoute.Sitemap = [
+    ...page('/jeux', d('/jeux'), 'weekly', 0.8),
+    ...LIVE_GAMES.flatMap((g) => page(`/jeux/${g.slug}`, d('/jeux'), 'monthly', 0.7)),
+  ];
+
   // Les 24 portraits relationnels : pages statiques rendues côté serveur.
   const portraits: MetadataRoute.Sitemap = profiles.flatMap((p) =>
     page(`/test/portrait/${p.id}`, d('portraits'), 'monthly', 0.6),
   );
 
-  return [...statics, ...dimensions, ...blog, ...recherche, ...portraits];
+  return [...statics, ...dimensions, ...blog, ...recherche, ...jeux, ...portraits];
 }

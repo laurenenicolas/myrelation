@@ -1,0 +1,62 @@
+# Mots et expressions interdits dans les cartes des jeux (un par ligne, insensible à la casse).
+# Le contrôle scripts/jeux-check.ps1 signale toute carte qui en contient un, dans le texte
+# français ou anglais. Les commentaires commencent par #.
+# Corps et poids en négatif, comparaisons blessantes
+plus mince
+plus gros
+plus grosse
+trop gros
+trop grosse
+trop maigre
+moche
+laid
+laide
+ton poids
+your weight
+fat
+ugly
+skinny
+# Ex et comparaisons avec d'autres personnes réelles
+ton ex
+ta ex
+mon ex
+your ex
+my ex
+# Argent chiffré
+euros
+€
+dollars
+$
+# Santé, maladie
+maladie
+cancer
+dépression
+therapy
+illness
+# Substances
+drogue
+drugs
+cocaïne
+cocaine
+# Violence, humiliation
+humilier
+humiliate
+gifle
+slap
+frapper
+# Infidélité explicite
+tromper
+tromperie
+cheat
+cheating
+# Sexuellement explicite (le niveau coquin reste suggestif)
+sexe
+sex
+sexuel
+sexual
+orgasme
+orgasm
+nu
+nue
+naked
+nude

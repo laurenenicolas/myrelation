@@ -51,8 +51,8 @@ const STR = {
     pillSolid: 'solide',
     pillToStrengthen: 'à renforcer',
     pillFragile: 'fragile',
-    modJeuxTitle: 'Jeux en couple',
-    modJeuxDesc: 'À deux, sans téléphone',
+    modJeuxTitle: 'Jeux à deux',
+    modJeuxDesc: 'Sur un seul téléphone, dans la même pièce',
     modMasterTitle: 'Masterclass',
     modMasterDesc: 'Des thérapeutes, en vidéo',
     modPodcastsTitle: 'Podcasts',
@@ -123,8 +123,8 @@ const STR = {
     pillSolid: 'solid',
     pillToStrengthen: 'to strengthen',
     pillFragile: 'fragile',
-    modJeuxTitle: 'Couple games',
-    modJeuxDesc: 'Together, no phones',
+    modJeuxTitle: 'Games for two',
+    modJeuxDesc: 'On a single phone, in the same room',
     modMasterTitle: 'Masterclass',
     modMasterDesc: 'Therapists, on video',
     modPodcastsTitle: 'Podcasts',
@@ -232,6 +232,7 @@ const UPCOMING_MODULES: ModuleItem[] = [
   },
   {
     key: 'jeux',
+    href: '/jeux',
     icon: (
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
         <rect x="3" y="6" width="9" height="9" rx="2" />
