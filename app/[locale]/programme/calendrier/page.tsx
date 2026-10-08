@@ -30,10 +30,14 @@ import {
   kindEmoji,
   parseIcs,
   prepareImport,
+  occurrenceRef,
   type ImportantDate,
   type Occurrence,
   type DateKind,
 } from '../lib/dates';
+import { notesForRef, notesSummaryForExport } from '../lib/notes';
+import Link from 'next/link';
+import { localePath } from '../../../../lib/i18n';
 
 const STR = {
   fr: {
@@ -95,6 +99,8 @@ const STR = {
     selectedEmpty: 'Rien de prévu ce jour-là.',
     addOnDay: 'Ajouter une date ce jour-là',
     gridHint: 'Un clic sur un jour pour le voir, un deuxième clic sur le même jour (ou un clic droit, un appui long sur téléphone) pour y ajouter une date.',
+    addIdea: 'Ajouter une idée pour cette date',
+    ideas: 'Idées',
     legendCouple: 'Notre couple',
     legendBirthday: 'Anniversaires',
     legendHoliday: 'Fêtes',
@@ -163,6 +169,8 @@ const STR = {
     selectedEmpty: 'Nothing planned that day.',
     addOnDay: 'Add a date on this day',
     gridHint: 'Tap a day to see it, tap the same day again (or right-click, or long-press on a phone) to add a date there.',
+    addIdea: 'Add an idea for this date',
+    ideas: 'Ideas',
     legendCouple: 'Our relationship',
     legendBirthday: 'Birthdays',
     legendHoliday: 'Holidays',
@@ -210,7 +218,10 @@ export default function CalendrierPage() {
   const removeDate = useProgrammeStore((st) => st.removeDate);
   const toggleHoliday = useProgrammeStore((st) => st.toggleHoliday);
   const seedDates = useProgrammeStore((st) => st.seedDates);
+  const notes = useProgrammeStore((st) => st.notes);
   const answers = useQuizStore((st) => st.answers);
+  // Idées du pense-bête jointes aux rappels exportés.
+  const extraForExport = (ref: string) => notesSummaryForExport(notes, ref, locale);
 
   const quizDates = useMemo(
     () => ({
@@ -350,11 +361,11 @@ export default function CalendrierPage() {
     if (editing && editing !== 'new' && editing.id === item.id) closeForm();
   }
   function downloadAll() {
-    downloadTextFile(locale === 'en' ? 'mylovelab-our-dates.ics' : 'mylovelab-nos-dates.ics', buildIcs(dates, holidaysOn, locale, today));
+    downloadTextFile(locale === 'en' ? 'mylovelab-our-dates.ics' : 'mylovelab-nos-dates.ics', buildIcs(dates, holidaysOn, locale, today, extraForExport));
   }
   function downloadOne(o: Occurrence) {
     const base = (o.title || 'date').toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-    downloadTextFile(`mylovelab-${base || 'date'}.ics`, buildSingleIcs(o, locale));
+    downloadTextFile(`mylovelab-${base || 'date'}.ics`, buildSingleIcs(o, locale, extraForExport));
   }
   async function onImportFile(e: React.ChangeEvent<HTMLInputElement>) {
     const file = e.target.files?.[0];
@@ -386,22 +397,43 @@ export default function CalendrierPage() {
     { kind: 'custom', label: s.legendCustom },
   ];
 
-  function renderRow(o: Occurrence) {
+  function renderRow(o: Occurrence, withNotes = false) {
     const days = daysBetween(today, o.date);
     const c = KIND_COLORS[o.kind];
     const nth = nthLabel(o, locale);
     const gUrl = googleCalendarUrl(o, locale);
+    const ref = occurrenceRef(o);
+    const linked = notesForRef(notes, ref).filter((n) => !n.done);
     return (
-      <li key={`${o.iso}-${o.item?.id ?? o.holiday?.key}`} className={styles.calRow}>
+      <li key={`${o.iso}-${o.item?.id ?? o.holiday?.key}`} className={styles.calRow} style={withNotes ? { flexWrap: 'wrap' } : undefined}>
         <span className={styles.calEmoji} style={{ background: c.bg }} aria-hidden="true">
           {o.emoji}
         </span>
         <div className={styles.calRowBody}>
-          <div className={styles.calRowTitle}>{o.title}</div>
+          <div className={styles.calRowTitle}>
+            {o.title}
+            {linked.length > 0 ? (
+              <span className={styles.noteBadge} title={s.ideas} aria-label={`${linked.length} ${s.ideas}`}>
+                💡 {linked.length}
+              </span>
+            ) : null}
+          </div>
           <div className={styles.calRowMeta}>
             {formatLongDate(o.date, locale)}
             {nth ? ` · ${nth}` : ''}
           </div>
+          {withNotes && linked.length > 0 ? (
+            <ul style={{ margin: '6px 0 0', paddingLeft: 18, fontSize: 12.5, color: 'var(--ink)', lineHeight: 1.5 }}>
+              {linked.map((n) => (
+                <li key={n.id}>{n.text}</li>
+              ))}
+            </ul>
+          ) : null}
+          {withNotes ? (
+            <Link href={localePath(locale, `/programme/pense-bete?pour=${encodeURIComponent(ref)}`)} className={styles.link} style={{ display: 'inline-block', marginTop: 6, fontSize: 12.5 }}>
+              💡 {s.addIdea}
+            </Link>
+          ) : null}
         </div>
         <span className={styles.calCountdown} style={{ background: c.bg, color: c.deep }}>
           {countdownLabel(days, locale)}
@@ -554,7 +586,7 @@ export default function CalendrierPage() {
                   {selectedList.length === 0 ? (
                     <p style={{ fontSize: 13, color: 'var(--ink-soft)', margin: 0 }}>{s.selectedEmpty}</p>
                   ) : (
-                    <ul className={styles.calList}>{selectedList.map(renderRow)}</ul>
+                    <ul className={styles.calList}>{selectedList.map((o) => renderRow(o, true))}</ul>
                   )}
                 </div>
               ) : null}
@@ -572,7 +604,7 @@ export default function CalendrierPage() {
                 <p style={{ fontSize: 13, color: 'var(--ink-soft)', margin: 0 }}>{s.upcomingEmpty}</p>
               ) : (
                 <>
-                  <ul className={styles.calList}>{visibleUpcoming.map(renderRow)}</ul>
+                  <ul className={styles.calList}>{visibleUpcoming.map((o) => renderRow(o))}</ul>
                   {upcomingList.length > 8 ? (
                     <button type="button" className={styles.link} style={{ marginTop: 12 }} onClick={() => setShowAll((v) => !v)}>
                       {showAll ? s.showLess : s.showMore}

@@ -1584,6 +1584,105 @@ input[type=range].progRange::-moz-range-thumb {
   .calMonth { font-size: 18px; }
 }
 
+/* ------------------------------------------------------------------ */
+/* Pense-bête (/programme/pense-bete)                                   */
+/* ------------------------------------------------------------------ */
+.noteChips { display: flex; flex-wrap: wrap; gap: 6px; }
+.noteChip {
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 500;
+  padding: 6px 11px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: #fff;
+  color: var(--ink);
+  cursor: pointer;
+  white-space: nowrap;
+}
+.noteChip:hover { border-color: var(--rose); }
+.noteChipOn { font-weight: 600; }
+.noteGrid {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+@media (max-width: 640px) { .noteGrid { grid-template-columns: minmax(0, 1fr); } }
+.noteCard {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--rose);
+  border-radius: 14px;
+  padding: 12px 14px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+.noteCardDone { opacity: 0.6; }
+.noteCardDone .noteText { text-decoration: line-through; }
+.noteHead { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.noteCat {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 9px;
+  border-radius: 999px;
+}
+.notePinned { font-size: 13px; }
+.noteText { margin: 0; font-size: 15px; font-weight: 600; color: var(--ink); line-height: 1.4; overflow-wrap: anywhere; }
+.noteDetails { margin: 0; font-size: 13px; color: var(--ink-soft); line-height: 1.5; white-space: pre-wrap; overflow-wrap: anywhere; }
+.noteLinked {
+  display: inline-block;
+  font-size: 12px;
+  color: var(--rose-700, #B12541);
+  background: #FCEDEF;
+  padding: 4px 9px;
+  border-radius: 999px;
+  text-decoration: none;
+  width: fit-content;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.noteLinked:hover { text-decoration: underline; }
+.noteFoot { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 4px; padding-top: 8px; border-top: 1px solid var(--line); }
+.notePrompt {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  text-align: left;
+  font-family: inherit;
+  font-size: 14px;
+  color: var(--ink);
+  background: #FFF8F0;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 9px 12px;
+  cursor: pointer;
+}
+.notePrompt:hover { border-color: var(--rose); }
+.noteBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #6E5AA8;
+  background: #F1ECF8;
+  padding: 2px 7px;
+  border-radius: 999px;
+  margin-left: 6px;
+  vertical-align: middle;
+}
+
 /* CTA bêta : boutons côte à côte sur desktop, empilés sur mobile */
 @media (min-width: 540px) {
   .betaActions {

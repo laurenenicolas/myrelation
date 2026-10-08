@@ -9,6 +9,7 @@ import { getProgram, nextSessionFor } from '../../lib/program';
 import type { DimensionKey } from '../../lib/types';
 import { genderize, capitalizeFirst } from '../../lib/accord';
 import { upcoming, startOfDay, daysBetween, countdownLabel, formatLongDate } from '../../lib/dates';
+import { sortNotes, categoryMeta } from '../../lib/notes';
 import { localePath, pick } from '../../../../../lib/i18n';
 import { useLocale } from '../../../../../components/i18n/LocaleProvider';
 import styles from '../../programme.module.css';
@@ -65,6 +66,11 @@ const STR = {
     upcomingSub: 'Les dates qui comptent, dans les 60 prochains jours.',
     upcomingEmpty: 'Rien de prévu bientôt. Ajoute vos dates dans le calendrier.',
     seeCalendar: 'Voir le calendrier',
+    notesTitle: 'Pense-bête',
+    notesSub: 'Idées cadeaux, sorties, envies, à retrouver au bon moment.',
+    notesEmpty: 'Rien de noté pour l’instant. Une idée de cadeau, un resto à tester ? Note-la ici.',
+    notesCount: (n: number) => (n === 1 ? '1 idée en attente' : `${n} idées en attente`),
+    seeNotes: 'Ouvrir le pense-bête',
     today: (d: Date) => `${FR_DAYS[d.getDay()]} ${d.getDate()} ${FR_MONTHS[d.getMonth()]}`,
     durNone: 'pas encore renseigné',
     durMonths: (_n: number) => 'mois',
@@ -132,6 +138,11 @@ const STR = {
     upcomingSub: 'The dates that matter, in the next 60 days.',
     upcomingEmpty: 'Nothing coming up. Add your dates in the calendar.',
     seeCalendar: 'See the calendar',
+    notesTitle: 'Notes',
+    notesSub: 'Gift ideas, outings, wishes, to find at the right time.',
+    notesEmpty: 'Nothing noted yet. A gift idea, a restaurant to try? Note it here.',
+    notesCount: (n: number) => (n === 1 ? '1 idea waiting' : `${n} ideas waiting`),
+    seeNotes: 'Open the notes',
     today: (d: Date) => `${EN_DAYS[d.getDay()]}, ${EN_MONTHS[d.getMonth()]} ${d.getDate()}`,
     durNone: 'not filled in yet',
     durMonths: (n: number) => (n === 1 ? 'month' : 'months'),
@@ -325,6 +336,10 @@ export function AccueilView() {
   const holidaysOn = useProgrammeStore((s) => s.holidaysOn);
   const todayDate = startOfDay(new Date());
   const upcomingDates = upcoming(storedDates, holidaysOn, locale, todayDate, 60).slice(0, 3);
+  // Pense-bête : les 3 idées les plus récentes non faites (épinglées d'abord).
+  const notes = useProgrammeStore((s) => s.notes);
+  const pendingNotes = sortNotes(notes).filter((n) => !n.done);
+  const latestNotes = pendingNotes.slice(0, 3);
   const meteoHistory = useProgrammeStore((s) => s.meteoHistory);
   const addMeteo = useProgrammeStore((s) => s.addMeteo);
   // Météo du jour uniquement : hier ne compte plus, et la saisie faite
@@ -653,6 +668,42 @@ export function AccueilView() {
               style={{ marginTop: 10 }}
             >
               {s.seeCalendar}
+            </button>
+          </div>
+
+          {/* Pense-bête : idées en attente */}
+          <div className={styles.card}>
+            <h3>{s.notesTitle}</h3>
+            <div className={styles.hSub}>{s.notesSub}</div>
+            {latestNotes.length === 0 ? (
+              <p style={{ fontSize: 12.5, color: 'var(--ink-soft)', margin: 0, lineHeight: 1.5 }}>{s.notesEmpty}</p>
+            ) : (
+              <>
+                <ul className={styles.calList}>
+                  {latestNotes.map((n) => {
+                    const c = categoryMeta(n.category);
+                    return (
+                      <li key={n.id} className={styles.calRow} style={{ padding: '9px 11px' }}>
+                        <span className={styles.calEmoji} style={{ background: c.bg, width: 32, height: 32, fontSize: 16 }} aria-hidden="true">
+                          {c.emoji}
+                        </span>
+                        <div className={styles.calRowBody}>
+                          <div className={styles.calRowTitle} style={{ fontSize: 13.5, whiteSpace: 'normal' }}>{n.text}</div>
+                        </div>
+                      </li>
+                    );
+                  })}
+                </ul>
+                <p style={{ fontSize: 12, color: 'var(--ink-soft)', margin: '8px 0 0' }}>{s.notesCount(pendingNotes.length)}</p>
+              </>
+            )}
+            <button
+              type="button"
+              className={styles.link}
+              onClick={() => router.push(p('/programme/pense-bete'))}
+              style={{ marginTop: 10 }}
+            >
+              {s.seeNotes}
             </button>
           </div>
 

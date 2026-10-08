@@ -3,6 +3,7 @@ import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
 import type { UserProfile, DimensionKey } from './types';
 import { DEFAULT_HOLIDAYS_ON, newDateId, type ImportantDate } from './dates';
+import { newNoteId, type Note } from './notes';
 
 type SessionProgress = {
   sessionId: string;
@@ -165,6 +166,15 @@ interface ProgrammeState {
   seedDates: (items: Omit<ImportantDate, 'id'>[]) => void;
   /** Ajout en lot (import d'un fichier .ics) */
   addDates: (items: Omit<ImportantDate, 'id'>[]) => void;
+
+  /* ----- Pense-bête ----- */
+
+  notes: Note[];
+  addNote: (n: Omit<Note, 'id' | 'createdAt' | 'done' | 'pinned'> & Partial<Pick<Note, 'done' | 'pinned'>>) => string;
+  updateNote: (id: string, patch: Partial<Omit<Note, 'id' | 'createdAt'>>) => void;
+  removeNote: (id: string) => void;
+  toggleNoteDone: (id: string) => void;
+  toggleNotePinned: (id: string) => void;
 
   reset: () => void;
 }
@@ -344,6 +354,34 @@ export const useProgrammeStore = create<ProgrammeState>()(
       addDates: (items) =>
         set((s) => ({ dates: [...s.dates, ...items.map((it) => ({ ...it, id: newDateId() }))] })),
 
+      /* ----- Pense-bête ----- */
+
+      notes: [],
+      addNote: (n) => {
+        const id = newNoteId();
+        const note: Note = {
+          text: n.text,
+          details: n.details,
+          category: n.category,
+          linkedDate: n.linkedDate,
+          done: n.done ?? false,
+          pinned: n.pinned ?? false,
+          id,
+          createdAt: new Date().toISOString(),
+        };
+        set((s) => ({ notes: [note, ...s.notes] }));
+        return id;
+      },
+      updateNote: (id, patch) =>
+        set((s) => ({
+          notes: s.notes.map((n) => (n.id === id ? { ...n, ...patch, id, updatedAt: new Date().toISOString() } : n)),
+        })),
+      removeNote: (id) => set((s) => ({ notes: s.notes.filter((n) => n.id !== id) })),
+      toggleNoteDone: (id) =>
+        set((s) => ({ notes: s.notes.map((n) => (n.id === id ? { ...n, done: !n.done, updatedAt: new Date().toISOString() } : n)) })),
+      toggleNotePinned: (id) =>
+        set((s) => ({ notes: s.notes.map((n) => (n.id === id ? { ...n, pinned: !n.pinned } : n)) })),
+
       reset: () =>
         set({
           profile: initialProfile,
@@ -361,6 +399,7 @@ export const useProgrammeStore = create<ProgrammeState>()(
           dates: [],
           holidaysOn: DEFAULT_HOLIDAYS_ON,
           datesSeeded: false,
+          notes: [],
         }),
     }),
     { name: 'myrelation_programme_state_v1' },

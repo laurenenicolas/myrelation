@@ -446,7 +446,14 @@ function describe(o: Occurrence, locale: Locale): string {
  * annuelles ; les fêtes mobiles (Pâques, fête des mères…) sont écrites
  * pour les cinq prochaines années.
  */
-export function buildIcs(items: ImportantDate[], holidaysOn: string[], locale: Locale, today: Date): string {
+export function buildIcs(
+  items: ImportantDate[],
+  holidaysOn: string[],
+  locale: Locale,
+  today: Date,
+  /** Texte supplémentaire par date (ex. idées du pense-bête), clé = id de date ou `holiday:<clé>` */
+  extra?: (ref: string) => string,
+): string {
   const stamp = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
   const name = locale === 'en' ? 'MyLoveLab · our dates' : 'MyLoveLab · nos dates';
   const lines: string[] = [
@@ -482,7 +489,7 @@ export function buildIcs(items: ImportantDate[], holidaysOn: string[], locale: L
           uid: `mylovelab-${it.id}@mylovelab.fr`,
           start,
           summary: `${occ.emoji} ${it.title}`,
-          description: describe(occ, locale),
+          description: [extra?.(it.id) ?? '', describe(occ, locale)].filter(Boolean).join('\n\n'),
           yearly: it.yearly,
           reminders: it.reminders,
         },
@@ -494,12 +501,13 @@ export function buildIcs(items: ImportantDate[], holidaysOn: string[], locale: L
   for (const h of HOLIDAYS) {
     if (!holidaysOn.includes(h.key)) continue;
     const title = `${h.emoji} ${h.name[locale] ?? h.name.fr}`;
+    const description = extra?.(`holiday:${h.key}`) ?? '';
     if (!holidayIsMovable(h)) {
       let start = holidayDateInYear(h, year);
       if (start < startOfDay(today)) start = holidayDateInYear(h, year + 1);
       lines.push(
         ...icsEvent(
-          { uid: `mylovelab-holiday-${h.key}@mylovelab.fr`, start, summary: title, description: '', yearly: true, reminders: [7, 1] },
+          { uid: `mylovelab-holiday-${h.key}@mylovelab.fr`, start, summary: title, description, yearly: true, reminders: [7, 1] },
           locale,
           stamp,
         ),
@@ -510,7 +518,7 @@ export function buildIcs(items: ImportantDate[], holidaysOn: string[], locale: L
         if (start < startOfDay(today)) continue;
         lines.push(
           ...icsEvent(
-            { uid: `mylovelab-holiday-${h.key}-${y}@mylovelab.fr`, start, summary: title, description: '', yearly: false, reminders: [7, 1] },
+            { uid: `mylovelab-holiday-${h.key}-${y}@mylovelab.fr`, start, summary: title, description, yearly: false, reminders: [7, 1] },
             locale,
             stamp,
           ),
@@ -523,10 +531,16 @@ export function buildIcs(items: ImportantDate[], holidaysOn: string[], locale: L
 }
 
 /** Fichier .ics d'une seule occurrence (annuelle si la date l'est). */
-export function buildSingleIcs(o: Occurrence, locale: Locale): string {
+/** Référence d'une occurrence pour le pense-bête : id de la date, ou `holiday:<clé>`. */
+export function occurrenceRef(o: Occurrence): string {
+  return o.item ? o.item.id : `holiday:${o.holiday?.key ?? ''}`;
+}
+
+export function buildSingleIcs(o: Occurrence, locale: Locale, extra?: (ref: string) => string): string {
   const stamp = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
   const yearly = o.item ? o.item.yearly : o.holiday ? !holidayIsMovable(o.holiday) : false;
   const uid = o.item ? `mylovelab-${o.item.id}@mylovelab.fr` : `mylovelab-holiday-${o.holiday?.key}-${o.iso}@mylovelab.fr`;
+  const description = [extra?.(occurrenceRef(o)) ?? '', describe(o, locale)].filter(Boolean).join('\n\n');
   const lines = [
     'BEGIN:VCALENDAR',
     'VERSION:2.0',
@@ -534,7 +548,7 @@ export function buildSingleIcs(o: Occurrence, locale: Locale): string {
     'CALSCALE:GREGORIAN',
     'METHOD:PUBLISH',
     ...icsEvent(
-      { uid, start: o.date, summary: `${o.emoji} ${o.title}`, description: describe(o, locale), yearly, reminders: o.reminders },
+      { uid, start: o.date, summary: `${o.emoji} ${o.title}`, description, yearly, reminders: o.reminders },
       locale,
       stamp,
     ),
