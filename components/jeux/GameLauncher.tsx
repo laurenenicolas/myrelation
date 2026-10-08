@@ -19,6 +19,8 @@ export function GameLauncher({ slug }: { slug: string }) {
   const s = pick(STR, locale);
   const game = getGame(slug);
   const [open, setOpen] = useState(false);
+  // Incrémenté à chaque fermeture : le panneau « gardé » est remonté et relit le stockage.
+  const [session, setSession] = useState(0);
   const Comp = GAME_COMPONENTS[slug];
   const Saved = SAVED_PANELS[slug];
 
@@ -55,8 +57,16 @@ export function GameLauncher({ slug }: { slug: string }) {
         </button>
         <p className="jx-play-note">{s.note}</p>
       </div>
-      {Saved ? <Saved slug={slug} /> : null}
-      {open ? <Comp game={game} onQuit={() => setOpen(false)} /> : null}
+      {Saved ? <Saved key={session} slug={slug} /> : null}
+      {open ? (
+        <Comp
+          game={game}
+          onQuit={() => {
+            setOpen(false);
+            setSession((n) => n + 1);
+          }}
+        />
+      ) : null}
     </>
   );
 }

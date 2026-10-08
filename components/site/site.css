@@ -27,6 +27,8 @@
 .site-header .brand-mark img { width: 36px; height: 36px; object-fit: contain; }
 .site-header .brand-word { font-weight: 700; font-size: 18px; letter-spacing: -0.04em; color: #2A2A2A; line-height: 1; }
 .site-header .brand-word .accent { color: #E63E5C; font-weight: 800; }
+/* Petits écrans : logo seul, sinon le sélecteur de langue recouvre le nom. */
+@media (max-width: 420px) { .site-header .brand-word { display: none; } }
 
 /* Pages éditoriales (à propos, méthode) */
 .kicker-small {
