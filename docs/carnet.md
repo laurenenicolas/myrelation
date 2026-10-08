@@ -1,4 +1,6 @@
-# Notre carnet (programme)
+# Carnet (programme)
+
+Titre de page et carte d'accueil : « Carnet » tout court (Laurène, 8 oct. : « pas "notre", c'est un truc perso »). Le carnet est personnel, pas partagé avec l'autre.
 
 Page `/programme/carnet` (et `/en/programme/carnet`), créée le 8 octobre 2026 sous le nom « Pense-bête » puis renommée « Carnet » le même jour à la demande de Laurène (terme jugé trop familier). Demande d'origine : « des notes qu'on puisse se mettre : idées de cadeaux, "cette date-là faut que je fasse ça", idées d'activité… ». Accessible depuis l'onglet « Carnet » du programme, la carte « Notre carnet » de l'accueil et le calendrier (« Ajouter une note pour cette date »).
 

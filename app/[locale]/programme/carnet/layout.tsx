@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { isLocale } from '../../../../lib/i18n';
 
 // Espace personnel rendu côté client : pas de contenu à indexer.
-const TITLES = { fr: 'Notre carnet', en: 'Our notebook' };
+const TITLES = { fr: 'Carnet', en: 'Notebook' };
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;

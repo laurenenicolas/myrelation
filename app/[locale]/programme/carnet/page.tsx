@@ -21,8 +21,8 @@ import {
 
 const STR = {
   fr: {
-    title: 'Notre carnet',
-    sub: 'Un carnet pour vous deux : idées cadeaux, sorties à tester, envies, choses à dire, et les pense-bêtes liés à une date. Tout reste sur cet appareil.',
+    title: 'Carnet',
+    sub: 'Ton carnet à toi : idées cadeaux, sorties à tester, envies, choses à dire, et les pense-bêtes liés à une date. Tout reste sur cet appareil, personne d’autre ne le voit.',
     newNote: 'Nouvelle note',
     editNote: 'Modifier la note',
     fTitle: 'Titre',
@@ -63,8 +63,8 @@ const STR = {
     privacy: 'Ces notes restent dans ton navigateur. Rien n’est envoyé à MyLoveLab.',
   },
   en: {
-    title: 'Our notebook',
-    sub: 'A notebook for the two of you: gift ideas, places to try, wishes, things to say, and reminders tied to a date. Everything stays on this device.',
+    title: 'Notebook',
+    sub: 'Your own notebook: gift ideas, places to try, wishes, things to say, and reminders tied to a date. Everything stays on this device, nobody else sees it.',
     newNote: 'New note',
     editNote: 'Edit the note',
     fTitle: 'Title',
