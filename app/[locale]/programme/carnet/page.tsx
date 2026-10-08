@@ -415,11 +415,11 @@ export default function CarnetPage() {
               >
                 <label className={styles.calLabel}>
                   {s.fTitle}
-                  <input ref={titleRef} className={styles.calInput} value={draft.text} onChange={(e) => setDraft({ ...draft, text: e.target.value })} placeholder={s.fTitlePlaceholder} maxLength={120} style={{ fontSize: 15 }} />
+                  <input ref={titleRef} className={styles.calInput} value={draft.text} onChange={(e) => { const v = e.target.value; setDraft((d) => ({ ...d, text: v })); }} placeholder={s.fTitlePlaceholder} maxLength={120} style={{ fontSize: 15 }} />
                 </label>
                 <label className={styles.calLabel}>
                   {s.fBody}
-                  <textarea className={styles.calInput} rows={5} value={draft.details} onChange={(e) => setDraft({ ...draft, details: e.target.value })} placeholder={s.fBodyPlaceholder} maxLength={2000} />
+                  <textarea className={styles.calInput} rows={5} value={draft.details} onChange={(e) => { const v = e.target.value; setDraft((d) => ({ ...d, details: v })); }} placeholder={s.fBodyPlaceholder} maxLength={2000} />
                 </label>
                 <div className={styles.calLabel}>
                   {s.fCategory}
@@ -434,7 +434,7 @@ export default function CarnetPage() {
                           aria-checked={on}
                           className={`${styles.noteChip} ${on ? styles.noteChipOn : ''}`}
                           style={on ? { background: c.bg, color: c.deep, borderColor: c.dot } : undefined}
-                          onClick={() => setDraft({ ...draft, category: c.key })}
+                          onClick={() => setDraft((d) => ({ ...d, category: c.key }))}
                         >
                           <span aria-hidden="true">{c.emoji}</span> {c.label[locale] ?? c.label.fr}
                         </button>
@@ -444,7 +444,7 @@ export default function CarnetPage() {
                 </div>
                 <label className={styles.calLabel}>
                   {s.fDate}
-                  <select className={styles.calInput} value={draft.linkedDate} onChange={(e) => setDraft({ ...draft, linkedDate: e.target.value })}>
+                  <select className={styles.calInput} value={draft.linkedDate} onChange={(e) => { const v = e.target.value; setDraft((d) => ({ ...d, linkedDate: v })); }}>
                     <option value="">{s.noDate}</option>
                     {linkOptions.map((o) => (
                       <option key={o.ref} value={o.ref}>
@@ -455,7 +455,7 @@ export default function CarnetPage() {
                   </select>
                 </label>
                 <label className={styles.calCheck}>
-                  <input type="checkbox" checked={draft.pinned} onChange={(e) => setDraft({ ...draft, pinned: e.target.checked })} />
+                  <input type="checkbox" checked={draft.pinned} onChange={(e) => { const v = e.target.checked; setDraft((d) => ({ ...d, pinned: v })); }} />
                   {s.fPinned}
                 </label>
                 {draftError ? (
