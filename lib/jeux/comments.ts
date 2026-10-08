@@ -142,6 +142,28 @@ export function pickComment(percent: number, locale: Locale): Pair {
   return table[idx];
 }
 
+/** Titres par tranche de score de connaissance mutuelle (Devine ma réponse, Tu préfères pour toi). */
+export const KNOW_TITLES = {
+  fr: {
+    low: ['Il reste des mystères', 'Deux inconnus qui s’aiment', 'Tout reste à découvrir', 'Le couple surprise', 'Encore quelques chapitres à lire', 'Les explorateurs'],
+    mid: ['Vous vous devinez à moitié', 'Un bon début', 'Les apprentis devins', 'Presque sur la même page', 'Vous progressez', 'Le duo en rodage', 'Bien, mais pas encore télépathes'],
+    high: ['Vous vous connaissez bien', 'Les bons observateurs', 'Pas grand-chose ne vous échappe', 'Le duo attentif', 'Vous avez bien écouté', 'Les complices'],
+    top: ['Vous vous lisez dans les pensées', 'Les télépathes', 'Impossible de vous surprendre', 'Le couple détective', 'Vous vous connaissez par cœur', 'Les jumeaux de cœur'],
+  },
+  en: {
+    low: ['There are still mysteries', 'Two strangers in love', 'Everything left to discover', 'The surprise couple', 'A few chapters left to read', 'The explorers'],
+    mid: ['You half-guess each other', 'A good start', 'The apprentice mind-readers', 'Almost on the same page', 'You’re getting there', 'The duo in training', 'Good, but not telepathic yet'],
+    high: ['You know each other well', 'The keen observers', 'Not much gets past you', 'The attentive duo', 'You listened well', 'The accomplices'],
+    top: ['You read each other’s minds', 'The telepaths', 'Impossible to surprise you', 'The detective couple', 'You know each other by heart', 'Heart twins'],
+  },
+};
+
+export function knowTitle(percent: number, locale: Locale, key: string): string {
+  const t = KNOW_TITLES[locale];
+  const table = percent >= 90 ? t.top : percent >= 65 ? t.high : percent >= 40 ? t.mid : t.low;
+  return pickTitle(table, key);
+}
+
 /** Un titre dans une table, jamais le même que la fois d'avant pour cette clé. */
 export function pickTitle(titles: string[], key: string): string {
   if (titles.length === 0) return '';

@@ -1,0 +1,6426 @@
+{
+ "slug": "devine-ma-reponse",
+ "version": 1,
+ "items": [
+  {
+   "id": "dmr-0001",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 2,
+   "payload": {
+    "question": "Si je gagne une journée libre demain, je fais quoi ?",
+    "options": [
+     "Je dors jusqu’à midi",
+     "Je pars marcher quelque part",
+     "Je vois des amis",
+     "Je range enfin la maison"
+    ],
+    "follow_up": "Et toi, tu ferais quoi avec cette journée ?"
+   },
+   "en": {
+    "question": "If I win a free day tomorrow, what do I do?",
+    "options": [
+     "I sleep till noon",
+     "I go for a walk somewhere",
+     "I see friends",
+     "I finally tidy the house"
+    ],
+    "follow_up": "And you, what would you do with that day?"
+   }
+  },
+  {
+   "id": "dmr-0002",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 2,
+   "payload": {
+    "question": "Mon petit plaisir coupable un dimanche soir ?",
+    "options": [
+     "Une série déjà vue trois fois",
+     "Commander beaucoup trop à manger",
+     "Scroller une heure",
+     "Me coucher à 21 h"
+    ],
+    "follow_up": "Lequel on partage, en vrai ?"
+   },
+   "en": {
+    "question": "My guilty pleasure on a Sunday evening?",
+    "options": [
+     "A series I’ve seen three times",
+     "Ordering way too much food",
+     "Scrolling for an hour",
+     "Going to bed at 9 p.m."
+    ],
+    "follow_up": "Which one do we actually share?"
+   }
+  },
+  {
+   "id": "dmr-0003",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "Mon petit-déjeuner idéal, c’est plutôt…",
+    "options": [
+     "Sucré et copieux",
+     "Salé, avec des œufs",
+     "Juste un café, vite",
+     "Un brunch qui dure"
+    ],
+    "follow_up": "Et le dernier vrai petit-déj qu’on a pris ensemble ?"
+   },
+   "en": {
+    "question": "My ideal breakfast is more like…",
+    "options": [
+     "Sweet and generous",
+     "Savoury, with eggs",
+     "Just a quick coffee",
+     "A brunch that lingers"
+    ],
+    "follow_up": "And the last real breakfast we had together?"
+   }
+  },
+  {
+   "id": "dmr-0004",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "Ma saison préférée ?",
+    "options": [
+     "Le printemps",
+     "L’été",
+     "L’automne",
+     "L’hiver"
+    ],
+    "follow_up": "Qu’est-ce que tu aimes le plus dans celle-là ?"
+   },
+   "en": {
+    "question": "My favourite season?",
+    "options": [
+     "Spring",
+     "Summer",
+     "Autumn",
+     "Winter"
+    ],
+    "follow_up": "What do you love most about that one?"
+   }
+  },
+  {
+   "id": "dmr-0005",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "Le genre de film que je choisis quand c’est moi qui décide ?",
+    "options": [
+     "Une comédie",
+     "Un thriller",
+     "Un film d’amour",
+     "Un documentaire"
+    ]
+   },
+   "en": {
+    "question": "The kind of film I pick when it’s my choice?",
+    "options": [
+     "A comedy",
+     "A thriller",
+     "A love story",
+     "A documentary"
+    ]
+   }
+  },
+  {
+   "id": "dmr-0006",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "La musique que je mets en voiture, seul·e ?",
+    "options": [
+     "De la pop qui fait chanter",
+     "Du rap ou de l’électro",
+     "Des vieux tubes",
+     "Un podcast, pas de musique"
+    ],
+    "follow_up": "Chante-moi le refrain du moment."
+   },
+   "en": {
+    "question": "The music I put on in the car, alone?",
+    "options": [
+     "Pop you sing along to",
+     "Rap or electro",
+     "Old hits",
+     "A podcast, no music"
+    ],
+    "follow_up": "Sing me the chorus of the moment."
+   }
+  },
+  {
+   "id": "dmr-0007",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "Mon plat réconfort après une mauvaise journée ?",
+    "options": [
+     "Des pâtes au fromage",
+     "Une pizza",
+     "Un plat de mon enfance",
+     "Un dessert, rien d’autre"
+    ],
+    "follow_up": "Qui le prépare le mieux, toi ou moi ?"
+   },
+   "en": {
+    "question": "My comfort food after a bad day?",
+    "options": [
+     "Mac and cheese",
+     "A pizza",
+     "A dish from my childhood",
+     "Dessert, nothing else"
+    ],
+    "follow_up": "Who makes it best, you or me?"
+   }
+  },
+  {
+   "id": "dmr-0008",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "Mon idée de vacances parfaites ?",
+    "options": [
+     "La plage et rien d’autre",
+     "Une ville à explorer",
+     "La montagne et la marche",
+     "Un endroit perdu, sans réseau"
+    ],
+    "follow_up": "On part quand, et avec quel budget ?"
+   },
+   "en": {
+    "question": "My idea of perfect holidays?",
+    "options": [
+     "The beach and nothing else",
+     "A city to explore",
+     "Mountains and hiking",
+     "Somewhere remote, no signal"
+    ],
+    "follow_up": "When do we leave, and on what budget?"
+   }
+  },
+  {
+   "id": "dmr-0009",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "Ce que je fais en premier le matin ?",
+    "options": [
+     "Je regarde mon téléphone",
+     "Je bois un café ou un thé",
+     "Je file sous la douche",
+     "Je traîne au lit"
+    ]
+   },
+   "en": {
+    "question": "The first thing I do in the morning?",
+    "options": [
+     "I check my phone",
+     "I drink a coffee or tea",
+     "I rush to the shower",
+     "I lounge in bed"
+    ]
+   }
+  },
+  {
+   "id": "dmr-0010",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "Mon animal idéal, si on devait choisir ?",
+    "options": [
+     "Un chien",
+     "Un chat",
+     "Quelque chose de plus original",
+     "Aucun, des plantes"
+    ],
+    "follow_up": "Et son prénom, tu l’as déjà ?"
+   },
+   "en": {
+    "question": "My ideal pet, if we had to choose?",
+    "options": [
+     "A dog",
+     "A cat",
+     "Something more original",
+     "None, plants"
+    ],
+    "follow_up": "And its name, do you have it already?"
+   }
+  },
+  {
+   "id": "dmr-0011",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "Ma boisson quand on sort ?",
+    "options": [
+     "Un cocktail",
+     "Un verre de vin",
+     "Une bière",
+     "Sans alcool, un truc frais"
+    ]
+   },
+   "en": {
+    "question": "My drink when we go out?",
+    "options": [
+     "A cocktail",
+     "A glass of wine",
+     "A beer",
+     "Alcohol-free, something fresh"
+    ]
+   }
+  },
+  {
+   "id": "dmr-0012",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "Le dessert que je choisirais toujours ?",
+    "options": [
+     "Un fondant au chocolat",
+     "Une tarte aux fruits",
+     "Une glace",
+     "Du fromage, pas de dessert"
+    ],
+    "follow_up": "Le meilleur qu’on ait mangé ensemble ?"
+   },
+   "en": {
+    "question": "The dessert I’d always pick?",
+    "options": [
+     "A chocolate fondant",
+     "A fruit tart",
+     "Ice cream",
+     "Cheese, no dessert"
+    ],
+    "follow_up": "The best one we’ve had together?"
+   }
+  },
+  {
+   "id": "dmr-0013",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "Quand je suis en retard, c’est parce que…",
+    "options": [
+     "J’ai sous-estimé le trajet",
+     "J’ai fait une chose de plus",
+     "Je cherchais mes affaires",
+     "Je ne suis jamais en retard"
+    ],
+    "follow_up": "Raconte le dernier retard mémorable."
+   },
+   "en": {
+    "question": "When I’m late, it’s because…",
+    "options": [
+     "I underestimated the journey",
+     "I did one more thing",
+     "I was looking for my stuff",
+     "I’m never late"
+    ],
+    "follow_up": "Tell the last memorable lateness."
+   }
+  },
+  {
+   "id": "dmr-0014",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "Ma façon de ranger ?",
+    "options": [
+     "Tout a une place précise",
+     "Des piles qui ont un sens",
+     "Un grand ménage de temps en temps",
+     "Je laisse l’autre faire"
+    ]
+   },
+   "en": {
+    "question": "My way of tidying?",
+    "options": [
+     "Everything has a precise place",
+     "Piles that make sense",
+     "A big clean now and then",
+     "I let the other do it"
+    ]
+   }
+  },
+  {
+   "id": "dmr-0015",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "Le sport que je ferais si j’étais obligé·e ?",
+    "options": [
+     "De la course à pied",
+     "De la natation",
+     "Un sport collectif",
+     "Du yoga ou du stretching"
+    ],
+    "follow_up": "On s’y met ensemble ce mois-ci ?"
+   },
+   "en": {
+    "question": "The sport I’d do if I had to?",
+    "options": [
+     "Running",
+     "Swimming",
+     "A team sport",
+     "Yoga or stretching"
+    ],
+    "follow_up": "Shall we start together this month?"
+   }
+  },
+  {
+   "id": "dmr-0016",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "Ma soirée idéale un vendredi ?",
+    "options": [
+     "Un resto à deux",
+     "Des amis à la maison",
+     "Un film sous le plaid",
+     "Une sortie jusque tard"
+    ],
+    "follow_up": "On la programme pour ce vendredi ?"
+   },
+   "en": {
+    "question": "My ideal Friday night?",
+    "options": [
+     "A restaurant for two",
+     "Friends over at home",
+     "A film under the blanket",
+     "A night out till late"
+    ],
+    "follow_up": "Shall we plan it for this Friday?"
+   }
+  },
+  {
+   "id": "dmr-0017",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "Mon superpouvoir, si je pouvais en choisir un ?",
+    "options": [
+     "Voler",
+     "Être invisible",
+     "Lire dans les pensées",
+     "Arrêter le temps"
+    ],
+    "follow_up": "Et tu l’utiliserais sur moi en premier ?"
+   },
+   "en": {
+    "question": "My superpower, if I could pick one?",
+    "options": [
+     "Flying",
+     "Being invisible",
+     "Reading minds",
+     "Stopping time"
+    ],
+    "follow_up": "And would you use it on me first?"
+   }
+  },
+  {
+   "id": "dmr-0018",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "Ce que je commande au restaurant, presque toujours ?",
+    "options": [
+     "Le plat du jour",
+     "Toujours le même plat",
+     "Le truc le plus original",
+     "Ce que tu prends, pour goûter"
+    ]
+   },
+   "en": {
+    "question": "What I order at a restaurant, almost always?",
+    "options": [
+     "The dish of the day",
+     "Always the same dish",
+     "The most original thing",
+     "Whatever you get, to taste"
+    ]
+   }
+  },
+  {
+   "id": "dmr-0019",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "Mon rapport au téléphone en soirée ?",
+    "options": [
+     "Posé loin, je l’oublie",
+     "Dans la poche, je vérifie parfois",
+     "Sur la table, écran visible",
+     "Je le cherche toutes les dix minutes"
+    ],
+    "follow_up": "Et toi, tu dirais quoi de toi ?"
+   },
+   "en": {
+    "question": "My relationship with my phone on a night out?",
+    "options": [
+     "Put away, I forget it",
+     "In my pocket, I check sometimes",
+     "On the table, screen up",
+     "I look for it every ten minutes"
+    ],
+    "follow_up": "And you, what would you say about yourself?"
+   }
+  },
+  {
+   "id": "dmr-0020",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "La chose que je ne supporte pas dans une cuisine ?",
+    "options": [
+     "La vaisselle qui traîne",
+     "Le bruit du frigo ouvert",
+     "Qu’on goûte dans ma casserole",
+     "Le manque de place"
+    ]
+   },
+   "en": {
+    "question": "The thing I can’t stand in a kitchen?",
+    "options": [
+     "Dishes left lying around",
+     "The fridge-door beep",
+     "Someone tasting from my pan",
+     "Lack of space"
+    ]
+   }
+  },
+  {
+   "id": "dmr-0021",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "Ma façon de faire une valise ?",
+    "options": [
+     "Une liste, une semaine avant",
+     "La veille, calmement",
+     "Une heure avant, en courant",
+     "Je laisse l’autre vérifier"
+    ],
+    "follow_up": "Ce que j’oublie à chaque fois ?"
+   },
+   "en": {
+    "question": "My way of packing a suitcase?",
+    "options": [
+     "A list, a week ahead",
+     "The night before, calmly",
+     "An hour before, in a rush",
+     "I let the other check"
+    ],
+    "follow_up": "What I forget every time?"
+   }
+  },
+  {
+   "id": "dmr-0022",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "Quand je ne sais pas quoi faire, je…",
+    "options": [
+     "Regarde une série",
+     "Cuisine quelque chose",
+     "Appelle quelqu’un",
+     "Fais une sieste"
+    ]
+   },
+   "en": {
+    "question": "When I don’t know what to do, I…",
+    "options": [
+     "Watch a series",
+     "Cook something",
+     "Call someone",
+     "Take a nap"
+    ]
+   }
+  },
+  {
+   "id": "dmr-0023",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "Ma matière préférée à l’école ?",
+    "options": [
+     "Les langues ou le français",
+     "Les maths ou les sciences",
+     "Le sport",
+     "L’histoire ou l’art"
+    ],
+    "follow_up": "Et celle que je détestais ?"
+   },
+   "en": {
+    "question": "My favourite subject at school?",
+    "options": [
+     "Languages or literature",
+     "Maths or science",
+     "Sports",
+     "History or art"
+    ],
+    "follow_up": "And the one I hated?"
+   }
+  },
+  {
+   "id": "dmr-0024",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "Le métier que j’aurais fait dans une autre vie ?",
+    "options": [
+     "Un métier créatif",
+     "Un métier au grand air",
+     "Un métier qui soigne ou aide",
+     "Un métier qui voyage"
+    ],
+    "follow_up": "Il est encore temps ?"
+   },
+   "en": {
+    "question": "The job I’d have done in another life?",
+    "options": [
+     "A creative job",
+     "An outdoor job",
+     "A caring or helping job",
+     "A travelling job"
+    ],
+    "follow_up": "Is there still time?"
+   }
+  },
+  {
+   "id": "dmr-0025",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "Ce que je fais quand j’ai une bonne nouvelle ?",
+    "options": [
+     "Je t’appelle tout de suite",
+     "J’attends de te voir pour te le dire",
+     "Je le dis à tout le monde",
+     "Je la savoure seul·e d’abord"
+    ],
+    "follow_up": "La dernière bonne nouvelle, tu l’as apprise comment ?"
+   },
+   "en": {
+    "question": "What I do when I get good news?",
+    "options": [
+     "I call you right away",
+     "I wait to see you to tell you",
+     "I tell everyone",
+     "I savour it alone first"
+    ],
+    "follow_up": "The last piece of good news, how did you hear it?"
+   }
+  },
+  {
+   "id": "dmr-0026",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "Mon côté préféré du lit ?",
+    "options": [
+     "Près de la fenêtre",
+     "Près de la porte",
+     "Le milieu, en vrai",
+     "Ça dépend des nuits"
+    ]
+   },
+   "en": {
+    "question": "My favourite side of the bed?",
+    "options": [
+     "By the window",
+     "By the door",
+     "The middle, honestly",
+     "Depends on the night"
+    ]
+   }
+  },
+  {
+   "id": "dmr-0027",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "Ma manière d’aborder un dimanche pluvieux ?",
+    "options": [
+     "Grasse matinée et crêpes",
+     "Un musée ou une expo",
+     "Du rangement et des listes",
+     "Un grand jeu de société"
+    ],
+    "follow_up": "Ce dimanche, c’est ça ?"
+   },
+   "en": {
+    "question": "My way of handling a rainy Sunday?",
+    "options": [
+     "Lie-in and pancakes",
+     "A museum or an exhibition",
+     "Tidying and lists",
+     "A big board game"
+    ],
+    "follow_up": "This Sunday, is that the plan?"
+   }
+  },
+  {
+   "id": "dmr-0028",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "Le cadeau qui me fait le plus plaisir ?",
+    "options": [
+     "Une expérience à deux",
+     "Un objet que je voulais vraiment",
+     "Quelque chose de fait main",
+     "Une surprise que je n’attendais pas"
+    ],
+    "follow_up": "Le meilleur cadeau que tu m’aies fait ?"
+   },
+   "en": {
+    "question": "The gift that makes me happiest?",
+    "options": [
+     "An experience for two",
+     "An object I really wanted",
+     "Something handmade",
+     "A surprise I didn’t expect"
+    ],
+    "follow_up": "The best gift you’ve ever given me?"
+   }
+  },
+  {
+   "id": "dmr-0029",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "Quand il fait très chaud, je…",
+    "options": [
+     "Cherche l’ombre et l’eau",
+     "Reste dedans, volets fermés",
+     "Profite, j’adore ça",
+     "Me plains toute la journée"
+    ]
+   },
+   "en": {
+    "question": "When it’s very hot, I…",
+    "options": [
+     "Look for shade and water",
+     "Stay in, shutters closed",
+     "Enjoy it, I love it",
+     "Complain all day"
+    ]
+   }
+  },
+  {
+   "id": "dmr-0030",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "Ma manière de regarder une série ?",
+    "options": [
+     "Un épisode par soir, sagement",
+     "Toute la saison d’un coup",
+     "Je commence et j’oublie",
+     "Seulement avec toi"
+    ],
+    "follow_up": "La série qu’on doit finir ensemble ?"
+   },
+   "en": {
+    "question": "My way of watching a series?",
+    "options": [
+     "One episode a night, sensibly",
+     "The whole season at once",
+     "I start and forget",
+     "Only with you"
+    ],
+    "follow_up": "The series we have to finish together?"
+   }
+  },
+  {
+   "id": "dmr-0031",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "Dans une file d’attente, je…",
+    "options": [
+     "Regarde mon téléphone",
+     "Observe les gens",
+     "Parle à mon voisin",
+     "Râle intérieurement"
+    ]
+   },
+   "en": {
+    "question": "In a queue, I…",
+    "options": [
+     "Look at my phone",
+     "Watch people",
+     "Chat to my neighbour",
+     "Grumble inside"
+    ]
+   }
+  },
+  {
+   "id": "dmr-0032",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "Mon odeur préférée ?",
+    "options": [
+     "Le pain chaud",
+     "La pluie sur la terre",
+     "Le linge propre",
+     "Le café du matin"
+    ],
+    "follow_up": "Et la mienne, tu la décrirais comment ?"
+   },
+   "en": {
+    "question": "My favourite smell?",
+    "options": [
+     "Fresh bread",
+     "Rain on dry ground",
+     "Clean laundry",
+     "Morning coffee"
+    ],
+    "follow_up": "And mine, how would you describe it?"
+   }
+  },
+  {
+   "id": "dmr-0033",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "Ce que je ferais avec une grosse somme inattendue ?",
+    "options": [
+     "Un grand voyage",
+     "Je mets tout de côté",
+     "Je change quelque chose à la maison",
+     "J’en donne une partie"
+    ],
+    "follow_up": "On partirait où, dans ce cas ?"
+   },
+   "en": {
+    "question": "What I’d do with an unexpected windfall?",
+    "options": [
+     "A big trip",
+     "I put it all aside",
+     "I change something at home",
+     "I give some of it away"
+    ],
+    "follow_up": "Where would we go, in that case?"
+   }
+  },
+  {
+   "id": "dmr-0034",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "Mon jeu de société préféré ?",
+    "options": [
+     "Un jeu de stratégie",
+     "Un jeu d’ambiance qui fait rire",
+     "Un jeu de cartes classique",
+     "Un jeu coopératif"
+    ]
+   },
+   "en": {
+    "question": "My favourite board game?",
+    "options": [
+     "A strategy game",
+     "A party game that makes you laugh",
+     "A classic card game",
+     "A cooperative game"
+    ]
+   }
+  },
+  {
+   "id": "dmr-0035",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "Ma façon de fêter mon anniversaire ?",
+    "options": [
+     "Une grande fête",
+     "Un dîner avec les proches",
+     "Rien que nous deux",
+     "Je préfère l’oublier"
+    ],
+    "follow_up": "Pour le prochain, tu prévois quoi ?"
+   },
+   "en": {
+    "question": "My way of celebrating my birthday?",
+    "options": [
+     "A big party",
+     "Dinner with close ones",
+     "Just the two of us",
+     "I’d rather forget it"
+    ],
+    "follow_up": "For the next one, what are you planning?"
+   }
+  },
+  {
+   "id": "dmr-0036",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "Si je devais vivre ailleurs, ce serait…",
+    "options": [
+     "Au bord de la mer",
+     "Dans une grande capitale",
+     "À la campagne",
+     "Dans une autre langue, loin"
+    ],
+    "follow_up": "Et toi, tu me suivrais ?"
+   },
+   "en": {
+    "question": "If I had to live elsewhere, it would be…",
+    "options": [
+     "By the sea",
+     "In a big capital",
+     "In the countryside",
+     "In another language, far away"
+    ],
+    "follow_up": "And you, would you follow me?"
+   }
+  },
+  {
+   "id": "dmr-0037",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "Ma réaction devant une araignée ?",
+    "options": [
+     "Je la mets dehors calmement",
+     "Je t’appelle à l’aide",
+     "Je l’ignore, elle vit sa vie",
+     "Je quitte la pièce"
+    ]
+   },
+   "en": {
+    "question": "My reaction to a spider?",
+    "options": [
+     "I calmly put it outside",
+     "I call you for help",
+     "I ignore it, it’s living its life",
+     "I leave the room"
+    ]
+   }
+  },
+  {
+   "id": "dmr-0038",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "Mon rapport au sport, honnêtement ?",
+    "options": [
+     "J’adore, j’en ai besoin",
+     "J’y vais par devoir",
+     "Seulement si c’est à deux",
+     "Le canapé gagne souvent"
+    ],
+    "follow_up": "Et moi, tu dirais quoi ?"
+   },
+   "en": {
+    "question": "My relationship with sport, honestly?",
+    "options": [
+     "I love it, I need it",
+     "I go out of duty",
+     "Only if it’s together",
+     "The sofa often wins"
+    ],
+    "follow_up": "And me, what would you say?"
+   }
+  },
+  {
+   "id": "dmr-0039",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "Dans un parc d’attractions, je vais…",
+    "options": [
+     "Sur les montagnes russes, direct",
+     "Sur les manèges tranquilles",
+     "Au stand de nourriture",
+     "Je garde les sacs"
+    ]
+   },
+   "en": {
+    "question": "At a theme park, I go…",
+    "options": [
+     "Straight for the roller coasters",
+     "On the gentle rides",
+     "To the food stand",
+     "I guard the bags"
+    ]
+   }
+  },
+  {
+   "id": "dmr-0040",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "Ma façon de dire « j’ai faim » ?",
+    "options": [
+     "Je le dis clairement",
+     "Je deviens grognon·ne",
+     "Je propose un resto, mine de rien",
+     "J’ouvre le frigo cinq fois"
+    ],
+    "follow_up": "Tu le remarques avant moi ?"
+   },
+   "en": {
+    "question": "My way of saying “I’m hungry”?",
+    "options": [
+     "I say it clearly",
+     "I get grumpy",
+     "I casually suggest a restaurant",
+     "I open the fridge five times"
+    ],
+    "follow_up": "Do you notice before I do?"
+   }
+  },
+  {
+   "id": "dmr-0041",
+   "level": "leger",
+   "theme": "communication",
+   "weight": 2,
+   "payload": {
+    "question": "Quand je rentre et que tu me demandes « ça va ? », je réponds…",
+    "options": [
+     "« Ça va » même si ce n’est pas vrai",
+     "Je raconte tout en détail",
+     "Je dis le meilleur et le pire",
+     "Je demande d’abord comment tu vas"
+    ],
+    "follow_up": "Qu’est-ce que tu préférerais que je réponde ?"
+   },
+   "en": {
+    "question": "When I get home and you ask “you okay?”, I answer…",
+    "options": [
+     "“I’m fine” even if it’s not true",
+     "I tell everything in detail",
+     "I say the best and the worst",
+     "I first ask how you are"
+    ],
+    "follow_up": "What would you rather I answered?"
+   }
+  },
+  {
+   "id": "dmr-0042",
+   "level": "leger",
+   "theme": "communication",
+   "weight": 1,
+   "payload": {
+    "question": "Le message que je préfère recevoir de toi dans la journée ?",
+    "options": [
+     "Une photo de ce que tu vois",
+     "Un « je pense à toi »",
+     "Une blague ou un mème",
+     "Un vocal qui raconte"
+    ],
+    "follow_up": "Tu m’en envoies un maintenant ?"
+   },
+   "en": {
+    "question": "The message I most like getting from you during the day?",
+    "options": [
+     "A photo of what you see",
+     "A “thinking of you”",
+     "A joke or a meme",
+     "A voice note that tells a story"
+    ],
+    "follow_up": "Will you send me one now?"
+   }
+  },
+  {
+   "id": "dmr-0043",
+   "level": "leger",
+   "theme": "communication",
+   "weight": 1,
+   "payload": {
+    "question": "Quand tu me racontes ta journée, je…",
+    "options": [
+     "Pose plein de questions",
+     "Écoute sans rien dire",
+     "Donne mon avis tout de suite",
+     "Raconte la mienne en retour"
+    ]
+   },
+   "en": {
+    "question": "When you tell me about your day, I…",
+    "options": [
+     "Ask lots of questions",
+     "Listen without a word",
+     "Give my opinion right away",
+     "Tell mine in return"
+    ]
+   }
+  },
+  {
+   "id": "dmr-0044",
+   "level": "leger",
+   "theme": "communication",
+   "weight": 1,
+   "payload": {
+    "question": "Ma façon de dire que quelque chose m’agace ?",
+    "options": [
+     "Je le dis tout de suite, en petit",
+     "Je fais une blague dessus",
+     "Je deviens silencieux·se",
+     "Ça sort plus tard, en grand"
+    ],
+    "follow_up": "La dernière fois, tu l’as vu venir ?"
+   },
+   "en": {
+    "question": "My way of saying something annoys me?",
+    "options": [
+     "I say it right away, small",
+     "I make a joke about it",
+     "I go quiet",
+     "It comes out later, big"
+    ],
+    "follow_up": "Last time, did you see it coming?"
+   }
+  },
+  {
+   "id": "dmr-0045",
+   "level": "leger",
+   "theme": "communication",
+   "weight": 1,
+   "payload": {
+    "question": "Ce que je préfère : un appel ou un message ?",
+    "options": [
+     "Un appel, toujours",
+     "Un message, je réponds quand je peux",
+     "Un vocal, c’est le mieux des deux",
+     "Ça dépend de qui appelle"
+    ]
+   },
+   "en": {
+    "question": "What I prefer: a call or a text?",
+    "options": [
+     "A call, always",
+     "A text, I reply when I can",
+     "A voice note, best of both",
+     "Depends who’s calling"
+    ]
+   }
+  },
+  {
+   "id": "dmr-0046",
+   "level": "leger",
+   "theme": "communication",
+   "weight": 1,
+   "payload": {
+    "question": "Quand on se dispute, le mot que j’utilise trop ?",
+    "options": [
+     "« Toujours »",
+     "« Jamais »",
+     "« Peu importe »",
+     "« Laisse tomber »"
+    ],
+    "follow_up": "Et toi, c’est lequel, le tien ?"
+   },
+   "en": {
+    "question": "When we argue, the word I use too much?",
+    "options": [
+     "“Always”",
+     "“Never”",
+     "“Whatever”",
+     "“Forget it”"
+    ],
+    "follow_up": "And you, which one is yours?"
+   }
+  },
+  {
+   "id": "dmr-0047",
+   "level": "leger",
+   "theme": "communication",
+   "weight": 1,
+   "payload": {
+    "question": "Ma manière de faire un compliment ?",
+    "options": [
+     "Direct, les yeux dans les yeux",
+     "En passant, l’air de rien",
+     "Par message, plus tard",
+     "Avec une blague pour cacher la gêne"
+    ],
+    "follow_up": "Le dernier compliment que tu as retenu ?"
+   },
+   "en": {
+    "question": "My way of paying a compliment?",
+    "options": [
+     "Straight, eye to eye",
+     "In passing, casually",
+     "By message, later",
+     "With a joke to hide the awkwardness"
+    ],
+    "follow_up": "The last compliment you remember?"
+   }
+  },
+  {
+   "id": "dmr-0048",
+   "level": "leger",
+   "theme": "communication",
+   "weight": 1,
+   "payload": {
+    "question": "Quand tu parles pendant le film, je…",
+    "options": [
+     "Adore, on commente ensemble",
+     "Mets pause pour t’écouter",
+     "Fais « chut » gentiment",
+     "Rate la moitié de l’intrigue"
+    ]
+   },
+   "en": {
+    "question": "When you talk during the film, I…",
+    "options": [
+     "Love it, we comment together",
+     "Pause to listen to you",
+     "Say “shh” gently",
+     "Miss half the plot"
+    ]
+   }
+  },
+  {
+   "id": "dmr-0049",
+   "level": "leger",
+   "theme": "communication",
+   "weight": 1,
+   "payload": {
+    "question": "Le sujet dont je pourrais parler pendant des heures ?",
+    "options": [
+     "Nos projets",
+     "Un truc que j’ai lu ou vu",
+     "Les gens qu’on connaît",
+     "Mon travail"
+    ],
+    "follow_up": "Lance-moi dessus, pour voir."
+   },
+   "en": {
+    "question": "The topic I could talk about for hours?",
+    "options": [
+     "Our plans",
+     "Something I read or watched",
+     "People we know",
+     "My work"
+    ],
+    "follow_up": "Get me started, let’s see."
+   }
+  },
+  {
+   "id": "dmr-0050",
+   "level": "leger",
+   "theme": "communication",
+   "weight": 1,
+   "payload": {
+    "question": "Quand je n’ai pas de nouvelles de toi, je…",
+    "options": [
+     "T’envoie un petit message",
+     "Attends, tu es occupé·e",
+     "M’inquiète un peu",
+     "Ne remarque même pas"
+    ],
+    "follow_up": "Combien d’heures avant que je réagisse ?"
+   },
+   "en": {
+    "question": "When I don’t hear from you, I…",
+    "options": [
+     "Send you a little message",
+     "Wait, you’re busy",
+     "Worry a bit",
+     "Don’t even notice"
+    ],
+    "follow_up": "How many hours before I react?"
+   }
+  },
+  {
+   "id": "dmr-0051",
+   "level": "leger",
+   "theme": "attachement",
+   "weight": 2,
+   "payload": {
+    "question": "Quand on est séparés quelques jours, je…",
+    "options": [
+     "T’appelle chaque soir",
+     "T’écris des petits messages",
+     "Profite du calme, tu me manques à la fin",
+     "Compte les jours"
+    ],
+    "follow_up": "Et toi, c’est lequel ?"
+   },
+   "en": {
+    "question": "When we’re apart for a few days, I…",
+    "options": [
+     "Call you every night",
+     "Send you little messages",
+     "Enjoy the quiet, miss you at the end",
+     "Count the days"
+    ],
+    "follow_up": "And you, which one is it?"
+   }
+  },
+  {
+   "id": "dmr-0052",
+   "level": "leger",
+   "theme": "attachement",
+   "weight": 1,
+   "payload": {
+    "question": "Ma place préférée contre toi sur le canapé ?",
+    "options": [
+     "La tête sur tes genoux",
+     "Collé·e épaule contre épaule",
+     "Les pieds sur toi",
+     "Chacun son coin, mais les pieds qui se touchent"
+    ]
+   },
+   "en": {
+    "question": "My favourite spot against you on the sofa?",
+    "options": [
+     "Head on your lap",
+     "Shoulder to shoulder",
+     "Feet on you",
+     "Each our corner, but feet touching"
+    ]
+   }
+  },
+  {
+   "id": "dmr-0053",
+   "level": "leger",
+   "theme": "attachement",
+   "weight": 1,
+   "payload": {
+    "question": "Ce qui me rassure le plus quand je doute ?",
+    "options": [
+     "Que tu me le dises",
+     "Que tu me prennes dans tes bras",
+     "Que tu fasses quelque chose pour moi",
+     "Que tu me laisses tranquille un peu"
+    ],
+    "follow_up": "Tu te souviens d’une fois où ça a marché ?"
+   },
+   "en": {
+    "question": "What reassures me most when I doubt?",
+    "options": [
+     "You telling me",
+     "You holding me",
+     "You doing something for me",
+     "You leaving me alone a little"
+    ],
+    "follow_up": "Can you remember a time it worked?"
+   }
+  },
+  {
+   "id": "dmr-0054",
+   "level": "leger",
+   "theme": "attachement",
+   "weight": 1,
+   "payload": {
+    "question": "Le moment de la journée où j’ai le plus besoin de toi ?",
+    "options": [
+     "Le matin, au réveil",
+     "En rentrant le soir",
+     "Avant de dormir",
+     "Au milieu de la journée, par message"
+    ],
+    "follow_up": "Et le moment où tu as besoin de moi ?"
+   },
+   "en": {
+    "question": "The time of day I need you most?",
+    "options": [
+     "In the morning, waking up",
+     "Coming home in the evening",
+     "Before sleep",
+     "In the middle of the day, by message"
+    ],
+    "follow_up": "And the moment you need me?"
+   }
+  },
+  {
+   "id": "dmr-0055",
+   "level": "leger",
+   "theme": "attachement",
+   "weight": 1,
+   "payload": {
+    "question": "Quand tu sors sans moi, je…",
+    "options": [
+     "Suis content·e, profite",
+     "Demande des nouvelles une fois",
+     "Attends que tu rentres pour dormir",
+     "Prévois ma propre soirée"
+    ]
+   },
+   "en": {
+    "question": "When you go out without me, I…",
+    "options": [
+     "Am happy, enjoy it",
+     "Ask for news once",
+     "Wait for you to get home before sleeping",
+     "Plan my own evening"
+    ]
+   }
+  },
+  {
+   "id": "dmr-0056",
+   "level": "leger",
+   "theme": "attachement",
+   "weight": 1,
+   "payload": {
+    "question": "Mon geste automatique quand on marche ensemble ?",
+    "options": [
+     "Je te prends la main",
+     "Je passe mon bras autour de toi",
+     "Je marche un peu devant",
+     "Je te tiens par le petit doigt"
+    ],
+    "follow_up": "Et c’est pareil depuis le début ?"
+   },
+   "en": {
+    "question": "My automatic gesture when we walk together?",
+    "options": [
+     "I take your hand",
+     "I put my arm around you",
+     "I walk a bit ahead",
+     "I hold your little finger"
+    ],
+    "follow_up": "Has it been the same from the start?"
+   }
+  },
+  {
+   "id": "dmr-0057",
+   "level": "leger",
+   "theme": "attachement",
+   "weight": 1,
+   "payload": {
+    "question": "Ce dont j’ai besoin après une journée horrible ?",
+    "options": [
+     "Un câlin, longtemps",
+     "Qu’on en parle",
+     "Qu’on me fasse rire",
+     "Du silence, et toi à côté"
+    ],
+    "follow_up": "Est-ce que je sais te le demander ?"
+   },
+   "en": {
+    "question": "What I need after a horrible day?",
+    "options": [
+     "A hug, a long one",
+     "To talk about it",
+     "To be made to laugh",
+     "Silence, and you next to me"
+    ],
+    "follow_up": "Do I know how to ask you for it?"
+   }
+  },
+  {
+   "id": "dmr-0058",
+   "level": "leger",
+   "theme": "attachement",
+   "weight": 1,
+   "payload": {
+    "question": "Ma manière de dire « tu me manques » ?",
+    "options": [
+     "Je le dis tel quel",
+     "Je t’envoie une photo de nous",
+     "Je prépare quelque chose pour ton retour",
+     "Je ne le dis pas, mais je le montre"
+    ]
+   },
+   "en": {
+    "question": "My way of saying “I miss you”?",
+    "options": [
+     "I say it as is",
+     "I send you a photo of us",
+     "I prepare something for your return",
+     "I don’t say it, but I show it"
+    ]
+   }
+  },
+  {
+   "id": "dmr-0059",
+   "level": "leger",
+   "theme": "attachement",
+   "weight": 1,
+   "payload": {
+    "question": "Le soir, je m’endors…",
+    "options": [
+     "Collé·e à toi",
+     "En te tenant la main",
+     "Chacun son côté, puis je reviens",
+     "Après toi, en te regardant"
+    ],
+    "follow_up": "Tu l’avais remarqué ?"
+   },
+   "en": {
+    "question": "At night, I fall asleep…",
+    "options": [
+     "Snuggled against you",
+     "Holding your hand",
+     "Each our side, then I come back",
+     "After you, watching you"
+    ],
+    "follow_up": "Had you noticed?"
+   }
+  },
+  {
+   "id": "dmr-0060",
+   "level": "leger",
+   "theme": "attachement",
+   "weight": 1,
+   "payload": {
+    "question": "Si on ne se voyait pas pendant une semaine, ce qui me manquerait le plus ?",
+    "options": [
+     "Nos conversations du soir",
+     "Dormir contre toi",
+     "Rire ensemble",
+     "Les petites habitudes"
+    ],
+    "follow_up": "Et à toi, qu’est-ce qui manquerait ?"
+   },
+   "en": {
+    "question": "If we didn’t see each other for a week, what would I miss most?",
+    "options": [
+     "Our evening talks",
+     "Sleeping against you",
+     "Laughing together",
+     "The little habits"
+    ],
+    "follow_up": "And you, what would you miss?"
+   }
+  },
+  {
+   "id": "dmr-0061",
+   "level": "leger",
+   "theme": "langages",
+   "weight": 2,
+   "payload": {
+    "question": "Le geste de toi qui me touche le plus ?",
+    "options": [
+     "Un mot doux inattendu",
+     "Que tu fasses quelque chose à ma place",
+     "Un vrai moment rien qu’à nous",
+     "Un câlin sans raison"
+    ],
+    "follow_up": "Raconte la dernière fois."
+   },
+   "en": {
+    "question": "The gesture of yours that touches me most?",
+    "options": [
+     "An unexpected sweet word",
+     "You doing something in my place",
+     "A real moment just for us",
+     "A hug for no reason"
+    ],
+    "follow_up": "Tell me the last time."
+   }
+  },
+  {
+   "id": "dmr-0062",
+   "level": "leger",
+   "theme": "langages",
+   "weight": 1,
+   "payload": {
+    "question": "Le cadeau que je préférerais pour notre anniversaire ?",
+    "options": [
+     "Un week-end quelque part",
+     "Une lettre écrite à la main",
+     "Un objet choisi avec soin",
+     "Une soirée organisée par toi"
+    ],
+    "follow_up": "Lequel tu m’as déjà fait ?"
+   },
+   "en": {
+    "question": "The gift I’d prefer for our anniversary?",
+    "options": [
+     "A weekend somewhere",
+     "A handwritten letter",
+     "A carefully chosen object",
+     "An evening organised by you"
+    ],
+    "follow_up": "Which one have you already given me?"
+   }
+  },
+  {
+   "id": "dmr-0063",
+   "level": "leger",
+   "theme": "langages",
+   "weight": 1,
+   "payload": {
+    "question": "Ce que je remarque en premier quand tu fais un effort ?",
+    "options": [
+     "Quand tu me le dis",
+     "Quand la maison est rangée",
+     "Quand tu passes du temps avec moi",
+     "Quand tu me touches plus"
+    ]
+   },
+   "en": {
+    "question": "What I notice first when you make an effort?",
+    "options": [
+     "When you tell me",
+     "When the house is tidy",
+     "When you spend time with me",
+     "When you touch me more"
+    ]
+   }
+  },
+  {
+   "id": "dmr-0064",
+   "level": "leger",
+   "theme": "langages",
+   "weight": 1,
+   "payload": {
+    "question": "Ma façon préférée de recevoir un compliment ?",
+    "options": [
+     "En public, devant des amis",
+     "En privé, les yeux dans les yeux",
+     "Par écrit, pour le relire",
+     "Par un geste plutôt que des mots"
+    ],
+    "follow_up": "Et de le faire, tu préfères comment ?"
+   },
+   "en": {
+    "question": "My favourite way of receiving a compliment?",
+    "options": [
+     "In public, in front of friends",
+     "In private, eye to eye",
+     "In writing, to reread",
+     "With a gesture rather than words"
+    ],
+    "follow_up": "And giving one, how do you prefer?"
+   }
+  },
+  {
+   "id": "dmr-0065",
+   "level": "leger",
+   "theme": "langages",
+   "weight": 1,
+   "payload": {
+    "question": "Quand tu me prépares à manger, ce que j’apprécie le plus ?",
+    "options": [
+     "L’attention, peu importe le plat",
+     "Que ce soit mon plat préféré",
+     "Qu’on le mange ensemble",
+     "Que tu aies tout rangé après"
+    ],
+    "follow_up": "Le plat que tu devrais me refaire ?"
+   },
+   "en": {
+    "question": "When you cook for me, what I appreciate most?",
+    "options": [
+     "The attention, whatever the dish",
+     "That it’s my favourite dish",
+     "That we eat it together",
+     "That you tidied everything after"
+    ],
+    "follow_up": "The dish you should make me again?"
+   }
+  },
+  {
+   "id": "dmr-0066",
+   "level": "leger",
+   "theme": "langages",
+   "weight": 1,
+   "payload": {
+    "question": "Le petit rituel qui me fait me sentir aimé·e ?",
+    "options": [
+     "Le bisou du matin",
+     "Le message dans la journée",
+     "Le dîner à deux",
+     "Le câlin avant de dormir"
+    ],
+    "follow_up": "Lequel on a laissé filer ?"
+   },
+   "en": {
+    "question": "The little ritual that makes me feel loved?",
+    "options": [
+     "The morning kiss",
+     "The daytime message",
+     "Dinner for two",
+     "The cuddle before sleep"
+    ],
+    "follow_up": "Which one have we let slip?"
+   }
+  },
+  {
+   "id": "dmr-0067",
+   "level": "leger",
+   "theme": "langages",
+   "weight": 1,
+   "payload": {
+    "question": "Si tu veux me faire plaisir un mardi, tu…",
+    "options": [
+     "Ramènes mon dessert préféré",
+     "Me laisses un mot",
+     "M’enlèves une corvée",
+     "Me proposes une balade"
+    ]
+   },
+   "en": {
+    "question": "If you want to please me on a Tuesday, you…",
+    "options": [
+     "Bring back my favourite dessert",
+     "Leave me a note",
+     "Take a chore off my hands",
+     "Suggest a walk"
+    ]
+   }
+  },
+  {
+   "id": "dmr-0068",
+   "level": "leger",
+   "theme": "langages",
+   "weight": 1,
+   "payload": {
+    "question": "Ma manière de montrer que je tiens à toi ?",
+    "options": [
+     "Je te le dis souvent",
+     "Je fais des choses pour toi",
+     "Je te garde du temps",
+     "Je te touche, je te prends la main"
+    ],
+    "follow_up": "Est-ce que c’est celle que tu reçois le mieux ?"
+   },
+   "en": {
+    "question": "My way of showing I care about you?",
+    "options": [
+     "I tell you often",
+     "I do things for you",
+     "I keep time for you",
+     "I touch you, hold your hand"
+    ],
+    "follow_up": "Is it the one you receive best?"
+   }
+  },
+  {
+   "id": "dmr-0069",
+   "level": "leger",
+   "theme": "langages",
+   "weight": 1,
+   "payload": {
+    "question": "Le compliment que j’aimerais entendre plus souvent ?",
+    "options": [
+     "Que je suis beau ou belle",
+     "Que je suis drôle",
+     "Que je suis fort·e ou courageux·se",
+     "Que tu es fier·ère de moi"
+    ],
+    "follow_up": "Dis-le-moi maintenant, pour voir."
+   },
+   "en": {
+    "question": "The compliment I’d like to hear more often?",
+    "options": [
+     "That I’m beautiful",
+     "That I’m funny",
+     "That I’m strong or brave",
+     "That you’re proud of me"
+    ],
+    "follow_up": "Say it to me now, let’s see."
+   }
+  },
+  {
+   "id": "dmr-0070",
+   "level": "leger",
+   "theme": "langages",
+   "weight": 1,
+   "payload": {
+    "question": "Le petit cadeau du quotidien qui me fait fondre ?",
+    "options": [
+     "Un café apporté au lit",
+     "Une fleur ramassée",
+     "Une chanson envoyée",
+     "Une place réservée pour un truc que j’aime"
+    ]
+   },
+   "en": {
+    "question": "The little everyday gift that melts me?",
+    "options": [
+     "A coffee brought to bed",
+     "A picked flower",
+     "A song sent to me",
+     "A ticket booked for something I love"
+    ]
+   }
+  },
+  {
+   "id": "dmr-0071",
+   "level": "leger",
+   "theme": "conflits",
+   "weight": 2,
+   "payload": {
+    "question": "Juste après une dispute, j’ai besoin de…",
+    "options": [
+     "Un câlin, tout de suite",
+     "Un peu de temps seul·e",
+     "En reparler calmement",
+     "Faire comme si de rien n’était"
+    ],
+    "follow_up": "Et je te le dis, ou tu dois deviner ?"
+   },
+   "en": {
+    "question": "Right after an argument, I need…",
+    "options": [
+     "A hug, right away",
+     "A little time alone",
+     "To talk it through calmly",
+     "To act as if nothing happened"
+    ],
+    "follow_up": "And do I tell you, or do you have to guess?"
+   }
+  },
+  {
+   "id": "dmr-0072",
+   "level": "leger",
+   "theme": "conflits",
+   "weight": 1,
+   "payload": {
+    "question": "Le sujet de nos petites disputes le plus fréquent ?",
+    "options": [
+     "Le rangement",
+     "Les horaires et les retards",
+     "Les écrans",
+     "Les décisions à prendre"
+    ],
+    "follow_up": "Et la solution, selon moi ?"
+   },
+   "en": {
+    "question": "The most frequent topic of our little arguments?",
+    "options": [
+     "Tidying",
+     "Timing and lateness",
+     "Screens",
+     "Decisions to make"
+    ],
+    "follow_up": "And the solution, in my view?"
+   }
+  },
+  {
+   "id": "dmr-0073",
+   "level": "leger",
+   "theme": "conflits",
+   "weight": 1,
+   "payload": {
+    "question": "Ma manière de faire la paix ?",
+    "options": [
+     "Je m’excuse en premier",
+     "Je fais une blague",
+     "Je prépare quelque chose de bon",
+     "Je viens me coller à toi"
+    ]
+   },
+   "en": {
+    "question": "My way of making peace?",
+    "options": [
+     "I apologise first",
+     "I make a joke",
+     "I cook something nice",
+     "I come and snuggle up to you"
+    ]
+   }
+  },
+  {
+   "id": "dmr-0074",
+   "level": "leger",
+   "theme": "conflits",
+   "weight": 1,
+   "payload": {
+    "question": "Quand je sens que ça monte, je…",
+    "options": [
+     "Propose une pause",
+     "Continue jusqu’au bout",
+     "Change de sujet",
+     "Quitte la pièce"
+    ],
+    "follow_up": "Lequel marcherait le mieux pour nous ?"
+   },
+   "en": {
+    "question": "When I feel things heating up, I…",
+    "options": [
+     "Suggest a break",
+     "Keep going till the end",
+     "Change the subject",
+     "Leave the room"
+    ],
+    "follow_up": "Which one would work best for us?"
+   }
+  },
+  {
+   "id": "dmr-0075",
+   "level": "leger",
+   "theme": "conflits",
+   "weight": 1,
+   "payload": {
+    "question": "Ce qui m’agace le plus pendant une dispute ?",
+    "options": [
+     "Qu’on me coupe la parole",
+     "Le silence",
+     "Qu’on ressorte le passé",
+     "Qu’on parte"
+    ],
+    "follow_up": "Qu’est-ce que je pourrais faire à la place ?"
+   },
+   "en": {
+    "question": "What annoys me most during an argument?",
+    "options": [
+     "Being interrupted",
+     "Silence",
+     "Bringing up the past",
+     "Walking away"
+    ],
+    "follow_up": "What could I do instead?"
+   }
+  },
+  {
+   "id": "dmr-0076",
+   "level": "leger",
+   "theme": "conflits",
+   "weight": 1,
+   "payload": {
+    "question": "Le temps qu’il me faut pour décolérer ?",
+    "options": [
+     "Dix minutes",
+     "Une heure",
+     "Une nuit",
+     "Je ne me mets pas vraiment en colère"
+    ]
+   },
+   "en": {
+    "question": "How long I need to cool off?",
+    "options": [
+     "Ten minutes",
+     "An hour",
+     "A night",
+     "I don’t really get angry"
+    ]
+   }
+  },
+  {
+   "id": "dmr-0077",
+   "level": "leger",
+   "theme": "conflits",
+   "weight": 1,
+   "payload": {
+    "question": "Quand on n’est pas d’accord sur un film ou un resto, on fait quoi, selon moi ?",
+    "options": [
+     "Chacun son tour",
+     "On tire au sort",
+     "Celui qui tient le plus gagne",
+     "On trouve un troisième choix"
+    ],
+    "follow_up": "Et ça marche vraiment ?"
+   },
+   "en": {
+    "question": "When we disagree on a film or a restaurant, what do we do, in my view?",
+    "options": [
+     "Take turns",
+     "Draw lots",
+     "Whoever cares most wins",
+     "Find a third option"
+    ],
+    "follow_up": "And does it really work?"
+   }
+  },
+  {
+   "id": "dmr-0078",
+   "level": "leger",
+   "theme": "conflits",
+   "weight": 1,
+   "payload": {
+    "question": "Ma réaction quand tu as raison et moi tort ?",
+    "options": [
+     "Je le dis tout de suite",
+     "Je le montre sans le dire",
+     "Je mets un moment à l’admettre",
+     "Je trouve un détail où j’avais raison"
+    ],
+    "follow_up": "La dernière fois que je l’ai admis ?"
+   },
+   "en": {
+    "question": "My reaction when you’re right and I’m wrong?",
+    "options": [
+     "I say it right away",
+     "I show it without saying",
+     "I take a while to admit it",
+     "I find a detail where I was right"
+    ],
+    "follow_up": "The last time I admitted it?"
+   }
+  },
+  {
+   "id": "dmr-0079",
+   "level": "leger",
+   "theme": "conflits",
+   "weight": 1,
+   "payload": {
+    "question": "La phrase qui me calme le plus en pleine dispute ?",
+    "options": [
+     "« Je t’aime quand même »",
+     "« Tu as raison sur ce point »",
+     "« On fait une pause ? »",
+     "« Je comprends »"
+    ]
+   },
+   "en": {
+    "question": "The sentence that calms me most mid-argument?",
+    "options": [
+     "“I love you anyway”",
+     "“You’re right about that”",
+     "“Shall we take a break?”",
+     "“I understand”"
+    ]
+   }
+  },
+  {
+   "id": "dmr-0080",
+   "level": "leger",
+   "theme": "conflits",
+   "weight": 1,
+   "payload": {
+    "question": "Après une dispute, le premier message que j’envoie ?",
+    "options": [
+     "Un « pardon »",
+     "Un cœur, juste un cœur",
+     "Une blague",
+     "Un message sur autre chose, l’air de rien"
+    ],
+    "follow_up": "Et celui que tu aimerais recevoir ?"
+   },
+   "en": {
+    "question": "After an argument, the first message I send?",
+    "options": [
+     "A “sorry”",
+     "A heart, just a heart",
+     "A joke",
+     "A message about something else, casually"
+    ],
+    "follow_up": "And the one you’d like to receive?"
+   }
+  },
+  {
+   "id": "dmr-0081",
+   "level": "leger",
+   "theme": "confiance",
+   "weight": 2,
+   "payload": {
+    "question": "Ce que je fais quand j’ai fait une bêtise ?",
+    "options": [
+     "Je te le dis tout de suite",
+     "Je répare d’abord, je raconte après",
+     "J’attends le bon moment",
+     "J’espère que tu ne remarqueras pas"
+    ],
+    "follow_up": "La dernière bêtise avouée ?"
+   },
+   "en": {
+    "question": "What I do when I’ve messed up?",
+    "options": [
+     "I tell you right away",
+     "I fix it first, tell you after",
+     "I wait for the right moment",
+     "I hope you won’t notice"
+    ],
+    "follow_up": "The last confessed blunder?"
+   }
+  },
+  {
+   "id": "dmr-0082",
+   "level": "leger",
+   "theme": "confiance",
+   "weight": 1,
+   "payload": {
+    "question": "Quand j’ai besoin d’aide, je…",
+    "options": [
+     "Demande directement",
+     "Fais des allusions",
+     "Attends qu’on me le propose",
+     "Me débrouille seul·e, toujours"
+    ],
+    "follow_up": "Tu me vois venir, d’habitude ?"
+   },
+   "en": {
+    "question": "When I need help, I…",
+    "options": [
+     "Ask directly",
+     "Drop hints",
+     "Wait for someone to offer",
+     "Always manage alone"
+    ],
+    "follow_up": "Do you usually see me coming?"
+   }
+  },
+  {
+   "id": "dmr-0083",
+   "level": "leger",
+   "theme": "confiance",
+   "weight": 1,
+   "payload": {
+    "question": "La chose que je te confie le plus facilement ?",
+    "options": [
+     "Mes doutes au travail",
+     "Mes petites hontes",
+     "Mes envies pour nous",
+     "Mes peurs"
+    ]
+   },
+   "en": {
+    "question": "The thing I confide in you most easily?",
+    "options": [
+     "My doubts at work",
+     "My little embarrassments",
+     "My wishes for us",
+     "My fears"
+    ]
+   }
+  },
+  {
+   "id": "dmr-0084",
+   "level": "leger",
+   "theme": "confiance",
+   "weight": 1,
+   "payload": {
+    "question": "Si tu me demandes mon avis sur ta tenue, je…",
+    "options": [
+     "Dis la vérité, gentiment",
+     "Dis que c’est parfait, toujours",
+     "Propose une alternative",
+     "Demande ce que tu en penses, toi"
+    ],
+    "follow_up": "Et tu préfères laquelle ?"
+   },
+   "en": {
+    "question": "If you ask my opinion on your outfit, I…",
+    "options": [
+     "Tell the truth, kindly",
+     "Say it’s perfect, always",
+     "Suggest an alternative",
+     "Ask what you think"
+    ],
+    "follow_up": "And which do you prefer?"
+   }
+  },
+  {
+   "id": "dmr-0085",
+   "level": "leger",
+   "theme": "confiance",
+   "weight": 1,
+   "payload": {
+    "question": "Ce qui me ferait le plus plaisir que tu me confies ?",
+    "options": [
+     "Une décision importante",
+     "Un secret de famille",
+     "Un projet un peu fou",
+     "Une inquiétude que tu gardes"
+    ],
+    "follow_up": "Tu en as un en tête, là ?"
+   },
+   "en": {
+    "question": "What I’d most like you to trust me with?",
+    "options": [
+     "An important decision",
+     "A family secret",
+     "A slightly crazy project",
+     "A worry you’re keeping"
+    ],
+    "follow_up": "Do you have one in mind right now?"
+   }
+  },
+  {
+   "id": "dmr-0086",
+   "level": "leger",
+   "theme": "confiance",
+   "weight": 1,
+   "payload": {
+    "question": "Quand tu me promets quelque chose, je…",
+    "options": [
+     "Te crois sur parole",
+     "Attends de voir",
+     "Te le rappelle gentiment",
+     "Oublie, et je suis surpris·e quand ça arrive"
+    ]
+   },
+   "en": {
+    "question": "When you promise me something, I…",
+    "options": [
+     "Take your word for it",
+     "Wait and see",
+     "Remind you gently",
+     "Forget, and I’m surprised when it happens"
+    ]
+   }
+  },
+  {
+   "id": "dmr-0087",
+   "level": "leger",
+   "theme": "confiance",
+   "weight": 1,
+   "payload": {
+    "question": "Le domaine où je te fais le plus confiance ?",
+    "options": [
+     "Les décisions pratiques",
+     "Les gens, ton jugement sur eux",
+     "L’argent",
+     "Les projets et l’avenir"
+    ],
+    "follow_up": "Et le domaine où j’ai encore du mal ?"
+   },
+   "en": {
+    "question": "The area where I trust you most?",
+    "options": [
+     "Practical decisions",
+     "People, your judgement of them",
+     "Money",
+     "Plans and the future"
+    ],
+    "follow_up": "And the area where I still struggle?"
+   }
+  },
+  {
+   "id": "dmr-0088",
+   "level": "leger",
+   "theme": "confiance",
+   "weight": 1,
+   "payload": {
+    "question": "Si je rate quelque chose d’important, je préfère que tu…",
+    "options": [
+     "Me consoles sans commenter",
+     "M’aides à comprendre pourquoi",
+     "Me changes les idées",
+     "Me laisses digérer seul·e"
+    ],
+    "follow_up": "La dernière fois, tu as fait lequel ?"
+   },
+   "en": {
+    "question": "If I fail at something important, I’d rather you…",
+    "options": [
+     "Comfort me without comment",
+     "Help me understand why",
+     "Take my mind off it",
+     "Let me process it alone"
+    ],
+    "follow_up": "Last time, which one did you do?"
+   }
+  },
+  {
+   "id": "dmr-0089",
+   "level": "leger",
+   "theme": "confiance",
+   "weight": 1,
+   "payload": {
+    "question": "Ma réaction si tu me dis « j’ai une surprise pour toi » ?",
+    "options": [
+     "Je suis ravi·e",
+     "Je veux savoir tout de suite",
+     "Je m’inquiète un peu",
+     "Je fais semblant de ne pas être curieux·se"
+    ]
+   },
+   "en": {
+    "question": "My reaction if you say “I have a surprise for you”?",
+    "options": [
+     "I’m delighted",
+     "I want to know right away",
+     "I worry a little",
+     "I pretend not to be curious"
+    ]
+   }
+  },
+  {
+   "id": "dmr-0090",
+   "level": "leger",
+   "theme": "confiance",
+   "weight": 1,
+   "payload": {
+    "question": "Ce qui me fait sentir que tu crois en moi ?",
+    "options": [
+     "Que tu me le dises",
+     "Que tu me laisses faire sans vérifier",
+     "Que tu parles de moi aux autres avec fierté",
+     "Que tu m’encourages dans mes projets"
+    ],
+    "follow_up": "Un moment où tu l’as fait sans le savoir ?"
+   },
+   "en": {
+    "question": "What makes me feel you believe in me?",
+    "options": [
+     "You telling me",
+     "You letting me do things without checking",
+     "You talking about me to others with pride",
+     "You encouraging my projects"
+    ],
+    "follow_up": "A moment you did it without knowing?"
+   }
+  },
+  {
+   "id": "dmr-0091",
+   "level": "leger",
+   "theme": "projet",
+   "weight": 2,
+   "payload": {
+    "question": "Notre prochain grand projet, selon moi ?",
+    "options": [
+     "Un grand voyage",
+     "Changer de maison ou de ville",
+     "Apprendre quelque chose ensemble",
+     "Une grande fête avec tout le monde"
+    ],
+    "follow_up": "On commence quand, concrètement ?"
+   },
+   "en": {
+    "question": "Our next big project, in my view?",
+    "options": [
+     "A big trip",
+     "Changing home or city",
+     "Learning something together",
+     "A big party with everyone"
+    ],
+    "follow_up": "When do we start, concretely?"
+   }
+  },
+  {
+   "id": "dmr-0092",
+   "level": "leger",
+   "theme": "projet",
+   "weight": 1,
+   "payload": {
+    "question": "Dans cinq ans, je nous vois…",
+    "options": [
+     "Au même endroit, bien installés",
+     "Ailleurs, dans une nouvelle ville",
+     "Avec un projet qu’on a monté à deux",
+     "Je n’en ai aucune idée et ça me va"
+    ],
+    "follow_up": "Et toi, tu nous vois où ?"
+   },
+   "en": {
+    "question": "In five years, I see us…",
+    "options": [
+     "Same place, well settled",
+     "Elsewhere, in a new city",
+     "With a project we built together",
+     "No idea and that’s fine"
+    ],
+    "follow_up": "And you, where do you see us?"
+   }
+  },
+  {
+   "id": "dmr-0093",
+   "level": "leger",
+   "theme": "projet",
+   "weight": 1,
+   "payload": {
+    "question": "Ma maison idéale, c’est…",
+    "options": [
+     "Petite et chaleureuse",
+     "Grande, pleine de monde",
+     "Avec un jardin avant tout",
+     "Avec une vue, peu importe le reste"
+    ],
+    "follow_up": "Qu’est-ce qu’on a déjà de cette maison-là ?"
+   },
+   "en": {
+    "question": "My ideal home is…",
+    "options": [
+     "Small and cosy",
+     "Big, full of people",
+     "With a garden above all",
+     "With a view, whatever the rest"
+    ],
+    "follow_up": "What do we already have of that home?"
+   }
+  },
+  {
+   "id": "dmr-0094",
+   "level": "leger",
+   "theme": "projet",
+   "weight": 1,
+   "payload": {
+    "question": "Ce que j’aimerais qu’on apprenne ensemble ?",
+    "options": [
+     "Une langue",
+     "À cuisiner un truc compliqué",
+     "À danser",
+     "Un sport ou une activité manuelle"
+    ]
+   },
+   "en": {
+    "question": "What I’d like us to learn together?",
+    "options": [
+     "A language",
+     "To cook something complicated",
+     "To dance",
+     "A sport or a craft"
+    ]
+   }
+  },
+  {
+   "id": "dmr-0095",
+   "level": "leger",
+   "theme": "projet",
+   "weight": 1,
+   "payload": {
+    "question": "Ma façon de parler de l’avenir ?",
+    "options": [
+     "Souvent, avec enthousiasme",
+     "Seulement quand il y a une décision",
+     "Avec un peu d’inquiétude",
+     "Je préfère vivre au présent"
+    ],
+    "follow_up": "Qu’est-ce qui te rassure dans cette façon ?"
+   },
+   "en": {
+    "question": "My way of talking about the future?",
+    "options": [
+     "Often, with enthusiasm",
+     "Only when there’s a decision",
+     "With a bit of worry",
+     "I’d rather live in the present"
+    ],
+    "follow_up": "What reassures you in that way?"
+   }
+  },
+  {
+   "id": "dmr-0096",
+   "level": "leger",
+   "theme": "projet",
+   "weight": 1,
+   "payload": {
+    "question": "L’endroit où je rêve de t’emmener ?",
+    "options": [
+     "Un endroit de mon enfance",
+     "Un pays que je n’ai jamais vu",
+     "Une ville que j’adore",
+     "Un endroit perdu, rien que nous"
+    ],
+    "follow_up": "Tu devines lequel, précisément ?"
+   },
+   "en": {
+    "question": "The place I dream of taking you?",
+    "options": [
+     "A place from my childhood",
+     "A country I’ve never seen",
+     "A city I love",
+     "Somewhere remote, just us"
+    ],
+    "follow_up": "Can you guess which one, precisely?"
+   }
+  },
+  {
+   "id": "dmr-0097",
+   "level": "leger",
+   "theme": "projet",
+   "weight": 1,
+   "payload": {
+    "question": "Si on avait une année libre, on ferait quoi, selon moi ?",
+    "options": [
+     "Le tour du monde, doucement",
+     "On resterait ici et on construirait",
+     "On apprendrait plein de choses",
+     "On aiderait les gens autour de nous"
+    ]
+   },
+   "en": {
+    "question": "If we had a free year, what would we do, in my view?",
+    "options": [
+     "Travel the world, slowly",
+     "Stay here and build",
+     "Learn lots of things",
+     "Help the people around us"
+    ]
+   }
+  },
+  {
+   "id": "dmr-0098",
+   "level": "leger",
+   "theme": "projet",
+   "weight": 1,
+   "payload": {
+    "question": "Le rituel que j’aimerais qu’on instaure ?",
+    "options": [
+     "Un dîner par semaine sans écran",
+     "Une balade le dimanche",
+     "Un bilan du mois à deux",
+     "Un voyage par an, rien que nous"
+    ],
+    "follow_up": "On commence cette semaine ?"
+   },
+   "en": {
+    "question": "The ritual I’d like us to start?",
+    "options": [
+     "One screen-free dinner a week",
+     "A Sunday walk",
+     "A monthly review together",
+     "One trip a year, just us"
+    ],
+    "follow_up": "Shall we start this week?"
+   }
+  },
+  {
+   "id": "dmr-0099",
+   "level": "leger",
+   "theme": "projet",
+   "weight": 1,
+   "payload": {
+    "question": "Ce que je veux absolument faire avant mes 40 ans ?",
+    "options": [
+     "Un grand voyage",
+     "Un projet créatif abouti",
+     "Un changement de vie",
+     "Vivre une aventure physique"
+    ],
+    "follow_up": "Tu m’accompagnes, ou tu m’attends ?"
+   },
+   "en": {
+    "question": "What I absolutely want to do before I’m 40?",
+    "options": [
+     "A big trip",
+     "A finished creative project",
+     "A life change",
+     "A physical adventure"
+    ],
+    "follow_up": "Will you come with me, or wait for me?"
+   }
+  },
+  {
+   "id": "dmr-0100",
+   "level": "leger",
+   "theme": "projet",
+   "weight": 1,
+   "payload": {
+    "question": "Mon rapport aux grandes décisions ?",
+    "options": [
+     "Je décide vite, je corrige après",
+     "Je réfléchis longtemps",
+     "J’ai besoin d’en parler à toi d’abord",
+     "Je demande à tout le monde"
+    ]
+   },
+   "en": {
+    "question": "My relationship with big decisions?",
+    "options": [
+     "I decide fast, adjust later",
+     "I think for a long time",
+     "I need to talk to you first",
+     "I ask everyone"
+    ]
+   }
+  },
+  {
+   "id": "dmr-0101",
+   "level": "leger",
+   "theme": "intimite",
+   "weight": 1,
+   "payload": {
+    "question": "Mon moment préféré pour un câlin ?",
+    "options": [
+     "Le matin, avant de se lever",
+     "En rentrant le soir",
+     "Devant un film",
+     "Avant de dormir"
+    ],
+    "follow_up": "Et celui que je rate le plus souvent ?"
+   },
+   "en": {
+    "question": "My favourite moment for a cuddle?",
+    "options": [
+     "In the morning, before getting up",
+     "Coming home in the evening",
+     "Watching a film",
+     "Before sleep"
+    ],
+    "follow_up": "And the one I miss most often?"
+   }
+  },
+  {
+   "id": "dmr-0102",
+   "level": "leger",
+   "theme": "intimite",
+   "weight": 1,
+   "payload": {
+    "question": "Le geste tendre que je préfère ?",
+    "options": [
+     "Une main dans les cheveux",
+     "Un baiser dans le cou",
+     "Un massage des épaules",
+     "Être enlacé·e par derrière"
+    ]
+   },
+   "en": {
+    "question": "The tender gesture I prefer?",
+    "options": [
+     "A hand in my hair",
+     "A kiss on the neck",
+     "A shoulder massage",
+     "Being hugged from behind"
+    ]
+   }
+  },
+  {
+   "id": "dmr-0103",
+   "level": "leger",
+   "theme": "intimite",
+   "weight": 1,
+   "payload": {
+    "question": "Ma soirée en amoureux idéale ?",
+    "options": [
+     "Un dîner que tu as préparé",
+     "Un hôtel, juste une nuit",
+     "Un bain et une playlist",
+     "Une balade de nuit et rentrer tard"
+    ],
+    "follow_up": "On la met au calendrier ?"
+   },
+   "en": {
+    "question": "My ideal date night?",
+    "options": [
+     "A dinner you cooked",
+     "A hotel, just one night",
+     "A bath and a playlist",
+     "A night walk and coming home late"
+    ],
+    "follow_up": "Shall we put it on the calendar?"
+   }
+  },
+  {
+   "id": "dmr-0104",
+   "level": "leger",
+   "theme": "intimite",
+   "weight": 1,
+   "payload": {
+    "question": "Ce qui me fait me sentir beau ou belle ?",
+    "options": [
+     "Ton regard",
+     "Un compliment précis",
+     "Une tenue dans laquelle je me sens bien",
+     "Quand tu me prends en photo"
+    ],
+    "follow_up": "La dernière fois que je me suis senti·e comme ça ?"
+   },
+   "en": {
+    "question": "What makes me feel beautiful?",
+    "options": [
+     "The way you look at me",
+     "A precise compliment",
+     "An outfit I feel good in",
+     "When you take my photo"
+    ],
+    "follow_up": "The last time I felt like that?"
+   }
+  },
+  {
+   "id": "dmr-0105",
+   "level": "leger",
+   "theme": "intimite",
+   "weight": 1,
+   "payload": {
+    "question": "Ma façon de dire « j’ai envie d’un moment à deux » ?",
+    "options": [
+     "Je le dis clairement",
+     "Je propose un bain ou un film",
+     "Je me colle à toi sans rien dire",
+     "J’envoie un message dans la journée"
+    ]
+   },
+   "en": {
+    "question": "My way of saying “I want a moment just for us”?",
+    "options": [
+     "I say it clearly",
+     "I suggest a bath or a film",
+     "I snuggle up without a word",
+     "I send a message during the day"
+    ]
+   }
+  },
+  {
+   "id": "dmr-0106",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "Mon émotion la plus fréquente le lundi matin ?",
+    "options": [
+     "La motivation",
+     "La fatigue",
+     "L’ennui",
+     "La bonne humeur, étrangement"
+    ]
+   },
+   "en": {
+    "question": "My most frequent emotion on Monday morning?",
+    "options": [
+     "Motivation",
+     "Tiredness",
+     "Boredom",
+     "Good mood, strangely"
+    ]
+   }
+  },
+  {
+   "id": "dmr-0107",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "Le compliment qu’on me fait le plus souvent, en dehors de toi ?",
+    "options": [
+     "Que je suis drôle",
+     "Que je suis à l’écoute",
+     "Que je suis organisé·e",
+     "Que j’ai bon goût"
+    ],
+    "follow_up": "Et celui que tu me ferais, toi ?"
+   },
+   "en": {
+    "question": "The compliment I get most often, apart from you?",
+    "options": [
+     "That I’m funny",
+     "That I’m a good listener",
+     "That I’m organised",
+     "That I have good taste"
+    ],
+    "follow_up": "And the one you’d give me?"
+   }
+  },
+  {
+   "id": "dmr-0108",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "Ma plus grande petite phobie ?",
+    "options": [
+     "Les insectes",
+     "Le vide",
+     "Parler devant des gens",
+     "Les endroits bondés"
+    ],
+    "follow_up": "Tu te souviens d’une fois où tu m’as aidé·e ?"
+   },
+   "en": {
+    "question": "My biggest little phobia?",
+    "options": [
+     "Insects",
+     "Heights",
+     "Speaking in front of people",
+     "Crowded places"
+    ],
+    "follow_up": "Do you remember a time you helped me?"
+   }
+  },
+  {
+   "id": "dmr-0109",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "Ce que je faisais le plus enfant, les mercredis ?",
+    "options": [
+     "Je lisais ou dessinais",
+     "Je jouais dehors jusqu’au soir",
+     "Je faisais une activité organisée",
+     "Je regardais la télé"
+    ],
+    "follow_up": "Raconte un mercredi précis."
+   },
+   "en": {
+    "question": "What I did most as a child on free afternoons?",
+    "options": [
+     "I read or drew",
+     "I played outside till dark",
+     "I did an organised activity",
+     "I watched TV"
+    ],
+    "follow_up": "Tell me about one precise afternoon."
+   }
+  },
+  {
+   "id": "dmr-0110",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "Mon surnom quand j’étais petit·e ?",
+    "options": [
+     "Un diminutif de mon prénom",
+     "Un surnom d’animal",
+     "Un surnom venu d’une bêtise",
+     "Aucun, et ça me va"
+    ],
+    "follow_up": "Qui l’utilise encore ?"
+   },
+   "en": {
+    "question": "My nickname when I was little?",
+    "options": [
+     "A short version of my name",
+     "An animal nickname",
+     "A nickname from a blunder",
+     "None, and that’s fine"
+    ],
+    "follow_up": "Who still uses it?"
+   }
+  },
+  {
+   "id": "dmr-0111",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "Le premier truc que j’ai remarqué chez toi ?",
+    "options": [
+     "Ton sourire ou ton rire",
+     "Ta façon de parler",
+     "Ton regard",
+     "Ta manière de bouger"
+    ],
+    "follow_up": "Et toi, chez moi, c’était quoi ?"
+   },
+   "en": {
+    "question": "The first thing I noticed about you?",
+    "options": [
+     "Your smile or your laugh",
+     "The way you talk",
+     "Your eyes",
+     "The way you move"
+    ],
+    "follow_up": "And you, about me, what was it?"
+   }
+  },
+  {
+   "id": "dmr-0112",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "Ce que je pense de notre premier rendez-vous, avec le recul ?",
+    "options": [
+     "Parfait, je ne changerais rien",
+     "Un peu maladroit, mais charmant",
+     "J’avais très peur",
+     "Je savais déjà"
+    ],
+    "follow_up": "Qu’est-ce que tu as pensé de moi ce jour-là ?"
+   },
+   "en": {
+    "question": "What I think of our first date, in hindsight?",
+    "options": [
+     "Perfect, I’d change nothing",
+     "A bit awkward, but charming",
+     "I was very scared",
+     "I already knew"
+    ],
+    "follow_up": "What did you think of me that day?"
+   }
+  },
+  {
+   "id": "dmr-0113",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "Notre meilleur souvenir à deux, selon moi ?",
+    "options": [
+     "Un voyage",
+     "Une soirée toute simple",
+     "Un moment difficile traversé ensemble",
+     "Une grande fête"
+    ],
+    "follow_up": "Lequel, précisément ?"
+   },
+   "en": {
+    "question": "Our best memory together, in my view?",
+    "options": [
+     "A trip",
+     "A very simple evening",
+     "A hard moment we got through together",
+     "A big party"
+    ],
+    "follow_up": "Which one, precisely?"
+   }
+  },
+  {
+   "id": "dmr-0114",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "Si on faisait un film de notre histoire, ce serait…",
+    "options": [
+     "Une comédie romantique",
+     "Un road movie",
+     "Un drame qui finit bien",
+     "Un documentaire très calme"
+    ]
+   },
+   "en": {
+    "question": "If we made a film of our story, it would be…",
+    "options": [
+     "A romantic comedy",
+     "A road movie",
+     "A drama with a happy ending",
+     "A very quiet documentary"
+    ]
+   }
+  },
+  {
+   "id": "dmr-0115",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "La chanson qui me fait penser à nous ?",
+    "options": [
+     "Celle de notre premier été",
+     "Une chanson qu’on chante en voiture",
+     "Une chanson lente, à danser",
+     "Je n’ai pas de chanson, j’ai des souvenirs"
+    ],
+    "follow_up": "Chante-la, ou décris-la."
+   },
+   "en": {
+    "question": "The song that reminds me of us?",
+    "options": [
+     "The one from our first summer",
+     "A song we sing in the car",
+     "A slow song, to dance to",
+     "I don’t have a song, I have memories"
+    ],
+    "follow_up": "Sing it, or describe it."
+   }
+  },
+  {
+   "id": "dmr-0116",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "Ce que je dis de toi à mes amis ?",
+    "options": [
+     "Que tu me fais rire",
+     "Que tu es solide",
+     "Que tu es la personne la plus gentille",
+     "Que tu me supportes, c’est déjà beaucoup"
+    ],
+    "follow_up": "Et toi, tu dis quoi de moi ?"
+   },
+   "en": {
+    "question": "What I tell my friends about you?",
+    "options": [
+     "That you make me laugh",
+     "That you’re solid",
+     "That you’re the kindest person",
+     "That you put up with me, which is a lot"
+    ],
+    "follow_up": "And you, what do you say about me?"
+   }
+  },
+  {
+   "id": "dmr-0117",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "Notre point fort, selon moi ?",
+    "options": [
+     "On rit ensemble",
+     "On se parle de tout",
+     "On se soutient",
+     "On a les mêmes projets"
+    ],
+    "follow_up": "Et notre point à travailler ?"
+   },
+   "en": {
+    "question": "Our strength, in my view?",
+    "options": [
+     "We laugh together",
+     "We talk about everything",
+     "We support each other",
+     "We share the same plans"
+    ],
+    "follow_up": "And the point we need to work on?"
+   }
+  },
+  {
+   "id": "dmr-0118",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "La chose que je ferais si j’étais toi pendant une journée ?",
+    "options": [
+     "Je dormirais plus",
+     "Je m’habillerais autrement",
+     "Je mangerais ce que tu refuses",
+     "Je dirais oui à tout ce que je propose"
+    ]
+   },
+   "en": {
+    "question": "What I’d do if I were you for a day?",
+    "options": [
+     "I’d sleep more",
+     "I’d dress differently",
+     "I’d eat what you refuse",
+     "I’d say yes to everything I suggest"
+    ]
+   }
+  },
+  {
+   "id": "dmr-0119",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "Mon défaut que je préfère chez moi ?",
+    "options": [
+     "Je suis têtu·e",
+     "Je suis trop sensible",
+     "Je parle trop",
+     "Je suis trop perfectionniste"
+    ],
+    "follow_up": "Tu le trouves attachant, au moins ?"
+   },
+   "en": {
+    "question": "The flaw I like most about myself?",
+    "options": [
+     "I’m stubborn",
+     "I’m too sensitive",
+     "I talk too much",
+     "I’m too much of a perfectionist"
+    ],
+    "follow_up": "Do you find it endearing, at least?"
+   }
+  },
+  {
+   "id": "dmr-0120",
+   "level": "leger",
+   "theme": "fun",
+   "weight": 1,
+   "payload": {
+    "question": "Ce qui me fait rire à coup sûr ?",
+    "options": [
+     "Une chute ridicule",
+     "Un jeu de mots nul",
+     "Une imitation",
+     "Un fou rire qui vient de nulle part"
+    ],
+    "follow_up": "Fais-moi rire, là, maintenant."
+   },
+   "en": {
+    "question": "What makes me laugh every time?",
+    "options": [
+     "A ridiculous fall",
+     "A terrible pun",
+     "An impression",
+     "A giggle fit from nowhere"
+    ],
+    "follow_up": "Make me laugh, right now."
+   }
+  },
+  {
+   "id": "dmr-0121",
+   "level": "profond",
+   "theme": "langages",
+   "weight": 2,
+   "payload": {
+    "question": "Quand je me sens vraiment aimé·e, c’est plutôt…",
+    "options": [
+     "Quand on parle longtemps",
+     "Quand tu fais quelque chose pour moi sans rien dire",
+     "Quand tu me prends dans tes bras",
+     "Quand tu me défends devant les autres"
+    ],
+    "follow_up": "Raconte un moment précis."
+   },
+   "en": {
+    "question": "When I truly feel loved, it’s more…",
+    "options": [
+     "When we talk for a long time",
+     "When you do something for me without a word",
+     "When you hold me",
+     "When you stand up for me in front of others"
+    ],
+    "follow_up": "Tell me about a precise moment."
+   }
+  },
+  {
+   "id": "dmr-0122",
+   "level": "profond",
+   "theme": "conflits",
+   "weight": 2,
+   "payload": {
+    "question": "Ce qui me ferait le plus de peine dans une dispute ?",
+    "options": [
+     "Que tu partes",
+     "Que tu te taises",
+     "Que tu te moques",
+     "Que tu ramènes le passé"
+    ],
+    "follow_up": "Est-ce que c’est déjà arrivé ?"
+   },
+   "en": {
+    "question": "What would hurt me most in an argument?",
+    "options": [
+     "You walking away",
+     "You going silent",
+     "You mocking",
+     "You bringing up the past"
+    ],
+    "follow_up": "Has it already happened?"
+   }
+  },
+  {
+   "id": "dmr-0123",
+   "level": "profond",
+   "theme": "attachement",
+   "weight": 2,
+   "payload": {
+    "question": "Ma plus grande peur dans notre couple ?",
+    "options": [
+     "Qu’on s’éloigne sans s’en rendre compte",
+     "Qu’on s’ennuie",
+     "Que l’un de nous change trop",
+     "Qu’on arrête de se parler vraiment"
+    ],
+    "follow_up": "Qu’est-ce qui, aujourd’hui, apaise cette peur ?"
+   },
+   "en": {
+    "question": "My biggest fear in our relationship?",
+    "options": [
+     "Drifting apart without noticing",
+     "Getting bored",
+     "One of us changing too much",
+     "Stopping really talking"
+    ],
+    "follow_up": "What soothes that fear today?"
+   }
+  },
+  {
+   "id": "dmr-0124",
+   "level": "profond",
+   "theme": "communication",
+   "weight": 2,
+   "payload": {
+    "question": "Ce que je n’ose presque jamais te dire ?",
+    "options": [
+     "Que j’ai besoin de toi",
+     "Que quelque chose me blesse",
+     "Que je suis fier·ère de toi",
+     "Que j’ai peur"
+    ],
+    "follow_up": "Qu’est-ce qui rendrait ça plus facile ?"
+   },
+   "en": {
+    "question": "What I almost never dare to tell you?",
+    "options": [
+     "That I need you",
+     "That something hurts me",
+     "That I’m proud of you",
+     "That I’m scared"
+    ],
+    "follow_up": "What would make it easier?"
+   }
+  },
+  {
+   "id": "dmr-0125",
+   "level": "profond",
+   "theme": "confiance",
+   "weight": 2,
+   "payload": {
+    "question": "Ce qui me donne le plus confiance en nous ?",
+    "options": [
+     "Qu’on se dit la vérité",
+     "Qu’on tient nos promesses",
+     "Qu’on revient toujours après une dispute",
+     "Qu’on se soutient devant les autres"
+    ],
+    "follow_up": "Un exemple de la semaine ?"
+   },
+   "en": {
+    "question": "What gives me the most confidence in us?",
+    "options": [
+     "That we tell each other the truth",
+     "That we keep our promises",
+     "That we always come back after an argument",
+     "That we support each other in front of others"
+    ],
+    "follow_up": "An example from this week?"
+   }
+  },
+  {
+   "id": "dmr-0126",
+   "level": "profond",
+   "theme": "communication",
+   "weight": 1,
+   "payload": {
+    "question": "Quand je suis stressé·e, j’ai besoin que tu…",
+    "options": [
+     "M’écoutes sans conseiller",
+     "Me proposes des solutions",
+     "Me changes les idées",
+     "Me laisses tranquille, puis reviennes"
+    ],
+    "follow_up": "Et ce que tu fais en général, c’est lequel ?"
+   },
+   "en": {
+    "question": "When I’m stressed, I need you to…",
+    "options": [
+     "Listen without advising",
+     "Offer solutions",
+     "Take my mind off it",
+     "Leave me alone, then come back"
+    ],
+    "follow_up": "And what you usually do, which one is it?"
+   }
+  },
+  {
+   "id": "dmr-0127",
+   "level": "profond",
+   "theme": "communication",
+   "weight": 1,
+   "payload": {
+    "question": "Si je reçois une mauvaise nouvelle, je…",
+    "options": [
+     "Te le dis tout de suite",
+     "Attends d’être calme pour t’en parler",
+     "Fais comme si de rien n’était",
+     "Le dis à quelqu’un d’autre d’abord"
+    ],
+    "follow_up": "Pourquoi dans cet ordre, à ton avis ?"
+   },
+   "en": {
+    "question": "If I get bad news, I…",
+    "options": [
+     "Tell you right away",
+     "Wait to be calm before telling you",
+     "Act as if nothing happened",
+     "Tell someone else first"
+    ],
+    "follow_up": "Why that order, in your view?"
+   }
+  },
+  {
+   "id": "dmr-0128",
+   "level": "profond",
+   "theme": "communication",
+   "weight": 1,
+   "payload": {
+    "question": "Ce que j’attends quand je te raconte un problème ?",
+    "options": [
+     "Que tu sois de mon côté",
+     "Que tu me dises la vérité, même dure",
+     "Que tu m’aides à relativiser",
+     "Que tu me poses des questions"
+    ],
+    "follow_up": "La dernière fois, tu as fait quoi ?"
+   },
+   "en": {
+    "question": "What I expect when I tell you about a problem?",
+    "options": [
+     "You being on my side",
+     "You telling me the truth, even harsh",
+     "You helping me put it in perspective",
+     "You asking me questions"
+    ],
+    "follow_up": "Last time, what did you do?"
+   }
+  },
+  {
+   "id": "dmr-0129",
+   "level": "profond",
+   "theme": "communication",
+   "weight": 1,
+   "payload": {
+    "question": "Le moment où je parle le plus facilement de ce qui compte ?",
+    "options": [
+     "Le soir, dans le noir",
+     "En marchant",
+     "En voiture",
+     "À table, après le dîner"
+    ],
+    "follow_up": "On se le garde cette semaine ?"
+   },
+   "en": {
+    "question": "The moment I talk most easily about what matters?",
+    "options": [
+     "At night, in the dark",
+     "While walking",
+     "In the car",
+     "At the table, after dinner"
+    ],
+    "follow_up": "Shall we keep one this week?"
+   }
+  },
+  {
+   "id": "dmr-0130",
+   "level": "profond",
+   "theme": "communication",
+   "weight": 1,
+   "payload": {
+    "question": "Quand tu me dis quelque chose de difficile, je…",
+    "options": [
+     "Écoute, puis réponds plus tard",
+     "Réagis tout de suite",
+     "Me défends d’abord",
+     "Me tais, et ça me travaille"
+    ],
+    "follow_up": "Comment tu aimerais que je réagisse ?"
+   },
+   "en": {
+    "question": "When you tell me something difficult, I…",
+    "options": [
+     "Listen, then answer later",
+     "React right away",
+     "Defend myself first",
+     "Go quiet, and it works on me"
+    ],
+    "follow_up": "How would you like me to react?"
+   }
+  },
+  {
+   "id": "dmr-0131",
+   "level": "profond",
+   "theme": "communication",
+   "weight": 1,
+   "payload": {
+    "question": "Ce que je ne sais pas bien dire, mais que je montre ?",
+    "options": [
+     "Que je suis désolé·e",
+     "Que je t’admire",
+     "Que je suis inquiet·ète",
+     "Que je suis heureux·se"
+    ],
+    "follow_up": "Tu l’avais déjà deviné ?"
+   },
+   "en": {
+    "question": "What I don’t say well, but show?",
+    "options": [
+     "That I’m sorry",
+     "That I admire you",
+     "That I’m worried",
+     "That I’m happy"
+    ],
+    "follow_up": "Had you already guessed?"
+   }
+  },
+  {
+   "id": "dmr-0132",
+   "level": "profond",
+   "theme": "communication",
+   "weight": 1,
+   "payload": {
+    "question": "Ma manière d’écouter, honnêtement ?",
+    "options": [
+     "À fond, sans préparer ma réponse",
+     "En cherchant déjà une solution",
+     "En pensant à ce que je vais dire",
+     "Ça dépend du sujet"
+    ],
+    "follow_up": "Et tu le sens, quand je décroche ?"
+   },
+   "en": {
+    "question": "My way of listening, honestly?",
+    "options": [
+     "Fully, without preparing my answer",
+     "Already looking for a solution",
+     "Thinking about what I’ll say",
+     "It depends on the topic"
+    ],
+    "follow_up": "Can you tell when I drift off?"
+   }
+  },
+  {
+   "id": "dmr-0133",
+   "level": "profond",
+   "theme": "communication",
+   "weight": 1,
+   "payload": {
+    "question": "Le sujet qu’on évite le plus, selon moi ?",
+    "options": [
+     "L’argent",
+     "Nos familles",
+     "L’avenir précis",
+     "Ce qui nous manque dans le couple"
+    ],
+    "follow_up": "On en parle maintenant, cinq minutes ?"
+   },
+   "en": {
+    "question": "The topic we avoid most, in my view?",
+    "options": [
+     "Money",
+     "Our families",
+     "The precise future",
+     "What we miss in the relationship"
+    ],
+    "follow_up": "Shall we talk about it now, five minutes?"
+   }
+  },
+  {
+   "id": "dmr-0134",
+   "level": "profond",
+   "theme": "communication",
+   "weight": 1,
+   "payload": {
+    "question": "Quand je dis « ça va », ça veut dire…",
+    "options": [
+     "Ça va vraiment",
+     "Ça va mais je suis fatigué·e",
+     "Ça ne va pas, demande-moi",
+     "Je ne sais pas encore"
+    ],
+    "follow_up": "Comment tu fais la différence ?"
+   },
+   "en": {
+    "question": "When I say “I’m fine”, it means…",
+    "options": [
+     "I’m really fine",
+     "I’m fine but tired",
+     "I’m not fine, ask me",
+     "I don’t know yet"
+    ],
+    "follow_up": "How do you tell the difference?"
+   }
+  },
+  {
+   "id": "dmr-0135",
+   "level": "profond",
+   "theme": "communication",
+   "weight": 1,
+   "payload": {
+    "question": "Ce que je préfère : qu’on règle tout ou qu’on laisse des zones floues ?",
+    "options": [
+     "Tout dire, toujours",
+     "Laisser du flou, ça protège",
+     "Dire l’essentiel, garder le reste",
+     "Ça dépend du sujet"
+    ],
+    "follow_up": "Où tu mets la limite, toi ?"
+   },
+   "en": {
+    "question": "What I prefer: settling everything or leaving some grey areas?",
+    "options": [
+     "Say everything, always",
+     "Leave some vagueness, it protects",
+     "Say the essentials, keep the rest",
+     "It depends on the topic"
+    ],
+    "follow_up": "Where do you draw the line?"
+   }
+  },
+  {
+   "id": "dmr-0136",
+   "level": "profond",
+   "theme": "attachement",
+   "weight": 1,
+   "payload": {
+    "question": "Ce qui me fait me sentir en sécurité avec toi ?",
+    "options": [
+     "Que tu sois prévisible",
+     "Que tu reviennes toujours",
+     "Que tu me dises ce que tu ressens",
+     "Que tu me laisses être moi-même"
+    ],
+    "follow_up": "Lequel tu fais sans effort ?"
+   },
+   "en": {
+    "question": "What makes me feel safe with you?",
+    "options": [
+     "You being predictable",
+     "You always coming back",
+     "You telling me what you feel",
+     "You letting me be myself"
+    ],
+    "follow_up": "Which one do you do effortlessly?"
+   }
+  },
+  {
+   "id": "dmr-0137",
+   "level": "profond",
+   "theme": "attachement",
+   "weight": 1,
+   "payload": {
+    "question": "Quand tu es distant·e, je pense…",
+    "options": [
+     "Que tu as besoin d’espace",
+     "Que j’ai fait quelque chose",
+     "Que tu as un souci ailleurs",
+     "Je ne le remarque pas toujours"
+    ],
+    "follow_up": "Et en général, c’est quoi la vraie raison ?"
+   },
+   "en": {
+    "question": "When you’re distant, I think…",
+    "options": [
+     "You need space",
+     "I did something",
+     "You have a worry elsewhere",
+     "I don’t always notice"
+    ],
+    "follow_up": "And usually, what’s the real reason?"
+   }
+  },
+  {
+   "id": "dmr-0138",
+   "level": "profond",
+   "theme": "attachement",
+   "weight": 1,
+   "payload": {
+    "question": "Le moment où j’ai su que c’était sérieux ?",
+    "options": [
+     "Dès les premières semaines",
+     "Après une première dispute réglée",
+     "Un jour banal, sans raison",
+     "Quand tu as rencontré mes proches"
+    ],
+    "follow_up": "Et toi, c’était quand ?"
+   },
+   "en": {
+    "question": "The moment I knew this was serious?",
+    "options": [
+     "From the first weeks",
+     "After a first argument settled",
+     "On an ordinary day, for no reason",
+     "When you met my family and friends"
+    ],
+    "follow_up": "And you, when was it?"
+   }
+  },
+  {
+   "id": "dmr-0139",
+   "level": "profond",
+   "theme": "attachement",
+   "weight": 1,
+   "payload": {
+    "question": "Ce dont j’ai le plus besoin pour me sentir proche de toi ?",
+    "options": [
+     "Du temps à deux, souvent",
+     "Des conversations profondes",
+     "Du contact, des câlins",
+     "Des projets communs"
+    ],
+    "follow_up": "On en a assez en ce moment ?"
+   },
+   "en": {
+    "question": "What I most need to feel close to you?",
+    "options": [
+     "Time together, often",
+     "Deep conversations",
+     "Touch, cuddles",
+     "Shared projects"
+    ],
+    "follow_up": "Do we have enough of it right now?"
+   }
+  },
+  {
+   "id": "dmr-0140",
+   "level": "profond",
+   "theme": "attachement",
+   "weight": 1,
+   "payload": {
+    "question": "Ma réaction quand tu as besoin d’être seul·e ?",
+    "options": [
+     "Je comprends, je te laisse",
+     "Je m’inquiète un peu",
+     "Je me sens rejeté·e, un peu",
+     "Je propose quand même quelque chose"
+    ],
+    "follow_up": "Qu’est-ce qui m’aiderait à mieux le vivre ?"
+   },
+   "en": {
+    "question": "My reaction when you need to be alone?",
+    "options": [
+     "I understand, I leave you to it",
+     "I worry a little",
+     "I feel a bit rejected",
+     "I suggest something anyway"
+    ],
+    "follow_up": "What would help me handle it better?"
+   }
+  },
+  {
+   "id": "dmr-0141",
+   "level": "profond",
+   "theme": "attachement",
+   "weight": 1,
+   "payload": {
+    "question": "Ce que je ferais si on traversait une période difficile ?",
+    "options": [
+     "Je m’accrocherais, quoi qu’il arrive",
+     "Je proposerais qu’on en parle à quelqu’un",
+     "Je prendrais du recul",
+     "Je ferais plus d’efforts, en silence"
+    ],
+    "follow_up": "Et tu aimerais que je fasse lequel ?"
+   },
+   "en": {
+    "question": "What I’d do if we went through a hard time?",
+    "options": [
+     "I’d hold on, whatever happens",
+     "I’d suggest we talk to someone",
+     "I’d take a step back",
+     "I’d make more effort, silently"
+    ],
+    "follow_up": "And which one would you like me to do?"
+   }
+  },
+  {
+   "id": "dmr-0142",
+   "level": "profond",
+   "theme": "attachement",
+   "weight": 1,
+   "payload": {
+    "question": "Dans le couple, je suis plutôt…",
+    "options": [
+     "Celui ou celle qui rassure",
+     "Celui ou celle qui a besoin d’être rassuré·e",
+     "Les deux, selon les jours",
+     "Ni l’un ni l’autre, on est stables"
+    ],
+    "follow_up": "Est-ce que ça a changé depuis le début ?"
+   },
+   "en": {
+    "question": "In the relationship, I’m more…",
+    "options": [
+     "The one who reassures",
+     "The one who needs reassuring",
+     "Both, depending on the day",
+     "Neither, we’re stable"
+    ],
+    "follow_up": "Has it changed since the start?"
+   }
+  },
+  {
+   "id": "dmr-0143",
+   "level": "profond",
+   "theme": "attachement",
+   "weight": 1,
+   "payload": {
+    "question": "Quand je te dis « je t’aime », c’est surtout…",
+    "options": [
+     "Une habitude tendre",
+     "Un vrai moment, à chaque fois",
+     "Pour te rassurer",
+     "Quand je réalise ma chance"
+    ],
+    "follow_up": "Et le dernier, c’était lequel ?"
+   },
+   "en": {
+    "question": "When I say “I love you”, it’s mostly…",
+    "options": [
+     "A tender habit",
+     "A real moment, every time",
+     "To reassure you",
+     "When I realise how lucky I am"
+    ],
+    "follow_up": "And the last one, which was it?"
+   }
+  },
+  {
+   "id": "dmr-0144",
+   "level": "profond",
+   "theme": "attachement",
+   "weight": 1,
+   "payload": {
+    "question": "Ce que j’ai appris sur moi grâce à nous ?",
+    "options": [
+     "Que je peux faire confiance",
+     "Que je suis plus patient·e que je pensais",
+     "Que j’ai besoin des autres",
+     "Que je sais aimer"
+    ],
+    "follow_up": "Et sur toi, qu’est-ce que tu as appris ?"
+   },
+   "en": {
+    "question": "What I’ve learned about myself thanks to us?",
+    "options": [
+     "That I can trust",
+     "That I’m more patient than I thought",
+     "That I need others",
+     "That I know how to love"
+    ],
+    "follow_up": "And about yourself, what have you learned?"
+   }
+  },
+  {
+   "id": "dmr-0145",
+   "level": "profond",
+   "theme": "langages",
+   "weight": 1,
+   "payload": {
+    "question": "Le langage d’amour que je parle le plus naturellement ?",
+    "options": [
+     "Les mots",
+     "Les services rendus",
+     "Le temps passé ensemble",
+     "Le contact"
+    ],
+    "follow_up": "Et celui que tu aimerais que je parle plus ?"
+   },
+   "en": {
+    "question": "The love language I speak most naturally?",
+    "options": [
+     "Words",
+     "Acts of service",
+     "Quality time",
+     "Touch"
+    ],
+    "follow_up": "And the one you’d like me to speak more?"
+   }
+  },
+  {
+   "id": "dmr-0146",
+   "level": "profond",
+   "theme": "langages",
+   "weight": 1,
+   "payload": {
+    "question": "Ce que j’aimerais recevoir plus souvent de toi ?",
+    "options": [
+     "Des mots, écrits ou dits",
+     "De l’aide concrète",
+     "Des moments rien qu’à nous",
+     "De la tendresse physique"
+    ],
+    "follow_up": "Tu peux commencer ce soir ?"
+   },
+   "en": {
+    "question": "What I’d like to receive more often from you?",
+    "options": [
+     "Words, written or spoken",
+     "Concrete help",
+     "Moments just for us",
+     "Physical tenderness"
+    ],
+    "follow_up": "Can you start tonight?"
+   }
+  },
+  {
+   "id": "dmr-0147",
+   "level": "profond",
+   "theme": "langages",
+   "weight": 1,
+   "payload": {
+    "question": "Le moment où je me suis senti·e le plus aimé·e par toi ?",
+    "options": [
+     "Quand tu étais là dans un coup dur",
+     "Quand tu as fait une surprise",
+     "Quand tu as dit une phrase précise",
+     "Quand tu as pris soin de moi malade"
+    ],
+    "follow_up": "Raconte-le, même si tu crois que je m’en souviens."
+   },
+   "en": {
+    "question": "The moment I felt most loved by you?",
+    "options": [
+     "When you were there in a hard time",
+     "When you made a surprise",
+     "When you said a precise sentence",
+     "When you cared for me when I was ill"
+    ],
+    "follow_up": "Tell it, even if you think I remember."
+   }
+  },
+  {
+   "id": "dmr-0148",
+   "level": "profond",
+   "theme": "langages",
+   "weight": 1,
+   "payload": {
+    "question": "Quand je t’offre quelque chose, ce que je veux surtout ?",
+    "options": [
+     "Que tu te sentes compris·e",
+     "Que tu sois surpris·e",
+     "Que ça te serve vraiment",
+     "Que tu te souviennes de ce moment"
+    ],
+    "follow_up": "Le cadeau dont tu te souviens le mieux ?"
+   },
+   "en": {
+    "question": "When I give you something, what I want above all?",
+    "options": [
+     "You feeling understood",
+     "You being surprised",
+     "It being truly useful",
+     "You remembering the moment"
+    ],
+    "follow_up": "The gift you remember best?"
+   }
+  },
+  {
+   "id": "dmr-0149",
+   "level": "profond",
+   "theme": "langages",
+   "weight": 1,
+   "payload": {
+    "question": "Les mots qui me touchent le plus venant de toi ?",
+    "options": [
+     "« Je suis fier·ère de toi »",
+     "« Tu peux compter sur moi »",
+     "« Tu es beau / belle »",
+     "« Merci d’être là »"
+    ],
+    "follow_up": "Lequel tu dis le moins souvent ?"
+   },
+   "en": {
+    "question": "The words that touch me most coming from you?",
+    "options": [
+     "“I’m proud of you”",
+     "“You can count on me”",
+     "“You’re beautiful”",
+     "“Thank you for being here”"
+    ],
+    "follow_up": "Which one do you say least often?"
+   }
+  },
+  {
+   "id": "dmr-0150",
+   "level": "profond",
+   "theme": "langages",
+   "weight": 1,
+   "payload": {
+    "question": "Ce que je préfère : qu’on fête tout ou qu’on vive simple ?",
+    "options": [
+     "Fêter chaque petite chose",
+     "Fêter les grandes, bien",
+     "Vivre simple, sans cérémonie",
+     "Des surprises, jamais de dates fixes"
+    ],
+    "follow_up": "La prochaine chose à fêter ?"
+   },
+   "en": {
+    "question": "What I prefer: celebrating everything or living simply?",
+    "options": [
+     "Celebrating every little thing",
+     "Celebrating the big ones, properly",
+     "Living simply, no ceremony",
+     "Surprises, never fixed dates"
+    ],
+    "follow_up": "The next thing to celebrate?"
+   }
+  },
+  {
+   "id": "dmr-0151",
+   "level": "profond",
+   "theme": "langages",
+   "weight": 1,
+   "payload": {
+    "question": "Ma manière de prendre soin de toi quand tu es malade ?",
+    "options": [
+     "Je cuisine et je m’occupe de tout",
+     "Je reste à côté, sans rien faire",
+     "Je te laisse dormir et je passe te voir",
+     "Je fais des blagues pour te remonter"
+    ],
+    "follow_up": "C’est ce dont tu as besoin, ou pas tout à fait ?"
+   },
+   "en": {
+    "question": "My way of caring for you when you’re ill?",
+    "options": [
+     "I cook and handle everything",
+     "I stay next to you, doing nothing",
+     "I let you sleep and check in",
+     "I make jokes to cheer you up"
+    ],
+    "follow_up": "Is that what you need, or not quite?"
+   }
+  },
+  {
+   "id": "dmr-0152",
+   "level": "profond",
+   "theme": "langages",
+   "weight": 1,
+   "payload": {
+    "question": "Le compliment que j’ai le plus de mal à recevoir ?",
+    "options": [
+     "Sur mon physique",
+     "Sur mon intelligence",
+     "Sur ma gentillesse",
+     "Sur mon courage"
+    ],
+    "follow_up": "Pourquoi celui-là, selon toi ?"
+   },
+   "en": {
+    "question": "The compliment I find hardest to receive?",
+    "options": [
+     "About my looks",
+     "About my intelligence",
+     "About my kindness",
+     "About my courage"
+    ],
+    "follow_up": "Why that one, in your view?"
+   }
+  },
+  {
+   "id": "dmr-0153",
+   "level": "profond",
+   "theme": "conflits",
+   "weight": 1,
+   "payload": {
+    "question": "Ce que je fais quand je sais que j’ai tort ?",
+    "options": [
+     "Je le dis, vite",
+     "Je le montre sans le dire",
+     "Je mets du temps à l’admettre",
+     "Je trouve un détail où j’avais raison"
+    ],
+    "follow_up": "La dernière fois, c’était lequel ?"
+   },
+   "en": {
+    "question": "What I do when I know I’m wrong?",
+    "options": [
+     "I say it, fast",
+     "I show it without saying",
+     "I take time to admit it",
+     "I find a detail where I was right"
+    ],
+    "follow_up": "Last time, which was it?"
+   }
+  },
+  {
+   "id": "dmr-0154",
+   "level": "profond",
+   "theme": "conflits",
+   "weight": 1,
+   "payload": {
+    "question": "Dans une dispute, ma plus mauvaise habitude ?",
+    "options": [
+     "Je généralise",
+     "Je me tais",
+     "Je monte le ton",
+     "Je ressors le passé"
+    ],
+    "follow_up": "Qu’est-ce qui m’aiderait à l’arrêter ?"
+   },
+   "en": {
+    "question": "In an argument, my worst habit?",
+    "options": [
+     "I generalise",
+     "I go quiet",
+     "I raise my voice",
+     "I bring up the past"
+    ],
+    "follow_up": "What would help me stop?"
+   }
+  },
+  {
+   "id": "dmr-0155",
+   "level": "profond",
+   "theme": "conflits",
+   "weight": 1,
+   "payload": {
+    "question": "Ce que je veux vraiment quand je me plains de quelque chose ?",
+    "options": [
+     "Que tu changes la chose",
+     "Que tu reconnaisses que c’est pénible",
+     "Que tu m’écoutes, c’est tout",
+     "Que tu trouves une idée"
+    ],
+    "follow_up": "Tu le sais, d’habitude ?"
+   },
+   "en": {
+    "question": "What I really want when I complain about something?",
+    "options": [
+     "You changing the thing",
+     "You acknowledging it’s a pain",
+     "You listening, that’s all",
+     "You finding an idea"
+    ],
+    "follow_up": "Do you usually know?"
+   }
+  },
+  {
+   "id": "dmr-0156",
+   "level": "profond",
+   "theme": "conflits",
+   "weight": 1,
+   "payload": {
+    "question": "Notre dernière vraie dispute, elle parlait vraiment de…",
+    "options": [
+     "Du temps qu’on se donne",
+     "De la reconnaissance",
+     "Du respect",
+     "De la fatigue, surtout"
+    ],
+    "follow_up": "Est-ce qu’on l’a vraiment réglée ?"
+   },
+   "en": {
+    "question": "Our last real argument was really about…",
+    "options": [
+     "The time we give each other",
+     "Recognition",
+     "Respect",
+     "Tiredness, mostly"
+    ],
+    "follow_up": "Did we really settle it?"
+   }
+  },
+  {
+   "id": "dmr-0157",
+   "level": "profond",
+   "theme": "conflits",
+   "weight": 1,
+   "payload": {
+    "question": "Le geste de toi qui désamorce tout, selon moi ?",
+    "options": [
+     "Que tu me prennes la main",
+     "Que tu dises « tu as raison sur ce point »",
+     "Que tu fasses une blague",
+     "Que tu proposes une pause"
+    ],
+    "follow_up": "Tu le fais exprès, ou c’est naturel ?"
+   },
+   "en": {
+    "question": "The gesture of yours that defuses everything, in my view?",
+    "options": [
+     "You taking my hand",
+     "You saying “you’re right about that”",
+     "You making a joke",
+     "You suggesting a break"
+    ],
+    "follow_up": "Do you do it on purpose, or is it natural?"
+   }
+  },
+  {
+   "id": "dmr-0158",
+   "level": "profond",
+   "theme": "conflits",
+   "weight": 1,
+   "payload": {
+    "question": "Quand on ne tombe pas d’accord sur quelque chose d’important, je…",
+    "options": [
+     "Cherche un compromis tout de suite",
+     "Essaie de te convaincre",
+     "Cède pour avoir la paix",
+     "Laisse du temps avant de décider"
+    ],
+    "follow_up": "Et c’est ce que tu préfères ?"
+   },
+   "en": {
+    "question": "When we disagree on something important, I…",
+    "options": [
+     "Look for a compromise right away",
+     "Try to convince you",
+     "Give in for peace",
+     "Let time pass before deciding"
+    ],
+    "follow_up": "And is that what you prefer?"
+   }
+  },
+  {
+   "id": "dmr-0159",
+   "level": "profond",
+   "theme": "conflits",
+   "weight": 1,
+   "payload": {
+    "question": "Ce que j’ai appris sur les disputes grâce à nous ?",
+    "options": [
+     "Qu’une pause vaut mieux qu’un dernier mot",
+     "Que dire les choses tôt évite le pire",
+     "Qu’on peut se disputer et s’aimer",
+     "Que je dois écouter avant de répondre"
+    ],
+    "follow_up": "Et toi, tu as appris quoi ?"
+   },
+   "en": {
+    "question": "What I’ve learned about arguments thanks to us?",
+    "options": [
+     "That a break beats a last word",
+     "That saying things early avoids the worst",
+     "That you can argue and still love",
+     "That I must listen before answering"
+    ],
+    "follow_up": "And you, what have you learned?"
+   }
+  },
+  {
+   "id": "dmr-0160",
+   "level": "profond",
+   "theme": "conflits",
+   "weight": 1,
+   "payload": {
+    "question": "Quand tu es en colère contre moi, j’aimerais que tu…",
+    "options": [
+     "Me le dises tout de suite",
+     "Prennes du temps puis m’expliques",
+     "M’écrives ce que tu ressens",
+     "Me prennes dans tes bras quand même"
+    ],
+    "follow_up": "Qu’est-ce que tu fais, en général ?"
+   },
+   "en": {
+    "question": "When you’re angry at me, I’d like you to…",
+    "options": [
+     "Tell me right away",
+     "Take time then explain",
+     "Write me what you feel",
+     "Hold me anyway"
+    ],
+    "follow_up": "What do you usually do?"
+   }
+  },
+  {
+   "id": "dmr-0161",
+   "level": "profond",
+   "theme": "conflits",
+   "weight": 1,
+   "payload": {
+    "question": "Le compromis le plus difficile que j’ai fait pour nous ?",
+    "options": [
+     "Sur le lieu de vie",
+     "Sur le temps avec mes amis",
+     "Sur une habitude",
+     "Sur un projet personnel"
+    ],
+    "follow_up": "Tu savais que ça m’avait coûté ?"
+   },
+   "en": {
+    "question": "The hardest compromise I’ve made for us?",
+    "options": [
+     "About where we live",
+     "About time with my friends",
+     "About a habit",
+     "About a personal project"
+    ],
+    "follow_up": "Did you know it cost me?"
+   }
+  },
+  {
+   "id": "dmr-0162",
+   "level": "profond",
+   "theme": "conflits",
+   "weight": 1,
+   "payload": {
+    "question": "Après une dispute, ce qui me reste le plus longtemps ?",
+    "options": [
+     "Les mots dits",
+     "Le silence d’après",
+     "La peur que ça recommence",
+     "Rien, je passe vite"
+    ],
+    "follow_up": "Comment on pourrait l’alléger ?"
+   },
+   "en": {
+    "question": "After an argument, what stays with me longest?",
+    "options": [
+     "The words said",
+     "The silence afterwards",
+     "The fear it happens again",
+     "Nothing, I move on fast"
+    ],
+    "follow_up": "How could we make it lighter?"
+   }
+  },
+  {
+   "id": "dmr-0163",
+   "level": "profond",
+   "theme": "confiance",
+   "weight": 1,
+   "payload": {
+    "question": "Ce qui me rend fier·ère de nous ?",
+    "options": [
+     "Qu’on traverse les coups durs ensemble",
+     "Qu’on se dise les choses",
+     "Qu’on construit quelque chose",
+     "Qu’on rit encore autant"
+    ],
+    "follow_up": "Dis-moi un moment précis."
+   },
+   "en": {
+    "question": "What makes me proud of us?",
+    "options": [
+     "That we get through hard times together",
+     "That we tell each other things",
+     "That we’re building something",
+     "That we still laugh as much"
+    ],
+    "follow_up": "Tell me a precise moment."
+   }
+  },
+  {
+   "id": "dmr-0164",
+   "level": "profond",
+   "theme": "confiance",
+   "weight": 1,
+   "payload": {
+    "question": "Ce que j’ai le plus de mal à te montrer ?",
+    "options": [
+     "Mes faiblesses",
+     "Mes peurs",
+     "Mes ambitions",
+     "Mes émotions fortes"
+    ],
+    "follow_up": "Qu’est-ce qui m’aiderait ?"
+   },
+   "en": {
+    "question": "What I find hardest to show you?",
+    "options": [
+     "My weaknesses",
+     "My fears",
+     "My ambitions",
+     "My strong emotions"
+    ],
+    "follow_up": "What would help me?"
+   }
+  },
+  {
+   "id": "dmr-0165",
+   "level": "profond",
+   "theme": "confiance",
+   "weight": 1,
+   "payload": {
+    "question": "Quand je te parle de mes échecs, j’ai besoin que tu…",
+    "options": [
+     "Ne commentes pas",
+     "M’aides à comprendre",
+     "Me rappelles mes réussites",
+     "Me dises que ce n’est pas grave"
+    ],
+    "follow_up": "Est-ce que c’est ce que tu fais ?"
+   },
+   "en": {
+    "question": "When I tell you about my failures, I need you to…",
+    "options": [
+     "Not comment",
+     "Help me understand",
+     "Remind me of my successes",
+     "Tell me it’s not a big deal"
+    ],
+    "follow_up": "Is that what you do?"
+   }
+  },
+  {
+   "id": "dmr-0166",
+   "level": "profond",
+   "theme": "confiance",
+   "weight": 1,
+   "payload": {
+    "question": "Dans quelle situation j’ai besoin que tu me défendes ?",
+    "options": [
+     "Devant ma famille",
+     "Devant mes amis",
+     "Au travail, quand je raconte",
+     "Jamais, je me défends seul·e"
+    ],
+    "follow_up": "Et la dernière fois que tu l’as fait ?"
+   },
+   "en": {
+    "question": "In which situation do I need you to defend me?",
+    "options": [
+     "In front of my family",
+     "In front of my friends",
+     "At work, when I tell you about it",
+     "Never, I defend myself"
+    ],
+    "follow_up": "And the last time you did it?"
+   }
+  },
+  {
+   "id": "dmr-0167",
+   "level": "profond",
+   "theme": "confiance",
+   "weight": 1,
+   "payload": {
+    "question": "Ce qui pourrait entamer ma confiance en toi ?",
+    "options": [
+     "Un mensonge, même petit",
+     "Une promesse oubliée",
+     "Que tu te moques de moi devant d’autres",
+     "Que tu me caches quelque chose qui me concerne"
+    ],
+    "follow_up": "Et ce qui la répare le plus vite ?"
+   },
+   "en": {
+    "question": "What could dent my trust in you?",
+    "options": [
+     "A lie, even a small one",
+     "A forgotten promise",
+     "You mocking me in front of others",
+     "You hiding something that concerns me"
+    ],
+    "follow_up": "And what repairs it fastest?"
+   }
+  },
+  {
+   "id": "dmr-0168",
+   "level": "profond",
+   "theme": "confiance",
+   "weight": 1,
+   "payload": {
+    "question": "Ma plus grande qualité pour notre couple, selon moi ?",
+    "options": [
+     "Ma patience",
+     "Mon honnêteté",
+     "Ma loyauté",
+     "Mon humour"
+    ],
+    "follow_up": "Tu es d’accord, ou tu en vois une autre ?"
+   },
+   "en": {
+    "question": "My greatest quality for our relationship, in my view?",
+    "options": [
+     "My patience",
+     "My honesty",
+     "My loyalty",
+     "My humour"
+    ],
+    "follow_up": "Do you agree, or do you see another one?"
+   }
+  },
+  {
+   "id": "dmr-0169",
+   "level": "profond",
+   "theme": "confiance",
+   "weight": 1,
+   "payload": {
+    "question": "Ce que je n’ai jamais confié à personne d’autre qu’à toi ?",
+    "options": [
+     "Une peur ancienne",
+     "Une honte",
+     "Un rêve un peu fou",
+     "Un doute sur moi-même"
+    ],
+    "follow_up": "Tu te souviens du moment où je te l’ai dit ?"
+   },
+   "en": {
+    "question": "What I’ve never confided in anyone but you?",
+    "options": [
+     "An old fear",
+     "A shame",
+     "A slightly crazy dream",
+     "A doubt about myself"
+    ],
+    "follow_up": "Do you remember the moment I told you?"
+   }
+  },
+  {
+   "id": "dmr-0170",
+   "level": "profond",
+   "theme": "confiance",
+   "weight": 1,
+   "payload": {
+    "question": "Quand tu prends une décision sans moi, je…",
+    "options": [
+     "Te fais confiance",
+     "Aimerais au moins être prévenu·e",
+     "Me sens un peu mis·e de côté",
+     "Ça dépend de la décision"
+    ],
+    "follow_up": "Où tu mettrais la limite ?"
+   },
+   "en": {
+    "question": "When you make a decision without me, I…",
+    "options": [
+     "Trust you",
+     "Would at least like to be told",
+     "Feel a bit left out",
+     "It depends on the decision"
+    ],
+    "follow_up": "Where would you draw the line?"
+   }
+  },
+  {
+   "id": "dmr-0171",
+   "level": "profond",
+   "theme": "projet",
+   "weight": 2,
+   "payload": {
+    "question": "Ce qui compte le plus pour moi dans les dix prochaines années ?",
+    "options": [
+     "Construire un chez-nous",
+     "Voyager et découvrir",
+     "Réussir un projet personnel",
+     "Prendre soin des gens qu’on aime"
+    ],
+    "follow_up": "Et toi, tu mettrais quoi en premier ?"
+   },
+   "en": {
+    "question": "What matters most to me in the next ten years?",
+    "options": [
+     "Building a home of our own",
+     "Travelling and discovering",
+     "Succeeding at a personal project",
+     "Caring for the people we love"
+    ],
+    "follow_up": "And you, what would you put first?"
+   }
+  },
+  {
+   "id": "dmr-0172",
+   "level": "profond",
+   "theme": "projet",
+   "weight": 1,
+   "payload": {
+    "question": "Ma vision de l’engagement, c’est plutôt…",
+    "options": [
+     "Une promesse officielle, un jour",
+     "Des actes au quotidien",
+     "Un projet commun qui nous lie",
+     "Rester, même quand c’est dur"
+    ],
+    "follow_up": "Qu’est-ce qui te rassure dans cette vision ?"
+   },
+   "en": {
+    "question": "My vision of commitment is more…",
+    "options": [
+     "An official promise, one day",
+     "Daily actions",
+     "A shared project that binds us",
+     "Staying, even when it’s hard"
+    ],
+    "follow_up": "What reassures you in that vision?"
+   }
+  },
+  {
+   "id": "dmr-0173",
+   "level": "profond",
+   "theme": "projet",
+   "weight": 1,
+   "payload": {
+    "question": "Si on devait choisir entre partir loin ou rester près des nôtres, je…",
+    "options": [
+     "Partirais sans hésiter",
+     "Resterais, sans hésiter",
+     "Partirais quelques années, puis reviendrais",
+     "Je ne sais pas, ça me tiraille"
+    ],
+    "follow_up": "Qu’est-ce qui ferait pencher la balance ?"
+   },
+   "en": {
+    "question": "If we had to choose between moving far away or staying near our families, I…",
+    "options": [
+     "Would leave without hesitation",
+     "Would stay, without hesitation",
+     "Would leave for a few years, then come back",
+     "Don’t know, it tears me"
+    ],
+    "follow_up": "What would tip the balance?"
+   }
+  },
+  {
+   "id": "dmr-0174",
+   "level": "profond",
+   "theme": "projet",
+   "weight": 1,
+   "payload": {
+    "question": "Le projet qu’on a et dont je suis le plus fier·ère ?",
+    "options": [
+     "Notre maison, notre chez-nous",
+     "Un voyage qu’on a réussi",
+     "Une habitude qu’on a tenue",
+     "Le simple fait d’être encore là"
+    ],
+    "follow_up": "Qu’est-ce qui t’a surpris·e dans celui-là ?"
+   },
+   "en": {
+    "question": "The project we have that I’m proudest of?",
+    "options": [
+     "Our home, our place",
+     "A trip we pulled off",
+     "A habit we kept",
+     "Simply still being here"
+    ],
+    "follow_up": "What surprised you in that one?"
+   }
+  },
+  {
+   "id": "dmr-0175",
+   "level": "profond",
+   "theme": "projet",
+   "weight": 1,
+   "payload": {
+    "question": "Ce que je changerais dans notre quotidien si c’était facile ?",
+    "options": [
+     "Plus de temps à deux",
+     "Moins d’écrans",
+     "Plus de projets concrets",
+     "Un rythme plus calme"
+    ],
+    "follow_up": "Et si on commençait par un petit pas ?"
+   },
+   "en": {
+    "question": "What I’d change in our daily life if it were easy?",
+    "options": [
+     "More time together",
+     "Fewer screens",
+     "More concrete projects",
+     "A calmer pace"
+    ],
+    "follow_up": "What if we started with a small step?"
+   }
+  },
+  {
+   "id": "dmr-0176",
+   "level": "profond",
+   "theme": "projet",
+   "weight": 1,
+   "payload": {
+    "question": "Ma réaction si tu me proposais de tout changer de vie ?",
+    "options": [
+     "Oui, quand est-ce qu’on part ?",
+     "Oui, mais avec un plan",
+     "J’aurais besoin de temps",
+     "Non, je tiens à notre vie actuelle"
+    ],
+    "follow_up": "Et qu’est-ce qui te ferait dire oui ?"
+   },
+   "en": {
+    "question": "My reaction if you suggested changing our whole life?",
+    "options": [
+     "Yes, when do we leave?",
+     "Yes, but with a plan",
+     "I’d need time",
+     "No, I value our current life"
+    ],
+    "follow_up": "And what would make you say yes?"
+   }
+  },
+  {
+   "id": "dmr-0177",
+   "level": "profond",
+   "theme": "projet",
+   "weight": 1,
+   "payload": {
+    "question": "Le sujet d’avenir qu’on devrait aborder plus franchement ?",
+    "options": [
+     "L’argent et les priorités",
+     "Les enfants, oui ou non, et quand",
+     "Le lieu de vie",
+     "Le temps qu’on se garde"
+    ],
+    "follow_up": "On se donne un soir pour ça ?"
+   },
+   "en": {
+    "question": "The future topic we should address more openly?",
+    "options": [
+     "Money and priorities",
+     "Children, yes or no, and when",
+     "Where we live",
+     "The time we keep for ourselves"
+    ],
+    "follow_up": "Shall we set an evening for it?"
+   }
+  },
+  {
+   "id": "dmr-0178",
+   "level": "profond",
+   "theme": "projet",
+   "weight": 1,
+   "payload": {
+    "question": "Ce que je veux pour nous à 70 ans ?",
+    "options": [
+     "Une maison pleine de monde",
+     "Des voyages encore",
+     "Le calme et un jardin",
+     "Le même rire qu’aujourd’hui"
+    ],
+    "follow_up": "Qu’est-ce qu’on fait dès maintenant pour ça ?"
+   },
+   "en": {
+    "question": "What I want for us at 70?",
+    "options": [
+     "A house full of people",
+     "Still travelling",
+     "Peace and a garden",
+     "The same laughter as today"
+    ],
+    "follow_up": "What do we do starting now for that?"
+   }
+  },
+  {
+   "id": "dmr-0179",
+   "level": "profond",
+   "theme": "projet",
+   "weight": 1,
+   "payload": {
+    "question": "Le rêve personnel que je n’ai pas encore osé te dire ?",
+    "options": [
+     "Changer de métier",
+     "Créer quelque chose de mes mains",
+     "Vivre un temps à l’étranger",
+     "Écrire ou enregistrer quelque chose"
+    ],
+    "follow_up": "Tu veux que je t’en dise plus ?"
+   },
+   "en": {
+    "question": "The personal dream I haven’t dared tell you yet?",
+    "options": [
+     "Changing careers",
+     "Creating something with my hands",
+     "Living abroad for a while",
+     "Writing or recording something"
+    ],
+    "follow_up": "Do you want me to tell you more?"
+   }
+  },
+  {
+   "id": "dmr-0180",
+   "level": "profond",
+   "theme": "projet",
+   "weight": 1,
+   "payload": {
+    "question": "Comment je vois le partage des rôles à la maison, idéalement ?",
+    "options": [
+     "Chacun selon ses forces",
+     "Tout à parts égales",
+     "Ça tourne, sans règle fixe",
+     "On délègue ce qu’on peut"
+    ],
+    "follow_up": "Et aujourd’hui, on en est où ?"
+   },
+   "en": {
+    "question": "How I see sharing roles at home, ideally?",
+    "options": [
+     "Each according to our strengths",
+     "Everything equally",
+     "It rotates, no fixed rule",
+     "We delegate what we can"
+    ],
+    "follow_up": "And today, where are we?"
+   }
+  },
+  {
+   "id": "dmr-0181",
+   "level": "profond",
+   "theme": "projet",
+   "weight": 1,
+   "payload": {
+    "question": "Ma plus grande ambition pour nous deux ?",
+    "options": [
+     "Rester curieux l’un de l’autre",
+     "Construire quelque chose qui dure",
+     "Être un refuge l’un pour l’autre",
+     "Vivre des aventures"
+    ],
+    "follow_up": "Qu’est-ce qu’on fait déjà bien là-dedans ?"
+   },
+   "en": {
+    "question": "My biggest ambition for the two of us?",
+    "options": [
+     "Staying curious about each other",
+     "Building something that lasts",
+     "Being each other’s refuge",
+     "Living adventures"
+    ],
+    "follow_up": "What do we already do well in that?"
+   }
+  },
+  {
+   "id": "dmr-0182",
+   "level": "profond",
+   "theme": "projet",
+   "weight": 1,
+   "payload": {
+    "question": "Face à une grande décision, j’ai besoin que tu…",
+    "options": [
+     "Décides avec moi, à égalité",
+     "Me laisses trancher",
+     "Me poses les bonnes questions",
+     "Me rassures sur le résultat"
+    ],
+    "follow_up": "La dernière grande décision, on l’a prise comment ?"
+   },
+   "en": {
+    "question": "Facing a big decision, I need you to…",
+    "options": [
+     "Decide with me, as equals",
+     "Let me decide",
+     "Ask me the right questions",
+     "Reassure me about the outcome"
+    ],
+    "follow_up": "The last big decision, how did we make it?"
+   }
+  },
+  {
+   "id": "dmr-0183",
+   "level": "profond",
+   "theme": "projet",
+   "weight": 1,
+   "payload": {
+    "question": "Ce que j’aimerais qu’on arrête de remettre à plus tard ?",
+    "options": [
+     "Un voyage dont on parle",
+     "Une discussion importante",
+     "Un changement à la maison",
+     "Du temps pour nous"
+    ],
+    "follow_up": "On fixe une date maintenant ?"
+   },
+   "en": {
+    "question": "What I’d like us to stop putting off?",
+    "options": [
+     "A trip we talk about",
+     "An important conversation",
+     "A change at home",
+     "Time for us"
+    ],
+    "follow_up": "Shall we set a date now?"
+   }
+  },
+  {
+   "id": "dmr-0184",
+   "level": "profond",
+   "theme": "projet",
+   "weight": 1,
+   "payload": {
+    "question": "Ma manière d’envisager l’argent à deux ?",
+    "options": [
+     "Tout en commun",
+     "Chacun le sien, un pot commun",
+     "Celui qui gagne plus met plus",
+     "On en parle chaque mois"
+    ],
+    "follow_up": "Qu’est-ce qui te semble juste là-dedans ?"
+   },
+   "en": {
+    "question": "My way of seeing money as a couple?",
+    "options": [
+     "Everything shared",
+     "Each our own, one shared pot",
+     "Whoever earns more puts in more",
+     "We talk about it every month"
+    ],
+    "follow_up": "What feels fair to you in that?"
+   }
+  },
+  {
+   "id": "dmr-0185",
+   "level": "profond",
+   "theme": "projet",
+   "weight": 1,
+   "payload": {
+    "question": "Ce qui me rendrait le plus heureux·se dans un an ?",
+    "options": [
+     "Qu’on ait réalisé un projet",
+     "Qu’on se dispute moins",
+     "Qu’on ait plus de temps à deux",
+     "Qu’on ait vécu une vraie aventure"
+    ],
+    "follow_up": "Qu’est-ce qui dépend de moi là-dedans ?"
+   },
+   "en": {
+    "question": "What would make me happiest in a year?",
+    "options": [
+     "Having completed a project",
+     "Arguing less",
+     "Having more time together",
+     "Having lived a real adventure"
+    ],
+    "follow_up": "What in that depends on me?"
+   }
+  },
+  {
+   "id": "dmr-0186",
+   "level": "profond",
+   "theme": "communication",
+   "weight": 1,
+   "payload": {
+    "question": "La question que j’aimerais que tu me poses plus souvent ?",
+    "options": [
+     "« Comment tu te sens, vraiment ? »",
+     "« De quoi tu as besoin ? »",
+     "« Qu’est-ce qui t’a plu aujourd’hui ? »",
+     "« Tu veux en parler ? »"
+    ],
+    "follow_up": "Pose-la-moi maintenant."
+   },
+   "en": {
+    "question": "The question I’d like you to ask me more often?",
+    "options": [
+     "“How do you really feel?”",
+     "“What do you need?”",
+     "“What did you enjoy today?”",
+     "“Do you want to talk about it?”"
+    ],
+    "follow_up": "Ask me now."
+   }
+  },
+  {
+   "id": "dmr-0187",
+   "level": "profond",
+   "theme": "communication",
+   "weight": 1,
+   "payload": {
+    "question": "Quand je me tais longtemps, c’est que…",
+    "options": [
+     "Je réfléchis",
+     "Je suis blessé·e",
+     "Je suis fatigué·e",
+     "J’ai peur de dire une bêtise"
+    ],
+    "follow_up": "Qu’est-ce qui m’aide à sortir du silence ?"
+   },
+   "en": {
+    "question": "When I go quiet for a long time, it’s because…",
+    "options": [
+     "I’m thinking",
+     "I’m hurt",
+     "I’m tired",
+     "I’m afraid of saying something silly"
+    ],
+    "follow_up": "What helps me come out of the silence?"
+   }
+  },
+  {
+   "id": "dmr-0188",
+   "level": "profond",
+   "theme": "communication",
+   "weight": 1,
+   "payload": {
+    "question": "Ce que j’aimerais qu’on fasse chaque semaine, rien que pour parler ?",
+    "options": [
+     "Une marche sans téléphone",
+     "Un dîner sans écran",
+     "Un moment au lit avant de dormir",
+     "Un trajet en voiture, juste nous"
+    ],
+    "follow_up": "Lequel on peut tenir vraiment ?"
+   },
+   "en": {
+    "question": "What I’d like us to do each week, just to talk?",
+    "options": [
+     "A walk with no phones",
+     "A screen-free dinner",
+     "A moment in bed before sleep",
+     "A car ride, just us"
+    ],
+    "follow_up": "Which one can we really keep up?"
+   }
+  },
+  {
+   "id": "dmr-0189",
+   "level": "profond",
+   "theme": "communication",
+   "weight": 1,
+   "payload": {
+    "question": "Ma manière de dire que je t’admire ?",
+    "options": [
+     "Je te le dis clairement",
+     "Je le dis aux autres",
+     "Je te demande conseil",
+     "Je ne le dis pas assez"
+    ],
+    "follow_up": "Dis-moi une chose que tu admires chez moi."
+   },
+   "en": {
+    "question": "My way of saying I admire you?",
+    "options": [
+     "I tell you clearly",
+     "I tell others",
+     "I ask you for advice",
+     "I don’t say it enough"
+    ],
+    "follow_up": "Tell me one thing you admire about me."
+   }
+  },
+  {
+   "id": "dmr-0190",
+   "level": "profond",
+   "theme": "attachement",
+   "weight": 1,
+   "payload": {
+    "question": "Ce que je ressens quand tu es fier·ère de moi ?",
+    "options": [
+     "Une grande joie",
+     "De la gêne, mais ça me touche",
+     "Un soulagement",
+     "Je ne le remarque pas toujours"
+    ],
+    "follow_up": "La dernière fois que tu l’as été ?"
+   },
+   "en": {
+    "question": "What I feel when you’re proud of me?",
+    "options": [
+     "Great joy",
+     "Embarrassment, but it touches me",
+     "Relief",
+     "I don’t always notice"
+    ],
+    "follow_up": "The last time you were?"
+   }
+  },
+  {
+   "id": "dmr-0191",
+   "level": "profond",
+   "theme": "attachement",
+   "weight": 1,
+   "payload": {
+    "question": "Ce qui me manque quand tu pars en déplacement ?",
+    "options": [
+     "Nos repas ensemble",
+     "Ta présence le soir",
+     "Te raconter ma journée",
+     "Dormir contre toi"
+    ],
+    "follow_up": "Qu’est-ce qui aide, pendant ces jours-là ?"
+   },
+   "en": {
+    "question": "What I miss when you travel for work?",
+    "options": [
+     "Our meals together",
+     "Your presence in the evening",
+     "Telling you about my day",
+     "Sleeping against you"
+    ],
+    "follow_up": "What helps, during those days?"
+   }
+  },
+  {
+   "id": "dmr-0192",
+   "level": "profond",
+   "theme": "attachement",
+   "weight": 1,
+   "payload": {
+    "question": "Dans un coup dur, je me tourne d’abord vers…",
+    "options": [
+     "Toi, toujours",
+     "Ma famille",
+     "Un ami proche",
+     "Moi-même, d’abord"
+    ],
+    "follow_up": "Est-ce que tu aimerais que ce soit différent ?"
+   },
+   "en": {
+    "question": "In a hard time, I first turn to…",
+    "options": [
+     "You, always",
+     "My family",
+     "A close friend",
+     "Myself, first"
+    ],
+    "follow_up": "Would you like it to be different?"
+   }
+  },
+  {
+   "id": "dmr-0193",
+   "level": "profond",
+   "theme": "attachement",
+   "weight": 1,
+   "payload": {
+    "question": "Ce que je préfère dans notre intimité du quotidien ?",
+    "options": [
+     "Les gestes automatiques",
+     "Les conversations du soir",
+     "Les surnoms et les blagues privées",
+     "Le silence qui ne gêne pas"
+    ],
+    "follow_up": "Lequel tu aimerais plus souvent ?"
+   },
+   "en": {
+    "question": "What I love most in our everyday closeness?",
+    "options": [
+     "The automatic gestures",
+     "The evening conversations",
+     "The nicknames and private jokes",
+     "The silence that doesn’t bother"
+    ],
+    "follow_up": "Which one would you like more often?"
+   }
+  },
+  {
+   "id": "dmr-0194",
+   "level": "profond",
+   "theme": "attachement",
+   "weight": 1,
+   "payload": {
+    "question": "Ce qui m’a fait rester, les jours où c’était difficile ?",
+    "options": [
+     "La certitude qu’on se retrouverait",
+     "Nos souvenirs",
+     "Ta manière de revenir vers moi",
+     "Le projet qu’on a ensemble"
+    ],
+    "follow_up": "Tu te souviens d’un de ces jours-là ?"
+   },
+   "en": {
+    "question": "What made me stay, on the hard days?",
+    "options": [
+     "The certainty we’d find each other again",
+     "Our memories",
+     "The way you come back to me",
+     "The project we share"
+    ],
+    "follow_up": "Do you remember one of those days?"
+   }
+  },
+  {
+   "id": "dmr-0195",
+   "level": "profond",
+   "theme": "langages",
+   "weight": 1,
+   "payload": {
+    "question": "Ce qui me fait le plus me sentir vu·e ?",
+    "options": [
+     "Que tu remarques mes petits changements",
+     "Que tu te souviennes de ce que je t’ai dit",
+     "Que tu me regardes vraiment",
+     "Que tu me demandes mon avis"
+    ],
+    "follow_up": "Un moment récent où tu l’as fait ?"
+   },
+   "en": {
+    "question": "What makes me feel most seen?",
+    "options": [
+     "You noticing my small changes",
+     "You remembering what I told you",
+     "You really looking at me",
+     "You asking my opinion"
+    ],
+    "follow_up": "A recent moment you did it?"
+   }
+  },
+  {
+   "id": "dmr-0196",
+   "level": "profond",
+   "theme": "langages",
+   "weight": 1,
+   "payload": {
+    "question": "Le petit geste qui me manque en ce moment ?",
+    "options": [
+     "Un message dans la journée",
+     "Un câlin en rentrant",
+     "Un merci",
+     "Un moment où tu me regardes"
+    ],
+    "follow_up": "On le remet dès demain ?"
+   },
+   "en": {
+    "question": "The little gesture I’m missing right now?",
+    "options": [
+     "A message during the day",
+     "A hug when you get home",
+     "A thank you",
+     "A moment of you looking at me"
+    ],
+    "follow_up": "Shall we bring it back tomorrow?"
+   }
+  },
+  {
+   "id": "dmr-0197",
+   "level": "profond",
+   "theme": "langages",
+   "weight": 1,
+   "payload": {
+    "question": "Ma façon de dire merci pour les grandes choses ?",
+    "options": [
+     "Des mots, longuement",
+     "Un cadeau",
+     "Un geste en retour",
+     "Une émotion visible, sans mots"
+    ],
+    "follow_up": "Tu l’as reconnue, la dernière fois ?"
+   },
+   "en": {
+    "question": "My way of saying thank you for the big things?",
+    "options": [
+     "Words, at length",
+     "A gift",
+     "A gesture in return",
+     "Visible emotion, without words"
+    ],
+    "follow_up": "Did you recognise it, last time?"
+   }
+  },
+  {
+   "id": "dmr-0198",
+   "level": "profond",
+   "theme": "langages",
+   "weight": 1,
+   "payload": {
+    "question": "Ce qui me touche le plus dans ta manière d’aimer ?",
+    "options": [
+     "Ta constance",
+     "Tes attentions inattendues",
+     "Ta patience",
+     "Ta façon de me faire rire"
+    ],
+    "follow_up": "Est-ce que je te le dis assez ?"
+   },
+   "en": {
+    "question": "What touches me most in the way you love?",
+    "options": [
+     "Your constancy",
+     "Your unexpected attentions",
+     "Your patience",
+     "The way you make me laugh"
+    ],
+    "follow_up": "Do I tell you enough?"
+   }
+  },
+  {
+   "id": "dmr-0199",
+   "level": "profond",
+   "theme": "langages",
+   "weight": 1,
+   "payload": {
+    "question": "Si tu ne pouvais me dire qu’une phrase par jour, je voudrais…",
+    "options": [
+     "« Je t’aime »",
+     "« Je suis là »",
+     "« Tu es incroyable »",
+     "« Raconte-moi »"
+    ],
+    "follow_up": "Dis-la-moi maintenant, pour voir."
+   },
+   "en": {
+    "question": "If you could only tell me one sentence a day, I’d want…",
+    "options": [
+     "“I love you”",
+     "“I’m here”",
+     "“You’re amazing”",
+     "“Tell me”"
+    ],
+    "follow_up": "Say it to me now, let’s see."
+   }
+  },
+  {
+   "id": "dmr-0200",
+   "level": "profond",
+   "theme": "langages",
+   "weight": 1,
+   "payload": {
+    "question": "L’attention de toi qui m’a le plus marqué·e ?",
+    "options": [
+     "Un cadeau qui prouvait que tu avais écouté",
+     "Un soir où tu as tout annulé pour moi",
+     "Un mot que j’ai gardé",
+     "Un geste répété chaque jour"
+    ],
+    "follow_up": "Tu sais lequel, précisément ?"
+   },
+   "en": {
+    "question": "The attention of yours that marked me most?",
+    "options": [
+     "A gift that proved you’d listened",
+     "An evening you cancelled everything for me",
+     "A note I kept",
+     "A gesture repeated every day"
+    ],
+    "follow_up": "Do you know which one, precisely?"
+   }
+  },
+  {
+   "id": "dmr-0201",
+   "level": "profond",
+   "theme": "conflits",
+   "weight": 1,
+   "payload": {
+    "question": "Ce dont j’ai besoin pour pardonner vraiment ?",
+    "options": [
+     "Des excuses sincères",
+     "Que ça ne se reproduise pas",
+     "Qu’on en parle jusqu’au bout",
+     "Du temps, simplement"
+    ],
+    "follow_up": "Est-ce qu’il reste quelque chose à pardonner, en ce moment ?"
+   },
+   "en": {
+    "question": "What I need to truly forgive?",
+    "options": [
+     "Sincere apologies",
+     "It not happening again",
+     "Talking it through to the end",
+     "Time, simply"
+    ],
+    "follow_up": "Is there anything left to forgive, right now?"
+   }
+  },
+  {
+   "id": "dmr-0202",
+   "level": "profond",
+   "theme": "conflits",
+   "weight": 1,
+   "payload": {
+    "question": "Ma plus grande peur pendant une dispute ?",
+    "options": [
+     "Qu’on dise des choses irréparables",
+     "Que tu partes",
+     "Qu’on ne se comprenne plus",
+     "De perdre le contrôle"
+    ],
+    "follow_up": "Qu’est-ce qu’on peut se promettre pour ça ?"
+   },
+   "en": {
+    "question": "My biggest fear during an argument?",
+    "options": [
+     "That we say irreparable things",
+     "That you leave",
+     "That we no longer understand each other",
+     "Losing control"
+    ],
+    "follow_up": "What can we promise each other for that?"
+   }
+  },
+  {
+   "id": "dmr-0203",
+   "level": "profond",
+   "theme": "conflits",
+   "weight": 1,
+   "payload": {
+    "question": "Ce qui m’aide à redescendre quand je suis énervé·e ?",
+    "options": [
+     "Sortir prendre l’air",
+     "Que tu me prennes la main",
+     "Écrire ce que je ressens",
+     "Du silence, sans que tu partes"
+    ],
+    "follow_up": "Est-ce que je te l’ai déjà dit clairement ?"
+   },
+   "en": {
+    "question": "What helps me calm down when I’m angry?",
+    "options": [
+     "Stepping outside",
+     "You taking my hand",
+     "Writing what I feel",
+     "Silence, without you leaving"
+    ],
+    "follow_up": "Have I ever told you clearly?"
+   }
+  },
+  {
+   "id": "dmr-0204",
+   "level": "profond",
+   "theme": "conflits",
+   "weight": 1,
+   "payload": {
+    "question": "Après une dispute, ce que je voudrais qu’on fasse toujours ?",
+    "options": [
+     "Se dire ce qu’on a compris",
+     "Se prendre dans les bras",
+     "Rire de nous",
+     "Se laisser une nuit"
+    ],
+    "follow_up": "On adopte la règle ?"
+   },
+   "en": {
+    "question": "After an argument, what I’d like us to always do?",
+    "options": [
+     "Say what we understood",
+     "Hold each other",
+     "Laugh at ourselves",
+     "Give it a night"
+    ],
+    "follow_up": "Shall we adopt the rule?"
+   }
+  },
+  {
+   "id": "dmr-0205",
+   "level": "profond",
+   "theme": "confiance",
+   "weight": 1,
+   "payload": {
+    "question": "Ce que je redoute de te demander ?",
+    "options": [
+     "De l’aide financière",
+     "Du temps pour moi",
+     "De changer une habitude",
+     "De me rassurer, encore"
+    ],
+    "follow_up": "Qu’est-ce qui rendrait la demande plus simple ?"
+   },
+   "en": {
+    "question": "What I dread asking you?",
+    "options": [
+     "Financial help",
+     "Time for myself",
+     "To change a habit",
+     "To reassure me, again"
+    ],
+    "follow_up": "What would make the request simpler?"
+   }
+  },
+  {
+   "id": "dmr-0206",
+   "level": "profond",
+   "theme": "confiance",
+   "weight": 1,
+   "payload": {
+    "question": "Ma manière de soutenir un projet de toi que je trouve risqué ?",
+    "options": [
+     "Je t’encourage sans réserve",
+     "Je te dis mes doutes, puis je t’aide",
+     "Je pose des questions",
+     "Je laisse faire et je suis là si ça rate"
+    ],
+    "follow_up": "Qu’est-ce que tu préférerais ?"
+   },
+   "en": {
+    "question": "My way of supporting a project of yours I find risky?",
+    "options": [
+     "I encourage you without reservation",
+     "I share my doubts, then help",
+     "I ask questions",
+     "I let you go and I’m there if it fails"
+    ],
+    "follow_up": "What would you prefer?"
+   }
+  },
+  {
+   "id": "dmr-0207",
+   "level": "profond",
+   "theme": "confiance",
+   "weight": 1,
+   "payload": {
+    "question": "Ce que je te confierais les yeux fermés ?",
+    "options": [
+     "Mes finances",
+     "Mes secrets",
+     "Mes décisions de santé",
+     "Ma famille"
+    ],
+    "follow_up": "Et ce que j’ai encore du mal à lâcher ?"
+   },
+   "en": {
+    "question": "What I’d trust you with blindly?",
+    "options": [
+     "My finances",
+     "My secrets",
+     "My health decisions",
+     "My family"
+    ],
+    "follow_up": "And what I still struggle to let go of?"
+   }
+  },
+  {
+   "id": "dmr-0208",
+   "level": "profond",
+   "theme": "confiance",
+   "weight": 1,
+   "payload": {
+    "question": "Quand je doute de moi, ce qui me remet debout ?",
+    "options": [
+     "Que tu me rappelles ce que j’ai réussi",
+     "Que tu me dises que tu crois en moi",
+     "Que tu m’aides concrètement",
+     "Que tu me laisses trouver seul·e"
+    ],
+    "follow_up": "Lequel tu as fait la dernière fois ?"
+   },
+   "en": {
+    "question": "When I doubt myself, what gets me back on my feet?",
+    "options": [
+     "You reminding me what I’ve achieved",
+     "You telling me you believe in me",
+     "You helping me concretely",
+     "You letting me find my way alone"
+    ],
+    "follow_up": "Which one did you do last time?"
+   }
+  },
+  {
+   "id": "dmr-0209",
+   "level": "profond",
+   "theme": "confiance",
+   "weight": 1,
+   "payload": {
+    "question": "Ce que je pense de nos désaccords sur nos familles ?",
+    "options": [
+     "On en parle bien",
+     "On évite le sujet",
+     "Ça crée des tensions",
+     "On a trouvé notre équilibre"
+    ],
+    "follow_up": "Qu’est-ce qui aiderait, selon toi ?"
+   },
+   "en": {
+    "question": "What I think of our disagreements about our families?",
+    "options": [
+     "We talk about them well",
+     "We avoid the subject",
+     "They create tension",
+     "We’ve found our balance"
+    ],
+    "follow_up": "What would help, in your view?"
+   }
+  },
+  {
+   "id": "dmr-0210",
+   "level": "profond",
+   "theme": "confiance",
+   "weight": 1,
+   "payload": {
+    "question": "La promesse que je te fais sans le dire ?",
+    "options": [
+     "De rester honnête",
+     "De ne jamais te rabaisser",
+     "De revenir, toujours",
+     "De t’écouter, même fatigué·e"
+    ],
+    "follow_up": "Est-ce que tu la sens ?"
+   },
+   "en": {
+    "question": "The promise I make you without saying it?",
+    "options": [
+     "To stay honest",
+     "To never belittle you",
+     "To come back, always",
+     "To listen to you, even tired"
+    ],
+    "follow_up": "Can you feel it?"
+   }
+  },
+  {
+   "id": "dmr-0211",
+   "level": "coquin",
+   "theme": "intimite",
+   "weight": 2,
+   "payload": {
+    "question": "Ce qui me met le plus dans l’ambiance ?",
+    "options": [
+     "Un compliment inattendu",
+     "Un message dans la journée",
+     "Une soirée sans téléphone",
+     "Un geste lent et sans but précis"
+    ],
+    "follow_up": "Lequel tu pourrais tenter ce soir ?"
+   },
+   "en": {
+    "question": "What puts me most in the mood?",
+    "options": [
+     "An unexpected compliment",
+     "A message during the day",
+     "An evening without phones",
+     "A slow gesture with no precise aim"
+    ],
+    "follow_up": "Which one could you try tonight?"
+   }
+  },
+  {
+   "id": "dmr-0212",
+   "level": "coquin",
+   "theme": "intimite",
+   "weight": 2,
+   "payload": {
+    "question": "Mon moment préféré pour un rapprochement ?",
+    "options": [
+     "Le matin, au réveil",
+     "En fin d’après-midi, par surprise",
+     "Le soir, après un bon dîner",
+     "Tard dans la nuit"
+    ],
+    "follow_up": "Et celui qu’on choisit le moins souvent ?"
+   },
+   "en": {
+    "question": "My favourite moment for getting close?",
+    "options": [
+     "In the morning, waking up",
+     "Late afternoon, by surprise",
+     "In the evening, after a good dinner",
+     "Late at night"
+    ],
+    "follow_up": "And the one we pick least often?"
+   }
+  },
+  {
+   "id": "dmr-0213",
+   "level": "coquin",
+   "theme": "intimite",
+   "weight": 2,
+   "payload": {
+    "question": "Le compliment que j’aimerais entendre dans l’intimité ?",
+    "options": [
+     "Sur mon corps",
+     "Sur ma façon d’embrasser",
+     "Sur l’effet que je te fais",
+     "Sur ma manière de prendre mon temps"
+    ],
+    "follow_up": "Dis-le-moi, à l’oreille."
+   },
+   "en": {
+    "question": "The compliment I’d like to hear in private?",
+    "options": [
+     "About my body",
+     "About the way I kiss",
+     "About the effect I have on you",
+     "About the way I take my time"
+    ],
+    "follow_up": "Say it to me, in my ear."
+   }
+  },
+  {
+   "id": "dmr-0214",
+   "level": "coquin",
+   "theme": "intimite",
+   "weight": 1,
+   "payload": {
+    "question": "Ce qui me fait fondre à coup sûr ?",
+    "options": [
+     "Une main dans la nuque",
+     "Un regard qui dure",
+     "Un mot murmuré",
+     "Un baiser dans le cou"
+    ],
+    "follow_up": "Montre-moi, pour vérifier."
+   },
+   "en": {
+    "question": "What makes me melt every time?",
+    "options": [
+     "A hand on the back of my neck",
+     "A lingering look",
+     "A whispered word",
+     "A kiss on the neck"
+    ],
+    "follow_up": "Show me, to check."
+   }
+  },
+  {
+   "id": "dmr-0215",
+   "level": "coquin",
+   "theme": "intimite",
+   "weight": 1,
+   "payload": {
+    "question": "L’ambiance que je préfère ?",
+    "options": [
+     "Lumière tamisée et musique",
+     "Le noir complet",
+     "La lumière du jour",
+     "Des bougies partout"
+    ]
+   },
+   "en": {
+    "question": "The mood I prefer?",
+    "options": [
+     "Dim lights and music",
+     "Complete darkness",
+     "Daylight",
+     "Candles everywhere"
+    ]
+   }
+  },
+  {
+   "id": "dmr-0216",
+   "level": "coquin",
+   "theme": "intimite",
+   "weight": 1,
+   "payload": {
+    "question": "Ce que je préfère : que tu prennes les devants, ou l’inverse ?",
+    "options": [
+     "Que tu prennes les devants",
+     "Que je mène",
+     "Chacun son tour",
+     "Que ça arrive sans qu’on décide"
+    ],
+    "follow_up": "Et en ce moment, c’est lequel ?"
+   },
+   "en": {
+    "question": "What I prefer: you taking the lead, or the other way round?",
+    "options": [
+     "You taking the lead",
+     "Me leading",
+     "Taking turns",
+     "It happening without deciding"
+    ],
+    "follow_up": "And right now, which is it?"
+   }
+  },
+  {
+   "id": "dmr-0217",
+   "level": "coquin",
+   "theme": "intimite",
+   "weight": 1,
+   "payload": {
+    "question": "Ma façon de faire comprendre que j’ai envie ?",
+    "options": [
+     "Je le dis, simplement",
+     "Un regard qui en dit long",
+     "Je me colle, sans un mot",
+     "Un message osé dans la journée"
+    ],
+    "follow_up": "Tu la décodes bien ?"
+   },
+   "en": {
+    "question": "My way of showing I’m in the mood?",
+    "options": [
+     "I say it, simply",
+     "A look that says it all",
+     "I snuggle up, without a word",
+     "A daring message during the day"
+    ],
+    "follow_up": "Do you decode it well?"
+   }
+  },
+  {
+   "id": "dmr-0218",
+   "level": "coquin",
+   "theme": "intimite",
+   "weight": 1,
+   "payload": {
+    "question": "Le souvenir à deux que je préfère ?",
+    "options": [
+     "Une première fois",
+     "Une nuit en voyage",
+     "Un après-midi imprévu",
+     "Un moment tout simple à la maison"
+    ],
+    "follow_up": "Tu sais lequel, précisément ?"
+   },
+   "en": {
+    "question": "The memory of us I prefer?",
+    "options": [
+     "A first time",
+     "A night while travelling",
+     "An unplanned afternoon",
+     "A very simple moment at home"
+    ],
+    "follow_up": "Do you know which one, precisely?"
+   }
+  },
+  {
+   "id": "dmr-0219",
+   "level": "coquin",
+   "theme": "intimite",
+   "weight": 1,
+   "payload": {
+    "question": "Ce qui me met le plus à l’aise ?",
+    "options": [
+     "Qu’on rie en même temps",
+     "Qu’on prenne notre temps",
+     "Que tu me dises ce que tu aimes",
+     "Qu’on ne se force à rien"
+    ],
+    "follow_up": "Qu’est-ce qui pourrait me mettre encore plus à l’aise ?"
+   },
+   "en": {
+    "question": "What puts me most at ease?",
+    "options": [
+     "Laughing at the same time",
+     "Taking our time",
+     "You telling me what you like",
+     "Not forcing anything"
+    ],
+    "follow_up": "What could put me even more at ease?"
+   }
+  },
+  {
+   "id": "dmr-0220",
+   "level": "coquin",
+   "theme": "intimite",
+   "weight": 1,
+   "payload": {
+    "question": "Ma soirée idéale, version coquine ?",
+    "options": [
+     "Un massage qui s’éternise",
+     "Un bain à deux",
+     "Un dîner qui finit vite",
+     "Une nuit d’hôtel"
+    ],
+    "follow_up": "On la planifie, ou on improvise ?"
+   },
+   "en": {
+    "question": "My ideal evening, spicy version?",
+    "options": [
+     "A massage that goes on forever",
+     "A bath for two",
+     "A dinner that ends fast",
+     "A hotel night"
+    ],
+    "follow_up": "Do we plan it, or improvise?"
+   }
+  },
+  {
+   "id": "dmr-0221",
+   "level": "coquin",
+   "theme": "intimite",
+   "weight": 1,
+   "payload": {
+    "question": "Le petit truc de toi qui me trouble le plus ?",
+    "options": [
+     "Ta voix, le soir",
+     "Ta façon de me regarder",
+     "Tes mains",
+     "Ton rire quand on est seuls"
+    ],
+    "follow_up": "Tu le fais exprès, avoue."
+   },
+   "en": {
+    "question": "The little thing about you that unsettles me most?",
+    "options": [
+     "Your voice, at night",
+     "The way you look at me",
+     "Your hands",
+     "Your laugh when we’re alone"
+    ],
+    "follow_up": "You do it on purpose, admit it."
+   }
+  },
+  {
+   "id": "dmr-0222",
+   "level": "coquin",
+   "theme": "intimite",
+   "weight": 1,
+   "payload": {
+    "question": "Ce que j’aimerais qu’on essaie ce mois-ci ?",
+    "options": [
+     "Une soirée sans aucune règle",
+     "Une liste d’envies écrite à deux",
+     "Un lieu de la maison qu’on n’utilise jamais",
+     "Un rendez-vous où on fait semblant de se rencontrer"
+    ],
+    "follow_up": "Lequel on essaie en premier ?"
+   },
+   "en": {
+    "question": "What I’d like us to try this month?",
+    "options": [
+     "An evening with no rules at all",
+     "A wish list written together",
+     "A room of the house we never use",
+     "A date where we pretend to meet for the first time"
+    ],
+    "follow_up": "Which one do we try first?"
+   }
+  },
+  {
+   "id": "dmr-0223",
+   "level": "coquin",
+   "theme": "intimite",
+   "weight": 1,
+   "payload": {
+    "question": "Le moment de la journée où je pense à toi de cette façon ?",
+    "options": [
+     "Le matin, dans le lit encore chaud",
+     "Au travail, par surprise",
+     "Sur le chemin du retour",
+     "Juste avant de dormir"
+    ],
+    "follow_up": "Et toi, c’est quand ?"
+   },
+   "en": {
+    "question": "The time of day I think of you that way?",
+    "options": [
+     "In the morning, in the still-warm bed",
+     "At work, by surprise",
+     "On the way home",
+     "Just before sleep"
+    ],
+    "follow_up": "And you, when is it?"
+   }
+  },
+  {
+   "id": "dmr-0224",
+   "level": "coquin",
+   "theme": "intimite",
+   "weight": 1,
+   "payload": {
+    "question": "Ce que je préfère, avant tout le reste ?",
+    "options": [
+     "Les préliminaires qui durent",
+     "Les mots doux ou osés",
+     "Les regards",
+     "Le calme d’après"
+    ],
+    "follow_up": "On y consacre plus de temps ce soir ?"
+   },
+   "en": {
+    "question": "What I prefer, above all the rest?",
+    "options": [
+     "Foreplay that lasts",
+     "Sweet or daring words",
+     "The looks",
+     "The calm afterwards"
+    ],
+    "follow_up": "Shall we give it more time tonight?"
+   }
+  },
+  {
+   "id": "dmr-0225",
+   "level": "coquin",
+   "theme": "intimite",
+   "weight": 1,
+   "payload": {
+    "question": "Ma tenue préférée pour une soirée à deux ?",
+    "options": [
+     "Quelque chose d’élégant",
+     "Ton pull, rien d’autre",
+     "Un pyjama et des chaussettes",
+     "Ça n’a aucune importance"
+    ],
+    "follow_up": "Et la tienne, selon moi ?"
+   },
+   "en": {
+    "question": "My favourite outfit for an evening together?",
+    "options": [
+     "Something elegant",
+     "Your jumper, nothing else",
+     "Pyjamas and socks",
+     "It doesn’t matter at all"
+    ],
+    "follow_up": "And yours, in my view?"
+   }
+  },
+  {
+   "id": "dmr-0226",
+   "level": "coquin",
+   "theme": "intimite",
+   "weight": 1,
+   "payload": {
+    "question": "Ce qui me donne envie de rentrer vite à la maison ?",
+    "options": [
+     "Un message qui annonce la couleur",
+     "Savoir que tu m’attends",
+     "Un dîner prévu à deux",
+     "Rien de prévu, c’est ça l’idée"
+    ],
+    "follow_up": "Tu m’en envoies un demain ?"
+   },
+   "en": {
+    "question": "What makes me want to rush home?",
+    "options": [
+     "A message that sets the tone",
+     "Knowing you’re waiting for me",
+     "A dinner planned for two",
+     "Nothing planned, that’s the idea"
+    ],
+    "follow_up": "Will you send me one tomorrow?"
+   }
+  },
+  {
+   "id": "dmr-0227",
+   "level": "coquin",
+   "theme": "intimite",
+   "weight": 1,
+   "payload": {
+    "question": "Le geste que j’aimerais recevoir plus souvent ?",
+    "options": [
+     "Un massage des épaules",
+     "Une main dans le dos en public",
+     "Un baiser qui dure",
+     "Être enlacé·e sans raison"
+    ],
+    "follow_up": "Commence maintenant."
+   },
+   "en": {
+    "question": "The gesture I’d like to receive more often?",
+    "options": [
+     "A shoulder massage",
+     "A hand on my back in public",
+     "A lingering kiss",
+     "Being held for no reason"
+    ],
+    "follow_up": "Start now."
+   }
+  },
+  {
+   "id": "dmr-0228",
+   "level": "coquin",
+   "theme": "intimite",
+   "weight": 1,
+   "payload": {
+    "question": "Ce qui me ferait rougir, dans le bon sens ?",
+    "options": [
+     "Un compliment osé devant des amis, discret",
+     "Un mot caché dans ma poche",
+     "Un vocal à écouter dans le train",
+     "Un regard appuyé au restaurant"
+    ],
+    "follow_up": "Tu te lances cette semaine ?"
+   },
+   "en": {
+    "question": "What would make me blush, in a good way?",
+    "options": [
+     "A daring compliment in front of friends, discreet",
+     "A note hidden in my pocket",
+     "A voice note to listen to on the train",
+     "A lingering look at the restaurant"
+    ],
+    "follow_up": "Will you go for it this week?"
+   }
+  },
+  {
+   "id": "dmr-0229",
+   "level": "coquin",
+   "theme": "intimite",
+   "weight": 1,
+   "payload": {
+    "question": "La musique qui me met dans l’ambiance ?",
+    "options": [
+     "Quelque chose de lent",
+     "Une playlist qu’on a faite ensemble",
+     "Le silence",
+     "Peu importe, c’est toi qui comptes"
+    ]
+   },
+   "en": {
+    "question": "The music that puts me in the mood?",
+    "options": [
+     "Something slow",
+     "A playlist we made together",
+     "Silence",
+     "Doesn’t matter, you’re what counts"
+    ]
+   }
+  },
+  {
+   "id": "dmr-0230",
+   "level": "coquin",
+   "theme": "intimite",
+   "weight": 1,
+   "payload": {
+    "question": "Ce que je préfère après ?",
+    "options": [
+     "Rester enlacés longtemps",
+     "Parler dans le noir",
+     "Manger quelque chose",
+     "Dormir, tout de suite"
+    ],
+    "follow_up": "Et toi, c’est pareil ?"
+   },
+   "en": {
+    "question": "What I prefer afterwards?",
+    "options": [
+     "Staying wrapped up together for a long time",
+     "Talking in the dark",
+     "Eating something",
+     "Sleeping, right away"
+    ],
+    "follow_up": "And you, is it the same?"
+   }
+  },
+  {
+   "id": "dmr-0231",
+   "level": "coquin",
+   "theme": "intimite",
+   "weight": 1,
+   "payload": {
+    "question": "Le compliment osé que je te ferais si j’osais ?",
+    "options": [
+     "Sur ta façon de bouger",
+     "Sur ton regard quand tu as envie",
+     "Sur ta voix tout bas",
+     "Sur tes mains"
+    ],
+    "follow_up": "Je te le dis maintenant, en vrai."
+   },
+   "en": {
+    "question": "The daring compliment I’d give you if I dared?",
+    "options": [
+     "About the way you move",
+     "About your eyes when you want me",
+     "About your voice, low",
+     "About your hands"
+    ],
+    "follow_up": "I’ll tell you now, for real."
+   }
+  },
+  {
+   "id": "dmr-0232",
+   "level": "coquin",
+   "theme": "intimite",
+   "weight": 1,
+   "payload": {
+    "question": "Ma réaction si tu me proposes quelque chose de nouveau ?",
+    "options": [
+     "Curieux·se, tout de suite",
+     "Un peu timide, mais partant·e",
+     "J’ai besoin d’en parler avant",
+     "Ça dépend de quoi, mais je t’écoute"
+    ],
+    "follow_up": "Tu as une idée à proposer ?"
+   },
+   "en": {
+    "question": "My reaction if you suggest something new?",
+    "options": [
+     "Curious, right away",
+     "A bit shy, but up for it",
+     "I need to talk about it first",
+     "Depends what, but I’m listening"
+    ],
+    "follow_up": "Do you have an idea to suggest?"
+   }
+  },
+  {
+   "id": "dmr-0233",
+   "level": "coquin",
+   "theme": "intimite",
+   "weight": 1,
+   "payload": {
+    "question": "Le lieu de la maison que je trouve le plus romantique ?",
+    "options": [
+     "La chambre, évidemment",
+     "Le canapé, en plein après-midi",
+     "La cuisine, en cuisinant",
+     "La salle de bain, dans la mousse"
+    ]
+   },
+   "en": {
+    "question": "The room of the house I find most romantic?",
+    "options": [
+     "The bedroom, obviously",
+     "The sofa, in the afternoon",
+     "The kitchen, while cooking",
+     "The bathroom, in the bubbles"
+    ]
+   }
+  },
+  {
+   "id": "dmr-0234",
+   "level": "coquin",
+   "theme": "intimite",
+   "weight": 1,
+   "payload": {
+    "question": "Ce que je préfère : attendre ou tout de suite ?",
+    "options": [
+     "Faire durer l’attente",
+     "Tout de suite, quand ça vient",
+     "Un rendez-vous fixé, pour y penser",
+     "Les deux, selon les jours"
+    ],
+    "follow_up": "Et ce soir, ce serait lequel ?"
+   },
+   "en": {
+    "question": "What I prefer: waiting or right away?",
+    "options": [
+     "Making the wait last",
+     "Right away, when it comes",
+     "A set date, to think about it",
+     "Both, depending on the day"
+    ],
+    "follow_up": "And tonight, which would it be?"
+   }
+  },
+  {
+   "id": "dmr-0235",
+   "level": "coquin",
+   "theme": "intimite",
+   "weight": 1,
+   "payload": {
+    "question": "Mon rapport à la tendresse, après une dispute ?",
+    "options": [
+     "C’est ce qui répare le mieux",
+     "J’ai besoin de temps avant",
+     "Ça dépend de la dispute",
+     "Un câlin d’abord, on parle après"
+    ],
+    "follow_up": "Et toi, c’est pareil ?"
+   },
+   "en": {
+    "question": "My relationship with tenderness, after an argument?",
+    "options": [
+     "It’s what repairs best",
+     "I need time first",
+     "It depends on the argument",
+     "A hug first, we talk after"
+    ],
+    "follow_up": "And you, is it the same?"
+   }
+  },
+  {
+   "id": "dmr-0236",
+   "level": "coquin",
+   "theme": "intimite",
+   "weight": 1,
+   "payload": {
+    "question": "La chose que je trouve la plus séduisante chez toi ?",
+    "options": [
+     "Ta confiance",
+     "Ta douceur",
+     "Ton humour",
+     "Ta façon de me regarder"
+    ],
+    "follow_up": "Tu t’en doutais, ou ça te surprend ?"
+   },
+   "en": {
+    "question": "The most attractive thing about you?",
+    "options": [
+     "Your confidence",
+     "Your gentleness",
+     "Your humour",
+     "The way you look at me"
+    ],
+    "follow_up": "Did you suspect it, or does it surprise you?"
+   }
+  },
+  {
+   "id": "dmr-0237",
+   "level": "coquin",
+   "theme": "intimite",
+   "weight": 1,
+   "payload": {
+    "question": "Ce qui me ferait le plus plaisir à recevoir ce soir ?",
+    "options": [
+     "Un massage complet",
+     "Un dîner et une surprise après",
+     "Une lettre à lire seul·e",
+     "Une soirée où tu décides de tout"
+    ],
+    "follow_up": "Tu choisis lequel, pour ce soir ?"
+   },
+   "en": {
+    "question": "What I’d most like to receive tonight?",
+    "options": [
+     "A full massage",
+     "A dinner and a surprise after",
+     "A letter to read alone",
+     "An evening where you decide everything"
+    ],
+    "follow_up": "Which one do you choose, for tonight?"
+   }
+  },
+  {
+   "id": "dmr-0238",
+   "level": "coquin",
+   "theme": "intimite",
+   "weight": 1,
+   "payload": {
+    "question": "Ma façon de dire non quand je n’ai pas envie ?",
+    "options": [
+     "Je le dis simplement",
+     "Je propose un câlin à la place",
+     "Je fais une blague",
+     "J’ai du mal à le dire"
+    ],
+    "follow_up": "Est-ce que tu le comprends sans gêne ?"
+   },
+   "en": {
+    "question": "My way of saying no when I’m not in the mood?",
+    "options": [
+     "I say it simply",
+     "I offer a cuddle instead",
+     "I make a joke",
+     "I find it hard to say"
+    ],
+    "follow_up": "Do you take it without awkwardness?"
+   }
+  },
+  {
+   "id": "dmr-0239",
+   "level": "coquin",
+   "theme": "intimite",
+   "weight": 1,
+   "payload": {
+    "question": "Ce que je trouve le plus excitant, honnêtement ?",
+    "options": [
+     "La surprise",
+     "La complicité",
+     "L’attente",
+     "La tendresse qui déborde"
+    ],
+    "follow_up": "Et le moins, qu’est-ce que c’est ?"
+   },
+   "en": {
+    "question": "What I find most exciting, honestly?",
+    "options": [
+     "The surprise",
+     "The complicity",
+     "The anticipation",
+     "Tenderness that overflows"
+    ],
+    "follow_up": "And the least, what is it?"
+   }
+  },
+  {
+   "id": "dmr-0240",
+   "level": "coquin",
+   "theme": "intimite",
+   "weight": 1,
+   "payload": {
+    "question": "Le message osé que j’aimerais recevoir ?",
+    "options": [
+     "Une phrase qui annonce le programme",
+     "Juste « rentre vite »",
+     "Un compliment précis",
+     "Une photo de l’endroit où tu m’attends"
+    ],
+    "follow_up": "Envoie-le-moi demain, par surprise."
+   },
+   "en": {
+    "question": "The daring message I’d like to receive?",
+    "options": [
+     "A sentence announcing the programme",
+     "Just “come home fast”",
+     "A precise compliment",
+     "A photo of where you’re waiting for me"
+    ],
+    "follow_up": "Send it to me tomorrow, by surprise."
+   }
+  },
+  {
+   "id": "dmr-0241",
+   "level": "coquin",
+   "theme": "intimite",
+   "weight": 1,
+   "payload": {
+    "question": "Mon fantasme avouable ?",
+    "options": [
+     "Une nuit dans un endroit inattendu",
+     "Un rendez-vous comme des inconnus",
+     "Une soirée où tu décides de tout",
+     "Une lettre lue à voix haute"
+    ],
+    "follow_up": "Tu veux en savoir plus ?"
+   },
+   "en": {
+    "question": "My confessable fantasy?",
+    "options": [
+     "A night in an unexpected place",
+     "A date as strangers",
+     "An evening where you decide everything",
+     "A letter read aloud"
+    ],
+    "follow_up": "Do you want to know more?"
+   }
+  },
+  {
+   "id": "dmr-0242",
+   "level": "coquin",
+   "theme": "intimite",
+   "weight": 1,
+   "payload": {
+    "question": "Ce qui me manque le plus dans notre intimité, en ce moment ?",
+    "options": [
+     "Le temps",
+     "La spontanéité",
+     "Les mots",
+     "Rien, honnêtement"
+    ],
+    "follow_up": "Qu’est-ce qu’on peut changer cette semaine ?"
+   },
+   "en": {
+    "question": "What I miss most in our intimacy, right now?",
+    "options": [
+     "Time",
+     "Spontaneity",
+     "Words",
+     "Nothing, honestly"
+    ],
+    "follow_up": "What can we change this week?"
+   }
+  },
+  {
+   "id": "dmr-0243",
+   "level": "coquin",
+   "theme": "intimite",
+   "weight": 1,
+   "payload": {
+    "question": "Le rythme que je préfère ?",
+    "options": [
+     "Lent, très lent",
+     "Intense et rapide",
+     "Ça dépend du moment",
+     "Lent d’abord, et puis on verra"
+    ],
+    "follow_up": "On est d’accord là-dessus ?"
+   },
+   "en": {
+    "question": "The pace I prefer?",
+    "options": [
+     "Slow, very slow",
+     "Intense and fast",
+     "It depends on the moment",
+     "Slow first, and then we’ll see"
+    ],
+    "follow_up": "Do we agree on that?"
+   }
+  },
+  {
+   "id": "dmr-0244",
+   "level": "coquin",
+   "theme": "intimite",
+   "weight": 1,
+   "payload": {
+    "question": "Ce qui me rend le plus timide ?",
+    "options": [
+     "La lumière",
+     "Dire ce que j’aime",
+     "Prendre l’initiative",
+     "Rien, je n’ai pas de timidité là-dessus"
+    ],
+    "follow_up": "Qu’est-ce qui m’aiderait ?"
+   },
+   "en": {
+    "question": "What makes me shyest?",
+    "options": [
+     "The light",
+     "Saying what I like",
+     "Taking the initiative",
+     "Nothing, I’m not shy about that"
+    ],
+    "follow_up": "What would help me?"
+   }
+  },
+  {
+   "id": "dmr-0245",
+   "level": "coquin",
+   "theme": "intimite",
+   "weight": 1,
+   "payload": {
+    "question": "La partie de toi que je regarde en premier ?",
+    "options": [
+     "Tes yeux",
+     "Ta bouche",
+     "Tes mains",
+     "Ta nuque"
+    ],
+    "follow_up": "Tu l’avais remarqué ?"
+   },
+   "en": {
+    "question": "The part of you I look at first?",
+    "options": [
+     "Your eyes",
+     "Your mouth",
+     "Your hands",
+     "The back of your neck"
+    ],
+    "follow_up": "Had you noticed?"
+   }
+  },
+  {
+   "id": "dmr-0246",
+   "level": "coquin",
+   "theme": "intimite",
+   "weight": 1,
+   "payload": {
+    "question": "Ce que je préfère : un hôtel, ou la maison volets fermés ?",
+    "options": [
+     "L’hôtel, le dépaysement",
+     "La maison, le confort",
+     "Les deux, alternés",
+     "Ailleurs, n’importe où, mais ensemble"
+    ]
+   },
+   "en": {
+    "question": "What I prefer: a hotel, or home with the shutters closed?",
+    "options": [
+     "The hotel, the change of scene",
+     "Home, the comfort",
+     "Both, alternating",
+     "Elsewhere, anywhere, but together"
+    ]
+   }
+  },
+  {
+   "id": "dmr-0247",
+   "level": "coquin",
+   "theme": "intimite",
+   "weight": 1,
+   "payload": {
+    "question": "Ma manière de te séduire encore, après tout ce temps ?",
+    "options": [
+     "Les mots",
+     "Le regard",
+     "Une attention",
+     "Je ne sais pas, et ça m’inquiète un peu"
+    ],
+    "follow_up": "Est-ce que ça marche toujours ?"
+   },
+   "en": {
+    "question": "My way of still seducing you, after all this time?",
+    "options": [
+     "Words",
+     "The look",
+     "An attention",
+     "I don’t know, and it worries me a little"
+    ],
+    "follow_up": "Does it still work?"
+   }
+  },
+  {
+   "id": "dmr-0248",
+   "level": "coquin",
+   "theme": "intimite",
+   "weight": 1,
+   "payload": {
+    "question": "Le moment où je te trouve le plus attirant·e ?",
+    "options": [
+     "Quand tu ris",
+     "Quand tu es concentré·e",
+     "Au réveil",
+     "Quand tu prends soin de moi"
+    ],
+    "follow_up": "Tu devines, ou je te le dis ?"
+   },
+   "en": {
+    "question": "The moment I find you most attractive?",
+    "options": [
+     "When you laugh",
+     "When you’re focused",
+     "On waking up",
+     "When you take care of me"
+    ],
+    "follow_up": "Do you guess, or do I tell you?"
+   }
+  },
+  {
+   "id": "dmr-0249",
+   "level": "coquin",
+   "theme": "intimite",
+   "weight": 1,
+   "payload": {
+    "question": "Ce que je dirais si tu me demandais une envie, là, tout de suite ?",
+    "options": [
+     "Un baiser qui dure",
+     "Qu’on éteigne tout",
+     "Un massage",
+     "Qu’on continue le jeu d’abord"
+    ],
+    "follow_up": "Demande-moi, pour voir."
+   },
+   "en": {
+    "question": "What I’d say if you asked me for a wish, right now?",
+    "options": [
+     "A lingering kiss",
+     "Turning everything off",
+     "A massage",
+     "Finishing the game first"
+    ],
+    "follow_up": "Ask me, let’s see."
+   }
+  },
+  {
+   "id": "dmr-0250",
+   "level": "coquin",
+   "theme": "intimite",
+   "weight": 1,
+   "payload": {
+    "question": "La règle que j’aimerais pour ce soir ?",
+    "options": [
+     "Pas de téléphone",
+     "Pas de lumière",
+     "Pas de parole, que des gestes",
+     "Pas de règle"
+    ],
+    "follow_up": "Adoptée, ou tu négocies ?"
+   },
+   "en": {
+    "question": "The rule I’d like for tonight?",
+    "options": [
+     "No phones",
+     "No lights",
+     "No words, only gestures",
+     "No rules"
+    ],
+    "follow_up": "Adopted, or do you negotiate?"
+   }
+  }
+ ]
+}

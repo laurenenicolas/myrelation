@@ -367,26 +367,23 @@ export function TuPreferes({ game, onQuit }: GameProps) {
     );
   }
 
-  // phase 'a' ou 'b' : vote secret
+  // phase 'a' ou 'b' : vote secret. Les deux options sont les boutons eux-mêmes.
   const who = phase === 'a' ? nameA : nameB;
   return (
-    <GameShell {...shell} index={index + 1} total={total}>
+    <GameShell {...shell} index={index + 1} total={total} center>
       <Turn label={s.turn} name={who} />
-      <QuestionCard prefix={s.prefix} text={card.a} animKey={`${item.id}-${phase}`} size="sm">
-        <p className="jx-qcard-sub" style={{ fontSize: 12, textTransform: 'uppercase', letterSpacing: '.1em', fontWeight: 700, color: game.deep, marginTop: 8 }}>
-          {s.or}
-        </p>
-        <p className="jx-qcard-text jx-qcard-text-sm" style={{ marginTop: 4 }}>
-          {card.b}
-        </p>
-      </QuestionCard>
-      <div style={{ height: 16 }} />
-      <div className="jx-options">
-        <button type="button" className={`jx-option${flash === 'a' ? ' jx-option-on' : ''}`} disabled={flash !== null} onClick={() => choose(phase, 'a')}>
+      <span className="jx-qcard-prefix" style={{ marginBottom: 12 }}>
+        {s.prefix}
+      </span>
+      <div className="jx-options" key={`${item.id}-${phase}`} style={{ animation: 'jx-in .28s cubic-bezier(.2,.8,.2,1)' }}>
+        <button type="button" className={`jx-option jx-option-lg${flash === 'a' ? ' jx-option-on' : ''}`} disabled={flash !== null} onClick={() => choose(phase, 'a')}>
           <span className="k">A</span>
           {card.a}
         </button>
-        <button type="button" className={`jx-option${flash === 'b' ? ' jx-option-on' : ''}`} disabled={flash !== null} onClick={() => choose(phase, 'b')}>
+        <div className="jx-or" aria-hidden="true">
+          {s.or}
+        </div>
+        <button type="button" className={`jx-option jx-option-lg${flash === 'b' ? ' jx-option-on' : ''}`} disabled={flash !== null} onClick={() => choose(phase, 'b')}>
           <span className="k">B</span>
           {card.b}
         </button>

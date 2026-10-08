@@ -100,12 +100,26 @@ a.jx-card:hover { transform: translateY(-2px); box-shadow: 0 16px 34px -22px rgb
 .jx-saved li button { flex-shrink: 0; margin-left: auto; font: inherit; font-size: 13px; color: #9A9088; background: none; border: none; cursor: pointer; }
 .jx-saved li button:hover { color: #E63E5C; }
 .jx-saved-sub { font-size: 13.5px; color: #5A5A5A; margin: 0 0 10px; }
+/* Bucket list persistante (page du jeu) */
+.jx-bk-group { margin-top: 14px; }
+.jx-bk-group h3 { font-size: 14px; margin: 0 0 8px; display: flex; align-items: baseline; gap: 8px; }
+.jx-bk-group ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.jx-bk-row { display: grid; grid-template-columns: 1fr auto; gap: 6px 10px; align-items: center; padding: 10px 12px; border-radius: 14px; background: #FFF8F0; border: 1px solid rgba(42,42,42,0.06); }
+.jx-bk-main { display: flex; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 1.4; cursor: pointer; }
+.jx-bk-main input { width: 22px; height: 22px; flex-shrink: 0; accent-color: #E63E5C; margin-top: 1px; }
+.jx-bk-done .jx-bk-main span { color: #9A9088; text-decoration: line-through; }
+.jx-bk-memory { grid-column: 1 / -1; width: 100%; font: inherit; font-size: 14px; padding: 8px 10px; border-radius: 10px; border: 1px solid rgba(42,42,42,0.12); background: #fff; }
+.jx-bk-memory:focus { outline: none; border-color: #E63E5C; }
+.jx-bk-remove { font: inherit; font-size: 12.5px; color: #9A9088; background: none; border: none; cursor: pointer; }
+.jx-bk-remove:hover { color: #E63E5C; }
+
 .jx-others { margin-top: 36px; }
 .jx-others h2 { font-size: 20px; margin: 0 0 12px; }
 
 /* ----- Écran de jeu (overlay plein écran) ----- */
 .jx-overlay {
-  position: fixed; inset: 0; z-index: 1000; display: flex; flex-direction: column;
+  /* Au-dessus du bandeau cookies (z-index 99999) : pendant une partie, rien ne doit couvrir les boutons. */
+  position: fixed; inset: 0; z-index: 100000; display: flex; flex-direction: column;
   background: #FFF8F0; color: #2A2A2A; font-family: var(--font-body), 'Roboto', ui-sans-serif, system-ui, sans-serif;
   height: 100vh; height: 100dvh; overscroll-behavior: contain; -webkit-font-smoothing: antialiased;
 }
@@ -169,6 +183,8 @@ a.jx-card:hover { transform: translateY(-2px); box-shadow: 0 16px 34px -22px rgb
   flex-shrink: 0; width: 34px; height: 34px; border-radius: 10px; display: inline-flex; align-items: center; justify-content: center;
   background: var(--jx-tint, #FBECF1); color: var(--jx-deep, #B36180); font-weight: 800; font-size: 14px;
 }
+.jx-option-lg { min-height: 96px; font-family: var(--font-display), 'Manrope', sans-serif; font-weight: 700; font-size: 19px; letter-spacing: -0.015em; padding: 18px 18px; border-radius: 22px; box-shadow: 0 18px 40px -32px rgba(42,42,42,0.4); }
+.jx-or { text-align: center; font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #9A9088; margin: -2px 0; }
 .jx-option-on { border-color: #E63E5C; background: #FFF1F4; }
 .jx-option-good { border-color: #3FA76A; background: #EAF6EE; }
 .jx-option-bad { border-color: #E68D6B; background: #FDF2E8; }
