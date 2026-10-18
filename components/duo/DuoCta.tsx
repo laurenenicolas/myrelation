@@ -3,7 +3,7 @@ import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { useLocale } from '../i18n/LocaleProvider';
 import { localePath, pick } from '../../lib/i18n';
-import { getDuoApi } from '../../lib/duo';
+import { getDuoApiChecked } from '../../lib/duo';
 
 const STR = {
   fr: { create: 'Créer mon compte', code: 'J’ai reçu un code', login: 'J’ai déjà un compte', open: 'Ouvrir mon espace Duo', soon: 'Bientôt disponible' },
@@ -18,9 +18,15 @@ export function DuoCta() {
   const [state, setState] = useState<'loading' | 'off' | 'anon' | 'in'>('loading');
 
   useEffect(() => {
-    const { api } = getDuoApi();
-    if (!api) return setState('off');
-    setState(api.getSession() ? 'in' : 'anon');
+    let cancelled = false;
+    getDuoApiChecked().then(({ api }) => {
+      if (cancelled) return;
+      if (!api) return setState('off');
+      setState(api.getSession() ? 'in' : 'anon');
+    });
+    return () => {
+      cancelled = true;
+    };
   }, []);
 
   if (state === 'off') {

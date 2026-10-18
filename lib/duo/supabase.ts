@@ -147,6 +147,48 @@ async function doFetch(input: string, init: RequestInit): Promise<Response> {
 }
 
 /* ------------------------------------------------------------------ */
+/* Disponibilité du serveur                                             */
+/* ------------------------------------------------------------------ */
+
+const HEALTH_KEY = 'mll_duo_health';
+const HEALTH_TTL_MS = 10 * 60_000;
+
+/**
+ * Le projet Supabase répond-il ? (projet supprimé, adresse fausse, projet en
+ * pause sur l'offre gratuite…). Résultat gardé 10 minutes dans sessionStorage
+ * pour ne pas sonder à chaque page. Un projet injoignable fait passer le Mode
+ * Duo en « bientôt disponible » au lieu d'afficher des erreurs réseau.
+ */
+export async function probeBackend(): Promise<boolean> {
+  if (!SUPABASE_URL || !SUPABASE_ANON_KEY) return false;
+  try {
+    const raw = window.sessionStorage.getItem(HEALTH_KEY);
+    if (raw) {
+      const c = JSON.parse(raw) as { ok: boolean; at: number };
+      if (Date.now() - c.at < HEALTH_TTL_MS) return c.ok;
+    }
+  } catch {
+    /* ignore */
+  }
+  let ok = false;
+  try {
+    const ctrl = new AbortController();
+    const t = setTimeout(() => ctrl.abort(), 6000);
+    const res = await fetch(`${SUPABASE_URL}/auth/v1/settings`, { headers: { apikey: SUPABASE_ANON_KEY }, signal: ctrl.signal });
+    clearTimeout(t);
+    ok = res.ok;
+  } catch {
+    ok = false;
+  }
+  try {
+    window.sessionStorage.setItem(HEALTH_KEY, JSON.stringify({ ok, at: Date.now() }));
+  } catch {
+    /* ignore */
+  }
+  return ok;
+}
+
+/* ------------------------------------------------------------------ */
 /* Auth (GoTrue)                                                        */
 /* ------------------------------------------------------------------ */
 

@@ -2,7 +2,7 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react';
 import { useProgrammeStore } from '../../app/[locale]/programme/lib/store';
 import type { ImportantDate } from '../../app/[locale]/programme/lib/dates';
-import { getDuoApi, type DuoBackendMode } from '../../lib/duo';
+import { getDuoApiChecked, type DuoBackendMode } from '../../lib/duo';
 import { pickDailyQuestion } from '../../lib/duo/daily';
 import { readPrefs, writePrefs, clearPrefs } from '../../lib/duo/prefs';
 import { todayIso } from '../../lib/duo/strings';
@@ -149,20 +149,25 @@ export function DuoProvider({ children }: { children: React.ReactNode }) {
 
   /* ----- Démarrage : implémentation, session, préférences ----- */
   useEffect(() => {
-    const { api: a, mode: m } = getDuoApi();
-    setApi(a);
-    setMode(m);
+    let off: (() => void) | undefined;
+    let cancelled = false;
     const prefs = readPrefs();
     setShareScoresState(prefs.shareScores);
     setLastBackupAt(prefs.lastBackupAt ?? null);
-    if (a) {
-      setSession(a.getSession());
-      const off = a.onSessionChange((s) => setSession(s));
+    getDuoApiChecked().then(({ api: a, mode: m }) => {
+      if (cancelled) return;
+      setApi(a);
+      setMode(m);
+      if (a) {
+        setSession(a.getSession());
+        off = a.onSessionChange((s) => setSession(s));
+      }
       setReady(true);
-      return off;
-    }
-    setReady(true);
-    return undefined;
+    });
+    return () => {
+      cancelled = true;
+      off?.();
+    };
   }, []);
 
   /* ----- Lecture du duo et d'« aujourd'hui » ----- */

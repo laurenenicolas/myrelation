@@ -3,7 +3,7 @@ import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { useLocale } from '../i18n/LocaleProvider';
 import { localePath, pick } from '../../lib/i18n';
-import { getDuoApi } from '../../lib/duo';
+import { getDuoApiChecked } from '../../lib/duo';
 import { PENDING_CODE_KEY } from '../../lib/duo/config';
 import { errorText, siteOrigin } from '../../lib/duo/strings';
 import { trackDuo } from '../../lib/duo/track';
@@ -113,6 +113,7 @@ export function AuthCard({ initialMode = 'login', next }: { initialMode?: 'login
   const s = pick(STR, locale);
   const p = (path: string) => localePath(locale, path);
   const [api, setApi] = useState<DuoApi | null>(null);
+  const [checked, setChecked] = useState(false);
   const [mode, setMode] = useState<Mode>(initialMode);
   const [session, setSession] = useState<DuoSession | null>(null);
   const [busy, setBusy] = useState(false);
@@ -128,27 +129,34 @@ export function AuthCard({ initialMode = 'login', next }: { initialMode?: 'login
   const destination = safeNext(next, p('/programme/duo'));
 
   useEffect(() => {
-    const { api: a } = getDuoApi();
-    setApi(a);
-    if (!a) return;
-    // Lien de réinitialisation : les jetons arrivent dans le fragment de l'adresse.
-    const hash = window.location.hash.startsWith('#') ? window.location.hash.slice(1) : '';
-    const params = new URLSearchParams(hash);
-    if (params.get('type') === 'recovery' && params.get('access_token')) {
-      a.adoptRecoverySession(params)
-        .then(() => {
-          setMode('recovery');
-          window.history.replaceState(null, '', window.location.pathname + window.location.search);
-        })
-        .catch((e) => setError(errorText(errorCode(e), locale)));
-      return;
-    }
-    setSession(a.getSession());
-    try {
-      setPendingCode(window.sessionStorage.getItem(PENDING_CODE_KEY));
-    } catch {
-      /* ignore */
-    }
+    let cancelled = false;
+    getDuoApiChecked().then(({ api: a }) => {
+      if (cancelled) return;
+      setApi(a);
+      setChecked(true);
+      if (!a) return;
+      // Lien de réinitialisation : les jetons arrivent dans le fragment de l'adresse.
+      const hash = window.location.hash.startsWith('#') ? window.location.hash.slice(1) : '';
+      const params = new URLSearchParams(hash);
+      if (params.get('type') === 'recovery' && params.get('access_token')) {
+        a.adoptRecoverySession(params)
+          .then(() => {
+            setMode('recovery');
+            window.history.replaceState(null, '', window.location.pathname + window.location.search);
+          })
+          .catch((e) => setError(errorText(errorCode(e), locale)));
+        return;
+      }
+      setSession(a.getSession());
+      try {
+        setPendingCode(window.sessionStorage.getItem(PENDING_CODE_KEY));
+      } catch {
+        /* ignore */
+      }
+    });
+    return () => {
+      cancelled = true;
+    };
   }, [locale]);
 
   useEffect(() => {
@@ -237,6 +245,8 @@ export function AuthCard({ initialMode = 'login', next }: { initialMode?: 'login
     await api.signOut();
     setSession(null);
   }
+
+  if (!checked) return <div className="du-card" style={{ minHeight: 320 }} aria-busy="true" />;
 
   if (!api) {
     return (
