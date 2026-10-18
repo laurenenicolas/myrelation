@@ -173,7 +173,25 @@ function formatDuration(months: number | undefined, locale: Locale): string {
   return `${yLab} et ${rest} mois`;
 }
 
+/**
+ * La page pose WindowChrome (qui fournit le DuoProvider) autour du contenu :
+ * le contenu peut ainsi lire useDuo() (carte « Mon compte Duo »).
+ */
 export default function ProfilPage() {
+  const [hydrated, setHydrated] = useState(false);
+  useEffect(() => setHydrated(true), []);
+  const hasCompletedQuiz = useProgrammeStore((s) => s.hasCompletedQuiz);
+  const quizResults = useProgrammeStore((s) => s.quizResults);
+  if (!hydrated) return <div style={{ minHeight: '100vh', background: '#FFF8F0' }} />;
+  if (!hasCompletedQuiz || !quizResults) return <QuizGateScreen />;
+  return (
+    <WindowChrome>
+      <ProfilContent />
+    </WindowChrome>
+  );
+}
+
+function ProfilContent() {
   const locale = useLocale();
   const s = pick(STR, locale);
   const { getProfileById } = getQuizData(locale);
@@ -252,7 +270,7 @@ export default function ProfilPage() {
     partnerTrimmed && partnerTrimmed !== 'ton partenaire' ? partnerTrimmed : s.partnerFallback;
 
   return (
-    <WindowChrome>
+    <>
       <div className={styles.view}>
         <div
           style={{
@@ -644,7 +662,7 @@ export default function ProfilPage() {
           </div>
         </div>
       </div>
-    </WindowChrome>
+    </>
   );
 }
 

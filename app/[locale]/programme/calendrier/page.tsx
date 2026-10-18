@@ -211,7 +211,24 @@ type FormState = {
 
 const EMPTY_FORM: FormState = { title: '', date: '', kind: 'custom', yearly: true, reminders: DEFAULT_REMINDERS, emoji: '', note: '', shared: true };
 
+/**
+ * La page pose WindowChrome (qui fournit le DuoProvider) autour du contenu :
+ * le contenu peut ainsi lire useDuo() (dates partagées, état du duo).
+ */
 export default function CalendrierPage() {
+  const [hydrated, setHydrated] = useState(false);
+  useEffect(() => setHydrated(true), []);
+  const hasCompletedQuiz = useProgrammeStore((st) => st.hasCompletedQuiz);
+  if (!hydrated) return <div style={{ minHeight: '100vh', background: '#FFF8F0' }} />;
+  if (!hasCompletedQuiz) return <QuizGateScreen />;
+  return (
+    <WindowChrome>
+      <CalendrierContent />
+    </WindowChrome>
+  );
+}
+
+function CalendrierContent() {
   const locale = useLocale();
   const s = pick(STR, locale);
   const [hydrated, setHydrated] = useState(false);
@@ -486,7 +503,7 @@ export default function CalendrierPage() {
   );
 
   return (
-    <WindowChrome>
+    <>
       <div className={styles.view}>
         <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'flex-end', justifyContent: 'space-between', gap: 14, marginBottom: 6 }}>
           <div style={{ maxWidth: 640 }}>
@@ -819,6 +836,6 @@ export default function CalendrierPage() {
           </div>
         ) : null}
       </div>
-    </WindowChrome>
+    </>
   );
 }
