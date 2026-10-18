@@ -50,6 +50,13 @@ Puis **Deployments → … → Redeploy** sur le dernier déploiement pour que l
 
 Ne jamais mettre la clé `service_role` dans Vercel ni dans le code : elle donne tous les droits.
 
+Deux pièges vus le 18 octobre 2026 :
+
+- Les deux variables existaient déjà dans Vercel mais pointaient vers un projet Supabase qui n'existe plus (`bhknczpjtkdnnlugisgz.supabase.co` ne répond plus) : il faut **remplacer** les valeurs par celles du nouveau projet.
+- Les valeurs collées contenaient un caractère invisible au début (BOM, `U+FEFF`), sans doute parce qu'elles venaient d'un fichier enregistré par le Bloc-notes ou PowerShell. Le code les nettoie désormais, mais le plus simple reste de copier la valeur directement depuis le tableau de bord Supabase. Si une valeur commence par un caractère bizarre dans Vercel, supprime la variable et recrée-la.
+
+Tant que le projet est injoignable, le site affiche « Le Mode Duo arrive » (vérification au chargement, mémorisée 10 minutes dans l'onglet).
+
 ## 5. Vérifier
 
 1. Ouvre https://www.mylovelab.fr/compte, crée ton compte, puis dans le programme → onglet **Duo** → « Générer mon code ».
