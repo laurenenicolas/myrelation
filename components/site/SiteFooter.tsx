@@ -11,6 +11,7 @@ const STR = {
     blog: 'Le blog',
     podcasts: 'Les podcasts',
     jeux: 'Jeux à deux',
+    duo: 'Mode Duo',
     methode: 'La méthode',
     recherche: 'La recherche',
     apropos: 'À propos',
@@ -30,6 +31,7 @@ const STR = {
     blog: 'Blog',
     podcasts: 'Podcasts',
     jeux: 'Games for two',
+    duo: 'Duo mode',
     recherche: 'The research',
     methode: 'The method',
     apropos: 'About',
@@ -59,6 +61,7 @@ export function SiteFooter({ locale = 'fr' }: { locale?: Locale }) {
           <Link href={p('/blog')} className="hover:text-brand">{s.blog}</Link>
           <Link href={p('/podcasts')} className="hover:text-brand">{s.podcasts}</Link>
           <Link href={p('/jeux')} className="hover:text-brand">{s.jeux}</Link>
+          <Link href={p('/duo')} className="hover:text-brand">{s.duo}</Link>
           <Link href={p('/methode')} className="hover:text-brand">{s.methode}</Link>
           <Link href={p('/recherche')} className="hover:text-brand">{s.recherche}</Link>
           <Link href={p('/a-propos')} className="hover:text-brand">{s.apropos}</Link>

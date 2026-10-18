@@ -12,6 +12,9 @@ import { upcoming, startOfDay, daysBetween, countdownLabel, formatLongDate } fro
 import { sortNotes, categoryMeta } from '../../lib/notes';
 import { localePath, pick } from '../../../../../lib/i18n';
 import { useLocale } from '../../../../../components/i18n/LocaleProvider';
+import { useDuo } from '../../../../../components/duo/DuoProvider';
+import { nameOr } from '../../../../../lib/duo/strings';
+import { WeatherIcon } from '../WeatherIcon';
 import styles from '../../programme.module.css';
 
 const FR_DAYS = ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi'];
@@ -57,11 +60,15 @@ const STR = {
     modMasterDesc: 'Des thérapeutes, en vidéo',
     modPodcastsTitle: 'Podcasts',
     modPodcastsDesc: 'À écouter en voiture',
-    modCoupleTitle: 'Mode couple',
-    modCoupleDesc: 'Vos deux profils en miroir',
+    modCoupleTitle: 'Mode Duo',
+    modCoupleDesc: 'Vos deux comptes reliés, chacun sur son téléphone',
     modCalTitle: 'Notre calendrier',
     modCalDesc: 'Anniversaires, fêtes, rappels',
     open: 'Ouvrir',
+    duoMeteoPartner: (n: string, label: string) => `${n} se sent ${label} aujourd’hui.`,
+    duoMeteoNone: (n: string) => `${n} n’a pas encore donné sa météo aujourd’hui.`,
+    duoMeteoSolo: 'Relie ton compte à celui de ton ou ta partenaire pour voir sa météo ici.',
+    duoOpen: 'Ouvrir le Duo',
     upcomingTitle: 'À venir',
     upcomingSub: 'Les dates qui comptent, dans les 60 prochains jours.',
     upcomingEmpty: 'Rien de prévu bientôt. Ajoute vos dates dans le calendrier.',
@@ -129,11 +136,15 @@ const STR = {
     modMasterDesc: 'Therapists, on video',
     modPodcastsTitle: 'Podcasts',
     modPodcastsDesc: 'To listen to in the car',
-    modCoupleTitle: 'Couple mode',
-    modCoupleDesc: 'Your two profiles, side by side',
+    modCoupleTitle: 'Duo mode',
+    modCoupleDesc: 'Your two accounts linked, each on your own phone',
     modCalTitle: 'Our calendar',
     modCalDesc: 'Anniversaries, holidays, reminders',
     open: 'Open',
+    duoMeteoPartner: (n: string, label: string) => `${n} feels ${label} today.`,
+    duoMeteoNone: (n: string) => `${n} hasn’t shared their weather today yet.`,
+    duoMeteoSolo: 'Link your account to your partner’s to see their weather here.',
+    duoOpen: 'Open the Duo',
     upcomingTitle: 'Coming up',
     upcomingSub: 'The dates that matter, in the next 60 days.',
     upcomingEmpty: 'Nothing coming up. Add your dates in the calendar.',
@@ -264,6 +275,7 @@ const UPCOMING_MODULES: ModuleItem[] = [
   },
   {
     key: 'mode-couple',
+    href: '/programme/duo',
     icon: (
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
         <circle cx="8" cy="9" r="3" />
@@ -468,6 +480,11 @@ export function AccueilView() {
                 </button>
               ))}
             </div>
+            <DuoMeteoLine
+              texts={{ partner: s.duoMeteoPartner, none: s.duoMeteoNone, solo: s.duoMeteoSolo, open: s.duoOpen }}
+              labels={meteo.options}
+              href={p('/programme/duo')}
+            />
           </div>
 
           {/* 7 dimensions avec vrais scores, cliquer lance directement
@@ -967,62 +984,39 @@ export function AccueilView() {
   );
 }
 
-function WeatherIcon({ idx }: { idx: number }) {
-  const icons = [
-    <svg key="0" viewBox="0 0 24 24" fill="none" stroke="#E0A93B" strokeWidth="2">
-      <circle cx="12" cy="12" r="4.5" />
-      <path
-        d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"
-        strokeLinecap="round"
-      />
-    </svg>,
-    <svg key="1" viewBox="0 0 24 24" fill="none" stroke="#D9A23C" strokeWidth="2">
-      <circle cx="9" cy="8" r="3" />
-      <path d="M9 2.5v1.5M3.5 8H5M3.6 4.1l1 1M14.4 4.1l-1 1" strokeLinecap="round" />
-      <path
-        d="M18 20a3 3 0 0 0 0-6 4 4 0 0 0-7.7 1A2.6 2.6 0 0 0 10 20z"
-        stroke="#B6AE9F"
-        strokeLinejoin="round"
-      />
-    </svg>,
-    <svg key="2" viewBox="0 0 24 24" fill="none" stroke="#C99A2E" strokeWidth="2">
-      <circle cx="8" cy="9" r="3.2" />
-      <path d="M8 3.5v1.5M3.5 9H5M2.6 4.6l1 1" strokeLinecap="round" />
-      <path
-        d="M17.5 19a3.5 3.5 0 0 0 0-7 4.5 4.5 0 0 0-8.7 1.2A3 3 0 0 0 9 19z"
-        stroke="#9AA6B0"
-        strokeLinejoin="round"
-      />
-    </svg>,
-    <svg key="3" viewBox="0 0 24 24" fill="none" stroke="#8C9AA6" strokeWidth="2">
-      <path
-        d="M17.5 18a3.5 3.5 0 0 0 0-7 5 5 0 0 0-9.6 1.4A3.2 3.2 0 0 0 8 18z"
-        strokeLinejoin="round"
-      />
-    </svg>,
-    <svg key="4" viewBox="0 0 24 24" fill="none" stroke="#7E8794" strokeWidth="2">
-      <path
-        d="M17.5 15a3.5 3.5 0 0 0 0-7 5 5 0 0 0-9.6 1.4A3.2 3.2 0 0 0 8 15z"
-        strokeLinejoin="round"
-      />
-      <path
-        d="M12 14l-2 4h3l-1.5 3.5"
-        stroke="#C2683F"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      />
-    </svg>,
-    <svg key="5" viewBox="0 0 24 24" fill="none" stroke="#8893A0" strokeWidth="2">
-      <path
-        d="M17.5 15a3.5 3.5 0 0 0 0-7 5 5 0 0 0-9.6 1.4A3.2 3.2 0 0 0 8 15z"
-        strokeLinejoin="round"
-      />
-      <path
-        d="M9 18l-1 3M13 18l-1 3M16 18l-1 3"
-        stroke="#5E7E9B"
-        strokeLinecap="round"
-      />
-    </svg>,
-  ];
-  return icons[idx] ?? icons[2];
+/**
+ * Mode Duo : sous les chips de météo, la météo du jour de l'autre (ou une
+ * invitation à relier les comptes). Rien n'est affiché sans compte.
+ */
+function DuoMeteoLine({
+  texts,
+  labels,
+  href,
+}: {
+  texts: { partner: (n: string, label: string) => string; none: (n: string) => string; solo: string; open: string };
+  labels: { key: number; label: string }[];
+  href: string;
+}) {
+  const duo = useDuo();
+  const locale = useLocale();
+  if (duo.status !== 'linked' && duo.status !== 'solo') return null;
+  const name = nameOr(duo.partner?.display_name, locale);
+  const value = duo.today?.partner_mood?.value ?? null;
+  const raw = value === null ? null : labels.find((l) => l.key === value)?.label ?? null;
+  // Forme neutre pour l'autre (genre inconnu) : masculin + point médian.
+  const neutral = raw ? raw.replace(/⟨([^|⟩]*)\|([^⟩]*)⟩/g, (_, fem: string, masc: string) => (fem === masc ? masc : `${masc}·e`)) : null;
+  const text = duo.status === 'solo' ? texts.solo : neutral ? texts.partner(name, neutral) : texts.none(name);
+  return (
+    <p style={{ display: 'flex', alignItems: 'center', gap: 10, flexWrap: 'wrap', margin: '12px 0 0', fontSize: 12.5, color: 'var(--ink-soft)' }}>
+      {value !== null && duo.status === 'linked' ? (
+        <span style={{ width: 20, height: 20, display: 'inline-flex', flexShrink: 0 }} aria-hidden="true">
+          <WeatherIcon idx={value} />
+        </span>
+      ) : null}
+      <span style={{ flex: 1, minWidth: 120 }}>{text}</span>
+      <Link href={href} className={styles.link} style={{ fontSize: 12.5 }}>
+        {texts.open}
+      </Link>
+    </p>
+  );
 }

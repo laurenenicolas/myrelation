@@ -13,6 +13,7 @@ const STR = {
     beforeAfter: 'Avant / après',
     science: 'La science',
     jeux: 'Jeux à deux',
+    duo: 'Mode Duo',
     program: 'Mon programme',
     programTitle: 'Accède à ton programme',
     cta: 'Faire le test',
@@ -24,6 +25,7 @@ const STR = {
     beforeAfter: 'Before / after',
     science: 'The science',
     jeux: 'Games for two',
+    duo: 'Duo mode',
     program: 'My program',
     programTitle: 'Go to your program',
     cta: 'Take the test',
@@ -61,6 +63,7 @@ export function LandingHeader() {
           <a href="#parcours" className="hover:text-ink transition-colors">{s.beforeAfter}</a>
           <a href="#science" className="hover:text-ink transition-colors">{s.science}</a>
           <Link href={p('/jeux')} className="hover:text-ink transition-colors">{s.jeux}</Link>
+          <Link href={p('/duo')} className="hover:text-ink transition-colors">{s.duo}</Link>
           <Link href={p('/programme')} className="hover:text-ink transition-colors text-xs opacity-70" title={s.programTitle}>{s.program}</Link>
           <Link href={p('/test')} className="inline-flex items-center gap-2 bg-brand text-white px-4 py-2.5 rounded-full font-medium hover:bg-brand-deep transition-colors">
             {s.cta}
@@ -87,6 +90,7 @@ export function LandingHeader() {
           <a href="#parcours" onClick={() => setOpen(false)} className="py-3 px-2 rounded-lg hover:bg-warm-dark">{s.beforeAfter}</a>
           <a href="#science" onClick={() => setOpen(false)} className="py-3 px-2 rounded-lg hover:bg-warm-dark">{s.science}</a>
           <Link href={p('/jeux')} className="py-3 px-2 rounded-lg hover:bg-warm-dark">{s.jeux}</Link>
+          <Link href={p('/duo')} className="py-3 px-2 rounded-lg hover:bg-warm-dark">{s.duo}</Link>
           <Link href={p('/test')} className="mt-2 btn-primary w-full">{s.cta}</Link>
           <Link href={p('/programme')} className="mt-1 text-center py-2 text-xs text-ink-soft hover:text-ink">{s.program}</Link>
         </div>

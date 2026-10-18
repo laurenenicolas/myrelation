@@ -38,6 +38,7 @@ import {
 import { notesForRef, notesSummaryForExport } from '../lib/notes';
 import Link from 'next/link';
 import { localePath } from '../../../../lib/i18n';
+import { useDuo } from '../../../../components/duo/DuoProvider';
 
 const STR = {
   fr: {
@@ -108,6 +109,10 @@ const STR = {
     seeded: 'Les dates de ton test (début du couple, anniversaires) ont été ajoutées automatiquement. Tu peux les modifier.',
     reseed: 'Reprendre les dates du test',
     privacy: 'Ces dates restent dans ton navigateur. Rien n’est envoyé à MyLoveLab.',
+    privacyDuo: 'Tes dates partagées sont visibles par ton ou ta partenaire dans le Mode Duo ; celles que tu gardes pour toi restent dans ton navigateur.',
+    fShared: 'Partager avec mon duo',
+    fSharedHint: 'Décoche pour garder cette date pour toi.',
+    fromPartner: (n: string) => `partagée par ${n}`,
     nextOn: (d: string) => `prochaine fois : ${d}`,
   },
   en: {
@@ -178,6 +183,10 @@ const STR = {
     seeded: 'The dates from your test (start of the relationship, birthdays) were added automatically. You can edit them.',
     reseed: 'Bring back the dates from the test',
     privacy: 'These dates stay in your browser. Nothing is sent to MyLoveLab.',
+    privacyDuo: 'Your shared dates are visible to your partner in Duo mode; the ones you keep to yourself stay in your browser.',
+    fShared: 'Share with my duo',
+    fSharedHint: 'Untick to keep this date to yourself.',
+    fromPartner: (n: string) => `shared by ${n}`,
     nextOn: (d: string) => `next: ${d}`,
   },
 };
@@ -197,9 +206,10 @@ type FormState = {
   reminders: number[];
   emoji: string;
   note: string;
+  shared: boolean;
 };
 
-const EMPTY_FORM: FormState = { title: '', date: '', kind: 'custom', yearly: true, reminders: DEFAULT_REMINDERS, emoji: '', note: '' };
+const EMPTY_FORM: FormState = { title: '', date: '', kind: 'custom', yearly: true, reminders: DEFAULT_REMINDERS, emoji: '', note: '', shared: true };
 
 export default function CalendrierPage() {
   const locale = useLocale();
@@ -220,6 +230,10 @@ export default function CalendrierPage() {
   const seedDates = useProgrammeStore((st) => st.seedDates);
   const notes = useProgrammeStore((st) => st.notes);
   const answers = useQuizStore((st) => st.answers);
+  // Mode Duo : les dates partagées par l'autre viennent s'ajouter (lecture seule).
+  const duo = useDuo();
+  const partnerDates = duo.partnerDates;
+  const allDates = useMemo(() => [...dates, ...partnerDates], [dates, partnerDates]);
   // Idées du pense-bête jointes aux rappels exportés.
   const extraForExport = (ref: string) => notesSummaryForExport(notes, ref, locale);
 
@@ -288,8 +302,8 @@ export default function CalendrierPage() {
   const monthStart = cursor;
   const monthEnd = new Date(cursor.getFullYear(), cursor.getMonth() + 1, 0);
   const monthOccurrences = useMemo(
-    () => occurrencesBetween(dates, holidaysOn, locale, addDays(monthStart, -7), addDays(monthEnd, 14)),
-    [dates, holidaysOn, locale, monthStart, monthEnd],
+    () => occurrencesBetween(allDates, holidaysOn, locale, addDays(monthStart, -7), addDays(monthEnd, 14)),
+    [allDates, holidaysOn, locale, monthStart, monthEnd],
   );
   const byDay = useMemo(() => {
     const m = new Map<string, Occurrence[]>();
@@ -301,7 +315,7 @@ export default function CalendrierPage() {
     return m;
   }, [monthOccurrences]);
 
-  const upcomingList = useMemo(() => upcoming(dates, holidaysOn, locale, today, 365), [dates, holidaysOn, locale, today]);
+  const upcomingList = useMemo(() => upcoming(allDates, holidaysOn, locale, today, 365), [allDates, holidaysOn, locale, today]);
   const visibleUpcoming = showAll ? upcomingList : upcomingList.slice(0, 8);
 
   if (!hydrated) return <div style={{ minHeight: '100vh', background: '#FFF8F0' }} />;
@@ -328,6 +342,7 @@ export default function CalendrierPage() {
       reminders: item.reminders,
       emoji: item.emoji ?? '',
       note: item.note ?? '',
+      shared: item.shared !== false,
     });
     setFormError(null);
   }
@@ -350,6 +365,7 @@ export default function CalendrierPage() {
       reminders: [...form.reminders].sort((a, b) => b - a),
       emoji: form.emoji.trim() || undefined,
       note: form.note.trim() || undefined,
+      shared: form.shared,
     };
     if (editing && editing !== 'new') updateDate(editing.id, { ...payload, source: editing.source });
     else addDate(payload);
@@ -421,6 +437,7 @@ export default function CalendrierPage() {
           <div className={styles.calRowMeta}>
             {formatLongDate(o.date, locale)}
             {nth ? ` · ${nth}` : ''}
+            {o.item?.owner ? ` · ${s.fromPartner(o.item.owner)}` : ''}
           </div>
           {withNotes && linked.length > 0 ? (
             <ul style={{ margin: '6px 0 0', paddingLeft: 18, fontSize: 12.5, color: 'var(--ink)', lineHeight: 1.5 }}>
@@ -450,7 +467,7 @@ export default function CalendrierPage() {
               <path d="M12 4v11M7 11l5 5 5-5M5 20h14" />
             </svg>
           </button>
-          {o.item ? (
+          {o.item && !o.item.owner ? (
             <button type="button" className={styles.calIconBtn} onClick={() => openEdit(o.item!)} title={s.edit} aria-label={s.edit}>
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                 <path d="M4 20h4l10-10-4-4L4 16v4zM13 7l4 4" />
@@ -679,7 +696,7 @@ export default function CalendrierPage() {
             </div>
 
             <p style={{ fontSize: 12, color: 'var(--ink-soft)', lineHeight: 1.5, margin: 0 }}>
-              {s.privacy}
+              {duo.status === 'linked' ? s.privacyDuo : s.privacy}
               {hasQuizDates ? (
                 <>
                   {' '}
@@ -772,6 +789,13 @@ export default function CalendrierPage() {
                   {s.fNote}
                   <textarea className={styles.calInput} rows={2} value={form.note} onChange={(e) => setForm({ ...form, note: e.target.value })} placeholder={s.fNotePlaceholder} maxLength={240} />
                 </label>
+                {duo.status === 'linked' ? (
+                  <label className={styles.calCheck} title={s.fSharedHint}>
+                    <input type="checkbox" checked={form.shared} onChange={(e) => setForm({ ...form, shared: e.target.checked })} />
+                    {s.fShared}
+                    <span style={{ fontSize: 11.5, color: 'var(--ink-soft)' }}>({s.fSharedHint})</span>
+                  </label>
+                ) : null}
                 {formError ? (
                   <p role="alert" style={{ margin: 0, fontSize: 12.5, color: 'var(--rose-700, #B12541)' }}>
                     {formError}

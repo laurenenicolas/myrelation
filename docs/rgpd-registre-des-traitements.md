@@ -4,11 +4,11 @@ Document interne, à ne pas publier. À tenir à jour à chaque nouveau traiteme
 
 - **Responsable du traitement** : l'éditeur de mylovelab.fr (voir mentions légales), contact@mylovelab.fr.
 - **Délégué à la protection des données (DPO)** : non désigné (non obligatoire à ce stade : pas de suivi à grande échelle, aucune donnée sensible traitée côté serveur).
-- **Dernière mise à jour** : 24 septembre 2026.
+- **Dernière mise à jour** : 18 octobre 2026 (ajout du traitement 7, Mode Duo).
 
 ## Vue d'ensemble
 
-Le site n'a ni compte utilisateur, ni base de données, ni serveur applicatif stockant des données personnelles. Le test et le programme s'exécutent dans le navigateur ; leurs données restent dans le stockage local de l'appareil de la personne (voir « Traitement 4 », qui n'est pas un traitement de MyLoveLab au sens strict mais est documenté par transparence).
+Le test, le programme et les jeux s'exécutent dans le navigateur ; leurs données restent dans le stockage local de l'appareil de la personne (voir « Traitement 4 », qui n'est pas un traitement de MyLoveLab au sens strict mais est documenté par transparence). Depuis octobre 2026, un **compte facultatif** (Mode Duo) permet de relier deux programmes : c'est le seul cas où des données personnelles sont stockées côté serveur (voir « Traitement 7 »).
 
 ## Traitement 1 : mesure d'audience
 
@@ -53,7 +53,7 @@ Le site n'a ni compte utilisateur, ni base de données, ni serveur applicatif st
 | Rubrique | Contenu |
 |---|---|
 | Description | Les réponses au test, les scores, les prénoms, dates de naissance, réponses aux exercices, la progression et la photo de profil facultative (réduite à 256 px, encodée dans le navigateur) sont enregistrés dans le stockage local du navigateur (`localStorage`, clés `myrelation_quiz_state_v9_2b` et `myrelation_programme_state_v1`). Rien n'est envoyé aux serveurs de MyLoveLab, qui n'y a pas accès. |
-| Données sensibles | Oui (vie affective, intime et sexuelle, art. 9 RGPD), ce qui justifie le choix de ne rien collecter côté serveur. Si un jour ces données étaient synchronisées sur un serveur (comptes), il faudrait : consentement explicite, chiffrement, analyse d'impact (AIPD), et probablement un DPO. |
+| Données sensibles | Oui (vie affective, intime et sexuelle, art. 9 RGPD), ce qui justifie le choix de ne rien collecter côté serveur par défaut. Le Mode Duo (traitement 7) synchronise une partie de ces données sur un serveur, sur consentement explicite : voir les garde-fous décrits là-bas. |
 | Maîtrise par la personne | Bouton « Supprimer toutes mes données » (/programme/profil), « Refaire le test » (résultats), effacement des données de site dans le navigateur. |
 
 ## Traitement 5 : inscription à la bêta
@@ -72,8 +72,23 @@ Le site n'a ni compte utilisateur, ni base de données, ni serveur applicatif st
 | Description | Lecteurs Spotify / Apple Podcasts intégrés sur /podcasts, chargés uniquement au clic ; à partir du clic, ces services déposent leurs propres cookies sous leur responsabilité. |
 | Base légale | Action volontaire de la personne (clic) ; information dans la politique de confidentialité. |
 
+## Traitement 7 : Mode Duo (compte facultatif, deux programmes reliés)
+
+| Rubrique | Contenu |
+|---|---|
+| Finalité | Permettre à deux personnes en couple de relier leurs comptes pour partager entre elles : la météo relationnelle du jour, une question du jour (réponses révélées quand les deux ont répondu), des « pensées » (cœur, petit mot), un résumé de progression (série, niveaux, scores du test par dimension si la personne l'accepte), les dates importantes partagées ; et sauvegarder ses propres données locales pour les retrouver sur un autre appareil. |
+| Base légale | Consentement explicite (art. 6.1.a et 9.2.a RGPD) recueilli à la création du compte (case à cocher renvoyant à la politique de confidentialité et aux CGU), retirable par suppression du compte ; exécution du service demandé (art. 6.1.b) pour le lien entre les deux comptes. Option distincte « Partager mes scores du test » (activée par défaut, désactivable). |
+| Personnes concernées | Personnes qui créent un compte Duo (15 ans et plus, règle du site). |
+| Données | Compte : e-mail, mot de passe haché (bcrypt, géré par Supabase Auth), prénom affiché, langue, dates de création. Duo : identifiant du couple, code d'invitation (7 jours), appartenance. Partagé : météo du jour (0 à 5), réponses libres à la question du jour (≤ 400 caractères), pensées (type + mot ≤ 140 caractères), résumé de progression (JSON : série, niveaux par dimension, nombre de sessions, dernière session, scores du test 0-100 et style d'attachement si option activée), dates importantes (titre, jour, type, répétition, emoji, note). Personnel : sauvegarde JSON des deux clés de stockage local (test et programme, y compris la photo de profil réduite). |
+| Données sensibles | Oui (vie affective ; scores du test et météo). Garde-fous : partage limité aux deux membres du duo par des politiques RLS côté base (aucun compte tiers, pas d'accès anonyme) ; option de retrait des scores ; révélation de la question du jour conditionnée à sa propre réponse ; suppression complète en un clic ; pas de profilage ni d'usage marketing ; mesure d'audience sur l'espace Duo masquée (`data-clarity-mask`). |
+| Sous-traitant | Supabase Inc. (États-Unis), projet hébergé en région Union européenne (Francfort ou Paris) ; DPA Supabase applicable ; transferts éventuels (support) encadrés par le Data Privacy Framework. Vercel (hébergeur du site) ne stocke pas ces données. |
+| Durées | Tant que le compte existe. Codes d'invitation : 7 jours. Suppression immédiate à la demande (`duo_delete_account`, cascade sur toutes les tables). « Me délier » retire les contributions partagées sans supprimer le compte. Recommandé : purge des pensées de plus de 90 jours (tâche `pg_cron`, voir supabase/README.md). |
+| Sécurité | HTTPS ; sécurité par ligne (RLS) sur toutes les tables ; fonctions RPC `security definer` vérifiant `auth.uid()` ; clé `service_role` jamais exposée ; limite de 60 pensées par personne et par jour ; mots de passe de 8 caractères minimum ; jetons de session courte durée rafraîchis automatiquement. |
+| Droits | Accès et rectification : réglages de l'espace Duo (prénom), export possible sur demande ; effacement : bouton « Supprimer mon compte » ; limitation / opposition : « Me délier », désactivation du partage des scores ; portabilité : sur demande à contact@mylovelab.fr (export JSON). |
+| À faire | Si le nombre de comptes devient significatif : formaliser une analyse d'impact (AIPD) compte tenu des données sensibles ; vérifier la signature du DPA Supabase dans le tableau de bord ; configurer un serveur d'envoi d'e-mails avec DPA (Resend, Brevo) avant de réactiver la confirmation d'e-mail. |
+
 ## Procédures
 
 - **Demandes de droits** (accès, rectification, effacement, opposition, portabilité, limitation) : reçues à contact@mylovelab.fr, réponse sous 1 mois, vérification raisonnable de l'identité, journal des demandes à tenir (date, nature, réponse).
-- **Violation de données** : évaluation dans les 24 h, notification CNIL sous 72 h si risque pour les personnes (art. 33), information des personnes si risque élevé (art. 34). Périmètre réel aujourd'hui : boîte mail et comptes des outils (Clarity, GA4, Vercel, Google Forms).
+- **Violation de données** : évaluation dans les 24 h, notification CNIL sous 72 h si risque pour les personnes (art. 33), information des personnes si risque élevé (art. 34). Périmètre réel aujourd'hui : boîte mail, comptes des outils (Clarity, GA4, Vercel, Google Forms) et le projet Supabase du Mode Duo (données de comptes et données partagées).
 - **Revue** : à chaque évolution du site (compte, paiement, newsletter, nouveau traceur), mettre à jour ce registre et la politique de confidentialité, et vérifier le bandeau.

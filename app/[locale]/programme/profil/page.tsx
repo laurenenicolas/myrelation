@@ -8,6 +8,8 @@ import { fileToAvatarDataUrl, PhotoImportError, type PhotoError } from '../lib/p
 import { getQuizData } from '../../test/lib/quiz-data';
 import { formatDuration as formatDurationLocale } from '../../test/lib/duration';
 import { useLocale } from '../../../../components/i18n/LocaleProvider';
+import { useDuo } from '../../../../components/duo/DuoProvider';
+import { nameOr } from '../../../../lib/duo/strings';
 import { localePath, pick, type Locale } from '../../../../lib/i18n';
 import styles from '../programme.module.css';
 
@@ -63,7 +65,14 @@ const STR = {
     datesBtn: 'Ouvrir le calendrier',
     datesAdd: 'Ajouter une date',
     dataTitle: 'Tes données',
-    dataSub: "Tes réponses, tes résultats et ta progression sont enregistrés uniquement dans ce navigateur. Rien n'est envoyé à MyLoveLab. Sur un appareil partagé, pense à les effacer.",
+    dataSub: "Tes réponses, tes résultats et ta progression sont enregistrés dans ce navigateur. Sans compte, rien n'est envoyé à MyLoveLab ; avec un compte Duo, seules les données partagées du Mode Duo et ta sauvegarde le sont. Sur un appareil partagé, pense à les effacer.",
+    duoTitle: 'Mon compte Duo',
+    duoAnon: 'Relie ton programme à celui de ton ou ta partenaire : météo du jour, question du jour, pensées, progression et dates partagées.',
+    duoSolo: 'Ton compte est créé. Il reste à inviter ton ou ta partenaire.',
+    duoLinked: (n: string) => `Ton compte est relié à celui de ${n}.`,
+    duoOff: 'Le Mode Duo arrive bientôt.',
+    duoOpen: 'Ouvrir mon espace Duo',
+    duoCreate: 'Créer mon compte',
     deleteBtn: 'Supprimer toutes mes données de cet appareil',
     detailsBefore: 'Détails dans la ',
     privacyLink: 'politique de confidentialité',
@@ -118,7 +127,14 @@ const STR = {
     datesBtn: 'Open the calendar',
     datesAdd: 'Add a date',
     dataTitle: 'Your data',
-    dataSub: 'Your answers, your results and your progress are saved only in this browser. Nothing is sent to MyLoveLab. On a shared device, remember to delete them.',
+    dataSub: 'Your answers, your results and your progress are saved in this browser. Without an account, nothing is sent to MyLoveLab; with a Duo account, only the shared data of Duo mode and your backup are. On a shared device, remember to delete them.',
+    duoTitle: 'My Duo account',
+    duoAnon: 'Link your program to your partner’s: daily weather, question of the day, thoughts, progress and shared dates.',
+    duoSolo: 'Your account is created. Now invite your partner.',
+    duoLinked: (n: string) => `Your account is linked to ${n}’s.`,
+    duoOff: 'Duo mode is coming soon.',
+    duoOpen: 'Open my Duo space',
+    duoCreate: 'Create my account',
     deleteBtn: 'Delete all my data from this device',
     detailsBefore: 'Details in the ',
     privacyLink: 'privacy policy',
@@ -173,6 +189,7 @@ export default function ProfilPage() {
   const quizResults = useProgrammeStore((s) => s.quizResults);
   const reset = useProgrammeStore((s) => s.reset);
   const setPhoto = useProgrammeStore((s) => s.setPhoto);
+  const duo = useDuo();
 
   /* ----- Photo de profil (reste dans le navigateur) ----- */
   const fileInputRef = useRef<HTMLInputElement>(null);
@@ -562,6 +579,40 @@ export default function ProfilPage() {
             >
               + {s.datesAdd}
             </Link>
+          </div>
+
+          {/* Mode Duo : état du compte et accès à l'espace */}
+          <div className={styles.card}>
+            <h3>{s.duoTitle}</h3>
+            <div className={styles.hSub} style={{ marginBottom: 14 }}>
+              {duo.status === 'off'
+                ? s.duoOff
+                : duo.status === 'linked'
+                ? s.duoLinked(nameOr(duo.partner?.display_name, locale))
+                : duo.status === 'solo'
+                ? s.duoSolo
+                : s.duoAnon}
+            </div>
+            {duo.status === 'off' ? null : (
+              <Link
+                href={localePath(locale, duo.status === 'anon' ? `/compte?mode=signup&next=${encodeURIComponent(localePath(locale, '/programme/duo'))}` : '/programme/duo')}
+                style={{
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: 8,
+                  fontSize: 13.5,
+                  fontWeight: 600,
+                  padding: '10px 16px',
+                  borderRadius: 999,
+                  background: duo.status === 'anon' ? '#fff' : 'var(--rose)',
+                  color: duo.status === 'anon' ? 'var(--ink)' : '#fff',
+                  border: duo.status === 'anon' ? '1px solid var(--line)' : 'none',
+                  textDecoration: 'none',
+                }}
+              >
+                {duo.status === 'anon' ? s.duoCreate : s.duoOpen}
+              </Link>
+            )}
           </div>
 
           {/* Tes données : tout est sur cet appareil, et tu peux tout effacer */}

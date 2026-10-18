@@ -39,6 +39,7 @@ const UPDATED: Record<string, string> = {
   '/blog': '2026-09-15',
   '/recherche': '2026-09-27',
   '/jeux': '2026-10-08',
+  '/duo': '2026-10-18',
   portraits: '2026-09-24',
 };
 const d = (path: string) => new Date(UPDATED[path]);
@@ -67,6 +68,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...page('/relation-toxique', d('/relation-toxique'), 'yearly', 0.6),
     ...page('/therapie-de-couple-en-ligne', d('/therapie-de-couple-en-ligne'), 'monthly', 0.7),
     ...page('/podcasts', d('/podcasts'), 'monthly', 0.6),
+    ...page('/duo', d('/duo'), 'monthly', 0.8),
     ...page('/contact', d('/contact'), 'yearly', 0.3),
     ...page('/cgu', d('/cgu'), 'yearly', 0.2),
     ...page('/mentions-legales', d('/mentions-legales'), 'yearly', 0.2),

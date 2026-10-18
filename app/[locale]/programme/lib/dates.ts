@@ -24,6 +24,13 @@ export type ImportantDate = {
   emoji?: string;
   /** Dates créées automatiquement à partir du test, pour ne pas les recréer. */
   source?: 'quiz_couple' | 'quiz_user_birthday' | 'quiz_partner_birthday';
+  /**
+   * Mode Duo : false = je garde cette date pour moi (par défaut, une date est
+   * partagée avec mon ou ma partenaire quand nos comptes sont reliés).
+   */
+  shared?: boolean;
+  /** Mode Duo, à l'affichage seulement : prénom du ou de la partenaire dont vient cette date. */
+  owner?: string;
 };
 
 export type HolidayRule =

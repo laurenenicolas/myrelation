@@ -12,13 +12,13 @@ const META = {
   fr: {
     title: 'Politique de confidentialité',
     description:
-      'Comment MyLoveLab traite tes données : test et programme stockés uniquement dans ton navigateur, mesure d’audience avec ton accord, formulaire de contact, tes droits.',
+      'Comment MyLoveLab traite tes données : test et programme stockés dans ton navigateur, compte Duo facultatif hébergé en Europe, mesure d’audience avec ton accord, formulaire de contact, tes droits.',
     twitter: 'Comment MyLoveLab traite tes données.',
   },
   en: {
     title: 'Privacy policy',
     description:
-      'How MyLoveLab handles your data: test and program stored only in your browser, audience measurement with your consent, contact form, your rights.',
+      'How MyLoveLab handles your data: test and program stored in your browser, optional Duo account hosted in Europe, audience measurement with your consent, contact form, your rights.',
     twitter: 'How MyLoveLab handles your data.',
   },
 };
@@ -27,11 +27,11 @@ const STR = {
   fr: {
     back: 'Retour à l’accueil',
     h1: 'Politique de confidentialité',
-    updated: 'Dernière mise à jour : 24 septembre 2026.',
+    updated: 'Dernière mise à jour : 18 octobre 2026.',
     courtesy: '',
-    intro1: 'Cette page explique, sans jargon, quelles données le site mylovelab.fr utilise, pourquoi, combien de temps, et quels sont tes droits. Elle s’applique au site, au test et au programme. En résumé : ',
+    intro1: 'Cette page explique, sans jargon, quelles données le site mylovelab.fr utilise, pourquoi, combien de temps, et quels sont tes droits. Elle s’applique au site, au test, au programme et au Mode Duo. En résumé : ',
     introStrong: 'tes réponses au test et ton programme restent dans ton navigateur',
-    intro2: ' et ne nous sont jamais envoyés ; les seuls traitements de notre côté sont la mesure d’audience, avec ton accord, et le formulaire de contact.',
+    intro2: ' et ne nous sont jamais envoyés ; les traitements de notre côté sont la mesure d’audience, avec ton accord, le formulaire de contact, et, si tu choisis de créer un compte pour le Mode Duo, les quelques données partagées avec ton ou ta partenaire décrites à la section 3.',
 
     h1s: '1. Qui est responsable du traitement',
     r1a: 'Le responsable du traitement est l’éditeur du site, identifié dans les ',
@@ -41,7 +41,7 @@ const STR = {
 
     h2s: '2. Le test et le programme : des données qui restent chez toi',
     a1a: 'Le site fonctionne ',
-    a1s1: 'sans compte et sans inscription',
+    a1s1: 'sans compte obligatoire',
     a1b: '. Tout ce que tu saisis dans le test et dans le programme est enregistré',
     a1s2: ' uniquement dans la mémoire locale de ton navigateur',
     a1c: ' (le « stockage local »), sur ton appareil. Ces informations',
@@ -56,7 +56,22 @@ const STR = {
     a3s: 'Sur un appareil partagé',
     a3c: ', pense à les effacer après usage.',
 
-    h3s: '3. Mesure d’audience : seulement avec ton accord',
+    hDuo: '3. Le Mode Duo : un compte facultatif pour relier deux programmes',
+    du1a: 'Le ',
+    du1s: 'Mode Duo',
+    du1b: ' permet de relier ton compte à celui de ton ou ta partenaire pour partager quelques éléments entre vous deux. Il est facultatif : le test, le programme et les jeux restent utilisables sans compte. Base légale : ton consentement, donné à la création du compte (case à cocher) et retirable à tout moment en supprimant ton compte ; et l’exécution du service que tu demandes (relier deux comptes suppose d’enregistrer ce lien).',
+    du2a: 'Quand tu crées un compte, nous enregistrons sur nos serveurs : ton adresse e-mail et ton mot de passe (stocké haché, jamais en clair), le prénom que tu choisis d’afficher, et le lien entre ton compte et celui de ton ou ta partenaire (avec le code d’invitation, valable 7 jours). Une fois reliés, sont aussi enregistrés : ta météo du jour (un choix parmi six), tes réponses à la question du jour, les pensées que vous vous envoyez, un résumé de ta progression (série, niveaux atteints, dernière session) et, seulement si tu laisses l’option activée, tes scores du test par dimension et ton style d’attachement, ainsi que les dates importantes que tu choisis de partager. Enfin, une sauvegarde de ton test et de ton programme (les mêmes données que celles de la section 2) est faite chaque jour sur ton compte pour que tu puisses les retrouver sur un nouvel appareil : cette sauvegarde est strictement personnelle et n’est jamais visible par ton ou ta partenaire.',
+    du3a: 'Ces données ne sont lisibles que par les deux membres du duo : des règles de sécurité appliquées par la base de données elle-même (sécurité par ligne) empêchent tout autre compte d’y accéder. Les scores du test et la météo touchent à ta vie affective : ce sont des ',
+    du3s: 'données sensibles',
+    du3b: ', que tu partages volontairement et que tu peux cesser de partager à tout moment (option « Partager mes scores du test » dans les réglages du Duo, bouton « Me délier »).',
+    du4a: 'Hébergement : ces données sont stockées chez ',
+    du4s: 'Supabase',
+    du4b: ' (Supabase Inc., États-Unis), sur des serveurs situés dans l’Union européenne (Francfort ou Paris), dans le cadre de son accord de traitement des données (DPA) et, pour les accès de support éventuels depuis les États-Unis, du cadre de protection des données UE-États-Unis.',
+    du5a: 'Durées : tes données de compte sont conservées tant que ton compte existe. Les codes d’invitation expirent au bout de 7 jours. Le bouton ',
+    du5s: '« Supprimer mon compte »',
+    du5b: ' dans l’espace Duo efface immédiatement et définitivement ton compte et tout ce qui y est rattaché (lien du duo, météo, réponses, pensées, résumé, dates partagées, sauvegarde). « Me délier » retire tes réponses et pensées du duo sans supprimer ton compte. Les données de ton appareil (section 2) ne sont pas touchées par ces actions.',
+
+    h3s: '4. Mesure d’audience : seulement avec ton accord',
     m1a: 'Pour comprendre comment le site est utilisé et l’améliorer, nous utilisons deux outils de mesure d’audience : ',
     m1s1: 'Microsoft Clarity',
     m1b: '(Microsoft Ireland Operations Ltd) et ',
@@ -70,47 +85,47 @@ const STR = {
     m2c: '), jusqu’à 12 mois pour Clarity (cookies ',
     m2d: '). Ces sociétés peuvent transférer des données vers les États-Unis ; ces transferts sont encadrés par le cadre de protection des données UE-États-Unis (Data Privacy Framework) et, à défaut, par les clauses contractuelles types de la Commission européenne.',
 
-    h4s: '4. Formulaire de contact',
+    h4s: '5. Formulaire de contact',
     c1a: 'Si tu nous écris via la page ',
     c1link: 'contact',
     c1b: ', nous traitons ton nom ou prénom, ton adresse e-mail, ton numéro de téléphone si tu le renseignes, l’objet, ton message et tes éventuelles pièces jointes, dans le seul but de te répondre. Base légale : notre intérêt légitime à répondre aux demandes qui nous sont adressées. Le formulaire est acheminé par le prestataire ',
     c1s: 'FormSubmit',
     c1c: ' (formsubmit.co), qui transmet ton message à notre adresse e-mail ; tu peux aussi nous écrire directement à contact@mylovelab.fr sans passer par ce prestataire. Nous conservons les échanges le temps de traiter ta demande, puis au maximum 12 mois.',
 
-    h5s: '5. Hébergement et journaux techniques',
+    h5s: '6. Hébergement et journaux techniques',
     v1a: 'Le site est hébergé par ',
     v1s: 'Vercel Inc.',
-    v1b: ' (États-Unis, certifié au Data Privacy Framework UE-États-Unis). Comme tout hébergeur, Vercel génère des journaux techniques (adresse IP, navigateur, page demandée, date) nécessaires au fonctionnement et à la sécurité du service, conservés pour une courte durée. Nous n’utilisons pas ces journaux pour t’identifier.',
+    v1b: ' (États-Unis, certifié au Data Privacy Framework UE-États-Unis). Comme tout hébergeur, Vercel génère des journaux techniques (adresse IP, navigateur, page demandée, date) nécessaires au fonctionnement et à la sécurité du service, conservés pour une courte durée. Nous n’utilisons pas ces journaux pour t’identifier. Les données du Mode Duo sont hébergées séparément chez Supabase (section 3).',
 
-    h6s: '6. Lecteurs de podcasts et liens externes',
+    h6s: '7. Lecteurs de podcasts et liens externes',
     p1a: 'Sur la page ',
     p1link: 'Podcasts',
     p1b: ', les lecteurs Spotify et Apple Podcasts ne se chargent que si tu cliques dessus. À partir de ce clic, ces services peuvent déposer leurs propres cookies, selon leurs politiques respectives. Le site contient aussi des liens vers des services tiers (Instagram, un formulaire Google pour s’inscrire à la bêta, les sites des podcasts) qui appliquent leurs propres règles.',
 
-    h7s: '7. Âge',
-    g1: 'Le test et le programme abordent la vie de couple, y compris l’intimité. Ils s’adressent aux personnes d’au moins 15 ans, âge à partir duquel une personne peut consentir seule au traitement de ses données en France ; le test vérifie l’âge à la question « date de naissance » et s’arrête en dessous. Nous ne collectons pas sciemment de données concernant des enfants de moins de 15 ans ; si tu es parent d’un enfant qui aurait utilisé le site, écris-nous.',
+    h7s: '8. Âge',
+    g1: 'Le test, le programme et le Mode Duo abordent la vie de couple, y compris l’intimité. Ils s’adressent aux personnes d’au moins 15 ans, âge à partir duquel une personne peut consentir seule au traitement de ses données en France ; le test vérifie l’âge à la question « date de naissance » et s’arrête en dessous. Nous ne collectons pas sciemment de données concernant des enfants de moins de 15 ans ; si tu es parent d’un enfant qui aurait utilisé le site, écris-nous.',
 
-    h8s: '8. Tes droits',
-    d1a: 'Conformément au règlement général sur la protection des données (RGPD) et à la loi Informatique et Libertés, tu disposes d’un droit d’accès, de rectification, d’effacement, de limitation, d’opposition et de portabilité sur les données te concernant que nous traitons, ainsi que du droit de retirer ton consentement à tout moment et de définir des directives sur le sort de tes données après ton décès. Pour les données stockées dans ton navigateur, tu en as directement le contrôle (voir la section 2). Pour le reste, écris-nous à ',
+    h8s: '9. Tes droits',
+    d1a: 'Conformément au règlement général sur la protection des données (RGPD) et à la loi Informatique et Libertés, tu disposes d’un droit d’accès, de rectification, d’effacement, de limitation, d’opposition et de portabilité sur les données te concernant que nous traitons, ainsi que du droit de retirer ton consentement à tout moment et de définir des directives sur le sort de tes données après ton décès. Pour les données stockées dans ton navigateur, tu en as directement le contrôle (voir la section 2) ; pour ton compte Duo, les réglages de l’espace Duo te permettent de modifier ton prénom, de cesser le partage et de supprimer ton compte (section 3). Pour le reste, écris-nous à ',
     d1b: ' : nous répondons dans un délai d’un mois. Si tu estimes que tes droits ne sont pas respectés, tu peux adresser une réclamation à la CNIL (',
     d1c: ').',
 
-    h9s: '9. Sécurité',
-    x1: 'Le site est servi en HTTPS. Il n’a ni base de données ni espace de connexion : il n’y a pas de mot de passe à protéger ni de fichier client à fuiter. La meilleure protection de tes données reste ton propre appareil : verrouille-le, et efface tes données du site si tu le prêtes.',
+    h9s: '10. Sécurité',
+    x1: 'Le site est servi en HTTPS. Hors Mode Duo, il n’a ni base de données ni espace de connexion : il n’y a pas de mot de passe à protéger ni de fichier client à fuiter. Pour le Mode Duo, les mots de passe sont hachés, les échanges chiffrés, et chaque donnée n’est accessible qu’aux deux comptes reliés grâce à des règles appliquées par la base de données. La meilleure protection de tes données reste ton propre appareil : verrouille-le, choisis un mot de passe que tu n’utilises nulle part ailleurs, et efface tes données du site si tu prêtes ton appareil.',
 
-    h10s: '10. Modifications',
-    y1: 'Cette politique peut évoluer, par exemple si nous ajoutons un jour un espace avec compte ou une offre payante. La date en haut de page indique la dernière version ; les changements importants seront signalés sur le site.',
+    h10s: '11. Modifications',
+    y1: 'Cette politique peut évoluer, par exemple si nous ajoutons un jour une offre payante ou de nouvelles fonctions au Mode Duo. La date en haut de page indique la dernière version ; les changements importants seront signalés sur le site.',
 
     cookieTitle: 'Cookies de mesure d’audience',
   },
   en: {
     back: 'Back to home',
     h1: 'Privacy policy',
-    updated: 'Last updated: September 24, 2026.',
+    updated: 'Last updated: October 18, 2026.',
     courtesy: 'This is a courtesy translation. The French version prevails and the service is governed by French law.',
-    intro1: 'This page explains, in plain words, what data the mylovelab.fr site uses, why, for how long, and what your rights are. It applies to the site, the test and the program. In short: ',
+    intro1: 'This page explains, in plain words, what data the mylovelab.fr site uses, why, for how long, and what your rights are. It applies to the site, the test, the program and Duo mode. In short: ',
     introStrong: 'your test answers and your program stay in your browser',
-    intro2: ' and are never sent to us. The only processing on our side is audience measurement, with your consent, and the contact form.',
+    intro2: ' and are never sent to us. The processing on our side is audience measurement, with your consent, the contact form, and, if you choose to create an account for Duo mode, the few pieces of data shared with your partner described in section 3.',
 
     h1s: '1. Who is responsible for the processing',
     r1a: 'The data controller is the site publisher, identified in the ',
@@ -120,7 +135,7 @@ const STR = {
 
     h2s: '2. The test and the program: data that stays with you',
     a1a: 'The site works ',
-    a1s1: 'without an account and without sign-up',
+    a1s1: 'without a mandatory account',
     a1b: '. Everything you enter in the test and in the program is saved',
     a1s2: ' only in your browser’s local memory',
     a1c: ' (“local storage”), on your device. This information',
@@ -135,7 +150,22 @@ const STR = {
     a3s: 'On a shared device',
     a3c: ', remember to delete it after use.',
 
-    h3s: '3. Audience measurement: only with your consent',
+    hDuo: '3. Duo mode: an optional account to link two programs',
+    du1a: '',
+    du1s: 'Duo mode',
+    du1b: ' lets you link your account to your partner’s to share a few things between the two of you. It is optional: the test, the program and the games still work without an account. Legal basis: your consent, given when you create the account (checkbox) and withdrawable at any time by deleting your account; and the performance of the service you request (linking two accounts requires storing that link).',
+    du2a: 'When you create an account, we store on our servers: your email address and your password (stored hashed, never in clear text), the first name you choose to display, and the link between your account and your partner’s (with the invitation code, valid for 7 days). Once linked, we also store: your weather of the day (one choice out of six), your answers to the question of the day, the thoughts you send each other, a summary of your progress (streak, levels reached, last session) and, only if you leave the option on, your test scores per dimension and your attachment style, as well as the important dates you choose to share. Finally, a backup of your test and program (the same data as in section 2) is made every day on your account so you can get them back on a new device: this backup is strictly personal and never visible to your partner.',
+    du3a: 'This data can only be read by the two members of the duo: security rules enforced by the database itself (row-level security) prevent any other account from accessing it. Test scores and weather concern your emotional life: this is ',
+    du3s: 'sensitive data',
+    du3b: ', which you share voluntarily and can stop sharing at any time (“Share my test scores” option in the Duo settings, “Unlink” button).',
+    du4a: 'Hosting: this data is stored with ',
+    du4s: 'Supabase',
+    du4b: ' (Supabase Inc., United States), on servers located in the European Union (Frankfurt or Paris), under its data processing agreement (DPA) and, for any support access from the United States, the EU-US Data Privacy Framework.',
+    du5a: 'Retention: your account data is kept as long as your account exists. Invitation codes expire after 7 days. The ',
+    du5s: '“Delete my account”',
+    du5b: ' button in the Duo space immediately and permanently erases your account and everything attached to it (duo link, weather, answers, thoughts, summary, shared dates, backup). “Unlink” removes your answers and thoughts from the duo without deleting your account. The data on your device (section 2) is not affected by these actions.',
+
+    h3s: '4. Audience measurement: only with your consent',
     m1a: 'To understand how the site is used and to improve it, we use two audience measurement tools: ',
     m1s1: 'Microsoft Clarity',
     m1b: ' (Microsoft Ireland Operations Ltd) and ',
@@ -149,36 +179,36 @@ const STR = {
     m2c: ' cookies), up to 12 months for Clarity (',
     m2d: ' cookies). These companies may transfer data to the United States. These transfers are covered by the EU-US Data Privacy Framework and, failing that, by the European Commission’s standard contractual clauses.',
 
-    h4s: '4. Contact form',
+    h4s: '5. Contact form',
     c1a: 'If you write to us through the ',
     c1link: 'contact',
     c1b: ' page, we process your name or first name, your email address, your phone number if you provide it, the subject, your message and any attachments, for the sole purpose of replying to you. Legal basis: our legitimate interest in answering the requests sent to us. The form is delivered by the service provider ',
     c1s: 'FormSubmit',
     c1c: ' (formsubmit.co), which forwards your message to our email address. You can also write to us directly at contact@mylovelab.fr without going through this provider. We keep exchanges for as long as needed to handle your request, then for 12 months at most.',
 
-    h5s: '5. Hosting and technical logs',
+    h5s: '6. Hosting and technical logs',
     v1a: 'The site is hosted by ',
     v1s: 'Vercel Inc.',
-    v1b: ' (United States, certified under the EU-US Data Privacy Framework). Like any host, Vercel generates technical logs (IP address, browser, page requested, date) that are necessary for the service to run and stay secure, and are kept for a short time. We do not use these logs to identify you.',
+    v1b: ' (United States, certified under the EU-US Data Privacy Framework). Like any host, Vercel generates technical logs (IP address, browser, page requested, date) that are necessary for the service to run and stay secure, and are kept for a short time. We do not use these logs to identify you. Duo mode data is hosted separately with Supabase (section 3).',
 
-    h6s: '6. Podcast players and external links',
+    h6s: '7. Podcast players and external links',
     p1a: 'On the ',
     p1link: 'Podcasts',
     p1b: ' page, the Spotify and Apple Podcasts players load only if you click on them. From that click, these services may set their own cookies, according to their own policies. The site also contains links to third-party services (Instagram, a Google form to sign up for the beta, the podcasts’ own sites) that apply their own rules.',
 
-    h7s: '7. Age',
-    g1: 'The test and the program deal with life as a couple, including intimacy. They are meant for people aged at least 15, the age from which a person can consent on their own to the processing of their data in France. The test checks your age at the “date of birth” question and stops below that age. We do not knowingly collect data about children under 15. If you are the parent of a child who may have used the site, write to us.',
+    h7s: '8. Age',
+    g1: 'The test, the program and Duo mode deal with life as a couple, including intimacy. They are meant for people aged at least 15, the age from which a person can consent on their own to the processing of their data in France. The test checks your age at the “date of birth” question and stops below that age. We do not knowingly collect data about children under 15. If you are the parent of a child who may have used the site, write to us.',
 
-    h8s: '8. Your rights',
-    d1a: 'Under the General Data Protection Regulation (GDPR) and the French Data Protection Act (loi Informatique et Libertés), you have the right of access, rectification, erasure, restriction, objection and portability over the data we process about you, as well as the right to withdraw your consent at any time and to set instructions for what happens to your data after your death. For data stored in your browser, you have direct control over it (see section 2). For everything else, write to us at ',
+    h8s: '9. Your rights',
+    d1a: 'Under the General Data Protection Regulation (GDPR) and the French Data Protection Act (loi Informatique et Libertés), you have the right of access, rectification, erasure, restriction, objection and portability over the data we process about you, as well as the right to withdraw your consent at any time and to set instructions for what happens to your data after your death. For data stored in your browser, you have direct control over it (see section 2); for your Duo account, the Duo space settings let you change your first name, stop sharing and delete your account (section 3). For everything else, write to us at ',
     d1b: '. We reply within one month. If you believe your rights are not being respected, you can file a complaint with the CNIL, the French data protection authority (',
     d1c: ').',
 
-    h9s: '9. Security',
-    x1: 'The site is served over HTTPS. It has no database and no login area: there is no password to protect and no customer file that could leak. The best protection for your data remains your own device: lock it, and delete your site data if you lend it out.',
+    h9s: '10. Security',
+    x1: 'The site is served over HTTPS. Outside Duo mode, it has no database and no login area: there is no password to protect and no customer file that could leak. For Duo mode, passwords are hashed, exchanges are encrypted, and each piece of data is only accessible to the two linked accounts thanks to rules enforced by the database. The best protection for your data remains your own device: lock it, choose a password you use nowhere else, and delete your site data if you lend your device out.',
 
-    h10s: '10. Changes',
-    y1: 'This policy may change, for example if we one day add an area with accounts or a paid offer. The date at the top of the page shows the latest version. Important changes will be announced on the site.',
+    h10s: '11. Changes',
+    y1: 'This policy may change, for example if we one day add a paid offer or new features to Duo mode. The date at the top of the page shows the latest version. Important changes will be announced on the site.',
 
     cookieTitle: 'Audience measurement cookies',
   },
@@ -235,6 +265,21 @@ export default async function PolitiqueConfidentialitePage({ params }: { params:
           </p>
           <p>
             {s.a3a}<Link href={p('/programme/profil')}>{s.a3link}</Link>{s.a3b}<strong>{s.a3s}</strong>{s.a3c}
+          </p>
+
+          <h2>{s.hDuo}</h2>
+          <p>
+            {s.du1a}<strong><Link href={p('/duo')}>{s.du1s}</Link></strong>{s.du1b}
+          </p>
+          <p>{s.du2a}</p>
+          <p>
+            {s.du3a}<strong>{s.du3s}</strong>{s.du3b}
+          </p>
+          <p>
+            {s.du4a}<strong>{s.du4s}</strong>{s.du4b}
+          </p>
+          <p>
+            {s.du5a}<strong>{s.du5s}</strong>{s.du5b}
           </p>
 
           <h2>{s.h3s}</h2>
