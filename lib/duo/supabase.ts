@@ -170,11 +170,13 @@ function toSession(g: GoTrueSession): DuoSession {
 
 async function authPost<T>(path: string, body: unknown, token?: string, method = 'POST'): Promise<T> {
   ensureConfigured();
+  // La clé publique (anon ou « publishable ») voyage dans apikey ; Authorization
+  // ne porte que le jeton d'une personne connectée.
   const headers: Record<string, string> = {
     apikey: SUPABASE_ANON_KEY,
     'Content-Type': 'application/json',
-    Authorization: `Bearer ${token ?? SUPABASE_ANON_KEY}`,
   };
+  if (token) headers.Authorization = `Bearer ${token}`;
   const res = await doFetch(`${SUPABASE_URL}/auth/v1${path}`, { method, headers, body: body === undefined ? undefined : JSON.stringify(body) });
   if (!res.ok) {
     const err = await parseJson<AuthErrorBody>(res);

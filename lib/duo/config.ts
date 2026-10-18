@@ -16,8 +16,17 @@
  * gardé dans sessionStorage ; ?duo_mock=0 l'enlève. Jamais sur mylovelab.fr.
  */
 
-export const SUPABASE_URL = (process.env.NEXT_PUBLIC_SUPABASE_URL ?? '').replace(/\/+$/, '');
-export const SUPABASE_ANON_KEY = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ?? '';
+/**
+ * Nettoyage des valeurs : une variable collée depuis un fichier peut traîner
+ * un BOM (U+FEFF), des espaces ou des guillemets ; une adresse invisible
+ * cassée fait échouer toutes les requêtes (« Failed to fetch »).
+ */
+function cleanEnv(value: string | undefined): string {
+  return (value ?? '').replace(/[\u0000-\u001F\u007F﻿​"'\s]/g, '');
+}
+
+export const SUPABASE_URL = cleanEnv(process.env.NEXT_PUBLIC_SUPABASE_URL).replace(/\/+$/, '');
+export const SUPABASE_ANON_KEY = cleanEnv(process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY);
 
 export const SESSION_KEY = 'mll_duo_session';
 export const MOCK_FLAG_KEY = 'mll_duo_mock';
