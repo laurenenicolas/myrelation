@@ -11,6 +11,7 @@ import {
   OPEN_INSTALL_EVENT,
   getInstallPrompt,
   isIos,
+  isIpad,
   isStandalone,
   readFlag,
   setInstallPrompt,
@@ -35,6 +36,7 @@ const STR = {
     s1a: 'Touche ',
     s1b: 'Partager',
     s1c: ' dans la barre de Safari, en bas de l’écran.',
+    s1cPad: ' dans la barre de Safari, en haut à droite de l’écran.',
     s1hint: 'Tu ne le vois pas ? Touche d’abord les trois points •••',
     s2a: 'Fais défiler et touche ',
     s2b: 'Sur l’écran d’accueil',
@@ -59,6 +61,7 @@ const STR = {
     s1a: 'Tap ',
     s1b: 'Share',
     s1c: ' in Safari’s bar, at the bottom of the screen.',
+    s1cPad: ' in Safari’s bar, at the top right of the screen.',
     s1hint: 'Can’t see it? Tap the three dots ••• first',
     s2a: 'Scroll and tap ',
     s2b: 'Add to Home Screen',
@@ -128,6 +131,8 @@ export function InstallBanner() {
   const pathname = usePathname() ?? '/';
   const [mode, setMode] = useState<Mode>('hidden');
   const [guide, setGuide] = useState(false); // guide iPhone ouvert
+  const [pad, setPad] = useState(false); // iPad : Partager est en haut à droite
+  useEffect(() => setPad(isIpad()), []);
   const [busy, setBusy] = useState(false);
   const [ready, setReady] = useState(false); // bandeau cookies refermé
   const previousTitle = useRef<string | null>(null);
@@ -298,8 +303,8 @@ export function InstallBanner() {
                   <strong>
                     {s.s1b} <ShareIcon />
                   </strong>
-                  {s.s1c}
-                  <em>{s.s1hint}</em>
+                  {pad ? s.s1cPad : s.s1c}
+                  {pad ? null : <em>{s.s1hint}</em>}
                 </span>
               </li>
               <li>
@@ -324,12 +329,14 @@ export function InstallBanner() {
             <button type="button" className="mll-install-guide__ok" onClick={() => setGuide(false)}>
               {s.understood}
             </button>
-            <div className="mll-install-guide__pointer" aria-hidden="true">
+{!pad && (
+                          <div className="mll-install-guide__pointer" aria-hidden="true">
               <span>{s.pointer}</span>
               <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
                 <path d="M12 4v15m0 0-6-6m6 6 6-6" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
               </svg>
             </div>
+            )}
           </div>
         </div>
       )}

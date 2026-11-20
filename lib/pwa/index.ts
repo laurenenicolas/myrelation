@@ -46,6 +46,14 @@ export function isIos(): boolean {
   return window.navigator.platform === 'MacIntel' && window.navigator.maxTouchPoints > 1;
 }
 
+/** iPad : dans Safari, le bouton Partager est en haut à droite (en bas sur iPhone). */
+export function isIpad(): boolean {
+  if (typeof window === 'undefined') return false;
+  const ua = window.navigator.userAgent || '';
+  if (/iPad/i.test(ua)) return true;
+  return window.navigator.platform === 'MacIntel' && window.navigator.maxTouchPoints > 1;
+}
+
 /** L'invitation Android/Chrome mémorisée par PwaRegister, s'il y en a une. */
 export function getInstallPrompt(): InstallPromptEvent | null {
   if (typeof window === 'undefined') return null;
