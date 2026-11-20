@@ -148,3 +148,70 @@ html { -webkit-text-size-adjust: 100%; }
     word-break: break-word;
   }
 }
+
+/* ------------------------------------------------------------------
+ * Bandeau « Installer l'application » (components/pwa/InstallBanner.tsx)
+ * ------------------------------------------------------------------ */
+.mll-install-banner {
+  position: fixed;
+  left: 0; right: 0;
+  bottom: 0;
+  z-index: 9000; /* sous le bandeau cookies (99999), qui est de toute façon fermé avant */
+  padding: 0 12px calc(12px + env(safe-area-inset-bottom));
+  pointer-events: none;
+  animation: mll-install-up .4s ease-out;
+}
+@keyframes mll-install-up { from { transform: translateY(110%); opacity: 0; } to { transform: none; opacity: 1; } }
+.mll-install-banner__card {
+  pointer-events: auto;
+  position: relative;
+  max-width: 520px;
+  margin: 0 auto;
+  background: #fff;
+  border: 1px solid #E8E2DA;
+  border-radius: 20px;
+  box-shadow: 0 18px 40px -16px rgba(42, 36, 34, .35);
+  padding: 14px 16px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-family: var(--font-body), 'Roboto', ui-sans-serif, system-ui, sans-serif;
+}
+.mll-install-banner__close {
+  position: absolute; top: 8px; right: 8px;
+  width: 32px; height: 32px; border-radius: 999px; border: 0;
+  background: transparent; color: #9A9088; cursor: pointer;
+  display: inline-flex; align-items: center; justify-content: center;
+}
+.mll-install-banner__close:hover { background: #F3ECE4; color: #2A2A2A; }
+.mll-install-banner__row { display: flex; align-items: center; gap: 12px; padding-right: 28px; }
+.mll-install-banner__icon { width: 48px; height: 48px; border-radius: 14px; border: 1px solid #E8E2DA; flex-shrink: 0; }
+.mll-install-banner__text { min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.mll-install-banner__text b { font-size: 15px; font-weight: 700; color: #2A2A2A; letter-spacing: -.01em; }
+.mll-install-banner__text span { font-size: 13.5px; line-height: 1.45; color: #5A5A5A; }
+.mll-install-banner__btn {
+  width: 100%; min-height: 46px; padding: 10px 18px; border-radius: 999px;
+  border: 1px solid #E63E5C; background: #E63E5C; color: #fff;
+  font: inherit; font-size: 14.5px; font-weight: 600; cursor: pointer;
+  box-shadow: 0 12px 28px -12px rgba(230, 62, 92, .6);
+  transition: background .15s ease;
+}
+.mll-install-banner__btn:hover { background: #C42D49; }
+.mll-install-banner__btn:disabled { opacity: .6; cursor: progress; }
+.mll-install-banner__ios { background: #FFF8F0; border: 1px solid #E8E2DA; border-radius: 14px; padding: 12px 14px; }
+.mll-install-banner__ios > b { display: block; font-size: 13.5px; font-weight: 600; color: #2A2A2A; margin-bottom: 8px; }
+.mll-install-banner__ios ol { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.mll-install-banner__ios li { display: flex; gap: 10px; font-size: 13.5px; line-height: 1.45; color: #5A5A5A; }
+.mll-install-banner__ios li strong { color: #2A2A2A; font-weight: 600; }
+.mll-install-banner__ios li strong svg { display: inline; vertical-align: -3px; margin: 0 2px; }
+.mll-install-banner__num {
+  flex-shrink: 0; width: 22px; height: 22px; border-radius: 999px; background: #E63E5C; color: #fff;
+  font-size: 11px; font-weight: 700; display: inline-flex; align-items: center; justify-content: center;
+}
+@media (min-width: 640px) {
+  .mll-install-banner { padding-bottom: 20px; }
+  .mll-install-banner__card { flex-direction: row; flex-wrap: wrap; align-items: center; }
+  .mll-install-banner__row { flex: 1 1 260px; }
+  .mll-install-banner__btn { width: auto; flex: 0 0 auto; }
+  .mll-install-banner__ios { flex: 1 1 100%; }
+}

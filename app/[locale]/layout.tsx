@@ -5,6 +5,7 @@ import { Manrope, Roboto } from 'next/font/google';
 import JsonLd from '../../components/JsonLd';
 import { LocaleProvider } from '../../components/i18n/LocaleProvider';
 import { PwaRegister } from '../../components/pwa/PwaRegister';
+import { InstallBanner } from '../../components/pwa/InstallBanner';
 import { EN_PUBLIC, LOCALES, isLocale, langTag, ogLocale, type Locale } from '../../lib/i18n';
 import '../globals.css';
 
@@ -128,6 +129,8 @@ export default async function RootLayout({
         <Script src="/cookie-consent.js" strategy="lazyOnload" />
         {/* Service worker + invitation d'installation (voir components/pwa/). Ne rend rien. */}
         <PwaRegister />
+        {/* Bandeau « Installer l'application », dès l'arrivée (après le choix cookies), jamais si déjà installée. */}
+        <InstallBanner />
       </body>
     </html>
   );
