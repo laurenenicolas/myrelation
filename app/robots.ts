@@ -16,6 +16,7 @@ export default function robots(): MetadataRoute.Robots {
         allow: '/',
         disallow: [
           '/api/',
+          '/offline.html',
           '/programme/demo',
           '/programme/parcours',
           '/programme/profil',

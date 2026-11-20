@@ -26,6 +26,7 @@ import {
 } from '../../lib/narrative';
 import { useLocale } from '../../../../../components/i18n/LocaleProvider';
 import { localePath, pick, type Locale } from '../../../../../lib/i18n';
+import { InstallCard } from '../../../../../components/pwa/InstallCard';
 
 const STR = {
   fr: {
@@ -561,6 +562,9 @@ export function ResultsScreen() {
             </a>
           </div>
         </section>
+
+        {/* Application installable : proposé ici, après le test, jamais à l'arrivée sur le site */}
+        <InstallCard />
 
         {/* Synthesis */}
         <section className="rounded-3xl bg-white border border-[#E8E2DA] p-6 text-center space-y-3">

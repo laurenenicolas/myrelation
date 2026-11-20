@@ -7,6 +7,7 @@ import { localePath, pick } from '../../../lib/i18n';
 import { errorText, nameOr } from '../../../lib/duo/strings';
 import { errorCode, type Backup } from '../../../lib/duo/types';
 import { useDuo } from '../DuoProvider';
+import { InstallSetting } from '../../pwa/InstallCard';
 
 const STR = {
   fr: {
@@ -224,6 +225,7 @@ export function SettingsCard() {
           </button>
         </div>
       ) : null}
+      <InstallSetting />
       <div className="du-setting">
         <div className="du-setting-text">
           <b>{s.logout}</b>

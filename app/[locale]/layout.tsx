@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation';
 import { Manrope, Roboto } from 'next/font/google';
 import JsonLd from '../../components/JsonLd';
 import { LocaleProvider } from '../../components/i18n/LocaleProvider';
+import { PwaRegister } from '../../components/pwa/PwaRegister';
 import { EN_PUBLIC, LOCALES, isLocale, langTag, ogLocale, type Locale } from '../../lib/i18n';
 import '../globals.css';
 
@@ -55,6 +56,14 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     metadataBase: new URL(SITE_URL),
     title: { default: d.title, template: `%s · ${SITE_NAME}` },
     description: d.description,
+    applicationName: SITE_NAME,
+    // Application installable (PWA) : manifeste généré par app/manifest.ts,
+    // balises iPhone (plein écran une fois ajoutée à l'écran d'accueil).
+    // L'icône Apple vient de app/apple-icon.png (fond crème, 180 px).
+    manifest: '/manifest.webmanifest',
+    appleWebApp: { capable: true, title: SITE_NAME, statusBarStyle: 'default' },
+    // Next n'émet plus que « mobile-web-app-capable » ; les iPhone plus anciens lisent encore la balise Apple.
+    other: { 'apple-mobile-web-app-capable': 'yes' },
     openGraph: {
       type: 'website',
       locale: ogLocale(locale),
@@ -117,6 +126,8 @@ export default async function RootLayout({
           lazyOnload : le bandeau n'a pas besoin d'être prioritaire sur le rendu.
         */}
         <Script src="/cookie-consent.js" strategy="lazyOnload" />
+        {/* Service worker + invitation d'installation (voir components/pwa/). Ne rend rien. */}
+        <PwaRegister />
       </body>
     </html>
   );

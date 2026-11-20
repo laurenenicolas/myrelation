@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#FFF8F0">
+  <title>Hors ligne · MyLoveLab</title>
+  <link rel="icon" href="/icons/icon-192.png">
+  <!--
+    Page affichée par le service worker (sw.js) quand le réseau est coupé.
+    Fichier HTML autonome, sans le moteur du site : hors ligne, les scripts du
+    site ne sont pas forcément disponibles. Les deux langues sont incluses, le
+    bon texte est choisi d'après l'adresse (/en/...) demandée.
+  -->
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; }
+    body {
+      font-family: 'Roboto', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+      background: #FFF8F0; color: #2A2A2A;
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; text-align: center;
+      padding: 48px 24px; padding-top: max(48px, env(safe-area-inset-top));
+    }
+    .logo { width: 88px; height: 88px; object-fit: contain; margin-bottom: 24px; }
+    .kicker { font-size: 11px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #E63E5C; }
+    h1 {
+      font-family: 'Manrope', 'Roboto', ui-sans-serif, system-ui, sans-serif;
+      font-weight: 700; letter-spacing: -.03em; line-height: 1.15;
+      font-size: clamp(26px, 5vw, 36px); margin: 12px 0 14px; max-width: 520px; text-wrap: balance;
+    }
+    p { font-size: 16px; line-height: 1.6; color: #5A5A5A; max-width: 440px; margin: 0 0 28px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+    .btn {
+      font-family: inherit; font-weight: 600; font-size: 15px; min-height: 52px; padding: 12px 28px;
+      border-radius: 999px; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center;
+    }
+    .btn-primary { background: #E63E5C; color: #fff; border: 1px solid #E63E5C; box-shadow: 0 12px 28px -10px rgba(230,62,92,.55); }
+    .btn-primary:hover { background: #C42D49; }
+    .btn-secondary { background: #fff; color: #E63E5C; border: 1.5px solid #E63E5C; }
+    .btn-secondary:hover { background: #FFF1F4; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+  <img class="logo" src="/logo.png" alt="MyLoveLab" width="88" height="88">
+
+  <div id="fr">
+    <span class="kicker">Pas de connexion</span>
+    <h1>On se retrouve dès que le réseau revient</h1>
+    <p>Ton téléphone n’est pas connecté à internet pour le moment. Rien n’est perdu : tes sessions et ton programme t’attendent.</p>
+    <div class="actions">
+      <button type="button" class="btn btn-primary" data-retry>Réessayer</button>
+      <a class="btn btn-secondary" href="/programme">Retour au programme</a>
+    </div>
+  </div>
+
+  <div id="en" hidden>
+    <span class="kicker">No connection</span>
+    <h1>See you as soon as the network is back</h1>
+    <p>Your phone isn’t connected to the internet right now. Nothing is lost: your sessions and your program are waiting for you.</p>
+    <div class="actions">
+      <button type="button" class="btn btn-primary" data-retry>Try again</button>
+      <a class="btn btn-secondary" href="/en/programme">Back to the program</a>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var path = location.pathname || '/';
+      var en = path === '/en' || path.indexOf('/en/') === 0;
+      if (en) {
+        document.documentElement.lang = 'en';
+        document.title = 'Offline · MyLoveLab';
+        document.getElementById('fr').hidden = true;
+        document.getElementById('en').hidden = false;
+      }
+      var buttons = document.querySelectorAll('[data-retry]');
+      for (var i = 0; i < buttons.length; i++) buttons[i].addEventListener('click', function () { location.reload(); });
+      window.addEventListener('online', function () { if (navigator.onLine) location.reload(); });
+    })();
+  </script>
+</body>
+</html>
