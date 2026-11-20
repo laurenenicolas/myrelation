@@ -3,21 +3,22 @@ import { CRON_SECRET, admin, localNow, sendToAll, serverConfig, shiftIsoDate, su
 import { dailyReminder, streakReminder } from '../../../../lib/push/messages';
 
 /**
- * GET /api/push/cron : tâche planifiée Vercel (voir vercel.json, toutes les heures).
+ * GET /api/push/cron : appelée toutes les heures par le planificateur Supabase
+ * (voir supabase/push-scheduler.sql ; l'offre gratuite de Vercel n'autorise
+ * qu'un passage par jour, d'où ce choix).
  *
  * Pour chaque personne ayant activé ses rappels :
  *  - rappel de la session du jour : à l'heure choisie (heure locale), une fois
  *    par jour maximum, et seulement si la session du jour n'est pas déjà faite ;
+ *    si un passage est manqué, une fenêtre de 3 heures rattrape le retard ;
  *  - série sur le point de s'arrêter : le soir (21 h locale), si la série est
  *    d'au moins 2 jours, que la dernière session date d'hier et qu'aucune
  *    session n'a été faite aujourd'hui ; une fois par jour maximum, et pas en
  *    plus du rappel du jour s'il est lui-même programmé en soirée.
  *
- * Protégée par CRON_SECRET : Vercel envoie automatiquement l'en-tête
- * « Authorization: Bearer <CRON_SECRET> » quand il déclenche la tâche.
- * Si le plan Vercel ne permet qu'un passage par jour, la fenêtre de 3 heures
- * autour de l'heure choisie fait que les rappels partent tout de même, un
- * peu plus tard.
+ * Protégée par CRON_SECRET : l'appel doit porter l'en-tête
+ * « Authorization: Bearer <CRON_SECRET> ». Les personnes connectées ne
+ * peuvent pas l'appeler ; les réponses ne contiennent que des compteurs.
  */
 export const dynamic = 'force-dynamic';
 

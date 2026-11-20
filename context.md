@@ -63,7 +63,7 @@ demandée au chargement d'une page.
 | Côté navigateur : support, autorisation, abonnement, réglages | `lib/push/client.ts` |
 | Côté serveur : envoi (bibliothèque `web-push`), accès Supabase avec la clé `service_role`, heure locale | `lib/push/server.ts` |
 | Textes des notifications (fr / en) | `lib/push/messages.ts` |
-| Tâche planifiée horaire : rappel du jour à l'heure choisie (une fois par jour max, pas si la session est déjà faite) et série sur le point de s'arrêter (21 h locale) | `app/api/push/cron/route.ts`, déclarée dans `vercel.json` |
+| Passage horaire : rappel du jour à l'heure choisie (une fois par jour max, pas si la session est déjà faite) et série sur le point de s'arrêter (21 h locale) | `app/api/push/cron/route.ts`, appelée chaque heure par le planificateur Supabase `supabase/push-scheduler.sql` (pg_cron + pg_net ; Vercel Hobby n'autorise qu'un passage par jour) |
 | « Partenaire a rejoint votre duo » : appelée par le site juste après un code validé | `app/api/push/partner-joined/route.ts`, appel dans `DuoProvider.join` |
 | Notification d'essai | `app/api/push/test/route.ts` |
 | Réglage « Mes rappels » (activer, désactiver, heure, essai, cas iPhone, cas bloqué) | `components/duo/space/RemindersCard.tsx`, affiché dans l'espace Duo (`DuoSpace.tsx`) |
@@ -72,9 +72,10 @@ demandée au chargement d'une page.
 
 Variables Vercel nécessaires (détail dans `.env.example` et `supabase/README.md` section 6) :
 `NEXT_PUBLIC_VAPID_PUBLIC_KEY`, `VAPID_PRIVATE_KEY`, `VAPID_SUBJECT`,
-`SUPABASE_SERVICE_ROLE_KEY`, `CRON_SECRET`. Tant que la clé publique VAPID
-manque, la carte « Mes rappels » affiche « Les rappels arrivent bientôt » et
-rien d'autre ne change.
+`SUPABASE_SERVICE_ROLE_KEY`, `CRON_SECRET`, puis le minuteur Supabase
+(`supabase/push-scheduler.sql`, section 7 du README). Tant que la clé publique
+VAPID manque, la carte « Mes rappels » affiche « Les rappels arrivent bientôt »
+et rien d'autre ne change.
 
 Cas iPhone : les notifications ne marchent qu'une fois l'app ajoutée à l'écran
 d'accueil ; la carte l'explique et ne propose le bouton qu'une fois dans l'app.

@@ -104,4 +104,14 @@ Les clés VAPID se génèrent une fois, sur ton ordinateur, dans un terminal : `
 
 Sur la clé `service_role` : elle donne tous les droits sur la base, c'est pourquoi elle ne doit **jamais** apparaître dans le code ni dans une variable `NEXT_PUBLIC_…`. Ici elle n'est lue que par le serveur (fichier `lib/push/server.ts`, routes `app/api/push/*`), pour lire les abonnements et envoyer les rappels. La note « ne jamais mettre service_role dans Vercel » de la section 4 reste vraie pour les variables publiques.
 
-La tâche planifiée est déclarée dans `vercel.json` (toutes les heures). Elle ne tourne que sur le déploiement de production. Si Vercel refuse le déploiement avec un message sur les « cron jobs » du plan Hobby (une exécution par jour maximum), remplace `"0 * * * *"` par `"0 18 * * *"` : les rappels partiront alors une fois par jour vers 19 h-20 h (heure de Paris), quelle que soit l'heure choisie.
+## 7. Le minuteur des rappels (une fois, 2 minutes)
+
+Vercel en offre gratuite ne permet qu'une tâche planifiée par jour, alors qu'il faut vérifier toutes les heures qui doit recevoir son rappel (chacun choisit son heure). Le minuteur est donc chez Supabase :
+
+1. Ouvre le fichier `supabase/push-scheduler.sql` de ce dépôt et copie tout son contenu.
+2. Dedans, remplace `REMPLACE_PAR_TON_CRON_SECRET` (deux endroits) par la valeur exacte de `CRON_SECRET` que tu as mise dans Vercel.
+3. Supabase → **SQL Editor** → « New query », colle, « Run ». La dernière ligne du résultat doit afficher la tâche `mylovelab-rappels`, `active = true`.
+
+Tant que cette étape n'est pas faite, les rappels du jour et de série ne partent pas (la notification d'essai et « partenaire a rejoint » marchent quand même).
+
+Pour tout arrêter un jour : `select cron.unschedule('mylovelab-rappels');` dans le SQL Editor.
