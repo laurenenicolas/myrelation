@@ -15,7 +15,7 @@
  *
  * Enregistré par components/pwa/PwaRegister.tsx.
  */
-const VERSION = 'mll-pwa-v1';
+const VERSION = 'mll-pwa-v2';
 const CACHE_STATIC = VERSION + '-static';
 const CACHE_PAGES = VERSION + '-offline';
 
@@ -97,6 +97,42 @@ self.addEventListener('fetch', function (event) {
         }
         return res;
       });
+    })
+  );
+});
+
+/* ------------------------------------------------------------------
+ * Notifications push (voir lib/push/ et app/api/push/)
+ * ------------------------------------------------------------------ */
+self.addEventListener('push', function (event) {
+  var data = {};
+  try { data = event.data ? event.data.json() : {}; } catch (e) { data = { title: 'MyLoveLab', body: event.data ? event.data.text() : '' }; }
+  var title = data.title || 'MyLoveLab';
+  var options = {
+    body: data.body || '',
+    icon: '/icons/icon-192.png',
+    badge: '/icons/badge-96.png',
+    tag: data.tag || 'mylovelab',
+    renotify: false,
+    data: { url: data.url || '/programme' },
+  };
+  event.waitUntil(self.registration.showNotification(title, options));
+});
+
+self.addEventListener('notificationclick', function (event) {
+  event.notification.close();
+  var url = (event.notification.data && event.notification.data.url) || '/programme';
+  var target = new URL(url, self.location.origin).href;
+  event.waitUntil(
+    self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then(function (list) {
+      for (var i = 0; i < list.length; i++) {
+        var c = list[i];
+        if ('focus' in c) {
+          try { c.navigate(target); } catch (e) { /* ignore */ }
+          return c.focus();
+        }
+      }
+      return self.clients.openWindow(target);
     })
   );
 });

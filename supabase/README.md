@@ -85,3 +85,23 @@ Suppression : bouton « Supprimer mon compte » dans l'espace Duo (fonction `duo
 - Pour purger les vieilles pensées (par exemple au-delà de 90 jours), on pourra ajouter une tâche planifiée (`pg_cron`) : `delete from public.nudges where created_at < now() - interval '90 days';`
 - Offre Free : le projet est mis en pause après une semaine sans aucune requête. Il suffit de le réactiver depuis le tableau de bord Supabase (bouton « Restore »). Si le site a du trafic quotidien, cela n'arrive pas.
 - Mode simulation pour tester l'interface sans compte : hors production, ajouter `?duo_mock=1` à une adresse du programme (voir `lib/duo/config.ts`).
+
+## 6. Rappels par notification (ajouté le 20 novembre 2026)
+
+Les rappels (session du jour, série, partenaire qui rejoint) utilisent deux tables supplémentaires, `push_subscriptions` et `push_prefs`, créées par le même fichier `supabase/schema.sql` : **relance simplement le script** dans le SQL Editor (il est idempotent, rien n'est perdu).
+
+Côté Vercel, cinq variables en plus (Settings → Environment Variables, tous les environnements) :
+
+| Nom | Valeur | Secret ? |
+|---|---|---|
+| `NEXT_PUBLIC_VAPID_PUBLIC_KEY` | clé publique VAPID | non |
+| `VAPID_PRIVATE_KEY` | clé privée VAPID | **oui** (cocher « Sensitive ») |
+| `VAPID_SUBJECT` | `mailto:contact@mylovelab.fr` | non |
+| `SUPABASE_SERVICE_ROLE_KEY` | Project Settings → API → clé `service_role` | **oui** |
+| `CRON_SECRET` | une longue chaîne aléatoire (32 caractères ou plus) | **oui** |
+
+Les clés VAPID se génèrent une fois, sur ton ordinateur, dans un terminal : `npx web-push generate-vapid-keys`. Le résultat affiche « Public Key » et « Private Key ».
+
+Sur la clé `service_role` : elle donne tous les droits sur la base, c'est pourquoi elle ne doit **jamais** apparaître dans le code ni dans une variable `NEXT_PUBLIC_…`. Ici elle n'est lue que par le serveur (fichier `lib/push/server.ts`, routes `app/api/push/*`), pour lire les abonnements et envoyer les rappels. La note « ne jamais mettre service_role dans Vercel » de la section 4 reste vraie pour les variables publiques.
+
+La tâche planifiée est déclarée dans `vercel.json` (toutes les heures). Elle ne tourne que sur le déploiement de production. Si Vercel refuse le déploiement avec un message sur les « cron jobs » du plan Hobby (une exécution par jour maximum), remplace `"0 * * * *"` par `"0 18 * * *"` : les rappels partiront alors une fois par jour vers 19 h-20 h (heure de Paris), quelle que soit l'heure choisie.

@@ -27,7 +27,7 @@ const STR = {
   fr: {
     back: 'Retour à l’accueil',
     h1: 'Politique de confidentialité',
-    updated: 'Dernière mise à jour : 18 octobre 2026.',
+    updated: 'Dernière mise à jour : 20 novembre 2026.',
     courtesy: '',
     intro1: 'Cette page explique, sans jargon, quelles données le site mylovelab.fr utilise, pourquoi, combien de temps, et quels sont tes droits. Elle s’applique au site, au test, au programme et au Mode Duo. En résumé : ',
     introStrong: 'tes réponses au test et ton programme restent dans ton navigateur',
@@ -70,6 +70,13 @@ const STR = {
     du5a: 'Durées : tes données de compte sont conservées tant que ton compte existe. Les codes d’invitation expirent au bout de 7 jours. Le bouton ',
     du5s: '« Supprimer mon compte »',
     du5b: ' dans l’espace Duo efface immédiatement et définitivement ton compte et tout ce qui y est rattaché (lien du duo, météo, réponses, pensées, résumé, dates partagées, sauvegarde). « Me délier » retire tes réponses et pensées du duo sans supprimer ton compte. Les données de ton appareil (section 2) ne sont pas touchées par ces actions.',
+
+    hNotif: '3 bis. Les rappels par notification : seulement si tu les actives',
+    n1a: 'Le site peut être installé comme une application sur ton téléphone. Si tu as un compte, tu peux alors activer des ',
+    n1s: 'rappels par notification',
+    n1b: ' : un petit mot par jour, à l’heure que tu choisis, pour penser à votre session ludique ; un message le soir où ta série est sur le point de s’arrêter ; et un message quand ton ou ta partenaire rejoint votre duo. Jamais plus d’un rappel du jour par jour, jamais de publicité. Base légale : ton consentement, donné en touchant « Activer mes rappels » puis en autorisant les notifications dans ton navigateur ; aucune demande n’est faite à l’arrivée sur le site.',
+    n2: 'Ce qui est enregistré sur nos serveurs quand tu actives les rappels : l’adresse technique fournie par ton navigateur pour cet appareil (elle ne contient ni ton numéro ni ton e-mail) et deux clés de chiffrement qui l’accompagnent, l’heure choisie, ton fuseau horaire, ta langue, et la date du dernier envoi (pour ne pas t’écrire deux fois). Le contenu des rappels transite par le service de notification de ton navigateur ou de ton téléphone (Google, Apple ou Mozilla selon l’appareil), chiffré de bout en bout : ces services ne peuvent pas lire les messages. Les rappels sont envoyés depuis notre serveur (Vercel) qui lit, pour cela, ton résumé de progression du Mode Duo (série, dernière session). Ces données ne sont jamais visibles par ton ou ta partenaire.',
+    n3: 'Durées et retrait : ces données sont conservées tant que les rappels sont activés. Le bouton « Désactiver » dans « Mes rappels » les efface pour l’appareil en cours et coupe les envois ; tu peux aussi retirer l’autorisation dans les réglages de ton téléphone ou de ton navigateur, et la suppression de ton compte efface tout. Sur iPhone, les notifications ne fonctionnent qu’une fois l’application ajoutée à l’écran d’accueil.',
 
     h3s: '4. Mesure d’audience : seulement avec ton accord',
     m1a: 'Pour comprendre comment le site est utilisé et l’améliorer, nous utilisons deux outils de mesure d’audience : ',
@@ -121,7 +128,7 @@ const STR = {
   en: {
     back: 'Back to home',
     h1: 'Privacy policy',
-    updated: 'Last updated: October 18, 2026.',
+    updated: 'Last updated: 20 November 2026.',
     courtesy: 'This is a courtesy translation. The French version prevails and the service is governed by French law.',
     intro1: 'This page explains, in plain words, what data the mylovelab.fr site uses, why, for how long, and what your rights are. It applies to the site, the test, the program and Duo mode. In short: ',
     introStrong: 'your test answers and your program stay in your browser',
@@ -165,6 +172,13 @@ const STR = {
     du5s: '“Delete my account”',
     du5b: ' button in the Duo space immediately and permanently erases your account and everything attached to it (duo link, weather, answers, thoughts, summary, shared dates, backup). “Unlink” removes your answers and thoughts from the duo without deleting your account. The data on your device (section 2) is not affected by these actions.',
 
+
+    hNotif: '3a. Reminder notifications: only if you turn them on',
+    n1a: 'The site can be installed as an app on your phone. If you have an account, you can then turn on ',
+    n1s: 'reminder notifications',
+    n1b: ': one little note a day, at the time you choose, to think of your playful session; a message on the evening your streak is about to end; and a message when your partner joins your duo. Never more than one daily reminder per day, never any advertising. Legal basis: your consent, given by tapping “Turn on my reminders” and then allowing notifications in your browser; nothing is asked when you arrive on the site.',
+    n2: 'What is stored on our servers when you turn on reminders: the technical address provided by your browser for this device (it contains neither your phone number nor your email) and the two encryption keys that come with it, the chosen time, your time zone, your language, and the date of the last send (so we never write to you twice). The content of the reminders travels through your browser’s or phone’s notification service (Google, Apple or Mozilla depending on the device), end-to-end encrypted: those services cannot read the messages. Reminders are sent from our server (Vercel), which reads your Duo progress summary (streak, last session) for that purpose. This data is never visible to your partner.',
+    n3: 'Retention and withdrawal: this data is kept as long as reminders are on. The “Turn off” button in “My reminders” erases it for the current device and stops the sends; you can also revoke the permission in your phone or browser settings, and deleting your account erases everything. On iPhone, notifications only work once the app has been added to the home screen.',
     h3s: '4. Audience measurement: only with your consent',
     m1a: 'To understand how the site is used and to improve it, we use two audience measurement tools: ',
     m1s1: 'Microsoft Clarity',
@@ -281,6 +295,13 @@ export default async function PolitiqueConfidentialitePage({ params }: { params:
           <p>
             {s.du5a}<strong>{s.du5s}</strong>{s.du5b}
           </p>
+
+          <h2>{s.hNotif}</h2>
+          <p>
+            {s.n1a}<strong>{s.n1s}</strong>{s.n1b}
+          </p>
+          <p>{s.n2}</p>
+          <p>{s.n3}</p>
 
           <h2>{s.h3s}</h2>
           <p>

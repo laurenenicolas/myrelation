@@ -683,3 +683,54 @@ grant execute on function public.duo_mark_seen() to authenticated;
 grant execute on function public.my_couple_id() to authenticated, anon;
 grant execute on function public.my_partner_id() to authenticated, anon;
 grant execute on function public.i_answered(uuid, date) to authenticated, anon;
+
+-- ============================================================================
+-- Notifications (rappels par notification push), ajouté le 20 novembre 2026
+-- ----------------------------------------------------------------------------
+-- Deux tables strictement personnelles :
+--   * push_subscriptions : un abonnement par appareil (adresse technique
+--     fournie par le navigateur + deux clés de chiffrement) ;
+--   * push_prefs : les réglages de la personne (activé, heure, fuseau, langue)
+--     et la date du dernier envoi, pour ne jamais envoyer plus d'un rappel par jour.
+-- La personne lit et modifie ses propres lignes (RLS). Les envois sont faits
+-- par le serveur du site (clé service_role, jamais côté navigateur).
+-- ============================================================================
+
+create table if not exists public.push_subscriptions (
+  id uuid primary key default gen_random_uuid(),
+  user_id uuid not null references auth.users(id) on delete cascade,
+  endpoint text not null unique check (char_length(endpoint) <= 2000),
+  p256dh text not null check (char_length(p256dh) <= 200),
+  auth text not null check (char_length(auth) <= 100),
+  user_agent text check (char_length(user_agent) <= 300),
+  created_at timestamptz not null default now(),
+  updated_at timestamptz not null default now()
+);
+create index if not exists push_subscriptions_user on public.push_subscriptions (user_id);
+
+create table if not exists public.push_prefs (
+  user_id uuid primary key references auth.users(id) on delete cascade,
+  enabled boolean not null default true,
+  reminder_hour smallint not null default 19 check (reminder_hour between 0 and 23),
+  timezone text not null default 'Europe/Paris' check (char_length(timezone) <= 64),
+  locale text not null default 'fr' check (locale in ('fr', 'en')),
+  last_daily_sent_on date,
+  last_streak_sent_on date,
+  updated_at timestamptz not null default now()
+);
+
+alter table public.push_subscriptions enable row level security;
+alter table public.push_prefs enable row level security;
+
+drop policy if exists "push_subscriptions_own" on public.push_subscriptions;
+create policy "push_subscriptions_own" on public.push_subscriptions for all
+  using (user_id = auth.uid()) with check (user_id = auth.uid());
+
+drop policy if exists "push_prefs_own" on public.push_prefs;
+create policy "push_prefs_own" on public.push_prefs for all
+  using (user_id = auth.uid()) with check (user_id = auth.uid());
+
+drop trigger if exists push_subscriptions_touch on public.push_subscriptions;
+create trigger push_subscriptions_touch before update on public.push_subscriptions for each row execute function public.touch_updated_at();
+drop trigger if exists push_prefs_touch on public.push_prefs;
+create trigger push_prefs_touch before update on public.push_prefs for each row execute function public.touch_updated_at();

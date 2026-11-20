@@ -40,8 +40,8 @@ Règles du service worker :
 - les appels `/api/` et les données des espaces personnels passent en direct ;
 - il n'est enregistré qu'en production (jamais en `npm run dev`).
 
-Où la proposition d'installation s'affiche (jamais à l'arrivée sur le site,
-jamais si l'app est déjà installée) :
+Où la proposition d'installation s'affiche (jamais si l'app est déjà installée) :
+- **dès l'arrivée sur le site**, petit bandeau en bas de page une fois le choix cookies fait (`components/pwa/InstallBanner.tsx`, monté dans le layout racine), sur toutes les pages sauf pendant le test ; « Fermer » le masque 7 jours ;
 - en bas de la page de résultats du test (`ResultsScreen.tsx`), avec un lien « Plus tard » (masqué 30 jours) ;
 - dans « Mon compte Duo » (`components/duo/space/SettingsCard.tsx`), ligne « L'application sur mon téléphone ».
 
@@ -51,13 +51,33 @@ Mesure (seulement si les cookies sont acceptés) : événements `pwa_install_sho
 Pour publier une nouvelle version du service worker : changer `VERSION` dans
 `public/sw.js` (les anciens caches sont alors supprimés).
 
-## Étape 2 (à venir, sur demande) : notifications
+## Notifications (rappels) · étape 2, faite le 20 novembre 2026
 
-Prévu : notifications push web (clés VAPID dans les variables Vercel), table
-Supabase des abonnements protégée par RLS, autorisation demandée seulement
-après un clic « Activer mes rappels », rappel quotidien via tâche planifiée
-Vercel, réglage de l'heure dans le compte, cas iPhone (uniquement une fois
-l'app installée), mention dans la politique de confidentialité.
+Rappels par notification push (Web Push), réservés aux personnes qui ont un
+compte Duo et qui touchent « Activer mes rappels ». Aucune autorisation n'est
+demandée au chargement d'une page.
+
+| Quoi | Où |
+|---|---|
+| Tables Supabase `push_subscriptions` (un abonnement par appareil) et `push_prefs` (activé, heure, fuseau, langue, dates des derniers envois), protégées par RLS | `supabase/schema.sql` (fin du fichier) |
+| Côté navigateur : support, autorisation, abonnement, réglages | `lib/push/client.ts` |
+| Côté serveur : envoi (bibliothèque `web-push`), accès Supabase avec la clé `service_role`, heure locale | `lib/push/server.ts` |
+| Textes des notifications (fr / en) | `lib/push/messages.ts` |
+| Tâche planifiée horaire : rappel du jour à l'heure choisie (une fois par jour max, pas si la session est déjà faite) et série sur le point de s'arrêter (21 h locale) | `app/api/push/cron/route.ts`, déclarée dans `vercel.json` |
+| « Partenaire a rejoint votre duo » : appelée par le site juste après un code validé | `app/api/push/partner-joined/route.ts`, appel dans `DuoProvider.join` |
+| Notification d'essai | `app/api/push/test/route.ts` |
+| Réglage « Mes rappels » (activer, désactiver, heure, essai, cas iPhone, cas bloqué) | `components/duo/space/RemindersCard.tsx`, affiché dans l'espace Duo (`DuoSpace.tsx`) |
+| Réception et clic sur la notification | `public/sw.js` (événements `push` et `notificationclick`) |
+| Politique de confidentialité, section « 3 bis » ; registre RGPD, traitement 8 | `app/[locale]/politique-confidentialite/page.tsx`, `docs/rgpd-registre-des-traitements.md` |
+
+Variables Vercel nécessaires (détail dans `.env.example` et `supabase/README.md` section 6) :
+`NEXT_PUBLIC_VAPID_PUBLIC_KEY`, `VAPID_PRIVATE_KEY`, `VAPID_SUBJECT`,
+`SUPABASE_SERVICE_ROLE_KEY`, `CRON_SECRET`. Tant que la clé publique VAPID
+manque, la carte « Mes rappels » affiche « Les rappels arrivent bientôt » et
+rien d'autre ne change.
+
+Cas iPhone : les notifications ne marchent qu'une fois l'app ajoutée à l'écran
+d'accueil ; la carte l'explique et ne propose le bouton qu'une fois dans l'app.
 
 ## Vérifier en local
 

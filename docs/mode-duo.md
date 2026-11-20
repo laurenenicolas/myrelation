@@ -50,7 +50,7 @@ Sur un aperçu Vercel : `/programme/duo?duo_mock=1` active la simulation (jamais
 ## Plus tard
 
 - Jeux à distance (chacun sur son téléphone) : une table `game_sessions` + relecture toutes les 2 à 3 s suffit pour des jeux au tour par tour.
-- Notifications (Web Push) quand l'autre répond ou envoie une pensée.
+- Notifications (Web Push) quand l'autre répond ou envoie une pensée (les rappels quotidiens, la série et « partenaire a rejoint » existent depuis le 20 novembre 2026 : voir context.md et supabase/README.md section 6).
 - Serveur d'e-mail dédié (Resend ou Brevo avec DPA) puis confirmation d'e-mail.
 - Connexion Google / Apple (nécessite la création des identifiants OAuth par Laurène).
 - Purge planifiée des pensées anciennes (`pg_cron`).

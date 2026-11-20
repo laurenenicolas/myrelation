@@ -34,7 +34,7 @@ const UPDATED: Record<string, string> = {
   '/contact': '2026-09-10',
   '/cgu': '2026-09-24',
   '/mentions-legales': '2026-09-24',
-  '/politique-confidentialite': '2026-09-24',
+  '/politique-confidentialite': '2026-11-20',
   '/dimensions': '2026-09-25',
   '/blog': '2026-09-15',
   '/recherche': '2026-09-27',

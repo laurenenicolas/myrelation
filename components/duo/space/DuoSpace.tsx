@@ -15,6 +15,7 @@ import { NudgesCard } from './NudgesCard';
 import { ProgressCard } from './ProgressCard';
 import { DatesCard } from './DatesCard';
 import { SettingsCard } from './SettingsCard';
+import { RemindersCard } from './RemindersCard';
 import { DevPanel } from './DevPanel';
 import { RestoreBanner } from './RestoreBanner';
 
@@ -155,6 +156,7 @@ export function DuoSpace() {
               <h2>{s.shareTitle}</h2>
               <ShareList />
             </div>
+            <RemindersCard />
             <SettingsCard />
           </div>
         </div>
@@ -199,6 +201,7 @@ export function DuoSpace() {
         <div className="du-space-col">
           <ProgressCard />
           <DatesCard />
+          <RemindersCard />
           <SettingsCard />
         </div>
       </div>

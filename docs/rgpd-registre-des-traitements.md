@@ -87,6 +87,20 @@ Le test, le programme et les jeux s'exécutent dans le navigateur ; leurs donné
 | Droits | Accès et rectification : réglages de l'espace Duo (prénom), export possible sur demande ; effacement : bouton « Supprimer mon compte » ; limitation / opposition : « Me délier », désactivation du partage des scores ; portabilité : sur demande à contact@mylovelab.fr (export JSON). |
 | À faire | Si le nombre de comptes devient significatif : formaliser une analyse d'impact (AIPD) compte tenu des données sensibles ; vérifier la signature du DPA Supabase dans le tableau de bord ; configurer un serveur d'envoi d'e-mails avec DPA (Resend, Brevo) avant de réactiver la confirmation d'e-mail. |
 
+## Traitement 8 : rappels par notification (application installée, facultatif)
+
+| Rubrique | Contenu |
+|---|---|
+| Finalité | Envoyer, aux personnes qui l'ont demandé, un rappel quotidien de leur session ludique à l'heure choisie, un message le soir où leur série est sur le point de s'arrêter, et un message quand leur partenaire rejoint le duo. |
+| Base légale | Consentement (art. 6.1.a) : clic sur « Activer mes rappels » puis autorisation donnée au navigateur ; retirable à tout moment (bouton « Désactiver », réglages du téléphone, suppression du compte). Aucune demande d'autorisation au chargement d'une page. |
+| Personnes concernées | Titulaires d'un compte Duo ayant activé les rappels. |
+| Données | Par appareil : adresse technique d'abonnement fournie par le navigateur (`endpoint`), clés `p256dh` et `auth`, navigateur (user agent tronqué), dates. Par compte : activé ou non, heure choisie, fuseau horaire, langue, date du dernier rappel du jour et du dernier rappel de série. Pour décider d'envoyer, le serveur lit le résumé de progression du traitement 7 (série, dernière session, prénom affiché). |
+| Données sensibles | Non (le contenu des rappels ne décrit pas la relation ; la série et la date de dernière session relèvent du traitement 7). |
+| Sous-traitants | Supabase (stockage, tables `push_subscriptions` et `push_prefs`, RLS) ; Vercel (serveur d'envoi, tâche planifiée horaire `/api/push/cron`) ; services de notification des navigateurs (Google FCM, Apple APNs, Mozilla autopush) qui acheminent des messages chiffrés de bout en bout (Web Push, RFC 8291) sans pouvoir les lire. |
+| Durées | Tant que les rappels sont activés ; un abonnement rejeté par le service de notification (appareil désinstallé) est supprimé automatiquement ; suppression du compte en cascade. |
+| Sécurité | HTTPS ; RLS (chacun ne lit et n'écrit que ses lignes) ; clés VAPID et clé `service_role` uniquement dans les variables Vercel côté serveur, jamais dans le code ni dans le navigateur ; tâche planifiée protégée par `CRON_SECRET` ; route « partenaire a rejoint » vérifiant le jeton de la personne connectée. |
+| Droits | Désactivation en un clic dans « Mes rappels » ; modification de l'heure à tout moment ; effacement avec le compte ; demandes à contact@mylovelab.fr. |
+
 ## Procédures
 
 - **Demandes de droits** (accès, rectification, effacement, opposition, portabilité, limitation) : reçues à contact@mylovelab.fr, réponse sous 1 mois, vérification raisonnable de l'identité, journal des demandes à tenir (date, nature, réponse).

@@ -21,6 +21,7 @@ import {
   type TodayView,
 } from '../../lib/duo/types';
 import type { DuoQuestion } from '../../content/duo/questions';
+import { notifyPartnerJoined } from '../../lib/push/client';
 import './duo.css';
 
 export type DuoStatus = 'loading' | 'off' | 'anon' | 'solo' | 'linked';
@@ -383,6 +384,8 @@ export function DuoProvider({ children }: { children: React.ReactNode }) {
       if (!api) throw new Error('duo: non configuré');
       await api.joinCouple(code);
       trackDuo('duo_joined');
+      // Prévient l'autre membre par notification (seulement si ses rappels sont activés).
+      if (api.mode === 'supabase') void notifyPartnerJoined();
       await refresh();
     },
     [api, refresh],
