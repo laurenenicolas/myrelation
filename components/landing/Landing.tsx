@@ -3,6 +3,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { LandingHeader } from './LandingHeader';
 import { LandingEffects } from './LandingEffects';
+import { InstallLink } from '../pwa/InstallLink';
 import { dimensionPages, getDimensionPage } from '../../content/dimensions';
 import { blogPosts } from '../../content/blog';
 import { getDimensionMeta } from '../../app/[locale]/programme/data/dimensions';
@@ -869,6 +870,7 @@ export function Landing({ locale = 'fr' }: { locale?: Locale }) {
                 <li><Link href={p('/dimensions')} className="hover:text-brand">{s.navDims}</Link></li>
                 <li><Link href={p('/blog')} className="hover:text-brand">{s.navBlog}</Link></li>
                 <li><Link href={p('/podcasts')} className="hover:text-brand">{s.navPodcasts}</Link></li>
+                <InstallLink asListItem className="hover:text-brand" />
               </ul>
             </div>
             <div>

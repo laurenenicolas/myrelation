@@ -20,6 +20,10 @@ export const INSTALLED_KEY = 'mylovelab_pwa_installed';
 export const DISMISSED_KEY = 'mylovelab_pwa_install_dismissed';
 export const INSTALL_AVAILABLE_EVENT = 'mll-install-available';
 export const INSTALLED_EVENT = 'mll-installed';
+/** Demande d'ouverture du guide d'installation (lien « Installer l'application » du pied de page). */
+export const OPEN_INSTALL_EVENT = 'mll-open-install';
+/** Nom affiché sous l'icône une fois l'application installée. */
+export const APP_NAME = 'MyLoveLab';
 
 /** Vrai quand le site tourne déjà comme une application installée. */
 export function isStandalone(): boolean {

@@ -15,7 +15,7 @@
  *
  * Enregistré par components/pwa/PwaRegister.tsx.
  */
-const VERSION = 'mll-pwa-v2';
+const VERSION = 'mll-pwa-v3';
 const CACHE_STATIC = VERSION + '-static';
 const CACHE_PAGES = VERSION + '-offline';
 

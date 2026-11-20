@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { LangSwitch } from '../i18n/LangSwitch';
+import { InstallLink } from '../pwa/InstallLink';
 import { localePath, pick, type Locale } from '../../lib/i18n';
 
 const STR = {
@@ -70,6 +71,7 @@ export function SiteFooter({ locale = 'fr' }: { locale?: Locale }) {
           <Link href={p('/cgu')} className="hover:text-brand">{s.cgu}</Link>
           <Link href={p('/politique-confidentialite')} className="hover:text-brand">{s.confidentialite}</Link>
           <Link href={p('/contact')} className="hover:text-brand">{s.contact}</Link>
+          <InstallLink className="hover:text-brand" />
           <a href="https://instagram.com/mylovelab.co" target="_blank" rel="noopener noreferrer" aria-label={s.instagram} className="hover:text-brand inline-flex items-center gap-1.5">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
               <rect x="3" y="3" width="18" height="18" rx="5" />

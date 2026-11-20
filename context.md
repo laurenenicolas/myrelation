@@ -25,7 +25,7 @@ devenir un second produit : c'est le même site, ouvert en plein écran.
 | Quoi | Où |
 |---|---|
 | Manifeste (nom « MyLoveLab », plein écran, couleur `#FC355A`, fond crème `#FFF8F0`, ouverture sur `/programme`) | `app/manifest.ts` → `/manifest.webmanifest` |
-| Icônes générées depuis le logo cœur (192, 512, versions « maskable » à fond crème, icône Apple 180 à fond crème) | `public/icons/`, `app/apple-icon.png` |
+| Icônes générées depuis le logo cœur (192, 512, versions « maskable » et icône Apple 180 à **fond blanc**, logo réduit à environ 58 % pour que la flèche reste entière sous les coins arrondis) | `public/icons/`, `app/apple-icon.png` |
 | Balises iPhone (plein écran, titre, icône) et lien vers le manifeste | `app/[locale]/layout.tsx` (métadonnées) |
 | Service worker minimal | `public/sw.js` |
 | Page hors ligne (français + anglais, autonome) | `public/offline.html` |
@@ -41,7 +41,8 @@ Règles du service worker :
 - il n'est enregistré qu'en production (jamais en `npm run dev`).
 
 Où la proposition d'installation s'affiche (jamais si l'app est déjà installée) :
-- **dès l'arrivée sur le site**, petit bandeau en bas de page une fois le choix cookies fait (`components/pwa/InstallBanner.tsx`, monté dans le layout racine), sur toutes les pages sauf pendant le test ; « Fermer » le masque 7 jours ;
+- **dès l'arrivée sur le site**, petit bandeau en bas de page une fois le choix cookies fait (`components/pwa/InstallBanner.tsx`, monté dans le layout racine), sur toutes les pages sauf pendant le test ; « Fermer » le masque 7 jours. Bouton « Installer l'application » : sur Android il lance l'installation ; sur iPhone (où un site ne peut pas la lancer lui-même) il ouvre un guide en 3 gestes avec une flèche vers la barre de Safari. Tant que le guide est ouvert, le titre de la page devient « MyLoveLab » pour que l'iPhone propose ce nom sous l'icône (constaté le 20 nov. 2026 : sans cela il reprenait le titre complet de la page) ;
+- lien « Installer l'application » dans les deux pieds de page (`components/pwa/InstallLink.tsx`), qui rouvre ce parcours à tout moment ;
 - en bas de la page de résultats du test (`ResultsScreen.tsx`), avec un lien « Plus tard » (masqué 30 jours) ;
 - dans « Mon compte Duo » (`components/duo/space/SettingsCard.tsx`), ligne « L'application sur mon téléphone ».
 

@@ -198,12 +198,6 @@ html { -webkit-text-size-adjust: 100%; }
 }
 .mll-install-banner__btn:hover { background: #C42D49; }
 .mll-install-banner__btn:disabled { opacity: .6; cursor: progress; }
-.mll-install-banner__ios { background: #FFF8F0; border: 1px solid #E8E2DA; border-radius: 14px; padding: 12px 14px; }
-.mll-install-banner__ios > b { display: block; font-size: 13.5px; font-weight: 600; color: #2A2A2A; margin-bottom: 8px; }
-.mll-install-banner__ios ol { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
-.mll-install-banner__ios li { display: flex; gap: 10px; font-size: 13.5px; line-height: 1.45; color: #5A5A5A; }
-.mll-install-banner__ios li strong { color: #2A2A2A; font-weight: 600; }
-.mll-install-banner__ios li strong svg { display: inline; vertical-align: -3px; margin: 0 2px; }
 .mll-install-banner__num {
   flex-shrink: 0; width: 22px; height: 22px; border-radius: 999px; background: #E63E5C; color: #fff;
   font-size: 11px; font-weight: 700; display: inline-flex; align-items: center; justify-content: center;
@@ -213,5 +207,39 @@ html { -webkit-text-size-adjust: 100%; }
   .mll-install-banner__card { flex-direction: row; flex-wrap: wrap; align-items: center; }
   .mll-install-banner__row { flex: 1 1 260px; }
   .mll-install-banner__btn { width: auto; flex: 0 0 auto; }
-  .mll-install-banner__ios { flex: 1 1 100%; }
 }
+
+/* Guide d'installation iPhone (3 gestes), ouvert par le bouton du bandeau ou le lien du pied de page */
+.mll-install-guide { position: fixed; inset: 0; z-index: 9500; display: flex; align-items: flex-end; justify-content: center; }
+.mll-install-guide__backdrop { position: absolute; inset: 0; border: 0; padding: 0; background: rgba(42, 36, 34, .45); cursor: pointer; animation: mll-guide-fade .25s ease-out; }
+@keyframes mll-guide-fade { from { opacity: 0; } to { opacity: 1; } }
+.mll-install-guide__sheet {
+  position: relative; width: 100%; max-width: 520px; max-height: 92vh; overflow-y: auto;
+  background: #fff; border-radius: 24px 24px 0 0;
+  padding: 22px 20px calc(14px + env(safe-area-inset-bottom));
+  box-shadow: 0 -18px 50px -12px rgba(42, 36, 34, .4);
+  font-family: var(--font-body), 'Roboto', ui-sans-serif, system-ui, sans-serif;
+  animation: mll-install-up .35s ease-out;
+}
+.mll-install-guide__head { display: flex; gap: 16px; align-items: center; padding-right: 30px; }
+.mll-install-guide__app { flex-shrink: 0; display: flex; flex-direction: column; align-items: center; gap: 5px; width: 76px; }
+.mll-install-guide__app img { width: 64px; height: 64px; border-radius: 15px; border: 1px solid #E8E2DA; box-shadow: 0 8px 18px -8px rgba(42, 36, 34, .35); }
+.mll-install-guide__app span { font-size: 11.5px; color: #2A2A2A; font-weight: 500; }
+.mll-install-guide__kicker { display: block; font-size: 11px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: #E63E5C; }
+.mll-install-guide__head h2 { font-size: 20px; line-height: 1.2; letter-spacing: -.03em; margin: 4px 0 4px; color: #2A2A2A; }
+.mll-install-guide__head p { font-size: 13.5px; line-height: 1.45; color: #5A5A5A; margin: 0; }
+.mll-install-guide__steps { list-style: none; margin: 18px 0 0; padding: 14px 14px; display: flex; flex-direction: column; gap: 12px; background: #FFF8F0; border: 1px solid #E8E2DA; border-radius: 16px; }
+.mll-install-guide__steps li { display: flex; gap: 12px; font-size: 15px; line-height: 1.45; color: #5A5A5A; }
+.mll-install-guide__steps strong { color: #2A2A2A; font-weight: 600; white-space: nowrap; }
+.mll-install-guide__steps strong svg { display: inline; vertical-align: -3px; }
+.mll-install-guide__steps em { display: block; font-style: normal; font-size: 12.5px; color: #9A9088; margin-top: 2px; }
+.mll-install-guide__ok {
+  display: block; width: 100%; min-height: 48px; margin-top: 16px; border-radius: 999px;
+  border: 1.5px solid #E63E5C; background: #fff; color: #E63E5C; font: inherit; font-size: 15px; font-weight: 600; cursor: pointer;
+}
+.mll-install-guide__ok:hover { background: #FFF1F4; }
+.mll-install-guide__pointer { display: flex; flex-direction: column; align-items: center; gap: 2px; margin-top: 12px; color: #E63E5C; font-size: 12.5px; font-weight: 600; }
+.mll-install-guide__pointer svg { animation: mll-guide-bounce 1.2s ease-in-out infinite; }
+@keyframes mll-guide-bounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(7px); } }
+@media (prefers-reduced-motion: reduce) { .mll-install-guide__pointer svg, .mll-install-banner, .mll-install-guide__sheet { animation: none; } }
+@media (min-width: 640px) { .mll-install-guide { align-items: center; } .mll-install-guide__sheet { border-radius: 24px; } .mll-install-guide__pointer { display: none; } }
