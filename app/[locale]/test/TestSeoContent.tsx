@@ -112,7 +112,7 @@ const STR: Record<Locale, TestStr> = {
       },
     ],
     kicker: 'À propos du test',
-    h1: 'Le test de couple en ligne, à faire à deux, qui mesure vraiment votre relation',
+    h1: 'Le test de couple en ligne qui mesure vraiment votre relation',
     answer:
       "Un test de couple en ligne sérieux mesure l'état d'une relation sur plusieurs dimensions, à partir de ce que vous vivez vraiment, pas de vos prénoms ni de vos signes. Le test MyLoveLab : une cinquantaine de questions adaptatives, 15 minutes, 7 dimensions notées sur 100, ton style d'attachement et ton portrait relationnel, à deux ou seul·e, résultat immédiat.",
     h2Compare: 'Test de couple en ligne : quiz, calculateur ou test fondé sur la recherche ?',
@@ -274,7 +274,7 @@ export function TestSeoContent({ locale = 'fr' }: { locale?: Locale }) {
   return (
     <SeoSection id="a-propos-du-test">
       <div className="space-y-5">
-        <span className="inline-block text-[11px] font-semibold uppercase tracking-[0.18em] text-[#E63E5C]">
+        <span className="inline-block text-[11px] font-semibold uppercase tracking-[0.18em] text-[#C42D49]">
           {s.kicker}
         </span>
         <SeoH1>{s.h1}</SeoH1>
@@ -406,7 +406,7 @@ export function TestSeoContent({ locale = 'fr' }: { locale?: Locale }) {
             <li key={pr.id}>
               <Link
                 href={p(`/test/portrait/${pr.id}`)}
-                className="inline-flex items-center px-3.5 py-2 rounded-full bg-white border border-black/10 text-[13.5px] font-medium hover:border-[#E63E5C] hover:text-[#E63E5C] transition-colors"
+                className="inline-flex items-center px-3.5 py-2 rounded-full bg-white border border-black/10 text-[13.5px] font-medium hover:border-[#E63E5C] hover:text-[#C42D49] transition-colors"
               >
                 {pr.name}
               </Link>

@@ -114,7 +114,8 @@ function PlusSquareIcon() {
  * Installation de l'application, visible dès l'arrivée sur le site.
  *
  * - Petit bandeau en bas de page (une fois le choix cookies fait), sur toutes
- *   les pages sauf pendant le test ; « Fermer » le masque 7 jours.
+ *   les pages sauf pendant le test et les sessions du programme ; « Fermer »
+ *   le masque 7 jours.
  * - Android / Chrome : le bouton lance directement l'installation.
  * - iPhone / iPad : Apple ne permet pas à un site de lancer l'installation
  *   lui-même. Le bouton ouvre donc un guide en 3 gestes, avec une flèche qui
@@ -137,7 +138,12 @@ export function InstallBanner() {
   const [ready, setReady] = useState(false); // bandeau cookies refermé
   const previousTitle = useRef<string | null>(null);
 
-  const inQuiz = /^\/(en\/)?test(\/|$)/.test(pathname);
+  // Jamais pendant le test ni pendant une session du programme : en bas de
+  // ces écrans se trouve le bouton d'action (« Continuer », « Commencer »),
+  // que le bandeau recouvrait sur mobile.
+  const inQuiz =
+    /^\/(en\/)?test(\/|$)/.test(pathname) ||
+    /^\/(en\/)?programme\/session(\/|$)/.test(pathname);
 
   useEffect(() => {
     if (inQuiz) return;

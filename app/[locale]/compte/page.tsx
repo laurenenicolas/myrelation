@@ -1,5 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { redirect } from 'next/navigation';
+import { supabaseConfigured } from '../../../lib/duo/config';
 import { SiteHeader } from '../../../components/site/SiteHeader';
 import { SiteFooter } from '../../../components/site/SiteFooter';
 import { ACCOUNT_PAGE } from '../../../content/duo/pages';
@@ -17,6 +19,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 export default async function ComptePage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale: raw } = await params;
   const locale: Locale = isLocale(raw) ? raw : 'fr';
+  // Tant que le Mode Duo n'est pas activé, une seule page en parle : /duo.
+  if (!supabaseConfigured()) redirect(localePath(locale, '/duo'));
   const t = ACCOUNT_PAGE[locale];
   const p = (path: string) => localePath(locale, path);
   return (

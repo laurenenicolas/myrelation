@@ -26,8 +26,8 @@ const STR = {
     growthKicker: 'Ton chemin de croissance',
     growthTitle: 'Où aller maintenant',
     compat: 'Compatibilités',
-    compatGood: 'Portraits qui matchent bien',
-    compatHard: 'Portraits qui demandent plus de travail',
+    compatGood: 'Portraits avec qui ça coule de source',
+    compatHard: 'Portraits avec qui il faut plus d’ajustements',
   },
   en: {
     notFoundTitle: 'Profile not found',
@@ -50,8 +50,8 @@ const STR = {
     growthKicker: 'Your growth path',
     growthTitle: 'Where to go from here',
     compat: 'Compatibility',
-    compatGood: 'Profiles that match well',
-    compatHard: 'Profiles that take more work',
+    compatGood: 'Profiles that fit naturally',
+    compatHard: 'Profiles that need more adjusting',
   },
 };
 

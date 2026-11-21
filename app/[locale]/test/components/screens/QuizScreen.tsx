@@ -133,8 +133,10 @@ export function QuizScreen() {
   const current = answers[currentId];
 
   const requiresInteraction = question.requires_interaction === true;
+  const isOptional = question.required === false;
   const isAnswered =
-    current !== undefined && (!requiresInteraction || current.touched === true);
+    isOptional ||
+    (current !== undefined && (!requiresInteraction || current.touched === true));
   const isLast = cursor === sequence.length - 1;
 
   const isRedFlagsBlock = block.id === 'block_red_flags';

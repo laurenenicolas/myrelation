@@ -156,7 +156,7 @@ export function InstallCard() {
       <div className="flex items-start gap-4">
         <img src="/icons/icon-maskable-192.png" alt="" width={56} height={56} className="rounded-2xl shrink-0 border border-[#E8E2DA]" />
         <div className="space-y-1.5 min-w-0">
-          <span className="inline-block text-[11px] font-semibold uppercase tracking-[0.18em] text-[#E63E5C]">{s.kicker}</span>
+          <span className="inline-block text-[11px] font-semibold uppercase tracking-[0.18em] text-[#C42D49]">{s.kicker}</span>
           <h3 className="font-display text-[22px] sm:text-2xl text-[#2A2A2A] leading-tight" style={{ letterSpacing: '-0.03em', fontWeight: 700 }}>
             {s.title}
           </h3>

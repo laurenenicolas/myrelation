@@ -192,7 +192,7 @@ export function ProgrammeSeoContent({ locale = 'fr' }: { locale?: Locale }) {
   return (
     <SeoSection id="a-propos-du-programme">
       <div className="space-y-5">
-        <span className="inline-block text-[11px] font-semibold uppercase tracking-[0.18em] text-[#E63E5C]">
+        <span className="inline-block text-[11px] font-semibold uppercase tracking-[0.18em] text-[#C42D49]">
           {s.kicker}
         </span>
         <SeoH1>{s.h1}</SeoH1>

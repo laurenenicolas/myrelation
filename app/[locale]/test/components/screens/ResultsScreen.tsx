@@ -1,6 +1,6 @@
 'use client';
 import Link from 'next/link';
-import { useMemo } from 'react';
+import { useMemo, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { QuizHeader } from '../QuizHeader';
 import { useQuizStore } from '../../lib/store';
@@ -67,6 +67,9 @@ const STR = {
     partnerFallback: 'Ton ou ta partenaire',
     labelColon: (label: string) => `${label} :`,
     togetherFor: 'Ensemble depuis',
+    share: 'Partager mes résultats',
+    shareCopied: 'Résumé copié, colle-le où tu veux',
+    shareText: (name: string, score: number) => `Mon portrait relationnel MyLoveLab : ${name}, score ${score}/100. Fais le test (15 min, gratuit) : `,
     retake: 'Refaire le test',
     backHome: "← Retour à l'accueil",
     debug: 'Détails techniques (debug)',
@@ -125,6 +128,9 @@ const STR = {
     partnerFallback: 'Your partner',
     labelColon: (label: string) => `${label}:`,
     togetherFor: 'Together for',
+    share: 'Share my results',
+    shareCopied: 'Summary copied, paste it anywhere',
+    shareText: (name: string, score: number) => `My MyLoveLab relationship profile: ${name}, score ${score}/100. Take the test (15 min, free): `,
     retake: 'Retake the test',
     backHome: '← Back to home',
     debug: 'Technical details (debug)',
@@ -172,6 +178,7 @@ export function ResultsScreen() {
   const s = pick(STR, locale);
   const data = getQuizData(locale);
   const router = useRouter();
+  const [shared, setShared] = useState(false);
   const answers = useQuizStore((s) => s.answers);
   const startedAt = useQuizStore((s) => s.startedAt);
   const branchesTriggered = useQuizStore((s) => s.branchesTriggered);
@@ -211,10 +218,10 @@ export function ResultsScreen() {
   return (
     <div style={{ background: '#FFF8F0' }}>
       <QuizHeader />
-      <div className="min-h-screen px-5 py-10 sm:py-16">
+      <main className="min-h-screen px-5 py-10 sm:py-16">
       <div className="mx-auto space-y-7" style={{ maxWidth: 640 }}>
         <header className="space-y-2">
-          <span className="inline-block text-[11px] font-semibold uppercase tracking-[0.18em] text-[#E63E5C]">
+          <span className="inline-block text-[11px] font-semibold uppercase tracking-[0.18em] text-[#C42D49]">
             {s.kicker}
           </span>
           <h1
@@ -509,7 +516,7 @@ export function ResultsScreen() {
         {/* Beta CTA, invitation à s'inscrire à la bêta + collecter un avis */}
         <section className="rounded-3xl bg-white border border-[#E8E2DA] p-6 sm:p-8 text-center space-y-5">
           <div className="space-y-3">
-            <span className="inline-block text-[11px] font-semibold uppercase tracking-[0.18em] text-[#E63E5C]">
+            <span className="inline-block text-[11px] font-semibold uppercase tracking-[0.18em] text-[#C42D49]">
               {s.betaKicker}
             </span>
             <h3
@@ -607,6 +614,34 @@ export function ResultsScreen() {
         </section>
 
         <div className="text-center space-y-3 pt-4">
+          <div>
+            <button
+              type="button"
+              onClick={async () => {
+                const url = `${window.location.origin}${localePath(locale, '/test')}`;
+                const text = s.shareText(primary.name, globalScore) + url;
+                try {
+                  if (navigator.share) {
+                    await navigator.share({ text });
+                  } else {
+                    await navigator.clipboard.writeText(text);
+                    setShared(true);
+                  }
+                } catch {
+                  // partage annulé
+                }
+              }}
+              className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full border border-[#E63E5C] text-[#C42D49] font-semibold text-[15px] hover:bg-[#FCEDEF] transition-colors"
+              style={{ minHeight: 48 }}
+            >
+              {s.share}
+            </button>
+            {shared && (
+              <p className="mt-2 text-[13px] text-[#5A5A5A]" role="status">
+                {s.shareCopied}
+              </p>
+            )}
+          </div>
           <button
             type="button"
             onClick={() => resetQuiz()}
@@ -624,6 +659,7 @@ export function ResultsScreen() {
           </div>
         </div>
 
+        {process.env.NODE_ENV !== 'production' && (
         <details className="rounded-2xl bg-white/70 border border-[#E8E2DA] p-4 text-xs text-[#5A5A5A]">
           <summary className="cursor-pointer font-semibold text-[#2A2A2A]">
             {s.debug}
@@ -653,10 +689,11 @@ export function ResultsScreen() {
             )}
           </pre>
         </details>
+        )}
 
         <span className="sr-only">{primary.name}</span>
       </div>
-      </div>
+      </main>
     </div>
   );
 }

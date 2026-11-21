@@ -17,6 +17,9 @@ const STR = {
     tooYoungTitle: 'Le test s’adresse aux personnes de 15 ans et plus.',
     tooYoungBody:
       ' Il aborde la vie de couple, y compris l’intimité, et garde tes réponses sur ton appareil : on préfère t’attendre un peu. Merci d’avoir eu envie de le passer, à bientôt.',
+    inconsistentTitle: 'Une des deux dates ne colle pas.',
+    inconsistentBody:
+      ' D’après cette date de naissance, vous seriez en couple depuis avant tes 13 ans. Vérifie-la, ou reviens corriger la date de début du couple.',
   },
   en: {
     months: [
@@ -29,6 +32,9 @@ const STR = {
     tooYoungTitle: 'The test is for people aged 15 and over.',
     tooYoungBody:
       ' It covers life as a couple, including intimacy, and keeps your answers on your device: we would rather wait for you a little. Thank you for wanting to take it, see you soon.',
+    inconsistentTitle: 'One of the two dates does not add up.',
+    inconsistentBody:
+      ' With this date of birth, your relationship would have started before you were 13. Check it, or go back and fix the relationship start date.',
   },
 };
 
@@ -82,9 +88,11 @@ export function DatePickerQuestion({
   const MIN_AGE = 15;
   const isUserBirthdate = question.id === 'Q1';
   let age: number | undefined;
-  if (isUserBirthdate && showDay && day && month && year) {
-    const birth = new Date(Number(year), Number(month) - 1, Number(day));
+  let birthDate: Date | undefined;
+  if (isUserBirthdate && month && year && (!showDay || day)) {
+    const birth = new Date(Number(year), Number(month) - 1, showDay ? Number(day) : 1);
     if (!isNaN(birth.getTime())) {
+      birthDate = birth;
       age = now.getFullYear() - birth.getFullYear();
       const beforeBirthday =
         now.getMonth() < birth.getMonth() ||
@@ -95,8 +103,24 @@ export function DatePickerQuestion({
   const tooYoung = age !== undefined && age < MIN_AGE;
   const clearAnswerById = useQuizStore((s) => s.clearAnswerById);
 
+  /**
+   * Cohérence avec le début du couple (Q0, demandé avant) : on ne peut pas
+   * être en couple depuis avant ses 13 ans. Sinon « ensemble depuis 33 ans »
+   * passait pour une personne de 33 ans.
+   */
+  const coupleStart = useQuizStore((s) => s.answers.Q0?.value);
+  let inconsistent = false;
+  if (birthDate && typeof coupleStart === 'string') {
+    const m = coupleStart.match(/^(\d{4})-(\d{2})(?:-(\d{2}))?$/);
+    if (m) {
+      const start = new Date(Number(m[1]), Number(m[2]) - 1, m[3] ? Number(m[3]) : 1);
+      const thirteen = new Date(birthDate.getFullYear() + 13, birthDate.getMonth(), birthDate.getDate());
+      inconsistent = !isNaN(start.getTime()) && start < thirteen;
+    }
+  }
+
   useEffect(() => {
-    if (tooYoung) {
+    if (tooYoung || inconsistent) {
       // Une date valide saisie avant ne doit pas permettre de continuer.
       clearAnswerById(question.id);
       return;
@@ -111,7 +135,7 @@ export function DatePickerQuestion({
       }
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [day, month, year, tooYoung]);
+  }, [day, month, year, tooYoung, inconsistent]);
 
   const selectClass =
     'w-full appearance-none px-4 py-3.5 rounded-2xl border border-[#E8E2DA] bg-white text-[15px] text-[#2A2A2A] focus:border-[#E63E5C] focus:outline-none cursor-pointer';
@@ -177,6 +201,15 @@ export function DatePickerQuestion({
         >
           <strong>{s.tooYoungTitle}</strong>
           {s.tooYoungBody}
+        </div>
+      )}
+      {!tooYoung && inconsistent && (
+        <div
+          role="alert"
+          className="p-4 rounded-2xl bg-white border border-[#E8E2DA] text-[14px] text-[#2A2A2A] leading-relaxed"
+        >
+          <strong>{s.inconsistentTitle}</strong>
+          {s.inconsistentBody}
         </div>
       )}
     </div>

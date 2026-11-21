@@ -9,7 +9,7 @@ const PATH = '/test';
 
 const META = {
   fr: {
-    title: 'Test de couple en ligne à faire à deux (15 min)',
+    title: 'Test de couple en ligne, gratuit et anonyme (15 min)',
     description:
       'Tester son couple en ligne, fondé sur la recherche, pas un calcul de pourcentage : 7 dimensions, attachement, 24 portraits. À deux, seul·e ou à distance.',
     crumb: 'Le test de couple',
@@ -24,7 +24,7 @@ const META = {
     ],
   },
   en: {
-    title: 'Online couple test to take together (15 min)',
+    title: 'Free, anonymous online couple test (15 min)',
     description:
       'Test your relationship online, based on research, not a percentage score: 7 dimensions, attachment style, 24 profiles. Together, solo or long distance.',
     crumb: 'The couple test',

@@ -15,6 +15,13 @@ export function ProgrammeClient({ children }: { children?: React.ReactNode }) {
   const hasCompletedQuiz = useProgrammeStore((s) => s.hasCompletedQuiz);
 
   useEffect(() => {
+    // Relit le localStorage avant de décider : le test vient peut-être
+    // d'écrire le profil (navigation client depuis la page de résultats).
+    try {
+      void useProgrammeStore.persist.rehydrate();
+    } catch {
+      // ignore
+    }
     setHydrated(true);
   }, []);
 

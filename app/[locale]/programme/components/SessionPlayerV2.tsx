@@ -271,6 +271,10 @@ export function SessionPlayerV2({
    * bonne réponse) ne sont jamais concernés. */
   const [failed, setFailed] = useState<number[]>([]);
   const lastReviewCorrect = useRef(false);
+  /** Nombre maximal de passages en révision (2 par exercice raté) : au-delà,
+   * la correction a été montrée deux fois, on passe au mémo plutôt que de
+   * tourner en boucle. */
+  const reviewCap = useRef(0);
   /** Compteur pour forcer le re-montage quand on rejoue le même exercice */
   const [reviewRound, setReviewRound] = useState(0);
 
@@ -462,6 +466,7 @@ export function SessionPlayerV2({
           else setStep({ kind: 'memo' });
           return;
         case 'review-banner':
+          reviewCap.current = failed.length * 2;
           setStep({ kind: 'review', i: failed[0] });
           setReviewRound((r) => r + 1);
           return;
@@ -471,7 +476,7 @@ export function SessionPlayerV2({
             ? failed.filter((x) => x !== step.i)
             : failed;
           setFailed(remaining);
-          if (remaining.length === 0) {
+          if (remaining.length === 0 || reviewRound >= reviewCap.current) {
             setStep({ kind: 'memo' });
             return;
           }
@@ -965,7 +970,10 @@ export function SessionPlayerV2({
         </div>
       </div>
 
-      {step.kind !== 'fin-dimension' && (
+      {/* Pendant un exercice, l'action est le bouton « Valider ma réponse » de
+          l'exercice : on n'empile pas un second bouton gris « Continuer ». */}
+      {step.kind !== 'fin-dimension' &&
+        !((step.kind === 'exo' || step.kind === 'review' || step.kind === 'rappel') && !answered) && (
         <div className={styles.sFoot}>
           <button
             type="button"

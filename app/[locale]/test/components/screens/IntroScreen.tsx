@@ -88,7 +88,7 @@ export function IntroScreen() {
       <main className="flex-1 flex items-center justify-center px-5 py-10">
         <div className="max-w-xl w-full space-y-10">
         <header className="text-center space-y-4">
-          <span className="inline-block text-[11px] font-semibold uppercase tracking-[0.18em] text-[#E63E5C]">
+          <span className="inline-block text-[11px] font-semibold uppercase tracking-[0.18em] text-[#C42D49]">
             {s.eyebrow}
           </span>
           {/* h2 : le h1 de /test est rendu côté serveur (TestSeoContent) */}

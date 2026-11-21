@@ -6,11 +6,9 @@ import { pick } from '../../../../../lib/i18n';
 
 const STR = {
   fr: {
-    hint: "De la plus importante à la moins importante. Tape dans l'ordre de ta préférence, le plus important d'abord. Re-tape pour retirer.",
     remaining: (n: number) => `${n} encore à classer`,
   },
   en: {
-    hint: 'From most important to least important. Tap in the order of your preference, the most important first. Tap again to remove.',
     remaining: (n: number) => `${n} left to rank`,
   },
 };
@@ -46,10 +44,6 @@ export function RankPrioritiesQuestion({
 
   return (
     <div className="space-y-5">
-      <p className="text-[13px] text-[#5A5A5A] leading-relaxed">
-        {s.hint}
-      </p>
-
       <div className="space-y-2.5">
         {items.map((it) => {
           const idx = ranked.indexOf(it.key);

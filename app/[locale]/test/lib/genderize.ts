@@ -18,10 +18,11 @@ export function genderize(text: string | undefined, _gender?: unknown, _locale?:
  */
 export function ageFromDate(iso: string | undefined): number | undefined {
   if (!iso || typeof iso !== 'string') return undefined;
-  const m = iso.match(/^(\d{4})-(\d{2})-(\d{2})$/);
+  // Accepte yyyy-mm-dd ou yyyy-mm (le jour vaut alors 1)
+  const m = iso.match(/^(\d{4})-(\d{2})(?:-(\d{2}))?$/);
   if (!m) return undefined;
   const [, y, mo, d] = m;
-  const birth = new Date(Number(y), Number(mo) - 1, Number(d));
+  const birth = new Date(Number(y), Number(mo) - 1, d ? Number(d) : 1);
   if (isNaN(birth.getTime())) return undefined;
   const now = new Date();
   let age = now.getFullYear() - birth.getFullYear();

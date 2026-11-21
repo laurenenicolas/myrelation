@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { supabaseConfigured } from '../../lib/duo/config';
 import { LangSwitch } from '../i18n/LangSwitch';
 import { InstallLink } from '../pwa/InstallLink';
 import { localePath, pick, type Locale } from '../../lib/i18n';
@@ -54,24 +55,24 @@ export function SiteFooter({ locale = 'fr' }: { locale?: Locale }) {
     <footer className="py-12 bg-warm border-t border-black/5 mt-12">
       <div className="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row gap-6 sm:gap-3 items-start sm:items-center justify-between text-sm text-ink-soft">
         <p>{s.copyright}</p>
-        <div className="flex flex-wrap gap-5">
-          <Link href={p('/test')} className="hover:text-brand">{s.test}</Link>
-          <Link href={p('/programme')} className="hover:text-brand">{s.programme}</Link>
-          <Link href={p('/therapie-de-couple-en-ligne')} className="hover:text-brand">{s.therapie}</Link>
-          <Link href={p('/dimensions')} className="hover:text-brand">{s.dimensions}</Link>
-          <Link href={p('/blog')} className="hover:text-brand">{s.blog}</Link>
-          <Link href={p('/podcasts')} className="hover:text-brand">{s.podcasts}</Link>
-          <Link href={p('/jeux')} className="hover:text-brand">{s.jeux}</Link>
-          <Link href={p('/duo')} className="hover:text-brand">{s.duo}</Link>
-          <Link href={p('/methode')} className="hover:text-brand">{s.methode}</Link>
-          <Link href={p('/recherche')} className="hover:text-brand">{s.recherche}</Link>
-          <Link href={p('/a-propos')} className="hover:text-brand">{s.apropos}</Link>
-          <Link href={p('/relation-toxique')} className="hover:text-brand">{s.toxique}</Link>
-          <Link href={p('/mentions-legales')} className="hover:text-brand">{s.mentions}</Link>
-          <Link href={p('/cgu')} className="hover:text-brand">{s.cgu}</Link>
-          <Link href={p('/politique-confidentialite')} className="hover:text-brand">{s.confidentialite}</Link>
-          <Link href={p('/contact')} className="hover:text-brand">{s.contact}</Link>
-          <InstallLink className="hover:text-brand" />
+        <div className="flex flex-wrap gap-x-5 gap-y-0">
+          <Link href={p('/test')} className="hover:text-brand inline-flex items-center min-h-[44px]">{s.test}</Link>
+          <Link href={p('/programme')} className="hover:text-brand inline-flex items-center min-h-[44px]">{s.programme}</Link>
+          <Link href={p('/therapie-de-couple-en-ligne')} className="hover:text-brand inline-flex items-center min-h-[44px]">{s.therapie}</Link>
+          <Link href={p('/dimensions')} className="hover:text-brand inline-flex items-center min-h-[44px]">{s.dimensions}</Link>
+          <Link href={p('/blog')} className="hover:text-brand inline-flex items-center min-h-[44px]">{s.blog}</Link>
+          <Link href={p('/podcasts')} className="hover:text-brand inline-flex items-center min-h-[44px]">{s.podcasts}</Link>
+          <Link href={p('/jeux')} className="hover:text-brand inline-flex items-center min-h-[44px]">{s.jeux}</Link>
+          {supabaseConfigured() && <Link href={p('/duo')} className="hover:text-brand inline-flex items-center min-h-[44px]">{s.duo}</Link>}
+          <Link href={p('/methode')} className="hover:text-brand inline-flex items-center min-h-[44px]">{s.methode}</Link>
+          <Link href={p('/recherche')} className="hover:text-brand inline-flex items-center min-h-[44px]">{s.recherche}</Link>
+          <Link href={p('/a-propos')} className="hover:text-brand inline-flex items-center min-h-[44px]">{s.apropos}</Link>
+          <Link href={p('/relation-toxique')} className="hover:text-brand inline-flex items-center min-h-[44px]">{s.toxique}</Link>
+          <Link href={p('/mentions-legales')} className="hover:text-brand inline-flex items-center min-h-[44px]">{s.mentions}</Link>
+          <Link href={p('/cgu')} className="hover:text-brand inline-flex items-center min-h-[44px]">{s.cgu}</Link>
+          <Link href={p('/politique-confidentialite')} className="hover:text-brand inline-flex items-center min-h-[44px]">{s.confidentialite}</Link>
+          <Link href={p('/contact')} className="hover:text-brand inline-flex items-center min-h-[44px]">{s.contact}</Link>
+          <InstallLink className="hover:text-brand inline-flex items-center min-h-[44px]" />
           <a href="https://instagram.com/mylovelab.co" target="_blank" rel="noopener noreferrer" aria-label={s.instagram} className="hover:text-brand inline-flex items-center gap-1.5">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
               <rect x="3" y="3" width="18" height="18" rx="5" />

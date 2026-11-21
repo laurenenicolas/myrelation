@@ -161,7 +161,7 @@ const STR = {
     faqKicker: 'FAQ',
     faqH2: "Les questions qu'on nous pose",
     // FINAL CTA
-    ctaH2: 'Prêt·e à voir la vérité ?',
+    ctaH2: 'Prêt·e à y voir plus clair ?',
     ctaP: '15 minutes. Un rapport complet et personnalisé sur sept dimensions de ta relation, ton portrait relationnel parmi 24. Et derrière, un programme pour la transformer au quotidien.',
     ctaNote: 'Anonyme · Sans inscription',
     // FOOTER
@@ -311,7 +311,7 @@ const STR = {
     faqKicker: 'FAQ',
     faqH2: 'Questions we get asked',
     // FINAL CTA
-    ctaH2: 'Ready to see the truth?',
+    ctaH2: 'Ready to see things more clearly?',
     ctaP: '15 minutes. A full, personalized report on seven dimensions of your relationship, your relationship profile among 24. And behind it, a program to transform it day to day.',
     ctaNote: 'Anonymous · No sign-up',
     // FOOTER

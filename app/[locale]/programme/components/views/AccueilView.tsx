@@ -13,6 +13,7 @@ import { sortNotes, categoryMeta } from '../../lib/notes';
 import { localePath, pick } from '../../../../../lib/i18n';
 import { useLocale } from '../../../../../components/i18n/LocaleProvider';
 import { useDuo } from '../../../../../components/duo/DuoProvider';
+import { backendMode } from '../../../../../lib/duo/config';
 import { nameOr } from '../../../../../lib/duo/strings';
 import { WeatherIcon } from '../WeatherIcon';
 import styles from '../../programme.module.css';
@@ -375,10 +376,12 @@ export function AccueilView() {
       const score = quizKey
         ? quizResults?.dimensionScores?.[quizKey] ?? 50
         : 50;
-      const level = Math.max(1, Math.min(10, Math.round(score / 10)));
+      // Niveau réellement atteint dans le programme (1 au départ), le même
+      // que celui affiché dans la session et le parcours.
+      const level = Math.max(1, Math.min(10, prog[meta.key]?.level ?? 1));
       return { ...meta, score, level };
     });
-  }, [quizResults, locale]);
+  }, [quizResults, locale, prog]);
 
   // Dimension du jour : la plus fragile (score le plus bas) qui a encore
   // une session non faite. Quand elle est terminée, on passe à la suivante
@@ -731,7 +734,9 @@ export function AccueilView() {
             <div className={styles.hSub}>{s.otherModulesSub}</div>
             <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
               {UPCOMING_MODULES.map((m) => {
-                const available = m.href !== undefined;
+                // Mode Duo : « Bientôt » tant qu'il n'est pas activé sur le site.
+                const available =
+                  m.href !== undefined && !(m.key === 'mode-couple' && backendMode() === 'off');
                 const rowStyle: React.CSSProperties = {
                   display: 'flex',
                   alignItems: 'center',

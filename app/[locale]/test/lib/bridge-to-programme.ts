@@ -1,5 +1,6 @@
 'use client';
 import type { QuizResults } from './types';
+import { useProgrammeStore } from '../../programme/lib/store';
 
 /** Champs déterministes (dérivés des réponses) qui identifient un passage du test. */
 type ResultsFingerprint = Pick<
@@ -125,5 +126,14 @@ export function bridgeQuizToProgramme(results: QuizResults) {
     window.localStorage.setItem(key, JSON.stringify(next));
   } catch {
     // localStorage indisponible : on ignore
+  }
+
+  // Le store Zustand du programme est souvent déjà hydraté en mémoire à ce
+  // moment-là (hasCompletedQuiz = false) : sans relecture explicite, /programme
+  // affichait « Fais d'abord le test » jusqu'à un rechargement manuel.
+  try {
+    void useProgrammeStore.persist.rehydrate();
+  } catch {
+    // ignore
   }
 }

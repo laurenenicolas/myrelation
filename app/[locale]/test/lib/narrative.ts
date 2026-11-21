@@ -61,7 +61,7 @@ const STR: Record<Locale, NarrativeStrings> = {
       "Tu n'es pas qu'un seul portrait. Tu es un mélange unique. Voici tes portraits dominants, clique sur chacun pour le découvrir en détail.",
     intro: {
       casual_warm:
-        "T'es pas qu'un seul portrait, t'es un mélange unique. Voilà tes portraits dominants, clique sur chacun pour voir ce qu'il révèle de toi.",
+        "Tu n'es pas qu'un seul portrait, tu es un mélange unique. Voilà tes portraits dominants : clique sur chacun pour voir ce qu'il révèle de toi.",
       mature_warm:
         "Tu n'es pas réductible à un seul portrait. C'est un mélange singulier qui te décrit. Voici tes portraits dominants, à explorer un par un.",
       grounded:
